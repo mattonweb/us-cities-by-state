@@ -1,0 +1,356 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+0200065,Adak,Adak,AK,Alaska,city,TRUE,02016,Aleutians West
+0200650,Akhiok,Akhiok,AK,Alaska,city,TRUE,02150,Kodiak Island
+0200760,Akiachak,Akiachak,AK,Alaska,cdp,FALSE,02050,Bethel
+0200870,Akiak,Akiak,AK,Alaska,city,TRUE,02050,Bethel
+0201090,Akutan,Akutan,AK,Alaska,city,TRUE,02013,Aleutians East
+0201200,Alakanuk,Alakanuk,AK,Alaska,city,TRUE,02158,Kusilvak
+0201305,Alatna,Alatna,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0201390,Alcan Border,Alcan Border,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0201420,Aleknagik,Aleknagik,AK,Alaska,city,TRUE,02070,Dillingham
+0201560,Aleneva,Aleneva,AK,Alaska,cdp,FALSE,02150,Kodiak Island
+0201860,Allakaket,Allakaket,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0201970,Ambler,Ambler,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0202080,Anaktuvuk Pass,Anaktuvuk Pass,AK,Alaska,city,TRUE,02185,North Slope
+0203000,Anchorage,Anchorage,AK,Alaska,consolidated_city,TRUE,02020,Anchorage
+0203110,Anchor Point,Anchor Point,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0203220,Anderson,Anderson,AK,Alaska,city,TRUE,02068,Denali
+0203440,Angoon,Angoon,AK,Alaska,city,TRUE,02105,Hoonah-Angoon
+0203550,Aniak,Aniak,AK,Alaska,city,TRUE,02050,Bethel
+0203880,Anvik,Anvik,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0203990,Arctic Village,Arctic Village,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0204210,Atka,Atka,AK,Alaska,city,TRUE,02016,Aleutians West
+0204430,Atmautluak,Atmautluak,AK,Alaska,cdp,FALSE,02050,Bethel
+0204500,Atqasuk,Atqasuk,AK,Alaska,city,TRUE,02185,North Slope
+0204670,Attu Station,Attu Station,AK,Alaska,cdp,FALSE,02016,Aleutians West
+0205000,Badger,Badger,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0205585,Bear Creek,Bear Creek,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0205750,Beaver,Beaver,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0206245,Beluga,Beluga,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0206520,Bethel,Bethel,AK,Alaska,city,TRUE,02050,Bethel
+0206630,Bettles,Bettles,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0206850,Big Delta,Big Delta,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0207070,Big Lake,Big Lake,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0207620,Birch Creek,Birch Creek,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0208740,Brevig Mission,Brevig Mission,AK,Alaska,city,TRUE,02180,Nome
+0209600,Buckland,Buckland,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0209657,Buffalo Soapstone,Buffalo Soapstone,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0209710,Butte,Butte,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0210150,Cantwell,Cantwell,AK,Alaska,cdp,FALSE,02068,Denali
+0211690,Central,Central,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0211800,Chalkyitsik,Chalkyitsik,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0212350,Chase,Chase,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0212680,Chefornak,Chefornak,AK,Alaska,city,TRUE,02050,Bethel
+0212920,Chena Ridge,Chena Ridge,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0212970,Chenega,Chenega,AK,Alaska,cdp,FALSE,02063,Chugach
+0213230,Chevak,Chevak,AK,Alaska,city,TRUE,02158,Kusilvak
+0213340,Chickaloon,Chickaloon,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0213450,Chicken,Chicken,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0213550,Chignik,Chignik,AK,Alaska,city,TRUE,02164,Lake and Peninsula
+0213670,Chignik Lagoon,Chignik Lagoon,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0213780,Chignik Lake,Chignik Lake,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0213860,Chiniak,Chiniak,AK,Alaska,cdp,FALSE,02150,Kodiak Island
+0213890,Chisana,Chisana,AK,Alaska,cdp,FALSE,02066,Copper River
+0214000,Chistochina,Chistochina,AK,Alaska,cdp,FALSE,02066,Copper River
+0214110,Chitina,Chitina,AK,Alaska,cdp,FALSE,02066,Copper River
+0214330,Chuathbaluk,Chuathbaluk,AK,Alaska,city,TRUE,02050,Bethel
+0214880,Circle,Circle,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0215320,Clam Gulch,Clam Gulch,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0215430,Clark's Point,Clark's Point,AK,Alaska,city,TRUE,02070,Dillingham
+0216360,Coffman Cove,Coffman Cove,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0216420,Cohoe,Cohoe,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0216530,Cold Bay,Cold Bay,AK,Alaska,city,TRUE,02013,Aleutians East
+0216630,Coldfoot,Coldfoot,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0216750,College,College,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0217190,Cooper Landing,Cooper Landing,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0217300,Copper Center,Copper Center,AK,Alaska,cdp,FALSE,02066,Copper River
+0217410,Cordova,Cordova,AK,Alaska,city,TRUE,02063,Chugach
+0217670,Covenant Life,Covenant Life,AK,Alaska,cdp,FALSE,02100,Haines
+0217740,Craig,Craig,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0217850,Crooked Creek,Crooked Creek,AK,Alaska,cdp,FALSE,02050,Bethel
+0217960,Crown Point,Crown Point,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0218510,Deering,Deering,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0218620,Delta Junction,Delta Junction,AK,Alaska,city,TRUE,02240,Southeast Fairbanks
+0218675,Deltana,Deltana,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0218805,Denali Park,Denali Park,AK,Alaska,cdp,FALSE,02068,Denali
+0218925,Diamond Ridge,Diamond Ridge,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0218950,Dillingham,Dillingham,AK,Alaska,city,TRUE,02070,Dillingham
+0219060,Diomede,Diomede,AK,Alaska,city,TRUE,02180,Nome
+0219720,Dot Lake,Dot Lake,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0219750,Dot Lake Village,Dot Lake Village,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0220020,Dry Creek,Dry Creek,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0220380,Eagle,Eagle,AK,Alaska,city,TRUE,02240,Southeast Fairbanks
+0220600,Eagle Village,Eagle Village,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0220716,Eareckson Station,Eareckson Station,AK,Alaska,cdp,FALSE,02016,Aleutians West
+0220970,Edna Bay,Edna Bay,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0221040,Eek,Eek,AK,Alaska,city,TRUE,02050,Bethel
+0221150,Egegik,Egegik,AK,Alaska,city,TRUE,02164,Lake and Peninsula
+0221370,Eielson AFB,Eielson AFB,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0221810,Ekwok,Ekwok,AK,Alaska,city,TRUE,02070,Dillingham
+0222140,Elfin Cove,Elfin Cove,AK,Alaska,cdp,FALSE,02105,Hoonah-Angoon
+0222250,Elim,Elim,AK,Alaska,city,TRUE,02180,Nome
+0222910,Emmonak,Emmonak,AK,Alaska,city,TRUE,02158,Kusilvak
+0223460,Ester,Ester,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0223720,Eureka Roadhouse,Eureka Roadhouse,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0223790,Evansville,Evansville,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0223900,Excursion Inlet,Excursion Inlet,AK,Alaska,cdp,FALSE,02100,Haines
+0224230,Fairbanks,Fairbanks,AK,Alaska,city,TRUE,02090,Fairbanks North Star
+0224660,False Pass,False Pass,AK,Alaska,city,TRUE,02013,Aleutians East
+0224980,Farmers Loop,Farmers Loop,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0225000,Farm Loop,Farm Loop,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0225220,Ferry,Ferry,AK,Alaska,cdp,FALSE,02068,Denali
+0225550,Fishhook,Fishhook,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0225880,Flat,Flat,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0226100,Fort Greely,Fort Greely,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0226760,Fort Yukon,Fort Yukon,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0226835,Four Mile Road,Four Mile Road,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0226870,Fox,Fox,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0226910,Fox River,Fox River,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0227090,Fritz Creek,Fritz Creek,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0227145,Funny River,Funny River,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0227420,Gakona,Gakona,AK,Alaska,cdp,FALSE,02066,Copper River
+0227530,Galena,Galena,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0227640,Gambell,Gambell,AK,Alaska,city,TRUE,02180,Nome
+0227700,Game Creek,Game Creek,AK,Alaska,cdp,FALSE,02105,Hoonah-Angoon
+0228200,Gateway,Gateway,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0228590,Glacier View,Glacier View,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0228740,Glennallen,Glennallen,AK,Alaska,cdp,FALSE,02066,Copper River
+0229130,Goldstream,Goldstream,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0229180,Golovin,Golovin,AK,Alaska,city,TRUE,02180,Nome
+0229290,Goodnews Bay,Goodnews Bay,AK,Alaska,city,TRUE,02050,Bethel
+0230060,Grayling,Grayling,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0230500,Gulkana,Gulkana,AK,Alaska,cdp,FALSE,02066,Copper River
+0230940,Gustavus,Gustavus,AK,Alaska,city,TRUE,02105,Hoonah-Angoon
+0231050,Haines,Haines,AK,Alaska,cdp,FALSE,02100,Haines
+0231270,Halibut Cove,Halibut Cove,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0231710,Happy Valley,Happy Valley,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0231765,Harding-Birch Lakes,Harding-Birch Lakes,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0232150,Healy,Healy,AK,Alaska,cdp,FALSE,02068,Denali
+0232310,Healy Lake,Healy Lake,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0232550,Hobart Bay,Hobart Bay,AK,Alaska,cdp,FALSE,02195,Petersburg
+0232810,Hollis,Hollis,AK,Alaska,cdp,FALSE,02198,Prince of Wales-Hyder
+0233030,Holy Cross,Holy Cross,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0233140,Homer,Homer,AK,Alaska,city,TRUE,02122,Kenai Peninsula
+0233360,Hoonah,Hoonah,AK,Alaska,city,TRUE,02105,Hoonah-Angoon
+0233470,Hooper Bay,Hooper Bay,AK,Alaska,city,TRUE,02158,Kusilvak
+0233580,Hope,Hope,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0233800,Houston,Houston,AK,Alaska,city,TRUE,02170,Matanuska-Susitna
+0233910,Hughes,Hughes,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0234350,Huslia,Huslia,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0234460,Hydaburg,Hydaburg,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0234570,Hyder,Hyder,AK,Alaska,cdp,FALSE,02198,Prince of Wales-Hyder
+0234790,Igiugig,Igiugig,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0235120,Iliamna,Iliamna,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0235890,Ivanof Bay,Ivanof Bay,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0236400,Juneau,Juneau,AK,Alaska,consolidated_city,TRUE,02110,Juneau City and
+0236540,Kachemak,Kachemak,AK,Alaska,city,TRUE,02122,Kenai Peninsula
+0236770,Kake,Kake,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0236990,Kaktovik,Kaktovik,AK,Alaska,city,TRUE,02185,North Slope
+0237250,Kalifornsky,Kalifornsky,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0237430,Kaltag,Kaltag,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0237540,Karluk,Karluk,AK,Alaska,cdp,FALSE,02150,Kodiak Island
+0237650,Kasaan,Kasaan,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0237975,Kasigluk,Kasigluk,AK,Alaska,cdp,FALSE,02050,Bethel
+0238090,Kasilof,Kasilof,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0238420,Kenai,Kenai,AK,Alaska,city,TRUE,02122,Kenai Peninsula
+0238910,Kenny Lake,Kenny Lake,AK,Alaska,cdp,FALSE,02066,Copper River
+0238970,Ketchikan,Ketchikan,AK,Alaska,city,TRUE,02130,Ketchikan Gateway
+0239300,Kiana,Kiana,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0239410,King Cove,King Cove,AK,Alaska,city,TRUE,02013,Aleutians East
+0239630,King Salmon,King Salmon,AK,Alaska,cdp,FALSE,02060,Bristol Bay
+0239740,Kipnuk,Kipnuk,AK,Alaska,cdp,FALSE,02050,Bethel
+0239960,Kivalina,Kivalina,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0240400,Klawock,Klawock,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0240510,Klukwan,Klukwan,AK,Alaska,cdp,FALSE,02105,Hoonah-Angoon
+0240645,Knik-Fairview,Knik-Fairview,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0240670,Knik River,Knik River,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0240840,Kobuk,Kobuk,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0240950,Kodiak,Kodiak,AK,Alaska,city,TRUE,02150,Kodiak Island
+0241210,Kodiak Station,Kodiak Station,AK,Alaska,cdp,FALSE,02150,Kodiak Island
+0241280,Kokhanok,Kokhanok,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0241500,Koliganek,Koliganek,AK,Alaska,cdp,FALSE,02070,Dillingham
+0241610,Kongiganak,Kongiganak,AK,Alaska,cdp,FALSE,02050,Bethel
+0241720,Kotlik,Kotlik,AK,Alaska,city,TRUE,02158,Kusilvak
+0241830,Kotzebue,Kotzebue,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0241940,Koyuk,Koyuk,AK,Alaska,city,TRUE,02180,Nome
+0242050,Koyukuk,Koyukuk,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0242160,Kupreanof,Kupreanof,AK,Alaska,city,TRUE,02195,Petersburg
+0242380,Kwethluk,Kwethluk,AK,Alaska,city,TRUE,02050,Bethel
+0242490,Kwigillingok,Kwigillingok,AK,Alaska,cdp,FALSE,02050,Bethel
+0242805,Lake Louise,Lake Louise,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0242820,Lake Minchumina,Lake Minchumina,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0243040,Larsen Bay,Larsen Bay,AK,Alaska,city,TRUE,02150,Kodiak Island
+0243260,Lazy Mountain,Lazy Mountain,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0243810,Levelock,Levelock,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0244030,Lime Village,Lime Village,AK,Alaska,cdp,FALSE,02050,Bethel
+0244580,Livengood,Livengood,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0245020,Loring,Loring,AK,Alaska,cdp,FALSE,02130,Ketchikan Gateway
+0245295,Lowell Point,Lowell Point,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0245460,Lower Kalskag,Lower Kalskag,AK,Alaska,city,TRUE,02050,Bethel
+0245700,Lutak,Lutak,AK,Alaska,cdp,FALSE,02100,Haines
+0245790,McCarthy,McCarthy,AK,Alaska,cdp,FALSE,02066,Copper River
+0246010,McGrath,McGrath,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0246780,Manley Hot Springs,Manley Hot Springs,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0246890,Manokotak,Manokotak,AK,Alaska,city,TRUE,02070,Dillingham
+0247000,Marshall,Marshall,AK,Alaska,city,TRUE,02158,Kusilvak
+0247735,Meadow Lakes,Meadow Lakes,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0247990,Mekoryuk,Mekoryuk,AK,Alaska,city,TRUE,02050,Bethel
+0248200,Mendeltna,Mendeltna,AK,Alaska,cdp,FALSE,02066,Copper River
+0248540,Mentasta Lake,Mentasta Lake,AK,Alaska,cdp,FALSE,02066,Copper River
+0248590,Mertarvik,Mertarvik,AK,Alaska,cdp,FALSE,02050,Bethel
+0248870,Metlakatla,Metlakatla,AK,Alaska,cdp,FALSE,02198,Prince of Wales-Hyder
+0249200,Mill Bay,Mill Bay,AK,Alaska,cdp,FALSE,02150,Kodiak Island
+0249530,Minto,Minto,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0250080,Moose Creek,Moose Creek,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0250190,Moose Pass,Moose Pass,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0250800,Mosquito Lake,Mosquito Lake,AK,Alaska,cdp,FALSE,02100,Haines
+0251180,Mountain Village,Mountain Village,AK,Alaska,city,TRUE,02158,Kusilvak
+0251455,Mud Bay,Mud Bay,AK,Alaska,cdp,FALSE,02100,Haines
+0251960,Nabesna,Nabesna,AK,Alaska,cdp,FALSE,02066,Copper River
+0252060,Naknek,Naknek,AK,Alaska,cdp,FALSE,02060,Bristol Bay
+0252210,Nanwalek,Nanwalek,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0252390,Napakiak,Napakiak,AK,Alaska,city,TRUE,02050,Bethel
+0252720,Napaskiak,Napaskiak,AK,Alaska,city,TRUE,02050,Bethel
+0252845,Naukati Bay,Naukati Bay,AK,Alaska,cdp,FALSE,02198,Prince of Wales-Hyder
+0252915,Nelchina,Nelchina,AK,Alaska,cdp,FALSE,02066,Copper River
+0252940,Nelson Lagoon,Nelson Lagoon,AK,Alaska,cdp,FALSE,02013,Aleutians East
+0253050,Nenana,Nenana,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0253270,Newhalen,Newhalen,AK,Alaska,city,TRUE,02164,Lake and Peninsula
+0253710,New Stuyahok,New Stuyahok,AK,Alaska,city,TRUE,02070,Dillingham
+0253820,Newtok,Newtok,AK,Alaska,cdp,FALSE,02050,Bethel
+0253930,Nightmute,Nightmute,AK,Alaska,city,TRUE,02050,Bethel
+0254050,Nikiski,Nikiski,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0254085,Nikolaevsk,Nikolaevsk,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0254150,Nikolai,Nikolai,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0254260,Nikolski,Nikolski,AK,Alaska,cdp,FALSE,02016,Aleutians West
+0254480,Ninilchik,Ninilchik,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0254700,Noatak,Noatak,AK,Alaska,cdp,FALSE,02188,Northwest Arctic
+0254920,Nome,Nome,AK,Alaska,city,TRUE,02180,Nome
+0255030,Nondalton,Nondalton,AK,Alaska,city,TRUE,02164,Lake and Peninsula
+0255140,Noorvik,Noorvik,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0255745,North Lakes,North Lakes,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0255910,North Pole,North Pole,AK,Alaska,city,TRUE,02090,Fairbanks North Star
+0256220,Northway,Northway,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0256320,Nuiqsut,Nuiqsut,AK,Alaska,city,TRUE,02185,North Slope
+0256350,Nulato,Nulato,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0256600,Nunam Iqua,Nunam Iqua,AK,Alaska,city,TRUE,02158,Kusilvak
+0256680,Nunapitchuk,Nunapitchuk,AK,Alaska,city,TRUE,02050,Bethel
+0257340,Old Harbor,Old Harbor,AK,Alaska,city,TRUE,02150,Kodiak Island
+0258330,Oscarville,Oscarville,AK,Alaska,cdp,FALSE,02050,Bethel
+0258550,Ouzinkie,Ouzinkie,AK,Alaska,city,TRUE,02150,Kodiak Island
+0258660,Palmer,Palmer,AK,Alaska,city,TRUE,02170,Matanuska-Susitna
+0259320,Paxson,Paxson,AK,Alaska,cdp,FALSE,02066,Copper River
+0259540,Pedro Bay,Pedro Bay,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0259650,Pelican,Pelican,AK,Alaska,city,TRUE,02105,Hoonah-Angoon
+0260200,Perryville,Perryville,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0260310,Petersburg,Petersburg,AK,Alaska,cdp,FALSE,02195,Petersburg
+0260460,Petersville,Petersville,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0260640,Pilot Point,Pilot Point,AK,Alaska,city,TRUE,02164,Lake and Peninsula
+0260750,Pilot Station,Pilot Station,AK,Alaska,city,TRUE,02158,Kusilvak
+0260860,Pitkas Point,Pitkas Point,AK,Alaska,cdp,FALSE,02158,Kusilvak
+0261080,Platinum,Platinum,AK,Alaska,city,TRUE,02050,Bethel
+0261120,Pleasant Valley,Pleasant Valley,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0261190,Point Baker,Point Baker,AK,Alaska,cdp,FALSE,02198,Prince of Wales-Hyder
+0261630,Point Hope,Point Hope,AK,Alaska,city,TRUE,02185,North Slope
+0261700,Point Lay,Point Lay,AK,Alaska,cdp,FALSE,02185,North Slope
+0261788,Point MacKenzie,Point MacKenzie,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0261825,Point Possession,Point Possession,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0262125,Pope-Vannoy Landing,Pope-Vannoy Landing,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0262285,Portage Creek,Portage Creek,AK,Alaska,cdp,FALSE,02070,Dillingham
+0262510,Port Alexander,Port Alexander,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0262620,Port Alsworth,Port Alsworth,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0263170,Port Clarence,Port Clarence,AK,Alaska,cdp,FALSE,02180,Nome
+0263280,Port Graham,Port Graham,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0263390,Port Heiden,Port Heiden,AK,Alaska,city,TRUE,02164,Lake and Peninsula
+0263610,Port Lions,Port Lions,AK,Alaska,city,TRUE,02150,Kodiak Island
+0263870,Port Protection,Port Protection,AK,Alaska,cdp,FALSE,02198,Prince of Wales-Hyder
+0264240,Primrose,Primrose,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0264380,Prudhoe Bay,Prudhoe Bay,AK,Alaska,cdp,FALSE,02185,North Slope
+0264600,Quinhagak,Quinhagak,AK,Alaska,city,TRUE,02050,Bethel
+0264820,Rampart,Rampart,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0264930,Red Devil,Red Devil,AK,Alaska,cdp,FALSE,02050,Bethel
+0264980,Red Dog Mine,Red Dog Mine,AK,Alaska,cdp,FALSE,02188,Northwest Arctic
+0265345,Ridgeway,Ridgeway,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0265590,Ruby,Ruby,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0265700,Russian Mission,Russian Mission,AK,Alaska,city,TRUE,02158,Kusilvak
+0265800,St. George,St. George,AK,Alaska,city,TRUE,02016,Aleutians West
+0266140,St. Mary's,St. Mary's,AK,Alaska,city,TRUE,02158,Kusilvak
+0266360,St. Michael,St. Michael,AK,Alaska,city,TRUE,02180,Nome
+0266470,St. Paul,St. Paul,AK,Alaska,city,TRUE,02016,Aleutians West
+0266510,Salamatof,Salamatof,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0266550,Salcha,Salcha,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0267020,Sand Point,Sand Point,AK,Alaska,city,TRUE,02013,Aleutians East
+0267460,Savoonga,Savoonga,AK,Alaska,city,TRUE,02180,Nome
+0267570,Saxman,Saxman,AK,Alaska,city,TRUE,02130,Ketchikan Gateway
+0267680,Scammon Bay,Scammon Bay,AK,Alaska,city,TRUE,02158,Kusilvak
+0268230,Selawik,Selawik,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0268340,Seldovia,Seldovia,AK,Alaska,city,TRUE,02122,Kenai Peninsula
+0268370,Seldovia Village,Seldovia Village,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0268560,Seward,Seward,AK,Alaska,city,TRUE,02122,Kenai Peninsula
+0268670,Shageluk,Shageluk,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0268890,Shaktoolik,Shaktoolik,AK,Alaska,city,TRUE,02180,Nome
+0269770,Shishmaref,Shishmaref,AK,Alaska,city,TRUE,02180,Nome
+0270100,Shungnak,Shungnak,AK,Alaska,city,TRUE,02188,Northwest Arctic
+0270320,Silver Springs,Silver Springs,AK,Alaska,cdp,FALSE,02066,Copper River
+0270540,Sitka,Sitka,AK,Alaska,consolidated_city,TRUE,02220,Sitka City and
+0270760,Skagway,Skagway,AK,Alaska,cdp,FALSE,02230,Skagway
+0270870,Skwentna,Skwentna,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0270930,Slana,Slana,AK,Alaska,cdp,FALSE,02066,Copper River
+0271090,Sleetmute,Sleetmute,AK,Alaska,cdp,FALSE,02050,Bethel
+0271640,Soldotna,Soldotna,AK,Alaska,city,TRUE,02122,Kenai Peninsula
+0272135,South Lakes,South Lakes,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0272190,South Naknek,South Naknek,AK,Alaska,cdp,FALSE,02060,Bristol Bay
+0272230,South Van Horn,South Van Horn,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0272960,Stebbins,Stebbins,AK,Alaska,city,TRUE,02180,Nome
+0272985,Steele Creek,Steele Creek,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0273070,Sterling,Sterling,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0273290,Stevens Village,Stevens Village,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0273400,Stony River,Stony River,AK,Alaska,cdp,FALSE,02050,Bethel
+0273950,Sunrise,Sunrise,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0274340,Susitna,Susitna,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0274350,Susitna North,Susitna North,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0274525,Sutton-Alpine,Sutton-Alpine,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0274610,Takotna,Takotna,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0274830,Talkeetna,Talkeetna,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0275050,Tanacross,Tanacross,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0275077,Tanaina,Tanaina,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0275160,Tanana,Tanana,AK,Alaska,city,TRUE,02290,Yukon-Koyukuk
+0275380,Tatitlek,Tatitlek,AK,Alaska,cdp,FALSE,02063,Chugach
+0275480,Tazlina,Tazlina,AK,Alaska,cdp,FALSE,02066,Copper River
+0275930,Teller,Teller,AK,Alaska,city,TRUE,02180,Nome
+0276260,Tenakee Springs,Tenakee Springs,AK,Alaska,city,TRUE,02105,Hoonah-Angoon
+0276590,Tetlin,Tetlin,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0277140,Thorne Bay,Thorne Bay,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0277690,Togiak,Togiak,AK,Alaska,city,TRUE,02070,Dillingham
+0277800,Tok,Tok,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0278240,Toksook Bay,Toksook Bay,AK,Alaska,city,TRUE,02050,Bethel
+0278297,Tolsona,Tolsona,AK,Alaska,cdp,FALSE,02066,Copper River
+0278350,Tonsina,Tonsina,AK,Alaska,cdp,FALSE,02066,Copper River
+0278680,Trapper Creek,Trapper Creek,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0278790,Tuluksak,Tuluksak,AK,Alaska,cdp,FALSE,02050,Bethel
+0279120,Tuntutuliak,Tuntutuliak,AK,Alaska,cdp,FALSE,02050,Bethel
+0279230,Tununak,Tununak,AK,Alaska,cdp,FALSE,02050,Bethel
+0279780,Twin Hills,Twin Hills,AK,Alaska,cdp,FALSE,02070,Dillingham
+0279830,Two Rivers,Two Rivers,AK,Alaska,cdp,FALSE,02090,Fairbanks North Star
+0279890,Tyonek,Tyonek,AK,Alaska,cdp,FALSE,02122,Kenai Peninsula
+0280100,Ugashik,Ugashik,AK,Alaska,cdp,FALSE,02164,Lake and Peninsula
+0280660,Unalakleet,Unalakleet,AK,Alaska,city,TRUE,02180,Nome
+0280770,Unalaska,Unalaska,AK,Alaska,city,TRUE,02016,Aleutians West
+0281320,Upper Kalskag,Upper Kalskag,AK,Alaska,city,TRUE,02050,Bethel
+0281920,Utqiaġvik,Utqiagvik,AK,Alaska,city,TRUE,02185,North Slope
+0282200,Valdez,Valdez,AK,Alaska,city,TRUE,02063,Chugach
+0282420,Venetie,Venetie,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0282750,Wainwright,Wainwright,AK,Alaska,city,TRUE,02185,North Slope
+0282860,Wales,Wales,AK,Alaska,city,TRUE,02180,Nome
+0283080,Wasilla,Wasilla,AK,Alaska,city,TRUE,02170,Matanuska-Susitna
+0284000,Whale Pass,Whale Pass,AK,Alaska,city,TRUE,02198,Prince of Wales-Hyder
+0284070,White Mountain,White Mountain,AK,Alaska,city,TRUE,02180,Nome
+0284120,Whitestone,Whitestone,AK,Alaska,cdp,FALSE,02240,Southeast Fairbanks
+0284200,Whitestone Logging Camp,Whitestone Logging Camp,AK,Alaska,cdp,FALSE,02105,Hoonah-Angoon
+0284510,Whittier,Whittier,AK,Alaska,city,TRUE,02063,Chugach
+0285280,Willow,Willow,AK,Alaska,cdp,FALSE,02170,Matanuska-Susitna
+0285290,Willow Creek,Willow Creek,AK,Alaska,cdp,FALSE,02066,Copper River
+0285610,Wiseman,Wiseman,AK,Alaska,cdp,FALSE,02290,Yukon-Koyukuk
+0285680,Womens Bay,Womens Bay,AK,Alaska,cdp,FALSE,02150,Kodiak Island
+0286380,Wrangell,Wrangell,AK,Alaska,consolidated_city,TRUE,02275,Wrangell City and
+0286490,Yakutat,Yakutat,AK,Alaska,cdp,FALSE,02282,Yakutat City and

@@ -1,0 +1,206 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+5600245,Afton,Afton,WY,Wyoming,town,TRUE,56023,Lincoln
+5600680,Albany,Albany,WY,Wyoming,cdp,FALSE,56001,Albany
+5600825,Albin,Albin,WY,Wyoming,town,TRUE,56021,Laramie
+5601115,Alcova,Alcova,WY,Wyoming,cdp,FALSE,56025,Natrona
+5601695,Alpine,Alpine,WY,Wyoming,town,TRUE,56023,Lincoln
+5601888,Alpine Northeast,Alpine Northeast,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5601936,Alpine Northwest,Alpine Northwest,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5601985,Alta,Alta,WY,Wyoming,cdp,FALSE,56039,Teton
+5602877,Antelope Hills,Antelope Hills,WY,Wyoming,cdp,FALSE,56025,Natrona
+5603000,Arapahoe,Arapahoe,WY,Wyoming,cdp,FALSE,56013,Fremont
+5603245,Arlington,Arlington,WY,Wyoming,cdp,FALSE,56007,Carbon
+5603652,Arrowhead Springs,Arrowhead Springs,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5603725,Arvada,Arvada,WY,Wyoming,cdp,FALSE,56033,Sheridan
+5604015,Atlantic City,Atlantic City,WY,Wyoming,cdp,FALSE,56013,Fremont
+5604160,Auburn,Auburn,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5604740,Baggs,Baggs,WY,Wyoming,town,TRUE,56007,Carbon
+5604885,Bairoil,Bairoil,WY,Wyoming,town,TRUE,56037,Sweetwater
+5605245,Bar Nunn,Bar Nunn,WY,Wyoming,town,TRUE,56025,Natrona
+5605320,Basin,Basin,WY,Wyoming,town,TRUE,56003,Big Horn
+5605625,Bear River,Bear River,WY,Wyoming,town,TRUE,56041,Uinta
+5606045,Bedford,Bedford,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5606407,Bessemer Bend,Bessemer Bend,WY,Wyoming,cdp,FALSE,56025,Natrona
+5606480,Beulah,Beulah,WY,Wyoming,cdp,FALSE,56011,Crook
+5606770,Big Horn,Big Horn,WY,Wyoming,cdp,FALSE,56033,Sheridan
+5607060,Big Piney,Big Piney,WY,Wyoming,town,TRUE,56035,Sublette
+5608365,Bondurant,Bondurant,WY,Wyoming,cdp,FALSE,56035,Sublette
+5609235,Boulder,Boulder,WY,Wyoming,cdp,FALSE,56035,Sublette
+5609307,Boulder Flats,Boulder Flats,WY,Wyoming,cdp,FALSE,56013,Fremont
+5610175,Brookhurst,Brookhurst,WY,Wyoming,cdp,FALSE,56025,Natrona
+5610685,Buffalo,Buffalo,WY,Wyoming,city,TRUE,56019,Johnson
+5611120,Burlington,Burlington,WY,Wyoming,town,TRUE,56003,Big Horn
+5611265,Burns,Burns,WY,Wyoming,town,TRUE,56021,Laramie
+5611700,Byron,Byron,WY,Wyoming,town,TRUE,56003,Big Horn
+5612860,Carpenter,Carpenter,WY,Wyoming,cdp,FALSE,56021,Laramie
+5613005,Carter,Carter,WY,Wyoming,cdp,FALSE,56041,Uinta
+5613150,Casper,Casper,WY,Wyoming,city,TRUE,56025,Natrona
+5613222,Casper Mountain,Casper Mountain,WY,Wyoming,cdp,FALSE,56025,Natrona
+5613440,Centennial,Centennial,WY,Wyoming,cdp,FALSE,56001,Albany
+5613900,Cheyenne,Cheyenne,WY,Wyoming,city,TRUE,56021,Laramie
+5614097,Chugcreek,Chugcreek,WY,Wyoming,cdp,FALSE,56031,Platte
+5614165,Chugwater,Chugwater,WY,Wyoming,town,TRUE,56031,Platte
+5615325,Clearmont,Clearmont,WY,Wyoming,town,TRUE,56033,Sheridan
+5615400,Clearview Acres,Clearview Acres,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5615760,Cody,Cody,WY,Wyoming,city,TRUE,56029,Park
+5615905,Cokeville,Cokeville,WY,Wyoming,town,TRUE,56023,Lincoln
+5617210,Cora,Cora,WY,Wyoming,cdp,FALSE,56035,Sublette
+5617645,Cowley,Cowley,WY,Wyoming,town,TRUE,56003,Big Horn
+5618225,Crowheart,Crowheart,WY,Wyoming,cdp,FALSE,56013,Fremont
+5618950,Daniel,Daniel,WY,Wyoming,cdp,FALSE,56035,Sublette
+5619385,Dayton,Dayton,WY,Wyoming,town,TRUE,56033,Sheridan
+5619530,Deaver,Deaver,WY,Wyoming,town,TRUE,56003,Big Horn
+5620110,Diamondville,Diamondville,WY,Wyoming,town,TRUE,56023,Lincoln
+5620690,Dixon,Dixon,WY,Wyoming,town,TRUE,56007,Carbon
+5621125,Douglas,Douglas,WY,Wyoming,city,TRUE,56009,Converse
+5621415,Dubois,Dubois,WY,Wyoming,town,TRUE,56013,Fremont
+5622720,East Thermopolis,East Thermopolis,WY,Wyoming,town,TRUE,56017,Hot Springs
+5623010,Eden,Eden,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5623155,Edgerton,Edgerton,WY,Wyoming,town,TRUE,56025,Natrona
+5624025,Elk Mountain,Elk Mountain,WY,Wyoming,town,TRUE,56007,Carbon
+5624350,El Rancho,El Rancho,WY,Wyoming,cdp,FALSE,56031,Platte
+5624750,Encampment,Encampment,WY,Wyoming,town,TRUE,56007,Carbon
+5625185,Esterbrook,Esterbrook,WY,Wyoming,cdp,FALSE,56009,Converse
+5625330,Ethete,Ethete,WY,Wyoming,cdp,FALSE,56013,Fremont
+5625475,Etna,Etna,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5625620,Evanston,Evanston,WY,Wyoming,city,TRUE,56041,Uinta
+5625765,Evansville,Evansville,WY,Wyoming,town,TRUE,56025,Natrona
+5625910,Fairview,Fairview,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5626055,Farson,Farson,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5627650,Fontenelle,Fontenelle,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5627940,Fort Bridger,Fort Bridger,WY,Wyoming,cdp,FALSE,56041,Uinta
+5628230,Fort Laramie,Fort Laramie,WY,Wyoming,town,TRUE,56015,Goshen
+5628665,Fort Washakie,Fort Washakie,WY,Wyoming,cdp,FALSE,56013,Fremont
+5629300,Fox Farm-College,Fox Farm-College,WY,Wyoming,cdp,FALSE,56021,Laramie
+5629400,Fox Park,Fox Park,WY,Wyoming,cdp,FALSE,56001,Albany
+5629825,Frannie,Frannie,WY,Wyoming,town,TRUE,56003,Big Horn
+5630115,Freedom,Freedom,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5630985,Garland,Garland,WY,Wyoming,cdp,FALSE,56029,Park
+5631855,Gillette,Gillette,WY,Wyoming,city,TRUE,56005,Campbell
+5632290,Glendo,Glendo,WY,Wyoming,town,TRUE,56031,Platte
+5632435,Glenrock,Glenrock,WY,Wyoming,town,TRUE,56009,Converse
+5632870,Granger,Granger,WY,Wyoming,town,TRUE,56037,Sweetwater
+5633740,Green River,Green River,WY,Wyoming,city,TRUE,56037,Sweetwater
+5633885,Greybull,Greybull,WY,Wyoming,town,TRUE,56003,Big Horn
+5634030,Grover,Grover,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5634320,Guernsey,Guernsey,WY,Wyoming,town,TRUE,56031,Platte
+5635335,Hanna,Hanna,WY,Wyoming,town,TRUE,56007,Carbon
+5635552,Hartrandt,Hartrandt,WY,Wyoming,cdp,FALSE,56025,Natrona
+5635625,Hartville,Hartville,WY,Wyoming,town,TRUE,56031,Platte
+5636060,Hawk Springs,Hawk Springs,WY,Wyoming,cdp,FALSE,56015,Goshen
+5637510,Hillsdale,Hillsdale,WY,Wyoming,cdp,FALSE,56021,Laramie
+5637727,Hill View Heights,Hill View Heights,WY,Wyoming,cdp,FALSE,56045,Weston
+5637945,Hoback,Hoback,WY,Wyoming,cdp,FALSE,56039,Teton
+5638307,Homa Hills,Homa Hills,WY,Wyoming,cdp,FALSE,56025,Natrona
+5638960,Hudson,Hudson,WY,Wyoming,town,TRUE,56013,Fremont
+5639105,Hulett,Hulett,WY,Wyoming,town,TRUE,56011,Crook
+5639250,Huntley,Huntley,WY,Wyoming,cdp,FALSE,56015,Goshen
+5639395,Hyattville,Hyattville,WY,Wyoming,cdp,FALSE,56003,Big Horn
+5640120,Jackson,Jackson,WY,Wyoming,town,TRUE,56039,Teton
+5640265,James Town,James Town,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5640555,Jeffrey City,Jeffrey City,WY,Wyoming,cdp,FALSE,56013,Fremont
+5640945,Johnstown,Johnstown,WY,Wyoming,cdp,FALSE,56013,Fremont
+5641353,Kaycee,Kaycee,WY,Wyoming,town,TRUE,56019,Johnson
+5641860,Kelly,Kelly,WY,Wyoming,cdp,FALSE,56039,Teton
+5642005,Kemmerer,Kemmerer,WY,Wyoming,city,TRUE,56023,Lincoln
+5642730,Kirby,Kirby,WY,Wyoming,town,TRUE,56017,Hot Springs
+5643455,La Barge,La Barge,WY,Wyoming,town,TRUE,56023,Lincoln
+5643745,LaGrange,LaGrange,WY,Wyoming,town,TRUE,56015,Goshen
+5644252,Lakeview North,Lakeview North,WY,Wyoming,cdp,FALSE,56031,Platte
+5644615,Lance Creek,Lance Creek,WY,Wyoming,cdp,FALSE,56027,Niobrara
+5644760,Lander,Lander,WY,Wyoming,city,TRUE,56013,Fremont
+5645050,Laramie,Laramie,WY,Wyoming,city,TRUE,56001,Albany
+5646790,Lingle,Lingle,WY,Wyoming,town,TRUE,56015,Goshen
+5646935,Little America,Little America,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5647370,Lonetree,Lonetree,WY,Wyoming,cdp,FALSE,56041,Uinta
+5647805,Lost Springs,Lost Springs,WY,Wyoming,town,TRUE,56009,Converse
+5647950,Lovell,Lovell,WY,Wyoming,town,TRUE,56003,Big Horn
+5648240,Lucerne,Lucerne,WY,Wyoming,cdp,FALSE,56017,Hot Springs
+5648530,Lusk,Lusk,WY,Wyoming,town,TRUE,56027,Niobrara
+5648675,Lyman,Lyman,WY,Wyoming,town,TRUE,56041,Uinta
+5649400,McKinnon,McKinnon,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5649775,Mammoth,Mammoth,WY,Wyoming,cdp,FALSE,56029,Park
+5649980,Manderson,Manderson,WY,Wyoming,town,TRUE,56003,Big Horn
+5650270,Manville,Manville,WY,Wyoming,town,TRUE,56027,Niobrara
+5650415,Marbleton,Marbleton,WY,Wyoming,town,TRUE,56035,Sublette
+5651285,Meadow Acres,Meadow Acres,WY,Wyoming,cdp,FALSE,56025,Natrona
+5651575,Medicine Bow,Medicine Bow,WY,Wyoming,town,TRUE,56007,Carbon
+5651720,Meeteetse,Meeteetse,WY,Wyoming,town,TRUE,56029,Park
+5652445,Midwest,Midwest,WY,Wyoming,town,TRUE,56025,Natrona
+5653460,Mills,Mills,WY,Wyoming,town,TRUE,56025,Natrona
+5654185,Moorcroft,Moorcroft,WY,Wyoming,town,TRUE,56011,Crook
+5654402,Moose Wilson Road,Moose Wilson Road,WY,Wyoming,cdp,FALSE,56039,Teton
+5655200,Mountain View,Mountain View,WY,Wyoming,cdp,FALSE,56025,Natrona
+5655345,Mountain View,Mountain View,WY,Wyoming,town,TRUE,56041,Uinta
+5656215,Newcastle,Newcastle,WY,Wyoming,city,TRUE,56045,Weston
+5656520,Nordic,Nordic,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5656700,North Rock Springs,North Rock Springs,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5657375,Oakley,Oakley,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5657810,Opal,Opal,WY,Wyoming,town,TRUE,56023,Lincoln
+5658100,Orin,Orin,WY,Wyoming,cdp,FALSE,56009,Converse
+5658680,Osage,Osage,WY,Wyoming,cdp,FALSE,56045,Weston
+5658970,Osmond,Osmond,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5659332,Owl Creek,Owl Creek,WY,Wyoming,cdp,FALSE,56017,Hot Springs
+5659985,Parkman,Parkman,WY,Wyoming,cdp,FALSE,56033,Sheridan
+5660130,Pavillion,Pavillion,WY,Wyoming,town,TRUE,56013,Fremont
+5661435,Pine Bluffs,Pine Bluffs,WY,Wyoming,town,TRUE,56021,Laramie
+5661580,Pinedale,Pinedale,WY,Wyoming,town,TRUE,56035,Sublette
+5661610,Pine Haven,Pine Haven,WY,Wyoming,town,TRUE,56011,Crook
+5662160,Point of Rocks,Point of Rocks,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5662269,Powder Horn,Powder Horn,WY,Wyoming,cdp,FALSE,56033,Sheridan
+5662305,Powder River,Powder River,WY,Wyoming,cdp,FALSE,56025,Natrona
+5662450,Powell,Powell,WY,Wyoming,city,TRUE,56029,Park
+5662812,Purple Sage,Purple Sage,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5663100,Rafter J Ranch,Rafter J Ranch,WY,Wyoming,cdp,FALSE,56039,Teton
+5663465,Ralston,Ralston,WY,Wyoming,cdp,FALSE,56029,Park
+5663755,Ranchester,Ranchester,WY,Wyoming,town,TRUE,56033,Sheridan
+5663800,Ranchettes,Ranchettes,WY,Wyoming,cdp,FALSE,56021,Laramie
+5663900,Rawlins,Rawlins,WY,Wyoming,city,TRUE,56007,Carbon
+5664400,Red Butte,Red Butte,WY,Wyoming,cdp,FALSE,56025,Natrona
+5665060,Reliance,Reliance,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5666075,Riverside,Riverside,WY,Wyoming,town,TRUE,56007,Carbon
+5666220,Riverton,Riverton,WY,Wyoming,city,TRUE,56013,Fremont
+5666655,Robertson,Robertson,WY,Wyoming,cdp,FALSE,56041,Uinta
+5667090,Rock River,Rock River,WY,Wyoming,town,TRUE,56001,Albany
+5667235,Rock Springs,Rock Springs,WY,Wyoming,city,TRUE,56037,Sweetwater
+5667440,Rolling Hills,Rolling Hills,WY,Wyoming,town,TRUE,56009,Converse
+5667670,Ryan Park,Ryan Park,WY,Wyoming,cdp,FALSE,56007,Carbon
+5668685,Saratoga,Saratoga,WY,Wyoming,town,TRUE,56007,Carbon
+5669700,Shell,Shell,WY,Wyoming,cdp,FALSE,56003,Big Horn
+5669845,Sheridan,Sheridan,WY,Wyoming,city,TRUE,56033,Sheridan
+5670570,Shoshoni,Shoshoni,WY,Wyoming,town,TRUE,56013,Fremont
+5671150,Sinclair,Sinclair,WY,Wyoming,town,TRUE,56007,Carbon
+5671295,Slater,Slater,WY,Wyoming,cdp,FALSE,56031,Platte
+5671350,Sleepy Hollow,Sleepy Hollow,WY,Wyoming,cdp,FALSE,56005,Campbell
+5671440,Smoot,Smoot,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5671800,South Greeley,South Greeley,WY,Wyoming,cdp,FALSE,56021,Laramie
+5671947,South Park,South Park,WY,Wyoming,cdp,FALSE,56039,Teton
+5673180,Star Valley Ranch,Star Valley Ranch,WY,Wyoming,town,TRUE,56023,Lincoln
+5673615,Story,Story,WY,Wyoming,cdp,FALSE,56033,Sheridan
+5674195,Sundance,Sundance,WY,Wyoming,town,TRUE,56011,Crook
+5674775,Superior,Superior,WY,Wyoming,town,TRUE,56037,Sweetwater
+5675355,Table Rock,Table Rock,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5675572,Taylor,Taylor,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5675790,Ten Sleep,Ten Sleep,WY,Wyoming,town,TRUE,56043,Washakie
+5675935,Teton Village,Teton Village,WY,Wyoming,cdp,FALSE,56039,Teton
+5676370,Thayne,Thayne,WY,Wyoming,town,TRUE,56023,Lincoln
+5676515,Thermopolis,Thermopolis,WY,Wyoming,town,TRUE,56017,Hot Springs
+5677530,Torrington,Torrington,WY,Wyoming,city,TRUE,56015,Goshen
+5678400,Turnerville,Turnerville,WY,Wyoming,cdp,FALSE,56023,Lincoln
+5679125,Upton,Upton,WY,Wyoming,town,TRUE,56045,Weston
+5679270,Urie,Urie,WY,Wyoming,cdp,FALSE,56041,Uinta
+5679705,Van Tassell,Van Tassell,WY,Wyoming,town,TRUE,56027,Niobrara
+5680285,Veteran,Veteran,WY,Wyoming,cdp,FALSE,56015,Goshen
+5680575,Vista West,Vista West,WY,Wyoming,cdp,FALSE,56025,Natrona
+5681300,Wamsutter,Wamsutter,WY,Wyoming,town,TRUE,56037,Sweetwater
+5681640,Warren AFB,Warren AFB,WY,Wyoming,cdp,FALSE,56021,Laramie
+5681703,Washam,Washam,WY,Wyoming,cdp,FALSE,56037,Sweetwater
+5682967,Westview Circle,Westview Circle,WY,Wyoming,cdp,FALSE,56031,Platte
+5683040,Wheatland,Wheatland,WY,Wyoming,town,TRUE,56031,Platte
+5683100,Whiting,Whiting,WY,Wyoming,cdp,FALSE,56031,Platte
+5683765,Wilson,Wilson,WY,Wyoming,cdp,FALSE,56039,Teton
+5684852,Woods Landing-Jelm,Woods Landing-Jelm,WY,Wyoming,cdp,FALSE,56001,Albany
+5684925,Worland,Worland,WY,Wyoming,city,TRUE,56043,Washakie
+5685015,Wright,Wright,WY,Wyoming,town,TRUE,56005,Campbell
+5686665,Yoder,Yoder,WY,Wyoming,town,TRUE,56015,Goshen
+5686737,Y-O Ranch,Y-O Ranch,WY,Wyoming,cdp,FALSE,56031,Platte

@@ -1,0 +1,2052 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+5500100,Abbotsford,Abbotsford,WI,Wisconsin,city,TRUE,55019,Clark
+5500150,Abrams,Abrams,WI,Wisconsin,cdp,FALSE,55083,Oconto
+5500275,Adams,Adams,WI,Wisconsin,city,TRUE,55001,Adams
+5500450,Adell,Adell,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5500750,Albany,Albany,WI,Wisconsin,village,TRUE,55045,Green
+5501000,Algoma,Algoma,WI,Wisconsin,city,TRUE,55061,Kewaunee
+5501075,Allens Grove,Allens Grove,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5501100,Allenton,Allenton,WI,Wisconsin,cdp,FALSE,55131,Washington
+5501150,Allouez,Allouez,WI,Wisconsin,village,TRUE,55009,Brown
+5501225,Alma,Alma,WI,Wisconsin,city,TRUE,55011,Buffalo
+5501300,Alma Center,Alma Center,WI,Wisconsin,village,TRUE,55053,Jackson
+5501325,Almena,Almena,WI,Wisconsin,village,TRUE,55005,Barron
+5501400,Almond,Almond,WI,Wisconsin,village,TRUE,55097,Portage
+5501500,Alto,Alto,WI,Wisconsin,cdp,FALSE,55039,Fond du Lac
+5501550,Altoona,Altoona,WI,Wisconsin,city,TRUE,55035,Eau Claire
+5501650,Amberg,Amberg,WI,Wisconsin,cdp,FALSE,55075,Marinette
+5501725,Amery,Amery,WI,Wisconsin,city,TRUE,55095,Polk
+5501750,Amherst,Amherst,WI,Wisconsin,village,TRUE,55097,Portage
+5501800,Amherst Junction,Amherst Junction,WI,Wisconsin,village,TRUE,55097,Portage
+5501950,Angelica,Angelica,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5502075,Aniwa,Aniwa,WI,Wisconsin,village,TRUE,55115,Shawano
+5502250,Antigo,Antigo,WI,Wisconsin,city,TRUE,55067,Langlade
+5502375,Appleton,Appleton,WI,Wisconsin,city,TRUE,55087,Outagamie
+5502500,Arcadia,Arcadia,WI,Wisconsin,city,TRUE,55121,Trempealeau
+5502550,Arena,Arena,WI,Wisconsin,village,TRUE,55049,Iowa
+5502600,Argonne,Argonne,WI,Wisconsin,cdp,FALSE,55041,Forest
+5502650,Argyle,Argyle,WI,Wisconsin,village,TRUE,55065,Lafayette
+5502700,Arkansaw,Arkansaw,WI,Wisconsin,cdp,FALSE,55091,Pepin
+5502725,Arkdale,Arkdale,WI,Wisconsin,cdp,FALSE,55001,Adams
+5502800,Arlington,Arlington,WI,Wisconsin,village,TRUE,55021,Columbia
+5503025,Arpin,Arpin,WI,Wisconsin,village,TRUE,55141,Wood
+5503175,Ashippun,Ashippun,WI,Wisconsin,cdp,FALSE,55027,Dodge
+5503225,Ashland,Ashland,WI,Wisconsin,city,TRUE,55003,Ashland
+5503425,Ashwaubenon,Ashwaubenon,WI,Wisconsin,village,TRUE,55009,Brown
+5503550,Athens,Athens,WI,Wisconsin,village,TRUE,55073,Marathon
+5503775,Auburndale,Auburndale,WI,Wisconsin,village,TRUE,55141,Wood
+5503825,Augusta,Augusta,WI,Wisconsin,city,TRUE,55035,Eau Claire
+5504025,Avoca,Avoca,WI,Wisconsin,village,TRUE,55049,Iowa
+5504150,Babcock,Babcock,WI,Wisconsin,cdp,FALSE,55141,Wood
+5504250,Bagley,Bagley,WI,Wisconsin,village,TRUE,55043,Grant
+5504300,Baileys Harbor,Baileys Harbor,WI,Wisconsin,cdp,FALSE,55029,Door
+5504400,Baldwin,Baldwin,WI,Wisconsin,village,TRUE,55109,St. Croix
+5504475,Balsam Lake,Balsam Lake,WI,Wisconsin,village,TRUE,55095,Polk
+5504525,Bancroft,Bancroft,WI,Wisconsin,cdp,FALSE,55097,Portage
+5504550,Bangor,Bangor,WI,Wisconsin,village,TRUE,55063,La Crosse
+5504625,Baraboo,Baraboo,WI,Wisconsin,city,TRUE,55111,Sauk
+5504775,Barneveld,Barneveld,WI,Wisconsin,village,TRUE,55049,Iowa
+5504875,Barron,Barron,WI,Wisconsin,city,TRUE,55005,Barron
+5504925,Barronett,Barronett,WI,Wisconsin,cdp,FALSE,55005,Barron
+5505275,Batavia,Batavia,WI,Wisconsin,cdp,FALSE,55117,Sheboygan
+5505325,Bay City,Bay City,WI,Wisconsin,village,TRUE,55093,Pierce
+5505350,Bayfield,Bayfield,WI,Wisconsin,city,TRUE,55007,Bayfield
+5505387,Bayfront,Bayfront,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5505450,Bayside,Bayside,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5505575,Bear Creek,Bear Creek,WI,Wisconsin,village,TRUE,55087,Outagamie
+5505900,Beaver Dam,Beaver Dam,WI,Wisconsin,city,TRUE,55027,Dodge
+5506150,Belgium,Belgium,WI,Wisconsin,village,TRUE,55089,Ozaukee
+5506225,Bell Center,Bell Center,WI,Wisconsin,village,TRUE,55023,Crawford
+5506300,Belleville,Belleville,WI,Wisconsin,village,TRUE,55025,Dane
+5506350,Bellevue,Bellevue,WI,Wisconsin,village,TRUE,55009,Brown
+5506425,Belmont,Belmont,WI,Wisconsin,village,TRUE,55065,Lafayette
+5506500,Beloit,Beloit,WI,Wisconsin,city,TRUE,55105,Rock
+5506825,Benton,Benton,WI,Wisconsin,village,TRUE,55065,Lafayette
+5506925,Berlin,Berlin,WI,Wisconsin,city,TRUE,55047,Green Lake
+5507200,Big Bend,Big Bend,WI,Wisconsin,village,TRUE,55133,Waukesha
+5507250,Big Falls,Big Falls,WI,Wisconsin,village,TRUE,55135,Waupaca
+5507315,Big Foot Prairie,Big Foot Prairie,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5507532,Birch Hill,Birch Hill,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5507550,Birchwood,Birchwood,WI,Wisconsin,village,TRUE,55129,Washburn
+5507600,Birnamwood,Birnamwood,WI,Wisconsin,village,TRUE,55115,Shawano
+5507650,Biron,Biron,WI,Wisconsin,village,TRUE,55141,Wood
+5507725,Black Creek,Black Creek,WI,Wisconsin,village,TRUE,55087,Outagamie
+5507800,Black Earth,Black Earth,WI,Wisconsin,village,TRUE,55025,Dane
+5507900,Black River Falls,Black River Falls,WI,Wisconsin,city,TRUE,55053,Jackson
+5508075,Blair,Blair,WI,Wisconsin,city,TRUE,55121,Trempealeau
+5508125,Blanchardville,Blanchardville,WI,Wisconsin,village,TRUE,55065,Lafayette
+5508225,Bloomer,Bloomer,WI,Wisconsin,city,TRUE,55017,Chippewa
+5508265,Bloomfield,Bloomfield,WI,Wisconsin,village,TRUE,55127,Walworth
+5508375,Bloomington,Bloomington,WI,Wisconsin,village,TRUE,55043,Grant
+5508475,Blue Mounds,Blue Mounds,WI,Wisconsin,village,TRUE,55025,Dane
+5508525,Blue River,Blue River,WI,Wisconsin,village,TRUE,55043,Grant
+5508560,Bluffview,Bluffview,WI,Wisconsin,cdp,FALSE,55111,Sauk
+5508600,Boaz,Boaz,WI,Wisconsin,village,TRUE,55103,Richland
+5508625,Bohners Lake,Bohners Lake,WI,Wisconsin,cdp,FALSE,55101,Racine
+5508725,Bonduel,Bonduel,WI,Wisconsin,village,TRUE,55115,Shawano
+5508850,Boscobel,Boscobel,WI,Wisconsin,city,TRUE,55043,Grant
+5508925,Boulder Junction,Boulder Junction,WI,Wisconsin,cdp,FALSE,55125,Vilas
+5509025,Bowler,Bowler,WI,Wisconsin,village,TRUE,55115,Shawano
+5509050,Boyceville,Boyceville,WI,Wisconsin,village,TRUE,55033,Dunn
+5509075,Boyd,Boyd,WI,Wisconsin,village,TRUE,55017,Chippewa
+5509300,Brandon,Brandon,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5509465,Brice Prairie,Brice Prairie,WI,Wisconsin,cdp,FALSE,55063,La Crosse
+5509575,Briggsville,Briggsville,WI,Wisconsin,cdp,FALSE,55077,Marquette
+5509725,Brillion,Brillion,WI,Wisconsin,city,TRUE,55015,Calumet
+5509800,Bristol,Bristol,WI,Wisconsin,village,TRUE,55059,Kenosha
+5509925,Brodhead,Brodhead,WI,Wisconsin,city,TRUE,55045,Green
+5510025,Brookfield,Brookfield,WI,Wisconsin,city,TRUE,55133,Waukesha
+5510075,Brooklyn,Brooklyn,WI,Wisconsin,village,TRUE,55045,Green
+5510325,Brothertown,Brothertown,WI,Wisconsin,cdp,FALSE,55015,Calumet
+5510375,Brown Deer,Brown Deer,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5510425,Browns Lake,Browns Lake,WI,Wisconsin,cdp,FALSE,55101,Racine
+5510450,Brownsville,Brownsville,WI,Wisconsin,village,TRUE,55027,Dodge
+5510475,Browntown,Browntown,WI,Wisconsin,village,TRUE,55045,Green
+5510500,Bruce,Bruce,WI,Wisconsin,village,TRUE,55107,Rusk
+5510550,Brule,Brule,WI,Wisconsin,cdp,FALSE,55031,Douglas
+5511062,Buffalo City,Buffalo City,WI,Wisconsin,city,TRUE,55011,Buffalo
+5511200,Burlington,Burlington,WI,Wisconsin,city,TRUE,55101,Racine
+5511250,Burnett,Burnett,WI,Wisconsin,cdp,FALSE,55027,Dodge
+5511475,Butler,Butler,WI,Wisconsin,village,TRUE,55133,Waukesha
+5511500,Butte des Morts,Butte des Morts,WI,Wisconsin,cdp,FALSE,55139,Winnebago
+5511525,Butternut,Butternut,WI,Wisconsin,village,TRUE,55003,Ashland
+5511650,Cable,Cable,WI,Wisconsin,cdp,FALSE,55007,Bayfield
+5511750,Cadott,Cadott,WI,Wisconsin,village,TRUE,55017,Chippewa
+5511950,Caledonia,Caledonia,WI,Wisconsin,village,TRUE,55101,Racine
+5512200,Cambria,Cambria,WI,Wisconsin,village,TRUE,55021,Columbia
+5512225,Cambridge,Cambridge,WI,Wisconsin,village,TRUE,55025,Dane
+5512250,Cameron,Cameron,WI,Wisconsin,village,TRUE,55005,Barron
+5512325,Campbellsport,Campbellsport,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5512350,Camp Douglas,Camp Douglas,WI,Wisconsin,village,TRUE,55057,Juneau
+5512675,Caroline,Caroline,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5512825,Cascade,Cascade,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5512850,Casco,Casco,WI,Wisconsin,village,TRUE,55061,Kewaunee
+5512950,Cashton,Cashton,WI,Wisconsin,village,TRUE,55081,Monroe
+5513050,Cassville,Cassville,WI,Wisconsin,village,TRUE,55043,Grant
+5513150,Cataract,Cataract,WI,Wisconsin,cdp,FALSE,55081,Monroe
+5513175,Catawba,Catawba,WI,Wisconsin,village,TRUE,55099,Price
+5513300,Cazenovia,Cazenovia,WI,Wisconsin,village,TRUE,55103,Richland
+5513325,Cecil,Cecil,WI,Wisconsin,village,TRUE,55115,Shawano
+5513375,Cedarburg,Cedarburg,WI,Wisconsin,city,TRUE,55089,Ozaukee
+5513475,Cedar Grove,Cedar Grove,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5513587,Ceex Haci,Ceex Haci,WI,Wisconsin,cdp,FALSE,55141,Wood
+5513850,Centuria,Centuria,WI,Wisconsin,village,TRUE,55095,Polk
+5513880,Chain O' Lakes,Chain O' Lakes,WI,Wisconsin,cdp,FALSE,55135,Waupaca
+5514150,Chaseburg,Chaseburg,WI,Wisconsin,village,TRUE,55123,Vernon
+5514175,Chelsea,Chelsea,WI,Wisconsin,cdp,FALSE,55119,Taylor
+5514225,Chenequa,Chenequa,WI,Wisconsin,village,TRUE,55133,Waukesha
+5514325,Chetek,Chetek,WI,Wisconsin,city,TRUE,55005,Barron
+5514440,Chief Lake,Chief Lake,WI,Wisconsin,cdp,FALSE,55113,Sawyer
+5514450,Chili,Chili,WI,Wisconsin,cdp,FALSE,55019,Clark
+5514475,Chilton,Chilton,WI,Wisconsin,city,TRUE,55015,Calumet
+5514575,Chippewa Falls,Chippewa Falls,WI,Wisconsin,city,TRUE,55017,Chippewa
+5514850,Clam Lake,Clam Lake,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5514925,Clarks Mills,Clarks Mills,WI,Wisconsin,cdp,FALSE,55071,Manitowoc
+5515100,Clayton,Clayton,WI,Wisconsin,village,TRUE,55095,Polk
+5515250,Clear Lake,Clear Lake,WI,Wisconsin,village,TRUE,55095,Polk
+5515400,Cleveland,Cleveland,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5515625,Clinton,Clinton,WI,Wisconsin,village,TRUE,55105,Rock
+5515725,Clintonville,Clintonville,WI,Wisconsin,city,TRUE,55135,Waupaca
+5515900,Clyman,Clyman,WI,Wisconsin,village,TRUE,55027,Dodge
+5515975,Cobb,Cobb,WI,Wisconsin,village,TRUE,55049,Iowa
+5516025,Cochrane,Cochrane,WI,Wisconsin,village,TRUE,55011,Buffalo
+5516150,Colby,Colby,WI,Wisconsin,city,TRUE,55019,Clark
+5516250,Coleman,Coleman,WI,Wisconsin,village,TRUE,55075,Marinette
+5516275,Colfax,Colfax,WI,Wisconsin,village,TRUE,55033,Dunn
+5516350,Collins,Collins,WI,Wisconsin,cdp,FALSE,55071,Manitowoc
+5516375,Coloma,Coloma,WI,Wisconsin,village,TRUE,55137,Waushara
+5516450,Columbus,Columbus,WI,Wisconsin,city,TRUE,55021,Columbia
+5516500,Combined Locks,Combined Locks,WI,Wisconsin,village,TRUE,55087,Outagamie
+5516575,Como,Como,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5516775,Conrath,Conrath,WI,Wisconsin,village,TRUE,55107,Rusk
+5516900,Coon Valley,Coon Valley,WI,Wisconsin,village,TRUE,55123,Vernon
+5517100,Cornell,Cornell,WI,Wisconsin,city,TRUE,55017,Chippewa
+5517150,Cornucopia,Cornucopia,WI,Wisconsin,cdp,FALSE,55007,Bayfield
+5517175,Cottage Grove,Cottage Grove,WI,Wisconsin,village,TRUE,55025,Dane
+5517225,Couderay,Couderay,WI,Wisconsin,village,TRUE,55113,Sawyer
+5517425,Crandon,Crandon,WI,Wisconsin,city,TRUE,55041,Forest
+5517725,Crivitz,Crivitz,WI,Wisconsin,village,TRUE,55075,Marinette
+5517775,Cross Plains,Cross Plains,WI,Wisconsin,village,TRUE,55025,Dane
+5517950,Cuba City,Cuba City,WI,Wisconsin,city,TRUE,55043,Grant
+5517975,Cudahy,Cudahy,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5518025,Cumberland,Cumberland,WI,Wisconsin,city,TRUE,55005,Barron
+5518125,Curtiss,Curtiss,WI,Wisconsin,village,TRUE,55019,Clark
+5518500,Dale,Dale,WI,Wisconsin,cdp,FALSE,55087,Outagamie
+5518575,Dallas,Dallas,WI,Wisconsin,village,TRUE,55005,Barron
+5518625,Dalton,Dalton,WI,Wisconsin,cdp,FALSE,55047,Green Lake
+5518650,Danbury,Danbury,WI,Wisconsin,cdp,FALSE,55013,Burnett
+5518700,Dane,Dane,WI,Wisconsin,village,TRUE,55025,Dane
+5518825,Darien,Darien,WI,Wisconsin,village,TRUE,55127,Walworth
+5518875,Darlington,Darlington,WI,Wisconsin,city,TRUE,55065,Lafayette
+5519250,Deerfield,Deerfield,WI,Wisconsin,village,TRUE,55025,Dane
+5519325,Deer Park,Deer Park,WI,Wisconsin,village,TRUE,55109,St. Croix
+5519350,DeForest,DeForest,WI,Wisconsin,village,TRUE,55025,Dane
+5519365,Dekorra,Dekorra,WI,Wisconsin,cdp,FALSE,55021,Columbia
+5519400,Delafield,Delafield,WI,Wisconsin,city,TRUE,55133,Waukesha
+5519450,Delavan,Delavan,WI,Wisconsin,city,TRUE,55127,Walworth
+5519500,Delavan Lake,Delavan Lake,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5519600,Dellwood,Dellwood,WI,Wisconsin,cdp,FALSE,55001,Adams
+5519700,Denmark,Denmark,WI,Wisconsin,village,TRUE,55009,Brown
+5519775,De Pere,De Pere,WI,Wisconsin,city,TRUE,55009,Brown
+5519850,De Soto,De Soto,WI,Wisconsin,village,TRUE,55123,Vernon
+5520125,Diamond Bluff,Diamond Bluff,WI,Wisconsin,cdp,FALSE,55093,Pierce
+5520167,Diaperville,Diaperville,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5520175,Dickeyville,Dickeyville,WI,Wisconsin,village,TRUE,55043,Grant
+5520275,Dodge,Dodge,WI,Wisconsin,cdp,FALSE,55121,Trempealeau
+5520350,Dodgeville,Dodgeville,WI,Wisconsin,city,TRUE,55049,Iowa
+5520450,Dorchester,Dorchester,WI,Wisconsin,village,TRUE,55019,Clark
+5520550,Dousman,Dousman,WI,Wisconsin,village,TRUE,55133,Waukesha
+5520675,Downing,Downing,WI,Wisconsin,village,TRUE,55033,Dunn
+5520725,Downsville,Downsville,WI,Wisconsin,cdp,FALSE,55033,Dunn
+5520775,Doylestown,Doylestown,WI,Wisconsin,village,TRUE,55021,Columbia
+5520850,Dresser,Dresser,WI,Wisconsin,village,TRUE,55095,Polk
+5520875,Drummond,Drummond,WI,Wisconsin,cdp,FALSE,55007,Bayfield
+5520975,Dunbar,Dunbar,WI,Wisconsin,cdp,FALSE,55075,Marinette
+5521225,Durand,Durand,WI,Wisconsin,city,TRUE,55091,Pepin
+5521375,Dyckesville,Dyckesville,WI,Wisconsin,cdp,FALSE,55009,Brown
+5521425,Eagle,Eagle,WI,Wisconsin,village,TRUE,55133,Waukesha
+5521525,Eagle Lake,Eagle Lake,WI,Wisconsin,cdp,FALSE,55101,Racine
+5521625,Eagle River,Eagle River,WI,Wisconsin,city,TRUE,55125,Vilas
+5521900,Eastman,Eastman,WI,Wisconsin,village,TRUE,55023,Crawford
+5521975,Easton,Easton,WI,Wisconsin,cdp,FALSE,55001,Adams
+5522100,East Troy,East Troy,WI,Wisconsin,village,TRUE,55127,Walworth
+5522300,Eau Claire,Eau Claire,WI,Wisconsin,city,TRUE,55035,Eau Claire
+5522475,Eden,Eden,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5522550,Edgar,Edgar,WI,Wisconsin,village,TRUE,55073,Marathon
+5522575,Edgerton,Edgerton,WI,Wisconsin,city,TRUE,55105,Rock
+5522700,Edmund,Edmund,WI,Wisconsin,cdp,FALSE,55049,Iowa
+5522850,Egg Harbor,Egg Harbor,WI,Wisconsin,village,TRUE,55029,Door
+5522975,Eland,Eland,WI,Wisconsin,village,TRUE,55115,Shawano
+5523025,Elcho,Elcho,WI,Wisconsin,cdp,FALSE,55067,Langlade
+5523075,Elderon,Elderon,WI,Wisconsin,village,TRUE,55073,Marathon
+5523175,Eleva,Eleva,WI,Wisconsin,village,TRUE,55121,Trempealeau
+5523275,Elkhart Lake,Elkhart Lake,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5523300,Elkhorn,Elkhorn,WI,Wisconsin,city,TRUE,55127,Walworth
+5523325,Elk Mound,Elk Mound,WI,Wisconsin,village,TRUE,55033,Dunn
+5523475,Ellison Bay,Ellison Bay,WI,Wisconsin,cdp,FALSE,55029,Door
+5523525,Ellsworth,Ellsworth,WI,Wisconsin,village,TRUE,55093,Pierce
+5523575,Elm Grove,Elm Grove,WI,Wisconsin,village,TRUE,55133,Waukesha
+5523700,Elmwood,Elmwood,WI,Wisconsin,village,TRUE,55093,Pierce
+5523725,Elmwood Park,Elmwood Park,WI,Wisconsin,village,TRUE,55101,Racine
+5523800,Elroy,Elroy,WI,Wisconsin,city,TRUE,55057,Juneau
+5523850,Embarrass,Embarrass,WI,Wisconsin,village,TRUE,55135,Waupaca
+5523900,Emerald,Emerald,WI,Wisconsin,cdp,FALSE,55109,St. Croix
+5524075,Endeavor,Endeavor,WI,Wisconsin,village,TRUE,55077,Marquette
+5524150,Ephraim,Ephraim,WI,Wisconsin,village,TRUE,55029,Door
+5524400,Ettrick,Ettrick,WI,Wisconsin,village,TRUE,55121,Trempealeau
+5524475,Eureka,Eureka,WI,Wisconsin,cdp,FALSE,55139,Winnebago
+5524550,Evansville,Evansville,WI,Wisconsin,city,TRUE,55105,Rock
+5524700,Exeland,Exeland,WI,Wisconsin,village,TRUE,55113,Sawyer
+5524825,Fairchild,Fairchild,WI,Wisconsin,village,TRUE,55035,Eau Claire
+5525075,Fairwater,Fairwater,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5525125,Fall Creek,Fall Creek,WI,Wisconsin,village,TRUE,55035,Eau Claire
+5525150,Fall River,Fall River,WI,Wisconsin,village,TRUE,55021,Columbia
+5525600,Fennimore,Fennimore,WI,Wisconsin,city,TRUE,55043,Grant
+5525650,Fenwood,Fenwood,WI,Wisconsin,village,TRUE,55073,Marathon
+5525725,Ferryville,Ferryville,WI,Wisconsin,village,TRUE,55023,Crawford
+5525950,Fitchburg,Fitchburg,WI,Wisconsin,city,TRUE,55025,Dane
+5526175,Florence,Florence,WI,Wisconsin,cdp,FALSE,55037,Florence
+5526275,Fond du Lac,Fond du Lac,WI,Wisconsin,city,TRUE,55039,Fond du Lac
+5526350,Fontana-on-Geneva Lake,Fontana-on-Geneva Lake,WI,Wisconsin,village,TRUE,55127,Walworth
+5526400,Footville,Footville,WI,Wisconsin,village,TRUE,55105,Rock
+5526575,Forest Junction,Forest Junction,WI,Wisconsin,cdp,FALSE,55015,Calumet
+5526625,Forestville,Forestville,WI,Wisconsin,village,TRUE,55029,Door
+5526675,Fort Atkinson,Fort Atkinson,WI,Wisconsin,city,TRUE,55055,Jefferson
+5526850,Fountain City,Fountain City,WI,Wisconsin,city,TRUE,55011,Buffalo
+5526982,Fox Crossing,Fox Crossing,WI,Wisconsin,village,TRUE,55139,Winnebago
+5527000,Fox Lake,Fox Lake,WI,Wisconsin,city,TRUE,55027,Dodge
+5527075,Fox Point,Fox Point,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5527125,Francis Creek,Francis Creek,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5527300,Franklin,Franklin,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5527412,Franks Field,Franks Field,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5527500,Frederic,Frederic,WI,Wisconsin,village,TRUE,55095,Polk
+5527550,Fredonia,Fredonia,WI,Wisconsin,village,TRUE,55089,Ozaukee
+5527800,Fremont,Fremont,WI,Wisconsin,village,TRUE,55135,Waupaca
+5527875,French Island,French Island,WI,Wisconsin,cdp,FALSE,55063,La Crosse
+5527950,Friendship,Friendship,WI,Wisconsin,village,TRUE,55001,Adams
+5528000,Friesland,Friesland,WI,Wisconsin,village,TRUE,55021,Columbia
+5528050,Fulton,Fulton,WI,Wisconsin,cdp,FALSE,55105,Rock
+5528200,Galesville,Galesville,WI,Wisconsin,city,TRUE,55121,Trempealeau
+5528450,Gays Mills,Gays Mills,WI,Wisconsin,village,TRUE,55023,Crawford
+5528625,Genoa,Genoa,WI,Wisconsin,village,TRUE,55123,Vernon
+5528675,Genoa City,Genoa City,WI,Wisconsin,village,TRUE,55127,Walworth
+5528875,Germantown,Germantown,WI,Wisconsin,village,TRUE,55131,Washington
+5528925,Gibbsville,Gibbsville,WI,Wisconsin,cdp,FALSE,55117,Sheboygan
+5529050,Gillett,Gillett,WI,Wisconsin,city,TRUE,55083,Oconto
+5529175,Gilman,Gilman,WI,Wisconsin,village,TRUE,55119,Taylor
+5529200,Gilmanton,Gilmanton,WI,Wisconsin,cdp,FALSE,55011,Buffalo
+5529350,Glenbeulah,Glenbeulah,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5529400,Glendale,Glendale,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5529475,Glen Flora,Glen Flora,WI,Wisconsin,village,TRUE,55107,Rusk
+5529500,Glen Haven,Glen Haven,WI,Wisconsin,cdp,FALSE,55043,Grant
+5529625,Glenwood City,Glenwood City,WI,Wisconsin,city,TRUE,55109,St. Croix
+5529675,Glidden,Glidden,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5529750,Goodman,Goodman,WI,Wisconsin,cdp,FALSE,55075,Marinette
+5529900,Gordon,Gordon,WI,Wisconsin,cdp,FALSE,55031,Douglas
+5529950,Gotham,Gotham,WI,Wisconsin,cdp,FALSE,55103,Richland
+5530000,Grafton,Grafton,WI,Wisconsin,village,TRUE,55089,Ozaukee
+5530100,Grand Marsh,Grand Marsh,WI,Wisconsin,cdp,FALSE,55001,Adams
+5530150,Grand View,Grand View,WI,Wisconsin,cdp,FALSE,55007,Bayfield
+5530425,Granton,Granton,WI,Wisconsin,village,TRUE,55019,Clark
+5530450,Grantsburg,Grantsburg,WI,Wisconsin,village,TRUE,55013,Burnett
+5530575,Gratiot,Gratiot,WI,Wisconsin,village,TRUE,55065,Lafayette
+5531000,Green Bay,Green Bay,WI,Wisconsin,city,TRUE,55009,Brown
+5531075,Greenbush,Greenbush,WI,Wisconsin,cdp,FALSE,55117,Sheboygan
+5531125,Greendale,Greendale,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5531175,Greenfield,Greenfield,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5531300,Green Lake,Green Lake,WI,Wisconsin,city,TRUE,55047,Green Lake
+5531375,Greenleaf,Greenleaf,WI,Wisconsin,cdp,FALSE,55009,Brown
+5531475,Green Valley,Green Valley,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5531525,Greenville,Greenville,WI,Wisconsin,village,TRUE,55087,Outagamie
+5531575,Greenwood,Greenwood,WI,Wisconsin,city,TRUE,55019,Clark
+5531675,Gresham,Gresham,WI,Wisconsin,village,TRUE,55115,Shawano
+5531975,Hager City,Hager City,WI,Wisconsin,cdp,FALSE,55093,Pierce
+5532075,Hales Corners,Hales Corners,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5532325,Hammond,Hammond,WI,Wisconsin,village,TRUE,55109,St. Croix
+5532450,Hancock,Hancock,WI,Wisconsin,village,TRUE,55137,Waushara
+5532550,Hanover,Hanover,WI,Wisconsin,cdp,FALSE,55105,Rock
+5532790,Harrison,Harrison,WI,Wisconsin,village,TRUE,55015,Calumet
+5532950,Harrisville,Harrisville,WI,Wisconsin,cdp,FALSE,55077,Marquette
+5533000,Hartford,Hartford,WI,Wisconsin,city,TRUE,55131,Washington
+5533100,Hartland,Hartland,WI,Wisconsin,village,TRUE,55133,Waukesha
+5533150,Hatfield,Hatfield,WI,Wisconsin,cdp,FALSE,55053,Jackson
+5533175,Hatley,Hatley,WI,Wisconsin,village,TRUE,55073,Marathon
+5533225,Haugen,Haugen,WI,Wisconsin,village,TRUE,55005,Barron
+5533275,Hawkins,Hawkins,WI,Wisconsin,village,TRUE,55107,Rusk
+5533450,Hayward,Hayward,WI,Wisconsin,city,TRUE,55113,Sawyer
+5533500,Hazel Green,Hazel Green,WI,Wisconsin,village,TRUE,55043,Grant
+5533675,Hebron,Hebron,WI,Wisconsin,cdp,FALSE,55055,Jefferson
+5533825,Helenville,Helenville,WI,Wisconsin,cdp,FALSE,55055,Jefferson
+5533975,Herbster,Herbster,WI,Wisconsin,cdp,FALSE,55007,Bayfield
+5534250,Hewitt,Hewitt,WI,Wisconsin,village,TRUE,55141,Wood
+5534450,Highland,Highland,WI,Wisconsin,village,TRUE,55049,Iowa
+5534575,Hilbert,Hilbert,WI,Wisconsin,village,TRUE,55015,Calumet
+5534825,Hillsboro,Hillsboro,WI,Wisconsin,city,TRUE,55123,Vernon
+5535000,Hingham,Hingham,WI,Wisconsin,cdp,FALSE,55117,Sheboygan
+5535075,Hixton,Hixton,WI,Wisconsin,village,TRUE,55053,Jackson
+5535150,Hobart,Hobart,WI,Wisconsin,village,TRUE,55009,Brown
+5535225,Holcombe,Holcombe,WI,Wisconsin,cdp,FALSE,55017,Chippewa
+5535400,Hollandale,Hollandale,WI,Wisconsin,village,TRUE,55049,Iowa
+5535450,Holmen,Holmen,WI,Wisconsin,village,TRUE,55063,La Crosse
+5535750,Horicon,Horicon,WI,Wisconsin,city,TRUE,55027,Dodge
+5535850,Hortonville,Hortonville,WI,Wisconsin,village,TRUE,55087,Outagamie
+5535900,Houlton,Houlton,WI,Wisconsin,cdp,FALSE,55109,St. Croix
+5535950,Howard,Howard,WI,Wisconsin,village,TRUE,55009,Brown
+5536025,Howards Grove,Howards Grove,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5536250,Hudson,Hudson,WI,Wisconsin,city,TRUE,55109,St. Croix
+5536400,Humbird,Humbird,WI,Wisconsin,cdp,FALSE,55019,Clark
+5536525,Hurley,Hurley,WI,Wisconsin,city,TRUE,55051,Iron
+5536625,Hustisford,Hustisford,WI,Wisconsin,village,TRUE,55027,Dodge
+5536675,Hustler,Hustler,WI,Wisconsin,village,TRUE,55057,Juneau
+5536800,Independence,Independence,WI,Wisconsin,city,TRUE,55121,Trempealeau
+5536925,Ingram,Ingram,WI,Wisconsin,village,TRUE,55107,Rusk
+5537025,Iola,Iola,WI,Wisconsin,village,TRUE,55135,Waupaca
+5537125,Iron Belt,Iron Belt,WI,Wisconsin,cdp,FALSE,55051,Iron
+5537150,Iron Ridge,Iron Ridge,WI,Wisconsin,village,TRUE,55027,Dodge
+5537175,Iron River,Iron River,WI,Wisconsin,cdp,FALSE,55007,Bayfield
+5537225,Ironton,Ironton,WI,Wisconsin,village,TRUE,55111,Sauk
+5537575,Ixonia,Ixonia,WI,Wisconsin,cdp,FALSE,55055,Jefferson
+5537675,Jackson,Jackson,WI,Wisconsin,village,TRUE,55131,Washington
+5537825,Janesville,Janesville,WI,Wisconsin,city,TRUE,55105,Rock
+5537900,Jefferson,Jefferson,WI,Wisconsin,city,TRUE,55055,Jefferson
+5538225,Jim Falls,Jim Falls,WI,Wisconsin,cdp,FALSE,55017,Chippewa
+5538350,Johnson Creek,Johnson Creek,WI,Wisconsin,village,TRUE,55055,Jefferson
+5538487,Jolmaville,Jolmaville,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5538600,Juda,Juda,WI,Wisconsin,cdp,FALSE,55045,Green
+5538625,Jump River,Jump River,WI,Wisconsin,cdp,FALSE,55119,Taylor
+5538650,Junction City,Junction City,WI,Wisconsin,village,TRUE,55097,Portage
+5538675,Juneau,Juneau,WI,Wisconsin,city,TRUE,55027,Dodge
+5538800,Kaukauna,Kaukauna,WI,Wisconsin,city,TRUE,55087,Outagamie
+5538900,Kekoskee,Kekoskee,WI,Wisconsin,village,TRUE,55027,Dodge
+5539000,Kellnersville,Kellnersville,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5539150,Kendall,Kendall,WI,Wisconsin,village,TRUE,55081,Monroe
+5539175,Kennan,Kennan,WI,Wisconsin,village,TRUE,55099,Price
+5539225,Kenosha,Kenosha,WI,Wisconsin,city,TRUE,55059,Kenosha
+5539250,Keshena,Keshena,WI,Wisconsin,cdp,FALSE,55078,Menominee
+5539300,Kewaskum,Kewaskum,WI,Wisconsin,village,TRUE,55131,Washington
+5539350,Kewaunee,Kewaunee,WI,Wisconsin,city,TRUE,55061,Kewaunee
+5539525,Kiel,Kiel,WI,Wisconsin,city,TRUE,55071,Manitowoc
+5539550,Kieler,Kieler,WI,Wisconsin,cdp,FALSE,55043,Grant
+5539650,Kimberly,Kimberly,WI,Wisconsin,village,TRUE,55087,Outagamie
+5539700,King,King,WI,Wisconsin,cdp,FALSE,55135,Waupaca
+5539750,Kingston,Kingston,WI,Wisconsin,village,TRUE,55047,Green Lake
+5539975,Knapp,Knapp,WI,Wisconsin,village,TRUE,55033,Dunn
+5540125,Knowlton,Knowlton,WI,Wisconsin,cdp,FALSE,55073,Marathon
+5540275,Kohler,Kohler,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5540450,Krakow,Krakow,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5540550,Kronenwetter,Kronenwetter,WI,Wisconsin,village,TRUE,55073,Marathon
+5540675,Lac du Flambeau,Lac du Flambeau,WI,Wisconsin,cdp,FALSE,55125,Vilas
+5540750,Lac La Belle,Lac La Belle,WI,Wisconsin,village,TRUE,55133,Waukesha
+5540775,La Crosse,La Crosse,WI,Wisconsin,city,TRUE,55063,La Crosse
+5540850,Ladysmith,Ladysmith,WI,Wisconsin,city,TRUE,55107,Rusk
+5540875,La Farge,La Farge,WI,Wisconsin,village,TRUE,55123,Vernon
+5541160,Lake Arrowhead,Lake Arrowhead,WI,Wisconsin,cdp,FALSE,55001,Adams
+5541210,Lake Camelot,Lake Camelot,WI,Wisconsin,cdp,FALSE,55001,Adams
+5541300,Lake Delton,Lake Delton,WI,Wisconsin,village,TRUE,55111,Sauk
+5541450,Lake Geneva,Lake Geneva,WI,Wisconsin,city,TRUE,55127,Walworth
+5541525,Lake Hallie,Lake Hallie,WI,Wisconsin,village,TRUE,55017,Chippewa
+5541560,Lake Ivanhoe,Lake Ivanhoe,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5541583,Lake Koshkonong,Lake Koshkonong,WI,Wisconsin,cdp,FALSE,55055,Jefferson
+5541645,Lake Lorraine,Lake Lorraine,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5541675,Lake Mills,Lake Mills,WI,Wisconsin,city,TRUE,55055,Jefferson
+5541725,Lake Nebagamon,Lake Nebagamon,WI,Wisconsin,village,TRUE,55031,Douglas
+5541765,Lake Ripley,Lake Ripley,WI,Wisconsin,cdp,FALSE,55055,Jefferson
+5541772,Lake Sherwood,Lake Sherwood,WI,Wisconsin,cdp,FALSE,55001,Adams
+5541875,Lake Tomahawk,Lake Tomahawk,WI,Wisconsin,cdp,FALSE,55085,Oneida
+5541975,Lake Wazeecha,Lake Wazeecha,WI,Wisconsin,cdp,FALSE,55141,Wood
+5542012,Lake Wisconsin,Lake Wisconsin,WI,Wisconsin,cdp,FALSE,55021,Columbia
+5542025,Lake Wissota,Lake Wissota,WI,Wisconsin,cdp,FALSE,55017,Chippewa
+5542050,Lakewood,Lakewood,WI,Wisconsin,cdp,FALSE,55083,Oconto
+5542250,Lancaster,Lancaster,WI,Wisconsin,city,TRUE,55043,Grant
+5542450,Lannon,Lannon,WI,Wisconsin,village,TRUE,55133,Waukesha
+5542475,Laona,Laona,WI,Wisconsin,cdp,FALSE,55041,Forest
+5542805,Lauderdale Lakes,Lauderdale Lakes,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5542825,La Valle,La Valle,WI,Wisconsin,village,TRUE,55111,Sauk
+5543025,Lebanon,Lebanon,WI,Wisconsin,cdp,FALSE,55027,Dodge
+5543207,Legend Lake,Legend Lake,WI,Wisconsin,cdp,FALSE,55078,Menominee
+5543325,Lena,Lena,WI,Wisconsin,village,TRUE,55083,Oconto
+5543575,Leopolis,Leopolis,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5543725,Lewis,Lewis,WI,Wisconsin,cdp,FALSE,55095,Polk
+5544033,Lily Lake,Lily Lake,WI,Wisconsin,cdp,FALSE,55059,Kenosha
+5544225,Lime Ridge,Lime Ridge,WI,Wisconsin,village,TRUE,55111,Sauk
+5544625,Linden,Linden,WI,Wisconsin,village,TRUE,55049,Iowa
+5544847,Lisbon,Lisbon,WI,Wisconsin,village,TRUE,55133,Waukesha
+5544950,Little Chute,Little Chute,WI,Wisconsin,village,TRUE,55087,Outagamie
+5545220,Little Round Lake,Little Round Lake,WI,Wisconsin,cdp,FALSE,55113,Sawyer
+5545225,Little Sturgeon,Little Sturgeon,WI,Wisconsin,cdp,FALSE,55029,Door
+5545325,Livingston,Livingston,WI,Wisconsin,village,TRUE,55043,Grant
+5545350,Lodi,Lodi,WI,Wisconsin,city,TRUE,55021,Columbia
+5545400,Loganville,Loganville,WI,Wisconsin,village,TRUE,55111,Sauk
+5545425,Lohrville,Lohrville,WI,Wisconsin,village,TRUE,55137,Waushara
+5545475,Lomira,Lomira,WI,Wisconsin,village,TRUE,55027,Dodge
+5545575,Lone Rock,Lone Rock,WI,Wisconsin,village,TRUE,55103,Richland
+5545600,Long Lake,Long Lake,WI,Wisconsin,cdp,FALSE,55037,Florence
+5545950,Lowell,Lowell,WI,Wisconsin,village,TRUE,55027,Dodge
+5546075,Loyal,Loyal,WI,Wisconsin,city,TRUE,55019,Clark
+5546150,Lublin,Lublin,WI,Wisconsin,village,TRUE,55119,Taylor
+5546200,Luck,Luck,WI,Wisconsin,village,TRUE,55095,Polk
+5546400,Luxemburg,Luxemburg,WI,Wisconsin,village,TRUE,55061,Kewaunee
+5546600,Lyndon Station,Lyndon Station,WI,Wisconsin,village,TRUE,55057,Juneau
+5546675,Lynxville,Lynxville,WI,Wisconsin,village,TRUE,55023,Crawford
+5546700,Lyons,Lyons,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5546850,McFarland,McFarland,WI,Wisconsin,village,TRUE,55025,Dane
+5548000,Madison,Madison,WI,Wisconsin,city,TRUE,55025,Dane
+5548175,Maiden Rock,Maiden Rock,WI,Wisconsin,village,TRUE,55093,Pierce
+5548225,Maine,Maine,WI,Wisconsin,village,TRUE,55073,Marathon
+5548350,Manawa,Manawa,WI,Wisconsin,city,TRUE,55135,Waupaca
+5548500,Manitowoc,Manitowoc,WI,Wisconsin,city,TRUE,55071,Manitowoc
+5548750,Maple Bluff,Maple Bluff,WI,Wisconsin,village,TRUE,55025,Dane
+5549100,Marathon City,Marathon City,WI,Wisconsin,village,TRUE,55073,Marathon
+5549175,Marengo,Marengo,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5549250,Maribel,Maribel,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5549300,Marinette,Marinette,WI,Wisconsin,city,TRUE,55075,Marinette
+5549400,Marion,Marion,WI,Wisconsin,city,TRUE,55135,Waupaca
+5549450,Markesan,Markesan,WI,Wisconsin,city,TRUE,55047,Green Lake
+5549500,Marquette,Marquette,WI,Wisconsin,village,TRUE,55047,Green Lake
+5549575,Marshall,Marshall,WI,Wisconsin,village,TRUE,55025,Dane
+5549675,Marshfield,Marshfield,WI,Wisconsin,city,TRUE,55141,Wood
+5549900,Mason,Mason,WI,Wisconsin,village,TRUE,55007,Bayfield
+5550000,Mattoon,Mattoon,WI,Wisconsin,village,TRUE,55115,Shawano
+5550025,Mauston,Mauston,WI,Wisconsin,city,TRUE,55057,Juneau
+5550200,Mayville,Mayville,WI,Wisconsin,city,TRUE,55027,Dodge
+5550225,Mazomanie,Mazomanie,WI,Wisconsin,village,TRUE,55025,Dane
+5550425,Medford,Medford,WI,Wisconsin,city,TRUE,55119,Taylor
+5550700,Mellen,Mellen,WI,Wisconsin,city,TRUE,55003,Ashland
+5550750,Melrose,Melrose,WI,Wisconsin,village,TRUE,55053,Jackson
+5550800,Melvina,Melvina,WI,Wisconsin,village,TRUE,55081,Monroe
+5550825,Menasha,Menasha,WI,Wisconsin,city,TRUE,55139,Winnebago
+5551000,Menomonee Falls,Menomonee Falls,WI,Wisconsin,village,TRUE,55133,Waukesha
+5551025,Menomonie,Menomonie,WI,Wisconsin,city,TRUE,55033,Dunn
+5551150,Mequon,Mequon,WI,Wisconsin,city,TRUE,55089,Ozaukee
+5551175,Mercer,Mercer,WI,Wisconsin,cdp,FALSE,55051,Iron
+5551250,Merrill,Merrill,WI,Wisconsin,city,TRUE,55069,Lincoln
+5551300,Merrillan,Merrillan,WI,Wisconsin,village,TRUE,55053,Jackson
+5551325,Merrimac,Merrimac,WI,Wisconsin,village,TRUE,55111,Sauk
+5551375,Merton,Merton,WI,Wisconsin,village,TRUE,55133,Waukesha
+5551575,Middleton,Middleton,WI,Wisconsin,city,TRUE,55025,Dane
+5551617,Middle Village,Middle Village,WI,Wisconsin,cdp,FALSE,55078,Menominee
+5551875,Milladore,Milladore,WI,Wisconsin,village,TRUE,55141,Wood
+5552025,Millston,Millston,WI,Wisconsin,cdp,FALSE,55053,Jackson
+5552075,Milltown,Milltown,WI,Wisconsin,village,TRUE,55095,Polk
+5552200,Milton,Milton,WI,Wisconsin,city,TRUE,55105,Rock
+5553000,Milwaukee,Milwaukee,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5553050,Mindoro,Mindoro,WI,Wisconsin,cdp,FALSE,55063,La Crosse
+5553100,Mineral Point,Mineral Point,WI,Wisconsin,city,TRUE,55049,Iowa
+5553200,Minocqua,Minocqua,WI,Wisconsin,cdp,FALSE,55085,Oneida
+5553250,Minong,Minong,WI,Wisconsin,village,TRUE,55129,Washburn
+5553325,Mishicot,Mishicot,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5553358,Mission,Mission,WI,Wisconsin,cdp,FALSE,55053,Jackson
+5553500,Mole Lake,Mole Lake,WI,Wisconsin,cdp,FALSE,55041,Forest
+5553600,Mondovi,Mondovi,WI,Wisconsin,city,TRUE,55011,Buffalo
+5553675,Monona,Monona,WI,Wisconsin,city,TRUE,55025,Dane
+5553750,Monroe,Monroe,WI,Wisconsin,city,TRUE,55045,Green
+5553875,Montello,Montello,WI,Wisconsin,city,TRUE,55077,Marquette
+5553950,Montfort,Montfort,WI,Wisconsin,village,TRUE,55043,Grant
+5554000,Monticello,Monticello,WI,Wisconsin,village,TRUE,55045,Green
+5554075,Montreal,Montreal,WI,Wisconsin,city,TRUE,55051,Iron
+5554500,Mosinee,Mosinee,WI,Wisconsin,city,TRUE,55073,Marathon
+5554625,Mountain,Mountain,WI,Wisconsin,cdp,FALSE,55083,Oconto
+5554650,Mount Calvary,Mount Calvary,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5554675,Mount Hope,Mount Hope,WI,Wisconsin,village,TRUE,55043,Grant
+5554725,Mount Horeb,Mount Horeb,WI,Wisconsin,village,TRUE,55025,Dane
+5554875,Mount Pleasant,Mount Pleasant,WI,Wisconsin,village,TRUE,55101,Racine
+5554900,Mount Sterling,Mount Sterling,WI,Wisconsin,village,TRUE,55023,Crawford
+5555050,Mukwonago,Mukwonago,WI,Wisconsin,village,TRUE,55133,Waukesha
+5555200,Muscoda,Muscoda,WI,Wisconsin,village,TRUE,55043,Grant
+5555275,Muskego,Muskego,WI,Wisconsin,city,TRUE,55133,Waukesha
+5555550,Nashotah,Nashotah,WI,Wisconsin,village,TRUE,55133,Waukesha
+5555650,Navarino,Navarino,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5555700,Necedah,Necedah,WI,Wisconsin,village,TRUE,55057,Juneau
+5555750,Neenah,Neenah,WI,Wisconsin,city,TRUE,55139,Winnebago
+5555800,Neillsville,Neillsville,WI,Wisconsin,city,TRUE,55019,Clark
+5555875,Nekoosa,Nekoosa,WI,Wisconsin,city,TRUE,55141,Wood
+5555950,Nelson,Nelson,WI,Wisconsin,village,TRUE,55011,Buffalo
+5556000,Nelsonville,Nelsonville,WI,Wisconsin,village,TRUE,55097,Portage
+5556050,Neopit,Neopit,WI,Wisconsin,cdp,FALSE,55078,Menominee
+5556075,Neosho,Neosho,WI,Wisconsin,village,TRUE,55027,Dodge
+5556125,Neshkoro,Neshkoro,WI,Wisconsin,village,TRUE,55077,Marquette
+5556250,Newald,Newald,WI,Wisconsin,cdp,FALSE,55041,Forest
+5556350,New Auburn,New Auburn,WI,Wisconsin,village,TRUE,55017,Chippewa
+5556375,New Berlin,New Berlin,WI,Wisconsin,city,TRUE,55133,Waukesha
+5556450,Newburg,Newburg,WI,Wisconsin,village,TRUE,55131,Washington
+5556700,New Glarus,New Glarus,WI,Wisconsin,village,TRUE,55045,Green
+5556800,New Holstein,New Holstein,WI,Wisconsin,city,TRUE,55015,Calumet
+5556900,New Lisbon,New Lisbon,WI,Wisconsin,city,TRUE,55057,Juneau
+5556925,New London,New London,WI,Wisconsin,city,TRUE,55135,Waupaca
+5557000,New Munster,New Munster,WI,Wisconsin,cdp,FALSE,55059,Kenosha
+5557008,New Odanah,New Odanah,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5557050,New Post,New Post,WI,Wisconsin,cdp,FALSE,55113,Sawyer
+5557100,New Richmond,New Richmond,WI,Wisconsin,city,TRUE,55109,St. Croix
+5557325,Niagara,Niagara,WI,Wisconsin,city,TRUE,55075,Marinette
+5557375,Nichols,Nichols,WI,Wisconsin,village,TRUE,55087,Outagamie
+5557700,North Bay,North Bay,WI,Wisconsin,village,TRUE,55101,Racine
+5558000,North Fond du Lac,North Fond du Lac,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5558025,North Freedom,North Freedom,WI,Wisconsin,village,TRUE,55111,Sauk
+5558050,North Hudson,North Hudson,WI,Wisconsin,village,TRUE,55109,St. Croix
+5558100,North Lake,North Lake,WI,Wisconsin,cdp,FALSE,55133,Waukesha
+5558375,Northport,Northport,WI,Wisconsin,cdp,FALSE,55135,Waupaca
+5558400,North Prairie,North Prairie,WI,Wisconsin,village,TRUE,55133,Waukesha
+5558575,Norwalk,Norwalk,WI,Wisconsin,village,TRUE,55081,Monroe
+5558800,Oak Creek,Oak Creek,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5558850,Oakdale,Oakdale,WI,Wisconsin,village,TRUE,55081,Monroe
+5558900,Oakfield,Oakfield,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5559250,Oconomowoc,Oconomowoc,WI,Wisconsin,city,TRUE,55133,Waukesha
+5559300,Oconomowoc Lake,Oconomowoc Lake,WI,Wisconsin,village,TRUE,55133,Waukesha
+5559350,Oconto,Oconto,WI,Wisconsin,city,TRUE,55083,Oconto
+5559400,Oconto Falls,Oconto Falls,WI,Wisconsin,city,TRUE,55083,Oconto
+5559450,Odanah,Odanah,WI,Wisconsin,cdp,FALSE,55003,Ashland
+5559475,Ogdensburg,Ogdensburg,WI,Wisconsin,village,TRUE,55135,Waupaca
+5559500,Ogema,Ogema,WI,Wisconsin,cdp,FALSE,55099,Price
+5559650,Okauchee Lake,Okauchee Lake,WI,Wisconsin,cdp,FALSE,55133,Waukesha
+5559800,Oliver,Oliver,WI,Wisconsin,village,TRUE,55031,Douglas
+5559875,Omro,Omro,WI,Wisconsin,city,TRUE,55139,Winnebago
+5559925,Onalaska,Onalaska,WI,Wisconsin,city,TRUE,55063,La Crosse
+5560075,Ontario,Ontario,WI,Wisconsin,village,TRUE,55123,Vernon
+5560100,Oostburg,Oostburg,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5560200,Oregon,Oregon,WI,Wisconsin,village,TRUE,55025,Dane
+5560250,Orfordville,Orfordville,WI,Wisconsin,village,TRUE,55105,Rock
+5560450,Osceola,Osceola,WI,Wisconsin,village,TRUE,55095,Polk
+5560500,Oshkosh,Oshkosh,WI,Wisconsin,city,TRUE,55139,Winnebago
+5560575,Osseo,Osseo,WI,Wisconsin,city,TRUE,55121,Trempealeau
+5560825,Owen,Owen,WI,Wisconsin,city,TRUE,55019,Clark
+5560875,Oxford,Oxford,WI,Wisconsin,village,TRUE,55077,Marquette
+5560912,Paac Ciinak,Paac Ciinak,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5560950,Packwaukee,Packwaukee,WI,Wisconsin,cdp,FALSE,55077,Marquette
+5560975,Paddock Lake,Paddock Lake,WI,Wisconsin,village,TRUE,55059,Kenosha
+5561025,Palmyra,Palmyra,WI,Wisconsin,village,TRUE,55055,Jefferson
+5561100,Pardeeville,Pardeeville,WI,Wisconsin,village,TRUE,55021,Columbia
+5561200,Park Falls,Park Falls,WI,Wisconsin,city,TRUE,55099,Price
+5561325,Park Ridge,Park Ridge,WI,Wisconsin,village,TRUE,55097,Portage
+5561425,Patch Grove,Patch Grove,WI,Wisconsin,village,TRUE,55043,Grant
+5561675,Pella,Pella,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5561750,Pembine,Pembine,WI,Wisconsin,cdp,FALSE,55075,Marinette
+5561800,Pence,Pence,WI,Wisconsin,cdp,FALSE,55051,Iron
+5561925,Pepin,Pepin,WI,Wisconsin,village,TRUE,55091,Pepin
+5562175,Peshtigo,Peshtigo,WI,Wisconsin,city,TRUE,55075,Marinette
+5562240,Pewaukee,Pewaukee,WI,Wisconsin,city,TRUE,55133,Waukesha
+5562250,Pewaukee,Pewaukee,WI,Wisconsin,village,TRUE,55133,Waukesha
+5562450,Phillips,Phillips,WI,Wisconsin,city,TRUE,55099,Price
+5562675,Pigeon Falls,Pigeon Falls,WI,Wisconsin,village,TRUE,55121,Trempealeau
+5562975,Pine River,Pine River,WI,Wisconsin,cdp,FALSE,55137,Waushara
+5563100,Pittsville,Pittsville,WI,Wisconsin,city,TRUE,55141,Wood
+5563125,Plain,Plain,WI,Wisconsin,village,TRUE,55111,Sauk
+5563150,Plainfield,Plainfield,WI,Wisconsin,village,TRUE,55137,Waushara
+5563250,Platteville,Platteville,WI,Wisconsin,city,TRUE,55043,Grant
+5563300,Pleasant Prairie,Pleasant Prairie,WI,Wisconsin,village,TRUE,55059,Kenosha
+5563525,Plover,Plover,WI,Wisconsin,village,TRUE,55097,Portage
+5563600,Plum City,Plum City,WI,Wisconsin,village,TRUE,55093,Pierce
+5563700,Plymouth,Plymouth,WI,Wisconsin,city,TRUE,55117,Sheboygan
+5563925,Polonia,Polonia,WI,Wisconsin,cdp,FALSE,55097,Portage
+5563975,Poplar,Poplar,WI,Wisconsin,village,TRUE,55031,Douglas
+5564100,Portage,Portage,WI,Wisconsin,city,TRUE,55021,Columbia
+5564175,Port Edwards,Port Edwards,WI,Wisconsin,village,TRUE,55141,Wood
+5564450,Port Washington,Port Washington,WI,Wisconsin,city,TRUE,55089,Ozaukee
+5564500,Port Wing,Port Wing,WI,Wisconsin,cdp,FALSE,55007,Bayfield
+5564550,Post Lake,Post Lake,WI,Wisconsin,cdp,FALSE,55067,Langlade
+5564625,Potosi,Potosi,WI,Wisconsin,village,TRUE,55043,Grant
+5564675,Potter,Potter,WI,Wisconsin,village,TRUE,55015,Calumet
+5564700,Potter Lake,Potter Lake,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5564750,Pound,Pound,WI,Wisconsin,village,TRUE,55075,Marinette
+5564825,Powers Lake,Powers Lake,WI,Wisconsin,cdp,FALSE,55059,Kenosha
+5564900,Poynette,Poynette,WI,Wisconsin,village,TRUE,55021,Columbia
+5564950,Poy Sippi,Poy Sippi,WI,Wisconsin,cdp,FALSE,55137,Waushara
+5565050,Prairie du Chien,Prairie du Chien,WI,Wisconsin,city,TRUE,55023,Crawford
+5565100,Prairie du Sac,Prairie du Sac,WI,Wisconsin,village,TRUE,55111,Sauk
+5565150,Prairie Farm,Prairie Farm,WI,Wisconsin,village,TRUE,55005,Barron
+5565325,Prentice,Prentice,WI,Wisconsin,village,TRUE,55099,Price
+5565375,Prescott,Prescott,WI,Wisconsin,city,TRUE,55093,Pierce
+5565600,Princeton,Princeton,WI,Wisconsin,city,TRUE,55047,Green Lake
+5565675,Pulaski,Pulaski,WI,Wisconsin,village,TRUE,55009,Brown
+5565725,Pulcifer,Pulcifer,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5566000,Racine,Racine,WI,Wisconsin,city,TRUE,55101,Racine
+5566050,Radisson,Radisson,WI,Wisconsin,village,TRUE,55113,Sawyer
+5566150,Randolph,Randolph,WI,Wisconsin,village,TRUE,55027,Dodge
+5566200,Random Lake,Random Lake,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5566350,Raymond,Raymond,WI,Wisconsin,village,TRUE,55101,Racine
+5566450,Readstown,Readstown,WI,Wisconsin,village,TRUE,55123,Vernon
+5566625,Redgranite,Redgranite,WI,Wisconsin,village,TRUE,55137,Waushara
+5566800,Reedsburg,Reedsburg,WI,Wisconsin,city,TRUE,55111,Sauk
+5566875,Reedsville,Reedsville,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5566900,Reeseville,Reeseville,WI,Wisconsin,village,TRUE,55027,Dodge
+5567050,Reserve,Reserve,WI,Wisconsin,cdp,FALSE,55113,Sawyer
+5567100,Rewey,Rewey,WI,Wisconsin,village,TRUE,55049,Iowa
+5567200,Rhinelander,Rhinelander,WI,Wisconsin,city,TRUE,55085,Oneida
+5567275,Rib Lake,Rib Lake,WI,Wisconsin,village,TRUE,55119,Taylor
+5567320,Rib Mountain,Rib Mountain,WI,Wisconsin,village,TRUE,55073,Marathon
+5567350,Rice Lake,Rice Lake,WI,Wisconsin,city,TRUE,55005,Barron
+5567475,Richfield,Richfield,WI,Wisconsin,village,TRUE,55131,Washington
+5567625,Richland Center,Richland Center,WI,Wisconsin,city,TRUE,55103,Richland
+5567800,Ridgeland,Ridgeland,WI,Wisconsin,village,TRUE,55033,Dunn
+5567875,Ridgeway,Ridgeway,WI,Wisconsin,village,TRUE,55049,Iowa
+5568100,Rio,Rio,WI,Wisconsin,village,TRUE,55021,Columbia
+5568175,Ripon,Ripon,WI,Wisconsin,city,TRUE,55039,Fond du Lac
+5568275,River Falls,River Falls,WI,Wisconsin,city,TRUE,55093,Pierce
+5568325,River Hills,River Hills,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5568475,Roberts,Roberts,WI,Wisconsin,village,TRUE,55109,St. Croix
+5568550,Rochester,Rochester,WI,Wisconsin,village,TRUE,55101,Racine
+5568725,Rockdale,Rockdale,WI,Wisconsin,village,TRUE,55025,Dane
+5568800,Rock Falls,Rock Falls,WI,Wisconsin,cdp,FALSE,55033,Dunn
+5568900,Rockland,Rockland,WI,Wisconsin,village,TRUE,55063,La Crosse
+5568975,Rock Springs,Rock Springs,WI,Wisconsin,village,TRUE,55111,Sauk
+5569300,Rome,Rome,WI,Wisconsin,cdp,FALSE,55055,Jefferson
+5569525,Rosendale,Rosendale,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5569575,Rosholt,Rosholt,WI,Wisconsin,village,TRUE,55097,Portage
+5569725,Rothschild,Rothschild,WI,Wisconsin,village,TRUE,55073,Marathon
+5569950,Rubicon,Rubicon,WI,Wisconsin,cdp,FALSE,55027,Dodge
+5570000,Rudolph,Rudolph,WI,Wisconsin,village,TRUE,55141,Wood
+5570500,St. Cloud,St. Cloud,WI,Wisconsin,village,TRUE,55039,Fond du Lac
+5570550,St. Croix Falls,St. Croix Falls,WI,Wisconsin,city,TRUE,55095,Polk
+5570650,St. Francis,St. Francis,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5570800,St. Joseph,St. Joseph,WI,Wisconsin,cdp,FALSE,55063,La Crosse
+5571025,St. Nazianz,St. Nazianz,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5571050,St. Peter,St. Peter,WI,Wisconsin,cdp,FALSE,55039,Fond du Lac
+5571163,Salem Lakes,Salem Lakes,WI,Wisconsin,village,TRUE,55059,Kenosha
+5571512,Sand Pillow,Sand Pillow,WI,Wisconsin,cdp,FALSE,55053,Jackson
+5571585,Sandy Hook,Sandy Hook,WI,Wisconsin,cdp,FALSE,55043,Grant
+5571650,Sauk City,Sauk City,WI,Wisconsin,village,TRUE,55111,Sauk
+5571700,Saukville,Saukville,WI,Wisconsin,village,TRUE,55089,Ozaukee
+5571850,Saxon,Saxon,WI,Wisconsin,cdp,FALSE,55051,Iron
+5571950,Sayner,Sayner,WI,Wisconsin,cdp,FALSE,55125,Vilas
+5571975,Scandinavia,Scandinavia,WI,Wisconsin,village,TRUE,55135,Waupaca
+5572150,Schofield,Schofield,WI,Wisconsin,city,TRUE,55073,Marathon
+5572475,Seneca,Seneca,WI,Wisconsin,cdp,FALSE,55023,Crawford
+5572650,Sextonville,Sextonville,WI,Wisconsin,cdp,FALSE,55103,Richland
+5572670,Seymour,Seymour,WI,Wisconsin,cdp,FALSE,55035,Eau Claire
+5572725,Seymour,Seymour,WI,Wisconsin,city,TRUE,55087,Outagamie
+5572875,Sharon,Sharon,WI,Wisconsin,village,TRUE,55127,Walworth
+5572925,Shawano,Shawano,WI,Wisconsin,city,TRUE,55115,Shawano
+5572975,Sheboygan,Sheboygan,WI,Wisconsin,city,TRUE,55117,Sheboygan
+5573025,Sheboygan Falls,Sheboygan Falls,WI,Wisconsin,city,TRUE,55117,Sheboygan
+5573175,Sheldon,Sheldon,WI,Wisconsin,village,TRUE,55107,Rusk
+5573200,Shell Lake,Shell Lake,WI,Wisconsin,city,TRUE,55129,Washburn
+5573525,Sherwood,Sherwood,WI,Wisconsin,village,TRUE,55015,Calumet
+5573625,Shiocton,Shiocton,WI,Wisconsin,village,TRUE,55087,Outagamie
+5573675,Shopiere,Shopiere,WI,Wisconsin,cdp,FALSE,55105,Rock
+5573725,Shorewood,Shorewood,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5573750,Shorewood Hills,Shorewood Hills,WI,Wisconsin,village,TRUE,55025,Dane
+5573825,Shullsburg,Shullsburg,WI,Wisconsin,city,TRUE,55065,Lafayette
+5574175,Siren,Siren,WI,Wisconsin,village,TRUE,55013,Burnett
+5574225,Sister Bay,Sister Bay,WI,Wisconsin,village,TRUE,55029,Door
+5574400,Slinger,Slinger,WI,Wisconsin,village,TRUE,55131,Washington
+5574500,Sobieski,Sobieski,WI,Wisconsin,cdp,FALSE,55083,Oconto
+5574550,Soldiers Grove,Soldiers Grove,WI,Wisconsin,village,TRUE,55023,Crawford
+5574575,Solon Springs,Solon Springs,WI,Wisconsin,village,TRUE,55031,Douglas
+5574625,Somers,Somers,WI,Wisconsin,village,TRUE,55059,Kenosha
+5574675,Somerset,Somerset,WI,Wisconsin,village,TRUE,55109,St. Croix
+5575125,South Milwaukee,South Milwaukee,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5575275,South Wayne,South Wayne,WI,Wisconsin,village,TRUE,55065,Lafayette
+5575325,Sparta,Sparta,WI,Wisconsin,city,TRUE,55081,Monroe
+5575400,Spencer,Spencer,WI,Wisconsin,village,TRUE,55073,Marathon
+5575625,Spooner,Spooner,WI,Wisconsin,city,TRUE,55129,Washburn
+5575775,Springbrook,Springbrook,WI,Wisconsin,cdp,FALSE,55129,Washburn
+5575975,Springfield,Springfield,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5576025,Spring Green,Spring Green,WI,Wisconsin,village,TRUE,55111,Sauk
+5576300,Spring Valley,Spring Valley,WI,Wisconsin,village,TRUE,55093,Pierce
+5576625,Stanley,Stanley,WI,Wisconsin,city,TRUE,55017,Chippewa
+5576825,Star Prairie,Star Prairie,WI,Wisconsin,village,TRUE,55109,St. Croix
+5577100,Stetsonville,Stetsonville,WI,Wisconsin,village,TRUE,55119,Taylor
+5577175,Steuben,Steuben,WI,Wisconsin,village,TRUE,55023,Crawford
+5577200,Stevens Point,Stevens Point,WI,Wisconsin,city,TRUE,55097,Portage
+5577400,Stockbridge,Stockbridge,WI,Wisconsin,village,TRUE,55015,Calumet
+5577475,Stockholm,Stockholm,WI,Wisconsin,village,TRUE,55091,Pepin
+5577550,Stoddard,Stoddard,WI,Wisconsin,village,TRUE,55123,Vernon
+5577625,Stone Lake,Stone Lake,WI,Wisconsin,cdp,FALSE,55129,Washburn
+5577675,Stoughton,Stoughton,WI,Wisconsin,city,TRUE,55025,Dane
+5577750,Stratford,Stratford,WI,Wisconsin,village,TRUE,55073,Marathon
+5577825,Strum,Strum,WI,Wisconsin,village,TRUE,55121,Trempealeau
+5577875,Sturgeon Bay,Sturgeon Bay,WI,Wisconsin,city,TRUE,55029,Door
+5577925,Sturtevant,Sturtevant,WI,Wisconsin,village,TRUE,55101,Racine
+5577975,Suamico,Suamico,WI,Wisconsin,village,TRUE,55009,Brown
+5578175,Sullivan,Sullivan,WI,Wisconsin,village,TRUE,55055,Jefferson
+5578375,Summit,Summit,WI,Wisconsin,village,TRUE,55133,Waukesha
+5578425,Summit Lake,Summit Lake,WI,Wisconsin,cdp,FALSE,55067,Langlade
+5578600,Sun Prairie,Sun Prairie,WI,Wisconsin,city,TRUE,55025,Dane
+5578650,Superior,Superior,WI,Wisconsin,city,TRUE,55031,Douglas
+5578660,Superior,Superior,WI,Wisconsin,village,TRUE,55031,Douglas
+5578725,Suring,Suring,WI,Wisconsin,village,TRUE,55083,Oconto
+5578750,Sussex,Sussex,WI,Wisconsin,village,TRUE,55133,Waukesha
+5578980,Tainter Lake,Tainter Lake,WI,Wisconsin,cdp,FALSE,55033,Dunn
+5579100,Taycheedah,Taycheedah,WI,Wisconsin,cdp,FALSE,55039,Fond du Lac
+5579150,Taylor,Taylor,WI,Wisconsin,village,TRUE,55053,Jackson
+5579250,Tennyson,Tennyson,WI,Wisconsin,village,TRUE,55043,Grant
+5579375,Theresa,Theresa,WI,Wisconsin,village,TRUE,55027,Dodge
+5579475,Thiensville,Thiensville,WI,Wisconsin,village,TRUE,55089,Ozaukee
+5579600,Thornton,Thornton,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5579625,Thorp,Thorp,WI,Wisconsin,city,TRUE,55019,Clark
+5579675,Three Lakes,Three Lakes,WI,Wisconsin,cdp,FALSE,55085,Oneida
+5579740,Tichigan,Tichigan,WI,Wisconsin,cdp,FALSE,55101,Racine
+5579825,Tigerton,Tigerton,WI,Wisconsin,village,TRUE,55115,Shawano
+5579900,Tilleda,Tilleda,WI,Wisconsin,cdp,FALSE,55115,Shawano
+5580075,Tomah,Tomah,WI,Wisconsin,city,TRUE,55081,Monroe
+5580125,Tomahawk,Tomahawk,WI,Wisconsin,city,TRUE,55069,Lincoln
+5580225,Tony,Tony,WI,Wisconsin,village,TRUE,55107,Rusk
+5580300,Townsend,Townsend,WI,Wisconsin,cdp,FALSE,55083,Oconto
+5580425,Trego,Trego,WI,Wisconsin,cdp,FALSE,55129,Washburn
+5580475,Trempealeau,Trempealeau,WI,Wisconsin,village,TRUE,55121,Trempealeau
+5581025,Tunnel City,Tunnel City,WI,Wisconsin,cdp,FALSE,55081,Monroe
+5581075,Turtle Lake,Turtle Lake,WI,Wisconsin,village,TRUE,55005,Barron
+5581090,Turtle Lake,Turtle Lake,WI,Wisconsin,cdp,FALSE,55127,Walworth
+5581150,Tustin,Tustin,WI,Wisconsin,cdp,FALSE,55137,Waushara
+5581250,Twin Lakes,Twin Lakes,WI,Wisconsin,village,TRUE,55059,Kenosha
+5581325,Two Rivers,Two Rivers,WI,Wisconsin,city,TRUE,55071,Manitowoc
+5581725,Union Center,Union Center,WI,Wisconsin,village,TRUE,55057,Juneau
+5581775,Union Grove,Union Grove,WI,Wisconsin,village,TRUE,55101,Racine
+5581850,Unity,Unity,WI,Wisconsin,village,TRUE,55073,Marathon
+5582200,Valders,Valders,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5582450,Van Dyne,Van Dyne,WI,Wisconsin,cdp,FALSE,55039,Fond du Lac
+5582575,Vernon,Vernon,WI,Wisconsin,village,TRUE,55133,Waukesha
+5582600,Verona,Verona,WI,Wisconsin,city,TRUE,55025,Dane
+5582650,Vesper,Vesper,WI,Wisconsin,village,TRUE,55141,Wood
+5582900,Viola,Viola,WI,Wisconsin,village,TRUE,55123,Vernon
+5582925,Viroqua,Viroqua,WI,Wisconsin,city,TRUE,55123,Vernon
+5583000,Wabeno,Wabeno,WI,Wisconsin,cdp,FALSE,55041,Forest
+5583100,Waldo,Waldo,WI,Wisconsin,village,TRUE,55117,Sheboygan
+5583175,Wales,Wales,WI,Wisconsin,village,TRUE,55133,Waukesha
+5583250,Walworth,Walworth,WI,Wisconsin,village,TRUE,55127,Walworth
+5583450,Warrens,Warrens,WI,Wisconsin,village,TRUE,55081,Monroe
+5583525,Washburn,Washburn,WI,Wisconsin,city,TRUE,55007,Bayfield
+5583825,Waterford,Waterford,WI,Wisconsin,village,TRUE,55101,Racine
+5583925,Waterloo,Waterloo,WI,Wisconsin,city,TRUE,55055,Jefferson
+5583975,Watertown,Watertown,WI,Wisconsin,city,TRUE,55055,Jefferson
+5584150,Waubeka,Waubeka,WI,Wisconsin,cdp,FALSE,55089,Ozaukee
+5584200,Waukau,Waukau,WI,Wisconsin,cdp,FALSE,55139,Winnebago
+5584250,Waukesha,Waukesha,WI,Wisconsin,city,TRUE,55133,Waukesha
+5584275,Waukesha,Waukesha,WI,Wisconsin,village,TRUE,55133,Waukesha
+5584300,Waumandee,Waumandee,WI,Wisconsin,cdp,FALSE,55011,Buffalo
+5584350,Waunakee,Waunakee,WI,Wisconsin,village,TRUE,55025,Dane
+5584375,Waupaca,Waupaca,WI,Wisconsin,city,TRUE,55135,Waupaca
+5584425,Waupun,Waupun,WI,Wisconsin,city,TRUE,55027,Dodge
+5584475,Wausau,Wausau,WI,Wisconsin,city,TRUE,55073,Marathon
+5584525,Wausaukee,Wausaukee,WI,Wisconsin,village,TRUE,55075,Marinette
+5584625,Wautoma,Wautoma,WI,Wisconsin,city,TRUE,55137,Waushara
+5584675,Wauwatosa,Wauwatosa,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5584725,Wauzeka,Wauzeka,WI,Wisconsin,village,TRUE,55023,Crawford
+5585025,Webster,Webster,WI,Wisconsin,village,TRUE,55013,Burnett
+5585300,West Allis,West Allis,WI,Wisconsin,city,TRUE,55079,Milwaukee
+5585325,West Baraboo,West Baraboo,WI,Wisconsin,village,TRUE,55111,Sauk
+5585350,West Bend,West Bend,WI,Wisconsin,city,TRUE,55131,Washington
+5585425,Westboro,Westboro,WI,Wisconsin,cdp,FALSE,55119,Taylor
+5585475,Westby,Westby,WI,Wisconsin,city,TRUE,55123,Vernon
+5585575,Westfield,Westfield,WI,Wisconsin,village,TRUE,55077,Marquette
+5585875,West Milwaukee,West Milwaukee,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5586025,Weston,Weston,WI,Wisconsin,village,TRUE,55073,Marathon
+5586275,West Salem,West Salem,WI,Wisconsin,village,TRUE,55063,La Crosse
+5586400,Weyauwega,Weyauwega,WI,Wisconsin,city,TRUE,55135,Waupaca
+5586450,Weyerhaeuser,Weyerhaeuser,WI,Wisconsin,village,TRUE,55107,Rusk
+5586575,Wheeler,Wheeler,WI,Wisconsin,village,TRUE,55033,Dunn
+5586700,Whitefish Bay,Whitefish Bay,WI,Wisconsin,village,TRUE,55079,Milwaukee
+5586725,Whitehall,Whitehall,WI,Wisconsin,city,TRUE,55121,Trempealeau
+5586750,White Lake,White Lake,WI,Wisconsin,village,TRUE,55067,Langlade
+5586775,Whitelaw,Whitelaw,WI,Wisconsin,village,TRUE,55071,Manitowoc
+5586925,Whitewater,Whitewater,WI,Wisconsin,city,TRUE,55127,Walworth
+5586975,Whiting,Whiting,WI,Wisconsin,village,TRUE,55097,Portage
+5587000,Whittlesey,Whittlesey,WI,Wisconsin,cdp,FALSE,55119,Taylor
+5587075,Wild Rose,Wild Rose,WI,Wisconsin,village,TRUE,55137,Waushara
+5587200,Williams Bay,Williams Bay,WI,Wisconsin,village,TRUE,55127,Walworth
+5587475,Wilson,Wilson,WI,Wisconsin,village,TRUE,55109,St. Croix
+5587525,Wilton,Wilton,WI,Wisconsin,village,TRUE,55081,Monroe
+5587625,Winchester,Winchester,WI,Wisconsin,cdp,FALSE,55139,Winnebago
+5587675,Wind Lake,Wind Lake,WI,Wisconsin,cdp,FALSE,55101,Racine
+5587700,Wind Point,Wind Point,WI,Wisconsin,village,TRUE,55101,Racine
+5587725,Windsor,Windsor,WI,Wisconsin,village,TRUE,55025,Dane
+5587900,Winneconne,Winneconne,WI,Wisconsin,village,TRUE,55139,Winnebago
+5587975,Winter,Winter,WI,Wisconsin,village,TRUE,55113,Sawyer
+5588025,Wiota,Wiota,WI,Wisconsin,cdp,FALSE,55065,Lafayette
+5588150,Wisconsin Dells,Wisconsin Dells,WI,Wisconsin,city,TRUE,55021,Columbia
+5588200,Wisconsin Rapids,Wisconsin Rapids,WI,Wisconsin,city,TRUE,55141,Wood
+5588275,Withee,Withee,WI,Wisconsin,village,TRUE,55019,Clark
+5588325,Wittenberg,Wittenberg,WI,Wisconsin,village,TRUE,55115,Shawano
+5588500,Wonewoc,Wonewoc,WI,Wisconsin,village,TRUE,55057,Juneau
+5588675,Woodford,Woodford,WI,Wisconsin,cdp,FALSE,55065,Lafayette
+5588825,Woodman,Woodman,WI,Wisconsin,village,TRUE,55043,Grant
+5588925,Woodruff,Woodruff,WI,Wisconsin,cdp,FALSE,55085,Oneida
+5589025,Woodville,Woodville,WI,Wisconsin,village,TRUE,55109,St. Croix
+5589150,Wrightstown,Wrightstown,WI,Wisconsin,village,TRUE,55009,Brown
+5589275,Wyeville,Wyeville,WI,Wisconsin,village,TRUE,55081,Monroe
+5589300,Wyocena,Wyocena,WI,Wisconsin,village,TRUE,55021,Columbia
+5589550,Yorkville,Yorkville,WI,Wisconsin,village,TRUE,55101,Racine
+5589625,Yuba,Yuba,WI,Wisconsin,village,TRUE,55103,Richland
+5589760,Zoar,Zoar,WI,Wisconsin,cdp,FALSE,55078,Menominee
+5500100300,Adams,Adams,WI,Wisconsin,township,FALSE,55001,Adams
+5500107300,Big Flats,Big Flats,WI,Wisconsin,township,FALSE,55001,Adams
+5500116075,Colburn,Colburn,WI,Wisconsin,township,FALSE,55001,Adams
+5500119575,Dell Prairie,Dell Prairie,WI,Wisconsin,township,FALSE,55001,Adams
+5500122000,Easton,Easton,WI,Wisconsin,township,FALSE,55001,Adams
+5500137625,Jackson,Jackson,WI,Wisconsin,township,FALSE,55001,Adams
+5500143425,Leola,Leola,WI,Wisconsin,township,FALSE,55001,Adams
+5500144250,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55001,Adams
+5500153725,Monroe,Monroe,WI,Wisconsin,township,FALSE,55001,Adams
+5500156525,New Chester,New Chester,WI,Wisconsin,township,FALSE,55001,Adams
+5500156750,New Haven,New Haven,WI,Wisconsin,township,FALSE,55001,Adams
+5500165450,Preston,Preston,WI,Wisconsin,township,FALSE,55001,Adams
+5500165825,Quincy,Quincy,WI,Wisconsin,township,FALSE,55001,Adams
+5500167425,Richfield,Richfield,WI,Wisconsin,township,FALSE,55001,Adams
+5500169275,Rome,Rome,WI,Wisconsin,township,FALSE,55001,Adams
+5500176350,Springville,Springville,WI,Wisconsin,township,FALSE,55001,Adams
+5500177800,Strongs Prairie,Strongs Prairie,WI,Wisconsin,township,FALSE,55001,Adams
+5500300550,Agenda,Agenda,WI,Wisconsin,township,FALSE,55003,Ashland
+5500303250,Ashland,Ashland,WI,Wisconsin,township,FALSE,55003,Ashland
+5500314550,Chippewa,Chippewa,WI,Wisconsin,township,FALSE,55003,Ashland
+5500329250,Gingles,Gingles,WI,Wisconsin,township,FALSE,55003,Ashland
+5500329875,Gordon,Gordon,WI,Wisconsin,township,FALSE,55003,Ashland
+5500337775,Jacobs,Jacobs,WI,Wisconsin,township,FALSE,55003,Ashland
+5500342562,La Pointe,La Pointe,WI,Wisconsin,township,FALSE,55003,Ashland
+5500349200,Marengo,Marengo,WI,Wisconsin,township,FALSE,55003,Ashland
+5500354400,Morse,Morse,WI,Wisconsin,township,FALSE,55003,Ashland
+5500361600,Peeksville,Peeksville,WI,Wisconsin,township,FALSE,55003,Ashland
+5500371350,Sanborn,Sanborn,WI,Wisconsin,township,FALSE,55003,Ashland
+5500372825,Shanagolden,Shanagolden,WI,Wisconsin,township,FALSE,55003,Ashland
+5500386850,White River,White River,WI,Wisconsin,township,FALSE,55003,Ashland
+5500501350,Almena,Almena,WI,Wisconsin,township,FALSE,55005,Barron
+5500502775,Arland,Arland,WI,Wisconsin,township,FALSE,55005,Barron
+5500504900,Barron,Barron,WI,Wisconsin,township,FALSE,55005,Barron
+5500505650,Bear Lake,Bear Lake,WI,Wisconsin,township,FALSE,55005,Barron
+5500513500,Cedar Lake,Cedar Lake,WI,Wisconsin,township,FALSE,55005,Barron
+5500514350,Chetek,Chetek,WI,Wisconsin,township,FALSE,55005,Barron
+5500515600,Clinton,Clinton,WI,Wisconsin,township,FALSE,55005,Barron
+5500517875,Crystal Lake,Crystal Lake,WI,Wisconsin,township,FALSE,55005,Barron
+5500518050,Cumberland,Cumberland,WI,Wisconsin,township,FALSE,55005,Barron
+5500518600,Dallas,Dallas,WI,Wisconsin,township,FALSE,55005,Barron
+5500520650,Dovre,Dovre,WI,Wisconsin,township,FALSE,55005,Barron
+5500520750,Doyle,Doyle,WI,Wisconsin,township,FALSE,55005,Barron
+5500541600,Lakeland,Lakeland,WI,Wisconsin,township,FALSE,55005,Barron
+5500548825,Maple Grove,Maple Grove,WI,Wisconsin,township,FALSE,55005,Barron
+5500548950,Maple Plain,Maple Plain,WI,Wisconsin,township,FALSE,55005,Barron
+5500558950,Oak Grove,Oak Grove,WI,Wisconsin,township,FALSE,55005,Barron
+5500565175,Prairie Farm,Prairie Farm,WI,Wisconsin,township,FALSE,55005,Barron
+5500565200,Prairie Lake,Prairie Lake,WI,Wisconsin,township,FALSE,55005,Barron
+5500567375,Rice Lake,Rice Lake,WI,Wisconsin,township,FALSE,55005,Barron
+5500574125,Sioux Creek,Sioux Creek,WI,Wisconsin,township,FALSE,55005,Barron
+5500576550,Stanfold,Stanfold,WI,Wisconsin,township,FALSE,55005,Barron
+5500576600,Stanley,Stanley,WI,Wisconsin,township,FALSE,55005,Barron
+5500578450,Sumner,Sumner,WI,Wisconsin,township,FALSE,55005,Barron
+5500581100,Turtle Lake,Turtle Lake,WI,Wisconsin,township,FALSE,55005,Barron
+5500582375,Vance Creek,Vance Creek,WI,Wisconsin,township,FALSE,55005,Barron
+5500704725,Barksdale,Barksdale,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500704750,Barnes,Barnes,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500705375,Bayfield,Bayfield,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500705475,Bayview,Bayview,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500706200,Bell,Bell,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500711675,Cable,Cable,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500715750,Clover,Clover,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500719662,Delta,Delta,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500720887,Drummond,Drummond,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500722925,Eileen,Eileen,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500730175,Grand View,Grand View,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500736300,Hughes,Hughes,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500737200,Iron River,Iron River,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500739025,Kelly,Kelly,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500739425,Keystone,Keystone,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500744275,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500749925,Mason,Mason,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500755375,Namakagon,Namakagon,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500760275,Orienta,Orienta,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500760775,Oulu,Oulu,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500762700,Pilsen,Pilsen,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500764512,Port Wing,Port Wing,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500770300,Russell,Russell,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500780750,Tripp,Tripp,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500783550,Washburn,Washburn,WI,Wisconsin,township,FALSE,55007,Bayfield
+5500922225,Eaton,Eaton,WI,Wisconsin,township,FALSE,55009,Brown
+5500929550,Glenmore,Glenmore,WI,Wisconsin,township,FALSE,55009,Brown
+5500931025,Green Bay,Green Bay,WI,Wisconsin,township,FALSE,55009,Brown
+5500935325,Holland,Holland,WI,Wisconsin,township,FALSE,55009,Brown
+5500936425,Humboldt,Humboldt,WI,Wisconsin,township,FALSE,55009,Brown
+5500942900,Lawrence,Lawrence,WI,Wisconsin,township,FALSE,55009,Brown
+5500943090,Ledgeview,Ledgeview,WI,Wisconsin,township,FALSE,55009,Brown
+5500954300,Morrison,Morrison,WI,Wisconsin,township,FALSE,55009,Brown
+5500956575,New Denmark,New Denmark,WI,Wisconsin,township,FALSE,55009,Brown
+5500963075,Pittsfield,Pittsfield,WI,Wisconsin,township,FALSE,55009,Brown
+5500968875,Rockland,Rockland,WI,Wisconsin,township,FALSE,55009,Brown
+5500972200,Scott,Scott,WI,Wisconsin,township,FALSE,55009,Brown
+5500989175,Wrightstown,Wrightstown,WI,Wisconsin,township,FALSE,55009,Brown
+5501101250,Alma,Alma,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501106675,Belvidere,Belvidere,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501111025,Buffalo,Buffalo,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501112500,Canton,Canton,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501117737,Cross,Cross,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501120575,Dover,Dover,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501129225,Gilmanton,Gilmanton,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501129375,Glencoe,Glencoe,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501144300,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501150075,Maxville,Maxville,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501152175,Milton,Milton,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501153450,Modena,Modena,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501153625,Mondovi,Mondovi,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501153850,Montana,Montana,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501155450,Naples,Naples,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501155975,Nelson,Nelson,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501184325,Waumandee,Waumandee,WI,Wisconsin,township,FALSE,55011,Buffalo
+5501301900,Anderson,Anderson,WI,Wisconsin,township,FALSE,55013,Burnett
+5501308025,Blaine,Blaine,WI,Wisconsin,township,FALSE,55013,Burnett
+5501318750,Daniels,Daniels,WI,Wisconsin,township,FALSE,55013,Burnett
+5501319925,Dewey,Dewey,WI,Wisconsin,township,FALSE,55013,Burnett
+5501330475,Grantsburg,Grantsburg,WI,Wisconsin,township,FALSE,55013,Burnett
+5501337650,Jackson,Jackson,WI,Wisconsin,township,FALSE,55013,Burnett
+5501340975,La Follette,La Follette,WI,Wisconsin,township,FALSE,55013,Burnett
+5501344325,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55013,Burnett
+5501350650,Meenon,Meenon,WI,Wisconsin,township,FALSE,55013,Burnett
+5501359075,Oakland,Oakland,WI,Wisconsin,township,FALSE,55013,Burnett
+5501369325,Roosevelt,Roosevelt,WI,Wisconsin,township,FALSE,55013,Burnett
+5501370225,Rusk,Rusk,WI,Wisconsin,township,FALSE,55013,Burnett
+5501371450,Sand Lake,Sand Lake,WI,Wisconsin,township,FALSE,55013,Burnett
+5501372225,Scott,Scott,WI,Wisconsin,township,FALSE,55013,Burnett
+5501374200,Siren,Siren,WI,Wisconsin,township,FALSE,55013,Burnett
+5501378775,Swiss,Swiss,WI,Wisconsin,township,FALSE,55013,Burnett
+5501380375,Trade Lake,Trade Lake,WI,Wisconsin,township,FALSE,55013,Burnett
+5501381500,Union,Union,WI,Wisconsin,township,FALSE,55013,Burnett
+5501384975,Webb Lake,Webb Lake,WI,Wisconsin,township,FALSE,55013,Burnett
+5501385850,West Marshland,West Marshland,WI,Wisconsin,township,FALSE,55013,Burnett
+5501388900,Wood River,Wood River,WI,Wisconsin,township,FALSE,55013,Burnett
+5501509750,Brillion,Brillion,WI,Wisconsin,township,FALSE,55015,Calumet
+5501510350,Brothertown,Brothertown,WI,Wisconsin,township,FALSE,55015,Calumet
+5501514000,Charlestown,Charlestown,WI,Wisconsin,township,FALSE,55015,Calumet
+5501514500,Chilton,Chilton,WI,Wisconsin,township,FALSE,55015,Calumet
+5501532800,Harrison,Harrison,WI,Wisconsin,township,FALSE,55015,Calumet
+5501556825,New Holstein,New Holstein,WI,Wisconsin,township,FALSE,55015,Calumet
+5501566275,Rantoul,Rantoul,WI,Wisconsin,township,FALSE,55015,Calumet
+5501577425,Stockbridge,Stockbridge,WI,Wisconsin,township,FALSE,55015,Calumet
+5501589000,Woodville,Woodville,WI,Wisconsin,township,FALSE,55015,Calumet
+5501702175,Anson,Anson,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501703075,Arthur,Arthur,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501703725,Auburn,Auburn,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501707525,Birch Creek,Birch Creek,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501708250,Bloomer,Bloomer,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501715350,Cleveland,Cleveland,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501716125,Colburn,Colburn,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501716800,Cooks Valley,Cooks Valley,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501719625,Delmar,Delmar,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501721600,Eagle Point,Eagle Point,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501722750,Edson,Edson,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501724375,Estella,Estella,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501729700,Goetz,Goetz,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501732125,Hallie,Hallie,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501736000,Howard,Howard,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501740900,Lafayette,Lafayette,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501741550,Lake Holcombe,Lake Holcombe,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501769975,Ruby,Ruby,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501771275,Sampson,Sampson,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501773875,Sigel,Sigel,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501779875,Tilden,Tilden,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501786537,Wheaton,Wheaton,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501788875,Woodmohr,Woodmohr,WI,Wisconsin,township,FALSE,55017,Chippewa
+5501905750,Beaver,Beaver,WI,Wisconsin,township,FALSE,55019,Clark
+5501911425,Butler,Butler,WI,Wisconsin,township,FALSE,55019,Clark
+5501916175,Colby,Colby,WI,Wisconsin,township,FALSE,55019,Clark
+5501920025,Dewhurst,Dewhurst,WI,Wisconsin,township,FALSE,55019,Clark
+5501922250,Eaton,Eaton,WI,Wisconsin,township,FALSE,55019,Clark
+5501926775,Foster,Foster,WI,Wisconsin,township,FALSE,55019,Clark
+5501927775,Fremont,Fremont,WI,Wisconsin,township,FALSE,55019,Clark
+5501930275,Grant,Grant,WI,Wisconsin,township,FALSE,55019,Clark
+5501931275,Green Grove,Green Grove,WI,Wisconsin,township,FALSE,55019,Clark
+5501933900,Hendren,Hendren,WI,Wisconsin,township,FALSE,55019,Clark
+5501934200,Hewett,Hewett,WI,Wisconsin,township,FALSE,55019,Clark
+5501935050,Hixon,Hixon,WI,Wisconsin,township,FALSE,55019,Clark
+5501935125,Hoard,Hoard,WI,Wisconsin,township,FALSE,55019,Clark
+5501943700,Levis,Levis,WI,Wisconsin,township,FALSE,55019,Clark
+5501945700,Longwood,Longwood,WI,Wisconsin,township,FALSE,55019,Clark
+5501946100,Loyal,Loyal,WI,Wisconsin,township,FALSE,55019,Clark
+5501946625,Lynn,Lynn,WI,Wisconsin,township,FALSE,55019,Clark
+5501950175,Mayville,Mayville,WI,Wisconsin,township,FALSE,55019,Clark
+5501950275,Mead,Mead,WI,Wisconsin,township,FALSE,55019,Clark
+5501951125,Mentor,Mentor,WI,Wisconsin,township,FALSE,55019,Clark
+5501963000,Pine Valley,Pine Valley,WI,Wisconsin,township,FALSE,55019,Clark
+5501967025,Reseburg,Reseburg,WI,Wisconsin,township,FALSE,55019,Clark
+5501972450,Seif,Seif,WI,Wisconsin,township,FALSE,55019,Clark
+5501973350,Sherman,Sherman,WI,Wisconsin,township,FALSE,55019,Clark
+5501973550,Sherwood,Sherwood,WI,Wisconsin,township,FALSE,55019,Clark
+5501979650,Thorp,Thorp,WI,Wisconsin,township,FALSE,55019,Clark
+5501981825,Unity,Unity,WI,Wisconsin,township,FALSE,55019,Clark
+5501983350,Warner,Warner,WI,Wisconsin,township,FALSE,55019,Clark
+5501983575,Washburn,Washburn,WI,Wisconsin,township,FALSE,55019,Clark
+5501985925,Weston,Weston,WI,Wisconsin,township,FALSE,55019,Clark
+5501988300,Withee,Withee,WI,Wisconsin,township,FALSE,55019,Clark
+5501989125,Worden,Worden,WI,Wisconsin,township,FALSE,55019,Clark
+5501989425,York,York,WI,Wisconsin,township,FALSE,55019,Clark
+5502102825,Arlington,Arlington,WI,Wisconsin,township,FALSE,55021,Columbia
+5502111900,Caledonia,Caledonia,WI,Wisconsin,township,FALSE,55021,Columbia
+5502116475,Columbus,Columbus,WI,Wisconsin,township,FALSE,55021,Columbia
+5502117325,Courtland,Courtland,WI,Wisconsin,township,FALSE,55021,Columbia
+5502119375,Dekorra,Dekorra,WI,Wisconsin,township,FALSE,55021,Columbia
+5502126725,Fort Winnebago,Fort Winnebago,WI,Wisconsin,township,FALSE,55021,Columbia
+5502126875,Fountain Prairie,Fountain Prairie,WI,Wisconsin,township,FALSE,55021,Columbia
+5502132375,Hampden,Hampden,WI,Wisconsin,township,FALSE,55021,Columbia
+5502143125,Leeds,Leeds,WI,Wisconsin,township,FALSE,55021,Columbia
+5502143775,Lewiston,Lewiston,WI,Wisconsin,township,FALSE,55021,Columbia
+5502145375,Lodi,Lodi,WI,Wisconsin,township,FALSE,55021,Columbia
+5502146050,Lowville,Lowville,WI,Wisconsin,township,FALSE,55021,Columbia
+5502149150,Marcellon,Marcellon,WI,Wisconsin,township,FALSE,55021,Columbia
+5502157025,Newport,Newport,WI,Wisconsin,township,FALSE,55021,Columbia
+5502160687,Otsego,Otsego,WI,Wisconsin,township,FALSE,55021,Columbia
+5502160925,Pacific,Pacific,WI,Wisconsin,township,FALSE,55021,Columbia
+5502166175,Randolph,Randolph,WI,Wisconsin,township,FALSE,55021,Columbia
+5502172250,Scott,Scott,WI,Wisconsin,township,FALSE,55021,Columbia
+5502176225,Springvale,Springvale,WI,Wisconsin,township,FALSE,55021,Columbia
+5502186100,West Point,West Point,WI,Wisconsin,township,FALSE,55021,Columbia
+5502189325,Wyocena,Wyocena,WI,Wisconsin,township,FALSE,55021,Columbia
+5502309550,Bridgeport,Bridgeport,WI,Wisconsin,township,FALSE,55023,Crawford
+5502315075,Clayton,Clayton,WI,Wisconsin,township,FALSE,55023,Crawford
+5502321925,Eastman,Eastman,WI,Wisconsin,township,FALSE,55023,Crawford
+5502327700,Freeman,Freeman,WI,Wisconsin,township,FALSE,55023,Crawford
+5502332500,Haney,Haney,WI,Wisconsin,township,FALSE,55023,Crawford
+5502349275,Marietta,Marietta,WI,Wisconsin,township,FALSE,55023,Crawford
+5502365075,Prairie du Chien,Prairie du Chien,WI,Wisconsin,township,FALSE,55023,Crawford
+5502372275,Scott,Scott,WI,Wisconsin,township,FALSE,55023,Crawford
+5502372500,Seneca,Seneca,WI,Wisconsin,township,FALSE,55023,Crawford
+5502382100,Utica,Utica,WI,Wisconsin,township,FALSE,55023,Crawford
+5502384750,Wauzeka,Wauzeka,WI,Wisconsin,township,FALSE,55023,Crawford
+5502500875,Albion,Albion,WI,Wisconsin,township,FALSE,55025,Dane
+5502507025,Berry,Berry,WI,Wisconsin,township,FALSE,55025,Dane
+5502507825,Black Earth,Black Earth,WI,Wisconsin,township,FALSE,55025,Dane
+5502508350,Blooming Grove,Blooming Grove,WI,Wisconsin,township,FALSE,55025,Dane
+5502508500,Blue Mounds,Blue Mounds,WI,Wisconsin,township,FALSE,55025,Dane
+5502509775,Bristol,Bristol,WI,Wisconsin,township,FALSE,55025,Dane
+5502511150,Burke,Burke,WI,Wisconsin,township,FALSE,55025,Dane
+5502514650,Christiana,Christiana,WI,Wisconsin,township,FALSE,55025,Dane
+5502517200,Cottage Grove,Cottage Grove,WI,Wisconsin,township,FALSE,55025,Dane
+5502517800,Cross Plains,Cross Plains,WI,Wisconsin,township,FALSE,55025,Dane
+5502518725,Dane,Dane,WI,Wisconsin,township,FALSE,55025,Dane
+5502519275,Deerfield,Deerfield,WI,Wisconsin,township,FALSE,55025,Dane
+5502521100,Dunkirk,Dunkirk,WI,Wisconsin,township,FALSE,55025,Dane
+5502521125,Dunn,Dunn,WI,Wisconsin,township,FALSE,55025,Dane
+5502550250,Mazomanie,Mazomanie,WI,Wisconsin,township,FALSE,55025,Dane
+5502550475,Medina,Medina,WI,Wisconsin,township,FALSE,55025,Dane
+5502551600,Middleton,Middleton,WI,Wisconsin,township,FALSE,55025,Dane
+5502554100,Montrose,Montrose,WI,Wisconsin,township,FALSE,55025,Dane
+5502560225,Oregon,Oregon,WI,Wisconsin,township,FALSE,55025,Dane
+5502562050,Perry,Perry,WI,Wisconsin,township,FALSE,55025,Dane
+5502563375,Pleasant Springs,Pleasant Springs,WI,Wisconsin,township,FALSE,55025,Dane
+5502565575,Primrose,Primrose,WI,Wisconsin,township,FALSE,55025,Dane
+5502569850,Roxbury,Roxbury,WI,Wisconsin,township,FALSE,55025,Dane
+5502570400,Rutland,Rutland,WI,Wisconsin,township,FALSE,55025,Dane
+5502575850,Springdale,Springdale,WI,Wisconsin,township,FALSE,55025,Dane
+5502575875,Springfield,Springfield,WI,Wisconsin,township,FALSE,55025,Dane
+5502578625,Sun Prairie,Sun Prairie,WI,Wisconsin,township,FALSE,55025,Dane
+5502582525,Vermont,Vermont,WI,Wisconsin,township,FALSE,55025,Dane
+5502582625,Verona,Verona,WI,Wisconsin,township,FALSE,55025,Dane
+5502582750,Vienna,Vienna,WI,Wisconsin,township,FALSE,55025,Dane
+5502586125,Westport,Westport,WI,Wisconsin,township,FALSE,55025,Dane
+5502589450,York,York,WI,Wisconsin,township,FALSE,55025,Dane
+5502703200,Ashippun,Ashippun,WI,Wisconsin,township,FALSE,55027,Dodge
+5502705925,Beaver Dam,Beaver Dam,WI,Wisconsin,township,FALSE,55027,Dodge
+5502711275,Burnett,Burnett,WI,Wisconsin,township,FALSE,55027,Dodge
+5502711850,Calamus,Calamus,WI,Wisconsin,township,FALSE,55027,Dodge
+5502714300,Chester,Chester,WI,Wisconsin,township,FALSE,55027,Dodge
+5502715925,Clyman,Clyman,WI,Wisconsin,township,FALSE,55027,Dodge
+5502723000,Elba,Elba,WI,Wisconsin,township,FALSE,55027,Dodge
+5502724000,Emmet,Emmet,WI,Wisconsin,township,FALSE,55027,Dodge
+5502727025,Fox Lake,Fox Lake,WI,Wisconsin,township,FALSE,55027,Dodge
+5502734000,Herman,Herman,WI,Wisconsin,township,FALSE,55027,Dodge
+5502736100,Hubbard,Hubbard,WI,Wisconsin,township,FALSE,55027,Dodge
+5502736650,Hustisford,Hustisford,WI,Wisconsin,township,FALSE,55027,Dodge
+5502743050,Lebanon,Lebanon,WI,Wisconsin,township,FALSE,55027,Dodge
+5502743650,Leroy,Leroy,WI,Wisconsin,township,FALSE,55027,Dodge
+5502745500,Lomira,Lomira,WI,Wisconsin,township,FALSE,55027,Dodge
+5502745975,Lowell,Lowell,WI,Wisconsin,township,FALSE,55027,Dodge
+5502759000,Oak Grove,Oak Grove,WI,Wisconsin,township,FALSE,55027,Dodge
+5502764375,Portland,Portland,WI,Wisconsin,township,FALSE,55027,Dodge
+5502769962,Rubicon,Rubicon,WI,Wisconsin,township,FALSE,55027,Dodge
+5502773575,Shields,Shields,WI,Wisconsin,township,FALSE,55027,Dodge
+5502779425,Theresa,Theresa,WI,Wisconsin,township,FALSE,55027,Dodge
+5502780525,Trenton,Trenton,WI,Wisconsin,township,FALSE,55027,Dodge
+5502785650,Westford,Westford,WI,Wisconsin,township,FALSE,55027,Dodge
+5502787225,Williamstown,Williamstown,WI,Wisconsin,township,FALSE,55027,Dodge
+5502904325,Baileys Harbor,Baileys Harbor,WI,Wisconsin,township,FALSE,55029,Door
+5502910700,Brussels,Brussels,WI,Wisconsin,township,FALSE,55029,Door
+5502915025,Clay Banks,Clay Banks,WI,Wisconsin,township,FALSE,55029,Door
+5502922875,Egg Harbor,Egg Harbor,WI,Wisconsin,township,FALSE,55029,Door
+5502926650,Forestville,Forestville,WI,Wisconsin,township,FALSE,55029,Door
+5502928300,Gardner,Gardner,WI,Wisconsin,township,FALSE,55029,Door
+5502928950,Gibraltar,Gibraltar,WI,Wisconsin,township,FALSE,55029,Door
+5502937750,Jacksonport,Jacksonport,WI,Wisconsin,township,FALSE,55029,Door
+5502943925,Liberty Grove,Liberty Grove,WI,Wisconsin,township,FALSE,55029,Door
+5502955500,Nasewaupee,Nasewaupee,WI,Wisconsin,township,FALSE,55029,Door
+5502972600,Sevastopol,Sevastopol,WI,Wisconsin,township,FALSE,55029,Door
+5502977900,Sturgeon Bay,Sturgeon Bay,WI,Wisconsin,township,FALSE,55029,Door
+5502981525,Union,Union,WI,Wisconsin,township,FALSE,55029,Door
+5502983600,Washington,Washington,WI,Wisconsin,township,FALSE,55029,Door
+5503101825,Amnicon,Amnicon,WI,Wisconsin,township,FALSE,55031,Douglas
+5503106775,Bennett,Bennett,WI,Wisconsin,township,FALSE,55031,Douglas
+5503110575,Brule,Brule,WI,Wisconsin,township,FALSE,55031,Douglas
+5503115825,Cloverland,Cloverland,WI,Wisconsin,township,FALSE,55031,Douglas
+5503118425,Dairyland,Dairyland,WI,Wisconsin,township,FALSE,55031,Douglas
+5503129925,Gordon,Gordon,WI,Wisconsin,township,FALSE,55031,Douglas
+5503133350,Hawthorne,Hawthorne,WI,Wisconsin,township,FALSE,55031,Douglas
+5503134425,Highland,Highland,WI,Wisconsin,township,FALSE,55031,Douglas
+5503141800,Lakeside,Lakeside,WI,Wisconsin,township,FALSE,55031,Douglas
+5503148725,Maple,Maple,WI,Wisconsin,township,FALSE,55031,Douglas
+5503159100,Oakland,Oakland,WI,Wisconsin,township,FALSE,55031,Douglas
+5503161250,Parkland,Parkland,WI,Wisconsin,township,FALSE,55031,Douglas
+5503174600,Solon Springs,Solon Springs,WI,Wisconsin,township,FALSE,55031,Douglas
+5503178275,Summit,Summit,WI,Wisconsin,township,FALSE,55031,Douglas
+5503178675,Superior,Superior,WI,Wisconsin,township,FALSE,55031,Douglas
+5503183512,Wascott,Wascott,WI,Wisconsin,township,FALSE,55031,Douglas
+5503316300,Colfax,Colfax,WI,Wisconsin,township,FALSE,55033,Dunn
+5503321150,Dunn,Dunn,WI,Wisconsin,township,FALSE,55033,Dunn
+5503322375,Eau Galle,Eau Galle,WI,Wisconsin,township,FALSE,55033,Dunn
+5503323350,Elk Mound,Elk Mound,WI,Wisconsin,township,FALSE,55033,Dunn
+5503330300,Grant,Grant,WI,Wisconsin,township,FALSE,55033,Dunn
+5503333400,Hay River,Hay River,WI,Wisconsin,township,FALSE,55033,Dunn
+5503346175,Lucas,Lucas,WI,Wisconsin,township,FALSE,55033,Dunn
+5503351050,Menomonie,Menomonie,WI,Wisconsin,township,FALSE,55033,Dunn
+5503356775,New Haven,New Haven,WI,Wisconsin,township,FALSE,55033,Dunn
+5503360725,Otter Creek,Otter Creek,WI,Wisconsin,township,FALSE,55033,Dunn
+5503362125,Peru,Peru,WI,Wisconsin,township,FALSE,55033,Dunn
+5503366550,Red Cedar,Red Cedar,WI,Wisconsin,township,FALSE,55033,Dunn
+5503368700,Rock Creek,Rock Creek,WI,Wisconsin,township,FALSE,55033,Dunn
+5503371425,Sand Creek,Sand Creek,WI,Wisconsin,township,FALSE,55033,Dunn
+5503373300,Sheridan,Sheridan,WI,Wisconsin,township,FALSE,55033,Dunn
+5503373375,Sherman,Sherman,WI,Wisconsin,township,FALSE,55033,Dunn
+5503375750,Spring Brook,Spring Brook,WI,Wisconsin,township,FALSE,55033,Dunn
+5503376650,Stanton,Stanton,WI,Wisconsin,township,FALSE,55033,Dunn
+5503378975,Tainter,Tainter,WI,Wisconsin,township,FALSE,55033,Dunn
+5503379775,Tiffany,Tiffany,WI,Wisconsin,township,FALSE,55033,Dunn
+5503385975,Weston,Weston,WI,Wisconsin,township,FALSE,55033,Dunn
+5503387375,Wilson,Wilson,WI,Wisconsin,township,FALSE,55033,Dunn
+5503509500,Bridge Creek,Bridge Creek,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503510625,Brunswick,Brunswick,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503515200,Clear Creek,Clear Creek,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503520800,Drammen,Drammen,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503524850,Fairchild,Fairchild,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503544350,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503546275,Ludington,Ludington,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503560750,Otter Creek,Otter Creek,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503563400,Pleasant Valley,Pleasant Valley,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503572675,Seymour,Seymour,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503581550,Union,Union,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503583612,Washington,Washington,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503587400,Wilson,Wilson,WI,Wisconsin,township,FALSE,55035,Eau Claire
+5503703875,Aurora,Aurora,WI,Wisconsin,township,FALSE,55037,Florence
+5503716550,Commonwealth,Commonwealth,WI,Wisconsin,township,FALSE,55037,Florence
+5503725575,Fence,Fence,WI,Wisconsin,township,FALSE,55037,Florence
+5503725675,Fern,Fern,WI,Wisconsin,township,FALSE,55037,Florence
+5503726200,Florence,Florence,WI,Wisconsin,township,FALSE,55037,Florence
+5503735600,Homestead,Homestead,WI,Wisconsin,township,FALSE,55037,Florence
+5503745625,Long Lake,Long Lake,WI,Wisconsin,township,FALSE,55037,Florence
+5503779975,Tipler,Tipler,WI,Wisconsin,township,FALSE,55037,Florence
+5503901525,Alto,Alto,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503903150,Ashford,Ashford,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503903750,Auburn,Auburn,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503911600,Byron,Byron,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503912075,Calumet,Calumet,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503922500,Eden,Eden,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503923150,Eldorado,Eldorado,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503924050,Empire,Empire,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503926300,Fond du Lac,Fond du Lac,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503926450,Forest,Forest,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503927975,Friendship,Friendship,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503942125,Lamartine,Lamartine,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503949650,Marshfield,Marshfield,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503951450,Metomen,Metomen,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503958925,Oakfield,Oakfield,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503960425,Osceola,Osceola,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503968200,Ripon,Ripon,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503969550,Rosendale,Rosendale,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503976250,Springvale,Springvale,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503979125,Taycheedah,Taycheedah,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5503984450,Waupun,Waupun,WI,Wisconsin,township,FALSE,55039,Fond du Lac
+5504101625,Alvin,Alvin,WI,Wisconsin,township,FALSE,55041,Forest
+5504102625,Argonne,Argonne,WI,Wisconsin,township,FALSE,55041,Forest
+5504102950,Armstrong Creek,Armstrong Creek,WI,Wisconsin,township,FALSE,55041,Forest
+5504107950,Blackwell,Blackwell,WI,Wisconsin,township,FALSE,55041,Forest
+5504113125,Caswell,Caswell,WI,Wisconsin,township,FALSE,55041,Forest
+5504117450,Crandon,Crandon,WI,Wisconsin,township,FALSE,55041,Forest
+5504127600,Freedom,Freedom,WI,Wisconsin,township,FALSE,55041,Forest
+5504134650,Hiles,Hiles,WI,Wisconsin,township,FALSE,55041,Forest
+5504142500,Laona,Laona,WI,Wisconsin,township,FALSE,55041,Forest
+5504144375,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55041,Forest
+5504155575,Nashville,Nashville,WI,Wisconsin,township,FALSE,55041,Forest
+5504164050,Popple River,Popple River,WI,Wisconsin,township,FALSE,55041,Forest
+5504169625,Ross,Ross,WI,Wisconsin,township,FALSE,55041,Forest
+5504183025,Wabeno,Wabeno,WI,Wisconsin,township,FALSE,55041,Forest
+5504306100,Beetown,Beetown,WI,Wisconsin,township,FALSE,55043,Grant
+5504308400,Bloomington,Bloomington,WI,Wisconsin,township,FALSE,55043,Grant
+5504308875,Boscobel,Boscobel,WI,Wisconsin,township,FALSE,55043,Grant
+5504313075,Cassville,Cassville,WI,Wisconsin,township,FALSE,55043,Grant
+5504313100,Castle Rock,Castle Rock,WI,Wisconsin,township,FALSE,55043,Grant
+5504315500,Clifton,Clifton,WI,Wisconsin,township,FALSE,55043,Grant
+5504323400,Ellenboro,Ellenboro,WI,Wisconsin,township,FALSE,55043,Grant
+5504325625,Fennimore,Fennimore,WI,Wisconsin,township,FALSE,55043,Grant
+5504329525,Glen Haven,Glen Haven,WI,Wisconsin,township,FALSE,55043,Grant
+5504332825,Harrison,Harrison,WI,Wisconsin,township,FALSE,55043,Grant
+5504333525,Hazel Green,Hazel Green,WI,Wisconsin,township,FALSE,55043,Grant
+5504334300,Hickory Grove,Hickory Grove,WI,Wisconsin,township,FALSE,55043,Grant
+5504337800,Jamestown,Jamestown,WI,Wisconsin,township,FALSE,55043,Grant
+5504343825,Liberty,Liberty,WI,Wisconsin,township,FALSE,55043,Grant
+5504344050,Lima,Lima,WI,Wisconsin,township,FALSE,55043,Grant
+5504345025,Little Grant,Little Grant,WI,Wisconsin,township,FALSE,55043,Grant
+5504349350,Marion,Marion,WI,Wisconsin,township,FALSE,55043,Grant
+5504352150,Millville,Millville,WI,Wisconsin,township,FALSE,55043,Grant
+5504354700,Mount Hope,Mount Hope,WI,Wisconsin,township,FALSE,55043,Grant
+5504354775,Mount Ida,Mount Ida,WI,Wisconsin,township,FALSE,55043,Grant
+5504355225,Muscoda,Muscoda,WI,Wisconsin,township,FALSE,55043,Grant
+5504358125,North Lancaster,North Lancaster,WI,Wisconsin,township,FALSE,55043,Grant
+5504361150,Paris,Paris,WI,Wisconsin,township,FALSE,55043,Grant
+5504361450,Patch Grove,Patch Grove,WI,Wisconsin,township,FALSE,55043,Grant
+5504363275,Platteville,Platteville,WI,Wisconsin,township,FALSE,55043,Grant
+5504364650,Potosi,Potosi,WI,Wisconsin,township,FALSE,55043,Grant
+5504374450,Smelser,Smelser,WI,Wisconsin,township,FALSE,55043,Grant
+5504375075,South Lancaster,South Lancaster,WI,Wisconsin,township,FALSE,55043,Grant
+5504383900,Waterloo,Waterloo,WI,Wisconsin,township,FALSE,55043,Grant
+5504384075,Watterstown,Watterstown,WI,Wisconsin,township,FALSE,55043,Grant
+5504387800,Wingville,Wingville,WI,Wisconsin,township,FALSE,55043,Grant
+5504388850,Woodman,Woodman,WI,Wisconsin,township,FALSE,55043,Grant
+5504389250,Wyalusing,Wyalusing,WI,Wisconsin,township,FALSE,55043,Grant
+5504500325,Adams,Adams,WI,Wisconsin,township,FALSE,55045,Green
+5504500775,Albany,Albany,WI,Wisconsin,township,FALSE,55045,Green
+5504510100,Brooklyn,Brooklyn,WI,Wisconsin,township,FALSE,55045,Green
+5504511725,Cadiz,Cadiz,WI,Wisconsin,township,FALSE,55045,Green
+5504515000,Clarno,Clarno,WI,Wisconsin,township,FALSE,55045,Green
+5504519075,Decatur,Decatur,WI,Wisconsin,township,FALSE,55045,Green
+5504524725,Exeter,Exeter,WI,Wisconsin,township,FALSE,55045,Green
+5504537875,Jefferson,Jefferson,WI,Wisconsin,township,FALSE,55045,Green
+5504538550,Jordan,Jordan,WI,Wisconsin,township,FALSE,55045,Green
+5504553775,Monroe,Monroe,WI,Wisconsin,township,FALSE,55045,Green
+5504554850,Mount Pleasant,Mount Pleasant,WI,Wisconsin,township,FALSE,55045,Green
+5504556725,New Glarus,New Glarus,WI,Wisconsin,township,FALSE,55045,Green
+5504576075,Spring Grove,Spring Grove,WI,Wisconsin,township,FALSE,55045,Green
+5504578875,Sylvester,Sylvester,WI,Wisconsin,township,FALSE,55045,Green
+5504583625,Washington,Washington,WI,Wisconsin,township,FALSE,55045,Green
+5504589475,York,York,WI,Wisconsin,township,FALSE,55045,Green
+5504706950,Berlin,Berlin,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504710125,Brooklyn,Brooklyn,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504731350,Green Lake,Green Lake,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504739775,Kingston,Kingston,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504746875,Mackford,Mackford,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504748400,Manchester,Manchester,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504749525,Marquette,Marquette,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504765625,Princeton,Princeton,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504770925,St. Marie,St. Marie,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504772525,Seneca,Seneca,WI,Wisconsin,township,FALSE,55047,Green Lake
+5504902575,Arena,Arena,WI,Wisconsin,township,FALSE,55049,Iowa
+5504909600,Brigham,Brigham,WI,Wisconsin,township,FALSE,55049,Iowa
+5504915875,Clyde,Clyde,WI,Wisconsin,township,FALSE,55049,Iowa
+5504920375,Dodgeville,Dodgeville,WI,Wisconsin,township,FALSE,55049,Iowa
+5504922525,Eden,Eden,WI,Wisconsin,township,FALSE,55049,Iowa
+5504934475,Highland,Highland,WI,Wisconsin,township,FALSE,55049,Iowa
+5504944650,Linden,Linden,WI,Wisconsin,township,FALSE,55049,Iowa
+5504951725,Mifflin,Mifflin,WI,Wisconsin,township,FALSE,55049,Iowa
+5504953125,Mineral Point,Mineral Point,WI,Wisconsin,township,FALSE,55049,Iowa
+5504954425,Moscow,Moscow,WI,Wisconsin,township,FALSE,55049,Iowa
+5504965700,Pulaski,Pulaski,WI,Wisconsin,township,FALSE,55049,Iowa
+5504967900,Ridgeway,Ridgeway,WI,Wisconsin,township,FALSE,55049,Iowa
+5504983150,Waldwick,Waldwick,WI,Wisconsin,township,FALSE,55049,Iowa
+5504989350,Wyoming,Wyoming,WI,Wisconsin,township,FALSE,55049,Iowa
+5505101925,Anderson,Anderson,WI,Wisconsin,township,FALSE,55051,Iron
+5505112525,Carey,Carey,WI,Wisconsin,township,FALSE,55051,Iron
+5505131875,Gurney,Gurney,WI,Wisconsin,township,FALSE,55051,Iron
+5505139625,Kimball,Kimball,WI,Wisconsin,township,FALSE,55051,Iron
+5505140075,Knight,Knight,WI,Wisconsin,township,FALSE,55051,Iron
+5505151200,Mercer,Mercer,WI,Wisconsin,township,FALSE,55051,Iron
+5505159850,Oma,Oma,WI,Wisconsin,township,FALSE,55051,Iron
+5505161825,Pence,Pence,WI,Wisconsin,township,FALSE,55051,Iron
+5505171875,Saxon,Saxon,WI,Wisconsin,township,FALSE,55051,Iron
+5505173400,Sherman,Sherman,WI,Wisconsin,township,FALSE,55051,Iron
+5505300350,Adams,Adams,WI,Wisconsin,township,FALSE,55053,Jackson
+5505300900,Albion,Albion,WI,Wisconsin,township,FALSE,55053,Jackson
+5505301275,Alma,Alma,WI,Wisconsin,township,FALSE,55053,Jackson
+5505305550,Bear Bluff,Bear Bluff,WI,Wisconsin,township,FALSE,55053,Jackson
+5505309900,Brockway,Brockway,WI,Wisconsin,township,FALSE,55053,Jackson
+5505314800,City Point,City Point,WI,Wisconsin,township,FALSE,55053,Jackson
+5505315375,Cleveland,Cleveland,WI,Wisconsin,township,FALSE,55053,Jackson
+5505318075,Curran,Curran,WI,Wisconsin,township,FALSE,55053,Jackson
+5505327225,Franklin,Franklin,WI,Wisconsin,township,FALSE,55053,Jackson
+5505328250,Garden Valley,Garden Valley,WI,Wisconsin,township,FALSE,55053,Jackson
+5505328325,Garfield,Garfield,WI,Wisconsin,township,FALSE,55053,Jackson
+5505335100,Hixton,Hixton,WI,Wisconsin,township,FALSE,55053,Jackson
+5505337275,Irving,Irving,WI,Wisconsin,township,FALSE,55053,Jackson
+5505340000,Knapp,Knapp,WI,Wisconsin,township,FALSE,55053,Jackson
+5505340325,Komensky,Komensky,WI,Wisconsin,township,FALSE,55053,Jackson
+5505348425,Manchester,Manchester,WI,Wisconsin,township,FALSE,55053,Jackson
+5505350775,Melrose,Melrose,WI,Wisconsin,township,FALSE,55053,Jackson
+5505352050,Millston,Millston,WI,Wisconsin,township,FALSE,55053,Jackson
+5505357775,North Bend,North Bend,WI,Wisconsin,township,FALSE,55053,Jackson
+5505357975,Northfield,Northfield,WI,Wisconsin,township,FALSE,55053,Jackson
+5505375900,Springfield,Springfield,WI,Wisconsin,township,FALSE,55053,Jackson
+5505504125,Aztalan,Aztalan,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505516225,Cold Spring,Cold Spring,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505516650,Concord,Concord,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505525300,Farmington,Farmington,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505533700,Hebron,Hebron,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505537600,Ixonia,Ixonia,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505537925,Jefferson,Jefferson,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505540375,Koshkonong,Koshkonong,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505541700,Lake Mills,Lake Mills,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505551850,Milford,Milford,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505559125,Oakland,Oakland,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505561050,Palmyra,Palmyra,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505578200,Sullivan,Sullivan,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505578475,Sumner,Sumner,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505583950,Waterloo,Waterloo,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505584000,Watertown,Watertown,WI,Wisconsin,township,FALSE,55055,Jefferson
+5505702850,Armenia,Armenia,WI,Wisconsin,township,FALSE,55057,Juneau
+5505715225,Clearfield,Clearfield,WI,Wisconsin,township,FALSE,55057,Juneau
+5505718225,Cutler,Cutler,WI,Wisconsin,township,FALSE,55057,Juneau
+5505725850,Finley,Finley,WI,Wisconsin,township,FALSE,55057,Juneau
+5505726825,Fountain,Fountain,WI,Wisconsin,township,FALSE,55057,Juneau
+5505728850,Germantown,Germantown,WI,Wisconsin,township,FALSE,55057,Juneau
+5505739575,Kildare,Kildare,WI,Wisconsin,township,FALSE,55057,Juneau
+5505739800,Kingston,Kingston,WI,Wisconsin,township,FALSE,55057,Juneau
+5505743300,Lemonweir,Lemonweir,WI,Wisconsin,township,FALSE,55057,Juneau
+5505744675,Lindina,Lindina,WI,Wisconsin,township,FALSE,55057,Juneau
+5505744825,Lisbon,Lisbon,WI,Wisconsin,township,FALSE,55057,Juneau
+5505746525,Lyndon,Lyndon,WI,Wisconsin,township,FALSE,55057,Juneau
+5505749375,Marion,Marion,WI,Wisconsin,township,FALSE,55057,Juneau
+5505755725,Necedah,Necedah,WI,Wisconsin,township,FALSE,55057,Juneau
+5505760150,Orange,Orange,WI,Wisconsin,township,FALSE,55057,Juneau
+5505763650,Plymouth,Plymouth,WI,Wisconsin,township,FALSE,55057,Juneau
+5505772625,Seven Mile Creek,Seven Mile Creek,WI,Wisconsin,township,FALSE,55057,Juneau
+5505778300,Summit,Summit,WI,Wisconsin,township,FALSE,55057,Juneau
+5505788525,Wonewoc,Wonewoc,WI,Wisconsin,township,FALSE,55057,Juneau
+5505909635,Brighton,Brighton,WI,Wisconsin,township,FALSE,55059,Kenosha
+5505961175,Paris,Paris,WI,Wisconsin,township,FALSE,55059,Kenosha
+5505966125,Randall,Randall,WI,Wisconsin,township,FALSE,55059,Kenosha
+5505974650,Somers,Somers,WI,Wisconsin,township,FALSE,55059,Kenosha
+5505986500,Wheatland,Wheatland,WI,Wisconsin,township,FALSE,55059,Kenosha
+5506100600,Ahnapee,Ahnapee,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506112575,Carlton,Carlton,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506112875,Casco,Casco,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506127250,Franklin,Franklin,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506144425,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506146425,Luxemburg,Luxemburg,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506154050,Montpelier,Montpelier,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506162625,Pierce,Pierce,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506166700,Red River,Red River,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506185775,West Kewaunee,West Kewaunee,WI,Wisconsin,township,FALSE,55061,Kewaunee
+5506304575,Bangor,Bangor,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506304825,Barre,Barre,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506311300,Burns,Burns,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506312300,Campbell,Campbell,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506325325,Farmington,Farmington,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506331150,Greenfield,Greenfield,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506332275,Hamilton,Hamilton,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506335350,Holland,Holland,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506350400,Medary,Medary,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506359950,Onalaska,Onalaska,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506373125,Shelby,Shelby,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506383650,Washington,Washington,WI,Wisconsin,township,FALSE,55063,La Crosse
+5506502675,Argyle,Argyle,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506506450,Belmont,Belmont,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506506850,Benton,Benton,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506508100,Blanchard,Blanchard,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506518900,Darlington,Darlington,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506523262,Elk Grove,Elk Grove,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506525475,Fayette,Fayette,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506530600,Gratiot,Gratiot,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506539125,Kendall,Kendall,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506542175,Lamont,Lamont,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506554025,Monticello,Monticello,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506556625,New Diggings,New Diggings,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506572700,Seymour,Seymour,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506573850,Shullsburg,Shullsburg,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506584850,Wayne,Wayne,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506586800,White Oak Springs,White Oak Springs,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506587275,Willow Springs,Willow Springs,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506588050,Wiota,Wiota,WI,Wisconsin,township,FALSE,55065,Lafayette
+5506700225,Ackley,Ackley,WI,Wisconsin,township,FALSE,55067,Langlade
+5506700625,Ainsworth,Ainsworth,WI,Wisconsin,township,FALSE,55067,Langlade
+5506702275,Antigo,Antigo,WI,Wisconsin,township,FALSE,55067,Langlade
+5506723050,Elcho,Elcho,WI,Wisconsin,township,FALSE,55067,Langlade
+5506724575,Evergreen,Evergreen,WI,Wisconsin,township,FALSE,55067,Langlade
+5506742425,Langlade,Langlade,WI,Wisconsin,township,FALSE,55067,Langlade
+5506756200,Neva,Neva,WI,Wisconsin,township,FALSE,55067,Langlade
+5506758700,Norwood,Norwood,WI,Wisconsin,township,FALSE,55067,Langlade
+5506761375,Parrish,Parrish,WI,Wisconsin,township,FALSE,55067,Langlade
+5506761525,Peck,Peck,WI,Wisconsin,township,FALSE,55067,Langlade
+5506763825,Polar,Polar,WI,Wisconsin,township,FALSE,55067,Langlade
+5506765550,Price,Price,WI,Wisconsin,township,FALSE,55067,Langlade
+5506769175,Rolling,Rolling,WI,Wisconsin,township,FALSE,55067,Langlade
+5506778325,Summit,Summit,WI,Wisconsin,township,FALSE,55067,Langlade
+5506781950,Upham,Upham,WI,Wisconsin,township,FALSE,55067,Langlade
+5506782825,Vilas,Vilas,WI,Wisconsin,township,FALSE,55067,Langlade
+5506788450,Wolf River,Wolf River,WI,Wisconsin,township,FALSE,55067,Langlade
+5506907500,Birch,Birch,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506909225,Bradley,Bradley,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506917125,Corning,Corning,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506932650,Harding,Harding,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506932875,Harrison,Harrison,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506939675,King,King,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506951275,Merrill,Merrill,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506962950,Pine River,Pine River,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506968825,Rock Falls,Rock Falls,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506970325,Russell,Russell,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506972100,Schley,Schley,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506972300,Scott,Scott,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506974250,Skanawan,Skanawan,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506974725,Somo,Somo,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506980150,Tomahawk,Tomahawk,WI,Wisconsin,township,FALSE,55069,Lincoln
+5506987425,Wilson,Wilson,WI,Wisconsin,township,FALSE,55069,Lincoln
+5507113237,Cato,Cato,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507113750,Centerville,Centerville,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507116950,Cooperstown,Cooperstown,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507122275,Eaton,Eaton,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507127275,Franklin,Franklin,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507128975,Gibson,Gibson,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507140425,Kossuth,Kossuth,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507143850,Liberty,Liberty,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507148525,Manitowoc,Manitowoc,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507148575,Manitowoc Rapids,Manitowoc Rapids,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507148875,Maple Grove,Maple Grove,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507150625,Meeme,Meeme,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507153350,Mishicot,Mishicot,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507157200,Newton,Newton,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507168925,Rockland,Rockland,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507172075,Schleswig,Schleswig,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507181300,Two Creeks,Two Creeks,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507181350,Two Rivers,Two Rivers,WI,Wisconsin,township,FALSE,55071,Manitowoc
+5507306875,Bergen,Bergen,WI,Wisconsin,township,FALSE,55073,Marathon
+5507306975,Berlin,Berlin,WI,Wisconsin,township,FALSE,55073,Marathon
+5507307000,Bern,Bern,WI,Wisconsin,township,FALSE,55073,Marathon
+5507307125,Bevent,Bevent,WI,Wisconsin,township,FALSE,55073,Marathon
+5507309650,Brighton,Brighton,WI,Wisconsin,township,FALSE,55073,Marathon
+5507312975,Cassel,Cassel,WI,Wisconsin,township,FALSE,55073,Marathon
+5507315425,Cleveland,Cleveland,WI,Wisconsin,township,FALSE,55073,Marathon
+5507318950,Day,Day,WI,Wisconsin,township,FALSE,55073,Marathon
+5507322025,Easton,Easton,WI,Wisconsin,township,FALSE,55073,Marathon
+5507322425,Eau Pleine,Eau Pleine,WI,Wisconsin,township,FALSE,55073,Marathon
+5507323100,Elderon,Elderon,WI,Wisconsin,township,FALSE,55073,Marathon
+5507324025,Emmet,Emmet,WI,Wisconsin,township,FALSE,55073,Marathon
+5507327150,Frankfort,Frankfort,WI,Wisconsin,township,FALSE,55073,Marathon
+5507327450,Franzen,Franzen,WI,Wisconsin,township,FALSE,55073,Marathon
+5507331450,Green Valley,Green Valley,WI,Wisconsin,township,FALSE,55073,Marathon
+5507331800,Guenther,Guenther,WI,Wisconsin,township,FALSE,55073,Marathon
+5507332150,Halsey,Halsey,WI,Wisconsin,township,FALSE,55073,Marathon
+5507332200,Hamburg,Hamburg,WI,Wisconsin,township,FALSE,55073,Marathon
+5507332900,Harrison,Harrison,WI,Wisconsin,township,FALSE,55073,Marathon
+5507334225,Hewitt,Hewitt,WI,Wisconsin,township,FALSE,55073,Marathon
+5507335500,Holton,Holton,WI,Wisconsin,township,FALSE,55073,Marathon
+5507336325,Hull,Hull,WI,Wisconsin,township,FALSE,55073,Marathon
+5507338300,Johnson,Johnson,WI,Wisconsin,township,FALSE,55073,Marathon
+5507340150,Knowlton,Knowlton,WI,Wisconsin,township,FALSE,55073,Marathon
+5507346975,McMillan,McMillan,WI,Wisconsin,township,FALSE,55073,Marathon
+5507349075,Marathon,Marathon,WI,Wisconsin,township,FALSE,55073,Marathon
+5507354525,Mosinee,Mosinee,WI,Wisconsin,township,FALSE,55073,Marathon
+5507357600,Norrie,Norrie,WI,Wisconsin,township,FALSE,55073,Marathon
+5507363500,Plover,Plover,WI,Wisconsin,township,FALSE,55073,Marathon
+5507366950,Reid,Reid,WI,Wisconsin,township,FALSE,55073,Marathon
+5507367250,Rib Falls,Rib Falls,WI,Wisconsin,township,FALSE,55073,Marathon
+5507367950,Rietbrock,Rietbrock,WI,Wisconsin,township,FALSE,55073,Marathon
+5507368075,Ringle,Ringle,WI,Wisconsin,township,FALSE,55073,Marathon
+5507375425,Spencer,Spencer,WI,Wisconsin,township,FALSE,55073,Marathon
+5507377150,Stettin,Stettin,WI,Wisconsin,township,FALSE,55073,Marathon
+5507379350,Texas,Texas,WI,Wisconsin,township,FALSE,55073,Marathon
+5507384500,Wausau,Wausau,WI,Wisconsin,township,FALSE,55073,Marathon
+5507386050,Weston,Weston,WI,Wisconsin,township,FALSE,55073,Marathon
+5507387025,Wien,Wien,WI,Wisconsin,township,FALSE,55073,Marathon
+5507501675,Amberg,Amberg,WI,Wisconsin,township,FALSE,55075,Marinette
+5507503525,Athelstane,Athelstane,WI,Wisconsin,township,FALSE,55075,Marinette
+5507505800,Beaver,Beaver,WI,Wisconsin,township,FALSE,55075,Marinette
+5507506000,Beecher,Beecher,WI,Wisconsin,township,FALSE,55075,Marinette
+5507521000,Dunbar,Dunbar,WI,Wisconsin,township,FALSE,55075,Marinette
+5507529775,Goodman,Goodman,WI,Wisconsin,township,FALSE,55075,Marinette
+5507531725,Grover,Grover,WI,Wisconsin,township,FALSE,55075,Marinette
+5507541075,Lake,Lake,WI,Wisconsin,township,FALSE,55075,Marinette
+5507551537,Middle Inlet,Middle Inlet,WI,Wisconsin,township,FALSE,55075,Marinette
+5507557350,Niagara,Niagara,WI,Wisconsin,township,FALSE,55075,Marinette
+5507561775,Pembine,Pembine,WI,Wisconsin,township,FALSE,55075,Marinette
+5507562200,Peshtigo,Peshtigo,WI,Wisconsin,township,FALSE,55075,Marinette
+5507564275,Porterfield,Porterfield,WI,Wisconsin,township,FALSE,55075,Marinette
+5507564775,Pound,Pound,WI,Wisconsin,township,FALSE,55075,Marinette
+5507573975,Silver Cliff,Silver Cliff,WI,Wisconsin,township,FALSE,55075,Marinette
+5507577000,Stephenson,Stephenson,WI,Wisconsin,township,FALSE,55075,Marinette
+5507583050,Wagner,Wagner,WI,Wisconsin,township,FALSE,55075,Marinette
+5507584550,Wausaukee,Wausaukee,WI,Wisconsin,township,FALSE,55075,Marinette
+5507711050,Buffalo,Buffalo,WI,Wisconsin,township,FALSE,55077,Marquette
+5507717900,Crystal Lake,Crystal Lake,WI,Wisconsin,township,FALSE,55077,Marquette
+5507720525,Douglas,Douglas,WI,Wisconsin,township,FALSE,55077,Marquette
+5507732775,Harris,Harris,WI,Wisconsin,township,FALSE,55077,Marquette
+5507750350,Mecan,Mecan,WI,Wisconsin,township,FALSE,55077,Marquette
+5507753900,Montello,Montello,WI,Wisconsin,township,FALSE,55077,Marquette
+5507754600,Moundville,Moundville,WI,Wisconsin,township,FALSE,55077,Marquette
+5507756150,Neshkoro,Neshkoro,WI,Wisconsin,township,FALSE,55077,Marquette
+5507757225,Newton,Newton,WI,Wisconsin,township,FALSE,55077,Marquette
+5507760900,Oxford,Oxford,WI,Wisconsin,township,FALSE,55077,Marquette
+5507760962,Packwaukee,Packwaukee,WI,Wisconsin,township,FALSE,55077,Marquette
+5507773600,Shields,Shields,WI,Wisconsin,township,FALSE,55077,Marquette
+5507775925,Springfield,Springfield,WI,Wisconsin,township,FALSE,55077,Marquette
+5507785600,Westfield,Westfield,WI,Wisconsin,township,FALSE,55077,Marquette
+5507850975,Menominee,Menominee,WI,Wisconsin,township,FALSE,55078,Menominee
+5508100475,Adrian,Adrian,WI,Wisconsin,township,FALSE,55081,Monroe
+5508102025,Angelo,Angelo,WI,Wisconsin,township,FALSE,55081,Monroe
+5508111625,Byron,Byron,WI,Wisconsin,township,FALSE,55081,Monroe
+5508115550,Clifton,Clifton,WI,Wisconsin,township,FALSE,55081,Monroe
+5508129450,Glendale,Glendale,WI,Wisconsin,township,FALSE,55081,Monroe
+5508130325,Grant,Grant,WI,Wisconsin,township,FALSE,55081,Monroe
+5508131225,Greenfield,Greenfield,WI,Wisconsin,township,FALSE,55081,Monroe
+5508137950,Jefferson,Jefferson,WI,Wisconsin,township,FALSE,55081,Monroe
+5508140925,Lafayette,Lafayette,WI,Wisconsin,township,FALSE,55081,Monroe
+5508141000,La Grange,La Grange,WI,Wisconsin,township,FALSE,55081,Monroe
+5508143475,Leon,Leon,WI,Wisconsin,township,FALSE,55081,Monroe
+5508144450,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55081,Monroe
+5508144975,Little Falls,Little Falls,WI,Wisconsin,township,FALSE,55081,Monroe
+5508156950,New Lyme,New Lyme,WI,Wisconsin,township,FALSE,55081,Monroe
+5508158875,Oakdale,Oakdale,WI,Wisconsin,township,FALSE,55081,Monroe
+5508164425,Portland,Portland,WI,Wisconsin,township,FALSE,55081,Monroe
+5508167850,Ridgeville,Ridgeville,WI,Wisconsin,township,FALSE,55081,Monroe
+5508172325,Scott,Scott,WI,Wisconsin,township,FALSE,55081,Monroe
+5508173150,Sheldon,Sheldon,WI,Wisconsin,township,FALSE,55081,Monroe
+5508175350,Sparta,Sparta,WI,Wisconsin,township,FALSE,55081,Monroe
+5508180100,Tomah,Tomah,WI,Wisconsin,township,FALSE,55081,Monroe
+5508185125,Wellington,Wellington,WI,Wisconsin,township,FALSE,55081,Monroe
+5508185150,Wells,Wells,WI,Wisconsin,township,FALSE,55081,Monroe
+5508187550,Wilton,Wilton,WI,Wisconsin,township,FALSE,55081,Monroe
+5508300175,Abrams,Abrams,WI,Wisconsin,township,FALSE,55083,Oconto
+5508304275,Bagley,Bagley,WI,Wisconsin,township,FALSE,55083,Oconto
+5508309375,Brazeau,Brazeau,WI,Wisconsin,township,FALSE,55083,Oconto
+5508309425,Breed,Breed,WI,Wisconsin,township,FALSE,55083,Oconto
+5508314125,Chase,Chase,WI,Wisconsin,township,FALSE,55083,Oconto
+5508320475,Doty,Doty,WI,Wisconsin,township,FALSE,55083,Oconto
+5508329075,Gillett,Gillett,WI,Wisconsin,township,FALSE,55083,Oconto
+5508335925,How,How,WI,Wisconsin,township,FALSE,55083,Oconto
+5508342075,Lakewood,Lakewood,WI,Wisconsin,township,FALSE,55083,Oconto
+5508343350,Lena,Lena,WI,Wisconsin,township,FALSE,55083,Oconto
+5508345175,Little River,Little River,WI,Wisconsin,township,FALSE,55083,Oconto
+5508345275,Little Suamico,Little Suamico,WI,Wisconsin,township,FALSE,55083,Oconto
+5508349000,Maple Valley,Maple Valley,WI,Wisconsin,township,FALSE,55083,Oconto
+5508354200,Morgan,Morgan,WI,Wisconsin,township,FALSE,55083,Oconto
+5508354630,Mountain,Mountain,WI,Wisconsin,township,FALSE,55083,Oconto
+5508359375,Oconto,Oconto,WI,Wisconsin,township,FALSE,55083,Oconto
+5508359425,Oconto Falls,Oconto Falls,WI,Wisconsin,township,FALSE,55083,Oconto
+5508361900,Pensaukee,Pensaukee,WI,Wisconsin,township,FALSE,55083,Oconto
+5508368400,Riverview,Riverview,WI,Wisconsin,township,FALSE,55083,Oconto
+5508376450,Spruce,Spruce,WI,Wisconsin,township,FALSE,55083,Oconto
+5508377300,Stiles,Stiles,WI,Wisconsin,township,FALSE,55083,Oconto
+5508380325,Townsend,Townsend,WI,Wisconsin,township,FALSE,55083,Oconto
+5508381475,Underhill,Underhill,WI,Wisconsin,township,FALSE,55083,Oconto
+5508513025,Cassian,Cassian,WI,Wisconsin,township,FALSE,55085,Oneida
+5508517625,Crescent,Crescent,WI,Wisconsin,township,FALSE,55085,Oneida
+5508524125,Enterprise,Enterprise,WI,Wisconsin,township,FALSE,55085,Oneida
+5508533575,Hazelhurst,Hazelhurst,WI,Wisconsin,township,FALSE,55085,Oneida
+5508541887,Lake Tomahawk,Lake Tomahawk,WI,Wisconsin,township,FALSE,55085,Oneida
+5508545150,Little Rice,Little Rice,WI,Wisconsin,township,FALSE,55085,Oneida
+5508546650,Lynne,Lynne,WI,Wisconsin,township,FALSE,55085,Oneida
+5508553225,Minocqua,Minocqua,WI,Wisconsin,township,FALSE,55085,Oneida
+5508553662,Monico,Monico,WI,Wisconsin,township,FALSE,55085,Oneida
+5508556425,Newbold,Newbold,WI,Wisconsin,township,FALSE,55085,Oneida
+5508557450,Nokomis,Nokomis,WI,Wisconsin,township,FALSE,55085,Oneida
+5508561625,Pelican,Pelican,WI,Wisconsin,township,FALSE,55085,Oneida
+5508562600,Piehl,Piehl,WI,Wisconsin,township,FALSE,55085,Oneida
+5508562925,Pine Lake,Pine Lake,WI,Wisconsin,township,FALSE,55085,Oneida
+5508572125,Schoepke,Schoepke,WI,Wisconsin,township,FALSE,55085,Oneida
+5508576975,Stella,Stella,WI,Wisconsin,township,FALSE,55085,Oneida
+5508578075,Sugar Camp,Sugar Camp,WI,Wisconsin,township,FALSE,55085,Oneida
+5508579700,Three Lakes,Three Lakes,WI,Wisconsin,township,FALSE,55085,Oneida
+5508588625,Woodboro,Woodboro,WI,Wisconsin,township,FALSE,55085,Oneida
+5508588950,Woodruff,Woodruff,WI,Wisconsin,township,FALSE,55085,Oneida
+5508707750,Black Creek,Black Creek,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508708975,Bovina,Bovina,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508710750,Buchanan,Buchanan,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508713600,Center,Center,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508714750,Cicero,Cicero,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508718525,Dale,Dale,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508719200,Deer Creek,Deer Creek,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508723425,Ellington,Ellington,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508727650,Freedom,Freedom,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508730075,Grand Chute,Grand Chute,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508735825,Hortonia,Hortonia,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508738825,Kaukauna,Kaukauna,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508743875,Liberty,Liberty,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508748250,Maine,Maine,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508748775,Maple Creek,Maple Creek,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508760000,Oneida,Oneida,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508760400,Osborn,Osborn,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508772750,Seymour,Seymour,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508782400,Vandenbroek,Vandenbroek,WI,Wisconsin,township,FALSE,55087,Outagamie
+5508906175,Belgium,Belgium,WI,Wisconsin,township,FALSE,55089,Ozaukee
+5508913400,Cedarburg,Cedarburg,WI,Wisconsin,township,FALSE,55089,Ozaukee
+5508927575,Fredonia,Fredonia,WI,Wisconsin,township,FALSE,55089,Ozaukee
+5508930025,Grafton,Grafton,WI,Wisconsin,township,FALSE,55089,Ozaukee
+5508964475,Port Washington,Port Washington,WI,Wisconsin,township,FALSE,55089,Ozaukee
+5508971725,Saukville,Saukville,WI,Wisconsin,township,FALSE,55089,Ozaukee
+5509100800,Albany,Albany,WI,Wisconsin,township,FALSE,55091,Pepin
+5509121250,Durand,Durand,WI,Wisconsin,township,FALSE,55091,Pepin
+5509127175,Frankfort,Frankfort,WI,Wisconsin,township,FALSE,55091,Pepin
+5509144075,Lima,Lima,WI,Wisconsin,township,FALSE,55091,Pepin
+5509161950,Pepin,Pepin,WI,Wisconsin,township,FALSE,55091,Pepin
+5509177500,Stockholm,Stockholm,WI,Wisconsin,township,FALSE,55091,Pepin
+5509184025,Waterville,Waterville,WI,Wisconsin,township,FALSE,55091,Pepin
+5509184100,Waubeek,Waubeek,WI,Wisconsin,township,FALSE,55091,Pepin
+5509315575,Clifton,Clifton,WI,Wisconsin,township,FALSE,55093,Pierce
+5509320150,Diamond Bluff,Diamond Bluff,WI,Wisconsin,township,FALSE,55093,Pierce
+5509323550,Ellsworth,Ellsworth,WI,Wisconsin,township,FALSE,55093,Pierce
+5509323775,El Paso,El Paso,WI,Wisconsin,township,FALSE,55093,Pierce
+5509329150,Gilman,Gilman,WI,Wisconsin,township,FALSE,55093,Pierce
+5509333050,Hartland,Hartland,WI,Wisconsin,township,FALSE,55093,Pierce
+5509337350,Isabelle,Isabelle,WI,Wisconsin,township,FALSE,55093,Pierce
+5509348200,Maiden Rock,Maiden Rock,WI,Wisconsin,township,FALSE,55093,Pierce
+5509349775,Martell,Martell,WI,Wisconsin,township,FALSE,55093,Pierce
+5509359025,Oak Grove,Oak Grove,WI,Wisconsin,township,FALSE,55093,Pierce
+5509368300,River Falls,River Falls,WI,Wisconsin,township,FALSE,55093,Pierce
+5509368775,Rock Elm,Rock Elm,WI,Wisconsin,township,FALSE,55093,Pierce
+5509371150,Salem,Salem,WI,Wisconsin,township,FALSE,55093,Pierce
+5509376100,Spring Lake,Spring Lake,WI,Wisconsin,township,FALSE,55093,Pierce
+5509380550,Trenton,Trenton,WI,Wisconsin,township,FALSE,55093,Pierce
+5509380700,Trimbelle,Trimbelle,WI,Wisconsin,township,FALSE,55093,Pierce
+5509381600,Union,Union,WI,Wisconsin,township,FALSE,55093,Pierce
+5509500950,Alden,Alden,WI,Wisconsin,township,FALSE,55095,Polk
+5509502350,Apple River,Apple River,WI,Wisconsin,township,FALSE,55095,Polk
+5509504500,Balsam Lake,Balsam Lake,WI,Wisconsin,township,FALSE,55095,Polk
+5509505825,Beaver,Beaver,WI,Wisconsin,township,FALSE,55095,Polk
+5509507700,Black Brook,Black Brook,WI,Wisconsin,township,FALSE,55095,Polk
+5509508750,Bone Lake,Bone Lake,WI,Wisconsin,township,FALSE,55095,Polk
+5509514837,Clam Falls,Clam Falls,WI,Wisconsin,township,FALSE,55095,Polk
+5509515125,Clayton,Clayton,WI,Wisconsin,township,FALSE,55095,Polk
+5509515275,Clear Lake,Clear Lake,WI,Wisconsin,township,FALSE,55095,Polk
+5509524450,Eureka,Eureka,WI,Wisconsin,township,FALSE,55095,Polk
+5509525350,Farmington,Farmington,WI,Wisconsin,township,FALSE,55095,Polk
+5509528350,Garfield,Garfield,WI,Wisconsin,township,FALSE,55095,Polk
+5509528725,Georgetown,Georgetown,WI,Wisconsin,township,FALSE,55095,Polk
+5509538400,Johnstown,Johnstown,WI,Wisconsin,township,FALSE,55095,Polk
+5509541900,Laketown,Laketown,WI,Wisconsin,township,FALSE,55095,Polk
+5509544475,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55095,Polk
+5509545775,Lorain,Lorain,WI,Wisconsin,township,FALSE,55095,Polk
+5509546225,Luck,Luck,WI,Wisconsin,township,FALSE,55095,Polk
+5509546900,McKinley,McKinley,WI,Wisconsin,township,FALSE,55095,Polk
+5509552100,Milltown,Milltown,WI,Wisconsin,township,FALSE,55095,Polk
+5509560475,Osceola,Osceola,WI,Wisconsin,township,FALSE,55095,Polk
+5509570575,St. Croix Falls,St. Croix Falls,WI,Wisconsin,township,FALSE,55095,Polk
+5509577050,Sterling,Sterling,WI,Wisconsin,township,FALSE,55095,Polk
+5509586350,West Sweden,West Sweden,WI,Wisconsin,township,FALSE,55095,Polk
+5509700725,Alban,Alban,WI,Wisconsin,township,FALSE,55097,Portage
+5509701425,Almond,Almond,WI,Wisconsin,township,FALSE,55097,Portage
+5509701775,Amherst,Amherst,WI,Wisconsin,township,FALSE,55097,Portage
+5509706475,Belmont,Belmont,WI,Wisconsin,township,FALSE,55097,Portage
+5509710925,Buena Vista,Buena Vista,WI,Wisconsin,township,FALSE,55097,Portage
+5509712725,Carson,Carson,WI,Wisconsin,township,FALSE,55097,Portage
+5509719975,Dewey,Dewey,WI,Wisconsin,township,FALSE,55097,Portage
+5509722450,Eau Pleine,Eau Pleine,WI,Wisconsin,township,FALSE,55097,Portage
+5509730350,Grant,Grant,WI,Wisconsin,township,FALSE,55097,Portage
+5509736350,Hull,Hull,WI,Wisconsin,township,FALSE,55097,Portage
+5509742225,Lanark,Lanark,WI,Wisconsin,township,FALSE,55097,Portage
+5509744800,Linwood,Linwood,WI,Wisconsin,township,FALSE,55097,Portage
+5509756850,New Hope,New Hope,WI,Wisconsin,township,FALSE,55097,Portage
+5509762825,Pine Grove,Pine Grove,WI,Wisconsin,township,FALSE,55097,Portage
+5509763550,Plover,Plover,WI,Wisconsin,township,FALSE,55097,Portage
+5509772850,Sharon,Sharon,WI,Wisconsin,township,FALSE,55097,Portage
+5509777537,Stockton,Stockton,WI,Wisconsin,township,FALSE,55097,Portage
+5509913200,Catawba,Catawba,WI,Wisconsin,township,FALSE,55099,Price
+5509922950,Eisenstein,Eisenstein,WI,Wisconsin,township,FALSE,55099,Price
+5509923200,Elk,Elk,WI,Wisconsin,township,FALSE,55099,Price
+5509923975,Emery,Emery,WI,Wisconsin,township,FALSE,55099,Price
+5509925775,Fifield,Fifield,WI,Wisconsin,township,FALSE,55099,Price
+5509926050,Flambeau,Flambeau,WI,Wisconsin,township,FALSE,55099,Price
+5509928750,Georgetown,Georgetown,WI,Wisconsin,township,FALSE,55099,Price
+5509931925,Hackett,Hackett,WI,Wisconsin,township,FALSE,55099,Price
+5509932675,Harmony,Harmony,WI,Wisconsin,township,FALSE,55099,Price
+5509934725,Hill,Hill,WI,Wisconsin,township,FALSE,55099,Price
+5509939200,Kennan,Kennan,WI,Wisconsin,township,FALSE,55099,Price
+5509940175,Knox,Knox,WI,Wisconsin,township,FALSE,55099,Price
+5509941150,Lake,Lake,WI,Wisconsin,township,FALSE,55099,Price
+5509959525,Ogema,Ogema,WI,Wisconsin,township,FALSE,55099,Price
+5509965350,Prentice,Prentice,WI,Wisconsin,township,FALSE,55099,Price
+5509975525,Spirit,Spirit,WI,Wisconsin,township,FALSE,55099,Price
+5509989100,Worcester,Worcester,WI,Wisconsin,township,FALSE,55099,Price
+5510111225,Burlington,Burlington,WI,Wisconsin,township,FALSE,55101,Racine
+5510120625,Dover,Dover,WI,Wisconsin,township,FALSE,55101,Racine
+5510158600,Norway,Norway,WI,Wisconsin,township,FALSE,55101,Racine
+5510183850,Waterford,Waterford,WI,Wisconsin,township,FALSE,55101,Racine
+5510300675,Akan,Akan,WI,Wisconsin,township,FALSE,55103,Richland
+5510308175,Bloom,Bloom,WI,Wisconsin,township,FALSE,55103,Richland
+5510310950,Buena Vista,Buena Vista,WI,Wisconsin,township,FALSE,55103,Richland
+5510319000,Dayton,Dayton,WI,Wisconsin,township,FALSE,55103,Richland
+5510321400,Eagle,Eagle,WI,Wisconsin,township,FALSE,55103,Richland
+5510326475,Forest,Forest,WI,Wisconsin,township,FALSE,55103,Richland
+5510333925,Henrietta,Henrietta,WI,Wisconsin,township,FALSE,55103,Richland
+5510337500,Ithaca,Ithaca,WI,Wisconsin,township,FALSE,55103,Richland
+5510349600,Marshall,Marshall,WI,Wisconsin,township,FALSE,55103,Richland
+5510360350,Orion,Orion,WI,Wisconsin,township,FALSE,55103,Richland
+5510367575,Richland,Richland,WI,Wisconsin,township,FALSE,55103,Richland
+5510367775,Richwood,Richwood,WI,Wisconsin,township,FALSE,55103,Richland
+5510368675,Rockbridge,Rockbridge,WI,Wisconsin,township,FALSE,55103,Richland
+5510378825,Sylvan,Sylvan,WI,Wisconsin,township,FALSE,55103,Richland
+5510385675,Westford,Westford,WI,Wisconsin,township,FALSE,55103,Richland
+5510387250,Willow,Willow,WI,Wisconsin,township,FALSE,55103,Richland
+5510504100,Avon,Avon,WI,Wisconsin,township,FALSE,55105,Rock
+5510506525,Beloit,Beloit,WI,Wisconsin,township,FALSE,55105,Rock
+5510509175,Bradford,Bradford,WI,Wisconsin,township,FALSE,55105,Rock
+5510513625,Center,Center,WI,Wisconsin,township,FALSE,55105,Rock
+5510515650,Clinton,Clinton,WI,Wisconsin,township,FALSE,55105,Rock
+5510528075,Fulton,Fulton,WI,Wisconsin,township,FALSE,55105,Rock
+5510532700,Harmony,Harmony,WI,Wisconsin,township,FALSE,55105,Rock
+5510537850,Janesville,Janesville,WI,Wisconsin,township,FALSE,55105,Rock
+5510538450,Johnstown,Johnstown,WI,Wisconsin,township,FALSE,55105,Rock
+5510542575,La Prairie,La Prairie,WI,Wisconsin,township,FALSE,55105,Rock
+5510544125,Lima,Lima,WI,Wisconsin,township,FALSE,55105,Rock
+5510548150,Magnolia,Magnolia,WI,Wisconsin,township,FALSE,55105,Rock
+5510552225,Milton,Milton,WI,Wisconsin,township,FALSE,55105,Rock
+5510556325,Newark,Newark,WI,Wisconsin,township,FALSE,55105,Rock
+5510563675,Plymouth,Plymouth,WI,Wisconsin,township,FALSE,55105,Rock
+5510564225,Porter,Porter,WI,Wisconsin,township,FALSE,55105,Rock
+5510568600,Rock,Rock,WI,Wisconsin,township,FALSE,55105,Rock
+5510576325,Spring Valley,Spring Valley,WI,Wisconsin,township,FALSE,55105,Rock
+5510581050,Turtle,Turtle,WI,Wisconsin,township,FALSE,55105,Rock
+5510581650,Union,Union,WI,Wisconsin,township,FALSE,55105,Rock
+5510703600,Atlanta,Atlanta,WI,Wisconsin,township,FALSE,55107,Rusk
+5510707175,Big Bend,Big Bend,WI,Wisconsin,township,FALSE,55107,Rusk
+5510707225,Big Falls,Big Falls,WI,Wisconsin,township,FALSE,55107,Rusk
+5510713550,Cedar Rapids,Cedar Rapids,WI,Wisconsin,township,FALSE,55107,Rusk
+5510720000,Dewey,Dewey,WI,Wisconsin,township,FALSE,55107,Rusk
+5510726100,Flambeau,Flambeau,WI,Wisconsin,township,FALSE,55107,Rusk
+5510730375,Grant,Grant,WI,Wisconsin,township,FALSE,55107,Rusk
+5510731775,Grow,Grow,WI,Wisconsin,township,FALSE,55107,Rusk
+5510733300,Hawkins,Hawkins,WI,Wisconsin,township,FALSE,55107,Rusk
+5510736125,Hubbard,Hubbard,WI,Wisconsin,township,FALSE,55107,Rusk
+5510742950,Lawrence,Lawrence,WI,Wisconsin,township,FALSE,55107,Rusk
+5510749625,Marshall,Marshall,WI,Wisconsin,township,FALSE,55107,Rusk
+5510755175,Murry,Murry,WI,Wisconsin,township,FALSE,55107,Rusk
+5510767600,Richland,Richland,WI,Wisconsin,township,FALSE,55107,Rusk
+5510770275,Rusk,Rusk,WI,Wisconsin,township,FALSE,55107,Rusk
+5510774975,South Fork,South Fork,WI,Wisconsin,township,FALSE,55107,Rusk
+5510777775,Strickland,Strickland,WI,Wisconsin,township,FALSE,55107,Rusk
+5510777850,Stubbs,Stubbs,WI,Wisconsin,township,FALSE,55107,Rusk
+5510779575,Thornapple,Thornapple,WI,Wisconsin,township,FALSE,55107,Rusk
+5510780950,True,True,WI,Wisconsin,township,FALSE,55107,Rusk
+5510783675,Washington,Washington,WI,Wisconsin,township,FALSE,55107,Rusk
+5510787125,Wilkinson,Wilkinson,WI,Wisconsin,township,FALSE,55107,Rusk
+5510787175,Willard,Willard,WI,Wisconsin,township,FALSE,55107,Rusk
+5510787450,Wilson,Wilson,WI,Wisconsin,township,FALSE,55107,Rusk
+5510904425,Baldwin,Baldwin,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510911775,Cady,Cady,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510918300,Cylon,Cylon,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510922400,Eau Galle,Eau Galle,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510923925,Emerald,Emerald,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510924275,Erin Prairie,Erin Prairie,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510926525,Forest,Forest,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510929600,Glenwood,Glenwood,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510932350,Hammond,Hammond,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510936275,Hudson,Hudson,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510939825,Kinnickinnic,Kinnickinnic,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510963425,Pleasant Valley,Pleasant Valley,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510967650,Richmond,Richmond,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510970200,Rush River,Rush River,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510970825,St. Joseph,St. Joseph,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510974700,Somerset,Somerset,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510975950,Springfield,Springfield,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510976675,Stanton,Stanton,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510976850,Star Prairie,Star Prairie,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510980800,Troy,Troy,WI,Wisconsin,township,FALSE,55109,St. Croix
+5510983400,Warren,Warren,WI,Wisconsin,township,FALSE,55109,St. Croix
+5511104650,Baraboo,Baraboo,WI,Wisconsin,township,FALSE,55111,Sauk
+5511105600,Bear Creek,Bear Creek,WI,Wisconsin,township,FALSE,55111,Sauk
+5511119550,Dellona,Dellona,WI,Wisconsin,township,FALSE,55111,Sauk
+5511119675,Delton,Delton,WI,Wisconsin,township,FALSE,55111,Sauk
+5511124675,Excelsior,Excelsior,WI,Wisconsin,township,FALSE,55111,Sauk
+5511124900,Fairfield,Fairfield,WI,Wisconsin,township,FALSE,55111,Sauk
+5511127350,Franklin,Franklin,WI,Wisconsin,township,FALSE,55111,Sauk
+5511127675,Freedom,Freedom,WI,Wisconsin,township,FALSE,55111,Sauk
+5511131250,Greenfield,Greenfield,WI,Wisconsin,township,FALSE,55111,Sauk
+5511135625,Honey Creek,Honey Creek,WI,Wisconsin,township,FALSE,55111,Sauk
+5511137250,Ironton,Ironton,WI,Wisconsin,township,FALSE,55111,Sauk
+5511142850,La Valle,La Valle,WI,Wisconsin,township,FALSE,55111,Sauk
+5511151350,Merrimac,Merrimac,WI,Wisconsin,township,FALSE,55111,Sauk
+5511165125,Prairie du Sac,Prairie du Sac,WI,Wisconsin,township,FALSE,55111,Sauk
+5511166825,Reedsburg,Reedsburg,WI,Wisconsin,township,FALSE,55111,Sauk
+5511176050,Spring Green,Spring Green,WI,Wisconsin,township,FALSE,55111,Sauk
+5511178525,Sumpter,Sumpter,WI,Wisconsin,township,FALSE,55111,Sauk
+5511180825,Troy,Troy,WI,Wisconsin,township,FALSE,55111,Sauk
+5511183700,Washington,Washington,WI,Wisconsin,township,FALSE,55111,Sauk
+5511185625,Westfield,Westfield,WI,Wisconsin,township,FALSE,55111,Sauk
+5511187775,Winfield,Winfield,WI,Wisconsin,township,FALSE,55111,Sauk
+5511188775,Woodland,Woodland,WI,Wisconsin,township,FALSE,55111,Sauk
+5511305200,Bass Lake,Bass Lake,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511317250,Couderay,Couderay,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511320825,Draper,Draper,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511322625,Edgewater,Edgewater,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511333475,Hayward,Hayward,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511336450,Hunter,Hunter,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511343400,Lenroot,Lenroot,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511350300,Meadowbrook,Meadowbrook,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511351425,Meteor,Meteor,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511359600,Ojibwa,Ojibwa,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511366075,Radisson,Radisson,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511369750,Round Lake,Round Lake,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511371500,Sand Lake,Sand Lake,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511375450,Spider Lake,Spider Lake,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511385100,Weirgor,Weirgor,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511388000,Winter,Winter,WI,Wisconsin,township,FALSE,55113,Sawyer
+5511501375,Almon,Almon,WI,Wisconsin,township,FALSE,55115,Shawano
+5511501975,Angelica,Angelica,WI,Wisconsin,township,FALSE,55115,Shawano
+5511502100,Aniwa,Aniwa,WI,Wisconsin,township,FALSE,55115,Shawano
+5511505000,Bartelme,Bartelme,WI,Wisconsin,township,FALSE,55115,Shawano
+5511506275,Belle Plaine,Belle Plaine,WI,Wisconsin,township,FALSE,55115,Shawano
+5511507625,Birnamwood,Birnamwood,WI,Wisconsin,township,FALSE,55115,Shawano
+5511524775,Fairbanks,Fairbanks,WI,Wisconsin,township,FALSE,55115,Shawano
+5511528825,Germania,Germania,WI,Wisconsin,township,FALSE,55115,Shawano
+5511530400,Grant,Grant,WI,Wisconsin,township,FALSE,55115,Shawano
+5511531500,Green Valley,Green Valley,WI,Wisconsin,township,FALSE,55115,Shawano
+5511533075,Hartland,Hartland,WI,Wisconsin,township,FALSE,55115,Shawano
+5511534025,Herman,Herman,WI,Wisconsin,township,FALSE,55115,Shawano
+5511536700,Hutchins,Hutchins,WI,Wisconsin,township,FALSE,55115,Shawano
+5511543675,Lessor,Lessor,WI,Wisconsin,township,FALSE,55115,Shawano
+5511548900,Maple Grove,Maple Grove,WI,Wisconsin,township,FALSE,55115,Shawano
+5511554250,Morris,Morris,WI,Wisconsin,township,FALSE,55115,Shawano
+5511555675,Navarino,Navarino,WI,Wisconsin,township,FALSE,55115,Shawano
+5511561700,Pella,Pella,WI,Wisconsin,township,FALSE,55115,Shawano
+5511566750,Red Springs,Red Springs,WI,Wisconsin,township,FALSE,55115,Shawano
+5511567675,Richmond,Richmond,WI,Wisconsin,township,FALSE,55115,Shawano
+5511572550,Seneca,Seneca,WI,Wisconsin,township,FALSE,55115,Shawano
+5511583725,Washington,Washington,WI,Wisconsin,township,FALSE,55115,Shawano
+5511584225,Waukechon,Waukechon,WI,Wisconsin,township,FALSE,55115,Shawano
+5511585275,Wescott,Wescott,WI,Wisconsin,township,FALSE,55115,Shawano
+5511588350,Wittenberg,Wittenberg,WI,Wisconsin,township,FALSE,55115,Shawano
+5511731100,Greenbush,Greenbush,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511734050,Herman,Herman,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511735375,Holland,Holland,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511744150,Lima,Lima,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511746575,Lyndon,Lyndon,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511753375,Mitchell,Mitchell,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511754475,Mosel,Mosel,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511763725,Plymouth,Plymouth,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511767150,Rhine,Rhine,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511770350,Russell,Russell,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511772350,Scott,Scott,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511773000,Sheboygan,Sheboygan,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511773050,Sheboygan Falls,Sheboygan Falls,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511773425,Sherman,Sherman,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511787500,Wilson,Wilson,WI,Wisconsin,township,FALSE,55117,Sheboygan
+5511903900,Aurora,Aurora,WI,Wisconsin,township,FALSE,55119,Taylor
+5511910400,Browning,Browning,WI,Wisconsin,township,FALSE,55119,Taylor
+5511914200,Chelsea,Chelsea,WI,Wisconsin,township,FALSE,55119,Taylor
+5511915450,Cleveland,Cleveland,WI,Wisconsin,township,FALSE,55119,Taylor
+5511919225,Deer Creek,Deer Creek,WI,Wisconsin,township,FALSE,55119,Taylor
+5511926425,Ford,Ford,WI,Wisconsin,township,FALSE,55119,Taylor
+5511929837,Goodrich,Goodrich,WI,Wisconsin,township,FALSE,55119,Taylor
+5511931600,Greenwood,Greenwood,WI,Wisconsin,township,FALSE,55119,Taylor
+5511931750,Grover,Grover,WI,Wisconsin,township,FALSE,55119,Taylor
+5511932300,Hammel,Hammel,WI,Wisconsin,township,FALSE,55119,Taylor
+5511935525,Holway,Holway,WI,Wisconsin,township,FALSE,55119,Taylor
+5511938627,Jump River,Jump River,WI,Wisconsin,township,FALSE,55119,Taylor
+5511944900,Little Black,Little Black,WI,Wisconsin,township,FALSE,55119,Taylor
+5511946925,McKinley,McKinley,WI,Wisconsin,township,FALSE,55119,Taylor
+5511948925,Maplehurst,Maplehurst,WI,Wisconsin,township,FALSE,55119,Taylor
+5511950450,Medford,Medford,WI,Wisconsin,township,FALSE,55119,Taylor
+5511953550,Molitor,Molitor,WI,Wisconsin,township,FALSE,55119,Taylor
+5511962100,Pershing,Pershing,WI,Wisconsin,township,FALSE,55119,Taylor
+5511967300,Rib Lake,Rib Lake,WI,Wisconsin,township,FALSE,55119,Taylor
+5511969400,Roosevelt,Roosevelt,WI,Wisconsin,township,FALSE,55119,Taylor
+5511978950,Taft,Taft,WI,Wisconsin,township,FALSE,55119,Taylor
+5511985450,Westboro,Westboro,WI,Wisconsin,township,FALSE,55119,Taylor
+5512100925,Albion,Albion,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512102525,Arcadia,Arcadia,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512111325,Burnside,Burnside,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512111975,Caledonia,Caledonia,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512114525,Chimney Rock,Chimney Rock,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512120300,Dodge,Dodge,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512124425,Ettrick,Ettrick,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512128150,Gale,Gale,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512132050,Hale,Hale,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512144500,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512162650,Pigeon,Pigeon,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512165500,Preston,Preston,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512178500,Sumner,Sumner,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512180500,Trempealeau,Trempealeau,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512181875,Unity,Unity,WI,Wisconsin,township,FALSE,55121,Trempealeau
+5512306900,Bergen,Bergen,WI,Wisconsin,township,FALSE,55123,Vernon
+5512314675,Christiana,Christiana,WI,Wisconsin,township,FALSE,55123,Vernon
+5512315675,Clinton,Clinton,WI,Wisconsin,township,FALSE,55123,Vernon
+5512316875,Coon,Coon,WI,Wisconsin,township,FALSE,55123,Vernon
+5512326550,Forest,Forest,WI,Wisconsin,township,FALSE,55123,Vernon
+5512327400,Franklin,Franklin,WI,Wisconsin,township,FALSE,55123,Vernon
+5512328650,Genoa,Genoa,WI,Wisconsin,township,FALSE,55123,Vernon
+5512331625,Greenwood,Greenwood,WI,Wisconsin,township,FALSE,55123,Vernon
+5512332225,Hamburg,Hamburg,WI,Wisconsin,township,FALSE,55123,Vernon
+5512332725,Harmony,Harmony,WI,Wisconsin,township,FALSE,55123,Vernon
+5512334850,Hillsboro,Hillsboro,WI,Wisconsin,township,FALSE,55123,Vernon
+5512337975,Jefferson,Jefferson,WI,Wisconsin,township,FALSE,55123,Vernon
+5512339475,Kickapoo,Kickapoo,WI,Wisconsin,township,FALSE,55123,Vernon
+5512343900,Liberty,Liberty,WI,Wisconsin,township,FALSE,55123,Vernon
+5512376725,Stark,Stark,WI,Wisconsin,township,FALSE,55123,Vernon
+5512377075,Sterling,Sterling,WI,Wisconsin,township,FALSE,55123,Vernon
+5512381675,Union,Union,WI,Wisconsin,township,FALSE,55123,Vernon
+5512382950,Viroqua,Viroqua,WI,Wisconsin,township,FALSE,55123,Vernon
+5512385050,Webster,Webster,WI,Wisconsin,township,FALSE,55123,Vernon
+5512386525,Wheatland,Wheatland,WI,Wisconsin,township,FALSE,55123,Vernon
+5512386900,Whitestown,Whitestown,WI,Wisconsin,township,FALSE,55123,Vernon
+5512502450,Arbor Vitae,Arbor Vitae,WI,Wisconsin,township,FALSE,55125,Vilas
+5512508950,Boulder Junction,Boulder Junction,WI,Wisconsin,township,FALSE,55125,Vilas
+5512515850,Cloverland,Cloverland,WI,Wisconsin,township,FALSE,55125,Vilas
+5512516750,Conover,Conover,WI,Wisconsin,township,FALSE,55125,Vilas
+5512540687,Lac du Flambeau,Lac du Flambeau,WI,Wisconsin,township,FALSE,55125,Vilas
+5512542325,Land O'Lakes,Land O'Lakes,WI,Wisconsin,township,FALSE,55125,Vilas
+5512544525,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55125,Vilas
+5512548462,Manitowish Waters,Manitowish Waters,WI,Wisconsin,township,FALSE,55125,Vilas
+5512562425,Phelps,Phelps,WI,Wisconsin,township,FALSE,55125,Vilas
+5512563625,Plum Lake,Plum Lake,WI,Wisconsin,township,FALSE,55125,Vilas
+5512565425,Presque Isle,Presque Isle,WI,Wisconsin,township,FALSE,55125,Vilas
+5512570725,St. Germain,St. Germain,WI,Wisconsin,township,FALSE,55125,Vilas
+5512583750,Washington,Washington,WI,Wisconsin,township,FALSE,55125,Vilas
+5512587600,Winchester,Winchester,WI,Wisconsin,township,FALSE,55125,Vilas
+5512708275,Bloomfield,Bloomfield,WI,Wisconsin,township,FALSE,55127,Walworth
+5512718850,Darien,Darien,WI,Wisconsin,township,FALSE,55127,Walworth
+5512719475,Delavan,Delavan,WI,Wisconsin,township,FALSE,55127,Walworth
+5512722125,East Troy,East Troy,WI,Wisconsin,township,FALSE,55127,Walworth
+5512728550,Geneva,Geneva,WI,Wisconsin,township,FALSE,55127,Walworth
+5512740950,Lafayette,Lafayette,WI,Wisconsin,township,FALSE,55127,Walworth
+5512741050,La Grange,La Grange,WI,Wisconsin,township,FALSE,55127,Walworth
+5512744750,Linn,Linn,WI,Wisconsin,township,FALSE,55127,Walworth
+5512746725,Lyons,Lyons,WI,Wisconsin,township,FALSE,55127,Walworth
+5512767725,Richmond,Richmond,WI,Wisconsin,township,FALSE,55127,Walworth
+5512772900,Sharon,Sharon,WI,Wisconsin,township,FALSE,55127,Walworth
+5512776175,Spring Prairie,Spring Prairie,WI,Wisconsin,township,FALSE,55127,Walworth
+5512778100,Sugar Creek,Sugar Creek,WI,Wisconsin,township,FALSE,55127,Walworth
+5512780875,Troy,Troy,WI,Wisconsin,township,FALSE,55127,Walworth
+5512783275,Walworth,Walworth,WI,Wisconsin,township,FALSE,55127,Walworth
+5512786950,Whitewater,Whitewater,WI,Wisconsin,township,FALSE,55127,Walworth
+5512904950,Barronett,Barronett,WI,Wisconsin,township,FALSE,55129,Washburn
+5512905125,Bashaw,Bashaw,WI,Wisconsin,township,FALSE,55129,Washburn
+5512905225,Bass Lake,Bass Lake,WI,Wisconsin,township,FALSE,55129,Washburn
+5512905875,Beaver Brook,Beaver Brook,WI,Wisconsin,township,FALSE,55129,Washburn
+5512907575,Birchwood,Birchwood,WI,Wisconsin,township,FALSE,55129,Washburn
+5512910150,Brooklyn,Brooklyn,WI,Wisconsin,township,FALSE,55129,Washburn
+5512912925,Casey,Casey,WI,Wisconsin,township,FALSE,55129,Washburn
+5512914425,Chicog,Chicog,WI,Wisconsin,township,FALSE,55129,Washburn
+5512917850,Crystal,Crystal,WI,Wisconsin,township,FALSE,55129,Washburn
+5512924600,Evergreen,Evergreen,WI,Wisconsin,township,FALSE,55129,Washburn
+5512928025,Frog Creek,Frog Creek,WI,Wisconsin,township,FALSE,55129,Washburn
+5512931825,Gull Lake,Gull Lake,WI,Wisconsin,township,FALSE,55129,Washburn
+5512945650,Long Lake,Long Lake,WI,Wisconsin,township,FALSE,55129,Washburn
+5512947025,Madge,Madge,WI,Wisconsin,township,FALSE,55129,Washburn
+5512953275,Minong,Minong,WI,Wisconsin,township,FALSE,55129,Washburn
+5512971637,Sarona,Sarona,WI,Wisconsin,township,FALSE,55129,Washburn
+5512975650,Spooner,Spooner,WI,Wisconsin,township,FALSE,55129,Washburn
+5512975800,Springbrook,Springbrook,WI,Wisconsin,township,FALSE,55129,Washburn
+5512977350,Stinnett,Stinnett,WI,Wisconsin,township,FALSE,55129,Washburn
+5512977650,Stone Lake,Stone Lake,WI,Wisconsin,township,FALSE,55129,Washburn
+5512980450,Trego,Trego,WI,Wisconsin,township,FALSE,55129,Washburn
+5513100425,Addison,Addison,WI,Wisconsin,township,FALSE,55131,Washington
+5513105050,Barton,Barton,WI,Wisconsin,township,FALSE,55131,Washington
+5513124225,Erin,Erin,WI,Wisconsin,township,FALSE,55131,Washington
+5513125375,Farmington,Farmington,WI,Wisconsin,township,FALSE,55131,Washington
+5513128900,Germantown,Germantown,WI,Wisconsin,township,FALSE,55131,Washington
+5513133025,Hartford,Hartford,WI,Wisconsin,township,FALSE,55131,Washington
+5513137700,Jackson,Jackson,WI,Wisconsin,township,FALSE,55131,Washington
+5513139325,Kewaskum,Kewaskum,WI,Wisconsin,township,FALSE,55131,Washington
+5513163875,Polk,Polk,WI,Wisconsin,township,FALSE,55131,Washington
+5513180575,Trenton,Trenton,WI,Wisconsin,township,FALSE,55131,Washington
+5513184900,Wayne,Wayne,WI,Wisconsin,township,FALSE,55131,Washington
+5513185375,West Bend,West Bend,WI,Wisconsin,township,FALSE,55131,Washington
+5513310050,Brookfield,Brookfield,WI,Wisconsin,township,FALSE,55133,Waukesha
+5513319425,Delafield,Delafield,WI,Wisconsin,township,FALSE,55133,Waukesha
+5513321450,Eagle,Eagle,WI,Wisconsin,township,FALSE,55133,Waukesha
+5513328487,Genesee,Genesee,WI,Wisconsin,township,FALSE,55133,Waukesha
+5513351400,Merton,Merton,WI,Wisconsin,township,FALSE,55133,Waukesha
+5513355075,Mukwonago,Mukwonago,WI,Wisconsin,township,FALSE,55133,Waukesha
+5513359275,Oconomowoc,Oconomowoc,WI,Wisconsin,township,FALSE,55133,Waukesha
+5513360700,Ottawa,Ottawa,WI,Wisconsin,township,FALSE,55133,Waukesha
+5513505625,Bear Creek,Bear Creek,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513512000,Caledonia,Caledonia,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513519025,Dayton,Dayton,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513521200,Dupont,Dupont,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513525400,Farmington,Farmington,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513527850,Fremont,Fremont,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513532925,Harrison,Harrison,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513533850,Helvetia,Helvetia,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513537050,Iola,Iola,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513542650,Larrabee,Larrabee,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513543075,Lebanon,Lebanon,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513544575,Lind,Lind,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513545300,Little Wolf,Little Wolf,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513549975,Matteson,Matteson,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513555025,Mukwa,Mukwa,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513569900,Royalton,Royalton,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513570900,St. Lawrence,St. Lawrence,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513572000,Scandinavia,Scandinavia,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513581700,Union,Union,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513584400,Waupaca,Waupaca,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513586425,Weyauwega,Weyauwega,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513589375,Wyoming,Wyoming,WI,Wisconsin,township,FALSE,55135,Waupaca
+5513703925,Aurora,Aurora,WI,Wisconsin,township,FALSE,55137,Waushara
+5513708300,Bloomfield,Bloomfield,WI,Wisconsin,township,FALSE,55137,Waushara
+5513716400,Coloma,Coloma,WI,Wisconsin,township,FALSE,55137,Waushara
+5513718475,Dakota,Dakota,WI,Wisconsin,township,FALSE,55137,Waushara
+5513719300,Deerfield,Deerfield,WI,Wisconsin,township,FALSE,55137,Waushara
+5513732475,Hancock,Hancock,WI,Wisconsin,township,FALSE,55137,Waushara
+5513743500,Leon,Leon,WI,Wisconsin,township,FALSE,55137,Waushara
+5513749425,Marion,Marion,WI,Wisconsin,township,FALSE,55137,Waushara
+5513754825,Mount Morris,Mount Morris,WI,Wisconsin,township,FALSE,55137,Waushara
+5513759225,Oasis,Oasis,WI,Wisconsin,township,FALSE,55137,Waushara
+5513763175,Plainfield,Plainfield,WI,Wisconsin,township,FALSE,55137,Waushara
+5513764975,Poy Sippi,Poy Sippi,WI,Wisconsin,township,FALSE,55137,Waushara
+5513767550,Richford,Richford,WI,Wisconsin,township,FALSE,55137,Waushara
+5513769425,Rose,Rose,WI,Wisconsin,township,FALSE,55137,Waushara
+5513771825,Saxeville,Saxeville,WI,Wisconsin,township,FALSE,55137,Waushara
+5513776400,Springwater,Springwater,WI,Wisconsin,township,FALSE,55137,Waushara
+5513783425,Warren,Warren,WI,Wisconsin,township,FALSE,55137,Waushara
+5513784650,Wautoma,Wautoma,WI,Wisconsin,township,FALSE,55137,Waushara
+5513901025,Algoma,Algoma,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513908000,Black Wolf,Black Wolf,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513915150,Clayton,Clayton,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513955775,Neenah,Neenah,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513955850,Nekimi,Nekimi,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513956100,Nepeuskun,Nepeuskun,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513959900,Omro,Omro,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513960525,Oshkosh,Oshkosh,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513964875,Poygan,Poygan,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513970125,Rushford,Rushford,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513982175,Utica,Utica,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513982875,Vinland,Vinland,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513987650,Winchester,Winchester,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513987925,Winneconne,Winneconne,WI,Wisconsin,township,FALSE,55139,Winnebago
+5513988475,Wolf River,Wolf River,WI,Wisconsin,township,FALSE,55139,Winnebago
+5514103050,Arpin,Arpin,WI,Wisconsin,township,FALSE,55141,Wood
+5514103800,Auburndale,Auburndale,WI,Wisconsin,township,FALSE,55141,Wood
+5514112275,Cameron,Cameron,WI,Wisconsin,township,FALSE,55141,Wood
+5514112775,Cary,Cary,WI,Wisconsin,township,FALSE,55141,Wood
+5514117525,Cranmoor,Cranmoor,WI,Wisconsin,township,FALSE,55141,Wood
+5514120075,Dexter,Dexter,WI,Wisconsin,township,FALSE,55141,Wood
+5514130125,Grand Rapids,Grand Rapids,WI,Wisconsin,township,FALSE,55141,Wood
+5514132575,Hansen,Hansen,WI,Wisconsin,township,FALSE,55141,Wood
+5514134675,Hiles,Hiles,WI,Wisconsin,township,FALSE,55141,Wood
+5514144550,Lincoln,Lincoln,WI,Wisconsin,township,FALSE,55141,Wood
+5514149700,Marshfield,Marshfield,WI,Wisconsin,township,FALSE,55141,Wood
+5514151900,Milladore,Milladore,WI,Wisconsin,township,FALSE,55141,Wood
+5514164200,Port Edwards,Port Edwards,WI,Wisconsin,township,FALSE,55141,Wood
+5514167000,Remington,Remington,WI,Wisconsin,township,FALSE,55141,Wood
+5514167500,Richfield,Richfield,WI,Wisconsin,township,FALSE,55141,Wood
+5514168625,Rock,Rock,WI,Wisconsin,township,FALSE,55141,Wood
+5514170025,Rudolph,Rudolph,WI,Wisconsin,township,FALSE,55141,Wood
+5514171600,Saratoga,Saratoga,WI,Wisconsin,township,FALSE,55141,Wood
+5514172575,Seneca,Seneca,WI,Wisconsin,township,FALSE,55141,Wood
+5514173475,Sherry,Sherry,WI,Wisconsin,township,FALSE,55141,Wood
+5514173900,Sigel,Sigel,WI,Wisconsin,township,FALSE,55141,Wood
+5514188575,Wood,Wood,WI,Wisconsin,township,FALSE,55141,Wood

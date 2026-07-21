@@ -1,0 +1,365 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+0901150,Ansonia,Ansonia,CT,Connecticut,city,TRUE,09140,Naugatuck Valley
+0902480,Ball Pond,Ball Pond,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0902550,Baltic,Baltic,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0902690,Bantam,Bantam,CT,Connecticut,borough,TRUE,09160,Northwest Hills
+0904790,Bethel,Bethel,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0904945,Bethlehem Village,Bethlehem Village,CT,Connecticut,cdp,FALSE,09140,Naugatuck Valley
+0904965,Bigelow Corners,Bigelow Corners,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0906050,Blue Hills,Blue Hills,CT,Connecticut,cdp,FALSE,09110,Capitol
+0906155,Bogus Hill,Bogus Hill,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0906680,Botsford,Botsford,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0907100,Branchville,Branchville,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0907345,Branford Center,Branford Center,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0908000,Bridgeport,Bridgeport,CT,Connecticut,city,TRUE,09120,Greater Bridgeport
+0908140,Bridgewater,Bridgewater,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0908420,Bristol,Bristol,CT,Connecticut,city,TRUE,09140,Naugatuck Valley
+0908770,Broad Brook,Broad Brook,CT,Connecticut,cdp,FALSE,09110,Capitol
+0909050,Brookfield Center,Brookfield Center,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0909120,Brooklyn,Brooklyn,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0910660,Byram,Byram,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0910870,Canaan,Canaan,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0911360,Candlewood Isle,Candlewood Isle,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0911430,Candlewood Knolls,Candlewood Knolls,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0911500,Candlewood Lake Club,Candlewood Lake Club,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0911640,Candlewood Orchards,Candlewood Orchards,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0911780,Candlewood Shores,Candlewood Shores,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0911990,Cannondale,Cannondale,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0912370,Canton Valley,Canton Valley,CT,Connecticut,cdp,FALSE,09110,Capitol
+0914200,Cheshire Village,Cheshire Village,CT,Connecticut,cdp,FALSE,09140,Naugatuck Valley
+0914370,Chester Center,Chester Center,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0914615,Chimney Point,Chimney Point,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0915420,Clinton,Clinton,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0915840,Colchester,Colchester,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0916085,Coleytown,Coleytown,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0916120,Collinsville,Collinsville,CT,Connecticut,cdp,FALSE,09110,Capitol
+0916525,Compo,Compo,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0916960,Conning Towers-Nautilus Park,Conning Towers-Nautilus Park,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0917170,Cornwall,Cornwall,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0917310,Cornwall Bridge,Cornwall Bridge,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0917520,Cos Cob,Cos Cob,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0917835,Coventry Lake,Coventry Lake,CT,Connecticut,cdp,FALSE,09110,Capitol
+0918220,Crystal Lake,Crystal Lake,CT,Connecticut,cdp,FALSE,09110,Capitol
+0918430,Danbury,Danbury,CT,Connecticut,city,TRUE,09190,Western Connecticut
+0918675,Daniels Farm,Daniels Farm,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0918780,Danielson,Danielson,CT,Connecticut,borough,TRUE,09150,Northeastern Connecticut
+0918936,Darien Downtown,Darien Downtown,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0918990,Dayville,Dayville,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0919200,Deep River Center,Deep River Center,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0919480,Derby,Derby,CT,Connecticut,city,TRUE,09140,Naugatuck Valley
+0920250,Dodgingtown,Dodgingtown,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0920740,Durham,Durham,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0921160,East Brooklyn,East Brooklyn,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0922420,East Hampton,East Hampton,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0922700,East Hartford,East Hartford,CT,Connecticut,cdp,FALSE,09110,Capitol
+0922980,East Haven,East Haven,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0924520,East Village,East Village,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0926370,Essex Village,Essex Village,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0926698,Fairfield University,Fairfield University,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0927390,Falls Village,Falls Village,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0927810,Fenwick,Fenwick,CT,Connecticut,borough,TRUE,09130,Lower Connecticut River Valley
+0930190,Gales Ferry,Gales Ferry,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0930470,Gaylordsville,Gaylordsville,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0930540,Georgetown,Georgetown,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0931270,Glastonbury Center,Glastonbury Center,CT,Connecticut,cdp,FALSE,09110,Capitol
+0931520,Glenville,Glenville,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0933480,Greens Farms,Greens Farms,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0933690,Greenwich,Greenwich,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0934180,Groton,Groton,CT,Connecticut,city,TRUE,09180,Southeastern Connecticut
+0934460,Groton Long Point,Groton Long Point,CT,Connecticut,borough,TRUE,09180,Southeastern Connecticut
+0935020,Guilford Center,Guilford Center,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0937000,Hartford,Hartford,CT,Connecticut,city,TRUE,09110,Capitol
+0937490,Hawleyville,Hawleyville,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0937770,Hazardville,Hazardville,CT,Connecticut,cdp,FALSE,09110,Capitol
+0937930,Heritage Village,Heritage Village,CT,Connecticut,cdp,FALSE,09140,Naugatuck Valley
+0938050,Higganum,Higganum,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0939695,Indian Field,Indian Field,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0939747,Inglenook,Inglenook,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0939940,Jewett City,Jewett City,CT,Connecticut,borough,TRUE,09180,Southeastern Connecticut
+0940077,Kellogg Point,Kellogg Point,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0940150,Kensington,Kensington,CT,Connecticut,cdp,FALSE,09110,Capitol
+0940920,Knollcrest,Knollcrest,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0941226,Lake Bungee,Lake Bungee,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0941238,Lake Chaffee,Lake Chaffee,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0941410,Lake Pocotopaug,Lake Pocotopaug,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0941585,Lakes East,Lakes East,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0941714,Lakeside Woods,Lakeside Woods,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0941736,Lakes West,Lakes West,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0941830,Lakeville,Lakeville,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0943300,Litchfield,Litchfield,CT,Connecticut,borough,TRUE,09160,Northwest Hills
+0943580,Long Hill,Long Hill,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0943790,Long Hill,Long Hill,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0944000,Lordship,Lordship,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0944630,Madison Center,Madison Center,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0944660,Mamanasco Lake,Mamanasco Lake,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0944690,Manchester,Manchester,CT,Connecticut,cdp,FALSE,09110,Capitol
+0945120,Mansfield Center,Mansfield Center,CT,Connecticut,cdp,FALSE,09110,Capitol
+0945995,Mashantucket,Mashantucket,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0946240,Mechanicsville,Mechanicsville,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0946450,Meriden,Meriden,CT,Connecticut,city,TRUE,09170,South Central Connecticut
+0947290,Middletown,Middletown,CT,Connecticut,city,TRUE,09130,Lower Connecticut River Valley
+0947515,Milford,Milford,CT,Connecticut,balance,FALSE,09170,South Central Connecticut
+0947990,Mill Plain,Mill Plain,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0949110,Moodus,Moodus,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0949180,Moosup,Moosup,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0949720,Murray,Murray,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0949810,Mystic,Mystic,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0949880,Naugatuck,Naugatuck,CT,Connecticut,borough,TRUE,09140,Naugatuck Valley
+0950370,New Britain,New Britain,CT,Connecticut,city,TRUE,09110,Capitol
+0950576,New Canaan,New Canaan,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0951420,New Hartford Center,New Hartford Center,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0952000,New Haven,New Haven,CT,Connecticut,city,TRUE,09170,South Central Connecticut
+0952210,Newington,Newington,CT,Connecticut,cdp,FALSE,09110,Capitol
+0952280,New London,New London,CT,Connecticut,city,TRUE,09180,Southeastern Connecticut
+0952560,New Milford,New Milford,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0952770,New Preston,New Preston,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0952910,Newtown,Newtown,CT,Connecticut,borough,TRUE,09190,Western Connecticut
+0953120,Niantic,Niantic,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0953260,Noank,Noank,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0953400,Norfolk,Norfolk,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0953540,Noroton,Noroton,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0953610,Noroton Heights,Noroton Heights,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0954450,Northford,Northford,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0954660,North Granby,North Granby,CT,Connecticut,cdp,FALSE,09110,Capitol
+0954730,North Grosvenor Dale,North Grosvenor Dale,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0954940,North Haven,North Haven,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0955725,Northwest Harwinton,Northwest Harwinton,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0955990,Norwalk,Norwalk,CT,Connecticut,city,TRUE,09190,Western Connecticut
+0956200,Norwich,Norwich,CT,Connecticut,city,TRUE,09180,Southeastern Connecticut
+0956690,Oakville,Oakville,CT,Connecticut,cdp,FALSE,09140,Naugatuck Valley
+0956900,Old Greenwich,Old Greenwich,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0956935,Old Hill,Old Hill,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0957180,Old Mystic,Old Mystic,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0957390,Old Saybrook Center,Old Saybrook Center,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0957670,Orange,Orange,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0957880,Oronoque,Oronoque,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0958520,Oxoboxo River,Oxoboxo River,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0959140,Pawcatuck,Pawcatuck,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0959210,Pemberwick,Pemberwick,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0960090,Plainfield Village,Plainfield Village,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0960260,Plantsville,Plantsville,CT,Connecticut,cdp,FALSE,09110,Capitol
+0960365,Plattsville,Plattsville,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0960540,Pleasant Valley,Pleasant Valley,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0961555,Poplar Plains,Poplar Plains,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0961730,Poquonock Bridge,Poquonock Bridge,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0961870,Portland,Portland,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0962640,Putnam,Putnam,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0963165,Quasset Lake,Quasset Lake,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0963270,Quinebaug,Quinebaug,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0963313,Quinnipiac University,Quinnipiac University,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0963620,Redding Center,Redding Center,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0963830,Ridgebury,Ridgebury,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0963900,Ridgefield,Ridgefield,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0964530,Riverside,Riverside,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0964880,Riverton,Riverton,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0965160,Rock Ridge,Rock Ridge,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0965230,Rockville,Rockville,CT,Connecticut,cdp,FALSE,09110,Capitol
+0965685,Route 7 Gateway,Route 7 Gateway,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0966086,Sacred Heart University,Sacred Heart University,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0966113,Sail Harbor,Sail Harbor,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0966455,Salmon Brook,Salmon Brook,CT,Connecticut,cdp,FALSE,09110,Capitol
+0966700,Sandy Hook,Sandy Hook,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0966770,Saugatuck,Saugatuck,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0967050,Saybrook Manor,Saybrook Manor,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0967890,Sharon,Sharon,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0968100,Shelton,Shelton,CT,Connecticut,city,TRUE,09140,Naugatuck Valley
+0968240,Sherman,Sherman,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0968450,Sherwood Manor,Sherwood Manor,CT,Connecticut,cdp,FALSE,09110,Capitol
+0969010,Simsbury Center,Simsbury Center,CT,Connecticut,cdp,FALSE,09110,Capitol
+0969150,Somers,Somers,CT,Connecticut,cdp,FALSE,09110,Capitol
+0969990,South Coventry,South Coventry,CT,Connecticut,cdp,FALSE,09110,Capitol
+0971040,Southport,Southport,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0971215,South Wilton,South Wilton,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0971250,South Windham,South Windham,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0971460,Southwood Acres,Southwood Acres,CT,Connecticut,cdp,FALSE,09110,Capitol
+0971530,South Woodstock,South Woodstock,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0972300,Stafford Springs,Stafford Springs,CT,Connecticut,cdp,FALSE,09110,Capitol
+0973000,Stamford,Stamford,CT,Connecticut,city,TRUE,09190,Western Connecticut
+0973175,Staples,Staples,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0973280,Stepney,Stepney,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0973700,Stonington,Stonington,CT,Connecticut,borough,TRUE,09180,Southeastern Connecticut
+0973980,Storrs,Storrs,CT,Connecticut,cdp,FALSE,09110,Capitol
+0974303,Stratford Downtown,Stratford Downtown,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0974655,Suffield Depot,Suffield Depot,CT,Connecticut,cdp,FALSE,09110,Capitol
+0975065,Taylor Corners,Taylor Corners,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0975100,Tariffville,Tariffville,CT,Connecticut,cdp,FALSE,09110,Capitol
+0975116,Tashua,Tashua,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0975200,Terramuggus,Terramuggus,CT,Connecticut,cdp,FALSE,09110,Capitol
+0975240,Terryville,Terryville,CT,Connecticut,cdp,FALSE,09140,Naugatuck Valley
+0975660,Thomaston,Thomaston,CT,Connecticut,cdp,FALSE,09140,Naugatuck Valley
+0975940,Thompsonville,Thompsonville,CT,Connecticut,cdp,FALSE,09110,Capitol
+0976150,Tokeneke,Tokeneke,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0976400,Topstone,Topstone,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0976500,Torrington,Torrington,CT,Connecticut,city,TRUE,09160,Northwest Hills
+0977278,Trumbull Center,Trumbull Center,CT,Connecticut,cdp,FALSE,09120,Greater Bridgeport
+0978880,Wallingford Center,Wallingford Center,CT,Connecticut,cdp,FALSE,09170,South Central Connecticut
+0980000,Waterbury,Waterbury,CT,Connecticut,city,TRUE,09140,Naugatuck Valley
+0980210,Waterford,Waterford,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0980420,Watertown,Watertown,CT,Connecticut,cdp,FALSE,09140,Naugatuck Valley
+0980630,Wauregan,Wauregan,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0980770,Weatogue,Weatogue,CT,Connecticut,cdp,FALSE,09110,Capitol
+0981750,Westbrook Center,Westbrook Center,CT,Connecticut,cdp,FALSE,09130,Lower Connecticut River Valley
+0982030,West Cornwall,West Cornwall,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0982660,West Hartford,West Hartford,CT,Connecticut,cdp,FALSE,09110,Capitol
+0982800,West Haven,West Haven,CT,Connecticut,city,TRUE,09170,South Central Connecticut
+0983045,West Mountain,West Mountain,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0983360,Weston,Weston,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0983586,Westport Village,Westport Village,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0983990,West Simsbury,West Simsbury,CT,Connecticut,cdp,FALSE,09110,Capitol
+0984970,Wethersfield,Wethersfield,CT,Connecticut,cdp,FALSE,09110,Capitol
+0985810,Willimantic,Willimantic,CT,Connecticut,cdp,FALSE,09180,Southeastern Connecticut
+0986380,Wilton Center,Wilton Center,CT,Connecticut,cdp,FALSE,09190,Western Connecticut
+0987140,Windsor Locks,Windsor Locks,CT,Connecticut,cdp,FALSE,09110,Capitol
+0987350,Winsted,Winsted,CT,Connecticut,cdp,FALSE,09160,Northwest Hills
+0987455,Witches Woods,Witches Woods,CT,Connecticut,cdp,FALSE,09150,Northeastern Connecticut
+0987980,Woodbury Center,Woodbury Center,CT,Connecticut,cdp,FALSE,09140,Naugatuck Valley
+0988050,Woodmont,Woodmont,CT,Connecticut,borough,TRUE,09170,South Central Connecticut
+0911001080,Andover,Andover,CT,Connecticut,township,FALSE,09110,Capitol
+0911002060,Avon,Avon,CT,Connecticut,township,FALSE,09110,Capitol
+0911004300,Berlin,Berlin,CT,Connecticut,township,FALSE,09110,Capitol
+0911005910,Bloomfield,Bloomfield,CT,Connecticut,township,FALSE,09110,Capitol
+0911006260,Bolton,Bolton,CT,Connecticut,township,FALSE,09110,Capitol
+0911012270,Canton,Canton,CT,Connecticut,township,FALSE,09110,Capitol
+0911016400,Columbia,Columbia,CT,Connecticut,township,FALSE,09110,Capitol
+0911017800,Coventry,Coventry,CT,Connecticut,township,FALSE,09110,Capitol
+0911022070,East Granby,East Granby,CT,Connecticut,township,FALSE,09110,Capitol
+0911022630,East Hartford,East Hartford,CT,Connecticut,township,FALSE,09110,Capitol
+0911024800,East Windsor,East Windsor,CT,Connecticut,township,FALSE,09110,Capitol
+0911025360,Ellington,Ellington,CT,Connecticut,township,FALSE,09110,Capitol
+0911025990,Enfield,Enfield,CT,Connecticut,township,FALSE,09110,Capitol
+0911027600,Farmington,Farmington,CT,Connecticut,township,FALSE,09110,Capitol
+0911031240,Glastonbury,Glastonbury,CT,Connecticut,township,FALSE,09110,Capitol
+0911032640,Granby,Granby,CT,Connecticut,township,FALSE,09110,Capitol
+0911037910,Hebron,Hebron,CT,Connecticut,township,FALSE,09110,Capitol
+0911044700,Manchester,Manchester,CT,Connecticut,township,FALSE,09110,Capitol
+0911044910,Mansfield,Mansfield,CT,Connecticut,township,FALSE,09110,Capitol
+0911045820,Marlborough,Marlborough,CT,Connecticut,township,FALSE,09110,Capitol
+0911052140,Newington,Newington,CT,Connecticut,township,FALSE,09110,Capitol
+0911060120,Plainville,Plainville,CT,Connecticut,township,FALSE,09110,Capitol
+0911065370,Rocky Hill,Rocky Hill,CT,Connecticut,township,FALSE,09110,Capitol
+0911068940,Simsbury,Simsbury,CT,Connecticut,township,FALSE,09110,Capitol
+0911069220,Somers,Somers,CT,Connecticut,township,FALSE,09110,Capitol
+0911070550,Southington,Southington,CT,Connecticut,township,FALSE,09110,Capitol
+0911071390,South Windsor,South Windsor,CT,Connecticut,township,FALSE,09110,Capitol
+0911072090,Stafford,Stafford,CT,Connecticut,township,FALSE,09110,Capitol
+0911074540,Suffield,Suffield,CT,Connecticut,township,FALSE,09110,Capitol
+0911076290,Tolland,Tolland,CT,Connecticut,township,FALSE,09110,Capitol
+0911078250,Vernon,Vernon,CT,Connecticut,township,FALSE,09110,Capitol
+0911082590,West Hartford,West Hartford,CT,Connecticut,township,FALSE,09110,Capitol
+0911084900,Wethersfield,Wethersfield,CT,Connecticut,township,FALSE,09110,Capitol
+0911085950,Willington,Willington,CT,Connecticut,township,FALSE,09110,Capitol
+0911087000,Windsor,Windsor,CT,Connecticut,township,FALSE,09110,Capitol
+0911087070,Windsor Locks,Windsor Locks,CT,Connecticut,township,FALSE,09110,Capitol
+0912023890,Easton,Easton,CT,Connecticut,township,FALSE,09120,Greater Bridgeport
+0912026620,Fairfield,Fairfield,CT,Connecticut,township,FALSE,09120,Greater Bridgeport
+0912048620,Monroe,Monroe,CT,Connecticut,township,FALSE,09120,Greater Bridgeport
+0912074190,Stratford,Stratford,CT,Connecticut,township,FALSE,09120,Greater Bridgeport
+0912077200,Trumbull,Trumbull,CT,Connecticut,township,FALSE,09120,Greater Bridgeport
+0913014300,Chester,Chester,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913015350,Clinton,Clinton,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913018080,Cromwell,Cromwell,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913019130,Deep River,Deep River,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913020810,Durham,Durham,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913022280,East Haddam,East Haddam,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913022490,East Hampton,East Hampton,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913026270,Essex,Essex,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913035230,Haddam,Haddam,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913040710,Killingworth,Killingworth,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913044210,Lyme,Lyme,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913047080,Middlefield,Middlefield,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913057040,Old Lyme,Old Lyme,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913057320,Old Saybrook,Old Saybrook,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913061800,Portland,Portland,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0913081680,Westbrook,Westbrook,CT,Connecticut,township,FALSE,09130,Lower Connecticut River Valley
+0914003250,Beacon Falls,Beacon Falls,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914004930,Bethlehem,Bethlehem,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914014160,Cheshire,Cheshire,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914046940,Middlebury,Middlebury,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914058300,Oxford,Oxford,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914060750,Plymouth,Plymouth,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914062290,Prospect,Prospect,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914067610,Seymour,Seymour,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914069640,Southbury,Southbury,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914075730,Thomaston,Thomaston,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914080490,Watertown,Watertown,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914087560,Wolcott,Wolcott,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0914087910,Woodbury,Woodbury,CT,Connecticut,township,FALSE,09140,Naugatuck Valley
+0915001430,Ashford,Ashford,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915009190,Brooklyn,Brooklyn,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915012130,Canterbury,Canterbury,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915013810,Chaplin,Chaplin,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915021860,Eastford,Eastford,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915036000,Hampton,Hampton,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915040500,Killingly,Killingly,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915059980,Plainfield,Plainfield,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915061030,Pomfret,Pomfret,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915062710,Putnam,Putnam,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915067400,Scotland,Scotland,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915073420,Sterling,Sterling,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915075870,Thompson,Thompson,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915077830,Union,Union,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915078600,Voluntown,Voluntown,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0915088190,Woodstock,Woodstock,CT,Connecticut,township,FALSE,09150,Northeastern Connecticut
+0916002760,Barkhamsted,Barkhamsted,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916010100,Burlington,Burlington,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916010940,Canaan,Canaan,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916016050,Colebrook,Colebrook,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916017240,Cornwall,Cornwall,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916032290,Goshen,Goshen,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916037140,Hartland,Hartland,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916037280,Harwinton,Harwinton,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916040290,Kent,Kent,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916043370,Litchfield,Litchfield,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916049460,Morris,Morris,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916051350,New Hartford,New Hartford,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916053470,Norfolk,Norfolk,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916054030,North Canaan,North Canaan,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916065930,Roxbury,Roxbury,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916066420,Salisbury,Salisbury,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916067960,Sharon,Sharon,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916079510,Warren,Warren,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916079720,Washington,Washington,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0916086440,Winchester,Winchester,CT,Connecticut,township,FALSE,09160,Northwest Hills
+0917004580,Bethany,Bethany,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917007310,Branford,Branford,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917022910,East Haven,East Haven,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917034950,Guilford,Guilford,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917035650,Hamden,Hamden,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917044560,Madison,Madison,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917053890,North Branford,North Branford,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917054870,North Haven,North Haven,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917057600,Orange,Orange,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917078740,Wallingford,Wallingford,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0917087700,Woodbridge,Woodbridge,CT,Connecticut,township,FALSE,09170,South Central Connecticut
+0918006820,Bozrah,Bozrah,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918015910,Colchester,Colchester,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918023400,East Lyme,East Lyme,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918029910,Franklin,Franklin,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918033900,Griswold,Griswold,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918034250,Groton,Groton,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918042390,Lebanon,Lebanon,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918042600,Ledyard,Ledyard,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918043230,Lisbon,Lisbon,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918048900,Montville,Montville,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918055500,North Stonington,North Stonington,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918062150,Preston,Preston,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918066210,Salem,Salem,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918071670,Sprague,Sprague,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918073770,Stonington,Stonington,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918080280,Waterford,Waterford,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0918086790,Windham,Windham,CT,Connecticut,township,FALSE,09180,Southeastern Connecticut
+0919004720,Bethel,Bethel,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919008210,Bridgewater,Bridgewater,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919008980,Brookfield,Brookfield,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919018850,Darien,Darien,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919033620,Greenwich,Greenwich,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919050580,New Canaan,New Canaan,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919050860,New Fairfield,New Fairfield,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919052630,New Milford,New Milford,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919052980,Newtown,Newtown,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919063480,Redding,Redding,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919063970,Ridgefield,Ridgefield,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919068310,Sherman,Sherman,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919083430,Weston,Weston,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919083500,Westport,Westport,CT,Connecticut,township,FALSE,09190,Western Connecticut
+0919086370,Wilton,Wilton,CT,Connecticut,township,FALSE,09190,Western Connecticut

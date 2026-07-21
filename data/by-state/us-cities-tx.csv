@@ -1,0 +1,1864 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+4800100,Abbott,Abbott,TX,Texas,city,TRUE,48217,Hill
+4800160,Abernathy,Abernathy,TX,Texas,city,TRUE,48189,Hale
+4801000,Abilene,Abilene,TX,Texas,city,TRUE,48441,Taylor
+4801060,Abram,Abram,TX,Texas,cdp,FALSE,48215,Hidalgo
+4801084,Acala,Acala,TX,Texas,cdp,FALSE,48229,Hudspeth
+4801108,Ackerly,Ackerly,TX,Texas,city,TRUE,48317,Martin
+4801240,Addison,Addison,TX,Texas,town,TRUE,48113,Dallas
+4801324,Adrian,Adrian,TX,Texas,city,TRUE,48359,Oldham
+4801390,Agua Dulce,Agua Dulce,TX,Texas,cdp,FALSE,48141,El Paso
+4801396,Agua Dulce,Agua Dulce,TX,Texas,city,TRUE,48355,Nueces
+4801420,Aguilares,Aguilares,TX,Texas,cdp,FALSE,48479,Webb
+4801500,Airport Heights,Airport Heights,TX,Texas,cdp,FALSE,48427,Starr
+4801514,Airport Road Addition,Airport Road Addition,TX,Texas,cdp,FALSE,48047,Brooks
+4801576,Alamo,Alamo,TX,Texas,city,TRUE,48215,Hidalgo
+4801594,Alamo Beach,Alamo Beach,TX,Texas,cdp,FALSE,48057,Calhoun
+4801600,Alamo Heights,Alamo Heights,TX,Texas,city,TRUE,48029,Bexar
+4801612,Alanreed,Alanreed,TX,Texas,cdp,FALSE,48179,Gray
+4801636,Alba,Alba,TX,Texas,town,TRUE,48499,Wood
+4801648,Albany,Albany,TX,Texas,city,TRUE,48417,Shackelford
+4801696,Aldine,Aldine,TX,Texas,cdp,FALSE,48201,Harris
+4801744,Aledo,Aledo,TX,Texas,city,TRUE,48367,Parker
+4801816,Alfred,Alfred,TX,Texas,cdp,FALSE,48249,Jim Wells
+4801852,Alice,Alice,TX,Texas,city,TRUE,48249,Jim Wells
+4801858,Alice Acres,Alice Acres,TX,Texas,cdp,FALSE,48249,Jim Wells
+4801924,Allen,Allen,TX,Texas,city,TRUE,48085,Collin
+4802032,Allison,Allison,TX,Texas,cdp,FALSE,48483,Wheeler
+4802044,Alma,Alma,TX,Texas,town,TRUE,48139,Ellis
+4802104,Alpine,Alpine,TX,Texas,city,TRUE,48043,Brewster
+4802188,Alto,Alto,TX,Texas,town,TRUE,48073,Cherokee
+4802194,Alto Bonito Heights,Alto Bonito Heights,TX,Texas,cdp,FALSE,48427,Starr
+4802212,Alton,Alton,TX,Texas,city,TRUE,48215,Hidalgo
+4802260,Alvarado,Alvarado,TX,Texas,city,TRUE,48251,Johnson
+4802272,Alvin,Alvin,TX,Texas,city,TRUE,48039,Brazoria
+4802284,Alvord,Alvord,TX,Texas,town,TRUE,48497,Wise
+4802286,Amada Acres,Amada Acres,TX,Texas,cdp,FALSE,48427,Starr
+4802290,Amargosa,Amargosa,TX,Texas,cdp,FALSE,48249,Jim Wells
+4803000,Amarillo,Amarillo,TX,Texas,city,TRUE,48375,Potter
+4803008,Amaya,Amaya,TX,Texas,cdp,FALSE,48507,Zavala
+4803072,Ames,Ames,TX,Texas,city,TRUE,48291,Liberty
+4803084,Amherst,Amherst,TX,Texas,city,TRUE,48279,Lamb
+4803096,Amistad,Amistad,TX,Texas,cdp,FALSE,48465,Val Verde
+4803126,Anacua,Anacua,TX,Texas,cdp,FALSE,48427,Starr
+4803144,Anahuac,Anahuac,TX,Texas,city,TRUE,48071,Chambers
+4803192,Anderson,Anderson,TX,Texas,city,TRUE,48185,Grimes
+4803216,Andrews,Andrews,TX,Texas,city,TRUE,48003,Andrews
+4803264,Angleton,Angleton,TX,Texas,city,TRUE,48039,Brazoria
+4803288,Angus,Angus,TX,Texas,city,TRUE,48349,Navarro
+4803300,Anna,Anna,TX,Texas,city,TRUE,48085,Collin
+4803336,Annetta,Annetta,TX,Texas,town,TRUE,48367,Parker
+4803340,Annetta North,Annetta North,TX,Texas,town,TRUE,48367,Parker
+4803342,Annetta South,Annetta South,TX,Texas,town,TRUE,48367,Parker
+4803360,Annona,Annona,TX,Texas,town,TRUE,48387,Red River
+4803372,Anson,Anson,TX,Texas,city,TRUE,48253,Jones
+4803432,Anthony,Anthony,TX,Texas,town,TRUE,48141,El Paso
+4803540,Anton,Anton,TX,Texas,city,TRUE,48219,Hockley
+4803564,Appleby,Appleby,TX,Texas,city,TRUE,48347,Nacogdoches
+4803588,Aquilla,Aquilla,TX,Texas,city,TRUE,48217,Hill
+4803600,Aransas Pass,Aransas Pass,TX,Texas,city,TRUE,48355,Nueces
+4803696,Archer City,Archer City,TX,Texas,city,TRUE,48009,Archer
+4803708,Arcola,Arcola,TX,Texas,city,TRUE,48157,Fort Bend
+4803768,Argyle,Argyle,TX,Texas,city,TRUE,48121,Denton
+4804000,Arlington,Arlington,TX,Texas,city,TRUE,48439,Tarrant
+4804156,Arp,Arp,TX,Texas,city,TRUE,48423,Smith
+4804174,Arroyo Colorado Estates,Arroyo Colorado Estates,TX,Texas,cdp,FALSE,48061,Cameron
+4804176,Arroyo Gardens,Arroyo Gardens,TX,Texas,cdp,FALSE,48061,Cameron
+4804300,Asherton,Asherton,TX,Texas,city,TRUE,48127,Dimmit
+4804408,Aspermont,Aspermont,TX,Texas,town,TRUE,48433,Stonewall
+4804462,Atascocita,Atascocita,TX,Texas,cdp,FALSE,48201,Harris
+4804504,Athens,Athens,TX,Texas,city,TRUE,48213,Henderson
+4804516,Atlanta,Atlanta,TX,Texas,city,TRUE,48067,Cass
+4804600,Aubrey,Aubrey,TX,Texas,city,TRUE,48121,Denton
+4804672,Aurora,Aurora,TX,Texas,city,TRUE,48497,Wise
+4805000,Austin,Austin,TX,Texas,city,TRUE,48453,Travis
+4805036,Austwell,Austwell,TX,Texas,city,TRUE,48391,Refugio
+4805072,Avery,Avery,TX,Texas,town,TRUE,48387,Red River
+4805084,Avinger,Avinger,TX,Texas,town,TRUE,48067,Cass
+4805168,Azle,Azle,TX,Texas,city,TRUE,48439,Tarrant
+4805180,Bacliff,Bacliff,TX,Texas,cdp,FALSE,48167,Galveston
+4805264,Bailey,Bailey,TX,Texas,city,TRUE,48147,Fannin
+4805288,Bailey's Prairie,Bailey's Prairie,TX,Texas,village,TRUE,48039,Brazoria
+4805336,Baird,Baird,TX,Texas,city,TRUE,48059,Callahan
+4805372,Balch Springs,Balch Springs,TX,Texas,city,TRUE,48113,Dallas
+4805384,Balcones Heights,Balcones Heights,TX,Texas,city,TRUE,48029,Bexar
+4805456,Ballinger,Ballinger,TX,Texas,city,TRUE,48399,Runnels
+4805468,Balmorhea,Balmorhea,TX,Texas,city,TRUE,48389,Reeves
+4805520,B and E,B and E,TX,Texas,cdp,FALSE,48427,Starr
+4805528,Bandera,Bandera,TX,Texas,city,TRUE,48019,Bandera
+4805552,Bangs,Bangs,TX,Texas,city,TRUE,48049,Brown
+4805576,Banquete,Banquete,TX,Texas,cdp,FALSE,48355,Nueces
+4805612,Bardwell,Bardwell,TX,Texas,city,TRUE,48139,Ellis
+4805648,Barksdale,Barksdale,TX,Texas,cdp,FALSE,48137,Edwards
+4805690,Barrera,Barrera,TX,Texas,cdp,FALSE,48427,Starr
+4805696,Barrett,Barrett,TX,Texas,cdp,FALSE,48201,Harris
+4805708,Barry,Barry,TX,Texas,city,TRUE,48349,Navarro
+4805720,Barstow,Barstow,TX,Texas,city,TRUE,48475,Ward
+4805732,Bartlett,Bartlett,TX,Texas,city,TRUE,48491,Williamson
+4805750,Barton Creek,Barton Creek,TX,Texas,cdp,FALSE,48453,Travis
+4805768,Bartonville,Bartonville,TX,Texas,town,TRUE,48121,Denton
+4805864,Bastrop,Bastrop,TX,Texas,city,TRUE,48021,Bastrop
+4805924,Batesville,Batesville,TX,Texas,cdp,FALSE,48507,Zavala
+4805984,Bay City,Bay City,TX,Texas,city,TRUE,48321,Matagorda
+4806060,Bayou Vista,Bayou Vista,TX,Texas,city,TRUE,48167,Galveston
+4806104,Bayside,Bayside,TX,Texas,town,TRUE,48391,Refugio
+4806128,Baytown,Baytown,TX,Texas,city,TRUE,48201,Harris
+4806140,Bayview,Bayview,TX,Texas,town,TRUE,48061,Cameron
+4806200,Beach City,Beach City,TX,Texas,city,TRUE,48071,Chambers
+4806242,Bear Creek,Bear Creek,TX,Texas,village,TRUE,48209,Hays
+4806244,Bear Creek Ranch,Bear Creek Ranch,TX,Texas,cdp,FALSE,48113,Dallas
+4806272,Beasley,Beasley,TX,Texas,city,TRUE,48157,Fort Bend
+4807000,Beaumont,Beaumont,TX,Texas,city,TRUE,48245,Jefferson
+4807036,Beauxart Gardens,Beauxart Gardens,TX,Texas,cdp,FALSE,48245,Jefferson
+4807042,Beaver Creek,Beaver Creek,TX,Texas,cdp,FALSE,48051,Burleson
+4807108,Beckville,Beckville,TX,Texas,city,TRUE,48365,Panola
+4807132,Bedford,Bedford,TX,Texas,city,TRUE,48439,Tarrant
+4807144,Bedias,Bedias,TX,Texas,city,TRUE,48185,Grimes
+4807156,Bee Cave,Bee Cave,TX,Texas,city,TRUE,48453,Travis
+4807192,Beeville,Beeville,TX,Texas,city,TRUE,48025,Bee
+4807300,Bellaire,Bellaire,TX,Texas,city,TRUE,48201,Harris
+4807396,Bellevue,Bellevue,TX,Texas,city,TRUE,48077,Clay
+4807408,Bellmead,Bellmead,TX,Texas,city,TRUE,48309,McLennan
+4807420,Bells,Bells,TX,Texas,town,TRUE,48181,Grayson
+4807432,Bellville,Bellville,TX,Texas,city,TRUE,48015,Austin
+4807486,Belterra,Belterra,TX,Texas,cdp,FALSE,48209,Hays
+4807492,Belton,Belton,TX,Texas,city,TRUE,48027,Bell
+4807516,Ben Arnold,Ben Arnold,TX,Texas,cdp,FALSE,48331,Milam
+4807528,Benavides,Benavides,TX,Texas,city,TRUE,48131,Duval
+4807540,Ben Bolt,Ben Bolt,TX,Texas,cdp,FALSE,48249,Jim Wells
+4807552,Benbrook,Benbrook,TX,Texas,city,TRUE,48439,Tarrant
+4807636,Benjamin,Benjamin,TX,Texas,city,TRUE,48275,Knox
+4807642,Benjamin Perez,Benjamin Perez,TX,Texas,cdp,FALSE,48427,Starr
+4807708,Ben Wheeler,Ben Wheeler,TX,Texas,cdp,FALSE,48467,Van Zandt
+4807852,Berryville,Berryville,TX,Texas,town,TRUE,48213,Henderson
+4807864,Bertram,Bertram,TX,Texas,city,TRUE,48053,Burnet
+4808104,Beverly Hills,Beverly Hills,TX,Texas,city,TRUE,48309,McLennan
+4808128,Bevil Oaks,Bevil Oaks,TX,Texas,city,TRUE,48245,Jefferson
+4808164,Bigfoot,Bigfoot,TX,Texas,cdp,FALSE,48163,Frio
+4808212,Big Lake,Big Lake,TX,Texas,city,TRUE,48383,Reagan
+4808224,Big Sandy,Big Sandy,TX,Texas,town,TRUE,48459,Upshur
+4808236,Big Spring,Big Spring,TX,Texas,city,TRUE,48227,Howard
+4808240,Big Thicket Lake Estates,Big Thicket Lake Estates,TX,Texas,cdp,FALSE,48291,Liberty
+4808260,Big Wells,Big Wells,TX,Texas,city,TRUE,48127,Dimmit
+4808392,Bishop,Bishop,TX,Texas,city,TRUE,48355,Nueces
+4808398,Bishop Hills,Bishop Hills,TX,Texas,town,TRUE,48375,Potter
+4808404,Bivins,Bivins,TX,Texas,cdp,FALSE,48067,Cass
+4808410,Bixby,Bixby,TX,Texas,cdp,FALSE,48061,Cameron
+4808488,Blackwell,Blackwell,TX,Texas,city,TRUE,48353,Nolan
+4808536,Blanco,Blanco,TX,Texas,city,TRUE,48031,Blanco
+4808596,Blanket,Blanket,TX,Texas,town,TRUE,48049,Brown
+4808644,Bledsoe,Bledsoe,TX,Texas,cdp,FALSE,48079,Cochran
+4808668,Blessing,Blessing,TX,Texas,cdp,FALSE,48321,Matagorda
+4808752,Bloomburg,Bloomburg,TX,Texas,town,TRUE,48067,Cass
+4808788,Blooming Grove,Blooming Grove,TX,Texas,town,TRUE,48349,Navarro
+4808800,Bloomington,Bloomington,TX,Texas,cdp,FALSE,48469,Victoria
+4808812,Blossom,Blossom,TX,Texas,city,TRUE,48277,Lamar
+4808830,Blue Berry Hill,Blue Berry Hill,TX,Texas,cdp,FALSE,48025,Bee
+4808860,Blue Mound,Blue Mound,TX,Texas,city,TRUE,48439,Tarrant
+4808872,Blue Ridge,Blue Ridge,TX,Texas,city,TRUE,48085,Collin
+4808908,Bluetown,Bluetown,TX,Texas,cdp,FALSE,48061,Cameron
+4808932,Bluff Dale,Bluff Dale,TX,Texas,cdp,FALSE,48143,Erath
+4809004,Blum,Blum,TX,Texas,town,TRUE,48217,Hill
+4809160,Boerne,Boerne,TX,Texas,city,TRUE,48259,Kendall
+4809172,Bogata,Bogata,TX,Texas,city,TRUE,48387,Red River
+4809232,Boling,Boling,TX,Texas,cdp,FALSE,48481,Wharton
+4809250,Bolivar Peninsula,Bolivar Peninsula,TX,Texas,cdp,FALSE,48167,Galveston
+4809310,Bonanza Hills,Bonanza Hills,TX,Texas,cdp,FALSE,48479,Webb
+4809328,Bonham,Bonham,TX,Texas,city,TRUE,48147,Fannin
+4809388,Bonney,Bonney,TX,Texas,village,TRUE,48039,Brazoria
+4809448,Booker,Booker,TX,Texas,town,TRUE,48295,Lipscomb
+4809556,Borger,Borger,TX,Texas,city,TRUE,48233,Hutchinson
+4809598,Botines,Botines,TX,Texas,cdp,FALSE,48479,Webb
+4809628,Bovina,Bovina,TX,Texas,city,TRUE,48369,Parmer
+4809640,Bowie,Bowie,TX,Texas,city,TRUE,48337,Montague
+4809656,Box Canyon,Box Canyon,TX,Texas,cdp,FALSE,48465,Val Verde
+4809748,Boyd,Boyd,TX,Texas,town,TRUE,48497,Wise
+4809796,Boys Ranch,Boys Ranch,TX,Texas,cdp,FALSE,48359,Oldham
+4809868,Brackettville,Brackettville,TX,Texas,city,TRUE,48271,Kinney
+4809916,Brady,Brady,TX,Texas,city,TRUE,48307,McCulloch
+4810072,Brazoria,Brazoria,TX,Texas,city,TRUE,48039,Brazoria
+4810084,Brazos,Brazos,TX,Texas,cdp,FALSE,48363,Palo Pinto
+4810090,Brazos Country,Brazos Country,TX,Texas,city,TRUE,48015,Austin
+4810132,Breckenridge,Breckenridge,TX,Texas,city,TRUE,48429,Stephens
+4810144,Bremond,Bremond,TX,Texas,city,TRUE,48395,Robertson
+4810156,Brenham,Brenham,TX,Texas,city,TRUE,48477,Washington
+4810192,Briar,Briar,TX,Texas,cdp,FALSE,48439,Tarrant
+4810197,Briarcliff,Briarcliff,TX,Texas,village,TRUE,48453,Travis
+4810216,Briaroaks,Briaroaks,TX,Texas,city,TRUE,48251,Johnson
+4810252,Bridge City,Bridge City,TX,Texas,city,TRUE,48361,Orange
+4810264,Bridgeport,Bridgeport,TX,Texas,city,TRUE,48497,Wise
+4810276,Briggs,Briggs,TX,Texas,cdp,FALSE,48053,Burnet
+4810336,Bristol,Bristol,TX,Texas,cdp,FALSE,48139,Ellis
+4810384,Broaddus,Broaddus,TX,Texas,town,TRUE,48405,San Augustine
+4810528,Bronte,Bronte,TX,Texas,town,TRUE,48081,Coke
+4810636,Brookshire,Brookshire,TX,Texas,city,TRUE,48473,Waller
+4810648,Brookside Village,Brookside Village,TX,Texas,city,TRUE,48039,Brazoria
+4810660,Brookston,Brookston,TX,Texas,cdp,FALSE,48277,Lamar
+4810708,Browndell,Browndell,TX,Texas,city,TRUE,48241,Jasper
+4810720,Brownfield,Brownfield,TX,Texas,city,TRUE,48445,Terry
+4810756,Brownsboro,Brownsboro,TX,Texas,city,TRUE,48213,Henderson
+4810768,Brownsville,Brownsville,TX,Texas,city,TRUE,48061,Cameron
+4810780,Brownwood,Brownwood,TX,Texas,city,TRUE,48049,Brown
+4810828,Bruceville-Eddy,Bruceville-Eddy,TX,Texas,city,TRUE,48309,McLennan
+4810852,Brundage,Brundage,TX,Texas,cdp,FALSE,48127,Dimmit
+4810876,Bruni,Bruni,TX,Texas,cdp,FALSE,48479,Webb
+4810897,Brushy Creek,Brushy Creek,TX,Texas,cdp,FALSE,48491,Williamson
+4810912,Bryan,Bryan,TX,Texas,city,TRUE,48041,Brazos
+4810960,Bryson,Bryson,TX,Texas,city,TRUE,48237,Jack
+4810984,Buchanan Dam,Buchanan Dam,TX,Texas,cdp,FALSE,48299,Llano
+4810990,Buchanan Lake Village,Buchanan Lake Village,TX,Texas,cdp,FALSE,48299,Llano
+4811020,Buckholts,Buckholts,TX,Texas,town,TRUE,48331,Milam
+4811080,Buda,Buda,TX,Texas,city,TRUE,48209,Hays
+4811102,Buena Vista,Buena Vista,TX,Texas,cdp,FALSE,48427,Starr
+4811116,Buffalo,Buffalo,TX,Texas,city,TRUE,48289,Leon
+4811128,Buffalo Gap,Buffalo Gap,TX,Texas,town,TRUE,48441,Taylor
+4811155,Buffalo Springs Lake,Buffalo Springs Lake,TX,Texas,village,TRUE,48303,Lubbock
+4811212,Bullard,Bullard,TX,Texas,town,TRUE,48423,Smith
+4811224,Bulverde,Bulverde,TX,Texas,city,TRUE,48091,Comal
+4811236,Buna,Buna,TX,Texas,cdp,FALSE,48241,Jasper
+4811300,Bunker Hill Village,Bunker Hill Village,TX,Texas,city,TRUE,48201,Harris
+4811368,Burkburnett,Burkburnett,TX,Texas,city,TRUE,48485,Wichita
+4811380,Burke,Burke,TX,Texas,city,TRUE,48005,Angelina
+4811428,Burleson,Burleson,TX,Texas,city,TRUE,48251,Johnson
+4811440,Burlington,Burlington,TX,Texas,cdp,FALSE,48331,Milam
+4811464,Burnet,Burnet,TX,Texas,city,TRUE,48053,Burnet
+4811536,Burton,Burton,TX,Texas,city,TRUE,48477,Washington
+4811572,Bushland,Bushland,TX,Texas,cdp,FALSE,48375,Potter
+4811626,Butterfield,Butterfield,TX,Texas,cdp,FALSE,48141,El Paso
+4811644,Byers,Byers,TX,Texas,city,TRUE,48077,Clay
+4811656,Bynum,Bynum,TX,Texas,town,TRUE,48217,Hill
+4811692,Cactus,Cactus,TX,Texas,city,TRUE,48341,Moore
+4811716,Caddo Mills,Caddo Mills,TX,Texas,city,TRUE,48231,Hunt
+4811725,Cade Lakes,Cade Lakes,TX,Texas,cdp,FALSE,48051,Burleson
+4811836,Caldwell,Caldwell,TX,Texas,city,TRUE,48051,Burleson
+4811940,Callender Lake,Callender Lake,TX,Texas,cdp,FALSE,48467,Van Zandt
+4811968,Callisburg,Callisburg,TX,Texas,city,TRUE,48097,Cooke
+4811992,Calvert,Calvert,TX,Texas,city,TRUE,48395,Robertson
+4812010,Camargito,Camargito,TX,Texas,cdp,FALSE,48427,Starr
+4812040,Cameron,Cameron,TX,Texas,city,TRUE,48331,Milam
+4812045,Cameron Park,Cameron Park,TX,Texas,cdp,FALSE,48061,Cameron
+4812112,Campbell,Campbell,TX,Texas,city,TRUE,48231,Hunt
+4812226,Campo Verde,Campo Verde,TX,Texas,cdp,FALSE,48427,Starr
+4812334,Camp Swift,Camp Swift,TX,Texas,cdp,FALSE,48021,Bastrop
+4812388,Camp Wood,Camp Wood,TX,Texas,city,TRUE,48385,Real
+4812412,Canadian,Canadian,TX,Texas,city,TRUE,48211,Hemphill
+4812472,Caney City,Caney City,TX,Texas,town,TRUE,48213,Henderson
+4812496,Canton,Canton,TX,Texas,city,TRUE,48467,Van Zandt
+4812502,Cantu Addition,Cantu Addition,TX,Texas,cdp,FALSE,48047,Brooks
+4812508,Canutillo,Canutillo,TX,Texas,cdp,FALSE,48141,El Paso
+4812532,Canyon,Canyon,TX,Texas,city,TRUE,48381,Randall
+4812562,Canyon Creek,Canyon Creek,TX,Texas,cdp,FALSE,48221,Hood
+4812580,Canyon Lake,Canyon Lake,TX,Texas,cdp,FALSE,48091,Comal
+4812600,Cape Royale,Cape Royale,TX,Texas,cdp,FALSE,48407,San Jacinto
+4812736,Carbon,Carbon,TX,Texas,town,TRUE,48133,Eastland
+4812892,Carlsbad,Carlsbad,TX,Texas,cdp,FALSE,48451,Tom Green
+4812895,Carl's Corner,Carl's Corner,TX,Texas,town,TRUE,48217,Hill
+4812904,Carlton,Carlton,TX,Texas,cdp,FALSE,48193,Hamilton
+4812916,Carmine,Carmine,TX,Texas,city,TRUE,48149,Fayette
+4812982,Carrizo Hill,Carrizo Hill,TX,Texas,cdp,FALSE,48127,Dimmit
+4812988,Carrizo Springs,Carrizo Springs,TX,Texas,city,TRUE,48127,Dimmit
+4813024,Carrollton,Carrollton,TX,Texas,city,TRUE,48121,Denton
+4813075,Carter,Carter,TX,Texas,cdp,FALSE,48367,Parker
+4813108,Carthage,Carthage,TX,Texas,city,TRUE,48365,Panola
+4813128,Casa Blanca,Casa Blanca,TX,Texas,cdp,FALSE,48427,Starr
+4813150,Casas,Casas,TX,Texas,cdp,FALSE,48427,Starr
+4813198,Cashion Community,Cashion Community,TX,Texas,city,TRUE,48485,Wichita
+4813276,Castle Hills,Castle Hills,TX,Texas,city,TRUE,48029,Bexar
+4813312,Castroville,Castroville,TX,Texas,city,TRUE,48325,Medina
+4813324,Catarina,Catarina,TX,Texas,cdp,FALSE,48127,Dimmit
+4813432,Cedar Creek,Cedar Creek,TX,Texas,cdp,FALSE,48021,Bastrop
+4813492,Cedar Hill,Cedar Hill,TX,Texas,city,TRUE,48113,Dallas
+4813552,Cedar Park,Cedar Park,TX,Texas,city,TRUE,48491,Williamson
+4813570,Cedar Point,Cedar Point,TX,Texas,cdp,FALSE,48373,Polk
+4813672,Celeste,Celeste,TX,Texas,city,TRUE,48231,Hunt
+4813684,Celina,Celina,TX,Texas,city,TRUE,48085,Collin
+4813732,Center,Center,TX,Texas,city,TRUE,48419,Shelby
+4813828,Center Point,Center Point,TX,Texas,cdp,FALSE,48265,Kerr
+4813900,Centerville,Centerville,TX,Texas,city,TRUE,48289,Leon
+4813972,Central Gardens,Central Gardens,TX,Texas,cdp,FALSE,48245,Jefferson
+4814038,César Chávez,Cesar Chavez,TX,Texas,cdp,FALSE,48215,Hidalgo
+4814224,Chandler,Chandler,TX,Texas,city,TRUE,48213,Henderson
+4814236,Channelview,Channelview,TX,Texas,cdp,FALSE,48201,Harris
+4814260,Channing,Channing,TX,Texas,city,TRUE,48205,Hartley
+4814266,Chaparrito,Chaparrito,TX,Texas,cdp,FALSE,48427,Starr
+4814290,Chapeno,Chapeno,TX,Texas,cdp,FALSE,48427,Starr
+4814404,Charlotte,Charlotte,TX,Texas,city,TRUE,48013,Atascosa
+4814584,Chester,Chester,TX,Texas,town,TRUE,48457,Tyler
+4814620,Chico,Chico,TX,Texas,city,TRUE,48497,Wise
+4814668,Childress,Childress,TX,Texas,city,TRUE,48075,Childress
+4814680,Chillicothe,Chillicothe,TX,Texas,city,TRUE,48197,Hardeman
+4814692,Chilton,Chilton,TX,Texas,cdp,FALSE,48145,Falls
+4814704,China,China,TX,Texas,city,TRUE,48245,Jefferson
+4814716,China Grove,China Grove,TX,Texas,town,TRUE,48029,Bexar
+4814740,China Spring,China Spring,TX,Texas,cdp,FALSE,48309,McLennan
+4814776,Chireno,Chireno,TX,Texas,city,TRUE,48347,Nacogdoches
+4814860,Christine,Christine,TX,Texas,town,TRUE,48013,Atascosa
+4814872,Christoval,Christoval,TX,Texas,cdp,FALSE,48451,Tom Green
+4814880,Chula Vista,Chula Vista,TX,Texas,cdp,FALSE,48061,Cameron
+4814881,Chula Vista,Chula Vista,TX,Texas,cdp,FALSE,48323,Maverick
+4814882,Chula Vista,Chula Vista,TX,Texas,cdp,FALSE,48507,Zavala
+4814920,Cibolo,Cibolo,TX,Texas,city,TRUE,48187,Guadalupe
+4814927,Cienegas Terrace,Cienegas Terrace,TX,Texas,cdp,FALSE,48465,Val Verde
+4814929,Cinco Ranch,Cinco Ranch,TX,Texas,cdp,FALSE,48157,Fort Bend
+4814986,Circle D-KC Estates,Circle D-KC Estates,TX,Texas,cdp,FALSE,48021,Bastrop
+4815004,Cisco,Cisco,TX,Texas,city,TRUE,48133,Eastland
+4815028,Citrus City,Citrus City,TX,Texas,cdp,FALSE,48215,Hidalgo
+4815112,Clarendon,Clarendon,TX,Texas,city,TRUE,48129,Donley
+4815160,Clarksville,Clarksville,TX,Texas,city,TRUE,48387,Red River
+4815172,Clarksville City,Clarksville City,TX,Texas,city,TRUE,48183,Gregg
+4815196,Claude,Claude,TX,Texas,city,TRUE,48011,Armstrong
+4815232,Clay,Clay,TX,Texas,cdp,FALSE,48051,Burleson
+4815328,Clear Lake Shores,Clear Lake Shores,TX,Texas,city,TRUE,48167,Galveston
+4815364,Cleburne,Cleburne,TX,Texas,city,TRUE,48251,Johnson
+4815436,Cleveland,Cleveland,TX,Texas,city,TRUE,48291,Liberty
+4815472,Clifton,Clifton,TX,Texas,city,TRUE,48035,Bosque
+4815544,Clint,Clint,TX,Texas,town,TRUE,48141,El Paso
+4815628,Cloverleaf,Cloverleaf,TX,Texas,cdp,FALSE,48201,Harris
+4815652,Clute,Clute,TX,Texas,city,TRUE,48039,Brazoria
+4815676,Clyde,Clyde,TX,Texas,city,TRUE,48059,Callahan
+4815700,Coahoma,Coahoma,TX,Texas,town,TRUE,48227,Howard
+4815796,Cockrell Hill,Cockrell Hill,TX,Texas,city,TRUE,48113,Dallas
+4815820,Coffee City,Coffee City,TX,Texas,town,TRUE,48213,Henderson
+4815892,Coldspring,Coldspring,TX,Texas,city,TRUE,48407,San Jacinto
+4815916,Coleman,Coleman,TX,Texas,city,TRUE,48083,Coleman
+4815976,College Station,College Station,TX,Texas,city,TRUE,48041,Brazos
+4815988,Colleyville,Colleyville,TX,Texas,city,TRUE,48439,Tarrant
+4816036,Collinsville,Collinsville,TX,Texas,town,TRUE,48181,Grayson
+4816048,Colmesneil,Colmesneil,TX,Texas,city,TRUE,48457,Tyler
+4816110,Colorado Acres,Colorado Acres,TX,Texas,cdp,FALSE,48479,Webb
+4816120,Colorado City,Colorado City,TX,Texas,city,TRUE,48335,Mitchell
+4816168,Columbus,Columbus,TX,Texas,city,TRUE,48089,Colorado
+4816192,Comanche,Comanche,TX,Texas,city,TRUE,48093,Comanche
+4816204,Combes,Combes,TX,Texas,town,TRUE,48061,Cameron
+4816216,Combine,Combine,TX,Texas,city,TRUE,48113,Dallas
+4816228,Comfort,Comfort,TX,Texas,cdp,FALSE,48259,Kendall
+4816240,Commerce,Commerce,TX,Texas,city,TRUE,48231,Hunt
+4816252,Como,Como,TX,Texas,town,TRUE,48223,Hopkins
+4816300,Concepcion,Concepcion,TX,Texas,cdp,FALSE,48131,Duval
+4816432,Conroe,Conroe,TX,Texas,city,TRUE,48339,Montgomery
+4816468,Converse,Converse,TX,Texas,city,TRUE,48029,Bexar
+4816540,Cool,Cool,TX,Texas,city,TRUE,48367,Parker
+4816552,Coolidge,Coolidge,TX,Texas,town,TRUE,48293,Limestone
+4816564,Cooper,Cooper,TX,Texas,city,TRUE,48119,Delta
+4816612,Coppell,Coppell,TX,Texas,city,TRUE,48113,Dallas
+4816624,Copperas Cove,Copperas Cove,TX,Texas,city,TRUE,48099,Coryell
+4816636,Copper Canyon,Copper Canyon,TX,Texas,town,TRUE,48121,Denton
+4816696,Corinth,Corinth,TX,Texas,city,TRUE,48121,Denton
+4817000,Corpus Christi,Corpus Christi,TX,Texas,city,TRUE,48355,Nueces
+4817021,Corral City,Corral City,TX,Texas,town,TRUE,48121,Denton
+4817036,Corrigan,Corrigan,TX,Texas,town,TRUE,48373,Polk
+4817060,Corsicana,Corsicana,TX,Texas,city,TRUE,48349,Navarro
+4817200,Cottonwood,Cottonwood,TX,Texas,city,TRUE,48257,Kaufman
+4817208,Cottonwood Shores,Cottonwood Shores,TX,Texas,city,TRUE,48053,Burnet
+4817216,Cotulla,Cotulla,TX,Texas,city,TRUE,48283,La Salle
+4817312,Coupland,Coupland,TX,Texas,city,TRUE,48491,Williamson
+4817336,Cove,Cove,TX,Texas,city,TRUE,48071,Chambers
+4817372,Covington,Covington,TX,Texas,city,TRUE,48217,Hill
+4817408,Coyanosa,Coyanosa,TX,Texas,cdp,FALSE,48371,Pecos
+4817426,Coyote Acres,Coyote Acres,TX,Texas,cdp,FALSE,48249,Jim Wells
+4817429,Coyote Flats,Coyote Flats,TX,Texas,city,TRUE,48251,Johnson
+4817504,Crandall,Crandall,TX,Texas,city,TRUE,48257,Kaufman
+4817516,Crane,Crane,TX,Texas,city,TRUE,48103,Crane
+4817540,Cranfills Gap,Cranfills Gap,TX,Texas,city,TRUE,48035,Bosque
+4817564,Crawford,Crawford,TX,Texas,town,TRUE,48309,McLennan
+4817612,Creedmoor,Creedmoor,TX,Texas,city,TRUE,48453,Travis
+4817648,Cresson,Cresson,TX,Texas,city,TRUE,48251,Johnson
+4817744,Crockett,Crockett,TX,Texas,city,TRUE,48225,Houston
+4817756,Crosby,Crosby,TX,Texas,cdp,FALSE,48201,Harris
+4817768,Crosbyton,Crosbyton,TX,Texas,city,TRUE,48107,Crosby
+4817811,Cross Mountain,Cross Mountain,TX,Texas,cdp,FALSE,48029,Bexar
+4817816,Cross Plains,Cross Plains,TX,Texas,town,TRUE,48059,Callahan
+4817852,Cross Roads,Cross Roads,TX,Texas,town,TRUE,48121,Denton
+4817917,Cross Timber,Cross Timber,TX,Texas,town,TRUE,48251,Johnson
+4817948,Crowell,Crowell,TX,Texas,city,TRUE,48155,Foard
+4817960,Crowley,Crowley,TX,Texas,city,TRUE,48439,Tarrant
+4818020,Crystal City,Crystal City,TX,Texas,city,TRUE,48507,Zavala
+4818092,Cuero,Cuero,TX,Texas,city,TRUE,48123,DeWitt
+4818104,Cuevitas,Cuevitas,TX,Texas,cdp,FALSE,48215,Hidalgo
+4818128,Cumby,Cumby,TX,Texas,city,TRUE,48223,Hopkins
+4818134,Cumings,Cumings,TX,Texas,cdp,FALSE,48157,Fort Bend
+4818152,Cuney,Cuney,TX,Texas,town,TRUE,48073,Cherokee
+4818224,Cushing,Cushing,TX,Texas,city,TRUE,48347,Nacogdoches
+4818260,Cut and Shoot,Cut and Shoot,TX,Texas,city,TRUE,48339,Montgomery
+4818464,Daingerfield,Daingerfield,TX,Texas,city,TRUE,48343,Morris
+4818476,Daisetta,Daisetta,TX,Texas,city,TRUE,48291,Liberty
+4818524,Dalhart,Dalhart,TX,Texas,city,TRUE,48111,Dallam
+4819000,Dallas,Dallas,TX,Texas,city,TRUE,48113,Dallas
+4819084,Dalworthington Gardens,Dalworthington Gardens,TX,Texas,city,TRUE,48439,Tarrant
+4819108,Damon,Damon,TX,Texas,cdp,FALSE,48039,Brazoria
+4819120,Danbury,Danbury,TX,Texas,city,TRUE,48039,Brazoria
+4819288,Darrouzett,Darrouzett,TX,Texas,town,TRUE,48295,Lipscomb
+4819420,Dawson,Dawson,TX,Texas,town,TRUE,48349,Navarro
+4819432,Dayton,Dayton,TX,Texas,city,TRUE,48291,Liberty
+4819435,Dayton Lakes,Dayton Lakes,TX,Texas,city,TRUE,48291,Liberty
+4819456,Dean,Dean,TX,Texas,city,TRUE,48077,Clay
+4819492,Deanville,Deanville,TX,Texas,cdp,FALSE,48051,Burleson
+4819528,Decatur,Decatur,TX,Texas,city,TRUE,48497,Wise
+4819570,DeCordova,DeCordova,TX,Texas,city,TRUE,48221,Hood
+4819624,Deer Park,Deer Park,TX,Texas,city,TRUE,48201,Harris
+4819632,Deerwood,Deerwood,TX,Texas,cdp,FALSE,48339,Montgomery
+4819648,De Kalb,De Kalb,TX,Texas,city,TRUE,48037,Bowie
+4819672,De Leon,De Leon,TX,Texas,city,TRUE,48093,Comanche
+4819708,Dell City,Dell City,TX,Texas,city,TRUE,48229,Hudspeth
+4819714,Del Mar Heights,Del Mar Heights,TX,Texas,cdp,FALSE,48061,Cameron
+4819732,Delmita,Delmita,TX,Texas,cdp,FALSE,48427,Starr
+4819792,Del Rio,Del Rio,TX,Texas,city,TRUE,48465,Val Verde
+4819808,Del Sol,Del Sol,TX,Texas,cdp,FALSE,48409,San Patricio
+4819900,Denison,Denison,TX,Texas,city,TRUE,48181,Grayson
+4819924,Dennis,Dennis,TX,Texas,town,TRUE,48367,Parker
+4819972,Denton,Denton,TX,Texas,city,TRUE,48121,Denton
+4819984,Denver City,Denver City,TX,Texas,town,TRUE,48501,Yoakum
+4820020,Deport,Deport,TX,Texas,city,TRUE,48277,Lamar
+4820092,DeSoto,DeSoto,TX,Texas,city,TRUE,48113,Dallas
+4820128,Detroit,Detroit,TX,Texas,town,TRUE,48387,Red River
+4820140,Devers,Devers,TX,Texas,city,TRUE,48291,Liberty
+4820152,Devine,Devine,TX,Texas,city,TRUE,48325,Medina
+4820212,Deweyville,Deweyville,TX,Texas,cdp,FALSE,48351,Newton
+4820248,D'Hanis,D'Hanis,TX,Texas,cdp,FALSE,48325,Medina
+4820308,Diboll,Diboll,TX,Texas,city,TRUE,48005,Angelina
+4820332,Dickens,Dickens,TX,Texas,city,TRUE,48125,Dickens
+4820344,Dickinson,Dickinson,TX,Texas,city,TRUE,48167,Galveston
+4820428,Dilley,Dilley,TX,Texas,city,TRUE,48163,Frio
+4820452,Dime Box,Dime Box,TX,Texas,cdp,FALSE,48287,Lee
+4820464,Dimmitt,Dimmitt,TX,Texas,city,TRUE,48069,Castro
+4820540,Dish,Dish,TX,Texas,town,TRUE,48121,Denton
+4820680,Dodd City,Dodd City,TX,Texas,town,TRUE,48147,Fannin
+4820716,Dodson,Dodson,TX,Texas,town,TRUE,48087,Collingsworth
+4820734,Doffing,Doffing,TX,Texas,cdp,FALSE,48215,Hidalgo
+4820848,Domino,Domino,TX,Texas,town,TRUE,48067,Cass
+4820884,Donna,Donna,TX,Texas,city,TRUE,48215,Hidalgo
+4820926,Doolittle,Doolittle,TX,Texas,cdp,FALSE,48215,Hidalgo
+4820932,Dorchester,Dorchester,TX,Texas,city,TRUE,48181,Grayson
+4821028,Double Oak,Double Oak,TX,Texas,town,TRUE,48121,Denton
+4821031,Double Horn,Double Horn,TX,Texas,city,TRUE,48053,Burnet
+4821112,Douglassville,Douglassville,TX,Texas,town,TRUE,48067,Cass
+4821412,Driftwood,Driftwood,TX,Texas,cdp,FALSE,48209,Hays
+4821424,Dripping Springs,Dripping Springs,TX,Texas,city,TRUE,48209,Hays
+4821436,Driscoll,Driscoll,TX,Texas,city,TRUE,48355,Nueces
+4821484,Dublin,Dublin,TX,Texas,city,TRUE,48143,Erath
+4821556,Dumas,Dumas,TX,Texas,city,TRUE,48341,Moore
+4821628,Duncanville,Duncanville,TX,Texas,city,TRUE,48113,Dallas
+4821844,Eagle Lake,Eagle Lake,TX,Texas,city,TRUE,48089,Colorado
+4821892,Eagle Pass,Eagle Pass,TX,Texas,city,TRUE,48323,Maverick
+4821904,Early,Early,TX,Texas,city,TRUE,48049,Brown
+4821928,Earth,Earth,TX,Texas,city,TRUE,48279,Lamb
+4821958,East Alto Bonito,East Alto Bonito,TX,Texas,cdp,FALSE,48427,Starr
+4821988,East Bernard,East Bernard,TX,Texas,city,TRUE,48481,Wharton
+4822000,East Columbia,East Columbia,TX,Texas,cdp,FALSE,48039,Brazoria
+4822132,Eastland,Eastland,TX,Texas,city,TRUE,48133,Eastland
+4822168,East Mountain,East Mountain,TX,Texas,city,TRUE,48459,Upshur
+4822192,Easton,Easton,TX,Texas,city,TRUE,48183,Gregg
+4822276,East Tawakoni,East Tawakoni,TX,Texas,city,TRUE,48379,Rains
+4822516,Ector,Ector,TX,Texas,city,TRUE,48147,Fannin
+4822528,Edcouch,Edcouch,TX,Texas,city,TRUE,48215,Hidalgo
+4822552,Eden,Eden,TX,Texas,city,TRUE,48095,Concho
+4822588,Edgecliff Village,Edgecliff Village,TX,Texas,town,TRUE,48439,Tarrant
+4822593,Edgewater Estates,Edgewater Estates,TX,Texas,cdp,FALSE,48409,San Patricio
+4822612,Edgewood,Edgewood,TX,Texas,town,TRUE,48467,Van Zandt
+4822660,Edinburg,Edinburg,TX,Texas,city,TRUE,48215,Hidalgo
+4822708,Edmonson,Edmonson,TX,Texas,town,TRUE,48189,Hale
+4822720,Edna,Edna,TX,Texas,city,TRUE,48239,Jackson
+4822744,Edom,Edom,TX,Texas,city,TRUE,48467,Van Zandt
+4822768,Edroy,Edroy,TX,Texas,cdp,FALSE,48409,San Patricio
+4822810,Eidson Road,Eidson Road,TX,Texas,cdp,FALSE,48323,Maverick
+4822840,Elbert,Elbert,TX,Texas,cdp,FALSE,48447,Throckmorton
+4822853,El Brazil,El Brazil,TX,Texas,cdp,FALSE,48427,Starr
+4822858,El Camino Angosto,El Camino Angosto,TX,Texas,cdp,FALSE,48061,Cameron
+4822864,El Campo,El Campo,TX,Texas,city,TRUE,48481,Wharton
+4822892,El Castillo,El Castillo,TX,Texas,cdp,FALSE,48427,Starr
+4822898,El Cenizo,El Cenizo,TX,Texas,cdp,FALSE,48427,Starr
+4822905,El Cenizo,El Cenizo,TX,Texas,city,TRUE,48479,Webb
+4822920,El Chaparral,El Chaparral,TX,Texas,cdp,FALSE,48427,Starr
+4822960,Eldorado,Eldorado,TX,Texas,city,TRUE,48413,Schleicher
+4822984,Electra,Electra,TX,Texas,city,TRUE,48485,Wichita
+4823044,Elgin,Elgin,TX,Texas,city,TRUE,48021,Bastrop
+4823062,Elias-Fela Solis,Elias-Fela Solis,TX,Texas,cdp,FALSE,48427,Starr
+4823080,El Indio,El Indio,TX,Texas,cdp,FALSE,48323,Maverick
+4823140,Elkhart,Elkhart,TX,Texas,town,TRUE,48001,Anderson
+4823164,El Lago,El Lago,TX,Texas,city,TRUE,48201,Harris
+4823176,Ellinger,Ellinger,TX,Texas,city,TRUE,48149,Fayette
+4823254,Elm Creek,Elm Creek,TX,Texas,cdp,FALSE,48323,Maverick
+4823272,Elmendorf,Elmendorf,TX,Texas,city,TRUE,48029,Bexar
+4823278,El Mesquite,El Mesquite,TX,Texas,cdp,FALSE,48427,Starr
+4823356,Elmo,Elmo,TX,Texas,cdp,FALSE,48257,Kaufman
+4823398,E. Lopez,E. Lopez,TX,Texas,cdp,FALSE,48427,Starr
+4824000,El Paso,El Paso,TX,Texas,city,TRUE,48141,El Paso
+4824013,El Quiote,El Quiote,TX,Texas,cdp,FALSE,48427,Starr
+4824015,El Rancho Vela,El Rancho Vela,TX,Texas,cdp,FALSE,48427,Starr
+4824018,El Refugio,El Refugio,TX,Texas,cdp,FALSE,48427,Starr
+4824036,Elsa,Elsa,TX,Texas,city,TRUE,48215,Hidalgo
+4824055,El Socio,El Socio,TX,Texas,cdp,FALSE,48427,Starr
+4824158,Emerald Bay,Emerald Bay,TX,Texas,cdp,FALSE,48423,Smith
+4824168,Emhouse,Emhouse,TX,Texas,town,TRUE,48349,Navarro
+4824216,Emory,Emory,TX,Texas,city,TRUE,48379,Rains
+4824223,Encantada-Ranchito-El Calaboz,Encantada-Ranchito-El Calaboz,TX,Texas,cdp,FALSE,48061,Cameron
+4824228,Enchanted Oaks,Enchanted Oaks,TX,Texas,town,TRUE,48213,Henderson
+4824240,Encinal,Encinal,TX,Texas,city,TRUE,48283,La Salle
+4824252,Encino,Encino,TX,Texas,cdp,FALSE,48047,Brooks
+4824348,Ennis,Ennis,TX,Texas,city,TRUE,48139,Ellis
+4824552,Escobares,Escobares,TX,Texas,city,TRUE,48427,Starr
+4824636,Estelline,Estelline,TX,Texas,town,TRUE,48191,Hall
+4824738,Eugenio Saenz,Eugenio Saenz,TX,Texas,cdp,FALSE,48427,Starr
+4824768,Euless,Euless,TX,Texas,city,TRUE,48439,Tarrant
+4824816,Eureka,Eureka,TX,Texas,city,TRUE,48349,Navarro
+4824828,Eustace,Eustace,TX,Texas,city,TRUE,48213,Henderson
+4824840,Evadale,Evadale,TX,Texas,cdp,FALSE,48241,Jasper
+4824864,Evant,Evant,TX,Texas,town,TRUE,48099,Coryell
+4824894,Evergreen,Evergreen,TX,Texas,cdp,FALSE,48427,Starr
+4824912,Everman,Everman,TX,Texas,city,TRUE,48439,Tarrant
+4825032,Fabens,Fabens,TX,Texas,cdp,FALSE,48141,El Paso
+4825038,Fabrica,Fabrica,TX,Texas,cdp,FALSE,48323,Maverick
+4825068,Fairchilds,Fairchilds,TX,Texas,village,TRUE,48157,Fort Bend
+4825104,Fairfield,Fairfield,TX,Texas,city,TRUE,48161,Freestone
+4825168,Fair Oaks Ranch,Fair Oaks Ranch,TX,Texas,city,TRUE,48091,Comal
+4825224,Fairview,Fairview,TX,Texas,town,TRUE,48085,Collin
+4825338,Falconaire,Falconaire,TX,Texas,cdp,FALSE,48427,Starr
+4825344,Falcon Heights,Falcon Heights,TX,Texas,cdp,FALSE,48427,Starr
+4825348,Falcon Lake Estates,Falcon Lake Estates,TX,Texas,cdp,FALSE,48505,Zapata
+4825352,Falcon Mesa,Falcon Mesa,TX,Texas,cdp,FALSE,48505,Zapata
+4825356,Falcon Village,Falcon Village,TX,Texas,cdp,FALSE,48427,Starr
+4825368,Falfurrias,Falfurrias,TX,Texas,city,TRUE,48047,Brooks
+4825392,Falls City,Falls City,TX,Texas,city,TRUE,48255,Karnes
+4825397,Falman,Falman,TX,Texas,cdp,FALSE,48409,San Patricio
+4825404,Fannett,Fannett,TX,Texas,cdp,FALSE,48245,Jefferson
+4825452,Farmers Branch,Farmers Branch,TX,Texas,city,TRUE,48113,Dallas
+4825488,Farmersville,Farmersville,TX,Texas,city,TRUE,48085,Collin
+4825512,Farnsworth,Farnsworth,TX,Texas,cdp,FALSE,48357,Ochiltree
+4825548,Farwell,Farwell,TX,Texas,city,TRUE,48369,Parmer
+4825572,Fate,Fate,TX,Texas,city,TRUE,48397,Rockwall
+4825644,Fayetteville,Fayetteville,TX,Texas,city,TRUE,48149,Fayette
+4825744,Fernando Salinas,Fernando Salinas,TX,Texas,cdp,FALSE,48427,Starr
+4825752,Ferris,Ferris,TX,Texas,city,TRUE,48139,Ellis
+4825795,Fifth Street,Fifth Street,TX,Texas,cdp,FALSE,48157,Fort Bend
+4826004,Flat,Flat,TX,Texas,cdp,FALSE,48099,Coryell
+4826028,Flatonia,Flatonia,TX,Texas,town,TRUE,48149,Fayette
+4826130,Flor del Rio,Flor del Rio,TX,Texas,cdp,FALSE,48427,Starr
+4826136,Florence,Florence,TX,Texas,city,TRUE,48491,Williamson
+4826160,Floresville,Floresville,TX,Texas,city,TRUE,48493,Wilson
+4826220,Flowella,Flowella,TX,Texas,cdp,FALSE,48047,Brooks
+4826232,Flower Mound,Flower Mound,TX,Texas,town,TRUE,48121,Denton
+4826268,Floydada,Floydada,TX,Texas,city,TRUE,48153,Floyd
+4826280,Fluvanna,Fluvanna,TX,Texas,cdp,FALSE,48415,Scurry
+4826328,Follett,Follett,TX,Texas,city,TRUE,48295,Lipscomb
+4826516,Forest Heights,Forest Heights,TX,Texas,cdp,FALSE,48361,Orange
+4826544,Forest Hill,Forest Hill,TX,Texas,city,TRUE,48439,Tarrant
+4826604,Forney,Forney,TX,Texas,city,TRUE,48257,Kaufman
+4826640,Forsan,Forsan,TX,Texas,city,TRUE,48227,Howard
+4826664,Fort Bliss,Fort Bliss,TX,Texas,cdp,FALSE,48141,El Paso
+4826680,Fort Clark Springs,Fort Clark Springs,TX,Texas,cdp,FALSE,48271,Kinney
+4826688,Fort Davis,Fort Davis,TX,Texas,cdp,FALSE,48243,Jeff Davis
+4826724,Fort Hancock,Fort Hancock,TX,Texas,cdp,FALSE,48229,Hudspeth
+4826736,Fort Hood,Fort Hood,TX,Texas,cdp,FALSE,48099,Coryell
+4826808,Fort Stockton,Fort Stockton,TX,Texas,city,TRUE,48371,Pecos
+4827000,Fort Worth,Fort Worth,TX,Texas,city,TRUE,48439,Tarrant
+4827102,Four Corners,Four Corners,TX,Texas,cdp,FALSE,48157,Fort Bend
+4827124,Four Points,Four Points,TX,Texas,cdp,FALSE,48479,Webb
+4827144,Fowlerton,Fowlerton,TX,Texas,cdp,FALSE,48283,La Salle
+4827288,Franklin,Franklin,TX,Texas,city,TRUE,48395,Robertson
+4827300,Frankston,Frankston,TX,Texas,town,TRUE,48001,Anderson
+4827348,Fredericksburg,Fredericksburg,TX,Texas,city,TRUE,48171,Gillespie
+4827420,Freeport,Freeport,TX,Texas,city,TRUE,48039,Brazoria
+4827432,Freer,Freer,TX,Texas,city,TRUE,48131,Duval
+4827540,Fresno,Fresno,TX,Texas,cdp,FALSE,48157,Fort Bend
+4827648,Friendswood,Friendswood,TX,Texas,city,TRUE,48167,Galveston
+4827660,Friona,Friona,TX,Texas,city,TRUE,48369,Parmer
+4827684,Frisco,Frisco,TX,Texas,city,TRUE,48085,Collin
+4827696,Fritch,Fritch,TX,Texas,city,TRUE,48233,Hutchinson
+4827744,Fronton,Fronton,TX,Texas,cdp,FALSE,48427,Starr
+4827748,Fronton Ranchettes,Fronton Ranchettes,TX,Texas,cdp,FALSE,48427,Starr
+4827768,Frost,Frost,TX,Texas,city,TRUE,48349,Navarro
+4827804,Fruitvale,Fruitvale,TX,Texas,city,TRUE,48467,Van Zandt
+4827876,Fulshear,Fulshear,TX,Texas,city,TRUE,48157,Fort Bend
+4827888,Fulton,Fulton,TX,Texas,town,TRUE,48007,Aransas
+4827972,Gail,Gail,TX,Texas,cdp,FALSE,48033,Borden
+4827984,Gainesville,Gainesville,TX,Texas,city,TRUE,48097,Cooke
+4827996,Galena Park,Galena Park,TX,Texas,city,TRUE,48201,Harris
+4828008,Gallatin,Gallatin,TX,Texas,city,TRUE,48073,Cherokee
+4828068,Galveston,Galveston,TX,Texas,city,TRUE,48167,Galveston
+4828080,Ganado,Ganado,TX,Texas,city,TRUE,48239,Jackson
+4828128,Garceno,Garceno,TX,Texas,cdp,FALSE,48427,Starr
+4828152,Garciasville,Garciasville,TX,Texas,cdp,FALSE,48427,Starr
+4828176,Garden City,Garden City,TX,Texas,cdp,FALSE,48173,Glasscock
+4828200,Gardendale,Gardendale,TX,Texas,cdp,FALSE,48135,Ector
+4828248,Garden Ridge,Garden Ridge,TX,Texas,city,TRUE,48091,Comal
+4828320,Garfield,Garfield,TX,Texas,cdp,FALSE,48453,Travis
+4829000,Garland,Garland,TX,Texas,city,TRUE,48113,Dallas
+4829012,Garner,Garner,TX,Texas,cdp,FALSE,48367,Parker
+4829036,Garrett,Garrett,TX,Texas,town,TRUE,48139,Ellis
+4829060,Garrison,Garrison,TX,Texas,city,TRUE,48347,Nacogdoches
+4829096,Garwood,Garwood,TX,Texas,cdp,FALSE,48089,Colorado
+4829108,Gary City,Gary City,TX,Texas,town,TRUE,48365,Panola
+4829114,Garza-Salinas II,Garza-Salinas II,TX,Texas,cdp,FALSE,48427,Starr
+4829168,Gatesville,Gatesville,TX,Texas,city,TRUE,48099,Coryell
+4829216,Gause,Gause,TX,Texas,cdp,FALSE,48331,Milam
+4829336,Georgetown,Georgetown,TX,Texas,city,TRUE,48491,Williamson
+4829348,George West,George West,TX,Texas,city,TRUE,48297,Live Oak
+4829384,Geronimo,Geronimo,TX,Texas,cdp,FALSE,48187,Guadalupe
+4829408,Gholson,Gholson,TX,Texas,city,TRUE,48309,McLennan
+4829432,Giddings,Giddings,TX,Texas,city,TRUE,48287,Lee
+4829564,Gilmer,Gilmer,TX,Texas,city,TRUE,48459,Upshur
+4829612,Girard,Girard,TX,Texas,cdp,FALSE,48263,Kent
+4829660,Gladewater,Gladewater,TX,Texas,city,TRUE,48183,Gregg
+4829732,Glazier,Glazier,TX,Texas,cdp,FALSE,48211,Hemphill
+4829840,Glenn Heights,Glenn Heights,TX,Texas,city,TRUE,48113,Dallas
+4829876,Glen Rose,Glen Rose,TX,Texas,city,TRUE,48425,Somervell
+4829912,Glidden,Glidden,TX,Texas,cdp,FALSE,48089,Colorado
+4829972,Godley,Godley,TX,Texas,city,TRUE,48251,Johnson
+4830044,Goldsmith,Goldsmith,TX,Texas,city,TRUE,48135,Ector
+4830056,Goldthwaite,Goldthwaite,TX,Texas,city,TRUE,48333,Mills
+4830080,Goliad,Goliad,TX,Texas,city,TRUE,48175,Goliad
+4830092,Golinda,Golinda,TX,Texas,city,TRUE,48145,Falls
+4830116,Gonzales,Gonzales,TX,Texas,city,TRUE,48177,Gonzales
+4830188,Goodlow,Goodlow,TX,Texas,city,TRUE,48349,Navarro
+4830224,Goodrich,Goodrich,TX,Texas,city,TRUE,48373,Polk
+4830272,Gordon,Gordon,TX,Texas,city,TRUE,48363,Palo Pinto
+4830296,Goree,Goree,TX,Texas,city,TRUE,48275,Knox
+4830308,Gorman,Gorman,TX,Texas,city,TRUE,48133,Eastland
+4830380,Graford,Graford,TX,Texas,city,TRUE,48363,Palo Pinto
+4830392,Graham,Graham,TX,Texas,city,TRUE,48503,Young
+4830416,Granbury,Granbury,TX,Texas,city,TRUE,48221,Hood
+4830440,Grandfalls,Grandfalls,TX,Texas,town,TRUE,48475,Ward
+4830464,Grand Prairie,Grand Prairie,TX,Texas,city,TRUE,48113,Dallas
+4830476,Grand Saline,Grand Saline,TX,Texas,city,TRUE,48467,Van Zandt
+4830512,Grandview,Grandview,TX,Texas,city,TRUE,48251,Johnson
+4830548,Granger,Granger,TX,Texas,city,TRUE,48491,Williamson
+4830560,Grangerland,Grangerland,TX,Texas,cdp,FALSE,48339,Montgomery
+4830584,Granite Shoals,Granite Shoals,TX,Texas,city,TRUE,48053,Burnet
+4830608,Granjeno,Granjeno,TX,Texas,city,TRUE,48215,Hidalgo
+4830629,Grape Creek,Grape Creek,TX,Texas,cdp,FALSE,48451,Tom Green
+4830632,Grapeland,Grapeland,TX,Texas,city,TRUE,48225,Houston
+4830644,Grapevine,Grapevine,TX,Texas,city,TRUE,48439,Tarrant
+4830752,Grays Prairie,Grays Prairie,TX,Texas,village,TRUE,48257,Kaufman
+4830890,Green Valley Farms,Green Valley Farms,TX,Texas,cdp,FALSE,48061,Cameron
+4830920,Greenville,Greenville,TX,Texas,city,TRUE,48231,Hunt
+4831064,Gregory,Gregory,TX,Texas,city,TRUE,48409,San Patricio
+4831100,Grey Forest,Grey Forest,TX,Texas,city,TRUE,48029,Bexar
+4831280,Groesbeck,Groesbeck,TX,Texas,city,TRUE,48293,Limestone
+4831292,Groom,Groom,TX,Texas,town,TRUE,48065,Carson
+4831328,Groves,Groves,TX,Texas,city,TRUE,48245,Jefferson
+4831340,Groveton,Groveton,TX,Texas,city,TRUE,48455,Trinity
+4831412,Gruver,Gruver,TX,Texas,city,TRUE,48195,Hansford
+4831442,Guadalupe Guerra,Guadalupe Guerra,TX,Texas,cdp,FALSE,48427,Starr
+4831484,Guerra,Guerra,TX,Texas,cdp,FALSE,48247,Jim Hogg
+4831592,Gun Barrel City,Gun Barrel City,TX,Texas,city,TRUE,48213,Henderson
+4831616,Gunter,Gunter,TX,Texas,city,TRUE,48181,Grayson
+4831628,Gustine,Gustine,TX,Texas,town,TRUE,48093,Comanche
+4831640,Guthrie,Guthrie,TX,Texas,cdp,FALSE,48269,King
+4831646,Gutierrez,Gutierrez,TX,Texas,cdp,FALSE,48427,Starr
+4831715,Hackberry,Hackberry,TX,Texas,town,TRUE,48121,Denton
+4831820,Hale Center,Hale Center,TX,Texas,city,TRUE,48189,Hale
+4831868,Hallettsville,Hallettsville,TX,Texas,city,TRUE,48285,Lavaca
+4831880,Hallsburg,Hallsburg,TX,Texas,city,TRUE,48309,McLennan
+4831904,Hallsville,Hallsville,TX,Texas,city,TRUE,48203,Harrison
+4831928,Haltom City,Haltom City,TX,Texas,city,TRUE,48439,Tarrant
+4831952,Hamilton,Hamilton,TX,Texas,city,TRUE,48193,Hamilton
+4831964,Hamlin,Hamlin,TX,Texas,city,TRUE,48253,Jones
+4832012,Hamshire,Hamshire,TX,Texas,cdp,FALSE,48245,Jefferson
+4832156,Happy,Happy,TX,Texas,town,TRUE,48437,Swisher
+4832240,Hardin,Hardin,TX,Texas,city,TRUE,48291,Liberty
+4832246,Harding Gill Tract,Harding Gill Tract,TX,Texas,cdp,FALSE,48215,Hidalgo
+4832300,Hargill,Hargill,TX,Texas,cdp,FALSE,48215,Hidalgo
+4832312,Harker Heights,Harker Heights,TX,Texas,city,TRUE,48027,Bell
+4832372,Harlingen,Harlingen,TX,Texas,city,TRUE,48061,Cameron
+4832456,Harper,Harper,TX,Texas,cdp,FALSE,48171,Gillespie
+4832552,Harrold,Harrold,TX,Texas,cdp,FALSE,48487,Wilbarger
+4832576,Hart,Hart,TX,Texas,city,TRUE,48069,Castro
+4832612,Hartley,Hartley,TX,Texas,cdp,FALSE,48205,Hartley
+4832684,Harwood,Harwood,TX,Texas,town,TRUE,48177,Gonzales
+4832696,Haskell,Haskell,TX,Texas,city,TRUE,48207,Haskell
+4832720,Haslet,Haslet,TX,Texas,city,TRUE,48439,Tarrant
+4832792,Havana,Havana,TX,Texas,cdp,FALSE,48215,Hidalgo
+4832810,Hawk Cove,Hawk Cove,TX,Texas,city,TRUE,48231,Hunt
+4832816,Hawkins,Hawkins,TX,Texas,city,TRUE,48499,Wood
+4832840,Hawley,Hawley,TX,Texas,city,TRUE,48253,Jones
+4832906,Hays,Hays,TX,Texas,city,TRUE,48209,Hays
+4832910,H. Cuellar Estates,H. Cuellar Estates,TX,Texas,cdp,FALSE,48427,Starr
+4832972,Hearne,Hearne,TX,Texas,city,TRUE,48395,Robertson
+4832978,Heartland,Heartland,TX,Texas,cdp,FALSE,48257,Kaufman
+4832984,Heath,Heath,TX,Texas,city,TRUE,48397,Rockwall
+4833008,Hebbronville,Hebbronville,TX,Texas,cdp,FALSE,48247,Jim Hogg
+4833020,Hebron,Hebron,TX,Texas,town,TRUE,48121,Denton
+4833044,Hedley,Hedley,TX,Texas,city,TRUE,48129,Donley
+4833068,Hedwig Village,Hedwig Village,TX,Texas,city,TRUE,48201,Harris
+4833092,Heidelberg,Heidelberg,TX,Texas,cdp,FALSE,48215,Hidalgo
+4833146,Helotes,Helotes,TX,Texas,city,TRUE,48029,Bexar
+4833188,Hemphill,Hemphill,TX,Texas,city,TRUE,48403,Sabine
+4833200,Hempstead,Hempstead,TX,Texas,city,TRUE,48473,Waller
+4833212,Henderson,Henderson,TX,Texas,city,TRUE,48401,Rusk
+4833284,Henrietta,Henrietta,TX,Texas,city,TRUE,48077,Clay
+4833320,Hereford,Hereford,TX,Texas,city,TRUE,48117,Deaf Smith
+4833356,Hermleigh,Hermleigh,TX,Texas,cdp,FALSE,48415,Scurry
+4833428,Hewitt,Hewitt,TX,Texas,city,TRUE,48309,McLennan
+4833476,Hickory Creek,Hickory Creek,TX,Texas,town,TRUE,48121,Denton
+4833548,Hico,Hico,TX,Texas,city,TRUE,48193,Hamilton
+4833560,Hidalgo,Hidalgo,TX,Texas,city,TRUE,48215,Hidalgo
+4833578,Hideaway,Hideaway,TX,Texas,city,TRUE,48423,Smith
+4833608,Higgins,Higgins,TX,Texas,city,TRUE,48295,Lipscomb
+4833794,Highland Haven,Highland Haven,TX,Texas,city,TRUE,48053,Burnet
+4833824,Highland Park,Highland Park,TX,Texas,town,TRUE,48113,Dallas
+4833836,Highlands,Highlands,TX,Texas,cdp,FALSE,48201,Harris
+4833848,Highland Village,Highland Village,TX,Texas,city,TRUE,48121,Denton
+4833968,Hill Country Village,Hill Country Village,TX,Texas,city,TRUE,48029,Bexar
+4834018,Hillcrest Village,Hillcrest Village,TX,Texas,city,TRUE,48039,Brazoria
+4834088,Hillsboro,Hillsboro,TX,Texas,city,TRUE,48217,Hill
+4834105,Hillside Acres,Hillside Acres,TX,Texas,cdp,FALSE,48479,Webb
+4834130,Hilltop,Hilltop,TX,Texas,cdp,FALSE,48163,Frio
+4834133,Hilltop,Hilltop,TX,Texas,cdp,FALSE,48427,Starr
+4834136,Hilltop Lakes,Hilltop Lakes,TX,Texas,cdp,FALSE,48289,Leon
+4834148,Hilshire Village,Hilshire Village,TX,Texas,city,TRUE,48201,Harris
+4834220,Hitchcock,Hitchcock,TX,Texas,city,TRUE,48167,Galveston
+4834478,Holiday Beach,Holiday Beach,TX,Texas,cdp,FALSE,48007,Aransas
+4834502,Holiday Lakes,Holiday Lakes,TX,Texas,town,TRUE,48039,Brazoria
+4834508,Holland,Holland,TX,Texas,town,TRUE,48027,Bell
+4834532,Holliday,Holliday,TX,Texas,city,TRUE,48009,Archer
+4834586,Holly Lake Ranch,Holly Lake Ranch,TX,Texas,cdp,FALSE,48499,Wood
+4834628,Hollywood Park,Hollywood Park,TX,Texas,town,TRUE,48029,Bexar
+4834671,Homestead Meadows North,Homestead Meadows North,TX,Texas,cdp,FALSE,48141,El Paso
+4834673,Homestead Meadows South,Homestead Meadows South,TX,Texas,cdp,FALSE,48141,El Paso
+4834676,Hondo,Hondo,TX,Texas,city,TRUE,48325,Medina
+4834700,Honey Grove,Honey Grove,TX,Texas,city,TRUE,48147,Fannin
+4834736,Hooks,Hooks,TX,Texas,city,TRUE,48037,Bowie
+4834832,Horizon City,Horizon City,TX,Texas,city,TRUE,48141,El Paso
+4834856,Hornsby Bend,Hornsby Bend,TX,Texas,cdp,FALSE,48453,Travis
+4834862,Horseshoe Bay,Horseshoe Bay,TX,Texas,city,TRUE,48299,Llano
+4834865,Horseshoe Bend,Horseshoe Bend,TX,Texas,cdp,FALSE,48367,Parker
+4835000,Houston,Houston,TX,Texas,city,TRUE,48201,Harris
+4835072,Howardwick,Howardwick,TX,Texas,city,TRUE,48129,Donley
+4835084,Howe,Howe,TX,Texas,town,TRUE,48181,Grayson
+4835180,Hubbard,Hubbard,TX,Texas,city,TRUE,48217,Hill
+4835204,Huckabay,Huckabay,TX,Texas,cdp,FALSE,48143,Erath
+4835228,Hudson,Hudson,TX,Texas,city,TRUE,48005,Angelina
+4835253,Hudson Bend,Hudson Bend,TX,Texas,cdp,FALSE,48453,Travis
+4835254,Hudson Oaks,Hudson Oaks,TX,Texas,city,TRUE,48367,Parker
+4835300,Hughes Springs,Hughes Springs,TX,Texas,city,TRUE,48067,Cass
+4835324,Hull,Hull,TX,Texas,cdp,FALSE,48291,Liberty
+4835348,Humble,Humble,TX,Texas,city,TRUE,48201,Harris
+4835420,Hungerford,Hungerford,TX,Texas,cdp,FALSE,48481,Wharton
+4835480,Hunters Creek Village,Hunters Creek Village,TX,Texas,city,TRUE,48201,Harris
+4835492,Huntington,Huntington,TX,Texas,city,TRUE,48005,Angelina
+4835528,Huntsville,Huntsville,TX,Texas,city,TRUE,48471,Walker
+4835576,Hurst,Hurst,TX,Texas,city,TRUE,48439,Tarrant
+4835612,Hutchins,Hutchins,TX,Texas,city,TRUE,48113,Dallas
+4835624,Hutto,Hutto,TX,Texas,city,TRUE,48491,Williamson
+4835636,Huxley,Huxley,TX,Texas,city,TRUE,48419,Shelby
+4835684,Iago,Iago,TX,Texas,cdp,FALSE,48481,Wharton
+4835732,Idalou,Idalou,TX,Texas,city,TRUE,48303,Lubbock
+4835754,Iglesia Antigua,Iglesia Antigua,TX,Texas,cdp,FALSE,48061,Cameron
+4835816,Impact,Impact,TX,Texas,town,TRUE,48441,Taylor
+4835828,Imperial,Imperial,TX,Texas,cdp,FALSE,48371,Pecos
+4835915,Indian Hills,Indian Hills,TX,Texas,cdp,FALSE,48215,Hidalgo
+4835918,Indian Lake,Indian Lake,TX,Texas,town,TRUE,48061,Cameron
+4835954,Indian Springs,Indian Springs,TX,Texas,cdp,FALSE,48373,Polk
+4835966,Indio,Indio,TX,Texas,cdp,FALSE,48427,Starr
+4835984,Industry,Industry,TX,Texas,city,TRUE,48015,Austin
+4835996,Inez,Inez,TX,Texas,cdp,FALSE,48469,Victoria
+4836008,Ingleside,Ingleside,TX,Texas,city,TRUE,48409,San Patricio
+4836020,Ingleside on the Bay,Ingleside on the Bay,TX,Texas,city,TRUE,48409,San Patricio
+4836032,Ingram,Ingram,TX,Texas,city,TRUE,48265,Kerr
+4836068,Iola,Iola,TX,Texas,city,TRUE,48185,Grimes
+4836092,Iowa Colony,Iowa Colony,TX,Texas,village,TRUE,48039,Brazoria
+4836104,Iowa Park,Iowa Park,TX,Texas,city,TRUE,48485,Wichita
+4836128,Iraan,Iraan,TX,Texas,city,TRUE,48371,Pecos
+4836140,Iredell,Iredell,TX,Texas,city,TRUE,48035,Bosque
+4837000,Irving,Irving,TX,Texas,city,TRUE,48113,Dallas
+4837072,Italy,Italy,TX,Texas,town,TRUE,48139,Ellis
+4837084,Itasca,Itasca,TX,Texas,city,TRUE,48217,Hill
+4837112,Ivanhoe,Ivanhoe,TX,Texas,city,TRUE,48457,Tyler
+4837156,Jacinto City,Jacinto City,TX,Texas,city,TRUE,48201,Harris
+4837168,Jacksboro,Jacksboro,TX,Texas,city,TRUE,48237,Jack
+4837216,Jacksonville,Jacksonville,TX,Texas,city,TRUE,48073,Cherokee
+4837252,Jamaica Beach,Jamaica Beach,TX,Texas,city,TRUE,48167,Galveston
+4837390,Jardin de San Julian,Jardin de San Julian,TX,Texas,cdp,FALSE,48427,Starr
+4837396,Jarrell,Jarrell,TX,Texas,city,TRUE,48491,Williamson
+4837420,Jasper,Jasper,TX,Texas,city,TRUE,48241,Jasper
+4837468,Jayton,Jayton,TX,Texas,city,TRUE,48263,Kent
+4837528,Jefferson,Jefferson,TX,Texas,city,TRUE,48315,Marion
+4837612,Jersey Village,Jersey Village,TX,Texas,city,TRUE,48201,Harris
+4837648,Jewett,Jewett,TX,Texas,city,TRUE,48289,Leon
+4837665,J.F. Villareal,J.F. Villareal,TX,Texas,cdp,FALSE,48427,Starr
+4837684,Joaquin,Joaquin,TX,Texas,city,TRUE,48419,Shelby
+4837780,Johnson City,Johnson City,TX,Texas,city,TRUE,48031,Blanco
+4837924,Jolly,Jolly,TX,Texas,city,TRUE,48077,Clay
+4837984,Jones Creek,Jones Creek,TX,Texas,village,TRUE,48039,Brazoria
+4838020,Jonestown,Jonestown,TX,Texas,city,TRUE,48453,Travis
+4838068,Josephine,Josephine,TX,Texas,city,TRUE,48085,Collin
+4838080,Joshua,Joshua,TX,Texas,city,TRUE,48251,Johnson
+4838116,Jourdanton,Jourdanton,TX,Texas,city,TRUE,48013,Atascosa
+4838168,Juarez,Juarez,TX,Texas,cdp,FALSE,48061,Cameron
+4838248,Junction,Junction,TX,Texas,city,TRUE,48267,Kimble
+4838332,Justin,Justin,TX,Texas,city,TRUE,48121,Denton
+4838452,Karnes City,Karnes City,TX,Texas,city,TRUE,48255,Karnes
+4838476,Katy,Katy,TX,Texas,city,TRUE,48473,Waller
+4838488,Kaufman,Kaufman,TX,Texas,city,TRUE,48257,Kaufman
+4838518,K-Bar Ranch,K-Bar Ranch,TX,Texas,cdp,FALSE,48249,Jim Wells
+4838548,Keene,Keene,TX,Texas,city,TRUE,48251,Johnson
+4838632,Keller,Keller,TX,Texas,city,TRUE,48439,Tarrant
+4838776,Kemah,Kemah,TX,Texas,city,TRUE,48167,Galveston
+4838788,Kemp,Kemp,TX,Texas,city,TRUE,48257,Kaufman
+4838800,Kempner,Kempner,TX,Texas,city,TRUE,48281,Lampasas
+4838848,Kendleton,Kendleton,TX,Texas,city,TRUE,48157,Fort Bend
+4838860,Kenedy,Kenedy,TX,Texas,city,TRUE,48255,Karnes
+4838872,Kenefick,Kenefick,TX,Texas,town,TRUE,48291,Liberty
+4838884,Kennard,Kennard,TX,Texas,city,TRUE,48225,Houston
+4838896,Kennedale,Kennedale,TX,Texas,city,TRUE,48439,Tarrant
+4838992,Kerens,Kerens,TX,Texas,city,TRUE,48349,Navarro
+4839004,Kermit,Kermit,TX,Texas,city,TRUE,48495,Winkler
+4839040,Kerrville,Kerrville,TX,Texas,city,TRUE,48265,Kerr
+4839124,Kilgore,Kilgore,TX,Texas,city,TRUE,48183,Gregg
+4839148,Killeen,Killeen,TX,Texas,city,TRUE,48027,Bell
+4839292,Kingsbury,Kingsbury,TX,Texas,city,TRUE,48187,Guadalupe
+4839304,Kingsland,Kingsland,TX,Texas,cdp,FALSE,48299,Llano
+4839352,Kingsville,Kingsville,TX,Texas,city,TRUE,48273,Kleberg
+4839448,Kirby,Kirby,TX,Texas,city,TRUE,48029,Bexar
+4839460,Kirbyville,Kirbyville,TX,Texas,city,TRUE,48241,Jasper
+4839520,Kirvin,Kirvin,TX,Texas,town,TRUE,48161,Freestone
+4839664,Knippa,Knippa,TX,Texas,cdp,FALSE,48463,Uvalde
+4839680,Knollwood,Knollwood,TX,Texas,city,TRUE,48181,Grayson
+4839700,Knox City,Knox City,TX,Texas,town,TRUE,48275,Knox
+4839784,Kopperl,Kopperl,TX,Texas,cdp,FALSE,48035,Bosque
+4839844,Kosse,Kosse,TX,Texas,town,TRUE,48293,Limestone
+4839868,Kountze,Kountze,TX,Texas,city,TRUE,48199,Hardin
+4839904,Kress,Kress,TX,Texas,city,TRUE,48437,Swisher
+4839916,Krugerville,Krugerville,TX,Texas,city,TRUE,48121,Denton
+4839928,Krum,Krum,TX,Texas,city,TRUE,48121,Denton
+4839940,Kurten,Kurten,TX,Texas,town,TRUE,48041,Brazos
+4839952,Kyle,Kyle,TX,Texas,city,TRUE,48209,Hays
+4839988,La Blanca,La Blanca,TX,Texas,cdp,FALSE,48215,Hidalgo
+4839994,La Carla,La Carla,TX,Texas,cdp,FALSE,48427,Starr
+4840000,La Casita,La Casita,TX,Texas,cdp,FALSE,48427,Starr
+4840018,La Chuparosa,La Chuparosa,TX,Texas,cdp,FALSE,48427,Starr
+4840036,Lackland AFB,Lackland AFB,TX,Texas,cdp,FALSE,48029,Bexar
+4840100,La Coma,La Coma,TX,Texas,cdp,FALSE,48479,Webb
+4840104,La Coma Heights,La Coma Heights,TX,Texas,cdp,FALSE,48215,Hidalgo
+4840108,LaCoste,LaCoste,TX,Texas,city,TRUE,48325,Medina
+4840168,Lacy-Lakeview,Lacy-Lakeview,TX,Texas,city,TRUE,48309,McLennan
+4840180,Ladonia,Ladonia,TX,Texas,town,TRUE,48147,Fannin
+4840186,La Escondida,La Escondida,TX,Texas,cdp,FALSE,48427,Starr
+4840188,La Esperanza,La Esperanza,TX,Texas,cdp,FALSE,48427,Starr
+4840204,La Feria,La Feria,TX,Texas,city,TRUE,48061,Cameron
+4840210,La Feria North,La Feria North,TX,Texas,cdp,FALSE,48061,Cameron
+4840258,Lago,Lago,TX,Texas,cdp,FALSE,48061,Cameron
+4840262,Lago Vista,Lago Vista,TX,Texas,cdp,FALSE,48427,Starr
+4840264,Lago Vista,Lago Vista,TX,Texas,city,TRUE,48453,Travis
+4840276,La Grange,La Grange,TX,Texas,city,TRUE,48149,Fayette
+4840288,La Grulla,La Grulla,TX,Texas,city,TRUE,48427,Starr
+4840300,Laguna Heights,Laguna Heights,TX,Texas,cdp,FALSE,48061,Cameron
+4840312,Laguna Park,Laguna Park,TX,Texas,cdp,FALSE,48035,Bosque
+4840320,Laguna Seca,Laguna Seca,TX,Texas,cdp,FALSE,48215,Hidalgo
+4840336,Laguna Vista,Laguna Vista,TX,Texas,town,TRUE,48061,Cameron
+4840342,La Homa,La Homa,TX,Texas,cdp,FALSE,48215,Hidalgo
+4840384,La Joya,La Joya,TX,Texas,city,TRUE,48215,Hidalgo
+4840450,Lake Bridgeport,Lake Bridgeport,TX,Texas,city,TRUE,48497,Wise
+4840456,Lake Brownwood,Lake Brownwood,TX,Texas,cdp,FALSE,48049,Brown
+4840462,Lake Bryan,Lake Bryan,TX,Texas,cdp,FALSE,48041,Brazos
+4840468,Lake Cherokee,Lake Cherokee,TX,Texas,cdp,FALSE,48401,Rusk
+4840472,Lake City,Lake City,TX,Texas,town,TRUE,48409,San Patricio
+4840475,Lake Colorado City,Lake Colorado City,TX,Texas,cdp,FALSE,48335,Mitchell
+4840516,Lake Dallas,Lake Dallas,TX,Texas,city,TRUE,48121,Denton
+4840522,Lake Dunlap,Lake Dunlap,TX,Texas,cdp,FALSE,48187,Guadalupe
+4840576,Lakehills,Lakehills,TX,Texas,cdp,FALSE,48019,Bandera
+4840588,Lake Jackson,Lake Jackson,TX,Texas,city,TRUE,48039,Brazoria
+4840624,Lake Kiowa,Lake Kiowa,TX,Texas,cdp,FALSE,48097,Cooke
+4840674,Lake Medina Shores,Lake Medina Shores,TX,Texas,cdp,FALSE,48019,Bandera
+4840676,Lake Meredith Estates,Lake Meredith Estates,TX,Texas,cdp,FALSE,48233,Hutchinson
+4840696,Lakeport,Lakeport,TX,Texas,city,TRUE,48183,Gregg
+4840714,Lakeshore Gardens-Hidden Acres,Lakeshore Gardens-Hidden Acres,TX,Texas,cdp,FALSE,48409,San Patricio
+4840738,Lakeside,Lakeside,TX,Texas,town,TRUE,48409,San Patricio
+4840744,Lakeside,Lakeside,TX,Texas,town,TRUE,48439,Tarrant
+4840756,Lakeside City,Lakeside City,TX,Texas,town,TRUE,48009,Archer
+4840804,Lake Tanglewood,Lake Tanglewood,TX,Texas,village,TRUE,48381,Randall
+4840888,Lakeview,Lakeview,TX,Texas,town,TRUE,48191,Hall
+4840966,Lake View,Lake View,TX,Texas,cdp,FALSE,48465,Val Verde
+4840984,Lakeway,Lakeway,TX,Texas,city,TRUE,48453,Travis
+4841050,Lakewood Village,Lakewood Village,TX,Texas,city,TRUE,48121,Denton
+4841056,Lake Worth,Lake Worth,TX,Texas,city,TRUE,48439,Tarrant
+4841086,La Loma de Falcon,La Loma de Falcon,TX,Texas,cdp,FALSE,48427,Starr
+4841092,Lamar,Lamar,TX,Texas,cdp,FALSE,48007,Aransas
+4841116,La Marque,La Marque,TX,Texas,city,TRUE,48167,Galveston
+4841164,Lamesa,Lamesa,TX,Texas,city,TRUE,48115,Dawson
+4841170,La Minita,La Minita,TX,Texas,cdp,FALSE,48427,Starr
+4841176,Lamkin,Lamkin,TX,Texas,cdp,FALSE,48093,Comanche
+4841180,La Moca Ranch,La Moca Ranch,TX,Texas,cdp,FALSE,48479,Webb
+4841188,Lampasas,Lampasas,TX,Texas,city,TRUE,48281,Lampasas
+4841212,Lancaster,Lancaster,TX,Texas,city,TRUE,48113,Dallas
+4841404,Lantana,Lantana,TX,Texas,cdp,FALSE,48121,Denton
+4841416,La Paloma,La Paloma,TX,Texas,cdp,FALSE,48061,Cameron
+4841420,La Paloma Addition,La Paloma Addition,TX,Texas,cdp,FALSE,48409,San Patricio
+4841422,La Paloma-Lost Creek,La Paloma-Lost Creek,TX,Texas,cdp,FALSE,48355,Nueces
+4841424,La Paloma Ranchettes,La Paloma Ranchettes,TX,Texas,cdp,FALSE,48427,Starr
+4841440,La Porte,La Porte,TX,Texas,city,TRUE,48201,Harris
+4841449,La Presa,La Presa,TX,Texas,cdp,FALSE,48479,Webb
+4841452,La Pryor,La Pryor,TX,Texas,cdp,FALSE,48507,Zavala
+4841458,La Puerta,La Puerta,TX,Texas,cdp,FALSE,48427,Starr
+4841464,Laredo,Laredo,TX,Texas,city,TRUE,48479,Webb
+4841473,Laredo Ranchettes,Laredo Ranchettes,TX,Texas,cdp,FALSE,48479,Webb
+4841475,Laredo Ranchettes West,Laredo Ranchettes West,TX,Texas,cdp,FALSE,48479,Webb
+4841503,La Rosita,La Rosita,TX,Texas,cdp,FALSE,48427,Starr
+4841542,Lasana,Lasana,TX,Texas,cdp,FALSE,48061,Cameron
+4841548,Lasara,Lasara,TX,Texas,cdp,FALSE,48489,Willacy
+4841565,Las Haciendas,Las Haciendas,TX,Texas,cdp,FALSE,48479,Webb
+4841566,Las Lomas,Las Lomas,TX,Texas,cdp,FALSE,48427,Starr
+4841569,Las Lomitas,Las Lomitas,TX,Texas,cdp,FALSE,48247,Jim Hogg
+4841579,Las Palmas,Las Palmas,TX,Texas,cdp,FALSE,48505,Zapata
+4841580,Las Palmas II,Las Palmas II,TX,Texas,cdp,FALSE,48061,Cameron
+4841582,Las Pilas,Las Pilas,TX,Texas,cdp,FALSE,48479,Webb
+4841583,Las Quintas Fronterizas,Las Quintas Fronterizas,TX,Texas,cdp,FALSE,48323,Maverick
+4841644,Latexo,Latexo,TX,Texas,city,TRUE,48225,Houston
+4841660,La Tina Ranch,La Tina Ranch,TX,Texas,cdp,FALSE,48061,Cameron
+4841704,Laughlin AFB,Laughlin AFB,TX,Texas,cdp,FALSE,48465,Val Verde
+4841728,Laureles,Laureles,TX,Texas,cdp,FALSE,48061,Cameron
+4841764,La Vernia,La Vernia,TX,Texas,city,TRUE,48493,Wilson
+4841782,La Victoria,La Victoria,TX,Texas,cdp,FALSE,48427,Starr
+4841788,La Villa,La Villa,TX,Texas,city,TRUE,48215,Hidalgo
+4841800,Lavon,Lavon,TX,Texas,city,TRUE,48085,Collin
+4841848,La Ward,La Ward,TX,Texas,city,TRUE,48239,Jackson
+4841872,Lawn,Lawn,TX,Texas,town,TRUE,48441,Taylor
+4841980,League City,League City,TX,Texas,city,TRUE,48167,Galveston
+4842004,Leakey,Leakey,TX,Texas,city,TRUE,48385,Real
+4842016,Leander,Leander,TX,Texas,city,TRUE,48491,Williamson
+4842028,Leary,Leary,TX,Texas,city,TRUE,48037,Bowie
+4842148,Lefors,Lefors,TX,Texas,town,TRUE,48179,Gray
+4842244,Lelia Lake,Lelia Lake,TX,Texas,cdp,FALSE,48129,Donley
+4842256,Leming,Leming,TX,Texas,cdp,FALSE,48013,Atascosa
+4842340,Leona,Leona,TX,Texas,city,TRUE,48289,Leon
+4842352,Leonard,Leonard,TX,Texas,city,TRUE,48147,Fannin
+4842388,Leon Valley,Leon Valley,TX,Texas,city,TRUE,48029,Bexar
+4842400,Leroy,Leroy,TX,Texas,city,TRUE,48309,McLennan
+4842448,Levelland,Levelland,TX,Texas,city,TRUE,48219,Hockley
+4842508,Lewisville,Lewisville,TX,Texas,city,TRUE,48121,Denton
+4842532,Lexington,Lexington,TX,Texas,town,TRUE,48287,Lee
+4842568,Liberty,Liberty,TX,Texas,city,TRUE,48291,Liberty
+4842616,Liberty City,Liberty City,TX,Texas,cdp,FALSE,48183,Gregg
+4842664,Liberty Hill,Liberty Hill,TX,Texas,city,TRUE,48491,Williamson
+4842820,Lindale,Lindale,TX,Texas,city,TRUE,48423,Smith
+4842844,Linden,Linden,TX,Texas,city,TRUE,48067,Cass
+4842868,Lindsay,Lindsay,TX,Texas,city,TRUE,48097,Cooke
+4842874,Lindsay,Lindsay,TX,Texas,cdp,FALSE,48389,Reeves
+4842880,Lingleville,Lingleville,TX,Texas,cdp,FALSE,48143,Erath
+4842916,Linn,Linn,TX,Texas,cdp,FALSE,48215,Hidalgo
+4842940,Lipan,Lipan,TX,Texas,city,TRUE,48221,Hood
+4842952,Lipscomb,Lipscomb,TX,Texas,cdp,FALSE,48295,Lipscomb
+4843000,Little Cypress,Little Cypress,TX,Texas,cdp,FALSE,48361,Orange
+4843012,Little Elm,Little Elm,TX,Texas,city,TRUE,48121,Denton
+4843024,Littlefield,Littlefield,TX,Texas,city,TRUE,48279,Lamb
+4843066,Little River-Academy,Little River-Academy,TX,Texas,city,TRUE,48027,Bell
+4843096,Live Oak,Live Oak,TX,Texas,city,TRUE,48029,Bexar
+4843120,Liverpool,Liverpool,TX,Texas,city,TRUE,48039,Brazoria
+4843132,Livingston,Livingston,TX,Texas,town,TRUE,48373,Polk
+4843144,Llano,Llano,TX,Texas,city,TRUE,48299,Llano
+4843150,Llano Grande,Llano Grande,TX,Texas,cdp,FALSE,48215,Hidalgo
+4843216,Lockett,Lockett,TX,Texas,cdp,FALSE,48487,Wilbarger
+4843240,Lockhart,Lockhart,TX,Texas,city,TRUE,48055,Caldwell
+4843252,Lockney,Lockney,TX,Texas,town,TRUE,48153,Floyd
+4843354,Log Cabin,Log Cabin,TX,Texas,city,TRUE,48213,Henderson
+4843432,Lolita,Lolita,TX,Texas,cdp,FALSE,48239,Jackson
+4843458,Loma Grande,Loma Grande,TX,Texas,cdp,FALSE,48507,Zavala
+4843460,Loma Linda,Loma Linda,TX,Texas,cdp,FALSE,48409,San Patricio
+4843462,Loma Linda East,Loma Linda East,TX,Texas,cdp,FALSE,48249,Jim Wells
+4843463,Loma Linda East,Loma Linda East,TX,Texas,cdp,FALSE,48427,Starr
+4843465,Loma Linda West,Loma Linda West,TX,Texas,cdp,FALSE,48427,Starr
+4843474,Loma Vista,Loma Vista,TX,Texas,cdp,FALSE,48427,Starr
+4843516,Lometa,Lometa,TX,Texas,city,TRUE,48281,Lampasas
+4843636,Lone Oak,Lone Oak,TX,Texas,city,TRUE,48231,Hunt
+4843684,Lone Star,Lone Star,TX,Texas,city,TRUE,48343,Morris
+4843822,Longoria,Longoria,TX,Texas,cdp,FALSE,48427,Starr
+4843888,Longview,Longview,TX,Texas,city,TRUE,48183,Gregg
+4843948,Loop,Loop,TX,Texas,cdp,FALSE,48165,Gaines
+4843960,Lopeño,Lopeno,TX,Texas,cdp,FALSE,48505,Zapata
+4843972,Lopezville,Lopezville,TX,Texas,cdp,FALSE,48215,Hidalgo
+4843996,Loraine,Loraine,TX,Texas,town,TRUE,48335,Mitchell
+4844020,Lorena,Lorena,TX,Texas,city,TRUE,48309,McLennan
+4844032,Lorenzo,Lorenzo,TX,Texas,city,TRUE,48107,Crosby
+4844038,Los Altos,Los Altos,TX,Texas,cdp,FALSE,48479,Webb
+4844044,Los Alvarez,Los Alvarez,TX,Texas,cdp,FALSE,48427,Starr
+4844062,Los Angeles,Los Angeles,TX,Texas,cdp,FALSE,48489,Willacy
+4844072,Los Arcos,Los Arcos,TX,Texas,cdp,FALSE,48479,Webb
+4844075,Los Arrieros,Los Arrieros,TX,Texas,cdp,FALSE,48427,Starr
+4844076,Los Barreras,Los Barreras,TX,Texas,cdp,FALSE,48427,Starr
+4844077,Los Centenarios,Los Centenarios,TX,Texas,cdp,FALSE,48479,Webb
+4844079,Los Corralitos,Los Corralitos,TX,Texas,cdp,FALSE,48479,Webb
+4844104,Los Ebanos,Los Ebanos,TX,Texas,cdp,FALSE,48215,Hidalgo
+4844110,Los Ebanos,Los Ebanos,TX,Texas,cdp,FALSE,48427,Starr
+4844116,Los Fresnos,Los Fresnos,TX,Texas,city,TRUE,48061,Cameron
+4844120,Los Fresnos,Los Fresnos,TX,Texas,cdp,FALSE,48479,Webb
+4844123,Los Huisaches,Los Huisaches,TX,Texas,cdp,FALSE,48479,Webb
+4844128,Los Indios,Los Indios,TX,Texas,town,TRUE,48061,Cameron
+4844142,Los Lobos,Los Lobos,TX,Texas,cdp,FALSE,48505,Zapata
+4844145,Los Minerales,Los Minerales,TX,Texas,cdp,FALSE,48479,Webb
+4844146,Los Nopalitos,Los Nopalitos,TX,Texas,cdp,FALSE,48479,Webb
+4844162,Lost Creek,Lost Creek,TX,Texas,cdp,FALSE,48453,Travis
+4844167,Los Veteranos I,Los Veteranos I,TX,Texas,cdp,FALSE,48479,Webb
+4844168,Los Veteranos II,Los Veteranos II,TX,Texas,cdp,FALSE,48479,Webb
+4844170,Los Ybanez,Los Ybanez,TX,Texas,city,TRUE,48115,Dawson
+4844176,Lott,Lott,TX,Texas,city,TRUE,48145,Falls
+4844212,Louise,Louise,TX,Texas,cdp,FALSE,48481,Wharton
+4844260,Lovelady,Lovelady,TX,Texas,city,TRUE,48225,Houston
+4844284,Loving,Loving,TX,Texas,cdp,FALSE,48503,Young
+4844308,Lowry Crossing,Lowry Crossing,TX,Texas,city,TRUE,48085,Collin
+4844344,Lozano,Lozano,TX,Texas,cdp,FALSE,48061,Cameron
+4845000,Lubbock,Lubbock,TX,Texas,city,TRUE,48303,Lubbock
+4845012,Lucas,Lucas,TX,Texas,city,TRUE,48085,Collin
+4845048,Lueders,Lueders,TX,Texas,city,TRUE,48253,Jones
+4845072,Lufkin,Lufkin,TX,Texas,city,TRUE,48005,Angelina
+4845096,Luling,Luling,TX,Texas,city,TRUE,48055,Caldwell
+4845120,Lumberton,Lumberton,TX,Texas,city,TRUE,48199,Hardin
+4845228,Lyford,Lyford,TX,Texas,city,TRUE,48489,Willacy
+4845276,Lyons,Lyons,TX,Texas,cdp,FALSE,48051,Burleson
+4845288,Lytle,Lytle,TX,Texas,city,TRUE,48013,Atascosa
+4845324,Mabank,Mabank,TX,Texas,town,TRUE,48257,Kaufman
+4845384,McAllen,McAllen,TX,Texas,city,TRUE,48215,Hidalgo
+4845432,McCamey,McCamey,TX,Texas,city,TRUE,48461,Upton
+4845444,McCaulley,McCaulley,TX,Texas,cdp,FALSE,48151,Fisher
+4845564,McDade,McDade,TX,Texas,cdp,FALSE,48021,Bastrop
+4845576,Macdona,Macdona,TX,Texas,cdp,FALSE,48029,Bexar
+4845672,McGregor,McGregor,TX,Texas,city,TRUE,48309,McLennan
+4845744,McKinney,McKinney,TX,Texas,city,TRUE,48085,Collin
+4845750,McKinney Acres,McKinney Acres,TX,Texas,cdp,FALSE,48003,Andrews
+4845780,McLean,McLean,TX,Texas,town,TRUE,48179,Gray
+4845804,McLendon-Chisholm,McLendon-Chisholm,TX,Texas,city,TRUE,48397,Rockwall
+4845816,McLeod,McLeod,TX,Texas,cdp,FALSE,48067,Cass
+4845948,McQueeney,McQueeney,TX,Texas,cdp,FALSE,48187,Guadalupe
+4845996,Madisonville,Madisonville,TX,Texas,city,TRUE,48313,Madison
+4846056,Magnolia,Magnolia,TX,Texas,city,TRUE,48339,Montgomery
+4846080,Magnolia Beach,Magnolia Beach,TX,Texas,cdp,FALSE,48057,Calhoun
+4846224,Malakoff,Malakoff,TX,Texas,city,TRUE,48213,Henderson
+4846260,Malone,Malone,TX,Texas,town,TRUE,48217,Hill
+4846308,Manchaca,Manchaca,TX,Texas,cdp,FALSE,48453,Travis
+4846440,Manor,Manor,TX,Texas,city,TRUE,48453,Travis
+4846452,Mansfield,Mansfield,TX,Texas,city,TRUE,48439,Tarrant
+4846492,Manuel Garcia,Manuel Garcia,TX,Texas,cdp,FALSE,48427,Starr
+4846494,Manuel Garcia II,Manuel Garcia II,TX,Texas,cdp,FALSE,48427,Starr
+4846500,Manvel,Manvel,TX,Texas,city,TRUE,48039,Brazoria
+4846572,Marathon,Marathon,TX,Texas,cdp,FALSE,48043,Brewster
+4846584,Marble Falls,Marble Falls,TX,Texas,city,TRUE,48053,Burnet
+4846620,Marfa,Marfa,TX,Texas,city,TRUE,48377,Presidio
+4846668,Marietta,Marietta,TX,Texas,town,TRUE,48067,Cass
+4846692,Marion,Marion,TX,Texas,city,TRUE,48187,Guadalupe
+4846716,Markham,Markham,TX,Texas,cdp,FALSE,48321,Matagorda
+4846740,Marlin,Marlin,TX,Texas,city,TRUE,48145,Falls
+4846752,Marquez,Marquez,TX,Texas,city,TRUE,48289,Leon
+4846776,Marshall,Marshall,TX,Texas,city,TRUE,48203,Harrison
+4846824,Mart,Mart,TX,Texas,city,TRUE,48309,McLennan
+4846848,Martindale,Martindale,TX,Texas,city,TRUE,48055,Caldwell
+4846854,Martinez,Martinez,TX,Texas,cdp,FALSE,48427,Starr
+4846968,Mason,Mason,TX,Texas,city,TRUE,48319,Mason
+4847004,Matador,Matador,TX,Texas,town,TRUE,48345,Motley
+4847016,Matagorda,Matagorda,TX,Texas,cdp,FALSE,48321,Matagorda
+4847040,Mathis,Mathis,TX,Texas,city,TRUE,48409,San Patricio
+4847088,Maud,Maud,TX,Texas,city,TRUE,48037,Bowie
+4847100,Mauriceville,Mauriceville,TX,Texas,cdp,FALSE,48361,Orange
+4847172,May,May,TX,Texas,cdp,FALSE,48049,Brown
+4847268,Maypearl,Maypearl,TX,Texas,city,TRUE,48139,Ellis
+4847316,Meadow,Meadow,TX,Texas,town,TRUE,48445,Terry
+4847330,Meadowlakes,Meadowlakes,TX,Texas,city,TRUE,48053,Burnet
+4847337,Meadows Place,Meadows Place,TX,Texas,city,TRUE,48157,Fort Bend
+4847406,Medina,Medina,TX,Texas,cdp,FALSE,48505,Zapata
+4847460,Megargel,Megargel,TX,Texas,town,TRUE,48009,Archer
+4847496,Melissa,Melissa,TX,Texas,city,TRUE,48085,Collin
+4847568,Melvin,Melvin,TX,Texas,town,TRUE,48307,McCulloch
+4847616,Memphis,Memphis,TX,Texas,city,TRUE,48191,Hall
+4847628,Menard,Menard,TX,Texas,city,TRUE,48327,Menard
+4847676,Mentone,Mentone,TX,Texas,cdp,FALSE,48301,Loving
+4847700,Mercedes,Mercedes,TX,Texas,city,TRUE,48215,Hidalgo
+4847760,Meridian,Meridian,TX,Texas,city,TRUE,48035,Bosque
+4847796,Merkel,Merkel,TX,Texas,town,TRUE,48441,Taylor
+4847820,Mertens,Mertens,TX,Texas,town,TRUE,48217,Hill
+4847832,Mertzon,Mertzon,TX,Texas,city,TRUE,48235,Irion
+4847892,Mesquite,Mesquite,TX,Texas,city,TRUE,48113,Dallas
+4847898,Mesquite,Mesquite,TX,Texas,cdp,FALSE,48427,Starr
+4847916,Mexia,Mexia,TX,Texas,city,TRUE,48293,Limestone
+4847988,Miami,Miami,TX,Texas,city,TRUE,48393,Roberts
+4848048,Midfield,Midfield,TX,Texas,cdp,FALSE,48321,Matagorda
+4848072,Midland,Midland,TX,Texas,city,TRUE,48329,Midland
+4848096,Midlothian,Midlothian,TX,Texas,city,TRUE,48139,Ellis
+4848180,Midway,Midway,TX,Texas,city,TRUE,48313,Madison
+4848272,Midway North,Midway North,TX,Texas,cdp,FALSE,48215,Hidalgo
+4848280,Midway South,Midway South,TX,Texas,cdp,FALSE,48215,Hidalgo
+4848315,Miguel Barrera,Miguel Barrera,TX,Texas,cdp,FALSE,48427,Starr
+4848318,Mikes,Mikes,TX,Texas,cdp,FALSE,48427,Starr
+4848320,Mila Doce,Mila Doce,TX,Texas,cdp,FALSE,48215,Hidalgo
+4848324,Milam,Milam,TX,Texas,cdp,FALSE,48403,Sabine
+4848336,Milano,Milano,TX,Texas,city,TRUE,48331,Milam
+4848372,Mildred,Mildred,TX,Texas,town,TRUE,48349,Navarro
+4848396,Miles,Miles,TX,Texas,city,TRUE,48399,Runnels
+4848408,Milford,Milford,TX,Texas,town,TRUE,48139,Ellis
+4848478,Miller's Cove,Miller's Cove,TX,Texas,town,TRUE,48449,Titus
+4848564,Millsap,Millsap,TX,Texas,town,TRUE,48367,Parker
+4848648,Mineola,Mineola,TX,Texas,city,TRUE,48499,Wood
+4848684,Mineral Wells,Mineral Wells,TX,Texas,city,TRUE,48363,Palo Pinto
+4848720,Mingus,Mingus,TX,Texas,city,TRUE,48363,Palo Pinto
+4848750,Mi Ranchito Estate,Mi Ranchito Estate,TX,Texas,cdp,FALSE,48427,Starr
+4848756,Mirando City,Mirando City,TX,Texas,cdp,FALSE,48479,Webb
+4848768,Mission,Mission,TX,Texas,city,TRUE,48215,Hidalgo
+4848772,Mission Bend,Mission Bend,TX,Texas,cdp,FALSE,48157,Fort Bend
+4848804,Missouri City,Missouri City,TX,Texas,city,TRUE,48157,Fort Bend
+4848852,Mobeetie,Mobeetie,TX,Texas,city,TRUE,48483,Wheeler
+4848858,Mobile City,Mobile City,TX,Texas,city,TRUE,48397,Rockwall
+4848936,Monahans,Monahans,TX,Texas,city,TRUE,48475,Ward
+4849032,Montague,Montague,TX,Texas,cdp,FALSE,48337,Montague
+4849068,Mont Belvieu,Mont Belvieu,TX,Texas,city,TRUE,48071,Chambers
+4849080,Monte Alto,Monte Alto,TX,Texas,cdp,FALSE,48215,Hidalgo
+4849128,Montgomery,Montgomery,TX,Texas,city,TRUE,48339,Montgomery
+4849200,Moody,Moody,TX,Texas,city,TRUE,48309,McLennan
+4849224,Moore,Moore,TX,Texas,cdp,FALSE,48163,Frio
+4849272,Moore Station,Moore Station,TX,Texas,city,TRUE,48213,Henderson
+4849300,Moraida,Moraida,TX,Texas,cdp,FALSE,48427,Starr
+4849314,Morales-Sanchez,Morales-Sanchez,TX,Texas,cdp,FALSE,48505,Zapata
+4849320,Moran,Moran,TX,Texas,city,TRUE,48417,Shackelford
+4849356,Morgan,Morgan,TX,Texas,city,TRUE,48035,Bosque
+4849359,Morgan Farm,Morgan Farm,TX,Texas,cdp,FALSE,48409,San Patricio
+4849380,Morgan's Point,Morgan's Point,TX,Texas,city,TRUE,48201,Harris
+4849392,Morgan's Point Resort,Morgan's Point Resort,TX,Texas,city,TRUE,48027,Bell
+4849411,Morning Glory,Morning Glory,TX,Texas,cdp,FALSE,48141,El Paso
+4849440,Morse,Morse,TX,Texas,cdp,FALSE,48195,Hansford
+4849464,Morton,Morton,TX,Texas,city,TRUE,48079,Cochran
+4849512,Mosheim,Mosheim,TX,Texas,cdp,FALSE,48035,Bosque
+4849560,Moulton,Moulton,TX,Texas,town,TRUE,48285,Lavaca
+4849572,Mound,Mound,TX,Texas,cdp,FALSE,48099,Coryell
+4849600,Mountain City,Mountain City,TX,Texas,city,TRUE,48209,Hays
+4849692,Mount Calm,Mount Calm,TX,Texas,city,TRUE,48217,Hill
+4849728,Mount Enterprise,Mount Enterprise,TX,Texas,city,TRUE,48401,Rusk
+4849800,Mount Pleasant,Mount Pleasant,TX,Texas,city,TRUE,48449,Titus
+4849860,Mount Vernon,Mount Vernon,TX,Texas,town,TRUE,48159,Franklin
+4849932,Muenster,Muenster,TX,Texas,city,TRUE,48097,Cooke
+4849968,Muleshoe,Muleshoe,TX,Texas,city,TRUE,48017,Bailey
+4849992,Mullin,Mullin,TX,Texas,town,TRUE,48333,Mills
+4850040,Munday,Munday,TX,Texas,city,TRUE,48275,Knox
+4850058,Muniz,Muniz,TX,Texas,cdp,FALSE,48215,Hidalgo
+4850076,Murchison,Murchison,TX,Texas,city,TRUE,48213,Henderson
+4850092,Murillo,Murillo,TX,Texas,cdp,FALSE,48215,Hidalgo
+4850100,Murphy,Murphy,TX,Texas,city,TRUE,48085,Collin
+4850184,Mustang,Mustang,TX,Texas,town,TRUE,48349,Navarro
+4850200,Mustang Ridge,Mustang Ridge,TX,Texas,city,TRUE,48055,Caldwell
+4850220,Myra,Myra,TX,Texas,cdp,FALSE,48097,Cooke
+4850232,Myrtle Springs,Myrtle Springs,TX,Texas,cdp,FALSE,48467,Van Zandt
+4850256,Nacogdoches,Nacogdoches,TX,Texas,city,TRUE,48347,Nacogdoches
+4850268,Nada,Nada,TX,Texas,cdp,FALSE,48089,Colorado
+4850316,Naples,Naples,TX,Texas,city,TRUE,48343,Morris
+4850322,Narciso Pena,Narciso Pena,TX,Texas,cdp,FALSE,48427,Starr
+4850352,Nash,Nash,TX,Texas,city,TRUE,48037,Bowie
+4850376,Nassau Bay,Nassau Bay,TX,Texas,city,TRUE,48201,Harris
+4850400,Natalia,Natalia,TX,Texas,city,TRUE,48325,Medina
+4850448,Navarro,Navarro,TX,Texas,town,TRUE,48349,Navarro
+4850472,Navasota,Navasota,TX,Texas,city,TRUE,48185,Grimes
+4850496,Nazareth,Nazareth,TX,Texas,city,TRUE,48069,Castro
+4850544,Neches,Neches,TX,Texas,cdp,FALSE,48001,Anderson
+4850580,Nederland,Nederland,TX,Texas,city,TRUE,48245,Jefferson
+4850628,Needville,Needville,TX,Texas,city,TRUE,48157,Fort Bend
+4850724,Nesbitt,Nesbitt,TX,Texas,town,TRUE,48203,Harrison
+4850742,Netos,Netos,TX,Texas,cdp,FALSE,48427,Starr
+4850760,Nevada,Nevada,TX,Texas,city,TRUE,48085,Collin
+4850772,Newark,Newark,TX,Texas,city,TRUE,48497,Wise
+4850796,New Berlin,New Berlin,TX,Texas,city,TRUE,48187,Guadalupe
+4850808,New Boston,New Boston,TX,Texas,city,TRUE,48037,Bowie
+4850820,New Braunfels,New Braunfels,TX,Texas,city,TRUE,48091,Comal
+4850868,Newcastle,Newcastle,TX,Texas,city,TRUE,48503,Young
+4850876,New Chapel Hill,New Chapel Hill,TX,Texas,city,TRUE,48423,Smith
+4850916,New Deal,New Deal,TX,Texas,town,TRUE,48303,Lubbock
+4850920,New Fairview,New Fairview,TX,Texas,city,TRUE,48497,Wise
+4850924,New Falcon,New Falcon,TX,Texas,cdp,FALSE,48505,Zapata
+4851012,New Home,New Home,TX,Texas,city,TRUE,48305,Lynn
+4851036,New Hope,New Hope,TX,Texas,town,TRUE,48085,Collin
+4851168,New London,New London,TX,Texas,city,TRUE,48401,Rusk
+4851336,New Summerfield,New Summerfield,TX,Texas,city,TRUE,48073,Cherokee
+4851372,Newton,Newton,TX,Texas,city,TRUE,48351,Newton
+4851384,New Ulm,New Ulm,TX,Texas,cdp,FALSE,48015,Austin
+4851396,New Waverly,New Waverly,TX,Texas,city,TRUE,48471,Walker
+4851444,Neylandville,Neylandville,TX,Texas,town,TRUE,48231,Hunt
+4851492,Niederwald,Niederwald,TX,Texas,city,TRUE,48209,Hays
+4851552,Nina,Nina,TX,Texas,cdp,FALSE,48427,Starr
+4851588,Nixon,Nixon,TX,Texas,city,TRUE,48177,Gonzales
+4851648,Nocona,Nocona,TX,Texas,city,TRUE,48337,Montague
+4851654,Nocona Hills,Nocona Hills,TX,Texas,cdp,FALSE,48337,Montague
+4851708,Nolanville,Nolanville,TX,Texas,city,TRUE,48027,Bell
+4851720,Nome,Nome,TX,Texas,city,TRUE,48245,Jefferson
+4851756,Noonday,Noonday,TX,Texas,city,TRUE,48423,Smith
+4851792,Nordheim,Nordheim,TX,Texas,city,TRUE,48123,DeWitt
+4851828,Normandy,Normandy,TX,Texas,cdp,FALSE,48323,Maverick
+4851840,Normangee,Normangee,TX,Texas,town,TRUE,48289,Leon
+4851852,Normanna,Normanna,TX,Texas,cdp,FALSE,48025,Bee
+4851900,North Alamo,North Alamo,TX,Texas,cdp,FALSE,48215,Hidalgo
+4851984,North Cleveland,North Cleveland,TX,Texas,city,TRUE,48291,Liberty
+4852068,North Escobares,North Escobares,TX,Texas,cdp,FALSE,48427,Starr
+4852212,Northlake,Northlake,TX,Texas,town,TRUE,48121,Denton
+4852302,North Pearsall,North Pearsall,TX,Texas,cdp,FALSE,48163,Frio
+4852356,North Richland Hills,North Richland Hills,TX,Texas,city,TRUE,48439,Tarrant
+4852404,North San Pedro,North San Pedro,TX,Texas,cdp,FALSE,48355,Nueces
+4852668,Novice,Novice,TX,Texas,city,TRUE,48083,Coleman
+4852902,Oak Grove,Oak Grove,TX,Texas,town,TRUE,48257,Kaufman
+4852992,Oakhurst,Oakhurst,TX,Texas,cdp,FALSE,48407,San Jacinto
+4853004,Oak Island,Oak Island,TX,Texas,cdp,FALSE,48071,Chambers
+4853115,Oak Leaf,Oak Leaf,TX,Texas,city,TRUE,48139,Ellis
+4853130,Oak Point,Oak Point,TX,Texas,city,TRUE,48121,Denton
+4853154,Oak Ridge,Oak Ridge,TX,Texas,town,TRUE,48097,Cooke
+4853160,Oak Ridge,Oak Ridge,TX,Texas,town,TRUE,48257,Kaufman
+4853190,Oak Ridge North,Oak Ridge North,TX,Texas,city,TRUE,48339,Montgomery
+4853212,Oak Trail Shores,Oak Trail Shores,TX,Texas,cdp,FALSE,48221,Hood
+4853217,Oak Valley,Oak Valley,TX,Texas,town,TRUE,48349,Navarro
+4853232,Oakwood,Oakwood,TX,Texas,town,TRUE,48289,Leon
+4853304,O'Brien,O'Brien,TX,Texas,city,TRUE,48207,Haskell
+4853376,Odem,Odem,TX,Texas,city,TRUE,48409,San Patricio
+4853388,Odessa,Odessa,TX,Texas,city,TRUE,48135,Ector
+4853436,O'Donnell,O'Donnell,TX,Texas,city,TRUE,48305,Lynn
+4853520,Oglesby,Oglesby,TX,Texas,city,TRUE,48099,Coryell
+4853556,Oilton,Oilton,TX,Texas,cdp,FALSE,48479,Webb
+4853616,Oklaunion,Oklaunion,TX,Texas,cdp,FALSE,48487,Wilbarger
+4853824,Old River-Winfree,Old River-Winfree,TX,Texas,city,TRUE,48071,Chambers
+4853934,Olivarez,Olivarez,TX,Texas,cdp,FALSE,48215,Hidalgo
+4853946,Olivia Lopez de Gutierrez,Olivia Lopez de Gutierrez,TX,Texas,cdp,FALSE,48427,Starr
+4853964,Olmito,Olmito,TX,Texas,cdp,FALSE,48061,Cameron
+4853970,Olmito and Olmito,Olmito and Olmito,TX,Texas,cdp,FALSE,48427,Starr
+4853988,Olmos Park,Olmos Park,TX,Texas,city,TRUE,48029,Bexar
+4854000,Olney,Olney,TX,Texas,city,TRUE,48503,Young
+4854012,Olton,Olton,TX,Texas,city,TRUE,48279,Lamb
+4854024,Omaha,Omaha,TX,Texas,city,TRUE,48343,Morris
+4854048,Onalaska,Onalaska,TX,Texas,city,TRUE,48373,Polk
+4854075,Opdyke West,Opdyke West,TX,Texas,town,TRUE,48219,Hockley
+4854132,Orange,Orange,TX,Texas,city,TRUE,48361,Orange
+4854168,Orange Grove,Orange Grove,TX,Texas,city,TRUE,48249,Jim Wells
+4854186,Orason,Orason,TX,Texas,cdp,FALSE,48061,Cameron
+4854192,Orchard,Orchard,TX,Texas,city,TRUE,48157,Fort Bend
+4854216,Ore City,Ore City,TX,Texas,city,TRUE,48459,Upshur
+4854432,Overton,Overton,TX,Texas,city,TRUE,48401,Rusk
+4854444,Ovilla,Ovilla,TX,Texas,city,TRUE,48139,Ellis
+4854509,Owl Ranch,Owl Ranch,TX,Texas,cdp,FALSE,48249,Jim Wells
+4854528,Oyster Creek,Oyster Creek,TX,Texas,city,TRUE,48039,Brazoria
+4854552,Ozona,Ozona,TX,Texas,cdp,FALSE,48105,Crockett
+4854558,Pablo Pena,Pablo Pena,TX,Texas,cdp,FALSE,48427,Starr
+4854600,Paducah,Paducah,TX,Texas,town,TRUE,48101,Cottle
+4854624,Paige,Paige,TX,Texas,cdp,FALSE,48021,Bastrop
+4854636,Paint Rock,Paint Rock,TX,Texas,town,TRUE,48095,Concho
+4854666,Paisano Park,Paisano Park,TX,Texas,cdp,FALSE,48409,San Patricio
+4854684,Palacios,Palacios,TX,Texas,city,TRUE,48321,Matagorda
+4854708,Palestine,Palestine,TX,Texas,city,TRUE,48001,Anderson
+4854726,Palisades,Palisades,TX,Texas,village,TRUE,48381,Randall
+4854744,Palmer,Palmer,TX,Texas,town,TRUE,48139,Ellis
+4854748,Palmer,Palmer,TX,Texas,cdp,FALSE,48061,Cameron
+4854780,Palmhurst,Palmhurst,TX,Texas,city,TRUE,48215,Hidalgo
+4854798,Palm Valley,Palm Valley,TX,Texas,city,TRUE,48061,Cameron
+4854804,Palmview,Palmview,TX,Texas,city,TRUE,48215,Hidalgo
+4854810,Palmview South,Palmview South,TX,Texas,cdp,FALSE,48215,Hidalgo
+4854846,Palo Blanco,Palo Blanco,TX,Texas,cdp,FALSE,48427,Starr
+4854868,Paloma Creek,Paloma Creek,TX,Texas,cdp,FALSE,48121,Denton
+4854872,Paloma Creek South,Paloma Creek South,TX,Texas,cdp,FALSE,48121,Denton
+4854876,Palo Pinto,Palo Pinto,TX,Texas,cdp,FALSE,48363,Palo Pinto
+4854912,Pampa,Pampa,TX,Texas,city,TRUE,48179,Gray
+4854960,Panhandle,Panhandle,TX,Texas,town,TRUE,48065,Carson
+4855008,Panorama Village,Panorama Village,TX,Texas,city,TRUE,48339,Montgomery
+4855020,Pantego,Pantego,TX,Texas,town,TRUE,48439,Tarrant
+4855056,Paradise,Paradise,TX,Texas,city,TRUE,48497,Wise
+4855080,Paris,Paris,TX,Texas,city,TRUE,48277,Lamar
+4855152,Parker,Parker,TX,Texas,city,TRUE,48085,Collin
+4856000,Pasadena,Pasadena,TX,Texas,city,TRUE,48201,Harris
+4856108,Pattison,Pattison,TX,Texas,city,TRUE,48473,Waller
+4856156,Patton Village,Patton Village,TX,Texas,city,TRUE,48339,Montgomery
+4856252,Pawnee,Pawnee,TX,Texas,cdp,FALSE,48025,Bee
+4856276,Payne Springs,Payne Springs,TX,Texas,town,TRUE,48213,Henderson
+4856348,Pearland,Pearland,TX,Texas,city,TRUE,48039,Brazoria
+4856384,Pearsall,Pearsall,TX,Texas,city,TRUE,48163,Frio
+4856432,Peaster,Peaster,TX,Texas,town,TRUE,48367,Parker
+4856462,Pecan Acres,Pecan Acres,TX,Texas,cdp,FALSE,48439,Tarrant
+4856468,Pecan Gap,Pecan Gap,TX,Texas,city,TRUE,48119,Delta
+4856482,Pecan Grove,Pecan Grove,TX,Texas,cdp,FALSE,48157,Fort Bend
+4856485,Pecan Hill,Pecan Hill,TX,Texas,city,TRUE,48139,Ellis
+4856498,Pecan Plantation,Pecan Plantation,TX,Texas,cdp,FALSE,48221,Hood
+4856640,Pelican Bay,Pelican Bay,TX,Texas,city,TRUE,48439,Tarrant
+4856644,Pena,Pena,TX,Texas,cdp,FALSE,48427,Starr
+4856660,Pendleton,Pendleton,TX,Texas,cdp,FALSE,48027,Bell
+4856672,Penelope,Penelope,TX,Texas,town,TRUE,48217,Hill
+4856696,Penitas,Penitas,TX,Texas,city,TRUE,48215,Hidalgo
+4856804,Perezville,Perezville,TX,Texas,cdp,FALSE,48215,Hidalgo
+4856864,Perrin,Perrin,TX,Texas,cdp,FALSE,48237,Jack
+4856912,Perryton,Perryton,TX,Texas,city,TRUE,48357,Ochiltree
+4856996,Petersburg,Petersburg,TX,Texas,city,TRUE,48189,Hale
+4857044,Petrolia,Petrolia,TX,Texas,city,TRUE,48077,Clay
+4857056,Petronila,Petronila,TX,Texas,city,TRUE,48355,Nueces
+4857116,Pettus,Pettus,TX,Texas,cdp,FALSE,48025,Bee
+4857128,Petty,Petty,TX,Texas,cdp,FALSE,48277,Lamar
+4857176,Pflugerville,Pflugerville,TX,Texas,city,TRUE,48453,Travis
+4857200,Pharr,Pharr,TX,Texas,city,TRUE,48215,Hidalgo
+4857476,Pilot Point,Pilot Point,TX,Texas,city,TRUE,48121,Denton
+4857494,Pinebrook,Pinebrook,TX,Texas,cdp,FALSE,48185,Grimes
+4857524,Pine Forest,Pine Forest,TX,Texas,city,TRUE,48361,Orange
+4857566,Pine Harbor,Pine Harbor,TX,Texas,cdp,FALSE,48315,Marion
+4857596,Pinehurst,Pinehurst,TX,Texas,cdp,FALSE,48339,Montgomery
+4857608,Pinehurst,Pinehurst,TX,Texas,city,TRUE,48361,Orange
+4857615,Pine Island,Pine Island,TX,Texas,town,TRUE,48473,Waller
+4857644,Pineland,Pineland,TX,Texas,city,TRUE,48403,Sabine
+4857752,Pinewood Estates,Pinewood Estates,TX,Texas,cdp,FALSE,48199,Hardin
+4857800,Piney Point Village,Piney Point Village,TX,Texas,city,TRUE,48201,Harris
+4857908,Pittsburg,Pittsburg,TX,Texas,city,TRUE,48063,Camp
+4857932,Placedo,Placedo,TX,Texas,cdp,FALSE,48469,Victoria
+4857968,Plains,Plains,TX,Texas,town,TRUE,48501,Yoakum
+4857980,Plainview,Plainview,TX,Texas,city,TRUE,48189,Hale
+4858016,Plano,Plano,TX,Texas,city,TRUE,48085,Collin
+4858040,Plantersville,Plantersville,TX,Texas,city,TRUE,48185,Grimes
+4858088,Pleak,Pleak,TX,Texas,village,TRUE,48157,Fort Bend
+4858232,Pleasant Hill,Pleasant Hill,TX,Texas,cdp,FALSE,48373,Polk
+4858280,Pleasanton,Pleasanton,TX,Texas,city,TRUE,48013,Atascosa
+4858400,Pleasant Valley,Pleasant Valley,TX,Texas,town,TRUE,48485,Wichita
+4858436,Plum,Plum,TX,Texas,cdp,FALSE,48149,Fayette
+4858448,Plum Grove,Plum Grove,TX,Texas,city,TRUE,48291,Liberty
+4858502,Poetry,Poetry,TX,Texas,town,TRUE,48257,Kaufman
+4858532,Point,Point,TX,Texas,city,TRUE,48379,Rains
+4858556,Point Blank,Point Blank,TX,Texas,city,TRUE,48407,San Jacinto
+4858568,Point Comfort,Point Comfort,TX,Texas,city,TRUE,48057,Calhoun
+4858586,Point Venture,Point Venture,TX,Texas,village,TRUE,48453,Travis
+4858664,Ponder,Ponder,TX,Texas,town,TRUE,48121,Denton
+4858808,Port Aransas,Port Aransas,TX,Texas,city,TRUE,48355,Nueces
+4858820,Port Arthur,Port Arthur,TX,Texas,city,TRUE,48245,Jefferson
+4858850,Porter Heights,Porter Heights,TX,Texas,cdp,FALSE,48339,Montgomery
+4858892,Port Isabel,Port Isabel,TX,Texas,city,TRUE,48061,Cameron
+4858904,Portland,Portland,TX,Texas,city,TRUE,48409,San Patricio
+4858916,Port Lavaca,Port Lavaca,TX,Texas,city,TRUE,48057,Calhoun
+4858928,Port Mansfield,Port Mansfield,TX,Texas,cdp,FALSE,48489,Willacy
+4858940,Port Neches,Port Neches,TX,Texas,city,TRUE,48245,Jefferson
+4858952,Port O'Connor,Port O'Connor,TX,Texas,cdp,FALSE,48057,Calhoun
+4859012,Post,Post,TX,Texas,city,TRUE,48169,Garza
+4859065,Post Oak Bend,Post Oak Bend,TX,Texas,city,TRUE,48257,Kaufman
+4859084,Poteet,Poteet,TX,Texas,city,TRUE,48013,Atascosa
+4859096,Poth,Poth,TX,Texas,town,TRUE,48493,Wilson
+4859108,Potosi,Potosi,TX,Texas,cdp,FALSE,48441,Taylor
+4859132,Pottsboro,Pottsboro,TX,Texas,town,TRUE,48181,Grayson
+4859156,Powderly,Powderly,TX,Texas,cdp,FALSE,48277,Lamar
+4859168,Powell,Powell,TX,Texas,town,TRUE,48349,Navarro
+4859192,Poynor,Poynor,TX,Texas,town,TRUE,48213,Henderson
+4859210,Prado Verde,Prado Verde,TX,Texas,cdp,FALSE,48141,El Paso
+4859216,Praesel,Praesel,TX,Texas,cdp,FALSE,48331,Milam
+4859336,Prairie View,Prairie View,TX,Texas,city,TRUE,48473,Waller
+4859384,Premont,Premont,TX,Texas,city,TRUE,48249,Jim Wells
+4859396,Presidio,Presidio,TX,Texas,city,TRUE,48377,Presidio
+4859420,Preston,Preston,TX,Texas,cdp,FALSE,48181,Grayson
+4859528,Priddy,Priddy,TX,Texas,cdp,FALSE,48333,Mills
+4859540,Primera,Primera,TX,Texas,town,TRUE,48061,Cameron
+4859576,Princeton,Princeton,TX,Texas,city,TRUE,48085,Collin
+4859612,Proctor,Proctor,TX,Texas,cdp,FALSE,48093,Comanche
+4859636,Progreso,Progreso,TX,Texas,city,TRUE,48215,Hidalgo
+4859642,Progreso Lakes,Progreso Lakes,TX,Texas,city,TRUE,48215,Hidalgo
+4859696,Prosper,Prosper,TX,Texas,town,TRUE,48085,Collin
+4859748,Providence Village,Providence Village,TX,Texas,town,TRUE,48121,Denton
+4859794,Pueblo East,Pueblo East,TX,Texas,cdp,FALSE,48479,Webb
+4859798,Pueblo Nuevo,Pueblo Nuevo,TX,Texas,cdp,FALSE,48479,Webb
+4859984,Putnam,Putnam,TX,Texas,town,TRUE,48059,Callahan
+4859996,Pyote,Pyote,TX,Texas,town,TRUE,48475,Ward
+4860020,Quail,Quail,TX,Texas,cdp,FALSE,48087,Collingsworth
+4860026,Quail Creek,Quail Creek,TX,Texas,cdp,FALSE,48469,Victoria
+4860044,Quanah,Quanah,TX,Texas,city,TRUE,48197,Hardeman
+4860080,Queen City,Queen City,TX,Texas,city,TRUE,48067,Cass
+4860092,Quemado,Quemado,TX,Texas,cdp,FALSE,48323,Maverick
+4860098,Quesada,Quesada,TX,Texas,cdp,FALSE,48427,Starr
+4860140,Quinlan,Quinlan,TX,Texas,city,TRUE,48231,Hunt
+4860164,Quintana,Quintana,TX,Texas,town,TRUE,48039,Brazoria
+4860176,Quitaque,Quitaque,TX,Texas,city,TRUE,48045,Briscoe
+4860188,Quitman,Quitman,TX,Texas,city,TRUE,48499,Wood
+4860278,Radar Base,Radar Base,TX,Texas,cdp,FALSE,48323,Maverick
+4860290,Rafael Pena,Rafael Pena,TX,Texas,cdp,FALSE,48427,Starr
+4860356,Ralls,Ralls,TX,Texas,city,TRUE,48107,Crosby
+4860380,Ramireno,Ramireno,TX,Texas,cdp,FALSE,48505,Zapata
+4860408,Ramirez-Perez,Ramirez-Perez,TX,Texas,cdp,FALSE,48427,Starr
+4860422,Ramos,Ramos,TX,Texas,cdp,FALSE,48427,Starr
+4860458,Ranchette Estates,Ranchette Estates,TX,Texas,cdp,FALSE,48489,Willacy
+4860478,Ranchitos del Norte,Ranchitos del Norte,TX,Texas,cdp,FALSE,48427,Starr
+4860480,Ranchitos East,Ranchitos East,TX,Texas,cdp,FALSE,48479,Webb
+4860482,Ranchitos Las Lomas,Ranchitos Las Lomas,TX,Texas,cdp,FALSE,48479,Webb
+4860518,Rancho Alegre,Rancho Alegre,TX,Texas,cdp,FALSE,48249,Jim Wells
+4860529,Rancho Banquete,Rancho Banquete,TX,Texas,cdp,FALSE,48355,Nueces
+4860534,Rancho Chico,Rancho Chico,TX,Texas,cdp,FALSE,48409,San Patricio
+4860539,Ranchos Penitas West,Ranchos Penitas West,TX,Texas,cdp,FALSE,48479,Webb
+4860544,Rancho Viejo,Rancho Viejo,TX,Texas,town,TRUE,48061,Cameron
+4860554,Rancho Viejo,Rancho Viejo,TX,Texas,cdp,FALSE,48427,Starr
+4860608,Randolph AFB,Randolph AFB,TX,Texas,cdp,FALSE,48029,Bexar
+4860632,Ranger,Ranger,TX,Texas,city,TRUE,48133,Eastland
+4860644,Rangerville,Rangerville,TX,Texas,village,TRUE,48061,Cameron
+4860668,Rankin,Rankin,TX,Texas,city,TRUE,48461,Upton
+4860672,Ransom Canyon,Ransom Canyon,TX,Texas,town,TRUE,48303,Lubbock
+4860686,Ratamosa,Ratamosa,TX,Texas,cdp,FALSE,48061,Cameron
+4860752,Ravenna,Ravenna,TX,Texas,city,TRUE,48147,Fannin
+4860836,Raymondville,Raymondville,TX,Texas,city,TRUE,48489,Willacy
+4860932,Realitos,Realitos,TX,Texas,cdp,FALSE,48131,Duval
+4861040,Redfield,Redfield,TX,Texas,cdp,FALSE,48347,Nacogdoches
+4861076,Redford,Redford,TX,Texas,cdp,FALSE,48377,Presidio
+4861124,Redland,Redland,TX,Texas,cdp,FALSE,48005,Angelina
+4861172,Red Lick,Red Lick,TX,Texas,city,TRUE,48037,Bowie
+4861196,Red Oak,Red Oak,TX,Texas,city,TRUE,48139,Ellis
+4861280,Red Rock,Red Rock,TX,Texas,cdp,FALSE,48021,Bastrop
+4861340,Redwater,Redwater,TX,Texas,city,TRUE,48037,Bowie
+4861352,Redwood,Redwood,TX,Texas,cdp,FALSE,48187,Guadalupe
+4861436,Refugio,Refugio,TX,Texas,town,TRUE,48391,Refugio
+4861454,Regino Ramirez,Regino Ramirez,TX,Texas,cdp,FALSE,48427,Starr
+4861466,Reid Hope King,Reid Hope King,TX,Texas,cdp,FALSE,48061,Cameron
+4861508,Reklaw,Reklaw,TX,Texas,city,TRUE,48401,Rusk
+4861532,Relampago,Relampago,TX,Texas,cdp,FALSE,48215,Hidalgo
+4861568,Rendon,Rendon,TX,Texas,cdp,FALSE,48439,Tarrant
+4861592,Reno,Reno,TX,Texas,city,TRUE,48277,Lamar
+4861604,Reno,Reno,TX,Texas,city,TRUE,48367,Parker
+4861616,Retreat,Retreat,TX,Texas,town,TRUE,48349,Navarro
+4861700,Rhome,Rhome,TX,Texas,city,TRUE,48497,Wise
+4861724,Ricardo,Ricardo,TX,Texas,cdp,FALSE,48273,Kleberg
+4861736,Rice,Rice,TX,Texas,city,TRUE,48349,Navarro
+4861766,Rice Tracts,Rice Tracts,TX,Texas,cdp,FALSE,48061,Cameron
+4861784,Richards,Richards,TX,Texas,cdp,FALSE,48185,Grimes
+4861796,Richardson,Richardson,TX,Texas,city,TRUE,48113,Dallas
+4861820,Richland,Richland,TX,Texas,town,TRUE,48349,Navarro
+4861844,Richland Hills,Richland Hills,TX,Texas,city,TRUE,48439,Tarrant
+4861880,Richland Springs,Richland Springs,TX,Texas,town,TRUE,48411,San Saba
+4861892,Richmond,Richmond,TX,Texas,city,TRUE,48157,Fort Bend
+4861904,Richwood,Richwood,TX,Texas,city,TRUE,48039,Brazoria
+4862108,Riesel,Riesel,TX,Texas,city,TRUE,48309,McLennan
+4862132,Ringgold,Ringgold,TX,Texas,cdp,FALSE,48337,Montague
+4862138,Rio Bravo,Rio Bravo,TX,Texas,city,TRUE,48479,Webb
+4862168,Rio Grande City,Rio Grande City,TX,Texas,city,TRUE,48427,Starr
+4862180,Rio Hondo,Rio Hondo,TX,Texas,city,TRUE,48061,Cameron
+4862240,Rio Vista,Rio Vista,TX,Texas,city,TRUE,48251,Johnson
+4862252,Rising Star,Rising Star,TX,Texas,town,TRUE,48133,Eastland
+4862318,Rivereno,Rivereno,TX,Texas,cdp,FALSE,48427,Starr
+4862384,River Oaks,River Oaks,TX,Texas,city,TRUE,48439,Tarrant
+4862408,Riverside,Riverside,TX,Texas,city,TRUE,48471,Walker
+4862468,Riviera,Riviera,TX,Texas,cdp,FALSE,48273,Kleberg
+4862486,Road Runner,Road Runner,TX,Texas,town,TRUE,48097,Cooke
+4862504,Roanoke,Roanoke,TX,Texas,city,TRUE,48121,Denton
+4862528,Roaring Springs,Roaring Springs,TX,Texas,town,TRUE,48345,Motley
+4862564,Robert Lee,Robert Lee,TX,Texas,city,TRUE,48081,Coke
+4862588,Robinson,Robinson,TX,Texas,city,TRUE,48309,McLennan
+4862600,Robstown,Robstown,TX,Texas,city,TRUE,48355,Nueces
+4862612,Roby,Roby,TX,Texas,city,TRUE,48151,Fisher
+4862624,Rochelle,Rochelle,TX,Texas,cdp,FALSE,48307,McCulloch
+4862636,Rochester,Rochester,TX,Texas,town,TRUE,48207,Haskell
+4862672,Rockdale,Rockdale,TX,Texas,city,TRUE,48331,Milam
+4862732,Rock Island,Rock Island,TX,Texas,cdp,FALSE,48089,Colorado
+4862804,Rockport,Rockport,TX,Texas,city,TRUE,48007,Aransas
+4862816,Rocksprings,Rocksprings,TX,Texas,town,TRUE,48137,Edwards
+4862828,Rockwall,Rockwall,TX,Texas,city,TRUE,48397,Rockwall
+4862834,Rockwell Place,Rockwell Place,TX,Texas,cdp,FALSE,48381,Randall
+4862870,Rocky Mound,Rocky Mound,TX,Texas,town,TRUE,48063,Camp
+4862924,Rogers,Rogers,TX,Texas,town,TRUE,48027,Bell
+4863008,Rollingwood,Rollingwood,TX,Texas,city,TRUE,48453,Travis
+4863020,Roma,Roma,TX,Texas,city,TRUE,48427,Starr
+4863044,Roman Forest,Roman Forest,TX,Texas,city,TRUE,48339,Montgomery
+4863140,Ropesville,Ropesville,TX,Texas,city,TRUE,48219,Hockley
+4863164,Rosanky,Rosanky,TX,Texas,cdp,FALSE,48021,Bastrop
+4863176,Roscoe,Roscoe,TX,Texas,city,TRUE,48353,Nolan
+4863188,Rosebud,Rosebud,TX,Texas,city,TRUE,48145,Falls
+4863200,Rose City,Rose City,TX,Texas,city,TRUE,48361,Orange
+4863272,Rose Hill Acres,Rose Hill Acres,TX,Texas,city,TRUE,48199,Hardin
+4863284,Rosenberg,Rosenberg,TX,Texas,city,TRUE,48157,Fort Bend
+4863332,Rosharon,Rosharon,TX,Texas,cdp,FALSE,48039,Brazoria
+4863350,Rosita,Rosita,TX,Texas,cdp,FALSE,48323,Maverick
+4863380,Ross,Ross,TX,Texas,city,TRUE,48309,McLennan
+4863404,Rosser,Rosser,TX,Texas,village,TRUE,48257,Kaufman
+4863464,Rotan,Rotan,TX,Texas,city,TRUE,48151,Fisher
+4863476,Round Mountain,Round Mountain,TX,Texas,town,TRUE,48031,Blanco
+4863500,Round Rock,Round Rock,TX,Texas,city,TRUE,48491,Williamson
+4863524,Round Top,Round Top,TX,Texas,town,TRUE,48149,Fayette
+4863560,Rowena,Rowena,TX,Texas,cdp,FALSE,48399,Runnels
+4863572,Rowlett,Rowlett,TX,Texas,city,TRUE,48113,Dallas
+4863584,Roxton,Roxton,TX,Texas,city,TRUE,48277,Lamar
+4863668,Royse City,Royse City,TX,Texas,city,TRUE,48397,Rockwall
+4863752,Rule,Rule,TX,Texas,town,TRUE,48207,Haskell
+4863782,Runaway Bay,Runaway Bay,TX,Texas,city,TRUE,48497,Wise
+4863788,Runge,Runge,TX,Texas,town,TRUE,48255,Karnes
+4863848,Rusk,Rusk,TX,Texas,city,TRUE,48073,Cherokee
+4864004,Sabinal,Sabinal,TX,Texas,city,TRUE,48463,Uvalde
+4864064,Sachse,Sachse,TX,Texas,city,TRUE,48113,Dallas
+4864088,Sadler,Sadler,TX,Texas,city,TRUE,48181,Grayson
+4864112,Saginaw,Saginaw,TX,Texas,city,TRUE,48439,Tarrant
+4864172,St. Hedwig,St. Hedwig,TX,Texas,town,TRUE,48029,Bexar
+4864184,St. Jo,St. Jo,TX,Texas,city,TRUE,48337,Montague
+4864220,St. Paul,St. Paul,TX,Texas,town,TRUE,48085,Collin
+4864244,St. Paul,St. Paul,TX,Texas,cdp,FALSE,48409,San Patricio
+4864268,Salado,Salado,TX,Texas,village,TRUE,48027,Bell
+4864307,Salida del Sol Estates,Salida del Sol Estates,TX,Texas,cdp,FALSE,48215,Hidalgo
+4864316,Salineño,Salineno,TX,Texas,cdp,FALSE,48427,Starr
+4864322,Salineño North,Salineno North,TX,Texas,cdp,FALSE,48427,Starr
+4864442,Sammy Martinez,Sammy Martinez,TX,Texas,cdp,FALSE,48427,Starr
+4864448,Samnorwood,Samnorwood,TX,Texas,cdp,FALSE,48087,Collingsworth
+4864460,Sam Rayburn,Sam Rayburn,TX,Texas,cdp,FALSE,48241,Jasper
+4864472,San Angelo,San Angelo,TX,Texas,city,TRUE,48451,Tom Green
+4865000,San Antonio,San Antonio,TX,Texas,city,TRUE,48029,Bexar
+4865024,San Augustine,San Augustine,TX,Texas,city,TRUE,48405,San Augustine
+4865036,San Benito,San Benito,TX,Texas,city,TRUE,48061,Cameron
+4865048,San Carlos,San Carlos,TX,Texas,cdp,FALSE,48215,Hidalgo
+4865049,San Carlos I,San Carlos I,TX,Texas,cdp,FALSE,48479,Webb
+4865050,San Carlos II,San Carlos II,TX,Texas,cdp,FALSE,48479,Webb
+4865066,Sanctuary,Sanctuary,TX,Texas,town,TRUE,48367,Parker
+4865084,Sanderson,Sanderson,TX,Texas,cdp,FALSE,48443,Terrell
+4865168,Sandia,Sandia,TX,Texas,cdp,FALSE,48249,Jim Wells
+4865180,San Diego,San Diego,TX,Texas,city,TRUE,48131,Duval
+4865210,Sandoval,Sandoval,TX,Texas,cdp,FALSE,48427,Starr
+4865240,Sand Springs,Sand Springs,TX,Texas,cdp,FALSE,48227,Howard
+4865342,Sandy Hollow-Escondidas,Sandy Hollow-Escondidas,TX,Texas,cdp,FALSE,48355,Nueces
+4865344,Sandy Oaks,Sandy Oaks,TX,Texas,city,TRUE,48029,Bexar
+4865345,Sandy Point,Sandy Point,TX,Texas,city,TRUE,48039,Brazoria
+4865360,San Elizario,San Elizario,TX,Texas,city,TRUE,48141,El Paso
+4865372,San Felipe,San Felipe,TX,Texas,town,TRUE,48015,Austin
+4865378,San Fernando,San Fernando,TX,Texas,cdp,FALSE,48427,Starr
+4865384,Sanford,Sanford,TX,Texas,town,TRUE,48233,Hutchinson
+4865408,Sanger,Sanger,TX,Texas,city,TRUE,48121,Denton
+4865432,San Isidro,San Isidro,TX,Texas,cdp,FALSE,48427,Starr
+4865516,San Juan,San Juan,TX,Texas,city,TRUE,48215,Hidalgo
+4865532,San Juan,San Juan,TX,Texas,cdp,FALSE,48427,Starr
+4865552,San Leanna,San Leanna,TX,Texas,village,TRUE,48453,Travis
+4865564,San Leon,San Leon,TX,Texas,cdp,FALSE,48167,Galveston
+4865600,San Marcos,San Marcos,TX,Texas,city,TRUE,48209,Hays
+4865612,San Patricio,San Patricio,TX,Texas,city,TRUE,48409,San Patricio
+4865620,San Pedro,San Pedro,TX,Texas,cdp,FALSE,48061,Cameron
+4865636,San Perlita,San Perlita,TX,Texas,city,TRUE,48489,Willacy
+4865648,San Saba,San Saba,TX,Texas,city,TRUE,48411,San Saba
+4865660,Sansom Park,Sansom Park,TX,Texas,city,TRUE,48439,Tarrant
+4865672,Santa Anna,Santa Anna,TX,Texas,town,TRUE,48083,Coleman
+4865678,Santa Anna,Santa Anna,TX,Texas,cdp,FALSE,48427,Starr
+4865690,Santa Clara,Santa Clara,TX,Texas,city,TRUE,48187,Guadalupe
+4865708,Santa Cruz,Santa Cruz,TX,Texas,cdp,FALSE,48427,Starr
+4865726,Santa Fe,Santa Fe,TX,Texas,city,TRUE,48167,Galveston
+4865744,Santa Maria,Santa Maria,TX,Texas,cdp,FALSE,48061,Cameron
+4865756,Santa Monica,Santa Monica,TX,Texas,cdp,FALSE,48489,Willacy
+4865762,Santa Rita Ranch,Santa Rita Ranch,TX,Texas,cdp,FALSE,48491,Williamson
+4865768,Santa Rosa,Santa Rosa,TX,Texas,town,TRUE,48061,Cameron
+4865774,Santa Rosa,Santa Rosa,TX,Texas,cdp,FALSE,48427,Starr
+4865777,Santel,Santel,TX,Texas,cdp,FALSE,48427,Starr
+4865780,Santo,Santo,TX,Texas,cdp,FALSE,48363,Palo Pinto
+4865792,San Ygnacio,San Ygnacio,TX,Texas,cdp,FALSE,48505,Zapata
+4865864,Sargent,Sargent,TX,Texas,cdp,FALSE,48321,Matagorda
+4865876,Sarita,Sarita,TX,Texas,cdp,FALSE,48261,Kenedy
+4866000,Savannah,Savannah,TX,Texas,cdp,FALSE,48121,Denton
+4866008,Savoy,Savoy,TX,Texas,city,TRUE,48147,Fannin
+4866089,Scenic Oaks,Scenic Oaks,TX,Texas,cdp,FALSE,48029,Bexar
+4866128,Schertz,Schertz,TX,Texas,city,TRUE,48187,Guadalupe
+4866188,Schulenburg,Schulenburg,TX,Texas,city,TRUE,48149,Fayette
+4866248,Scissors,Scissors,TX,Texas,cdp,FALSE,48215,Hidalgo
+4866284,Scotland,Scotland,TX,Texas,city,TRUE,48009,Archer
+4866332,Scottsville,Scottsville,TX,Texas,city,TRUE,48203,Harrison
+4866368,Scurry,Scurry,TX,Texas,town,TRUE,48257,Kaufman
+4866392,Seabrook,Seabrook,TX,Texas,city,TRUE,48071,Chambers
+4866416,Seadrift,Seadrift,TX,Texas,city,TRUE,48057,Calhoun
+4866428,Seagoville,Seagoville,TX,Texas,city,TRUE,48113,Dallas
+4866440,Seagraves,Seagraves,TX,Texas,city,TRUE,48165,Gaines
+4866464,Sealy,Sealy,TX,Texas,city,TRUE,48015,Austin
+4866512,Sebastian,Sebastian,TX,Texas,cdp,FALSE,48489,Willacy
+4866536,Seco Mines,Seco Mines,TX,Texas,cdp,FALSE,48323,Maverick
+4866644,Seguin,Seguin,TX,Texas,city,TRUE,48187,Guadalupe
+4866686,Seis Lagos,Seis Lagos,TX,Texas,cdp,FALSE,48085,Collin
+4866704,Selma,Selma,TX,Texas,city,TRUE,48029,Bexar
+4866764,Seminole,Seminole,TX,Texas,city,TRUE,48165,Gaines
+4866806,Serenada,Serenada,TX,Texas,cdp,FALSE,48491,Williamson
+4866848,Seth Ward,Seth Ward,TX,Texas,cdp,FALSE,48189,Hale
+4866884,Seven Oaks,Seven Oaks,TX,Texas,city,TRUE,48373,Polk
+4866908,Seven Points,Seven Points,TX,Texas,city,TRUE,48213,Henderson
+4866968,Seymour,Seymour,TX,Texas,city,TRUE,48023,Baylor
+4867010,Shadybrook,Shadybrook,TX,Texas,cdp,FALSE,48073,Cherokee
+4867082,Shady Hollow,Shady Hollow,TX,Texas,cdp,FALSE,48453,Travis
+4867100,Shady Shores,Shady Shores,TX,Texas,town,TRUE,48121,Denton
+4867136,Shallowater,Shallowater,TX,Texas,city,TRUE,48303,Lubbock
+4867160,Shamrock,Shamrock,TX,Texas,city,TRUE,48483,Wheeler
+4867268,Shavano Park,Shavano Park,TX,Texas,city,TRUE,48029,Bexar
+4867340,Sheffield,Sheffield,TX,Texas,cdp,FALSE,48371,Pecos
+4867364,Shelbyville,Shelbyville,TX,Texas,cdp,FALSE,48419,Shelby
+4867376,Sheldon,Sheldon,TX,Texas,cdp,FALSE,48201,Harris
+4867400,Shenandoah,Shenandoah,TX,Texas,city,TRUE,48339,Montgomery
+4867424,Shepherd,Shepherd,TX,Texas,city,TRUE,48407,San Jacinto
+4867472,Sheridan,Sheridan,TX,Texas,cdp,FALSE,48089,Colorado
+4867496,Sherman,Sherman,TX,Texas,city,TRUE,48181,Grayson
+4867554,Sherwood Shores,Sherwood Shores,TX,Texas,cdp,FALSE,48181,Grayson
+4867640,Shiner,Shiner,TX,Texas,city,TRUE,48285,Lavaca
+4867664,Shiro,Shiro,TX,Texas,cdp,FALSE,48185,Grimes
+4867688,Shoreacres,Shoreacres,TX,Texas,city,TRUE,48201,Harris
+4867763,Sienna,Sienna,TX,Texas,cdp,FALSE,48157,Fort Bend
+4867772,Sierra Blanca,Sierra Blanca,TX,Texas,cdp,FALSE,48229,Hudspeth
+4867775,Siesta Acres,Siesta Acres,TX,Texas,cdp,FALSE,48323,Maverick
+4867778,Siesta Shores,Siesta Shores,TX,Texas,cdp,FALSE,48505,Zapata
+4867832,Silsbee,Silsbee,TX,Texas,city,TRUE,48199,Hardin
+4867904,Silverton,Silverton,TX,Texas,city,TRUE,48045,Briscoe
+4867964,Simonton,Simonton,TX,Texas,city,TRUE,48157,Fort Bend
+4868036,Sinton,Sinton,TX,Texas,city,TRUE,48409,San Patricio
+4868120,Skellytown,Skellytown,TX,Texas,town,TRUE,48065,Carson
+4868132,Skidmore,Skidmore,TX,Texas,cdp,FALSE,48025,Bee
+4868180,Slaton,Slaton,TX,Texas,city,TRUE,48303,Lubbock
+4868300,Smiley,Smiley,TX,Texas,city,TRUE,48177,Gonzales
+4868456,Smithville,Smithville,TX,Texas,city,TRUE,48021,Bastrop
+4868504,Smyer,Smyer,TX,Texas,town,TRUE,48219,Hockley
+4868576,Snook,Snook,TX,Texas,city,TRUE,48051,Burleson
+4868624,Snyder,Snyder,TX,Texas,city,TRUE,48415,Scurry
+4868636,Socorro,Socorro,TX,Texas,city,TRUE,48141,El Paso
+4868678,Solis,Solis,TX,Texas,cdp,FALSE,48061,Cameron
+4868708,Somerset,Somerset,TX,Texas,city,TRUE,48029,Bexar
+4868720,Somerville,Somerville,TX,Texas,city,TRUE,48051,Burleson
+4868756,Sonora,Sonora,TX,Texas,city,TRUE,48435,Sutton
+4868762,Sonterra,Sonterra,TX,Texas,cdp,FALSE,48491,Williamson
+4868828,Sour Lake,Sour Lake,TX,Texas,city,TRUE,48199,Hardin
+4868846,South Alamo,South Alamo,TX,Texas,cdp,FALSE,48215,Hidalgo
+4868966,South Fork Estates,South Fork Estates,TX,Texas,cdp,FALSE,48247,Jim Hogg
+4868978,South Frydek,South Frydek,TX,Texas,city,TRUE,48015,Austin
+4869020,South Houston,South Houston,TX,Texas,city,TRUE,48201,Harris
+4869032,Southlake,Southlake,TX,Texas,city,TRUE,48439,Tarrant
+4869072,South La Paloma,South La Paloma,TX,Texas,cdp,FALSE,48249,Jim Wells
+4869104,Southmayd,Southmayd,TX,Texas,city,TRUE,48181,Grayson
+4869120,South Mountain,South Mountain,TX,Texas,town,TRUE,48099,Coryell
+4869140,South Padre Island,South Padre Island,TX,Texas,town,TRUE,48061,Cameron
+4869194,South Point,South Point,TX,Texas,cdp,FALSE,48061,Cameron
+4869272,Southside Place,Southside Place,TX,Texas,city,TRUE,48201,Harris
+4869326,South Toledo Bend,South Toledo Bend,TX,Texas,cdp,FALSE,48351,Newton
+4869353,Southwest Sandhill,Southwest Sandhill,TX,Texas,cdp,FALSE,48475,Ward
+4869380,Spade,Spade,TX,Texas,cdp,FALSE,48279,Lamb
+4869432,Sparks,Sparks,TX,Texas,cdp,FALSE,48141,El Paso
+4869476,Spearman,Spearman,TX,Texas,city,TRUE,48195,Hansford
+4869548,Splendora,Splendora,TX,Texas,city,TRUE,48339,Montgomery
+4869560,Spofford,Spofford,TX,Texas,city,TRUE,48271,Kinney
+4869596,Spring,Spring,TX,Texas,cdp,FALSE,48201,Harris
+4869608,Spring Branch,Spring Branch,TX,Texas,city,TRUE,48091,Comal
+4869708,Spring Gardens,Spring Gardens,TX,Texas,cdp,FALSE,48355,Nueces
+4869764,Springlake,Springlake,TX,Texas,town,TRUE,48279,Lamb
+4869800,Springtown,Springtown,TX,Texas,city,TRUE,48367,Parker
+4869830,Spring Valley Village,Spring Valley Village,TX,Texas,city,TRUE,48201,Harris
+4869848,Spur,Spur,TX,Texas,city,TRUE,48125,Dickens
+4869908,Stafford,Stafford,TX,Texas,city,TRUE,48157,Fort Bend
+4869932,Stagecoach,Stagecoach,TX,Texas,town,TRUE,48339,Montgomery
+4869980,Stamford,Stamford,TX,Texas,city,TRUE,48207,Haskell
+4870040,Stanton,Stanton,TX,Texas,city,TRUE,48317,Martin
+4870052,Staples,Staples,TX,Texas,city,TRUE,48187,Guadalupe
+4870076,Star Harbor,Star Harbor,TX,Texas,city,TRUE,48213,Henderson
+4870154,Steiner Ranch,Steiner Ranch,TX,Texas,cdp,FALSE,48453,Travis
+4870208,Stephenville,Stephenville,TX,Texas,city,TRUE,48143,Erath
+4870232,Sterling City,Sterling City,TX,Texas,city,TRUE,48431,Sterling
+4870340,Stinnett,Stinnett,TX,Texas,city,TRUE,48233,Hutchinson
+4870376,Stockdale,Stockdale,TX,Texas,city,TRUE,48493,Wilson
+4870406,Stockton Bend,Stockton Bend,TX,Texas,city,TRUE,48221,Hood
+4870460,Stonewall,Stonewall,TX,Texas,cdp,FALSE,48171,Gillespie
+4870520,Stowell,Stowell,TX,Texas,cdp,FALSE,48071,Chambers
+4870544,Stratford,Stratford,TX,Texas,city,TRUE,48421,Sherman
+4870580,Strawn,Strawn,TX,Texas,city,TRUE,48363,Palo Pinto
+4870604,Streetman,Streetman,TX,Texas,town,TRUE,48349,Navarro
+4870688,Study Butte,Study Butte,TX,Texas,cdp,FALSE,48043,Brewster
+4870772,Sudan,Sudan,TX,Texas,city,TRUE,48279,Lamb
+4870808,Sugar Land,Sugar Land,TX,Texas,city,TRUE,48157,Fort Bend
+4870868,Sullivan City,Sullivan City,TX,Texas,city,TRUE,48215,Hidalgo
+4870904,Sulphur Springs,Sulphur Springs,TX,Texas,city,TRUE,48223,Hopkins
+4870940,Summerfield,Summerfield,TX,Texas,cdp,FALSE,48069,Castro
+4871060,Sundown,Sundown,TX,Texas,city,TRUE,48219,Hockley
+4871156,Sunnyvale,Sunnyvale,TX,Texas,town,TRUE,48113,Dallas
+4871180,Sunray,Sunray,TX,Texas,city,TRUE,48341,Moore
+4871228,Sunrise Beach Village,Sunrise Beach Village,TX,Texas,city,TRUE,48299,Llano
+4871236,Sunrise Shores,Sunrise Shores,TX,Texas,cdp,FALSE,48213,Henderson
+4871264,Sunset,Sunset,TX,Texas,cdp,FALSE,48337,Montague
+4871274,Sunset,Sunset,TX,Texas,cdp,FALSE,48427,Starr
+4871289,Sunset Acres,Sunset Acres,TX,Texas,cdp,FALSE,48479,Webb
+4871324,Sunset Valley,Sunset Valley,TX,Texas,city,TRUE,48453,Travis
+4871356,Sun Valley,Sun Valley,TX,Texas,city,TRUE,48277,Lamar
+4871384,Surfside Beach,Surfside Beach,TX,Texas,city,TRUE,48039,Brazoria
+4871492,Sweeny,Sweeny,TX,Texas,city,TRUE,48039,Brazoria
+4871540,Sweetwater,Sweetwater,TX,Texas,city,TRUE,48353,Nolan
+4871636,Sylvester,Sylvester,TX,Texas,cdp,FALSE,48151,Fisher
+4871684,Taft,Taft,TX,Texas,city,TRUE,48409,San Patricio
+4871696,Taft Southwest,Taft Southwest,TX,Texas,cdp,FALSE,48409,San Patricio
+4871708,Tahoka,Tahoka,TX,Texas,city,TRUE,48305,Lynn
+4871732,Talco,Talco,TX,Texas,city,TRUE,48449,Titus
+4871756,Talty,Talty,TX,Texas,town,TRUE,48257,Kaufman
+4871820,Tanquecitos South Acres,Tanquecitos South Acres,TX,Texas,cdp,FALSE,48479,Webb
+4871824,Tanquecitos South Acres II,Tanquecitos South Acres II,TX,Texas,cdp,FALSE,48479,Webb
+4871924,Tatum,Tatum,TX,Texas,city,TRUE,48401,Rusk
+4871948,Taylor,Taylor,TX,Texas,city,TRUE,48491,Williamson
+4871960,Taylor Lake Village,Taylor Lake Village,TX,Texas,city,TRUE,48201,Harris
+4871966,Taylor Landing,Taylor Landing,TX,Texas,city,TRUE,48245,Jefferson
+4872020,Teague,Teague,TX,Texas,city,TRUE,48161,Freestone
+4872080,Tehuacana,Tehuacana,TX,Texas,town,TRUE,48293,Limestone
+4872176,Temple,Temple,TX,Texas,city,TRUE,48027,Bell
+4872188,Tenaha,Tenaha,TX,Texas,town,TRUE,48419,Shelby
+4872248,Terlingua,Terlingua,TX,Texas,cdp,FALSE,48043,Brewster
+4872284,Terrell,Terrell,TX,Texas,city,TRUE,48257,Kaufman
+4872296,Terrell Hills,Terrell Hills,TX,Texas,city,TRUE,48029,Bexar
+4872368,Texarkana,Texarkana,TX,Texas,city,TRUE,48037,Bowie
+4872392,Texas City,Texas City,TX,Texas,city,TRUE,48167,Galveston
+4872464,Texhoma,Texhoma,TX,Texas,city,TRUE,48421,Sherman
+4872476,Texline,Texline,TX,Texas,town,TRUE,48111,Dallam
+4872530,The Colony,The Colony,TX,Texas,city,TRUE,48121,Denton
+4872578,The Hills,The Hills,TX,Texas,village,TRUE,48453,Travis
+4872581,The Homesteads,The Homesteads,TX,Texas,cdp,FALSE,48251,Johnson
+4872656,The Woodlands,The Woodlands,TX,Texas,cdp,FALSE,48339,Montgomery
+4872740,Thompsons,Thompsons,TX,Texas,town,TRUE,48157,Fort Bend
+4872758,Thompsonville,Thompsonville,TX,Texas,cdp,FALSE,48247,Jim Hogg
+4872776,Thorndale,Thorndale,TX,Texas,city,TRUE,48331,Milam
+4872788,Thornton,Thornton,TX,Texas,town,TRUE,48293,Limestone
+4872800,Thorntonville,Thorntonville,TX,Texas,town,TRUE,48475,Ward
+4872824,Thrall,Thrall,TX,Texas,city,TRUE,48491,Williamson
+4872872,Three Rivers,Three Rivers,TX,Texas,city,TRUE,48297,Live Oak
+4872896,Throckmorton,Throckmorton,TX,Texas,town,TRUE,48447,Throckmorton
+4872902,Thunderbird Bay,Thunderbird Bay,TX,Texas,cdp,FALSE,48049,Brown
+4872948,Tierra Bonita,Tierra Bonita,TX,Texas,cdp,FALSE,48061,Cameron
+4872950,Tierra Dorada,Tierra Dorada,TX,Texas,cdp,FALSE,48427,Starr
+4872952,Tierra Grande,Tierra Grande,TX,Texas,cdp,FALSE,48355,Nueces
+4872954,Tierra Verde,Tierra Verde,TX,Texas,cdp,FALSE,48355,Nueces
+4872989,Tiki Island,Tiki Island,TX,Texas,village,TRUE,48167,Galveston
+4872992,Tilden,Tilden,TX,Texas,cdp,FALSE,48311,McMullen
+4873030,Timbercreek Canyon,Timbercreek Canyon,TX,Texas,village,TRUE,48381,Randall
+4873057,Timberwood Park,Timberwood Park,TX,Texas,cdp,FALSE,48029,Bexar
+4873076,Timpson,Timpson,TX,Texas,city,TRUE,48419,Shelby
+4873112,Tioga,Tioga,TX,Texas,town,TRUE,48181,Grayson
+4873124,Tira,Tira,TX,Texas,town,TRUE,48223,Hopkins
+4873148,Tivoli,Tivoli,TX,Texas,cdp,FALSE,48391,Refugio
+4873196,Toco,Toco,TX,Texas,city,TRUE,48277,Lamar
+4873224,Todd Mission,Todd Mission,TX,Texas,city,TRUE,48185,Grimes
+4873268,Tolar,Tolar,TX,Texas,city,TRUE,48221,Hood
+4873316,Tomball,Tomball,TX,Texas,city,TRUE,48201,Harris
+4873328,Tom Bean,Tom Bean,TX,Texas,city,TRUE,48181,Grayson
+4873352,Tool,Tool,TX,Texas,city,TRUE,48213,Henderson
+4873376,Tornillo,Tornillo,TX,Texas,cdp,FALSE,48141,El Paso
+4873424,Tow,Tow,TX,Texas,cdp,FALSE,48299,Llano
+4873493,Town of Pecos,Town of Pecos,TX,Texas,city,TRUE,48389,Reeves
+4873496,Toyah,Toyah,TX,Texas,town,TRUE,48389,Reeves
+4873526,Tradewinds,Tradewinds,TX,Texas,cdp,FALSE,48409,San Patricio
+4873562,Travis Ranch,Travis Ranch,TX,Texas,cdp,FALSE,48257,Kaufman
+4873580,Trent,Trent,TX,Texas,town,TRUE,48441,Taylor
+4873592,Trenton,Trenton,TX,Texas,city,TRUE,48147,Fannin
+4873652,Trinidad,Trinidad,TX,Texas,city,TRUE,48213,Henderson
+4873664,Trinity,Trinity,TX,Texas,city,TRUE,48455,Trinity
+4873710,Trophy Club,Trophy Club,TX,Texas,town,TRUE,48121,Denton
+4873724,Troup,Troup,TX,Texas,city,TRUE,48423,Smith
+4873748,Troy,Troy,TX,Texas,city,TRUE,48027,Bell
+4873856,Tuleta,Tuleta,TX,Texas,cdp,FALSE,48025,Bee
+4873868,Tulia,Tulia,TX,Texas,city,TRUE,48437,Swisher
+4873904,Tulsita,Tulsita,TX,Texas,cdp,FALSE,48025,Bee
+4873928,Tunis,Tunis,TX,Texas,cdp,FALSE,48051,Burleson
+4873964,Turkey,Turkey,TX,Texas,city,TRUE,48191,Hall
+4874048,Tuscola,Tuscola,TX,Texas,city,TRUE,48441,Taylor
+4874132,Tye,Tye,TX,Texas,city,TRUE,48441,Taylor
+4874144,Tyler,Tyler,TX,Texas,city,TRUE,48423,Smith
+4874168,Tynan,Tynan,TX,Texas,cdp,FALSE,48025,Bee
+4874216,Uhland,Uhland,TX,Texas,city,TRUE,48209,Hays
+4874228,Umbarger,Umbarger,TX,Texas,cdp,FALSE,48381,Randall
+4874240,Uncertain,Uncertain,TX,Texas,city,TRUE,48203,Harrison
+4874312,Union Grove,Union Grove,TX,Texas,city,TRUE,48459,Upshur
+4874372,Union Valley,Union Valley,TX,Texas,city,TRUE,48231,Hunt
+4874408,Universal City,Universal City,TX,Texas,city,TRUE,48029,Bexar
+4874492,University Park,University Park,TX,Texas,city,TRUE,48113,Dallas
+4874576,Utopia,Utopia,TX,Texas,cdp,FALSE,48463,Uvalde
+4874588,Uvalde,Uvalde,TX,Texas,city,TRUE,48463,Uvalde
+4874594,Uvalde Estates,Uvalde Estates,TX,Texas,cdp,FALSE,48463,Uvalde
+4874648,Valentine,Valentine,TX,Texas,town,TRUE,48243,Jeff Davis
+4874660,Valera,Valera,TX,Texas,cdp,FALSE,48083,Coleman
+4874667,Valle Hermoso,Valle Hermoso,TX,Texas,cdp,FALSE,48427,Starr
+4874668,Valle Verde,Valle Verde,TX,Texas,cdp,FALSE,48479,Webb
+4874670,Valle Vista,Valle Vista,TX,Texas,cdp,FALSE,48427,Starr
+4874732,Valley Mills,Valley Mills,TX,Texas,city,TRUE,48035,Bosque
+4874756,Valley View,Valley View,TX,Texas,city,TRUE,48097,Cooke
+4874895,Val Verde Park,Val Verde Park,TX,Texas,cdp,FALSE,48465,Val Verde
+4874912,Van,Van,TX,Texas,city,TRUE,48467,Van Zandt
+4874924,Van Alstyne,Van Alstyne,TX,Texas,city,TRUE,48181,Grayson
+4874984,Vanderbilt,Vanderbilt,TX,Texas,cdp,FALSE,48239,Jackson
+4875032,Van Horn,Van Horn,TX,Texas,town,TRUE,48109,Culberson
+4875068,Van Vleck,Van Vleck,TX,Texas,cdp,FALSE,48321,Matagorda
+4875188,Vega,Vega,TX,Texas,city,TRUE,48359,Oldham
+4875236,Venus,Venus,TX,Texas,town,TRUE,48251,Johnson
+4875308,Vernon,Vernon,TX,Texas,city,TRUE,48487,Wilbarger
+4875428,Victoria,Victoria,TX,Texas,city,TRUE,48469,Victoria
+4875432,Victoria Vera,Victoria Vera,TX,Texas,cdp,FALSE,48427,Starr
+4875476,Vidor,Vidor,TX,Texas,city,TRUE,48361,Orange
+4875554,Villa del Sol,Villa del Sol,TX,Texas,cdp,FALSE,48061,Cameron
+4875614,Villa Pancho,Villa Pancho,TX,Texas,cdp,FALSE,48061,Cameron
+4875617,Villarreal,Villarreal,TX,Texas,cdp,FALSE,48427,Starr
+4875626,Villa Verde,Villa Verde,TX,Texas,cdp,FALSE,48215,Hidalgo
+4875668,Vinton,Vinton,TX,Texas,village,TRUE,48141,El Paso
+4875752,Volente,Volente,TX,Texas,village,TRUE,48453,Travis
+4875764,Von Ormy,Von Ormy,TX,Texas,city,TRUE,48029,Bexar
+4876000,Waco,Waco,TX,Texas,city,TRUE,48309,McLennan
+4876012,Wadsworth,Wadsworth,TX,Texas,cdp,FALSE,48321,Matagorda
+4876024,Waelder,Waelder,TX,Texas,city,TRUE,48177,Gonzales
+4876048,Waka,Waka,TX,Texas,cdp,FALSE,48357,Ochiltree
+4876096,Wake Village,Wake Village,TX,Texas,city,TRUE,48037,Bowie
+4876228,Waller,Waller,TX,Texas,city,TRUE,48473,Waller
+4876240,Wallis,Wallis,TX,Texas,city,TRUE,48015,Austin
+4876348,Walnut Springs,Walnut Springs,TX,Texas,city,TRUE,48035,Bosque
+4876564,Warren,Warren,TX,Texas,cdp,FALSE,48457,Tyler
+4876576,Warren City,Warren City,TX,Texas,city,TRUE,48183,Gregg
+4876612,Washburn,Washburn,TX,Texas,cdp,FALSE,48011,Armstrong
+4876636,Waskom,Waskom,TX,Texas,city,TRUE,48203,Harrison
+4876672,Watauga,Watauga,TX,Texas,city,TRUE,48439,Tarrant
+4876816,Waxahachie,Waxahachie,TX,Texas,city,TRUE,48139,Ellis
+4876864,Weatherford,Weatherford,TX,Texas,city,TRUE,48367,Parker
+4876924,Webberville,Webberville,TX,Texas,village,TRUE,48453,Travis
+4876948,Webster,Webster,TX,Texas,city,TRUE,48201,Harris
+4877020,Weimar,Weimar,TX,Texas,city,TRUE,48089,Colorado
+4877044,Weinert,Weinert,TX,Texas,city,TRUE,48207,Haskell
+4877056,Weir,Weir,TX,Texas,city,TRUE,48491,Williamson
+4877080,Welch,Welch,TX,Texas,cdp,FALSE,48115,Dawson
+4877152,Wellington,Wellington,TX,Texas,city,TRUE,48087,Collingsworth
+4877164,Wellman,Wellman,TX,Texas,city,TRUE,48445,Terry
+4877176,Wells,Wells,TX,Texas,town,TRUE,48073,Cherokee
+4877196,Wells Branch,Wells Branch,TX,Texas,cdp,FALSE,48453,Travis
+4877272,Weslaco,Weslaco,TX,Texas,city,TRUE,48215,Hidalgo
+4877332,West,West,TX,Texas,city,TRUE,48309,McLennan
+4877336,West Alto Bonito,West Alto Bonito,TX,Texas,cdp,FALSE,48427,Starr
+4877380,Westbrook,Westbrook,TX,Texas,city,TRUE,48335,Mitchell
+4877416,West Columbia,West Columbia,TX,Texas,city,TRUE,48039,Brazoria
+4877422,Westdale,Westdale,TX,Texas,cdp,FALSE,48249,Jim Wells
+4877490,Western Lake,Western Lake,TX,Texas,cdp,FALSE,48367,Parker
+4877620,Westlake,Westlake,TX,Texas,town,TRUE,48439,Tarrant
+4877632,West Lake Hills,West Lake Hills,TX,Texas,city,TRUE,48453,Travis
+4877662,West Livingston,West Livingston,TX,Texas,cdp,FALSE,48373,Polk
+4877680,Westminster,Westminster,TX,Texas,cdp,FALSE,48085,Collin
+4877728,West Odessa,West Odessa,TX,Texas,cdp,FALSE,48135,Ector
+4877740,Weston,Weston,TX,Texas,city,TRUE,48085,Collin
+4877746,Weston Lakes,Weston Lakes,TX,Texas,city,TRUE,48157,Fort Bend
+4877752,West Orange,West Orange,TX,Texas,city,TRUE,48361,Orange
+4877788,Westover Hills,Westover Hills,TX,Texas,town,TRUE,48439,Tarrant
+4877866,West Sharyland,West Sharyland,TX,Texas,cdp,FALSE,48215,Hidalgo
+4877896,West Tawakoni,West Tawakoni,TX,Texas,city,TRUE,48231,Hunt
+4877956,West University Place,West University Place,TX,Texas,city,TRUE,48201,Harris
+4878016,Westway,Westway,TX,Texas,cdp,FALSE,48141,El Paso
+4878040,Westwood Shores,Westwood Shores,TX,Texas,cdp,FALSE,48455,Trinity
+4878076,Westworth Village,Westworth Village,TX,Texas,city,TRUE,48439,Tarrant
+4878136,Wharton,Wharton,TX,Texas,city,TRUE,48481,Wharton
+4878208,Wheeler,Wheeler,TX,Texas,city,TRUE,48483,Wheeler
+4878316,White Deer,White Deer,TX,Texas,town,TRUE,48065,Carson
+4878328,Whiteface,Whiteface,TX,Texas,town,TRUE,48079,Cochran
+4878388,Whitehouse,Whitehouse,TX,Texas,city,TRUE,48423,Smith
+4878436,White Oak,White Oak,TX,Texas,city,TRUE,48183,Gregg
+4878532,Whitesboro,Whitesboro,TX,Texas,city,TRUE,48181,Grayson
+4878544,White Settlement,White Settlement,TX,Texas,city,TRUE,48439,Tarrant
+4878628,Whitewright,Whitewright,TX,Texas,town,TRUE,48181,Grayson
+4878640,Whitharral,Whitharral,TX,Texas,cdp,FALSE,48219,Hockley
+4878664,Whitney,Whitney,TX,Texas,town,TRUE,48217,Hill
+4879000,Wichita Falls,Wichita Falls,TX,Texas,city,TRUE,48485,Wichita
+4879036,Wickett,Wickett,TX,Texas,town,TRUE,48475,Ward
+4879180,Wildorado,Wildorado,TX,Texas,cdp,FALSE,48359,Oldham
+4879192,Wild Peach Village,Wild Peach Village,TX,Texas,cdp,FALSE,48039,Brazoria
+4879204,Wildwood,Wildwood,TX,Texas,cdp,FALSE,48199,Hardin
+4879408,Willis,Willis,TX,Texas,city,TRUE,48339,Montgomery
+4879456,Willow Grove,Willow Grove,TX,Texas,cdp,FALSE,48309,McLennan
+4879492,Willow Park,Willow Park,TX,Texas,city,TRUE,48367,Parker
+4879564,Wills Point,Wills Point,TX,Texas,city,TRUE,48467,Van Zandt
+4879576,Wilmer,Wilmer,TX,Texas,city,TRUE,48113,Dallas
+4879612,Wilson,Wilson,TX,Texas,city,TRUE,48305,Lynn
+4879624,Wimberley,Wimberley,TX,Texas,city,TRUE,48209,Hays
+4879672,Windcrest,Windcrest,TX,Texas,city,TRUE,48029,Bexar
+4879684,Windom,Windom,TX,Texas,town,TRUE,48147,Fannin
+4879696,Windthorst,Windthorst,TX,Texas,town,TRUE,48009,Archer
+4879720,Winfield,Winfield,TX,Texas,city,TRUE,48449,Titus
+4879756,Wingate,Wingate,TX,Texas,cdp,FALSE,48399,Runnels
+4879768,Wink,Wink,TX,Texas,city,TRUE,48495,Winkler
+4879792,Winnie,Winnie,TX,Texas,cdp,FALSE,48071,Chambers
+4879816,Winnsboro,Winnsboro,TX,Texas,city,TRUE,48499,Wood
+4879828,Winona,Winona,TX,Texas,town,TRUE,48423,Smith
+4879876,Winters,Winters,TX,Texas,city,TRUE,48399,Runnels
+4879919,Wixon Valley,Wixon Valley,TX,Texas,city,TRUE,48041,Brazos
+4879948,Wolfe City,Wolfe City,TX,Texas,city,TRUE,48231,Hunt
+4879972,Wolfforth,Wolfforth,TX,Texas,city,TRUE,48303,Lubbock
+4880044,Woodbranch,Woodbranch,TX,Texas,city,TRUE,48339,Montgomery
+4880058,Woodcreek,Woodcreek,TX,Texas,city,TRUE,48209,Hays
+4880144,Woodloch,Woodloch,TX,Texas,town,TRUE,48339,Montgomery
+4880176,Woodsboro,Woodsboro,TX,Texas,town,TRUE,48391,Refugio
+4880188,Woodson,Woodson,TX,Texas,town,TRUE,48447,Throckmorton
+4880212,Woodville,Woodville,TX,Texas,town,TRUE,48457,Tyler
+4880224,Woodway,Woodway,TX,Texas,city,TRUE,48309,McLennan
+4880296,Wortham,Wortham,TX,Texas,town,TRUE,48161,Freestone
+4880350,Wyldwood,Wyldwood,TX,Texas,cdp,FALSE,48021,Bastrop
+4880356,Wylie,Wylie,TX,Texas,city,TRUE,48085,Collin
+4880428,Yancey,Yancey,TX,Texas,cdp,FALSE,48325,Medina
+4880440,Yantis,Yantis,TX,Texas,town,TRUE,48499,Wood
+4880560,Yoakum,Yoakum,TX,Texas,city,TRUE,48285,Lavaca
+4880584,Yorktown,Yorktown,TX,Texas,city,TRUE,48123,DeWitt
+4880686,Yznaga,Yznaga,TX,Texas,cdp,FALSE,48061,Cameron
+4880716,Zapata,Zapata,TX,Texas,cdp,FALSE,48505,Zapata
+4880722,Zapata Ranch,Zapata Ranch,TX,Texas,cdp,FALSE,48489,Willacy
+4880724,Zarate,Zarate,TX,Texas,cdp,FALSE,48427,Starr
+4880728,Zavalla,Zavalla,TX,Texas,city,TRUE,48005,Angelina
+4880740,Zephyr,Zephyr,TX,Texas,cdp,FALSE,48049,Brown
+4880836,Zuehl,Zuehl,TX,Texas,cdp,FALSE,48187,Guadalupe

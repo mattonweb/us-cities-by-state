@@ -1,0 +1,418 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+5000400,Albany,Albany,VT,Vermont,village,TRUE,50019,Orleans
+5000850,Alburgh,Alburgh,VT,Vermont,village,TRUE,50013,Grand Isle
+5001035,Algiers,Algiers,VT,Vermont,cdp,FALSE,50025,Windham
+5001375,Arlington,Arlington,VT,Vermont,cdp,FALSE,50003,Bennington
+5001750,Ascutney,Ascutney,VT,Vermont,cdp,FALSE,50027,Windsor
+5002425,Bakersfield,Bakersfield,VT,Vermont,cdp,FALSE,50011,Franklin
+5002800,Barnet,Barnet,VT,Vermont,cdp,FALSE,50005,Caledonia
+5003175,Barre,Barre,VT,Vermont,city,TRUE,50023,Washington
+5003475,Barton,Barton,VT,Vermont,village,TRUE,50019,Orleans
+5004150,Beecher Falls,Beecher Falls,VT,Vermont,cdp,FALSE,50009,Essex
+5004225,Bellows Falls,Bellows Falls,VT,Vermont,village,TRUE,50025,Windham
+5004750,Bennington,Bennington,VT,Vermont,cdp,FALSE,50003,Bennington
+5005125,Benson,Benson,VT,Vermont,cdp,FALSE,50021,Rutland
+5005725,Bethel,Bethel,VT,Vermont,cdp,FALSE,50027,Windsor
+5006475,Bolton,Bolton,VT,Vermont,cdp,FALSE,50007,Chittenden
+5006700,Bolton Valley,Bolton Valley,VT,Vermont,cdp,FALSE,50007,Chittenden
+5007225,Bradford,Bradford,VT,Vermont,cdp,FALSE,50017,Orange
+5007675,Brandon,Brandon,VT,Vermont,cdp,FALSE,50021,Rutland
+5007975,Brattleboro,Brattleboro,VT,Vermont,cdp,FALSE,50025,Windham
+5008950,Bristol,Bristol,VT,Vermont,cdp,FALSE,50001,Addison
+5010675,Burlington,Burlington,VT,Vermont,city,TRUE,50007,Chittenden
+5011050,Cabot,Cabot,VT,Vermont,cdp,FALSE,50023,Washington
+5011425,Cambridge,Cambridge,VT,Vermont,village,TRUE,50015,Lamoille
+5011725,Canaan,Canaan,VT,Vermont,cdp,FALSE,50009,Essex
+5011875,Castleton,Castleton,VT,Vermont,cdp,FALSE,50021,Rutland
+5012062,Castleton Four Corners,Castleton Four Corners,VT,Vermont,cdp,FALSE,50021,Rutland
+5012175,Cavendish,Cavendish,VT,Vermont,cdp,FALSE,50027,Windsor
+5013450,Chelsea,Chelsea,VT,Vermont,cdp,FALSE,50017,Orange
+5013600,Chester,Chester,VT,Vermont,cdp,FALSE,50027,Windsor
+5013860,Chimney Hill,Chimney Hill,VT,Vermont,cdp,FALSE,50025,Windham
+5014275,Chittenden,Chittenden,VT,Vermont,cdp,FALSE,50021,Rutland
+5015175,Concord,Concord,VT,Vermont,cdp,FALSE,50009,Essex
+5016075,Coventry,Coventry,VT,Vermont,cdp,FALSE,50019,Orleans
+5016750,Danby,Danby,VT,Vermont,cdp,FALSE,50021,Rutland
+5017050,Danville,Danville,VT,Vermont,cdp,FALSE,50005,Caledonia
+5017425,Derby Center,Derby Center,VT,Vermont,village,TRUE,50019,Orleans
+5017500,Derby Line,Derby Line,VT,Vermont,village,TRUE,50019,Orleans
+5017650,Dorset,Dorset,VT,Vermont,cdp,FALSE,50003,Bennington
+5019075,East Barre,East Barre,VT,Vermont,cdp,FALSE,50023,Washington
+5019600,East Burke,East Burke,VT,Vermont,cdp,FALSE,50005,Caledonia
+5019975,East Charlotte,East Charlotte,VT,Vermont,cdp,FALSE,50007,Chittenden
+5020350,East Dorset,East Dorset,VT,Vermont,cdp,FALSE,50003,Bennington
+5021700,East Middlebury,East Middlebury,VT,Vermont,cdp,FALSE,50001,Addison
+5021850,East Montpelier,East Montpelier,VT,Vermont,cdp,FALSE,50023,Washington
+5022300,East Poultney,East Poultney,VT,Vermont,cdp,FALSE,50021,Rutland
+5024025,Enosburg Falls,Enosburg Falls,VT,Vermont,village,TRUE,50011,Franklin
+5024400,Essex Junction,Essex Junction,VT,Vermont,city,TRUE,50007,Chittenden
+5024850,Fairfax,Fairfax,VT,Vermont,cdp,FALSE,50011,Franklin
+5025450,Fair Haven,Fair Haven,VT,Vermont,cdp,FALSE,50021,Rutland
+5025600,Fairlee,Fairlee,VT,Vermont,cdp,FALSE,50017,Orange
+5027925,Gilman,Gilman,VT,Vermont,cdp,FALSE,50009,Essex
+5028000,Glover,Glover,VT,Vermont,cdp,FALSE,50019,Orleans
+5028825,Grafton,Grafton,VT,Vermont,cdp,FALSE,50025,Windham
+5029425,Graniteville,Graniteville,VT,Vermont,cdp,FALSE,50023,Washington
+5030100,Greensboro,Greensboro,VT,Vermont,cdp,FALSE,50019,Orleans
+5030325,Greensboro Bend,Greensboro Bend,VT,Vermont,cdp,FALSE,50019,Orleans
+5030475,Groton,Groton,VT,Vermont,cdp,FALSE,50005,Caledonia
+5031600,Hanksville,Hanksville,VT,Vermont,cdp,FALSE,50007,Chittenden
+5031750,Hardwick,Hardwick,VT,Vermont,cdp,FALSE,50005,Caledonia
+5032050,Harmonyville,Harmonyville,VT,Vermont,cdp,FALSE,50025,Windham
+5032205,Hartford Village,Hartford Village,VT,Vermont,cdp,FALSE,50027,Windsor
+5032350,Hartland,Hartland,VT,Vermont,cdp,FALSE,50027,Windsor
+5033175,Highgate Center,Highgate Center,VT,Vermont,cdp,FALSE,50011,Franklin
+5033325,Highgate Springs,Highgate Springs,VT,Vermont,cdp,FALSE,50011,Franklin
+5033400,Hinesburg,Hinesburg,VT,Vermont,cdp,FALSE,50007,Chittenden
+5034525,Huntington,Huntington,VT,Vermont,cdp,FALSE,50007,Chittenden
+5034675,Huntington Center,Huntington Center,VT,Vermont,cdp,FALSE,50007,Chittenden
+5034975,Hyde Park,Hyde Park,VT,Vermont,village,TRUE,50015,Lamoille
+5035500,Irasburg,Irasburg,VT,Vermont,cdp,FALSE,50019,Orleans
+5035725,Island Pond,Island Pond,VT,Vermont,cdp,FALSE,50009,Essex
+5036025,Jacksonville,Jacksonville,VT,Vermont,village,TRUE,50025,Windham
+5036100,Jamaica,Jamaica,VT,Vermont,cdp,FALSE,50025,Windham
+5036475,Jeffersonville,Jeffersonville,VT,Vermont,village,TRUE,50015,Lamoille
+5036625,Jericho,Jericho,VT,Vermont,village,TRUE,50007,Chittenden
+5036775,Jericho Center,Jericho Center,VT,Vermont,cdp,FALSE,50007,Chittenden
+5037000,Johnson,Johnson,VT,Vermont,village,TRUE,50015,Lamoille
+5037750,Killington Village,Killington Village,VT,Vermont,cdp,FALSE,50021,Rutland
+5040000,Lincoln,Lincoln,VT,Vermont,cdp,FALSE,50001,Addison
+5040150,Londonderry,Londonderry,VT,Vermont,cdp,FALSE,50025,Windham
+5040450,Lowell,Lowell,VT,Vermont,cdp,FALSE,50019,Orleans
+5041200,Ludlow,Ludlow,VT,Vermont,village,TRUE,50027,Windsor
+5041350,Lunenburg,Lunenburg,VT,Vermont,cdp,FALSE,50009,Essex
+5041650,Lyndon,Lyndon,VT,Vermont,cdp,FALSE,50005,Caledonia
+5041800,Lyndon Center,Lyndon Center,VT,Vermont,cdp,FALSE,50005,Caledonia
+5041950,Lyndonville,Lyndonville,VT,Vermont,cdp,FALSE,50005,Caledonia
+5042700,Manchester,Manchester,VT,Vermont,village,TRUE,50003,Bennington
+5042925,Manchester Center,Manchester Center,VT,Vermont,cdp,FALSE,50003,Bennington
+5043525,Marshfield,Marshfield,VT,Vermont,village,TRUE,50023,Washington
+5044275,Middlebury,Middlebury,VT,Vermont,cdp,FALSE,50001,Addison
+5044725,Middletown Springs,Middletown Springs,VT,Vermont,cdp,FALSE,50021,Rutland
+5045175,Milton,Milton,VT,Vermont,cdp,FALSE,50007,Chittenden
+5046000,Montpelier,Montpelier,VT,Vermont,city,TRUE,50023,Washington
+5046825,Morrisville,Morrisville,VT,Vermont,village,TRUE,50015,Lamoille
+5048100,Newbury,Newbury,VT,Vermont,village,TRUE,50017,Orange
+5048325,Newfane,Newfane,VT,Vermont,village,TRUE,50025,Windham
+5048550,New Haven,New Haven,VT,Vermont,cdp,FALSE,50001,Addison
+5048850,Newport,Newport,VT,Vermont,city,TRUE,50019,Orleans
+5049000,Newport Center,Newport Center,VT,Vermont,cdp,FALSE,50019,Orleans
+5049075,North Bennington,North Bennington,VT,Vermont,village,TRUE,50003,Bennington
+5049450,North Clarendon,North Clarendon,VT,Vermont,cdp,FALSE,50021,Rutland
+5050200,Northfield,Northfield,VT,Vermont,cdp,FALSE,50023,Washington
+5050500,North Hartland,North Hartland,VT,Vermont,cdp,FALSE,50027,Windsor
+5050725,North Hyde Park,North Hyde Park,VT,Vermont,cdp,FALSE,50015,Lamoille
+5051325,North Pownal,North Pownal,VT,Vermont,cdp,FALSE,50003,Bennington
+5051925,North Springfield,North Springfield,VT,Vermont,cdp,FALSE,50027,Windsor
+5052075,North Troy,North Troy,VT,Vermont,village,TRUE,50019,Orleans
+5052375,North Westminster,North Westminster,VT,Vermont,cdp,FALSE,50025,Windham
+5052825,Norwich,Norwich,VT,Vermont,cdp,FALSE,50027,Windsor
+5053125,Old Bennington,Old Bennington,VT,Vermont,village,TRUE,50003,Bennington
+5053575,Orleans,Orleans,VT,Vermont,village,TRUE,50019,Orleans
+5054175,Pawlet,Pawlet,VT,Vermont,cdp,FALSE,50021,Rutland
+5054325,Peacham,Peacham,VT,Vermont,cdp,FALSE,50005,Caledonia
+5055525,Pittsford,Pittsford,VT,Vermont,cdp,FALSE,50021,Rutland
+5055750,Plainfield,Plainfield,VT,Vermont,cdp,FALSE,50023,Washington
+5056800,Poultney,Poultney,VT,Vermont,village,TRUE,50021,Rutland
+5056950,Pownal,Pownal,VT,Vermont,cdp,FALSE,50003,Bennington
+5057100,Pownal Center,Pownal Center,VT,Vermont,cdp,FALSE,50003,Bennington
+5057246,Proctor,Proctor,VT,Vermont,cdp,FALSE,50021,Rutland
+5057400,Proctorsville,Proctorsville,VT,Vermont,cdp,FALSE,50027,Windsor
+5057625,Putney,Putney,VT,Vermont,cdp,FALSE,50025,Windham
+5057775,Quechee,Quechee,VT,Vermont,cdp,FALSE,50027,Windsor
+5058000,Randolph,Randolph,VT,Vermont,cdp,FALSE,50017,Orange
+5058525,Readsboro,Readsboro,VT,Vermont,cdp,FALSE,50003,Bennington
+5059050,Richford,Richford,VT,Vermont,cdp,FALSE,50011,Franklin
+5059200,Richmond,Richmond,VT,Vermont,cdp,FALSE,50007,Chittenden
+5060025,Rochester,Rochester,VT,Vermont,cdp,FALSE,50027,Windsor
+5061225,Rutland,Rutland,VT,Vermont,city,TRUE,50021,Rutland
+5061675,St. Albans,St. Albans,VT,Vermont,city,TRUE,50011,Franklin
+5062046,St. George,St. George,VT,Vermont,cdp,FALSE,50007,Chittenden
+5062125,St. Johnsbury,St. Johnsbury,VT,Vermont,cdp,FALSE,50005,Caledonia
+5062950,Saxtons River,Saxtons River,VT,Vermont,village,TRUE,50025,Windham
+5064000,Sheffield,Sheffield,VT,Vermont,cdp,FALSE,50005,Caledonia
+5064225,Shelburne,Shelburne,VT,Vermont,cdp,FALSE,50007,Chittenden
+5066025,South Barre,South Barre,VT,Vermont,cdp,FALSE,50023,Washington
+5066175,South Burlington,South Burlington,VT,Vermont,city,TRUE,50007,Chittenden
+5066925,South Hero,South Hero,VT,Vermont,cdp,FALSE,50013,Grand Isle
+5067150,South Lincoln,South Lincoln,VT,Vermont,cdp,FALSE,50001,Addison
+5067225,South Londonderry,South Londonderry,VT,Vermont,cdp,FALSE,50025,Windham
+5068050,South Royalton,South Royalton,VT,Vermont,cdp,FALSE,50027,Windsor
+5068200,South Shaftsbury,South Shaftsbury,VT,Vermont,cdp,FALSE,50003,Bennington
+5069250,South Woodstock,South Woodstock,VT,Vermont,cdp,FALSE,50027,Windsor
+5069475,Springfield,Springfield,VT,Vermont,cdp,FALSE,50027,Windsor
+5069700,Stamford,Stamford,VT,Vermont,cdp,FALSE,50003,Bennington
+5070450,Stowe,Stowe,VT,Vermont,cdp,FALSE,50015,Lamoille
+5070825,Stratton Mountain,Stratton Mountain,VT,Vermont,cdp,FALSE,50003,Bennington
+5071500,Sutton,Sutton,VT,Vermont,cdp,FALSE,50005,Caledonia
+5071650,Swanton,Swanton,VT,Vermont,village,TRUE,50011,Franklin
+5073225,Townshend,Townshend,VT,Vermont,cdp,FALSE,50025,Windham
+5073450,Troy,Troy,VT,Vermont,cdp,FALSE,50019,Orleans
+5074050,Underhill Center,Underhill Center,VT,Vermont,cdp,FALSE,50007,Chittenden
+5074125,Underhill Flats,Underhill Flats,VT,Vermont,cdp,FALSE,50007,Chittenden
+5074650,Vergennes,Vergennes,VT,Vermont,city,TRUE,50001,Addison
+5075250,Waitsfield,Waitsfield,VT,Vermont,cdp,FALSE,50023,Washington
+5075850,Wallingford,Wallingford,VT,Vermont,cdp,FALSE,50021,Rutland
+5076150,Wardsboro,Wardsboro,VT,Vermont,cdp,FALSE,50025,Windham
+5076900,Waterbury,Waterbury,VT,Vermont,cdp,FALSE,50023,Washington
+5077050,Waterbury Center,Waterbury Center,VT,Vermont,cdp,FALSE,50023,Washington
+5077800,Websterville,Websterville,VT,Vermont,cdp,FALSE,50023,Washington
+5077875,Wells,Wells,VT,Vermont,cdp,FALSE,50021,Rutland
+5078025,Wells River,Wells River,VT,Vermont,village,TRUE,50017,Orange
+5078850,West Brattleboro,West Brattleboro,VT,Vermont,cdp,FALSE,50025,Windham
+5079150,West Burke,West Burke,VT,Vermont,village,TRUE,50005,Caledonia
+5079335,West Charlotte,West Charlotte,VT,Vermont,cdp,FALSE,50007,Chittenden
+5079750,West Dummerston,West Dummerston,VT,Vermont,cdp,FALSE,50025,Windham
+5080275,Westford,Westford,VT,Vermont,cdp,FALSE,50007,Chittenden
+5081325,Westminster,Westminster,VT,Vermont,village,TRUE,50025,Windham
+5081925,Weston,Weston,VT,Vermont,cdp,FALSE,50027,Windsor
+5082150,West Pawlet,West Pawlet,VT,Vermont,cdp,FALSE,50021,Rutland
+5082375,West Rutland,West Rutland,VT,Vermont,cdp,FALSE,50021,Rutland
+5083125,West Woodstock,West Woodstock,VT,Vermont,cdp,FALSE,50027,Windsor
+5083575,White River Junction,White River Junction,VT,Vermont,cdp,FALSE,50027,Windsor
+5083875,Whitingham,Whitingham,VT,Vermont,cdp,FALSE,50025,Windham
+5084025,Wilder,Wilder,VT,Vermont,cdp,FALSE,50027,Windsor
+5084100,Williamstown,Williamstown,VT,Vermont,cdp,FALSE,50017,Orange
+5084625,Wilmington,Wilmington,VT,Vermont,cdp,FALSE,50025,Windham
+5085000,Windsor,Windsor,VT,Vermont,cdp,FALSE,50027,Windsor
+5085150,Winooski,Winooski,VT,Vermont,city,TRUE,50007,Chittenden
+5085300,Wolcott,Wolcott,VT,Vermont,cdp,FALSE,50015,Lamoille
+5085900,Woodstock,Woodstock,VT,Vermont,village,TRUE,50027,Windsor
+5086050,Worcester,Worcester,VT,Vermont,cdp,FALSE,50023,Washington
+5000100325,Addison,Addison,VT,Vermont,township,FALSE,50001,Addison
+5000108575,Bridport,Bridport,VT,Vermont,township,FALSE,50001,Addison
+5000109025,Bristol,Bristol,VT,Vermont,township,FALSE,50001,Addison
+5000116000,Cornwall,Cornwall,VT,Vermont,township,FALSE,50001,Addison
+5000126300,Ferrisburgh,Ferrisburgh,VT,Vermont,township,FALSE,50001,Addison
+5000128600,Goshen,Goshen,VT,Vermont,township,FALSE,50001,Addison
+5000129575,Granville,Granville,VT,Vermont,township,FALSE,50001,Addison
+5000131525,Hancock,Hancock,VT,Vermont,township,FALSE,50001,Addison
+5000139325,Leicester,Leicester,VT,Vermont,township,FALSE,50001,Addison
+5000140075,Lincoln,Lincoln,VT,Vermont,township,FALSE,50001,Addison
+5000144350,Middlebury,Middlebury,VT,Vermont,township,FALSE,50001,Addison
+5000145550,Monkton,Monkton,VT,Vermont,township,FALSE,50001,Addison
+5000148700,New Haven,New Haven,VT,Vermont,township,FALSE,50001,Addison
+5000153725,Orwell,Orwell,VT,Vermont,township,FALSE,50001,Addison
+5000153950,Panton,Panton,VT,Vermont,township,FALSE,50001,Addison
+5000159650,Ripton,Ripton,VT,Vermont,township,FALSE,50001,Addison
+5000162575,Salisbury,Salisbury,VT,Vermont,township,FALSE,50001,Addison
+5000165050,Shoreham,Shoreham,VT,Vermont,township,FALSE,50001,Addison
+5000170075,Starksboro,Starksboro,VT,Vermont,township,FALSE,50001,Addison
+5000176075,Waltham,Waltham,VT,Vermont,township,FALSE,50001,Addison
+5000183275,Weybridge,Weybridge,VT,Vermont,township,FALSE,50001,Addison
+5000183800,Whiting,Whiting,VT,Vermont,township,FALSE,50001,Addison
+5000301450,Arlington,Arlington,VT,Vermont,township,FALSE,50003,Bennington
+5000304825,Bennington,Bennington,VT,Vermont,township,FALSE,50003,Bennington
+5000317725,Dorset,Dorset,VT,Vermont,township,FALSE,50003,Bennington
+5000339025,Landgrove,Landgrove,VT,Vermont,township,FALSE,50003,Bennington
+5000342850,Manchester,Manchester,VT,Vermont,township,FALSE,50003,Bennington
+5000355000,Peru,Peru,VT,Vermont,township,FALSE,50003,Bennington
+5000357025,Pownal,Pownal,VT,Vermont,township,FALSE,50003,Bennington
+5000358600,Readsboro,Readsboro,VT,Vermont,township,FALSE,50003,Bennington
+5000361000,Rupert,Rupert,VT,Vermont,township,FALSE,50003,Bennington
+5000362875,Sandgate,Sandgate,VT,Vermont,township,FALSE,50003,Bennington
+5000363175,Searsburg,Searsburg,VT,Vermont,township,FALSE,50003,Bennington
+5000363550,Shaftsbury,Shaftsbury,VT,Vermont,township,FALSE,50003,Bennington
+5000369775,Stamford,Stamford,VT,Vermont,township,FALSE,50003,Bennington
+5000371425,Sunderland,Sunderland,VT,Vermont,township,FALSE,50003,Bennington
+5000385075,Winhall,Winhall,VT,Vermont,township,FALSE,50003,Bennington
+5000385675,Woodford,Woodford,VT,Vermont,township,FALSE,50003,Bennington
+5000502875,Barnet,Barnet,VT,Vermont,township,FALSE,50005,Caledonia
+5000510450,Burke,Burke,VT,Vermont,township,FALSE,50005,Caledonia
+5000517125,Danville,Danville,VT,Vermont,township,FALSE,50005,Caledonia
+5000530550,Groton,Groton,VT,Vermont,township,FALSE,50005,Caledonia
+5000531825,Hardwick,Hardwick,VT,Vermont,township,FALSE,50005,Caledonia
+5000537900,Kirby,Kirby,VT,Vermont,township,FALSE,50005,Caledonia
+5000541725,Lyndon,Lyndon,VT,Vermont,township,FALSE,50005,Caledonia
+5000547725,Newark,Newark,VT,Vermont,township,FALSE,50005,Caledonia
+5000554400,Peacham,Peacham,VT,Vermont,township,FALSE,50005,Caledonia
+5000561525,Ryegate,Ryegate,VT,Vermont,township,FALSE,50005,Caledonia
+5000562200,St. Johnsbury,St. Johnsbury,VT,Vermont,township,FALSE,50005,Caledonia
+5000564075,Sheffield,Sheffield,VT,Vermont,township,FALSE,50005,Caledonia
+5000569925,Stannard,Stannard,VT,Vermont,township,FALSE,50005,Caledonia
+5000571575,Sutton,Sutton,VT,Vermont,township,FALSE,50005,Caledonia
+5000575700,Walden,Walden,VT,Vermont,township,FALSE,50005,Caledonia
+5000577125,Waterford,Waterford,VT,Vermont,township,FALSE,50005,Caledonia
+5000583500,Wheelock,Wheelock,VT,Vermont,township,FALSE,50005,Caledonia
+5000706550,Bolton,Bolton,VT,Vermont,township,FALSE,50007,Chittenden
+5000713300,Charlotte,Charlotte,VT,Vermont,township,FALSE,50007,Chittenden
+5000714875,Colchester,Colchester,VT,Vermont,township,FALSE,50007,Chittenden
+5000724175,Essex,Essex,VT,Vermont,township,FALSE,50007,Chittenden
+5000733475,Hinesburg,Hinesburg,VT,Vermont,township,FALSE,50007,Chittenden
+5000734600,Huntington,Huntington,VT,Vermont,township,FALSE,50007,Chittenden
+5000736700,Jericho,Jericho,VT,Vermont,township,FALSE,50007,Chittenden
+5000745250,Milton,Milton,VT,Vermont,township,FALSE,50007,Chittenden
+5000759275,Richmond,Richmond,VT,Vermont,township,FALSE,50007,Chittenden
+5000762050,St. George,St. George,VT,Vermont,township,FALSE,50007,Chittenden
+5000764300,Shelburne,Shelburne,VT,Vermont,township,FALSE,50007,Chittenden
+5000773975,Underhill,Underhill,VT,Vermont,township,FALSE,50007,Chittenden
+5000780350,Westford,Westford,VT,Vermont,township,FALSE,50007,Chittenden
+5000784475,Williston,Williston,VT,Vermont,township,FALSE,50007,Chittenden
+5000906325,Bloomfield,Bloomfield,VT,Vermont,township,FALSE,50009,Essex
+5000908725,Brighton,Brighton,VT,Vermont,township,FALSE,50009,Essex
+5000910075,Brunswick,Brunswick,VT,Vermont,township,FALSE,50009,Essex
+5000911800,Canaan,Canaan,VT,Vermont,township,FALSE,50009,Essex
+5000915250,Concord,Concord,VT,Vermont,township,FALSE,50009,Essex
+5000921250,East Haven,East Haven,VT,Vermont,township,FALSE,50009,Essex
+5000929125,Granby,Granby,VT,Vermont,township,FALSE,50009,Essex
+5000930775,Guildhall,Guildhall,VT,Vermont,township,FALSE,50009,Essex
+5000939700,Lemington,Lemington,VT,Vermont,township,FALSE,50009,Essex
+5000941425,Lunenburg,Lunenburg,VT,Vermont,township,FALSE,50009,Essex
+5000942475,Maidstone,Maidstone,VT,Vermont,township,FALSE,50009,Essex
+5000952750,Norton,Norton,VT,Vermont,township,FALSE,50009,Essex
+5000975175,Victory,Victory,VT,Vermont,township,FALSE,50009,Essex
+5001102500,Bakersfield,Bakersfield,VT,Vermont,township,FALSE,50011,Franklin
+5001105425,Berkshire,Berkshire,VT,Vermont,township,FALSE,50011,Franklin
+5001124050,Enosburgh,Enosburgh,VT,Vermont,township,FALSE,50011,Franklin
+5001124925,Fairfax,Fairfax,VT,Vermont,township,FALSE,50011,Franklin
+5001125225,Fairfield,Fairfield,VT,Vermont,township,FALSE,50011,Franklin
+5001126500,Fletcher,Fletcher,VT,Vermont,township,FALSE,50011,Franklin
+5001127100,Franklin,Franklin,VT,Vermont,township,FALSE,50011,Franklin
+5001127700,Georgia,Georgia,VT,Vermont,township,FALSE,50011,Franklin
+5001133025,Highgate,Highgate,VT,Vermont,township,FALSE,50011,Franklin
+5001145850,Montgomery,Montgomery,VT,Vermont,township,FALSE,50011,Franklin
+5001159125,Richford,Richford,VT,Vermont,township,FALSE,50011,Franklin
+5001161750,St. Albans,St. Albans,VT,Vermont,township,FALSE,50011,Franklin
+5001164600,Sheldon,Sheldon,VT,Vermont,township,FALSE,50011,Franklin
+5001171725,Swanton,Swanton,VT,Vermont,township,FALSE,50011,Franklin
+5001300860,Alburgh,Alburgh,VT,Vermont,township,FALSE,50013,Grand Isle
+5001329275,Grand Isle,Grand Isle,VT,Vermont,township,FALSE,50013,Grand Isle
+5001335875,Isle La Motte,Isle La Motte,VT,Vermont,township,FALSE,50013,Grand Isle
+5001350650,North Hero,North Hero,VT,Vermont,township,FALSE,50013,Grand Isle
+5001367000,South Hero,South Hero,VT,Vermont,township,FALSE,50013,Grand Isle
+5001504375,Belvidere,Belvidere,VT,Vermont,township,FALSE,50015,Lamoille
+5001511500,Cambridge,Cambridge,VT,Vermont,township,FALSE,50015,Lamoille
+5001523500,Eden,Eden,VT,Vermont,township,FALSE,50015,Lamoille
+5001523725,Elmore,Elmore,VT,Vermont,township,FALSE,50015,Lamoille
+5001535050,Hyde Park,Hyde Park,VT,Vermont,township,FALSE,50015,Lamoille
+5001537075,Johnson,Johnson,VT,Vermont,township,FALSE,50015,Lamoille
+5001546675,Morristown,Morristown,VT,Vermont,township,FALSE,50015,Lamoille
+5001570525,Stowe,Stowe,VT,Vermont,township,FALSE,50015,Lamoille
+5001577425,Waterville,Waterville,VT,Vermont,township,FALSE,50015,Lamoille
+5001585375,Wolcott,Wolcott,VT,Vermont,township,FALSE,50015,Lamoille
+5001707375,Bradford,Bradford,VT,Vermont,township,FALSE,50017,Orange
+5001707600,Braintree,Braintree,VT,Vermont,township,FALSE,50017,Orange
+5001709325,Brookfield,Brookfield,VT,Vermont,township,FALSE,50017,Orange
+5001713525,Chelsea,Chelsea,VT,Vermont,township,FALSE,50017,Orange
+5001715700,Corinth,Corinth,VT,Vermont,township,FALSE,50017,Orange
+5001725675,Fairlee,Fairlee,VT,Vermont,township,FALSE,50017,Orange
+5001748175,Newbury,Newbury,VT,Vermont,township,FALSE,50017,Orange
+5001753425,Orange,Orange,VT,Vermont,township,FALSE,50017,Orange
+5001758075,Randolph,Randolph,VT,Vermont,township,FALSE,50017,Orange
+5001770675,Strafford,Strafford,VT,Vermont,township,FALSE,50017,Orange
+5001772400,Thetford,Thetford,VT,Vermont,township,FALSE,50017,Orange
+5001773075,Topsham,Topsham,VT,Vermont,township,FALSE,50017,Orange
+5001773675,Tunbridge,Tunbridge,VT,Vermont,township,FALSE,50017,Orange
+5001774950,Vershire,Vershire,VT,Vermont,township,FALSE,50017,Orange
+5001776750,Washington,Washington,VT,Vermont,township,FALSE,50017,Orange
+5001779975,West Fairlee,West Fairlee,VT,Vermont,township,FALSE,50017,Orange
+5001784175,Williamstown,Williamstown,VT,Vermont,township,FALSE,50017,Orange
+5001900475,Albany,Albany,VT,Vermont,township,FALSE,50019,Orleans
+5001903550,Barton,Barton,VT,Vermont,township,FALSE,50019,Orleans
+5001909850,Brownington,Brownington,VT,Vermont,township,FALSE,50019,Orleans
+5001913150,Charleston,Charleston,VT,Vermont,township,FALSE,50019,Orleans
+5001916150,Coventry,Coventry,VT,Vermont,township,FALSE,50019,Orleans
+5001916300,Craftsbury,Craftsbury,VT,Vermont,township,FALSE,50019,Orleans
+5001917350,Derby,Derby,VT,Vermont,township,FALSE,50019,Orleans
+5001928075,Glover,Glover,VT,Vermont,township,FALSE,50019,Orleans
+5001930175,Greensboro,Greensboro,VT,Vermont,township,FALSE,50019,Orleans
+5001933775,Holland,Holland,VT,Vermont,township,FALSE,50019,Orleans
+5001935575,Irasburg,Irasburg,VT,Vermont,township,FALSE,50019,Orleans
+5001936325,Jay,Jay,VT,Vermont,township,FALSE,50019,Orleans
+5001940525,Lowell,Lowell,VT,Vermont,township,FALSE,50019,Orleans
+5001946450,Morgan,Morgan,VT,Vermont,township,FALSE,50019,Orleans
+5001948925,Newport,Newport,VT,Vermont,township,FALSE,50019,Orleans
+5001973525,Troy,Troy,VT,Vermont,township,FALSE,50019,Orleans
+5001980200,Westfield,Westfield,VT,Vermont,township,FALSE,50019,Orleans
+5001981700,Westmore,Westmore,VT,Vermont,township,FALSE,50019,Orleans
+5002105200,Benson,Benson,VT,Vermont,township,FALSE,50021,Rutland
+5002107750,Brandon,Brandon,VT,Vermont,township,FALSE,50021,Rutland
+5002111950,Castleton,Castleton,VT,Vermont,township,FALSE,50021,Rutland
+5002114350,Chittenden,Chittenden,VT,Vermont,township,FALSE,50021,Rutland
+5002114500,Clarendon,Clarendon,VT,Vermont,township,FALSE,50021,Rutland
+5002116825,Danby,Danby,VT,Vermont,township,FALSE,50021,Rutland
+5002125375,Fair Haven,Fair Haven,VT,Vermont,township,FALSE,50021,Rutland
+5002134450,Hubbardton,Hubbardton,VT,Vermont,township,FALSE,50021,Rutland
+5002135425,Ira,Ira,VT,Vermont,township,FALSE,50021,Rutland
+5002137685,Killington,Killington,VT,Vermont,township,FALSE,50021,Rutland
+5002144125,Mendon,Mendon,VT,Vermont,township,FALSE,50021,Rutland
+5002144800,Middletown Springs,Middletown Springs,VT,Vermont,township,FALSE,50021,Rutland
+5002147200,Mount Holly,Mount Holly,VT,Vermont,township,FALSE,50021,Rutland
+5002147425,Mount Tabor,Mount Tabor,VT,Vermont,township,FALSE,50021,Rutland
+5002154250,Pawlet,Pawlet,VT,Vermont,township,FALSE,50021,Rutland
+5002155450,Pittsfield,Pittsfield,VT,Vermont,township,FALSE,50021,Rutland
+5002155600,Pittsford,Pittsford,VT,Vermont,township,FALSE,50021,Rutland
+5002156875,Poultney,Poultney,VT,Vermont,township,FALSE,50021,Rutland
+5002157250,Proctor,Proctor,VT,Vermont,township,FALSE,50021,Rutland
+5002161300,Rutland,Rutland,VT,Vermont,township,FALSE,50021,Rutland
+5002165275,Shrewsbury,Shrewsbury,VT,Vermont,township,FALSE,50021,Rutland
+5002171050,Sudbury,Sudbury,VT,Vermont,township,FALSE,50021,Rutland
+5002172925,Tinmouth,Tinmouth,VT,Vermont,township,FALSE,50021,Rutland
+5002175925,Wallingford,Wallingford,VT,Vermont,township,FALSE,50021,Rutland
+5002177950,Wells,Wells,VT,Vermont,township,FALSE,50021,Rutland
+5002180875,West Haven,West Haven,VT,Vermont,township,FALSE,50021,Rutland
+5002182300,West Rutland,West Rutland,VT,Vermont,township,FALSE,50021,Rutland
+5002303250,Barre,Barre,VT,Vermont,township,FALSE,50023,Washington
+5002305650,Berlin,Berlin,VT,Vermont,township,FALSE,50023,Washington
+5002311125,Cabot,Cabot,VT,Vermont,township,FALSE,50023,Washington
+5002311350,Calais,Calais,VT,Vermont,township,FALSE,50023,Washington
+5002318550,Duxbury,Duxbury,VT,Vermont,township,FALSE,50023,Washington
+5002321925,East Montpelier,East Montpelier,VT,Vermont,township,FALSE,50023,Washington
+5002325825,Fayston,Fayston,VT,Vermont,township,FALSE,50023,Washington
+5002343600,Marshfield,Marshfield,VT,Vermont,township,FALSE,50023,Washington
+5002344500,Middlesex,Middlesex,VT,Vermont,township,FALSE,50023,Washington
+5002346225,Moretown,Moretown,VT,Vermont,township,FALSE,50023,Washington
+5002350275,Northfield,Northfield,VT,Vermont,township,FALSE,50023,Washington
+5002355825,Plainfield,Plainfield,VT,Vermont,township,FALSE,50023,Washington
+5002360625,Roxbury,Roxbury,VT,Vermont,township,FALSE,50023,Washington
+5002375325,Waitsfield,Waitsfield,VT,Vermont,township,FALSE,50023,Washington
+5002376525,Warren,Warren,VT,Vermont,township,FALSE,50023,Washington
+5002376975,Waterbury,Waterbury,VT,Vermont,township,FALSE,50023,Washington
+5002385525,Woodbury,Woodbury,VT,Vermont,township,FALSE,50023,Washington
+5002386125,Worcester,Worcester,VT,Vermont,township,FALSE,50023,Washington
+5002501900,Athens,Athens,VT,Vermont,township,FALSE,50025,Windham
+5002507900,Brattleboro,Brattleboro,VT,Vermont,township,FALSE,50025,Windham
+5002509475,Brookline,Brookline,VT,Vermont,township,FALSE,50025,Windham
+5002517875,Dover,Dover,VT,Vermont,township,FALSE,50025,Windham
+5002518325,Dummerston,Dummerston,VT,Vermont,township,FALSE,50025,Windham
+5002528900,Grafton,Grafton,VT,Vermont,township,FALSE,50025,Windham
+5002530925,Guilford,Guilford,VT,Vermont,township,FALSE,50025,Windham
+5002531150,Halifax,Halifax,VT,Vermont,township,FALSE,50025,Windham
+5002536175,Jamaica,Jamaica,VT,Vermont,township,FALSE,50025,Windham
+5002540225,Londonderry,Londonderry,VT,Vermont,township,FALSE,50025,Windham
+5002543375,Marlboro,Marlboro,VT,Vermont,township,FALSE,50025,Windham
+5002548400,Newfane,Newfane,VT,Vermont,township,FALSE,50025,Windham
+5002557700,Putney,Putney,VT,Vermont,township,FALSE,50025,Windham
+5002560250,Rockingham,Rockingham,VT,Vermont,township,FALSE,50025,Windham
+5002570750,Stratton,Stratton,VT,Vermont,township,FALSE,50025,Windham
+5002573300,Townshend,Townshend,VT,Vermont,township,FALSE,50025,Windham
+5002574800,Vernon,Vernon,VT,Vermont,township,FALSE,50025,Windham
+5002576225,Wardsboro,Wardsboro,VT,Vermont,township,FALSE,50025,Windham
+5002581400,Westminster,Westminster,VT,Vermont,township,FALSE,50025,Windham
+5002583950,Whitingham,Whitingham,VT,Vermont,township,FALSE,50025,Windham
+5002584700,Wilmington,Wilmington,VT,Vermont,township,FALSE,50025,Windham
+5002584850,Windham,Windham,VT,Vermont,township,FALSE,50025,Windham
+5002701300,Andover,Andover,VT,Vermont,township,FALSE,50027,Windsor
+5002702575,Baltimore,Baltimore,VT,Vermont,township,FALSE,50027,Windsor
+5002702725,Barnard,Barnard,VT,Vermont,township,FALSE,50027,Windsor
+5002705800,Bethel,Bethel,VT,Vermont,township,FALSE,50027,Windsor
+5002708275,Bridgewater,Bridgewater,VT,Vermont,township,FALSE,50027,Windsor
+5002712250,Cavendish,Cavendish,VT,Vermont,township,FALSE,50027,Windsor
+5002713675,Chester,Chester,VT,Vermont,township,FALSE,50027,Windsor
+5002732275,Hartford,Hartford,VT,Vermont,township,FALSE,50027,Windsor
+5002732425,Hartland,Hartland,VT,Vermont,township,FALSE,50027,Windsor
+5002741275,Ludlow,Ludlow,VT,Vermont,township,FALSE,50027,Windsor
+5002752900,Norwich,Norwich,VT,Vermont,township,FALSE,50027,Windsor
+5002756050,Plymouth,Plymouth,VT,Vermont,township,FALSE,50027,Windsor
+5002756350,Pomfret,Pomfret,VT,Vermont,township,FALSE,50027,Windsor
+5002758375,Reading,Reading,VT,Vermont,township,FALSE,50027,Windsor
+5002760100,Rochester,Rochester,VT,Vermont,township,FALSE,50027,Windsor
+5002760850,Royalton,Royalton,VT,Vermont,township,FALSE,50027,Windsor
+5002763775,Sharon,Sharon,VT,Vermont,township,FALSE,50027,Windsor
+5002769550,Springfield,Springfield,VT,Vermont,township,FALSE,50027,Windsor
+5002770375,Stockbridge,Stockbridge,VT,Vermont,township,FALSE,50027,Windsor
+5002777500,Weathersfield,Weathersfield,VT,Vermont,township,FALSE,50027,Windsor
+5002782000,Weston,Weston,VT,Vermont,township,FALSE,50027,Windsor
+5002783050,West Windsor,West Windsor,VT,Vermont,township,FALSE,50027,Windsor
+5002784925,Windsor,Windsor,VT,Vermont,township,FALSE,50027,Windsor
+5002785975,Woodstock,Woodstock,VT,Vermont,township,FALSE,50027,Windsor

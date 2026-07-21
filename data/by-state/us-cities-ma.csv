@@ -1,0 +1,542 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2500135,Abington,Abington,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2500530,Acushnet Center,Acushnet Center,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2500590,Adams,Adams,MA,Massachusetts,cdp,FALSE,25003,Berkshire
+2500840,Agawam Town,Agawam Town,MA,Massachusetts,city,TRUE,25013,Hampden
+2501185,Amesbury,Amesbury,MA,Massachusetts,city,TRUE,25009,Essex
+2501370,Amherst Town,Amherst Town,MA,Massachusetts,city,TRUE,25015,Hampshire
+2501430,Andover,Andover,MA,Massachusetts,cdp,FALSE,25009,Essex
+2501640,Arlington,Arlington,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2502515,Athol,Athol,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2502690,Attleboro,Attleboro,MA,Massachusetts,city,TRUE,25005,Bristol
+2503040,Ayer,Ayer,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2503355,Baldwinville,Baldwinville,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2503690,Barnstable Town,Barnstable Town,MA,Massachusetts,city,TRUE,25001,Barnstable
+2503705,Barre,Barre,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2504790,Belchertown,Belchertown,MA,Massachusetts,cdp,FALSE,25015,Hampshire
+2504965,Bellingham,Bellingham,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2505105,Belmont,Belmont,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2505595,Beverly,Beverly,MA,Massachusetts,city,TRUE,25009,Essex
+2506050,Blandford,Blandford,MA,Massachusetts,cdp,FALSE,25013,Hampden
+2506170,Bliss Corner,Bliss Corner,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2507000,Boston,Boston,MA,Massachusetts,city,TRUE,25025,Suffolk
+2507140,Bourne,Bourne,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2507385,Boxford,Boxford,MA,Massachusetts,cdp,FALSE,25009,Essex
+2507740,Braintree Town,Braintree Town,MA,Massachusetts,city,TRUE,25021,Norfolk
+2507945,Brewster,Brewster,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2508130,Bridgewater Town,Bridgewater Town,MA,Massachusetts,city,TRUE,25023,Plymouth
+2509000,Brockton,Brockton,MA,Massachusetts,city,TRUE,25023,Plymouth
+2509070,Brookfield,Brookfield,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2509210,Brookline,Brookline,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2509875,Burlington,Burlington,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2510015,Buzzards Bay,Buzzards Bay,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2511000,Cambridge,Cambridge,MA,Massachusetts,city,TRUE,25017,Middlesex
+2511945,Cedar Crest,Cedar Crest,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2512960,Chatham,Chatham,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2513205,Chelsea,Chelsea,MA,Massachusetts,city,TRUE,25025,Suffolk
+2513310,Cheshire,Cheshire,MA,Massachusetts,cdp,FALSE,25003,Berkshire
+2513450,Chester,Chester,MA,Massachusetts,cdp,FALSE,25013,Hampden
+2513660,Chicopee,Chicopee,MA,Massachusetts,city,TRUE,25013,Hampden
+2514430,Clinton,Clinton,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2514570,Cochituate,Cochituate,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2515340,Cordaville,Cordaville,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2516285,Danvers,Danvers,MA,Massachusetts,cdp,FALSE,25009,Essex
+2516530,Dedham,Dedham,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2516635,Deerfield,Deerfield,MA,Massachusetts,cdp,FALSE,25011,Franklin
+2516740,Dennis,Dennis,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2516810,Dennis Port,Dennis Port,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2516840,Devens,Devens,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2517370,Dover,Dover,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2517860,Duxbury,Duxbury,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2518595,East Brookfield,East Brookfield,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2518840,East Dennis,East Dennis,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2518875,East Douglas,East Douglas,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2518980,East Falmouth,East Falmouth,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2519365,Easthampton,Easthampton,MA,Massachusetts,city,TRUE,25015,Hampshire
+2519400,East Harwich,East Harwich,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2520310,East Pepperell,East Pepperell,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2520380,East Sandwich,East Sandwich,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2521115,Edgartown,Edgartown,MA,Massachusetts,cdp,FALSE,25007,Dukes
+2521815,Essex,Essex,MA,Massachusetts,cdp,FALSE,25009,Essex
+2521990,Everett,Everett,MA,Massachusetts,city,TRUE,25017,Middlesex
+2523000,Fall River,Fall River,MA,Massachusetts,city,TRUE,25005,Bristol
+2523070,Falmouth,Falmouth,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2523840,Fiskdale,Fiskdale,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2523875,Fitchburg,Fitchburg,MA,Massachusetts,city,TRUE,25027,Worcester
+2524190,Forestdale,Forestdale,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2524855,Foxborough,Foxborough,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2524960,Framingham,Framingham,MA,Massachusetts,city,TRUE,25017,Middlesex
+2525172,Franklin Town,Franklin Town,MA,Massachusetts,city,TRUE,25021,Norfolk
+2525485,Gardner,Gardner,MA,Massachusetts,city,TRUE,25027,Worcester
+2526150,Gloucester,Gloucester,MA,Massachusetts,city,TRUE,25009,Essex
+2526500,Granby,Granby,MA,Massachusetts,cdp,FALSE,25015,Hampshire
+2526780,Great Barrington,Great Barrington,MA,Massachusetts,cdp,FALSE,25003,Berkshire
+2527060,Greenfield,Greenfield,MA,Massachusetts,city,TRUE,25011,Franklin
+2527130,Green Harbor,Green Harbor,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2527445,Groton,Groton,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2528425,Hanscom AFB,Hanscom AFB,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2528460,Hanson,Hanson,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2529055,Harwich Center,Harwich Center,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2529090,Harwich Port,Harwich Port,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2529230,Hatfield,Hatfield,MA,Massachusetts,cdp,FALSE,25015,Hampshire
+2529405,Haverhill,Haverhill,MA,Massachusetts,city,TRUE,25009,Essex
+2530175,Hingham,Hingham,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2530420,Holbrook,Holbrook,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2530630,Holland,Holland,MA,Massachusetts,cdp,FALSE,25013,Hampden
+2530840,Holyoke,Holyoke,MA,Massachusetts,city,TRUE,25013,Hampden
+2530980,Hopedale,Hopedale,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2531050,Hopkinton,Hopkinton,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2531295,Housatonic,Housatonic,MA,Massachusetts,cdp,FALSE,25003,Berkshire
+2531575,Hudson,Hudson,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2531680,Hull,Hull,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2531750,Huntington,Huntington,MA,Massachusetts,cdp,FALSE,25015,Hampshire
+2532275,Ipswich,Ipswich,MA,Massachusetts,cdp,FALSE,25009,Essex
+2533185,Kingston,Kingston,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2534550,Lawrence,Lawrence,MA,Massachusetts,city,TRUE,25009,Essex
+2534620,Lee,Lee,MA,Massachusetts,cdp,FALSE,25003,Berkshire
+2534935,Lenox,Lenox,MA,Massachusetts,cdp,FALSE,25003,Berkshire
+2535040,Lenox Dale,Lenox Dale,MA,Massachusetts,cdp,FALSE,25003,Berkshire
+2535075,Leominster,Leominster,MA,Massachusetts,city,TRUE,25027,Worcester
+2535250,Lexington,Lexington,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2536020,Littleton Common,Littleton Common,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2536335,Longmeadow,Longmeadow,MA,Massachusetts,cdp,FALSE,25013,Hampden
+2537000,Lowell,Lowell,MA,Massachusetts,city,TRUE,25017,Middlesex
+2537385,Lunenburg,Lunenburg,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2537490,Lynn,Lynn,MA,Massachusetts,city,TRUE,25009,Essex
+2537595,Lynnfield,Lynnfield,MA,Massachusetts,cdp,FALSE,25009,Essex
+2537735,Madaket,Madaket,MA,Massachusetts,cdp,FALSE,25019,Nantucket
+2537875,Malden,Malden,MA,Massachusetts,city,TRUE,25017,Middlesex
+2538230,Mansfield Center,Mansfield Center,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2538435,Marblehead,Marblehead,MA,Massachusetts,cdp,FALSE,25009,Essex
+2538575,Marion Center,Marion Center,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2538715,Marlborough,Marlborough,MA,Massachusetts,city,TRUE,25017,Middlesex
+2538820,Marshfield,Marshfield,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2538960,Marshfield Hills,Marshfield Hills,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2539152,Mashpee Neck,Mashpee Neck,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2539485,Mattapoisett Center,Mattapoisett Center,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2539660,Maynard,Maynard,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2539730,Medfield,Medfield,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2539835,Medford,Medford,MA,Massachusetts,city,TRUE,25017,Middlesex
+2540115,Melrose,Melrose,MA,Massachusetts,city,TRUE,25017,Middlesex
+2540675,Methuen,Methuen,MA,Massachusetts,city,TRUE,25009,Essex
+2540885,Middleborough Center,Middleborough Center,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2541200,Milford,Milford,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2541410,Millers Falls,Millers Falls,MA,Massachusetts,cdp,FALSE,25011,Franklin
+2541532,Millis-Clicquot,Millis-Clicquot,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2541725,Milton,Milton,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2541960,Monomoscoy Island,Monomoscoy Island,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2542180,Monson Center,Monson Center,MA,Massachusetts,cdp,FALSE,25013,Hampden
+2542670,Monument Beach,Monument Beach,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2543615,Nahant,Nahant,MA,Massachusetts,cdp,FALSE,25009,Essex
+2543755,Nantucket,Nantucket,MA,Massachusetts,cdp,FALSE,25019,Nantucket
+2544140,Needham,Needham,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2545000,New Bedford,New Bedford,MA,Massachusetts,city,TRUE,25005,Bristol
+2545245,Newburyport,Newburyport,MA,Massachusetts,city,TRUE,25009,Essex
+2545500,New Seabury,New Seabury,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2545560,Newton,Newton,MA,Massachusetts,city,TRUE,25017,Middlesex
+2546225,North Adams,North Adams,MA,Massachusetts,city,TRUE,25003,Berkshire
+2546330,Northampton,Northampton,MA,Massachusetts,city,TRUE,25015,Hampshire
+2546598,North Attleborough Town,North Attleborough Town,MA,Massachusetts,city,TRUE,25005,Bristol
+2546785,Northborough,Northborough,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2547100,North Brookfield,North Brookfield,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2547590,North Eastham,North Eastham,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2547730,North Falmouth,North Falmouth,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2547800,Northfield,Northfield,MA,Massachusetts,cdp,FALSE,25011,Franklin
+2548220,North Lakeville,North Lakeville,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2548710,North Pembroke,North Pembroke,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2548780,North Plymouth,North Plymouth,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2549165,North Scituate,North Scituate,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2549200,North Seekonk,North Seekonk,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2549700,Northwest Harwich,Northwest Harwich,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2549710,North Westport,North Westport,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2550005,Norton Center,Norton Center,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2550285,Norwood,Norwood,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2550425,Oak Bluffs,Oak Bluffs,MA,Massachusetts,cdp,FALSE,25007,Dukes
+2550862,Ocean Bluff-Brant Rock,Ocean Bluff-Brant Rock,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2550880,Ocean Grove,Ocean Grove,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2551160,Onset,Onset,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2551230,Orange,Orange,MA,Massachusetts,cdp,FALSE,25011,Franklin
+2551405,Orleans,Orleans,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2551790,Oxford,Oxford,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2552144,Palmer Town,Palmer Town,MA,Massachusetts,city,TRUE,25013,Hampden
+2552490,Peabody,Peabody,MA,Massachusetts,city,TRUE,25009,Essex
+2552770,Pepperell,Pepperell,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2553085,Petersham,Petersham,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2553680,Pinehurst,Pinehurst,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2553960,Pittsfield,Pittsfield,MA,Massachusetts,city,TRUE,25003,Berkshire
+2554275,Plymouth,Plymouth,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2554450,Pocasset,Pocasset,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2555070,Popponesset,Popponesset,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2555090,Popponesset Island,Popponesset Island,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2555535,Provincetown,Provincetown,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2555745,Quincy,Quincy,MA,Massachusetts,city,TRUE,25021,Norfolk
+2556000,Randolph Town,Randolph Town,MA,Massachusetts,city,TRUE,25021,Norfolk
+2556095,Raynham Center,Raynham Center,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2556165,Reading,Reading,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2556585,Revere,Revere,MA,Massachusetts,city,TRUE,25025,Suffolk
+2557845,Rockport,Rockport,MA,Massachusetts,cdp,FALSE,25009,Essex
+2558370,Rowley,Rowley,MA,Massachusetts,cdp,FALSE,25009,Essex
+2558615,Russell,Russell,MA,Massachusetts,cdp,FALSE,25013,Hampden
+2558790,Rutland,Rutland,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2558965,Sagamore,Sagamore,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2559105,Salem,Salem,MA,Massachusetts,city,TRUE,25009,Essex
+2559210,Salisbury,Salisbury,MA,Massachusetts,cdp,FALSE,25009,Essex
+2559700,Sandwich,Sandwich,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2560050,Saugus,Saugus,MA,Massachusetts,cdp,FALSE,25009,Essex
+2560295,Scituate,Scituate,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2560505,Seabrook,Seabrook,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2560627,Seconsett Island,Seconsett Island,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2560820,Sharon,Sharon,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2561205,Shelburne Falls,Shelburne Falls,MA,Massachusetts,cdp,FALSE,25011,Franklin
+2561555,Shirley,Shirley,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2561940,Siasconset,Siasconset,MA,Massachusetts,cdp,FALSE,25019,Nantucket
+2562300,Smith Mills,Smith Mills,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2562465,Somerset,Somerset,MA,Massachusetts,cdp,FALSE,25005,Bristol
+2562535,Somerville,Somerville,MA,Massachusetts,city,TRUE,25017,Middlesex
+2562780,South Ashburnham,South Ashburnham,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2563345,Southbridge Town,Southbridge Town,MA,Massachusetts,city,TRUE,25027,Worcester
+2563620,South Deerfield,South Deerfield,MA,Massachusetts,cdp,FALSE,25011,Franklin
+2563655,South Dennis,South Dennis,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2563690,South Duxbury,South Duxbury,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2564460,South Lancaster,South Lancaster,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2566035,South Yarmouth,South Yarmouth,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2566070,Spencer,Spencer,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2567000,Springfield,Springfield,MA,Massachusetts,city,TRUE,25013,Hampden
+2567700,Stoneham,Stoneham,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2568120,Sturbridge,Sturbridge,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2568680,Swampscott,Swampscott,MA,Massachusetts,cdp,FALSE,25009,Essex
+2569170,Taunton,Taunton,MA,Massachusetts,city,TRUE,25005,Bristol
+2569205,Teaticket,Teaticket,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2569585,The Pinehills,The Pinehills,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2570115,Topsfield,Topsfield,MA,Massachusetts,cdp,FALSE,25009,Essex
+2570325,Townsend,Townsend,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2570815,Turners Falls,Turners Falls,MA,Massachusetts,cdp,FALSE,25011,Franklin
+2571445,Upton,Upton,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2571970,Vineyard Haven,Vineyard Haven,MA,Massachusetts,cdp,FALSE,25007,Dukes
+2572250,Wakefield,Wakefield,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2572460,Walpole,Walpole,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2572600,Waltham,Waltham,MA,Massachusetts,city,TRUE,25017,Middlesex
+2572845,Ware,Ware,MA,Massachusetts,cdp,FALSE,25015,Hampshire
+2573020,Wareham Center,Wareham Center,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2573055,Warren,Warren,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2573405,Watertown,Watertown,MA,Massachusetts,city,TRUE,25017,Middlesex
+2573930,Webster,Webster,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2574210,Wellesley,Wellesley,MA,Massachusetts,cdp,FALSE,25021,Norfolk
+2575050,Westborough,Westborough,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2575365,West Brookfield,West Brookfield,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2575505,West Chatham,West Chatham,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2575680,West Concord,West Concord,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2575820,West Dennis,West Dennis,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2575960,West Falmouth,West Falmouth,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2576030,Westfield,Westfield,MA,Massachusetts,city,TRUE,25013,Hampden
+2577890,West Springfield Town,West Springfield Town,MA,Massachusetts,city,TRUE,25013,Hampden
+2578410,West Wareham,West Wareham,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2578445,West Warren,West Warren,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2578795,West Yarmouth,West Yarmouth,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2578850,Weweantic,Weweantic,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2578972,Weymouth Town,Weymouth Town,MA,Massachusetts,city,TRUE,25021,Norfolk
+2579390,White Island Shores,White Island Shores,MA,Massachusetts,cdp,FALSE,25023,Plymouth
+2579495,Whitinsville,Whitinsville,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2579705,Wilbraham,Wilbraham,MA,Massachusetts,cdp,FALSE,25013,Hampden
+2579950,Williamstown,Williamstown,MA,Massachusetts,cdp,FALSE,25003,Berkshire
+2580195,Wilmington,Wilmington,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2580370,Winchendon,Winchendon,MA,Massachusetts,cdp,FALSE,25027,Worcester
+2580545,Winchester,Winchester,MA,Massachusetts,cdp,FALSE,25017,Middlesex
+2581005,Winthrop Town,Winthrop Town,MA,Massachusetts,city,TRUE,25025,Suffolk
+2581035,Woburn,Woburn,MA,Massachusetts,city,TRUE,25017,Middlesex
+2581245,Woods Hole,Woods Hole,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2582000,Worcester,Worcester,MA,Massachusetts,city,TRUE,25027,Worcester
+2582595,Yarmouth Port,Yarmouth Port,MA,Massachusetts,cdp,FALSE,25001,Barnstable
+2500107175,Bourne,Bourne,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500107980,Brewster,Brewster,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500112995,Chatham,Chatham,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500116775,Dennis,Dennis,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500119295,Eastham,Eastham,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500123105,Falmouth,Falmouth,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500129020,Harwich,Harwich,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500139100,Mashpee,Mashpee,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500151440,Orleans,Orleans,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500155500,Provincetown,Provincetown,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500159735,Sandwich,Sandwich,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500170605,Truro,Truro,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500174385,Wellfleet,Wellfleet,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500182525,Yarmouth,Yarmouth,MA,Massachusetts,township,FALSE,25001,Barnstable
+2500300555,Adams,Adams,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500300975,Alford,Alford,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500304545,Becket,Becket,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500313345,Cheshire,Cheshire,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500314010,Clarksburg,Clarksburg,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500316180,Dalton,Dalton,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500321360,Egremont,Egremont,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500324120,Florida,Florida,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500326815,Great Barrington,Great Barrington,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500328180,Hancock,Hancock,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500330315,Hinsdale,Hinsdale,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500334340,Lanesborough,Lanesborough,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500334655,Lee,Lee,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500334970,Lenox,Lenox,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500342460,Monterey,Monterey,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500343300,Mount Washington,Mount Washington,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500344385,New Ashford,New Ashford,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500345420,New Marlborough,New Marlborough,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500351580,Otis,Otis,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500353050,Peru,Peru,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500356795,Richmond,Richmond,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500359665,Sandisfield,Sandisfield,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500360225,Savoy,Savoy,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500361065,Sheffield,Sheffield,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500367595,Stockbridge,Stockbridge,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500371095,Tyringham,Tyringham,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500373335,Washington,Washington,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500377990,West Stockbridge,West Stockbridge,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500379985,Williamstown,Williamstown,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500380685,Windsor,Windsor,MA,Massachusetts,township,FALSE,25003,Berkshire
+2500500520,Acushnet,Acushnet,MA,Massachusetts,township,FALSE,25005,Bristol
+2500505280,Berkley,Berkley,MA,Massachusetts,township,FALSE,25005,Bristol
+2500516425,Dartmouth,Dartmouth,MA,Massachusetts,township,FALSE,25005,Bristol
+2500516950,Dighton,Dighton,MA,Massachusetts,township,FALSE,25005,Bristol
+2500520100,Easton,Easton,MA,Massachusetts,township,FALSE,25005,Bristol
+2500522130,Fairhaven,Fairhaven,MA,Massachusetts,township,FALSE,25005,Bristol
+2500525240,Freetown,Freetown,MA,Massachusetts,township,FALSE,25005,Bristol
+2500538225,Mansfield,Mansfield,MA,Massachusetts,township,FALSE,25005,Bristol
+2500549970,Norton,Norton,MA,Massachusetts,township,FALSE,25005,Bristol
+2500556060,Raynham,Raynham,MA,Massachusetts,township,FALSE,25005,Bristol
+2500556375,Rehoboth,Rehoboth,MA,Massachusetts,township,FALSE,25005,Bristol
+2500560645,Seekonk,Seekonk,MA,Massachusetts,township,FALSE,25005,Bristol
+2500562430,Somerset,Somerset,MA,Massachusetts,township,FALSE,25005,Bristol
+2500568750,Swansea,Swansea,MA,Massachusetts,township,FALSE,25005,Bristol
+2500577570,Westport,Westport,MA,Massachusetts,township,FALSE,25005,Bristol
+2500701585,Aquinnah,Aquinnah,MA,Massachusetts,township,FALSE,25007,Dukes
+2500713800,Chilmark,Chilmark,MA,Massachusetts,township,FALSE,25007,Dukes
+2500721150,Edgartown,Edgartown,MA,Massachusetts,township,FALSE,25007,Dukes
+2500726325,Gosnold,Gosnold,MA,Massachusetts,township,FALSE,25007,Dukes
+2500750390,Oak Bluffs,Oak Bluffs,MA,Massachusetts,township,FALSE,25007,Dukes
+2500769940,Tisbury,Tisbury,MA,Massachusetts,township,FALSE,25007,Dukes
+2500778235,West Tisbury,West Tisbury,MA,Massachusetts,township,FALSE,25007,Dukes
+2500901465,Andover,Andover,MA,Massachusetts,township,FALSE,25009,Essex
+2500907420,Boxford,Boxford,MA,Massachusetts,township,FALSE,25009,Essex
+2500916250,Danvers,Danvers,MA,Massachusetts,township,FALSE,25009,Essex
+2500921850,Essex,Essex,MA,Massachusetts,township,FALSE,25009,Essex
+2500925625,Georgetown,Georgetown,MA,Massachusetts,township,FALSE,25009,Essex
+2500927620,Groveland,Groveland,MA,Massachusetts,township,FALSE,25009,Essex
+2500927900,Hamilton,Hamilton,MA,Massachusetts,township,FALSE,25009,Essex
+2500932310,Ipswich,Ipswich,MA,Massachusetts,township,FALSE,25009,Essex
+2500937560,Lynnfield,Lynnfield,MA,Massachusetts,township,FALSE,25009,Essex
+2500937995,Manchester-by-the-Sea,Manchester-by-the-Sea,MA,Massachusetts,township,FALSE,25009,Essex
+2500938400,Marblehead,Marblehead,MA,Massachusetts,township,FALSE,25009,Essex
+2500940430,Merrimac,Merrimac,MA,Massachusetts,township,FALSE,25009,Essex
+2500941095,Middleton,Middleton,MA,Massachusetts,township,FALSE,25009,Essex
+2500943580,Nahant,Nahant,MA,Massachusetts,township,FALSE,25009,Essex
+2500945175,Newbury,Newbury,MA,Massachusetts,township,FALSE,25009,Essex
+2500946365,North Andover,North Andover,MA,Massachusetts,township,FALSE,25009,Essex
+2500957880,Rockport,Rockport,MA,Massachusetts,township,FALSE,25009,Essex
+2500958405,Rowley,Rowley,MA,Massachusetts,township,FALSE,25009,Essex
+2500959245,Salisbury,Salisbury,MA,Massachusetts,township,FALSE,25009,Essex
+2500960015,Saugus,Saugus,MA,Massachusetts,township,FALSE,25009,Essex
+2500968645,Swampscott,Swampscott,MA,Massachusetts,township,FALSE,25009,Essex
+2500970150,Topsfield,Topsfield,MA,Massachusetts,township,FALSE,25009,Essex
+2500974595,Wenham,Wenham,MA,Massachusetts,township,FALSE,25009,Essex
+2500977150,West Newbury,West Newbury,MA,Massachusetts,township,FALSE,25009,Essex
+2501102095,Ashfield,Ashfield,MA,Massachusetts,township,FALSE,25011,Franklin
+2501105560,Bernardston,Bernardston,MA,Massachusetts,township,FALSE,25011,Franklin
+2501109595,Buckland,Buckland,MA,Massachusetts,township,FALSE,25011,Franklin
+2501112505,Charlemont,Charlemont,MA,Massachusetts,township,FALSE,25011,Franklin
+2501114885,Colrain,Colrain,MA,Massachusetts,township,FALSE,25011,Franklin
+2501115200,Conway,Conway,MA,Massachusetts,township,FALSE,25011,Franklin
+2501116670,Deerfield,Deerfield,MA,Massachusetts,township,FALSE,25011,Franklin
+2501121780,Erving,Erving,MA,Massachusetts,township,FALSE,25011,Franklin
+2501125730,Gill,Gill,MA,Massachusetts,township,FALSE,25011,Franklin
+2501129475,Hawley,Hawley,MA,Massachusetts,township,FALSE,25011,Franklin
+2501129650,Heath,Heath,MA,Massachusetts,township,FALSE,25011,Franklin
+2501135180,Leverett,Leverett,MA,Massachusetts,township,FALSE,25011,Franklin
+2501135285,Leyden,Leyden,MA,Massachusetts,township,FALSE,25011,Franklin
+2501142040,Monroe,Monroe,MA,Massachusetts,township,FALSE,25011,Franklin
+2501142285,Montague,Montague,MA,Massachusetts,township,FALSE,25011,Franklin
+2501145490,New Salem,New Salem,MA,Massachusetts,township,FALSE,25011,Franklin
+2501147835,Northfield,Northfield,MA,Massachusetts,township,FALSE,25011,Franklin
+2501151265,Orange,Orange,MA,Massachusetts,township,FALSE,25011,Franklin
+2501158335,Rowe,Rowe,MA,Massachusetts,township,FALSE,25011,Franklin
+2501161135,Shelburne,Shelburne,MA,Massachusetts,township,FALSE,25011,Franklin
+2501161905,Shutesbury,Shutesbury,MA,Massachusetts,township,FALSE,25011,Franklin
+2501168400,Sunderland,Sunderland,MA,Massachusetts,township,FALSE,25011,Franklin
+2501173265,Warwick,Warwick,MA,Massachusetts,township,FALSE,25011,Franklin
+2501174525,Wendell,Wendell,MA,Massachusetts,township,FALSE,25011,Franklin
+2501179110,Whately,Whately,MA,Massachusetts,township,FALSE,25011,Franklin
+2501306085,Blandford,Blandford,MA,Massachusetts,township,FALSE,25013,Hampden
+2501308470,Brimfield,Brimfield,MA,Massachusetts,township,FALSE,25013,Hampden
+2501313485,Chester,Chester,MA,Massachusetts,township,FALSE,25013,Hampden
+2501319645,East Longmeadow,East Longmeadow,MA,Massachusetts,township,FALSE,25013,Hampden
+2501326675,Granville,Granville,MA,Massachusetts,township,FALSE,25013,Hampden
+2501328075,Hampden,Hampden,MA,Massachusetts,township,FALSE,25013,Hampden
+2501330665,Holland,Holland,MA,Massachusetts,township,FALSE,25013,Hampden
+2501336300,Longmeadow,Longmeadow,MA,Massachusetts,township,FALSE,25013,Hampden
+2501337175,Ludlow,Ludlow,MA,Massachusetts,township,FALSE,25013,Hampden
+2501342145,Monson,Monson,MA,Massachusetts,township,FALSE,25013,Hampden
+2501342530,Montgomery,Montgomery,MA,Massachusetts,township,FALSE,25013,Hampden
+2501358650,Russell,Russell,MA,Massachusetts,township,FALSE,25013,Hampden
+2501365825,Southwick,Southwick,MA,Massachusetts,township,FALSE,25013,Hampden
+2501370045,Tolland,Tolland,MA,Massachusetts,township,FALSE,25013,Hampden
+2501372390,Wales,Wales,MA,Massachusetts,township,FALSE,25013,Hampden
+2501379740,Wilbraham,Wilbraham,MA,Massachusetts,township,FALSE,25013,Hampden
+2501504825,Belchertown,Belchertown,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501513590,Chesterfield,Chesterfield,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501516040,Cummington,Cummington,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501526290,Goshen,Goshen,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501526535,Granby,Granby,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501527690,Hadley,Hadley,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501529265,Hatfield,Hatfield,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501531785,Huntington,Huntington,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501540990,Middlefield,Middlefield,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501552560,Pelham,Pelham,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501554030,Plainfield,Plainfield,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501562745,Southampton,Southampton,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501564145,South Hadley,South Hadley,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501572880,Ware,Ware,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501576380,Westhampton,Westhampton,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501579915,Williamsburg,Williamsburg,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501582175,Worthington,Worthington,MA,Massachusetts,township,FALSE,25015,Hampshire
+2501700380,Acton,Acton,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501701605,Arlington,Arlington,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501701955,Ashby,Ashby,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501702130,Ashland,Ashland,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501703005,Ayer,Ayer,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501704615,Bedford,Bedford,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501705070,Belmont,Belmont,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501705805,Billerica,Billerica,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501707350,Boxborough,Boxborough,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501709840,Burlington,Burlington,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501711525,Carlisle,Carlisle,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501713135,Chelmsford,Chelmsford,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501715060,Concord,Concord,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501717475,Dracut,Dracut,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501717825,Dunstable,Dunstable,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501727480,Groton,Groton,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501730700,Holliston,Holliston,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501731085,Hopkinton,Hopkinton,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501731540,Hudson,Hudson,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501735215,Lexington,Lexington,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501735425,Lincoln,Lincoln,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501735950,Littleton,Littleton,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501739625,Maynard,Maynard,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501743895,Natick,Natick,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501748955,North Reading,North Reading,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501752805,Pepperell,Pepperell,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501756130,Reading,Reading,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501761380,Sherborn,Sherborn,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501761590,Shirley,Shirley,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501767665,Stoneham,Stoneham,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501768050,Stow,Stow,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501768260,Sudbury,Sudbury,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501769415,Tewksbury,Tewksbury,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501770360,Townsend,Townsend,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501771025,Tyngsborough,Tyngsborough,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501772215,Wakefield,Wakefield,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501773790,Wayland,Wayland,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501776135,Westford,Westford,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501777255,Weston,Weston,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501780230,Wilmington,Wilmington,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501780510,Winchester,Winchester,MA,Massachusetts,township,FALSE,25017,Middlesex
+2501943790,Nantucket,Nantucket,MA,Massachusetts,township,FALSE,25019,Nantucket
+2502102935,Avon,Avon,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502104930,Bellingham,Bellingham,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502109175,Brookline,Brookline,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502111315,Canton,Canton,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502114640,Cohasset,Cohasset,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502116495,Dedham,Dedham,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502117405,Dover,Dover,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502124820,Foxborough,Foxborough,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502130455,Holbrook,Holbrook,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502139765,Medfield,Medfield,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502139975,Medway,Medway,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502141515,Millis,Millis,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502141690,Milton,Milton,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502144105,Needham,Needham,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502146050,Norfolk,Norfolk,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502150250,Norwood,Norwood,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502154100,Plainville,Plainville,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502160785,Sharon,Sharon,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502167945,Stoughton,Stoughton,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502172495,Walpole,Walpole,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502174175,Wellesley,Wellesley,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502178690,Westwood,Westwood,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502182315,Wrentham,Wrentham,MA,Massachusetts,township,FALSE,25021,Norfolk
+2502300170,Abington,Abington,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502311665,Carver,Carver,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502317895,Duxbury,Duxbury,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502318455,East Bridgewater,East Bridgewater,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502327795,Halifax,Halifax,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502328285,Hanover,Hanover,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502328495,Hanson,Hanson,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502330210,Hingham,Hingham,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502331645,Hull,Hull,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502333220,Kingston,Kingston,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502333920,Lakeville,Lakeville,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502338540,Marion,Marion,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502338855,Marshfield,Marshfield,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502339450,Mattapoisett,Mattapoisett,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502340850,Middleborough,Middleborough,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502350145,Norwell,Norwell,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502352630,Pembroke,Pembroke,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502354310,Plymouth,Plymouth,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502354415,Plympton,Plympton,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502357600,Rochester,Rochester,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502357775,Rockland,Rockland,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502360330,Scituate,Scituate,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502372985,Wareham,Wareham,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502375260,West Bridgewater,West Bridgewater,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502379530,Whitman,Whitman,MA,Massachusetts,township,FALSE,25023,Plymouth
+2502701885,Ashburnham,Ashburnham,MA,Massachusetts,township,FALSE,25027,Worcester
+2502702480,Athol,Athol,MA,Massachusetts,township,FALSE,25027,Worcester
+2502702760,Auburn,Auburn,MA,Massachusetts,township,FALSE,25027,Worcester
+2502703740,Barre,Barre,MA,Massachusetts,township,FALSE,25027,Worcester
+2502705490,Berlin,Berlin,MA,Massachusetts,township,FALSE,25027,Worcester
+2502706015,Blackstone,Blackstone,MA,Massachusetts,township,FALSE,25027,Worcester
+2502706365,Bolton,Bolton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502707525,Boylston,Boylston,MA,Massachusetts,township,FALSE,25027,Worcester
+2502709105,Brookfield,Brookfield,MA,Massachusetts,township,FALSE,25027,Worcester
+2502712715,Charlton,Charlton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502714395,Clinton,Clinton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502717300,Douglas,Douglas,MA,Massachusetts,township,FALSE,25027,Worcester
+2502717685,Dudley,Dudley,MA,Massachusetts,township,FALSE,25027,Worcester
+2502718560,East Brookfield,East Brookfield,MA,Massachusetts,township,FALSE,25027,Worcester
+2502726430,Grafton,Grafton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502728740,Hardwick,Hardwick,MA,Massachusetts,township,FALSE,25027,Worcester
+2502728950,Harvard,Harvard,MA,Massachusetts,township,FALSE,25027,Worcester
+2502730560,Holden,Holden,MA,Massachusetts,township,FALSE,25027,Worcester
+2502730945,Hopedale,Hopedale,MA,Massachusetts,township,FALSE,25027,Worcester
+2502731435,Hubbardston,Hubbardston,MA,Massachusetts,township,FALSE,25027,Worcester
+2502734165,Lancaster,Lancaster,MA,Massachusetts,township,FALSE,25027,Worcester
+2502734795,Leicester,Leicester,MA,Massachusetts,township,FALSE,25027,Worcester
+2502737420,Lunenburg,Lunenburg,MA,Massachusetts,township,FALSE,25027,Worcester
+2502740255,Mendon,Mendon,MA,Massachusetts,township,FALSE,25027,Worcester
+2502741165,Milford,Milford,MA,Massachusetts,township,FALSE,25027,Worcester
+2502741340,Millbury,Millbury,MA,Massachusetts,township,FALSE,25027,Worcester
+2502741585,Millville,Millville,MA,Massachusetts,township,FALSE,25027,Worcester
+2502745105,New Braintree,New Braintree,MA,Massachusetts,township,FALSE,25027,Worcester
+2502746820,Northborough,Northborough,MA,Massachusetts,township,FALSE,25027,Worcester
+2502746925,Northbridge,Northbridge,MA,Massachusetts,township,FALSE,25027,Worcester
+2502747135,North Brookfield,North Brookfield,MA,Massachusetts,township,FALSE,25027,Worcester
+2502750670,Oakham,Oakham,MA,Massachusetts,township,FALSE,25027,Worcester
+2502751825,Oxford,Oxford,MA,Massachusetts,township,FALSE,25027,Worcester
+2502752420,Paxton,Paxton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502753120,Petersham,Petersham,MA,Massachusetts,township,FALSE,25027,Worcester
+2502753225,Phillipston,Phillipston,MA,Massachusetts,township,FALSE,25027,Worcester
+2502755395,Princeton,Princeton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502758580,Royalston,Royalston,MA,Massachusetts,township,FALSE,25027,Worcester
+2502758825,Rutland,Rutland,MA,Massachusetts,township,FALSE,25027,Worcester
+2502761800,Shrewsbury,Shrewsbury,MA,Massachusetts,township,FALSE,25027,Worcester
+2502763165,Southborough,Southborough,MA,Massachusetts,township,FALSE,25027,Worcester
+2502766105,Spencer,Spencer,MA,Massachusetts,township,FALSE,25027,Worcester
+2502767385,Sterling,Sterling,MA,Massachusetts,township,FALSE,25027,Worcester
+2502768155,Sturbridge,Sturbridge,MA,Massachusetts,township,FALSE,25027,Worcester
+2502768610,Sutton,Sutton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502769275,Templeton,Templeton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502771480,Upton,Upton,MA,Massachusetts,township,FALSE,25027,Worcester
+2502771620,Uxbridge,Uxbridge,MA,Massachusetts,township,FALSE,25027,Worcester
+2502773090,Warren,Warren,MA,Massachusetts,township,FALSE,25027,Worcester
+2502773895,Webster,Webster,MA,Massachusetts,township,FALSE,25027,Worcester
+2502775015,Westborough,Westborough,MA,Massachusetts,township,FALSE,25027,Worcester
+2502775155,West Boylston,West Boylston,MA,Massachusetts,township,FALSE,25027,Worcester
+2502775400,West Brookfield,West Brookfield,MA,Massachusetts,township,FALSE,25027,Worcester
+2502777010,Westminster,Westminster,MA,Massachusetts,township,FALSE,25027,Worcester
+2502780405,Winchendon,Winchendon,MA,Massachusetts,township,FALSE,25027,Worcester

@@ -1,0 +1,237 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+1600100,Aberdeen,Aberdeen,ID,Idaho,city,TRUE,16011,Bingham
+1600280,Acequia,Acequia,ID,Idaho,city,TRUE,16067,Minidoka
+1601000,Albion,Albion,ID,Idaho,city,TRUE,16031,Cassia
+1601900,American Falls,American Falls,ID,Idaho,city,TRUE,16077,Power
+1601990,Ammon,Ammon,ID,Idaho,city,TRUE,16019,Bonneville
+1602935,Arbon Valley,Arbon Valley,ID,Idaho,cdp,FALSE,16077,Power
+1603160,Arco,Arco,ID,Idaho,city,TRUE,16023,Butte
+1603340,Arimo,Arimo,ID,Idaho,city,TRUE,16005,Bannock
+1603610,Ashton,Ashton,ID,Idaho,city,TRUE,16043,Fremont
+1603700,Athol,Athol,ID,Idaho,city,TRUE,16055,Kootenai
+1604105,Avimor,Avimor,ID,Idaho,cdp,FALSE,16001,Ada
+1604420,Bancroft,Bancroft,ID,Idaho,city,TRUE,16029,Caribou
+1604600,Banks,Banks,ID,Idaho,cdp,FALSE,16015,Boise
+1605230,Basalt,Basalt,ID,Idaho,city,TRUE,16011,Bingham
+1606220,Bellevue,Bellevue,ID,Idaho,city,TRUE,16013,Blaine
+1606670,Bennington,Bennington,ID,Idaho,cdp,FALSE,16007,Bear Lake
+1607840,Blackfoot,Blackfoot,ID,Idaho,city,TRUE,16011,Bingham
+1608290,Blanchard,Blanchard,ID,Idaho,cdp,FALSE,16017,Bonner
+1608470,Bliss,Bliss,ID,Idaho,city,TRUE,16047,Gooding
+1608560,Bloomington,Bloomington,ID,Idaho,city,TRUE,16007,Bear Lake
+1608830,Boise City,Boise City,ID,Idaho,city,TRUE,16001,Ada
+1609370,Bonners Ferry,Bonners Ferry,ID,Idaho,city,TRUE,16021,Boundary
+1609730,Bovill,Bovill,ID,Idaho,city,TRUE,16057,Latah
+1610450,Bruneau,Bruneau,ID,Idaho,cdp,FALSE,16073,Owyhee
+1610810,Buhl,Buhl,ID,Idaho,city,TRUE,16083,Twin Falls
+1611260,Burley,Burley,ID,Idaho,city,TRUE,16031,Cassia
+1611710,Butte City,Butte City,ID,Idaho,city,TRUE,16023,Butte
+1612250,Caldwell,Caldwell,ID,Idaho,city,TRUE,16027,Canyon
+1612520,Cambridge,Cambridge,ID,Idaho,city,TRUE,16087,Washington
+1612790,Carey,Carey,ID,Idaho,city,TRUE,16013,Blaine
+1613150,Cascade,Cascade,ID,Idaho,city,TRUE,16085,Valley
+1613240,Castleford,Castleford,ID,Idaho,city,TRUE,16083,Twin Falls
+1613780,Challis,Challis,ID,Idaho,city,TRUE,16037,Custer
+1614680,Chubbuck,Chubbuck,ID,Idaho,city,TRUE,16005,Bannock
+1614950,Clark Fork,Clark Fork,ID,Idaho,city,TRUE,16017,Bonner
+1615490,Clayton,Clayton,ID,Idaho,city,TRUE,16037,Custer
+1616120,Clifton,Clifton,ID,Idaho,city,TRUE,16041,Franklin
+1616750,Coeur d'Alene,Coeur d'Alene,ID,Idaho,city,TRUE,16055,Kootenai
+1617830,Conkling Park,Conkling Park,ID,Idaho,cdp,FALSE,16055,Kootenai
+1618010,Coolin,Coolin,ID,Idaho,cdp,FALSE,16017,Bonner
+1618640,Cottonwood,Cottonwood,ID,Idaho,city,TRUE,16049,Idaho
+1618820,Council,Council,ID,Idaho,city,TRUE,16003,Adams
+1619270,Craigmont,Craigmont,ID,Idaho,city,TRUE,16061,Lewis
+1619720,Crouch,Crouch,ID,Idaho,city,TRUE,16015,Boise
+1619900,Culdesac,Culdesac,ID,Idaho,city,TRUE,16069,Nez Perce
+1620350,Dalton Gardens,Dalton Gardens,ID,Idaho,city,TRUE,16055,Kootenai
+1620710,Dayton,Dayton,ID,Idaho,city,TRUE,16041,Franklin
+1620890,Deary,Deary,ID,Idaho,city,TRUE,16057,Latah
+1620980,Declo,Declo,ID,Idaho,city,TRUE,16031,Cassia
+1621520,De Smet,De Smet,ID,Idaho,cdp,FALSE,16009,Benewah
+1621790,Dietrich,Dietrich,ID,Idaho,city,TRUE,16063,Lincoln
+1622330,Donnelly,Donnelly,ID,Idaho,city,TRUE,16085,Valley
+1622510,Dover,Dover,ID,Idaho,city,TRUE,16017,Bonner
+1622600,Downey,Downey,ID,Idaho,city,TRUE,16005,Bannock
+1622690,Driggs,Driggs,ID,Idaho,city,TRUE,16081,Teton
+1622780,Drummond,Drummond,ID,Idaho,city,TRUE,16043,Fremont
+1622960,Dubois,Dubois,ID,Idaho,city,TRUE,16033,Clark
+1623410,Eagle,Eagle,ID,Idaho,city,TRUE,16001,Ada
+1623680,East Hope,East Hope,ID,Idaho,city,TRUE,16017,Bonner
+1624310,Eden,Eden,ID,Idaho,city,TRUE,16053,Jerome
+1625030,Elk City,Elk City,ID,Idaho,cdp,FALSE,16049,Idaho
+1625120,Elk River,Elk River,ID,Idaho,city,TRUE,16035,Clearwater
+1625570,Emmett,Emmett,ID,Idaho,city,TRUE,16045,Gem
+1626290,Fairfield,Fairfield,ID,Idaho,city,TRUE,16025,Camas
+1627460,Ferdinand,Ferdinand,ID,Idaho,city,TRUE,16049,Idaho
+1627550,Fernan Lake Village,Fernan Lake Village,ID,Idaho,city,TRUE,16055,Kootenai
+1627640,Fernwood,Fernwood,ID,Idaho,cdp,FALSE,16009,Benewah
+1627730,Filer,Filer,ID,Idaho,city,TRUE,16083,Twin Falls
+1627910,Firth,Firth,ID,Idaho,city,TRUE,16011,Bingham
+1628360,Fort Hall,Fort Hall,ID,Idaho,cdp,FALSE,16005,Bannock
+1628810,Franklin,Franklin,ID,Idaho,city,TRUE,16041,Franklin
+1628990,Fruitland,Fruitland,ID,Idaho,city,TRUE,16075,Payette
+1629440,Gannett,Gannett,ID,Idaho,cdp,FALSE,16013,Blaine
+1629620,Garden City,Garden City,ID,Idaho,city,TRUE,16001,Ada
+1629710,Garden Valley,Garden Valley,ID,Idaho,cdp,FALSE,16015,Boise
+1630160,Genesee,Genesee,ID,Idaho,city,TRUE,16057,Latah
+1630340,Georgetown,Georgetown,ID,Idaho,city,TRUE,16007,Bear Lake
+1631690,Glenns Ferry,Glenns Ferry,ID,Idaho,city,TRUE,16039,Elmore
+1632140,Gooding,Gooding,ID,Idaho,city,TRUE,16047,Gooding
+1632500,Grace,Grace,ID,Idaho,city,TRUE,16029,Caribou
+1632770,Grand View,Grand View,ID,Idaho,city,TRUE,16073,Owyhee
+1632950,Grangeville,Grangeville,ID,Idaho,city,TRUE,16049,Idaho
+1633490,Greenleaf,Greenleaf,ID,Idaho,city,TRUE,16027,Canyon
+1634030,Groveland,Groveland,ID,Idaho,cdp,FALSE,16011,Bingham
+1634300,Hagerman,Hagerman,ID,Idaho,city,TRUE,16047,Gooding
+1634390,Hailey,Hailey,ID,Idaho,city,TRUE,16013,Blaine
+1634570,Hamer,Hamer,ID,Idaho,city,TRUE,16051,Jefferson
+1634750,Hammett,Hammett,ID,Idaho,cdp,FALSE,16039,Elmore
+1634930,Hansen,Hansen,ID,Idaho,city,TRUE,16083,Twin Falls
+1635200,Harrison,Harrison,ID,Idaho,city,TRUE,16055,Kootenai
+1635830,Hauser,Hauser,ID,Idaho,city,TRUE,16055,Kootenai
+1636370,Hayden,Hayden,ID,Idaho,city,TRUE,16055,Kootenai
+1636460,Hayden Lake,Hayden Lake,ID,Idaho,city,TRUE,16055,Kootenai
+1636730,Hazelton,Hazelton,ID,Idaho,city,TRUE,16053,Jerome
+1637360,Heyburn,Heyburn,ID,Idaho,city,TRUE,16067,Minidoka
+1637500,Hidden Springs,Hidden Springs,ID,Idaho,cdp,FALSE,16001,Ada
+1638080,Hollister,Hollister,ID,Idaho,city,TRUE,16083,Twin Falls
+1638170,Homedale,Homedale,ID,Idaho,city,TRUE,16073,Owyhee
+1638440,Hope,Hope,ID,Idaho,city,TRUE,16017,Bonner
+1638620,Horseshoe Bend,Horseshoe Bend,ID,Idaho,city,TRUE,16015,Boise
+1639070,Huetter,Huetter,ID,Idaho,city,TRUE,16055,Kootenai
+1639610,Idaho City,Idaho City,ID,Idaho,city,TRUE,16015,Boise
+1639700,Idaho Falls,Idaho Falls,ID,Idaho,city,TRUE,16019,Bonneville
+1640330,Inkom,Inkom,ID,Idaho,city,TRUE,16005,Bannock
+1640420,Iona,Iona,ID,Idaho,city,TRUE,16019,Bonneville
+1640510,Irwin,Irwin,ID,Idaho,city,TRUE,16019,Bonneville
+1640600,Island Park,Island Park,ID,Idaho,city,TRUE,16043,Fremont
+1641320,Jerome,Jerome,ID,Idaho,city,TRUE,16053,Jerome
+1642130,Juliaetta,Juliaetta,ID,Idaho,city,TRUE,16057,Latah
+1642400,Kamiah,Kamiah,ID,Idaho,city,TRUE,16061,Lewis
+1642580,Kellogg,Kellogg,ID,Idaho,city,TRUE,16079,Shoshone
+1642760,Kendrick,Kendrick,ID,Idaho,city,TRUE,16057,Latah
+1643030,Ketchum,Ketchum,ID,Idaho,city,TRUE,16013,Blaine
+1643570,Kimberly,Kimberly,ID,Idaho,city,TRUE,16083,Twin Falls
+1644110,Kooskia,Kooskia,ID,Idaho,city,TRUE,16049,Idaho
+1644200,Kootenai,Kootenai,ID,Idaho,city,TRUE,16017,Bonner
+1644290,Kuna,Kuna,ID,Idaho,city,TRUE,16001,Ada
+1644560,Laclede,Laclede,ID,Idaho,cdp,FALSE,16017,Bonner
+1645370,Lapwai,Lapwai,ID,Idaho,city,TRUE,16069,Nez Perce
+1645820,Lava Hot Springs,Lava Hot Springs,ID,Idaho,city,TRUE,16005,Bannock
+1645910,Leadore,Leadore,ID,Idaho,city,TRUE,16059,Lemhi
+1646450,Letha,Letha,ID,Idaho,cdp,FALSE,16045,Gem
+1646540,Lewiston,Lewiston,ID,Idaho,city,TRUE,16069,Nez Perce
+1646720,Lewisville,Lewisville,ID,Idaho,city,TRUE,16051,Jefferson
+1647080,Lincoln,Lincoln,ID,Idaho,cdp,FALSE,16019,Bonneville
+1647890,Lost River,Lost River,ID,Idaho,city,TRUE,16037,Custer
+1648250,Lowman,Lowman,ID,Idaho,cdp,FALSE,16015,Boise
+1648790,McCall,McCall,ID,Idaho,city,TRUE,16085,Valley
+1648880,McCammon,McCammon,ID,Idaho,city,TRUE,16005,Bannock
+1649240,Mackay,Mackay,ID,Idaho,city,TRUE,16037,Custer
+1650140,Malad City,Malad City,ID,Idaho,city,TRUE,16071,Oneida
+1650230,Malta,Malta,ID,Idaho,city,TRUE,16031,Cassia
+1650950,Marsing,Marsing,ID,Idaho,city,TRUE,16073,Owyhee
+1651850,Melba,Melba,ID,Idaho,city,TRUE,16027,Canyon
+1652030,Menan,Menan,ID,Idaho,city,TRUE,16051,Jefferson
+1652120,Meridian,Meridian,ID,Idaho,city,TRUE,16001,Ada
+1652660,Middleton,Middleton,ID,Idaho,city,TRUE,16027,Canyon
+1652750,Midvale,Midvale,ID,Idaho,city,TRUE,16087,Washington
+1653110,Minidoka,Minidoka,ID,Idaho,city,TRUE,16067,Minidoka
+1653920,Montpelier,Montpelier,ID,Idaho,city,TRUE,16007,Bear Lake
+1654100,Moore,Moore,ID,Idaho,city,TRUE,16023,Butte
+1654370,Moreland,Moreland,ID,Idaho,cdp,FALSE,16011,Bingham
+1654550,Moscow,Moscow,ID,Idaho,city,TRUE,16057,Latah
+1654730,Mountain Home,Mountain Home,ID,Idaho,city,TRUE,16039,Elmore
+1654820,Mountain Home AFB,Mountain Home AFB,ID,Idaho,cdp,FALSE,16039,Elmore
+1655270,Moyie Springs,Moyie Springs,ID,Idaho,city,TRUE,16021,Boundary
+1655450,Mud Lake,Mud Lake,ID,Idaho,city,TRUE,16051,Jefferson
+1655630,Mullan,Mullan,ID,Idaho,city,TRUE,16079,Shoshone
+1655720,Murphy,Murphy,ID,Idaho,cdp,FALSE,16073,Owyhee
+1655900,Murtaugh,Murtaugh,ID,Idaho,city,TRUE,16083,Twin Falls
+1656260,Nampa,Nampa,ID,Idaho,city,TRUE,16027,Canyon
+1656800,Newdale,Newdale,ID,Idaho,city,TRUE,16043,Fremont
+1656890,New Meadows,New Meadows,ID,Idaho,city,TRUE,16003,Adams
+1656980,New Plymouth,New Plymouth,ID,Idaho,city,TRUE,16075,Payette
+1657250,Nezperce,Nezperce,ID,Idaho,city,TRUE,16061,Lewis
+1658060,Notus,Notus,ID,Idaho,city,TRUE,16027,Canyon
+1658330,Oakley,Oakley,ID,Idaho,city,TRUE,16031,Cassia
+1658600,Oldtown,Oldtown,ID,Idaho,city,TRUE,16017,Bonner
+1658870,Onaway,Onaway,ID,Idaho,city,TRUE,16057,Latah
+1659320,Orofino,Orofino,ID,Idaho,city,TRUE,16035,Clearwater
+1659590,Osburn,Osburn,ID,Idaho,city,TRUE,16079,Shoshone
+1660040,Oxford,Oxford,ID,Idaho,city,TRUE,16041,Franklin
+1660580,Paris,Paris,ID,Idaho,city,TRUE,16007,Bear Lake
+1660760,Parker,Parker,ID,Idaho,city,TRUE,16043,Fremont
+1660880,Parkline,Parkline,ID,Idaho,cdp,FALSE,16009,Benewah
+1660940,Parma,Parma,ID,Idaho,city,TRUE,16027,Canyon
+1661210,Paul,Paul,ID,Idaho,city,TRUE,16067,Minidoka
+1661300,Payette,Payette,ID,Idaho,city,TRUE,16075,Payette
+1661840,Peck,Peck,ID,Idaho,city,TRUE,16069,Nez Perce
+1662740,Pierce,Pierce,ID,Idaho,city,TRUE,16035,Clearwater
+1663100,Pinehurst,Pinehurst,ID,Idaho,city,TRUE,16079,Shoshone
+1663550,Placerville,Placerville,ID,Idaho,city,TRUE,16015,Boise
+1663910,Plummer,Plummer,ID,Idaho,city,TRUE,16009,Benewah
+1664090,Pocatello,Pocatello,ID,Idaho,city,TRUE,16005,Bannock
+1664450,Ponderay,Ponderay,ID,Idaho,city,TRUE,16017,Bonner
+1664810,Post Falls,Post Falls,ID,Idaho,city,TRUE,16055,Kootenai
+1664900,Potlatch,Potlatch,ID,Idaho,city,TRUE,16057,Latah
+1665260,Preston,Preston,ID,Idaho,city,TRUE,16041,Franklin
+1665530,Priest River,Priest River,ID,Idaho,city,TRUE,16017,Bonner
+1665620,Princeton,Princeton,ID,Idaho,cdp,FALSE,16057,Latah
+1666340,Rathdrum,Rathdrum,ID,Idaho,city,TRUE,16055,Kootenai
+1667150,Reubens,Reubens,ID,Idaho,city,TRUE,16061,Lewis
+1667420,Rexburg,Rexburg,ID,Idaho,city,TRUE,16065,Madison
+1667600,Richfield,Richfield,ID,Idaho,city,TRUE,16063,Lincoln
+1667780,Rigby,Rigby,ID,Idaho,city,TRUE,16051,Jefferson
+1667870,Riggins,Riggins,ID,Idaho,city,TRUE,16049,Idaho
+1667960,Ririe,Ririe,ID,Idaho,city,TRUE,16051,Jefferson
+1668230,Riverside,Riverside,ID,Idaho,cdp,FALSE,16011,Bingham
+1668500,Roberts,Roberts,ID,Idaho,city,TRUE,16051,Jefferson
+1668545,Robie Creek,Robie Creek,ID,Idaho,cdp,FALSE,16015,Boise
+1668860,Rockford,Rockford,ID,Idaho,cdp,FALSE,16011,Bingham
+1668950,Rockford Bay,Rockford Bay,ID,Idaho,cdp,FALSE,16055,Kootenai
+1669130,Rockland,Rockland,ID,Idaho,city,TRUE,16077,Power
+1670660,Rupert,Rupert,ID,Idaho,city,TRUE,16067,Minidoka
+1671020,St. Anthony,St. Anthony,ID,Idaho,city,TRUE,16043,Fremont
+1671110,St. Charles,St. Charles,ID,Idaho,city,TRUE,16007,Bear Lake
+1671470,St. Maries,St. Maries,ID,Idaho,city,TRUE,16009,Benewah
+1671650,Salmon,Salmon,ID,Idaho,city,TRUE,16059,Lemhi
+1672100,Sandpoint,Sandpoint,ID,Idaho,city,TRUE,16017,Bonner
+1673450,Shelley,Shelley,ID,Idaho,city,TRUE,16011,Bingham
+1673900,Shoshone,Shoshone,ID,Idaho,city,TRUE,16063,Lincoln
+1674440,Silverton,Silverton,ID,Idaho,cdp,FALSE,16079,Shoshone
+1675070,Smelterville,Smelterville,ID,Idaho,city,TRUE,16079,Shoshone
+1675160,Smiths Ferry,Smiths Ferry,ID,Idaho,cdp,FALSE,16085,Valley
+1675195,Soda Springs,Soda Springs,ID,Idaho,city,TRUE,16029,Caribou
+1675970,Spencer,Spencer,ID,Idaho,city,TRUE,16033,Clark
+1676060,Spirit Lake,Spirit Lake,ID,Idaho,city,TRUE,16055,Kootenai
+1676780,Stanley,Stanley,ID,Idaho,city,TRUE,16037,Custer
+1676870,Star,Star,ID,Idaho,city,TRUE,16001,Ada
+1677050,State Line,State Line,ID,Idaho,city,TRUE,16055,Kootenai
+1677500,Stites,Stites,ID,Idaho,city,TRUE,16049,Idaho
+1678040,Sugar City,Sugar City,ID,Idaho,city,TRUE,16065,Madison
+1678850,Sun Valley,Sun Valley,ID,Idaho,city,TRUE,16013,Blaine
+1679120,Swan Valley,Swan Valley,ID,Idaho,city,TRUE,16019,Bonneville
+1679300,Sweetwater,Sweetwater,ID,Idaho,cdp,FALSE,16069,Nez Perce
+1680200,Tensed,Tensed,ID,Idaho,city,TRUE,16009,Benewah
+1680380,Teton,Teton,ID,Idaho,city,TRUE,16043,Fremont
+1680470,Tetonia,Tetonia,ID,Idaho,city,TRUE,16081,Teton
+1682360,Troy,Troy,ID,Idaho,city,TRUE,16057,Latah
+1682810,Twin Falls,Twin Falls,ID,Idaho,city,TRUE,16083,Twin Falls
+1683170,Tyhee,Tyhee,ID,Idaho,cdp,FALSE,16005,Bannock
+1683350,Ucon,Ucon,ID,Idaho,city,TRUE,16019,Bonneville
+1684250,Victor,Victor,ID,Idaho,city,TRUE,16081,Teton
+1684430,Viola,Viola,ID,Idaho,cdp,FALSE,16057,Latah
+1684790,Wallace,Wallace,ID,Idaho,city,TRUE,16079,Shoshone
+1685240,Wardner,Wardner,ID,Idaho,city,TRUE,16079,Shoshone
+1685420,Warm River,Warm River,ID,Idaho,city,TRUE,16043,Fremont
+1686050,Weippe,Weippe,ID,Idaho,city,TRUE,16035,Clearwater
+1686140,Weiser,Weiser,ID,Idaho,city,TRUE,16087,Washington
+1686320,Wendell,Wendell,ID,Idaho,city,TRUE,16047,Gooding
+1687040,Weston,Weston,ID,Idaho,city,TRUE,16041,Franklin
+1687310,White Bird,White Bird,ID,Idaho,city,TRUE,16049,Idaho
+1687670,Wilder,Wilder,ID,Idaho,city,TRUE,16027,Canyon
+1687850,Winchester,Winchester,ID,Idaho,city,TRUE,16061,Lewis
+1688480,Worley,Worley,ID,Idaho,city,TRUE,16055,Kootenai
+1688660,Yellow Pine,Yellow Pine,ID,Idaho,cdp,FALSE,16085,Valley

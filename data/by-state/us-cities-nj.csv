@@ -1,0 +1,942 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3400100,Absecon,Absecon,NJ,New Jersey,city,TRUE,34001,Atlantic
+3400160,Absecon Highlands,Absecon Highlands,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3400640,Allamuchy,Allamuchy,NJ,New Jersey,cdp,FALSE,34041,Warren
+3400700,Allendale,Allendale,NJ,New Jersey,borough,TRUE,34003,Bergen
+3400730,Allenhurst,Allenhurst,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3400760,Allentown,Allentown,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3400790,Allenwood,Allenwood,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3400850,Alloway,Alloway,NJ,New Jersey,cdp,FALSE,34033,Salem
+3401030,Alpha,Alpha,NJ,New Jersey,borough,TRUE,34041,Warren
+3401090,Alpine,Alpine,NJ,New Jersey,borough,TRUE,34003,Bergen
+3401184,Ampere North,Ampere North,NJ,New Jersey,cdp,FALSE,34013,Essex
+3401300,Anderson,Anderson,NJ,New Jersey,cdp,FALSE,34041,Warren
+3401330,Andover,Andover,NJ,New Jersey,borough,TRUE,34037,Sussex
+3401480,Annandale,Annandale,NJ,New Jersey,cdp,FALSE,34019,Hunterdon
+3401825,Arrowhead Lake,Arrowhead Lake,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3401900,Asbury,Asbury,NJ,New Jersey,cdp,FALSE,34041,Warren
+3401960,Asbury Park,Asbury Park,NJ,New Jersey,city,TRUE,34025,Monmouth
+3401990,Ashland,Ashland,NJ,New Jersey,cdp,FALSE,34007,Camden
+3402020,Atco,Atco,NJ,New Jersey,cdp,FALSE,34007,Camden
+3402080,Atlantic City,Atlantic City,NJ,New Jersey,city,TRUE,34001,Atlantic
+3402110,Atlantic Highlands,Atlantic Highlands,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3402170,Auburn,Auburn,NJ,New Jersey,cdp,FALSE,34033,Salem
+3402200,Audubon,Audubon,NJ,New Jersey,borough,TRUE,34007,Camden
+3402230,Audubon Park,Audubon Park,NJ,New Jersey,borough,TRUE,34007,Camden
+3402320,Avalon,Avalon,NJ,New Jersey,borough,TRUE,34009,Cape May
+3402350,Avenel,Avenel,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3402440,Avon-by-the-Sea,Avon-by-the-Sea,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3402880,Barclay,Barclay,NJ,New Jersey,cdp,FALSE,34007,Camden
+3402920,Bargaintown,Bargaintown,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3403040,Barnegat,Barnegat,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3403130,Barnegat Light,Barnegat Light,NJ,New Jersey,borough,TRUE,34029,Ocean
+3403250,Barrington,Barrington,NJ,New Jersey,borough,TRUE,34007,Camden
+3403340,Basking Ridge,Basking Ridge,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3403520,Bay Head,Bay Head,NJ,New Jersey,borough,TRUE,34029,Ocean
+3403580,Bayonne,Bayonne,NJ,New Jersey,city,TRUE,34017,Hudson
+3403940,Beach Haven,Beach Haven,NJ,New Jersey,borough,TRUE,34029,Ocean
+3404120,Beach Haven West,Beach Haven West,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3404180,Beachwood,Beachwood,NJ,New Jersey,borough,TRUE,34029,Ocean
+3404252,Beattystown,Beattystown,NJ,New Jersey,cdp,FALSE,34041,Warren
+3404400,Beckett,Beckett,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3404420,Bedminster,Bedminster,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3404540,Beesleys Point,Beesleys Point,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3404600,Belford,Belford,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3404630,Belle Mead,Belle Mead,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3404660,Belleplain,Belleplain,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3404750,Bellmawr,Bellmawr,NJ,New Jersey,borough,TRUE,34007,Camden
+3404930,Belmar,Belmar,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3404990,Belvidere,Belvidere,NJ,New Jersey,town,TRUE,34041,Warren
+3405170,Bergenfield,Bergenfield,NJ,New Jersey,borough,TRUE,34003,Bergen
+3405440,Berlin,Berlin,NJ,New Jersey,borough,TRUE,34007,Camden
+3405590,Bernardsville,Bernardsville,NJ,New Jersey,borough,TRUE,34035,Somerset
+3405740,Beverly,Beverly,NJ,New Jersey,city,TRUE,34005,Burlington
+3406025,Blackwells Mills,Blackwells Mills,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3406040,Blackwood,Blackwood,NJ,New Jersey,cdp,FALSE,34007,Camden
+3406130,Blairstown,Blairstown,NJ,New Jersey,cdp,FALSE,34041,Warren
+3406190,Blawenburg,Blawenburg,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3406340,Bloomingdale,Bloomingdale,NJ,New Jersey,borough,TRUE,34031,Passaic
+3406370,Bloomsbury,Bloomsbury,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3406490,Bogota,Bogota,NJ,New Jersey,borough,TRUE,34003,Bergen
+3406610,Boonton,Boonton,NJ,New Jersey,town,TRUE,34027,Morris
+3406670,Bordentown,Bordentown,NJ,New Jersey,city,TRUE,34005,Burlington
+3406790,Bound Brook,Bound Brook,NJ,New Jersey,borough,TRUE,34035,Somerset
+3406970,Bradley Beach,Bradley Beach,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3407000,Bradley Gardens,Bradley Gardens,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3407120,Brainards,Brainards,NJ,New Jersey,cdp,FALSE,34041,Warren
+3407300,Branchville,Branchville,NJ,New Jersey,borough,TRUE,34037,Sussex
+3407360,Brass Castle,Brass Castle,NJ,New Jersey,cdp,FALSE,34041,Warren
+3407570,Bridgeport,Bridgeport,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3407600,Bridgeton,Bridgeton,NJ,New Jersey,city,TRUE,34011,Cumberland
+3407660,Bridgeville,Bridgeville,NJ,New Jersey,cdp,FALSE,34041,Warren
+3407728,Bridgewater Center,Bridgewater Center,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3407750,Brielle,Brielle,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3407810,Brigantine,Brigantine,NJ,New Jersey,city,TRUE,34001,Atlantic
+3408020,Broadway,Broadway,NJ,New Jersey,cdp,FALSE,34041,Warren
+3408110,Brookdale,Brookdale,NJ,New Jersey,cdp,FALSE,34013,Essex
+3408140,Brookfield,Brookfield,NJ,New Jersey,cdp,FALSE,34041,Warren
+3408170,Brooklawn,Brooklawn,NJ,New Jersey,borough,TRUE,34007,Camden
+3408260,Brookside,Brookside,NJ,New Jersey,cdp,FALSE,34027,Morris
+3408455,Browns Mills,Browns Mills,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3408492,Brownville,Brownville,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3408620,Budd Lake,Budd Lake,NJ,New Jersey,cdp,FALSE,34027,Morris
+3408680,Buena,Buena,NJ,New Jersey,borough,TRUE,34001,Atlantic
+3408890,Burleigh,Burleigh,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3408920,Burlington,Burlington,NJ,New Jersey,city,TRUE,34005,Burlington
+3409040,Butler,Butler,NJ,New Jersey,borough,TRUE,34027,Morris
+3409100,Buttzville,Buttzville,NJ,New Jersey,cdp,FALSE,34041,Warren
+3409170,Byram Center,Byram Center,NJ,New Jersey,cdp,FALSE,34037,Sussex
+3409250,Caldwell,Caldwell,NJ,New Jersey,borough,TRUE,34013,Essex
+3409280,Califon,Califon,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3410000,Camden,Camden,NJ,New Jersey,city,TRUE,34007,Camden
+3410270,Cape May,Cape May,NJ,New Jersey,city,TRUE,34009,Cape May
+3410300,Cape May Court House,Cape May Court House,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3410330,Cape May Point,Cape May Point,NJ,New Jersey,borough,TRUE,34009,Cape May
+3410450,Carlls Corner,Carlls Corner,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3410480,Carlstadt,Carlstadt,NJ,New Jersey,borough,TRUE,34003,Bergen
+3410600,Carneys Point,Carneys Point,NJ,New Jersey,cdp,FALSE,34033,Salem
+3410750,Carteret,Carteret,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3411140,Cedar Glen Lakes,Cedar Glen Lakes,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3411155,Cedar Glen West,Cedar Glen West,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3411290,Cedar Knolls,Cedar Knolls,NJ,New Jersey,cdp,FALSE,34027,Morris
+3411410,Cedarville,Cedarville,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3411770,Centre Grove,Centre Grove,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3412100,Chatham,Chatham,NJ,New Jersey,borough,TRUE,34027,Morris
+3412385,Cherry Hill Mall,Cherry Hill Mall,NJ,New Jersey,cdp,FALSE,34007,Camden
+3412550,Chesilhurst,Chesilhurst,NJ,New Jersey,borough,TRUE,34007,Camden
+3412580,Chester,Chester,NJ,New Jersey,borough,TRUE,34027,Morris
+3413360,Clayton,Clayton,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3413395,Clearbrook,Clearbrook,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3413420,Clementon,Clementon,NJ,New Jersey,borough,TRUE,34007,Camden
+3413570,Cliffside Park,Cliffside Park,NJ,New Jersey,borough,TRUE,34003,Bergen
+3413630,Cliffwood Beach,Cliffwood Beach,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3413690,Clifton,Clifton,NJ,New Jersey,city,TRUE,34031,Passaic
+3413720,Clinton,Clinton,NJ,New Jersey,town,TRUE,34019,Hunterdon
+3413810,Closter,Closter,NJ,New Jersey,borough,TRUE,34003,Bergen
+3413990,Clyde,Clyde,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3414230,Collings Lakes,Collings Lakes,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3414260,Collingswood,Collingswood,NJ,New Jersey,borough,TRUE,34007,Camden
+3414350,Cologne,Cologne,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3414380,Colonia,Colonia,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3414590,Columbia,Columbia,NJ,New Jersey,cdp,FALSE,34041,Warren
+3414758,Concordia,Concordia,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3414815,Connecticut Farms,Connecticut Farms,NJ,New Jersey,cdp,FALSE,34039,Union
+3414980,Cookstown,Cookstown,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3415160,Corbin City,Corbin City,NJ,New Jersey,city,TRUE,34001,Atlantic
+3415250,Country Lake Estates,Country Lake Estates,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3415520,Cranbury,Cranbury,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3415610,Crandon Lakes,Crandon Lakes,NJ,New Jersey,cdp,FALSE,34037,Sussex
+3415638,Cranford,Cranford,NJ,New Jersey,cdp,FALSE,34039,Union
+3415730,Cream Ridge,Cream Ridge,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3415820,Cresskill,Cresskill,NJ,New Jersey,borough,TRUE,34003,Bergen
+3415910,Crestwood Village,Crestwood Village,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3416060,Crosswicks,Crosswicks,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3416278,Cumberland-Hesstown,Cumberland-Hesstown,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3416630,Dayton,Dayton,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3416660,Deal,Deal,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3416720,Deans,Deans,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3416960,Deerfield Street,Deerfield Street,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3417200,Delaware,Delaware,NJ,New Jersey,cdp,FALSE,34041,Warren
+3417260,Delaware Park,Delaware Park,NJ,New Jersey,cdp,FALSE,34041,Warren
+3417410,Delmont,Delmont,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3417530,Demarest,Demarest,NJ,New Jersey,borough,TRUE,34003,Bergen
+3417590,Dennisville,Dennisville,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3417815,Diamond Beach,Diamond Beach,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3417890,Dividing Creek,Dividing Creek,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3418010,Dorchester,Dorchester,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3418040,Dorothy,Dorothy,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3418070,Dover,Dover,NJ,New Jersey,town,TRUE,34027,Morris
+3418148,Dover Beaches North,Dover Beaches North,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3418151,Dover Beaches South,Dover Beaches South,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3418400,Dumont,Dumont,NJ,New Jersey,borough,TRUE,34003,Bergen
+3418490,Dunellen,Dunellen,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3418632,Dutch Neck,Dutch Neck,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3419130,East Franklin,East Franklin,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3419150,East Freehold,East Freehold,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3419330,East Millstone,East Millstone,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3419360,East Newark,East Newark,NJ,New Jersey,borough,TRUE,34017,Hudson
+3419390,East Orange,East Orange,NJ,New Jersey,city,TRUE,34013,Essex
+3419490,East Rocky Hill,East Rocky Hill,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3419510,East Rutherford,East Rutherford,NJ,New Jersey,borough,TRUE,34003,Bergen
+3419690,East Vineland,East Vineland,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3419840,Eatontown,Eatontown,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3419900,Echelon,Echelon,NJ,New Jersey,cdp,FALSE,34007,Camden
+3420020,Edgewater,Edgewater,NJ,New Jersey,borough,TRUE,34003,Bergen
+3420350,Egg Harbor City,Egg Harbor City,NJ,New Jersey,city,TRUE,34001,Atlantic
+3421000,Elizabeth,Elizabeth,NJ,New Jersey,city,TRUE,34039,Union
+3421120,Ellisburg,Ellisburg,NJ,New Jersey,cdp,FALSE,34007,Camden
+3421240,Elmer,Elmer,NJ,New Jersey,borough,TRUE,34033,Salem
+3421300,Elmwood Park,Elmwood Park,NJ,New Jersey,borough,TRUE,34003,Bergen
+3421420,Elwood,Elwood,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3421450,Emerson,Emerson,NJ,New Jersey,borough,TRUE,34003,Bergen
+3421473,Encore at Monroe,Encore at Monroe,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3421480,Englewood,Englewood,NJ,New Jersey,city,TRUE,34003,Bergen
+3421510,Englewood Cliffs,Englewood Cliffs,NJ,New Jersey,borough,TRUE,34003,Bergen
+3421540,English Creek,English Creek,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3421570,Englishtown,Englishtown,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3421660,Erma,Erma,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3421840,Essex Fells,Essex Fells,NJ,New Jersey,borough,TRUE,34013,Essex
+3421870,Estell Manor,Estell Manor,NJ,New Jersey,city,TRUE,34001,Atlantic
+3422440,Fair Haven,Fair Haven,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3422470,Fair Lawn,Fair Lawn,NJ,New Jersey,borough,TRUE,34003,Bergen
+3422530,Fairton,Fairton,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3422560,Fairview,Fairview,NJ,New Jersey,borough,TRUE,34003,Bergen
+3422740,Fairview,Fairview,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3422860,Fanwood,Fanwood,NJ,New Jersey,borough,TRUE,34039,Union
+3422890,Far Hills,Far Hills,NJ,New Jersey,borough,TRUE,34035,Somerset
+3422950,Farmingdale,Farmingdale,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3423250,Fieldsboro,Fieldsboro,NJ,New Jersey,borough,TRUE,34005,Burlington
+3423310,Finderne,Finderne,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3423340,Finesville,Finesville,NJ,New Jersey,cdp,FALSE,34041,Warren
+3423610,Flagtown,Flagtown,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3423640,Flanders,Flanders,NJ,New Jersey,cdp,FALSE,34027,Morris
+3423700,Flemington,Flemington,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3423820,Florence,Florence,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3423910,Florham Park,Florham Park,NJ,New Jersey,borough,TRUE,34027,Morris
+3423940,Folsom,Folsom,NJ,New Jersey,borough,TRUE,34001,Atlantic
+3424030,Fords,Fords,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3424180,Forked River,Forked River,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3424285,Forsgate,Forsgate,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3424300,Fort Dix,Fort Dix,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3424360,Fortescue,Fortescue,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3424420,Fort Lee,Fort Lee,NJ,New Jersey,borough,TRUE,34003,Bergen
+3424930,Franklin,Franklin,NJ,New Jersey,borough,TRUE,34037,Sussex
+3424965,Franklin Center,Franklin Center,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3424990,Franklin Lakes,Franklin Lakes,NJ,New Jersey,borough,TRUE,34003,Bergen
+3425020,Franklin Park,Franklin Park,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3425050,Franklinville,Franklinville,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3425200,Freehold,Freehold,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3425350,Frenchtown,Frenchtown,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3425590,Gandys Beach,Gandys Beach,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3425770,Garfield,Garfield,NJ,New Jersey,city,TRUE,34003,Bergen
+3425800,Garwood,Garwood,NJ,New Jersey,borough,TRUE,34039,Union
+3426010,Germania,Germania,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3426070,Gibbsboro,Gibbsboro,NJ,New Jersey,borough,TRUE,34007,Camden
+3426100,Gibbstown,Gibbstown,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3426220,Gillette,Gillette,NJ,New Jersey,cdp,FALSE,34027,Morris
+3426340,Glassboro,Glassboro,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3426520,Glendora,Glendora,NJ,New Jersey,cdp,FALSE,34007,Camden
+3426550,Glen Gardner,Glen Gardner,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3426610,Glen Ridge,Glen Ridge,NJ,New Jersey,borough,TRUE,34013,Essex
+3426640,Glen Rock,Glen Rock,NJ,New Jersey,borough,TRUE,34003,Bergen
+3426820,Gloucester City,Gloucester City,NJ,New Jersey,city,TRUE,34007,Camden
+3426902,Golden Triangle,Golden Triangle,NJ,New Jersey,cdp,FALSE,34007,Camden
+3427030,Goshen,Goshen,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3427060,Gouldtown,Gouldtown,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3427360,Great Meadows,Great Meadows,NJ,New Jersey,cdp,FALSE,34041,Warren
+3427390,Great Notch,Great Notch,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3427840,Green Knoll,Green Knoll,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3427995,Greentree,Greentree,NJ,New Jersey,cdp,FALSE,34007,Camden
+3428020,Green Village,Green Village,NJ,New Jersey,cdp,FALSE,34027,Morris
+3428140,Greenwich,Greenwich,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3428250,Greenwich,Greenwich,NJ,New Jersey,cdp,FALSE,34041,Warren
+3428380,Grenloch,Grenloch,NJ,New Jersey,cdp,FALSE,34007,Camden
+3428470,Griggstown,Griggstown,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3428620,Groveville,Groveville,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3428650,Guttenberg,Guttenberg,NJ,New Jersey,town,TRUE,34017,Hudson
+3428680,Hackensack,Hackensack,NJ,New Jersey,city,TRUE,34003,Bergen
+3428710,Hackettstown,Hackettstown,NJ,New Jersey,town,TRUE,34041,Warren
+3428770,Haddonfield,Haddonfield,NJ,New Jersey,borough,TRUE,34007,Camden
+3428800,Haddon Heights,Haddon Heights,NJ,New Jersey,borough,TRUE,34007,Camden
+3428920,Hainesburg,Hainesburg,NJ,New Jersey,cdp,FALSE,34041,Warren
+3429070,Haledon,Haledon,NJ,New Jersey,borough,TRUE,34031,Passaic
+3429220,Hamburg,Hamburg,NJ,New Jersey,borough,TRUE,34037,Sussex
+3429370,Hamilton Square,Hamilton Square,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3429430,Hammonton,Hammonton,NJ,New Jersey,town,TRUE,34001,Atlantic
+3429460,Hampton,Hampton,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3429520,Hancocks Bridge,Hancocks Bridge,NJ,New Jersey,cdp,FALSE,34033,Salem
+3429940,Harlingen,Harlingen,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3430060,Harmony,Harmony,NJ,New Jersey,cdp,FALSE,34041,Warren
+3430150,Harrington Park,Harrington Park,NJ,New Jersey,borough,TRUE,34003,Bergen
+3430210,Harrison,Harrison,NJ,New Jersey,town,TRUE,34017,Hudson
+3430270,Harrisonville,Harrisonville,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3430390,Harvey Cedars,Harvey Cedars,NJ,New Jersey,borough,TRUE,34029,Ocean
+3430420,Hasbrouck Heights,Hasbrouck Heights,NJ,New Jersey,borough,TRUE,34003,Bergen
+3430540,Haworth,Haworth,NJ,New Jersey,borough,TRUE,34003,Bergen
+3430570,Hawthorne,Hawthorne,NJ,New Jersey,borough,TRUE,34031,Passaic
+3430738,Heathcote,Heathcote,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3430810,Heislerville,Heislerville,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3430840,Helmetta,Helmetta,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3431110,Hewitt,Hewitt,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3431170,Hibernia,Hibernia,NJ,New Jersey,cdp,FALSE,34027,Morris
+3431320,High Bridge,High Bridge,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3431410,Highland Lakes,Highland Lakes,NJ,New Jersey,cdp,FALSE,34037,Sussex
+3431470,Highland Park,Highland Park,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3431500,Highlands,Highlands,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3431620,Hightstown,Hightstown,NJ,New Jersey,borough,TRUE,34021,Mercer
+3431880,Hillsborough,Hillsborough,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3431920,Hillsdale,Hillsdale,NJ,New Jersey,borough,TRUE,34003,Bergen
+3432220,Hi-Nella,Hi-Nella,NJ,New Jersey,borough,TRUE,34007,Camden
+3432250,Hoboken,Hoboken,NJ,New Jersey,city,TRUE,34017,Hudson
+3432310,Ho-Ho-Kus,Ho-Ho-Kus,NJ,New Jersey,borough,TRUE,34003,Bergen
+3432415,Holiday City-Berkeley,Holiday City-Berkeley,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3432418,Holiday City South,Holiday City South,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3432424,Holiday Heights,Holiday Heights,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3432910,Hopatcong,Hopatcong,NJ,New Jersey,borough,TRUE,34037,Sussex
+3433030,Hope,Hope,NJ,New Jersey,cdp,FALSE,34041,Warren
+3433090,Hopelawn,Hopelawn,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3433150,Hopewell,Hopewell,NJ,New Jersey,borough,TRUE,34021,Mercer
+3433690,Hutchinson,Hutchinson,NJ,New Jersey,cdp,FALSE,34041,Warren
+3434200,Interlaken,Interlaken,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3434470,Iselin,Iselin,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3434530,Island Heights,Island Heights,NJ,New Jersey,borough,TRUE,34029,Ocean
+3434890,Jamesburg,Jamesburg,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3436000,Jersey City,Jersey City,NJ,New Jersey,city,TRUE,34017,Hudson
+3436120,Jobstown,Jobstown,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3436150,Johnsonburg,Johnsonburg,NJ,New Jersey,cdp,FALSE,34041,Warren
+3436300,Juliustown,Juliustown,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3436480,Keansburg,Keansburg,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3436484,Kean University,Kean University,NJ,New Jersey,cdp,FALSE,34039,Union
+3436510,Kearny,Kearny,NJ,New Jersey,town,TRUE,34017,Hudson
+3436570,Keasbey,Keasbey,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3436660,Kendall Park,Kendall Park,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3436690,Kenilworth,Kenilworth,NJ,New Jersey,borough,TRUE,34039,Union
+3436720,Kenvil,Kenvil,NJ,New Jersey,cdp,FALSE,34027,Morris
+3436810,Keyport,Keyport,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3436930,Kingston,Kingston,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3436960,Kingston Estates,Kingston Estates,NJ,New Jersey,cdp,FALSE,34007,Camden
+3437110,Kinnelon,Kinnelon,NJ,New Jersey,borough,TRUE,34027,Morris
+3437560,Lake Como,Lake Como,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3437680,Lake Hiawatha,Lake Hiawatha,NJ,New Jersey,cdp,FALSE,34027,Morris
+3437710,Lake Hopatcong,Lake Hopatcong,NJ,New Jersey,cdp,FALSE,34027,Morris
+3437770,Lakehurst,Lakehurst,NJ,New Jersey,borough,TRUE,34029,Ocean
+3438040,Lake Mohawk,Lake Mohawk,NJ,New Jersey,cdp,FALSE,34037,Sussex
+3438296,Lakeside-Beebe Run,Lakeside-Beebe Run,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3438430,Lake Telemark,Lake Telemark,NJ,New Jersey,cdp,FALSE,34027,Morris
+3438580,Lakewood,Lakewood,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3438610,Lambertville,Lambertville,NJ,New Jersey,city,TRUE,34019,Hunterdon
+3438670,Lamington,Lamington,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3438700,Landing,Landing,NJ,New Jersey,cdp,FALSE,34027,Morris
+3439045,Laurel Heights,Laurel Heights,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3439120,Laurel Lake,Laurel Lake,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3439210,Laurel Springs,Laurel Springs,NJ,New Jersey,borough,TRUE,34007,Camden
+3439360,Laurence Harbor,Laurence Harbor,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3439390,Lavallette,Lavallette,NJ,New Jersey,borough,TRUE,34029,Ocean
+3439420,Lawnside,Lawnside,NJ,New Jersey,borough,TRUE,34007,Camden
+3439570,Lawrenceville,Lawrenceville,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3439600,Layton,Layton,NJ,New Jersey,cdp,FALSE,34037,Sussex
+3439630,Lebanon,Lebanon,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3439750,Ledgewood,Ledgewood,NJ,New Jersey,cdp,FALSE,34027,Morris
+3439810,Leeds Point,Leeds Point,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3439870,Leesburg,Leesburg,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3439883,Leisure Knoll,Leisure Knoll,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3439885,Leisuretowne,Leisuretowne,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3439900,Leisure Village,Leisure Village,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3439910,Leisure Village East,Leisure Village East,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3439916,Leisure Village West,Leisure Village West,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3439990,Leonardo,Leonardo,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3440020,Leonia,Leonia,NJ,New Jersey,borough,TRUE,34003,Bergen
+3440140,Liberty Corner,Liberty Corner,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3440290,Lincoln Park,Lincoln Park,NJ,New Jersey,borough,TRUE,34027,Morris
+3440320,Lincroft,Lincroft,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3440350,Linden,Linden,NJ,New Jersey,city,TRUE,34039,Union
+3440440,Lindenwold,Lindenwold,NJ,New Jersey,borough,TRUE,34007,Camden
+3440530,Linwood,Linwood,NJ,New Jersey,city,TRUE,34001,Atlantic
+3440680,Little Ferry,Little Ferry,NJ,New Jersey,borough,TRUE,34003,Bergen
+3440770,Little Silver,Little Silver,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3440990,Llewellyn Park,Llewellyn Park,NJ,New Jersey,cdp,FALSE,34013,Essex
+3441010,Loch Arbour,Loch Arbour,NJ,New Jersey,village,TRUE,34025,Monmouth
+3441100,Lodi,Lodi,NJ,New Jersey,borough,TRUE,34003,Bergen
+3441310,Long Branch,Long Branch,NJ,New Jersey,city,TRUE,34025,Monmouth
+3441370,Longport,Longport,NJ,New Jersey,borough,TRUE,34001,Atlantic
+3441400,Long Valley,Long Valley,NJ,New Jersey,cdp,FALSE,34027,Morris
+3441495,Lopatcong Overlook,Lopatcong Overlook,NJ,New Jersey,cdp,FALSE,34041,Warren
+3441700,Lower Berkshire Valley,Lower Berkshire Valley,NJ,New Jersey,cdp,FALSE,34027,Morris
+3442180,Lyons,Lyons,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3442390,McGuire AFB,McGuire AFB,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3442420,McKee City,McKee City,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3442450,Macopin,Macopin,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3442510,Madison,Madison,NJ,New Jersey,borough,TRUE,34027,Morris
+3442540,Madison Park,Madison Park,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3442630,Magnolia,Magnolia,NJ,New Jersey,borough,TRUE,34007,Camden
+3442840,Malaga,Malaga,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3442930,Manahawkin,Manahawkin,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3443050,Manasquan,Manasquan,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3443380,Mantoloking,Mantoloking,NJ,New Jersey,borough,TRUE,34029,Ocean
+3443620,Manville,Manville,NJ,New Jersey,borough,TRUE,34035,Somerset
+3443890,Margate City,Margate City,NJ,New Jersey,city,TRUE,34001,Atlantic
+3443980,Marksboro,Marksboro,NJ,New Jersey,cdp,FALSE,34041,Warren
+3444010,Marlboro,Marlboro,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3444100,Marlton,Marlton,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3444280,Marmora,Marmora,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3444345,Marshallville,Marshallville,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3444430,Martinsville,Martinsville,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3444520,Matawan,Matawan,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3444670,Mauricetown,Mauricetown,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3444820,Mays Landing,Mays Landing,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3444880,Maywood,Maywood,NJ,New Jersey,borough,TRUE,34003,Bergen
+3445210,Medford Lakes,Medford Lakes,NJ,New Jersey,borough,TRUE,34005,Burlington
+3445330,Mendham,Mendham,NJ,New Jersey,borough,TRUE,34027,Morris
+3445450,Menlo Park Terrace,Menlo Park Terrace,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3445480,Mercerville,Mercerville,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3445510,Merchantville,Merchantville,NJ,New Jersey,borough,TRUE,34007,Camden
+3445690,Metuchen,Metuchen,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3445780,Mickleton,Mickleton,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3445870,Middlebush,Middlebush,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3445900,Middlesex,Middlesex,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3446110,Midland Park,Midland Park,NJ,New Jersey,borough,TRUE,34003,Bergen
+3446260,Milford,Milford,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3446470,Millington,Millington,NJ,New Jersey,cdp,FALSE,34027,Morris
+3446590,Millstone,Millstone,NJ,New Jersey,borough,TRUE,34035,Somerset
+3446620,Milltown,Milltown,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3446680,Millville,Millville,NJ,New Jersey,city,TRUE,34011,Cumberland
+3446710,Milmay,Milmay,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3446980,Mizpah,Mizpah,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3447006,Money Island,Money Island,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3447130,Monmouth Beach,Monmouth Beach,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3447190,Monmouth Junction,Monmouth Junction,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3447380,Monroe Manor,Monroe Manor,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3447524,Montclair State University,Montclair State University,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3447610,Montvale,Montvale,NJ,New Jersey,borough,TRUE,34003,Bergen
+3447700,Moonachie,Moonachie,NJ,New Jersey,borough,TRUE,34003,Bergen
+3447895,Moorestown-Lenola,Moorestown-Lenola,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3448030,Morganville,Morganville,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3448210,Morris Plains,Morris Plains,NJ,New Jersey,borough,TRUE,34027,Morris
+3448300,Morristown,Morristown,NJ,New Jersey,town,TRUE,34027,Morris
+3448450,Mountain Lake,Mountain Lake,NJ,New Jersey,cdp,FALSE,34041,Warren
+3448480,Mountain Lakes,Mountain Lakes,NJ,New Jersey,borough,TRUE,34027,Morris
+3448510,Mountainside,Mountainside,NJ,New Jersey,borough,TRUE,34039,Union
+3448690,Mount Arlington,Mount Arlington,NJ,New Jersey,borough,TRUE,34027,Morris
+3448750,Mount Ephraim,Mount Ephraim,NJ,New Jersey,borough,TRUE,34007,Camden
+3448840,Mount Hermon,Mount Hermon,NJ,New Jersey,cdp,FALSE,34041,Warren
+3448930,Mount Hope,Mount Hope,NJ,New Jersey,cdp,FALSE,34027,Morris
+3449200,Mount Royal,Mount Royal,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3449290,Mount Tabor,Mount Tabor,NJ,New Jersey,cdp,FALSE,34027,Morris
+3449440,Mullica Hill,Mullica Hill,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3449560,Mystic Island,Mystic Island,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3449680,National Park,National Park,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3449740,Navesink,Navesink,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3449920,Neptune City,Neptune City,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3450010,Nesco,Nesco,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3450040,Neshanic,Neshanic,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3450100,Neshanic Station,Neshanic Station,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3450130,Netcong,Netcong,NJ,New Jersey,borough,TRUE,34027,Morris
+3451000,Newark,Newark,NJ,New Jersey,city,TRUE,34013,Essex
+3451210,New Brunswick,New Brunswick,NJ,New Jersey,city,TRUE,34023,Middlesex
+3451360,New Egypt,New Egypt,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3451390,Newfield,Newfield,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3451420,Newfoundland,Newfoundland,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3451450,New Gretna,New Gretna,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3451660,New Milford,New Milford,NJ,New Jersey,borough,TRUE,34003,Bergen
+3451750,Newport,Newport,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3451810,New Providence,New Providence,NJ,New Jersey,borough,TRUE,34039,Union
+3451930,Newton,Newton,NJ,New Jersey,town,TRUE,34037,Sussex
+3451990,Newtonville,Newtonville,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3452020,New Vernon,New Vernon,NJ,New Jersey,cdp,FALSE,34027,Morris
+3452050,New Village,New Village,NJ,New Jersey,cdp,FALSE,34041,Warren
+3452320,North Arlington,North Arlington,NJ,New Jersey,borough,TRUE,34003,Bergen
+3452410,North Beach Haven,North Beach Haven,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3452620,North Caldwell,North Caldwell,NJ,New Jersey,borough,TRUE,34013,Essex
+3452650,North Cape May,North Cape May,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3452950,Northfield,Northfield,NJ,New Jersey,city,TRUE,34001,Atlantic
+3453040,North Haledon,North Haledon,NJ,New Jersey,borough,TRUE,34031,Passaic
+3453205,North Middletown,North Middletown,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3453280,North Plainfield,North Plainfield,NJ,New Jersey,borough,TRUE,34035,Somerset
+3453430,Northvale,Northvale,NJ,New Jersey,borough,TRUE,34003,Bergen
+3453490,North Wildwood,North Wildwood,NJ,New Jersey,city,TRUE,34009,Cape May
+3453610,Norwood,Norwood,NJ,New Jersey,borough,TRUE,34003,Bergen
+3453790,Oakhurst,Oakhurst,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3453850,Oakland,Oakland,NJ,New Jersey,borough,TRUE,34003,Bergen
+3453880,Oaklyn,Oaklyn,NJ,New Jersey,borough,TRUE,34007,Camden
+3453910,Oak Ridge,Oak Ridge,NJ,New Jersey,cdp,FALSE,34027,Morris
+3454060,Oak Valley,Oak Valley,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3454315,Ocean Acres,Ocean Acres,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3454360,Ocean City,Ocean City,NJ,New Jersey,city,TRUE,34009,Cape May
+3454450,Ocean Gate,Ocean Gate,NJ,New Jersey,borough,TRUE,34029,Ocean
+3454480,Ocean Grove,Ocean Grove,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3454570,Oceanport,Oceanport,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3454600,Ocean View,Ocean View,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3454630,Oceanville,Oceanville,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3454660,Ogdensburg,Ogdensburg,NJ,New Jersey,borough,TRUE,34037,Sussex
+3454690,Old Bridge,Old Bridge,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3454870,Old Tappan,Old Tappan,NJ,New Jersey,borough,TRUE,34003,Bergen
+3454900,Oldwick,Oldwick,NJ,New Jersey,cdp,FALSE,34019,Hunterdon
+3454960,Olivet,Olivet,NJ,New Jersey,cdp,FALSE,34033,Salem
+3454990,Oradell,Oradell,NJ,New Jersey,borough,TRUE,34003,Bergen
+3455320,Othello,Othello,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3455500,Oxford,Oxford,NJ,New Jersey,cdp,FALSE,34041,Warren
+3455620,Packanack Lake,Packanack Lake,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3455710,Palermo,Palermo,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3455770,Palisades Park,Palisades Park,NJ,New Jersey,borough,TRUE,34003,Bergen
+3455800,Palmyra,Palmyra,NJ,New Jersey,borough,TRUE,34005,Burlington
+3455895,Panther Valley,Panther Valley,NJ,New Jersey,cdp,FALSE,34041,Warren
+3455950,Paramus,Paramus,NJ,New Jersey,borough,TRUE,34003,Bergen
+3456130,Park Ridge,Park Ridge,NJ,New Jersey,borough,TRUE,34003,Bergen
+3456430,Parsippany,Parsippany,NJ,New Jersey,cdp,FALSE,34027,Morris
+3456550,Passaic,Passaic,NJ,New Jersey,city,TRUE,34031,Passaic
+3457000,Paterson,Paterson,NJ,New Jersey,city,TRUE,34031,Passaic
+3457150,Paulsboro,Paulsboro,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3457300,Peapack and Gladstone,Peapack and Gladstone,NJ,New Jersey,borough,TRUE,34035,Somerset
+3457360,Pedricktown,Pedricktown,NJ,New Jersey,cdp,FALSE,34033,Salem
+3457480,Pemberton,Pemberton,NJ,New Jersey,borough,TRUE,34005,Burlington
+3457540,Pemberton Heights,Pemberton Heights,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3457600,Pennington,Pennington,NJ,New Jersey,borough,TRUE,34021,Mercer
+3457750,Penns Grove,Penns Grove,NJ,New Jersey,borough,TRUE,34033,Salem
+3457840,Pennsville,Pennsville,NJ,New Jersey,cdp,FALSE,34033,Salem
+3458200,Perth Amboy,Perth Amboy,NJ,New Jersey,city,TRUE,34023,Middlesex
+3458350,Phillipsburg,Phillipsburg,NJ,New Jersey,town,TRUE,34041,Warren
+3458590,Pine Beach,Pine Beach,NJ,New Jersey,borough,TRUE,34029,Ocean
+3458650,Pine Brook,Pine Brook,NJ,New Jersey,cdp,FALSE,34027,Morris
+3458770,Pine Hill,Pine Hill,NJ,New Jersey,borough,TRUE,34007,Camden
+3458830,Pine Lake Park,Pine Lake Park,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3458852,Pine Ridge at Crestwood,Pine Ridge at Crestwood,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3458860,Pines Lake,Pines Lake,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3459070,Pitman,Pitman,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3459190,Plainfield,Plainfield,NJ,New Jersey,city,TRUE,34039,Union
+3459285,Plainsboro Center,Plainsboro Center,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3459385,Pleasantdale,Pleasantdale,NJ,New Jersey,cdp,FALSE,34013,Essex
+3459500,Pleasant Plains,Pleasant Plains,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3459640,Pleasantville,Pleasantville,NJ,New Jersey,city,TRUE,34001,Atlantic
+3459730,Pluckemin,Pluckemin,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3459880,Point Pleasant,Point Pleasant,NJ,New Jersey,borough,TRUE,34029,Ocean
+3459910,Point Pleasant Beach,Point Pleasant Beach,NJ,New Jersey,borough,TRUE,34029,Ocean
+3460030,Pomona,Pomona,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3460090,Pompton Lakes,Pompton Lakes,NJ,New Jersey,borough,TRUE,34031,Passaic
+3460120,Pompton Plains,Pompton Plains,NJ,New Jersey,cdp,FALSE,34027,Morris
+3460210,Port Colden,Port Colden,NJ,New Jersey,cdp,FALSE,34041,Warren
+3460240,Port Elizabeth,Port Elizabeth,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3460360,Port Monmouth,Port Monmouth,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3460390,Port Morris,Port Morris,NJ,New Jersey,cdp,FALSE,34027,Morris
+3460450,Port Murray,Port Murray,NJ,New Jersey,cdp,FALSE,34041,Warren
+3460510,Port Norris,Port Norris,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3460540,Port Reading,Port Reading,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3460600,Port Republic,Port Republic,NJ,New Jersey,city,TRUE,34001,Atlantic
+3460750,Pottersville,Pottersville,NJ,New Jersey,cdp,FALSE,34019,Hunterdon
+3460810,Preakness,Preakness,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3460840,Presidential Lakes Estates,Presidential Lakes Estates,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3460900,Princeton,Princeton,NJ,New Jersey,balance,FALSE,34021,Mercer
+3460960,Princeton Junction,Princeton Junction,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3460975,Princeton Meadows,Princeton Meadows,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3461170,Prospect Park,Prospect Park,NJ,New Jersey,borough,TRUE,34031,Passaic
+3461440,Quinton,Quinton,NJ,New Jersey,cdp,FALSE,34033,Salem
+3461530,Rahway,Rahway,NJ,New Jersey,city,TRUE,34039,Union
+3461560,Rainbow Lakes,Rainbow Lakes,NJ,New Jersey,cdp,FALSE,34027,Morris
+3461632,Ramapo College of New Jersey,Ramapo College of New Jersey,NJ,New Jersey,cdp,FALSE,34003,Bergen
+3461650,Ramblewood,Ramblewood,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3461680,Ramsey,Ramsey,NJ,New Jersey,borough,TRUE,34003,Bergen
+3461725,Ramtown,Ramtown,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3461980,Raritan,Raritan,NJ,New Jersey,borough,TRUE,34035,Somerset
+3462430,Red Bank,Red Bank,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3462585,Regency at Monroe,Regency at Monroe,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3462605,Renaissance at Monroe,Renaissance at Monroe,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3462790,Richland,Richland,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3462820,Richwood,Richwood,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3462910,Ridgefield,Ridgefield,NJ,New Jersey,borough,TRUE,34003,Bergen
+3462940,Ridgefield Park,Ridgefield Park,NJ,New Jersey,village,TRUE,34003,Bergen
+3463000,Ridgewood,Ridgewood,NJ,New Jersey,village,TRUE,34003,Bergen
+3463120,Ringoes,Ringoes,NJ,New Jersey,cdp,FALSE,34019,Hunterdon
+3463150,Ringwood,Ringwood,NJ,New Jersey,borough,TRUE,34031,Passaic
+3463180,Rio Grande,Rio Grande,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3463300,Riverdale,Riverdale,NJ,New Jersey,borough,TRUE,34027,Morris
+3463360,River Edge,River Edge,NJ,New Jersey,borough,TRUE,34003,Bergen
+3463660,Riverton,Riverton,NJ,New Jersey,borough,TRUE,34005,Burlington
+3463810,Roadstown,Roadstown,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3463858,Robbinsville Center,Robbinsville Center,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3463900,Robertsville,Robertsville,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3464050,Rockaway,Rockaway,NJ,New Jersey,borough,TRUE,34027,Morris
+3464170,Rockleigh,Rockleigh,NJ,New Jersey,borough,TRUE,34003,Bergen
+3464320,Rocky Hill,Rocky Hill,NJ,New Jersey,borough,TRUE,34035,Somerset
+3464350,Roebling,Roebling,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3464410,Roosevelt,Roosevelt,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3464590,Roseland,Roseland,NJ,New Jersey,borough,TRUE,34013,Essex
+3464620,Roselle,Roselle,NJ,New Jersey,borough,TRUE,34039,Union
+3464650,Roselle Park,Roselle Park,NJ,New Jersey,borough,TRUE,34039,Union
+3464740,Rosenhayn,Rosenhayn,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3464860,Ross Corner,Ross Corner,NJ,New Jersey,cdp,FALSE,34037,Sussex
+3464865,Rossmoor,Rossmoor,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3465130,Rumson,Rumson,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3465160,Runnemede,Runnemede,NJ,New Jersey,borough,TRUE,34007,Camden
+3465249,Rutgers University-Busch Campus,Rutgers University-Busch Campus,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3465260,Rutgers University-Livingston Campus,Rutgers University-Livingston Campus,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3465280,Rutherford,Rutherford,NJ,New Jersey,borough,TRUE,34003,Bergen
+3465400,Saddle River,Saddle River,NJ,New Jersey,borough,TRUE,34003,Bergen
+3465490,Salem,Salem,NJ,New Jersey,city,TRUE,34033,Salem
+3465790,Sayreville,Sayreville,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3466240,Sea Bright,Sea Bright,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3466300,Seabrook Farms,Seabrook Farms,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3466330,Sea Girt,Sea Girt,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3466390,Sea Isle City,Sea Isle City,NJ,New Jersey,city,TRUE,34009,Cape May
+3466450,Seaside Heights,Seaside Heights,NJ,New Jersey,borough,TRUE,34029,Ocean
+3466480,Seaside Park,Seaside Park,NJ,New Jersey,borough,TRUE,34029,Ocean
+3466540,Seaville,Seaville,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3466570,Secaucus,Secaucus,NJ,New Jersey,town,TRUE,34017,Hudson
+3466615,Seeley,Seeley,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3466720,Sewaren,Sewaren,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3466750,Sewell,Sewell,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3466840,Shark River Hills,Shark River Hills,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3466970,Sheppards Mill,Sheppards Mill,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3467020,Shiloh,Shiloh,NJ,New Jersey,borough,TRUE,34011,Cumberland
+3467110,Ship Bottom,Ship Bottom,NJ,New Jersey,borough,TRUE,34029,Ocean
+3467320,Short Hills,Short Hills,NJ,New Jersey,cdp,FALSE,34013,Essex
+3467350,Shrewsbury,Shrewsbury,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3467470,Sicklerville,Sicklerville,NJ,New Jersey,cdp,FALSE,34007,Camden
+3467583,Silver Lake,Silver Lake,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3467590,Silver Lake,Silver Lake,NJ,New Jersey,cdp,FALSE,34013,Essex
+3467650,Silver Lake,Silver Lake,NJ,New Jersey,cdp,FALSE,34041,Warren
+3467665,Silver Ridge,Silver Ridge,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3467770,Singac,Singac,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3467820,Six Mile Run,Six Mile Run,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3467860,Skillman,Skillman,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3468190,Smithville,Smithville,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3468340,Somerdale,Somerdale,NJ,New Jersey,borough,TRUE,34007,Camden
+3468370,Somerset,Somerset,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3468430,Somers Point,Somers Point,NJ,New Jersey,city,TRUE,34001,Atlantic
+3468460,Somerville,Somerville,NJ,New Jersey,borough,TRUE,34035,Somerset
+3468550,South Amboy,South Amboy,NJ,New Jersey,city,TRUE,34023,Middlesex
+3468730,South Bound Brook,South Bound Brook,NJ,New Jersey,borough,TRUE,34035,Somerset
+3468850,South Dennis,South Dennis,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3469390,South Plainfield,South Plainfield,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3469420,South River,South River,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3469480,South Seaville,South Seaville,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3469510,South Toms River,South Toms River,NJ,New Jersey,borough,TRUE,34029,Ocean
+3469810,Spotswood,Spotswood,NJ,New Jersey,borough,TRUE,34023,Middlesex
+3469900,Springdale,Springdale,NJ,New Jersey,cdp,FALSE,34007,Camden
+3470018,Springfield,Springfield,NJ,New Jersey,cdp,FALSE,34039,Union
+3470110,Spring Lake,Spring Lake,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3470140,Spring Lake Heights,Spring Lake Heights,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3470380,Stanhope,Stanhope,NJ,New Jersey,borough,TRUE,34037,Sussex
+3470800,Stewartsville,Stewartsville,NJ,New Jersey,cdp,FALSE,34041,Warren
+3470920,Stirling,Stirling,NJ,New Jersey,cdp,FALSE,34027,Morris
+3470980,Stockton,Stockton,NJ,New Jersey,borough,TRUE,34019,Hunterdon
+3470984,Stockton University,Stockton University,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3470987,Stonebridge,Stonebridge,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3471010,Stone Harbor,Stone Harbor,NJ,New Jersey,borough,TRUE,34009,Cape May
+3471220,Stratford,Stratford,NJ,New Jersey,borough,TRUE,34007,Camden
+3471250,Strathmere,Strathmere,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3471280,Strathmore,Strathmore,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3471370,Succasunna,Succasunna,NJ,New Jersey,cdp,FALSE,34027,Morris
+3471430,Summit,Summit,NJ,New Jersey,city,TRUE,34039,Union
+3471628,Sunset Lake,Sunset Lake,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3471640,Surf City,Surf City,NJ,New Jersey,borough,TRUE,34029,Ocean
+3471670,Sussex,Sussex,NJ,New Jersey,borough,TRUE,34037,Sussex
+3471850,Swedesboro,Swedesboro,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3471880,Sweetwater,Sweetwater,NJ,New Jersey,cdp,FALSE,34001,Atlantic
+3472240,Tavistock,Tavistock,NJ,New Jersey,borough,TRUE,34007,Camden
+3472420,Tenafly,Tenafly,NJ,New Jersey,borough,TRUE,34003,Bergen
+3472435,Ten Mile Run,Ten Mile Run,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3472480,Teterboro,Teterboro,NJ,New Jersey,borough,TRUE,34003,Bergen
+3472580,The College of New Jersey,The College of New Jersey,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3472635,The Hills,The Hills,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3472726,The Ponds,The Ponds,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3472810,Thorofare,Thorofare,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3472870,Three Bridges,Three Bridges,NJ,New Jersey,cdp,FALSE,34019,Hunterdon
+3473020,Tinton Falls,Tinton Falls,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3473050,Titusville,Titusville,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3473110,Toms River,Toms River,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3473140,Totowa,Totowa,NJ,New Jersey,borough,TRUE,34031,Passaic
+3473170,Towaco,Towaco,NJ,New Jersey,cdp,FALSE,34027,Morris
+3474000,Trenton,Trenton,NJ,New Jersey,city,TRUE,34021,Mercer
+3474150,Troy Hills,Troy Hills,NJ,New Jersey,cdp,FALSE,34027,Morris
+3474180,Tuckahoe,Tuckahoe,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3474210,Tuckerton,Tuckerton,NJ,New Jersey,borough,TRUE,34029,Ocean
+3474270,Turnersville,Turnersville,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3474330,Twin Rivers,Twin Rivers,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3474478,Union,Union,NJ,New Jersey,cdp,FALSE,34039,Union
+3474540,Union Beach,Union Beach,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3474630,Union City,Union City,NJ,New Jersey,city,TRUE,34017,Hudson
+3474930,Upper Greenwood Lake,Upper Greenwood Lake,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3475020,Upper Montclair,Upper Montclair,NJ,New Jersey,cdp,FALSE,34013,Essex
+3475120,Upper Pohatcong,Upper Pohatcong,NJ,New Jersey,cdp,FALSE,34041,Warren
+3475140,Upper Saddle River,Upper Saddle River,NJ,New Jersey,borough,TRUE,34003,Bergen
+3475145,Upper Stewartsville,Upper Stewartsville,NJ,New Jersey,cdp,FALSE,34041,Warren
+3475590,Vauxhall,Vauxhall,NJ,New Jersey,cdp,FALSE,34039,Union
+3475620,Ventnor City,Ventnor City,NJ,New Jersey,city,TRUE,34001,Atlantic
+3475745,Vernon Center,Vernon Center,NJ,New Jersey,cdp,FALSE,34037,Sussex
+3475750,Vernon Valley,Vernon Valley,NJ,New Jersey,cdp,FALSE,34037,Sussex
+3475890,Victory Gardens,Victory Gardens,NJ,New Jersey,borough,TRUE,34027,Morris
+3475920,Victory Lakes,Victory Lakes,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3475950,Vienna,Vienna,NJ,New Jersey,cdp,FALSE,34041,Warren
+3476010,Villas,Villas,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3476040,Vincentown,Vincentown,NJ,New Jersey,cdp,FALSE,34005,Burlington
+3476070,Vineland,Vineland,NJ,New Jersey,city,TRUE,34011,Cumberland
+3476107,Vista Center,Vista Center,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3476250,Voorhees,Voorhees,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3476400,Waldwick,Waldwick,NJ,New Jersey,borough,TRUE,34003,Bergen
+3476490,Wallington,Wallington,NJ,New Jersey,borough,TRUE,34003,Bergen
+3476700,Wanamassa,Wanamassa,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3476730,Wanaque,Wanaque,NJ,New Jersey,borough,TRUE,34031,Passaic
+3476820,Waretown,Waretown,NJ,New Jersey,cdp,FALSE,34029,Ocean
+3477270,Washington,Washington,NJ,New Jersey,borough,TRUE,34041,Warren
+3477330,Washington Crossing,Washington Crossing,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3477600,Watchung,Watchung,NJ,New Jersey,borough,TRUE,34035,Somerset
+3477750,Watsessing,Watsessing,NJ,New Jersey,cdp,FALSE,34013,Essex
+3478110,Wenonah,Wenonah,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3478350,West Belmar,West Belmar,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3478410,West Berlin,West Berlin,NJ,New Jersey,cdp,FALSE,34007,Camden
+3478530,West Cape May,West Cape May,NJ,New Jersey,borough,TRUE,34009,Cape May
+3479040,Westfield,Westfield,NJ,New Jersey,town,TRUE,34039,Union
+3479100,West Freehold,West Freehold,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3479310,West Long Branch,West Long Branch,NJ,New Jersey,borough,TRUE,34025,Monmouth
+3479520,Westmont,Westmont,NJ,New Jersey,cdp,FALSE,34007,Camden
+3479610,West New York,West New York,NJ,New Jersey,town,TRUE,34017,Hudson
+3479715,Weston,Weston,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3479810,West Park,West Park,NJ,New Jersey,cdp,FALSE,34011,Cumberland
+3480120,Westville,Westville,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3480210,West Wildwood,West Wildwood,NJ,New Jersey,borough,TRUE,34009,Cape May
+3480270,Westwood,Westwood,NJ,New Jersey,borough,TRUE,34003,Bergen
+3480390,Wharton,Wharton,NJ,New Jersey,borough,TRUE,34027,Morris
+3480540,Whippany,Whippany,NJ,New Jersey,cdp,FALSE,34027,Morris
+3480630,White Horse,White Horse,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3480720,White House Station,White House Station,NJ,New Jersey,cdp,FALSE,34019,Hunterdon
+3480750,White Meadow Lake,White Meadow Lake,NJ,New Jersey,cdp,FALSE,34027,Morris
+3480840,Whitesboro,Whitesboro,NJ,New Jersey,cdp,FALSE,34009,Cape May
+3481042,Whittingham,Whittingham,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3481170,Wildwood,Wildwood,NJ,New Jersey,city,TRUE,34009,Cape May
+3481200,Wildwood Crest,Wildwood Crest,NJ,New Jersey,borough,TRUE,34009,Cape May
+3481365,William Paterson University of New Jersey,William Paterson University of New Jersey,NJ,New Jersey,cdp,FALSE,34031,Passaic
+3481380,Williamstown,Williamstown,NJ,New Jersey,cdp,FALSE,34015,Gloucester
+3481620,Windsor,Windsor,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3481890,Woodbine,Woodbine,NJ,New Jersey,borough,TRUE,34009,Cape May
+3481950,Woodbridge,Woodbridge,NJ,New Jersey,cdp,FALSE,34023,Middlesex
+3482120,Woodbury,Woodbury,NJ,New Jersey,city,TRUE,34015,Gloucester
+3482180,Woodbury Heights,Woodbury Heights,NJ,New Jersey,borough,TRUE,34015,Gloucester
+3482300,Woodcliff Lake,Woodcliff Lake,NJ,New Jersey,borough,TRUE,34003,Bergen
+3482423,Woodland Park,Woodland Park,NJ,New Jersey,borough,TRUE,34031,Passaic
+3482450,Woodlynne,Woodlynne,NJ,New Jersey,borough,TRUE,34007,Camden
+3482570,Wood-Ridge,Wood-Ridge,NJ,New Jersey,borough,TRUE,34003,Bergen
+3482720,Woodstown,Woodstown,NJ,New Jersey,borough,TRUE,34033,Salem
+3482960,Wrightstown,Wrightstown,NJ,New Jersey,borough,TRUE,34005,Burlington
+3483170,Yardville,Yardville,NJ,New Jersey,cdp,FALSE,34021,Mercer
+3483245,Yorketown,Yorketown,NJ,New Jersey,cdp,FALSE,34025,Monmouth
+3483290,Zarephath,Zarephath,NJ,New Jersey,cdp,FALSE,34035,Somerset
+3400108710,Buena Vista,Buena Vista,NJ,New Jersey,township,FALSE,34001,Atlantic
+3400120290,Egg Harbor,Egg Harbor,NJ,New Jersey,township,FALSE,34001,Atlantic
+3400125560,Galloway,Galloway,NJ,New Jersey,township,FALSE,34001,Atlantic
+3400129280,Hamilton,Hamilton,NJ,New Jersey,township,FALSE,34001,Atlantic
+3400149410,Mullica,Mullica,NJ,New Jersey,township,FALSE,34001,Atlantic
+3400180330,Weymouth,Weymouth,NJ,New Jersey,township,FALSE,34001,Atlantic
+3400342090,Lyndhurst,Lyndhurst,NJ,New Jersey,township,FALSE,34003,Bergen
+3400342750,Mahwah,Mahwah,NJ,New Jersey,township,FALSE,34003,Bergen
+3400363690,River Vale,River Vale,NJ,New Jersey,township,FALSE,34003,Bergen
+3400363990,Rochelle Park,Rochelle Park,NJ,New Jersey,township,FALSE,34003,Bergen
+3400365340,Saddle Brook,Saddle Brook,NJ,New Jersey,township,FALSE,34003,Bergen
+3400368970,South Hackensack,South Hackensack,NJ,New Jersey,township,FALSE,34003,Bergen
+3400372360,Teaneck,Teaneck,NJ,New Jersey,township,FALSE,34003,Bergen
+3400377135,Washington,Washington,NJ,New Jersey,township,FALSE,34003,Bergen
+3400383050,Wyckoff,Wyckoff,NJ,New Jersey,township,FALSE,34003,Bergen
+3400503370,Bass River,Bass River,NJ,New Jersey,township,FALSE,34005,Burlington
+3400506700,Bordentown,Bordentown,NJ,New Jersey,township,FALSE,34005,Burlington
+3400508950,Burlington,Burlington,NJ,New Jersey,township,FALSE,34005,Burlington
+3400512670,Chesterfield,Chesterfield,NJ,New Jersey,township,FALSE,34005,Burlington
+3400512940,Cinnaminson,Cinnaminson,NJ,New Jersey,township,FALSE,34005,Burlington
+3400517080,Delanco,Delanco,NJ,New Jersey,township,FALSE,34005,Burlington
+3400517440,Delran,Delran,NJ,New Jersey,township,FALSE,34005,Burlington
+3400518790,Eastampton,Eastampton,NJ,New Jersey,township,FALSE,34005,Burlington
+3400520050,Edgewater Park,Edgewater Park,NJ,New Jersey,township,FALSE,34005,Burlington
+3400522110,Evesham,Evesham,NJ,New Jersey,township,FALSE,34005,Burlington
+3400523850,Florence,Florence,NJ,New Jersey,township,FALSE,34005,Burlington
+3400529010,Hainesport,Hainesport,NJ,New Jersey,township,FALSE,34005,Burlington
+3400542060,Lumberton,Lumberton,NJ,New Jersey,township,FALSE,34005,Burlington
+3400543290,Mansfield,Mansfield,NJ,New Jersey,township,FALSE,34005,Burlington
+3400543740,Maple Shade,Maple Shade,NJ,New Jersey,township,FALSE,34005,Burlington
+3400545120,Medford,Medford,NJ,New Jersey,township,FALSE,34005,Burlington
+3400547880,Moorestown,Moorestown,NJ,New Jersey,township,FALSE,34005,Burlington
+3400548900,Mount Holly,Mount Holly,NJ,New Jersey,township,FALSE,34005,Burlington
+3400549020,Mount Laurel,Mount Laurel,NJ,New Jersey,township,FALSE,34005,Burlington
+3400551510,New Hanover,New Hanover,NJ,New Jersey,township,FALSE,34005,Burlington
+3400553070,North Hanover,North Hanover,NJ,New Jersey,township,FALSE,34005,Burlington
+3400557510,Pemberton,Pemberton,NJ,New Jersey,township,FALSE,34005,Burlington
+3400563510,Riverside,Riverside,NJ,New Jersey,township,FALSE,34005,Burlington
+3400566810,Shamong,Shamong,NJ,New Jersey,township,FALSE,34005,Burlington
+3400568610,Southampton,Southampton,NJ,New Jersey,township,FALSE,34005,Burlington
+3400569990,Springfield,Springfield,NJ,New Jersey,township,FALSE,34005,Burlington
+3400572060,Tabernacle,Tabernacle,NJ,New Jersey,township,FALSE,34005,Burlington
+3400577150,Washington,Washington,NJ,New Jersey,township,FALSE,34005,Burlington
+3400578200,Westampton,Westampton,NJ,New Jersey,township,FALSE,34005,Burlington
+3400581440,Willingboro,Willingboro,NJ,New Jersey,township,FALSE,34005,Burlington
+3400582420,Woodland,Woodland,NJ,New Jersey,township,FALSE,34005,Burlington
+3400705470,Berlin,Berlin,NJ,New Jersey,township,FALSE,34007,Camden
+3400712280,Cherry Hill,Cherry Hill,NJ,New Jersey,township,FALSE,34007,Camden
+3400726760,Gloucester,Gloucester,NJ,New Jersey,township,FALSE,34007,Camden
+3400728740,Haddon,Haddon,NJ,New Jersey,township,FALSE,34007,Camden
+3400757660,Pennsauken,Pennsauken,NJ,New Jersey,township,FALSE,34007,Camden
+3400776220,Voorhees,Voorhees,NJ,New Jersey,township,FALSE,34007,Camden
+3400777630,Waterford,Waterford,NJ,New Jersey,township,FALSE,34007,Camden
+3400781740,Winslow,Winslow,NJ,New Jersey,township,FALSE,34007,Camden
+3400917560,Dennis,Dennis,NJ,New Jersey,township,FALSE,34009,Cape May
+3400941610,Lower,Lower,NJ,New Jersey,township,FALSE,34009,Cape May
+3400945810,Middle,Middle,NJ,New Jersey,township,FALSE,34009,Cape May
+3400974810,Upper,Upper,NJ,New Jersey,township,FALSE,34009,Cape May
+3401114710,Commercial,Commercial,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401116900,Deerfield,Deerfield,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401118220,Downe,Downe,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401122350,Fairfield,Fairfield,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401128170,Greenwich,Greenwich,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401133120,Hopewell,Hopewell,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401139450,Lawrence,Lawrence,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401144580,Maurice River,Maurice River,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401171160,Stow Creek,Stow Creek,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401174870,Upper Deerfield,Upper Deerfield,NJ,New Jersey,township,FALSE,34011,Cumberland
+3401304695,Belleville,Belleville,NJ,New Jersey,township,FALSE,34013,Essex
+3401306260,Bloomfield,Bloomfield,NJ,New Jersey,township,FALSE,34013,Essex
+3401311200,Cedar Grove,Cedar Grove,NJ,New Jersey,township,FALSE,34013,Essex
+3401313045,City of Orange,City of Orange,NJ,New Jersey,township,FALSE,34013,Essex
+3401322385,Fairfield,Fairfield,NJ,New Jersey,township,FALSE,34013,Essex
+3401334450,Irvington,Irvington,NJ,New Jersey,township,FALSE,34013,Essex
+3401340890,Livingston,Livingston,NJ,New Jersey,township,FALSE,34013,Essex
+3401343800,Maplewood,Maplewood,NJ,New Jersey,township,FALSE,34013,Essex
+3401346380,Millburn,Millburn,NJ,New Jersey,township,FALSE,34013,Essex
+3401347500,Montclair,Montclair,NJ,New Jersey,township,FALSE,34013,Essex
+3401353680,Nutley,Nutley,NJ,New Jersey,township,FALSE,34013,Essex
+3401369274,South Orange Village,South Orange Village,NJ,New Jersey,township,FALSE,34013,Essex
+3401375815,Verona,Verona,NJ,New Jersey,township,FALSE,34013,Essex
+3401378510,West Caldwell,West Caldwell,NJ,New Jersey,township,FALSE,34013,Essex
+3401379800,West Orange,West Orange,NJ,New Jersey,township,FALSE,34013,Essex
+3401517710,Deptford,Deptford,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401519180,East Greenwich,East Greenwich,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401521060,Elk,Elk,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401524840,Franklin,Franklin,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401528185,Greenwich,Greenwich,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401530180,Harrison,Harrison,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401541160,Logan,Logan,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401543440,Mantua,Mantua,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401547250,Monroe,Monroe,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401569030,South Harrison,South Harrison,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401577180,Washington,Washington,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401578800,West Deptford,West Deptford,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401582840,Woolwich,Woolwich,NJ,New Jersey,township,FALSE,34015,Gloucester
+3401752470,North Bergen,North Bergen,NJ,New Jersey,township,FALSE,34017,Hudson
+3401777930,Weehawken,Weehawken,NJ,New Jersey,township,FALSE,34017,Hudson
+3401900550,Alexandria,Alexandria,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401905650,Bethlehem,Bethlehem,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401913750,Clinton,Clinton,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401917170,Delaware,Delaware,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401918820,East Amwell,East Amwell,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401924870,Franklin,Franklin,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401932460,Holland,Holland,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401937065,Kingwood,Kingwood,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401939660,Lebanon,Lebanon,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401961920,Raritan,Raritan,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401962250,Readington,Readington,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401972510,Tewksbury,Tewksbury,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401974420,Union,Union,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3401978230,West Amwell,West Amwell,NJ,New Jersey,township,FALSE,34019,Hunterdon
+3402119780,East Windsor,East Windsor,NJ,New Jersey,township,FALSE,34021,Mercer
+3402122185,Ewing,Ewing,NJ,New Jersey,township,FALSE,34021,Mercer
+3402129310,Hamilton,Hamilton,NJ,New Jersey,township,FALSE,34021,Mercer
+3402133180,Hopewell,Hopewell,NJ,New Jersey,township,FALSE,34021,Mercer
+3402139510,Lawrence,Lawrence,NJ,New Jersey,township,FALSE,34021,Mercer
+3402163850,Robbinsville,Robbinsville,NJ,New Jersey,township,FALSE,34021,Mercer
+3402180240,West Windsor,West Windsor,NJ,New Jersey,township,FALSE,34021,Mercer
+3402315550,Cranbury,Cranbury,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402319000,East Brunswick,East Brunswick,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402320230,Edison,Edison,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402347280,Monroe,Monroe,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402352560,North Brunswick,North Brunswick,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402354705,Old Bridge,Old Bridge,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402359010,Piscataway,Piscataway,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402359280,Plainsboro,Plainsboro,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402368790,South Brunswick,South Brunswick,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402382000,Woodbridge,Woodbridge,NJ,New Jersey,township,FALSE,34023,Middlesex
+3402500070,Aberdeen,Aberdeen,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402514560,Colts Neck,Colts Neck,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402525230,Freehold,Freehold,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402530690,Hazlet,Hazlet,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402532640,Holmdel,Holmdel,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402533300,Howell,Howell,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402542990,Manalapan,Manalapan,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402544070,Marlboro,Marlboro,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402545990,Middletown,Middletown,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402546560,Millstone,Millstone,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402549890,Neptune,Neptune,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402554270,Ocean,Ocean,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402567365,Shrewsbury,Shrewsbury,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402574900,Upper Freehold,Upper Freehold,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402576460,Wall,Wall,NJ,New Jersey,township,FALSE,34025,Monmouth
+3402706640,Boonton,Boonton,NJ,New Jersey,township,FALSE,34027,Morris
+3402712130,Chatham,Chatham,NJ,New Jersey,township,FALSE,34027,Morris
+3402712610,Chester,Chester,NJ,New Jersey,township,FALSE,34027,Morris
+3402717650,Denville,Denville,NJ,New Jersey,township,FALSE,34027,Morris
+3402719210,East Hanover,East Hanover,NJ,New Jersey,township,FALSE,34027,Morris
+3402729550,Hanover,Hanover,NJ,New Jersey,township,FALSE,34027,Morris
+3402729700,Harding,Harding,NJ,New Jersey,township,FALSE,34027,Morris
+3402734980,Jefferson,Jefferson,NJ,New Jersey,township,FALSE,34027,Morris
+3402741362,Long Hill,Long Hill,NJ,New Jersey,township,FALSE,34027,Morris
+3402745360,Mendham,Mendham,NJ,New Jersey,township,FALSE,34027,Morris
+3402746860,Mine Hill,Mine Hill,NJ,New Jersey,township,FALSE,34027,Morris
+3402747670,Montville,Montville,NJ,New Jersey,township,FALSE,34027,Morris
+3402748090,Morris,Morris,NJ,New Jersey,township,FALSE,34027,Morris
+3402749080,Mount Olive,Mount Olive,NJ,New Jersey,township,FALSE,34027,Morris
+3402756460,Parsippany-Troy Hills,Parsippany-Troy Hills,NJ,New Jersey,township,FALSE,34027,Morris
+3402758110,Pequannock,Pequannock,NJ,New Jersey,township,FALSE,34027,Morris
+3402761890,Randolph,Randolph,NJ,New Jersey,township,FALSE,34027,Morris
+3402764080,Rockaway,Rockaway,NJ,New Jersey,township,FALSE,34027,Morris
+3402764980,Roxbury,Roxbury,NJ,New Jersey,township,FALSE,34027,Morris
+3402777240,Washington,Washington,NJ,New Jersey,township,FALSE,34027,Morris
+3402903050,Barnegat,Barnegat,NJ,New Jersey,township,FALSE,34029,Ocean
+3402905305,Berkeley,Berkeley,NJ,New Jersey,township,FALSE,34029,Ocean
+3402907420,Brick,Brick,NJ,New Jersey,township,FALSE,34029,Ocean
+3402918670,Eagleswood,Eagleswood,NJ,New Jersey,township,FALSE,34029,Ocean
+3402934680,Jackson,Jackson,NJ,New Jersey,township,FALSE,34029,Ocean
+3402937380,Lacey,Lacey,NJ,New Jersey,township,FALSE,34029,Ocean
+3402938550,Lakewood,Lakewood,NJ,New Jersey,township,FALSE,34029,Ocean
+3402940560,Little Egg Harbor,Little Egg Harbor,NJ,New Jersey,township,FALSE,34029,Ocean
+3402941250,Long Beach,Long Beach,NJ,New Jersey,township,FALSE,34029,Ocean
+3402943140,Manchester,Manchester,NJ,New Jersey,township,FALSE,34029,Ocean
+3402954300,Ocean,Ocean,NJ,New Jersey,township,FALSE,34029,Ocean
+3402959790,Plumsted,Plumsted,NJ,New Jersey,township,FALSE,34029,Ocean
+3402970320,Stafford,Stafford,NJ,New Jersey,township,FALSE,34029,Ocean
+3402973125,Toms River,Toms River,NJ,New Jersey,township,FALSE,34029,Ocean
+3403140620,Little Falls,Little Falls,NJ,New Jersey,township,FALSE,34031,Passaic
+3403177840,Wayne,Wayne,NJ,New Jersey,township,FALSE,34031,Passaic
+3403179460,West Milford,West Milford,NJ,New Jersey,township,FALSE,34031,Passaic
+3403300880,Alloway,Alloway,NJ,New Jersey,township,FALSE,34033,Salem
+3403310610,Carneys Point,Carneys Point,NJ,New Jersey,township,FALSE,34033,Salem
+3403321330,Elsinboro,Elsinboro,NJ,New Jersey,township,FALSE,34033,Salem
+3403341640,Lower Alloways Creek,Lower Alloways Creek,NJ,New Jersey,township,FALSE,34033,Salem
+3403343200,Mannington,Mannington,NJ,New Jersey,township,FALSE,34033,Salem
+3403354810,Oldmans,Oldmans,NJ,New Jersey,township,FALSE,34033,Salem
+3403357870,Pennsville,Pennsville,NJ,New Jersey,township,FALSE,34033,Salem
+3403358530,Pilesgrove,Pilesgrove,NJ,New Jersey,township,FALSE,34033,Salem
+3403359130,Pittsgrove,Pittsgrove,NJ,New Jersey,township,FALSE,34033,Salem
+3403361470,Quinton,Quinton,NJ,New Jersey,township,FALSE,34033,Salem
+3403375110,Upper Pittsgrove,Upper Pittsgrove,NJ,New Jersey,township,FALSE,34033,Salem
+3403504450,Bedminster,Bedminster,NJ,New Jersey,township,FALSE,34035,Somerset
+3403505560,Bernards,Bernards,NJ,New Jersey,township,FALSE,34035,Somerset
+3403507180,Branchburg,Branchburg,NJ,New Jersey,township,FALSE,34035,Somerset
+3403507720,Bridgewater,Bridgewater,NJ,New Jersey,township,FALSE,34035,Somerset
+3403524900,Franklin,Franklin,NJ,New Jersey,township,FALSE,34035,Somerset
+3403527510,Green Brook,Green Brook,NJ,New Jersey,township,FALSE,34035,Somerset
+3403531890,Hillsborough,Hillsborough,NJ,New Jersey,township,FALSE,34035,Somerset
+3403547580,Montgomery,Montgomery,NJ,New Jersey,township,FALSE,34035,Somerset
+3403576940,Warren,Warren,NJ,New Jersey,township,FALSE,34035,Somerset
+3403701360,Andover,Andover,NJ,New Jersey,township,FALSE,34037,Sussex
+3403709160,Byram,Byram,NJ,New Jersey,township,FALSE,34037,Sussex
+3403724810,Frankford,Frankford,NJ,New Jersey,township,FALSE,34037,Sussex
+3403725140,Fredon,Fredon,NJ,New Jersey,township,FALSE,34037,Sussex
+3403727420,Green,Green,NJ,New Jersey,township,FALSE,34037,Sussex
+3403729490,Hampton,Hampton,NJ,New Jersey,township,FALSE,34037,Sussex
+3403729850,Hardyston,Hardyston,NJ,New Jersey,township,FALSE,34037,Sussex
+3403737440,Lafayette,Lafayette,NJ,New Jersey,township,FALSE,34037,Sussex
+3403747430,Montague,Montague,NJ,New Jersey,township,FALSE,34037,Sussex
+3403765700,Sandyston,Sandyston,NJ,New Jersey,township,FALSE,34037,Sussex
+3403769690,Sparta,Sparta,NJ,New Jersey,township,FALSE,34037,Sussex
+3403770890,Stillwater,Stillwater,NJ,New Jersey,township,FALSE,34037,Sussex
+3403775740,Vernon,Vernon,NJ,New Jersey,township,FALSE,34037,Sussex
+3403776640,Walpack,Walpack,NJ,New Jersey,township,FALSE,34037,Sussex
+3403776790,Wantage,Wantage,NJ,New Jersey,township,FALSE,34037,Sussex
+3403905320,Berkeley Heights,Berkeley Heights,NJ,New Jersey,township,FALSE,34039,Union
+3403913150,Clark,Clark,NJ,New Jersey,township,FALSE,34039,Union
+3403915640,Cranford,Cranford,NJ,New Jersey,township,FALSE,34039,Union
+3403931980,Hillside,Hillside,NJ,New Jersey,township,FALSE,34039,Union
+3403966060,Scotch Plains,Scotch Plains,NJ,New Jersey,township,FALSE,34039,Union
+3403970020,Springfield,Springfield,NJ,New Jersey,township,FALSE,34039,Union
+3403974480,Union,Union,NJ,New Jersey,township,FALSE,34039,Union
+3403981650,Winfield,Winfield,NJ,New Jersey,township,FALSE,34039,Union
+3404100670,Allamuchy,Allamuchy,NJ,New Jersey,township,FALSE,34041,Warren
+3404106160,Blairstown,Blairstown,NJ,New Jersey,township,FALSE,34041,Warren
+3404124960,Franklin,Franklin,NJ,New Jersey,township,FALSE,34041,Warren
+3404125320,Frelinghuysen,Frelinghuysen,NJ,New Jersey,township,FALSE,34041,Warren
+3404128260,Greenwich,Greenwich,NJ,New Jersey,township,FALSE,34041,Warren
+3404129820,Hardwick,Hardwick,NJ,New Jersey,township,FALSE,34041,Warren
+3404130090,Harmony,Harmony,NJ,New Jersey,township,FALSE,34041,Warren
+3404133060,Hope,Hope,NJ,New Jersey,township,FALSE,34041,Warren
+3404133930,Independence,Independence,NJ,New Jersey,township,FALSE,34041,Warren
+3404137320,Knowlton,Knowlton,NJ,New Jersey,township,FALSE,34041,Warren
+3404140110,Liberty,Liberty,NJ,New Jersey,township,FALSE,34041,Warren
+3404141490,Lopatcong,Lopatcong,NJ,New Jersey,township,FALSE,34041,Warren
+3404143320,Mansfield,Mansfield,NJ,New Jersey,township,FALSE,34041,Warren
+3404155530,Oxford,Oxford,NJ,New Jersey,township,FALSE,34041,Warren
+3404159820,Pohatcong,Pohatcong,NJ,New Jersey,township,FALSE,34041,Warren
+3404177300,Washington,Washington,NJ,New Jersey,township,FALSE,34041,Warren
+3404180570,White,White,NJ,New Jersey,township,FALSE,34041,Warren

@@ -1,0 +1,133 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3200500,Alamo,Alamo,NV,Nevada,cdp,FALSE,32017,Lincoln
+3201000,Amargosa Valley,Amargosa Valley,NV,Nevada,cdp,FALSE,32023,Nye
+3203700,Austin,Austin,NV,Nevada,cdp,FALSE,32015,Lander
+3204100,Baker,Baker,NV,Nevada,cdp,FALSE,32033,White Pine
+3204900,Battle Mountain,Battle Mountain,NV,Nevada,cdp,FALSE,32015,Lander
+3205100,Beatty,Beatty,NV,Nevada,cdp,FALSE,32023,Nye
+3205125,Beaverdam,Beaverdam,NV,Nevada,cdp,FALSE,32017,Lincoln
+3205275,Bennett Springs,Bennett Springs,NV,Nevada,cdp,FALSE,32017,Lincoln
+3205700,Blue Diamond,Blue Diamond,NV,Nevada,cdp,FALSE,32003,Clark
+3206500,Boulder City,Boulder City,NV,Nevada,city,TRUE,32003,Clark
+3208100,Bunkerville,Bunkerville,NV,Nevada,cdp,FALSE,32003,Clark
+3208500,Caliente,Caliente,NV,Nevada,city,TRUE,32017,Lincoln
+3208600,Cal-Nev-Ari,Cal-Nev-Ari,NV,Nevada,cdp,FALSE,32003,Clark
+3208900,Carlin,Carlin,NV,Nevada,city,TRUE,32007,Elko
+3209700,Carson City,Carson City,NV,Nevada,balance,FALSE,32510,Carson
+3210200,Carter Springs,Carter Springs,NV,Nevada,cdp,FALSE,32005,Douglas
+3214090,Cold Springs,Cold Springs,NV,Nevada,cdp,FALSE,32031,Washoe
+3216300,Crescent Valley,Crescent Valley,NV,Nevada,cdp,FALSE,32011,Eureka
+3216700,Crystal Bay,Crystal Bay,NV,Nevada,cdp,FALSE,32031,Washoe
+3217500,Dayton,Dayton,NV,Nevada,cdp,FALSE,32019,Lyon
+3218500,Denio,Denio,NV,Nevada,cdp,FALSE,32013,Humboldt
+3219150,Double Spring,Double Spring,NV,Nevada,cdp,FALSE,32005,Douglas
+3219800,Dry Valley,Dry Valley,NV,Nevada,cdp,FALSE,32017,Lincoln
+3220700,Dyer,Dyer,NV,Nevada,cdp,FALSE,32009,Esmeralda
+3221520,East Valley,East Valley,NV,Nevada,cdp,FALSE,32005,Douglas
+3222500,Elko,Elko,NV,Nevada,city,TRUE,32007,Elko
+3223500,Ely,Ely,NV,Nevada,city,TRUE,32033,White Pine
+3223700,Empire,Empire,NV,Nevada,cdp,FALSE,32031,Washoe
+3223770,Enterprise,Enterprise,NV,Nevada,cdp,FALSE,32003,Clark
+3223900,Eureka,Eureka,NV,Nevada,cdp,FALSE,32011,Eureka
+3224100,Fallon,Fallon,NV,Nevada,city,TRUE,32001,Churchill
+3224500,Fallon Station,Fallon Station,NV,Nevada,cdp,FALSE,32001,Churchill
+3224900,Fernley,Fernley,NV,Nevada,city,TRUE,32019,Lyon
+3225000,Fish Springs,Fish Springs,NV,Nevada,cdp,FALSE,32005,Douglas
+3225490,Fort McDermitt,Fort McDermitt,NV,Nevada,cdp,FALSE,32013,Humboldt
+3225900,Gabbs,Gabbs,NV,Nevada,cdp,FALSE,32023,Nye
+3226300,Gardnerville,Gardnerville,NV,Nevada,cdp,FALSE,32005,Douglas
+3226500,Gardnerville Ranchos,Gardnerville Ranchos,NV,Nevada,cdp,FALSE,32005,Douglas
+3227100,Genoa,Genoa,NV,Nevada,cdp,FALSE,32005,Douglas
+3227300,Gerlach,Gerlach,NV,Nevada,cdp,FALSE,32031,Washoe
+3227900,Glenbrook,Glenbrook,NV,Nevada,cdp,FALSE,32005,Douglas
+3228500,Golconda,Golconda,NV,Nevada,cdp,FALSE,32013,Humboldt
+3228860,Golden Valley,Golden Valley,NV,Nevada,cdp,FALSE,32031,Washoe
+3228900,Goldfield,Goldfield,NV,Nevada,cdp,FALSE,32009,Esmeralda
+3229500,Goodsprings,Goodsprings,NV,Nevada,cdp,FALSE,32003,Clark
+3230220,Grass Valley,Grass Valley,NV,Nevada,cdp,FALSE,32027,Pershing
+3231300,Hawthorne,Hawthorne,NV,Nevada,cdp,FALSE,32021,Mineral
+3231900,Henderson,Henderson,NV,Nevada,city,TRUE,32003,Clark
+3232900,Hiko,Hiko,NV,Nevada,cdp,FALSE,32017,Lincoln
+3234100,Humboldt River Ranch,Humboldt River Ranch,NV,Nevada,cdp,FALSE,32027,Pershing
+3234700,Imlay,Imlay,NV,Nevada,cdp,FALSE,32027,Pershing
+3235100,Incline Village,Incline Village,NV,Nevada,cdp,FALSE,32031,Washoe
+3235275,Indian Hills,Indian Hills,NV,Nevada,cdp,FALSE,32005,Douglas
+3235300,Indian Springs,Indian Springs,NV,Nevada,cdp,FALSE,32003,Clark
+3236500,Jackpot,Jackpot,NV,Nevada,cdp,FALSE,32007,Elko
+3237190,Johnson Lane,Johnson Lane,NV,Nevada,cdp,FALSE,32005,Douglas
+3238000,Kingsbury,Kingsbury,NV,Nevada,cdp,FALSE,32005,Douglas
+3238100,Kingston,Kingston,NV,Nevada,cdp,FALSE,32015,Lander
+3239100,Lakeridge,Lakeridge,NV,Nevada,cdp,FALSE,32005,Douglas
+3239300,Lamoille,Lamoille,NV,Nevada,cdp,FALSE,32007,Elko
+3240000,Las Vegas,Las Vegas,NV,Nevada,city,TRUE,32003,Clark
+3241000,Laughlin,Laughlin,NV,Nevada,cdp,FALSE,32003,Clark
+3241800,Lemmon Valley,Lemmon Valley,NV,Nevada,cdp,FALSE,32031,Washoe
+3242350,Logan Creek,Logan Creek,NV,Nevada,cdp,FALSE,32005,Douglas
+3243000,Lovelock,Lovelock,NV,Nevada,city,TRUE,32027,Pershing
+3243400,Lund,Lund,NV,Nevada,cdp,FALSE,32033,White Pine
+3244000,McDermitt,McDermitt,NV,Nevada,cdp,FALSE,32013,Humboldt
+3244200,McGill,McGill,NV,Nevada,cdp,FALSE,32033,White Pine
+3246000,Mesquite,Mesquite,NV,Nevada,city,TRUE,32003,Clark
+3246800,Mina,Mina,NV,Nevada,cdp,FALSE,32021,Mineral
+3247000,Minden,Minden,NV,Nevada,cdp,FALSE,32005,Douglas
+3247840,Moapa Town,Moapa Town,NV,Nevada,cdp,FALSE,32003,Clark
+3247880,Moapa Valley,Moapa Valley,NV,Nevada,cdp,FALSE,32003,Clark
+3248000,Mogul,Mogul,NV,Nevada,cdp,FALSE,32031,Washoe
+3248400,Montello,Montello,NV,Nevada,cdp,FALSE,32007,Elko
+3249200,Mountain City,Mountain City,NV,Nevada,cdp,FALSE,32007,Elko
+3249310,Mount Charleston,Mount Charleston,NV,Nevada,cdp,FALSE,32003,Clark
+3249425,Mount Wilson,Mount Wilson,NV,Nevada,cdp,FALSE,32017,Lincoln
+3250400,Nellis AFB,Nellis AFB,NV,Nevada,cdp,FALSE,32003,Clark
+3250600,Nelson,Nelson,NV,Nevada,cdp,FALSE,32003,Clark
+3251200,Nixon,Nixon,NV,Nevada,cdp,FALSE,32031,Washoe
+3251800,North Las Vegas,North Las Vegas,NV,Nevada,city,TRUE,32003,Clark
+3253000,Orovada,Orovada,NV,Nevada,cdp,FALSE,32013,Humboldt
+3253200,Osino,Osino,NV,Nevada,cdp,FALSE,32007,Elko
+3253600,Owyhee,Owyhee,NV,Nevada,cdp,FALSE,32007,Elko
+3253800,Pahrump,Pahrump,NV,Nevada,cdp,FALSE,32023,Nye
+3254200,Panaca,Panaca,NV,Nevada,cdp,FALSE,32017,Lincoln
+3254600,Paradise,Paradise,NV,Nevada,cdp,FALSE,32003,Clark
+3255400,Paradise Valley,Paradise Valley,NV,Nevada,cdp,FALSE,32013,Humboldt
+3257400,Pioche,Pioche,NV,Nevada,cdp,FALSE,32017,Lincoln
+3258000,Preston,Preston,NV,Nevada,cdp,FALSE,32033,White Pine
+3258820,Rachel,Rachel,NV,Nevada,cdp,FALSE,32017,Lincoln
+3260600,Reno,Reno,NV,Nevada,city,TRUE,32031,Washoe
+3262170,Round Hill Village,Round Hill Village,NV,Nevada,cdp,FALSE,32005,Douglas
+3263450,Ruhenstroth,Ruhenstroth,NV,Nevada,cdp,FALSE,32005,Douglas
+3263800,Ruth,Ruth,NV,Nevada,cdp,FALSE,32033,White Pine
+3264600,Sandy Valley,Sandy Valley,NV,Nevada,cdp,FALSE,32003,Clark
+3265400,Schurz,Schurz,NV,Nevada,cdp,FALSE,32021,Mineral
+3265600,Searchlight,Searchlight,NV,Nevada,cdp,FALSE,32003,Clark
+3266800,Silver City,Silver City,NV,Nevada,cdp,FALSE,32019,Lyon
+3267000,Silver Peak,Silver Peak,NV,Nevada,cdp,FALSE,32009,Esmeralda
+3267200,Silver Springs,Silver Springs,NV,Nevada,cdp,FALSE,32019,Lyon
+3267600,Skyland,Skyland,NV,Nevada,cdp,FALSE,32005,Douglas
+3268050,Smith Valley,Smith Valley,NV,Nevada,cdp,FALSE,32019,Lyon
+3268350,Spanish Springs,Spanish Springs,NV,Nevada,cdp,FALSE,32031,Washoe
+3268400,Sparks,Sparks,NV,Nevada,city,TRUE,32031,Washoe
+3268550,Spring Creek,Spring Creek,NV,Nevada,cdp,FALSE,32007,Elko
+3268585,Spring Valley,Spring Valley,NV,Nevada,cdp,FALSE,32003,Clark
+3268800,Stagecoach,Stagecoach,NV,Nevada,cdp,FALSE,32019,Lyon
+3269200,Stateline,Stateline,NV,Nevada,cdp,FALSE,32005,Douglas
+3270900,Summerlin South,Summerlin South,NV,Nevada,cdp,FALSE,32003,Clark
+3271400,Sunrise Manor,Sunrise Manor,NV,Nevada,cdp,FALSE,32003,Clark
+3271600,Sun Valley,Sun Valley,NV,Nevada,cdp,FALSE,32031,Washoe
+3271800,Sutcliffe,Sutcliffe,NV,Nevada,cdp,FALSE,32031,Washoe
+3273600,Tonopah,Tonopah,NV,Nevada,cdp,FALSE,32023,Nye
+3274200,Topaz Lake,Topaz Lake,NV,Nevada,cdp,FALSE,32005,Douglas
+3274400,Topaz Ranch Estates,Topaz Ranch Estates,NV,Nevada,cdp,FALSE,32005,Douglas
+3276400,Unionville,Unionville,NV,Nevada,cdp,FALSE,32027,Pershing
+3277200,Ursine,Ursine,NV,Nevada,cdp,FALSE,32017,Lincoln
+3278200,Valmy,Valmy,NV,Nevada,cdp,FALSE,32013,Humboldt
+3279400,Verdi,Verdi,NV,Nevada,cdp,FALSE,32031,Washoe
+3280000,Virginia City,Virginia City,NV,Nevada,cdp,FALSE,32029,Storey
+3281000,Wadsworth,Wadsworth,NV,Nevada,cdp,FALSE,32031,Washoe
+3281100,Walker Lake,Walker Lake,NV,Nevada,cdp,FALSE,32021,Mineral
+3282250,Washoe Valley,Washoe Valley,NV,Nevada,cdp,FALSE,32031,Washoe
+3283000,Wells,Wells,NV,Nevada,city,TRUE,32007,Elko
+3283730,West Wendover,West Wendover,NV,Nevada,city,TRUE,32007,Elko
+3283800,Whitney,Whitney,NV,Nevada,cdp,FALSE,32003,Clark
+3284600,Winchester,Winchester,NV,Nevada,cdp,FALSE,32003,Clark
+3284800,Winnemucca,Winnemucca,NV,Nevada,city,TRUE,32013,Humboldt
+3285400,Yerington,Yerington,NV,Nevada,city,TRUE,32019,Lyon
+3286200,Zephyr Cove,Zephyr Cove,NV,Nevada,cdp,FALSE,32005,Douglas

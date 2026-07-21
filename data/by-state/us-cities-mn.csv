@@ -1,0 +1,2692 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2700172,Ada,Ada,MN,Minnesota,city,TRUE,27107,Norman
+2700190,Adams,Adams,MN,Minnesota,city,TRUE,27099,Mower
+2700262,Adrian,Adrian,MN,Minnesota,city,TRUE,27105,Nobles
+2700316,Afton,Afton,MN,Minnesota,city,TRUE,27163,Washington
+2700460,Aitkin,Aitkin,MN,Minnesota,city,TRUE,27001,Aitkin
+2700496,Akeley,Akeley,MN,Minnesota,city,TRUE,27057,Hubbard
+2700622,Albany,Albany,MN,Minnesota,city,TRUE,27145,Stearns
+2700676,Alberta,Alberta,MN,Minnesota,city,TRUE,27149,Stevens
+2700694,Albert Lea,Albert Lea,MN,Minnesota,city,TRUE,27047,Freeborn
+2700730,Albertville,Albertville,MN,Minnesota,city,TRUE,27171,Wright
+2700838,Alden,Alden,MN,Minnesota,city,TRUE,27047,Freeborn
+2700892,Aldrich,Aldrich,MN,Minnesota,city,TRUE,27159,Wadena
+2700928,Alexandria,Alexandria,MN,Minnesota,city,TRUE,27041,Douglas
+2701162,Alpha,Alpha,MN,Minnesota,city,TRUE,27063,Jackson
+2701234,Altura,Altura,MN,Minnesota,city,TRUE,27169,Winona
+2701252,Alvarado,Alvarado,MN,Minnesota,city,TRUE,27089,Marshall
+2701324,Amboy,Amboy,MN,Minnesota,city,TRUE,27013,Blue Earth
+2701486,Andover,Andover,MN,Minnesota,city,TRUE,27003,Anoka
+2701558,Angle Inlet,Angle Inlet,MN,Minnesota,cdp,FALSE,27077,Lake of the Woods
+2701684,Annandale,Annandale,MN,Minnesota,city,TRUE,27171,Wright
+2701720,Anoka,Anoka,MN,Minnesota,city,TRUE,27003,Anoka
+2701864,Appleton,Appleton,MN,Minnesota,city,TRUE,27151,Swift
+2701900,Apple Valley,Apple Valley,MN,Minnesota,city,TRUE,27037,Dakota
+2701972,Arco,Arco,MN,Minnesota,city,TRUE,27081,Lincoln
+2702026,Arden Hills,Arden Hills,MN,Minnesota,city,TRUE,27123,Ramsey
+2702134,Argyle,Argyle,MN,Minnesota,city,TRUE,27089,Marshall
+2702152,Arlington,Arlington,MN,Minnesota,city,TRUE,27143,Sibley
+2702422,Ashby,Ashby,MN,Minnesota,city,TRUE,27051,Grant
+2702548,Askov,Askov,MN,Minnesota,city,TRUE,27115,Pine
+2702692,Atwater,Atwater,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2702728,Audubon,Audubon,MN,Minnesota,city,TRUE,27005,Becker
+2702872,Aurora,Aurora,MN,Minnesota,city,TRUE,27137,St. Louis
+2702908,Austin,Austin,MN,Minnesota,city,TRUE,27099,Mower
+2703052,Avoca,Avoca,MN,Minnesota,city,TRUE,27101,Murray
+2703070,Avon,Avon,MN,Minnesota,city,TRUE,27145,Stearns
+2703106,Babbitt,Babbitt,MN,Minnesota,city,TRUE,27137,St. Louis
+2703124,Backus,Backus,MN,Minnesota,city,TRUE,27021,Cass
+2703160,Badger,Badger,MN,Minnesota,city,TRUE,27135,Roseau
+2703196,Bagley,Bagley,MN,Minnesota,city,TRUE,27029,Clearwater
+2703214,Baker,Baker,MN,Minnesota,cdp,FALSE,27027,Clay
+2703250,Balaton,Balaton,MN,Minnesota,city,TRUE,27083,Lyon
+2703376,Ball Club,Ball Club,MN,Minnesota,cdp,FALSE,27061,Itasca
+2703574,Barnesville,Barnesville,MN,Minnesota,city,TRUE,27027,Clay
+2703628,Barnum,Barnum,MN,Minnesota,city,TRUE,27017,Carlton
+2703682,Barrett,Barrett,MN,Minnesota,city,TRUE,27051,Grant
+2703718,Barry,Barry,MN,Minnesota,city,TRUE,27011,Big Stone
+2703970,Battle Lake,Battle Lake,MN,Minnesota,city,TRUE,27111,Otter Tail
+2704024,Baudette,Baudette,MN,Minnesota,city,TRUE,27077,Lake of the Woods
+2704042,Baxter,Baxter,MN,Minnesota,city,TRUE,27035,Crow Wing
+2704114,Bayport,Bayport,MN,Minnesota,city,TRUE,27163,Washington
+2704204,Beardsley,Beardsley,MN,Minnesota,city,TRUE,27011,Big Stone
+2704348,Beaulieu,Beaulieu,MN,Minnesota,cdp,FALSE,27087,Mahnomen
+2704456,Beaver Bay,Beaver Bay,MN,Minnesota,city,TRUE,27075,Lake
+2704492,Beaver Creek,Beaver Creek,MN,Minnesota,city,TRUE,27133,Rock
+2704618,Becker,Becker,MN,Minnesota,city,TRUE,27141,Sherburne
+2704672,Bejou,Bejou,MN,Minnesota,city,TRUE,27087,Mahnomen
+2704762,Belgrade,Belgrade,MN,Minnesota,city,TRUE,27145,Stearns
+2704798,Bellechester,Bellechester,MN,Minnesota,city,TRUE,27049,Goodhue
+2704834,Belle Plaine,Belle Plaine,MN,Minnesota,city,TRUE,27139,Scott
+2704960,Bellingham,Bellingham,MN,Minnesota,city,TRUE,27073,Lac qui Parle
+2705014,Beltrami,Beltrami,MN,Minnesota,city,TRUE,27119,Polk
+2705050,Belview,Belview,MN,Minnesota,city,TRUE,27127,Redwood
+2705068,Bemidji,Bemidji,MN,Minnesota,city,TRUE,27007,Beltrami
+2705104,Bena,Bena,MN,Minnesota,city,TRUE,27021,Cass
+2705212,Benson,Benson,MN,Minnesota,city,TRUE,27151,Swift
+2705482,Bertha,Bertha,MN,Minnesota,city,TRUE,27153,Todd
+2705554,Bethel,Bethel,MN,Minnesota,city,TRUE,27003,Anoka
+2705644,Bigelow,Bigelow,MN,Minnesota,city,TRUE,27105,Nobles
+2705680,Big Falls,Big Falls,MN,Minnesota,city,TRUE,27071,Koochiching
+2705698,Bigfork,Bigfork,MN,Minnesota,city,TRUE,27061,Itasca
+2705744,Big Lake,Big Lake,MN,Minnesota,cdp,FALSE,27017,Carlton
+2705752,Big Lake,Big Lake,MN,Minnesota,city,TRUE,27141,Sherburne
+2705896,Bingham Lake,Bingham Lake,MN,Minnesota,city,TRUE,27033,Cottonwood
+2706058,Birchwood Village,Birchwood Village,MN,Minnesota,city,TRUE,27163,Washington
+2706076,Bird Island,Bird Island,MN,Minnesota,city,TRUE,27129,Renville
+2706112,Biscay,Biscay,MN,Minnesota,city,TRUE,27085,McLeod
+2706148,Biwabik,Biwabik,MN,Minnesota,city,TRUE,27137,St. Louis
+2706256,Blackduck,Blackduck,MN,Minnesota,city,TRUE,27007,Beltrami
+2706382,Blaine,Blaine,MN,Minnesota,city,TRUE,27003,Anoka
+2706490,Blomkest,Blomkest,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2706580,Blooming Prairie,Blooming Prairie,MN,Minnesota,city,TRUE,27147,Steele
+2706616,Bloomington,Bloomington,MN,Minnesota,city,TRUE,27053,Hennepin
+2706688,Blue Earth,Blue Earth,MN,Minnesota,city,TRUE,27043,Faribault
+2706778,Bluffton,Bluffton,MN,Minnesota,city,TRUE,27111,Otter Tail
+2706814,Bock,Bock,MN,Minnesota,city,TRUE,27095,Mille Lacs
+2707030,Borup,Borup,MN,Minnesota,city,TRUE,27107,Norman
+2707048,Bovey,Bovey,MN,Minnesota,city,TRUE,27061,Itasca
+2707066,Bowlus,Bowlus,MN,Minnesota,city,TRUE,27097,Morrison
+2707138,Boyd,Boyd,MN,Minnesota,city,TRUE,27073,Lac qui Parle
+2707174,Boy River,Boy River,MN,Minnesota,city,TRUE,27021,Cass
+2707282,Braham,Braham,MN,Minnesota,city,TRUE,27059,Isanti
+2707300,Brainerd,Brainerd,MN,Minnesota,city,TRUE,27035,Crow Wing
+2707336,Brandon,Brandon,MN,Minnesota,city,TRUE,27041,Douglas
+2707462,Breckenridge,Breckenridge,MN,Minnesota,city,TRUE,27167,Wilkin
+2707516,Breezy Point,Breezy Point,MN,Minnesota,city,TRUE,27035,Crow Wing
+2707660,Brewster,Brewster,MN,Minnesota,city,TRUE,27105,Nobles
+2707678,Bricelyn,Bricelyn,MN,Minnesota,city,TRUE,27043,Faribault
+2707948,Brooklyn Center,Brooklyn Center,MN,Minnesota,city,TRUE,27053,Hennepin
+2707966,Brooklyn Park,Brooklyn Park,MN,Minnesota,city,TRUE,27053,Hennepin
+2707984,Brook Park,Brook Park,MN,Minnesota,city,TRUE,27115,Pine
+2708038,Brooks,Brooks,MN,Minnesota,city,TRUE,27125,Red Lake
+2708056,Brookston,Brookston,MN,Minnesota,city,TRUE,27137,St. Louis
+2708092,Brooten,Brooten,MN,Minnesota,city,TRUE,27145,Stearns
+2708110,Browerville,Browerville,MN,Minnesota,city,TRUE,27153,Todd
+2708164,Brownsdale,Brownsdale,MN,Minnesota,city,TRUE,27099,Mower
+2708200,Browns Valley,Browns Valley,MN,Minnesota,city,TRUE,27155,Traverse
+2708218,Brownsville,Brownsville,MN,Minnesota,city,TRUE,27055,Houston
+2708254,Brownton,Brownton,MN,Minnesota,city,TRUE,27085,McLeod
+2708290,Bruno,Bruno,MN,Minnesota,city,TRUE,27115,Pine
+2708416,Buckman,Buckman,MN,Minnesota,city,TRUE,27097,Morrison
+2708452,Buffalo,Buffalo,MN,Minnesota,city,TRUE,27171,Wright
+2708488,Buffalo Lake,Buffalo Lake,MN,Minnesota,city,TRUE,27129,Renville
+2708524,Buhl,Buhl,MN,Minnesota,city,TRUE,27137,St. Louis
+2708794,Burnsville,Burnsville,MN,Minnesota,city,TRUE,27037,Dakota
+2708902,Burtrum,Burtrum,MN,Minnesota,city,TRUE,27153,Todd
+2708992,Butterfield,Butterfield,MN,Minnesota,city,TRUE,27165,Watonwan
+2709154,Byron,Byron,MN,Minnesota,city,TRUE,27109,Olmsted
+2709226,Caledonia,Caledonia,MN,Minnesota,city,TRUE,27055,Houston
+2709280,Callaway,Callaway,MN,Minnesota,city,TRUE,27005,Becker
+2709316,Calumet,Calumet,MN,Minnesota,city,TRUE,27061,Itasca
+2709370,Cambridge,Cambridge,MN,Minnesota,city,TRUE,27059,Isanti
+2709496,Campbell,Campbell,MN,Minnesota,city,TRUE,27167,Wilkin
+2709604,Canby,Canby,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2709730,Cannon Falls,Cannon Falls,MN,Minnesota,city,TRUE,27049,Goodhue
+2709802,Canton,Canton,MN,Minnesota,city,TRUE,27045,Fillmore
+2709964,Carlos,Carlos,MN,Minnesota,city,TRUE,27041,Douglas
+2710018,Carlton,Carlton,MN,Minnesota,city,TRUE,27017,Carlton
+2710144,Carver,Carver,MN,Minnesota,city,TRUE,27019,Carver
+2710252,Cass Lake,Cass Lake,MN,Minnesota,city,TRUE,27021,Cass
+2710468,Cedar Mills,Cedar Mills,MN,Minnesota,city,TRUE,27093,Meeker
+2710576,Center City,Center City,MN,Minnesota,city,TRUE,27025,Chisago
+2710648,Centerville,Centerville,MN,Minnesota,city,TRUE,27003,Anoka
+2710792,Ceylon,Ceylon,MN,Minnesota,city,TRUE,27091,Martin
+2710846,Champlin,Champlin,MN,Minnesota,city,TRUE,27053,Hennepin
+2710900,Chandler,Chandler,MN,Minnesota,city,TRUE,27101,Murray
+2710918,Chanhassen,Chanhassen,MN,Minnesota,city,TRUE,27019,Carver
+2710972,Chaska,Chaska,MN,Minnesota,city,TRUE,27019,Carver
+2711008,Chatfield,Chatfield,MN,Minnesota,city,TRUE,27045,Fillmore
+2711296,Chickamaw Beach,Chickamaw Beach,MN,Minnesota,city,TRUE,27021,Cass
+2711350,Chisago City,Chisago City,MN,Minnesota,city,TRUE,27025,Chisago
+2711386,Chisholm,Chisholm,MN,Minnesota,city,TRUE,27137,St. Louis
+2711440,Chokio,Chokio,MN,Minnesota,city,TRUE,27149,Stevens
+2711494,Circle Pines,Circle Pines,MN,Minnesota,city,TRUE,27003,Anoka
+2711548,Clara City,Clara City,MN,Minnesota,city,TRUE,27023,Chippewa
+2711566,Claremont,Claremont,MN,Minnesota,city,TRUE,27039,Dodge
+2711602,Clarissa,Clarissa,MN,Minnesota,city,TRUE,27153,Todd
+2711656,Clarkfield,Clarkfield,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2711674,Clarks Grove,Clarks Grove,MN,Minnesota,city,TRUE,27047,Freeborn
+2711746,Clearbrook,Clearbrook,MN,Minnesota,city,TRUE,27029,Clearwater
+2711764,Clear Lake,Clear Lake,MN,Minnesota,city,TRUE,27141,Sherburne
+2711800,Clearwater,Clearwater,MN,Minnesota,city,TRUE,27171,Wright
+2711836,Clements,Clements,MN,Minnesota,city,TRUE,27127,Redwood
+2711872,Cleveland,Cleveland,MN,Minnesota,city,TRUE,27079,Le Sueur
+2711962,Climax,Climax,MN,Minnesota,city,TRUE,27119,Polk
+2711980,Clinton,Clinton,MN,Minnesota,city,TRUE,27011,Big Stone
+2712088,Clitherall,Clitherall,MN,Minnesota,city,TRUE,27111,Otter Tail
+2712124,Clontarf,Clontarf,MN,Minnesota,city,TRUE,27151,Swift
+2712160,Cloquet,Cloquet,MN,Minnesota,city,TRUE,27017,Carlton
+2712376,Coates,Coates,MN,Minnesota,city,TRUE,27037,Dakota
+2712394,Cobden,Cobden,MN,Minnesota,city,TRUE,27015,Brown
+2712412,Cohasset,Cohasset,MN,Minnesota,city,TRUE,27061,Itasca
+2712430,Cokato,Cokato,MN,Minnesota,city,TRUE,27171,Wright
+2712484,Cold Spring,Cold Spring,MN,Minnesota,city,TRUE,27145,Stearns
+2712502,Coleraine,Coleraine,MN,Minnesota,city,TRUE,27061,Itasca
+2712664,Cologne,Cologne,MN,Minnesota,city,TRUE,27019,Carver
+2712700,Columbia Heights,Columbia Heights,MN,Minnesota,city,TRUE,27003,Anoka
+2712718,Columbus,Columbus,MN,Minnesota,city,TRUE,27003,Anoka
+2712772,Comfrey,Comfrey,MN,Minnesota,city,TRUE,27015,Brown
+2712862,Comstock,Comstock,MN,Minnesota,city,TRUE,27027,Clay
+2712952,Conger,Conger,MN,Minnesota,city,TRUE,27047,Freeborn
+2713006,Cook,Cook,MN,Minnesota,city,TRUE,27137,St. Louis
+2713114,Coon Rapids,Coon Rapids,MN,Minnesota,city,TRUE,27003,Anoka
+2713168,Corcoran,Corcoran,MN,Minnesota,city,TRUE,27053,Hennepin
+2713384,Correll,Correll,MN,Minnesota,city,TRUE,27011,Big Stone
+2713420,Cosmos,Cosmos,MN,Minnesota,city,TRUE,27093,Meeker
+2713456,Cottage Grove,Cottage Grove,MN,Minnesota,city,TRUE,27163,Washington
+2713564,Cottonwood,Cottonwood,MN,Minnesota,city,TRUE,27083,Lyon
+2713582,Courtland,Courtland,MN,Minnesota,city,TRUE,27103,Nicollet
+2713708,Credit River,Credit River,MN,Minnesota,city,TRUE,27139,Scott
+2713780,Cromwell,Cromwell,MN,Minnesota,city,TRUE,27017,Carlton
+2713870,Crookston,Crookston,MN,Minnesota,city,TRUE,27119,Polk
+2713924,Crosby,Crosby,MN,Minnesota,city,TRUE,27035,Crow Wing
+2713978,Crosslake,Crosslake,MN,Minnesota,city,TRUE,27035,Crow Wing
+2714054,Crown College,Crown College,MN,Minnesota,cdp,FALSE,27019,Carver
+2714158,Crystal,Crystal,MN,Minnesota,city,TRUE,27053,Hennepin
+2714320,Currie,Currie,MN,Minnesota,city,TRUE,27101,Murray
+2714428,Cuyuna,Cuyuna,MN,Minnesota,city,TRUE,27035,Crow Wing
+2714446,Cyrus,Cyrus,MN,Minnesota,city,TRUE,27121,Pope
+2714518,Dakota,Dakota,MN,Minnesota,city,TRUE,27169,Winona
+2714626,Dalton,Dalton,MN,Minnesota,city,TRUE,27111,Otter Tail
+2714716,Danube,Danube,MN,Minnesota,city,TRUE,27129,Renville
+2714734,Danvers,Danvers,MN,Minnesota,city,TRUE,27151,Swift
+2714770,Darfur,Darfur,MN,Minnesota,city,TRUE,27165,Watonwan
+2714842,Darwin,Darwin,MN,Minnesota,city,TRUE,27093,Meeker
+2714878,Dassel,Dassel,MN,Minnesota,city,TRUE,27093,Meeker
+2714968,Dawson,Dawson,MN,Minnesota,city,TRUE,27073,Lac qui Parle
+2715022,Dayton,Dayton,MN,Minnesota,city,TRUE,27053,Hennepin
+2715148,Deephaven,Deephaven,MN,Minnesota,city,TRUE,27053,Hennepin
+2715184,Deer Creek,Deer Creek,MN,Minnesota,city,TRUE,27111,Otter Tail
+2715310,Deer River,Deer River,MN,Minnesota,city,TRUE,27061,Itasca
+2715346,Deerwood,Deerwood,MN,Minnesota,city,TRUE,27035,Crow Wing
+2715418,De Graff,De Graff,MN,Minnesota,city,TRUE,27151,Swift
+2715454,Delano,Delano,MN,Minnesota,city,TRUE,27171,Wright
+2715472,Delavan,Delavan,MN,Minnesota,city,TRUE,27043,Faribault
+2715544,Delhi,Delhi,MN,Minnesota,city,TRUE,27127,Redwood
+2715616,Dellwood,Dellwood,MN,Minnesota,city,TRUE,27163,Washington
+2715670,Denham,Denham,MN,Minnesota,city,TRUE,27115,Pine
+2715706,Dennison,Dennison,MN,Minnesota,city,TRUE,27049,Goodhue
+2715724,Dent,Dent,MN,Minnesota,city,TRUE,27111,Otter Tail
+2715832,Detroit Lakes,Detroit Lakes,MN,Minnesota,city,TRUE,27005,Becker
+2715886,Dexter,Dexter,MN,Minnesota,city,TRUE,27099,Mower
+2715976,Dilworth,Dilworth,MN,Minnesota,city,TRUE,27027,Clay
+2715994,Dodge Center,Dodge Center,MN,Minnesota,city,TRUE,27039,Dodge
+2716030,Donaldson,Donaldson,MN,Minnesota,city,TRUE,27069,Kittson
+2716084,Donnelly,Donnelly,MN,Minnesota,city,TRUE,27149,Stevens
+2716156,Doran,Doran,MN,Minnesota,city,TRUE,27167,Wilkin
+2716264,Dover,Dover,MN,Minnesota,city,TRUE,27109,Olmsted
+2716300,Dovray,Dovray,MN,Minnesota,city,TRUE,27101,Murray
+2716390,Dresbach,Dresbach,MN,Minnesota,cdp,FALSE,27169,Winona
+2717000,Duluth,Duluth,MN,Minnesota,city,TRUE,27137,St. Louis
+2717090,Dumont,Dumont,MN,Minnesota,city,TRUE,27155,Traverse
+2717126,Dundas,Dundas,MN,Minnesota,city,TRUE,27131,Rice
+2717144,Dundee,Dundee,MN,Minnesota,city,TRUE,27105,Nobles
+2717180,Dunnell,Dunnell,MN,Minnesota,city,TRUE,27091,Martin
+2717288,Eagan,Eagan,MN,Minnesota,city,TRUE,27037,Dakota
+2717342,Eagle Bend,Eagle Bend,MN,Minnesota,city,TRUE,27153,Todd
+2717378,Eagle Lake,Eagle Lake,MN,Minnesota,city,TRUE,27013,Blue Earth
+2717486,East Bethel,East Bethel,MN,Minnesota,city,TRUE,27003,Anoka
+2717612,East Grand Forks,East Grand Forks,MN,Minnesota,city,TRUE,27119,Polk
+2717630,East Gull Lake,East Gull Lake,MN,Minnesota,city,TRUE,27021,Cass
+2717738,Easton,Easton,MN,Minnesota,city,TRUE,27043,Faribault
+2717882,Ebro,Ebro,MN,Minnesota,cdp,FALSE,27029,Clearwater
+2717900,Echo,Echo,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2718116,Eden Prairie,Eden Prairie,MN,Minnesota,city,TRUE,27053,Hennepin
+2718134,Eden Valley,Eden Valley,MN,Minnesota,city,TRUE,27093,Meeker
+2718152,Edgerton,Edgerton,MN,Minnesota,city,TRUE,27117,Pipestone
+2718188,Edina,Edina,MN,Minnesota,city,TRUE,27053,Hennepin
+2718260,Effie,Effie,MN,Minnesota,city,TRUE,27061,Itasca
+2718368,Eitzen,Eitzen,MN,Minnesota,city,TRUE,27055,Houston
+2718386,Elba,Elba,MN,Minnesota,city,TRUE,27169,Winona
+2718440,Elbow Lake,Elbow Lake,MN,Minnesota,cdp,FALSE,27005,Becker
+2718458,Elbow Lake,Elbow Lake,MN,Minnesota,city,TRUE,27051,Grant
+2718530,Elgin,Elgin,MN,Minnesota,city,TRUE,27157,Wabasha
+2718566,Elizabeth,Elizabeth,MN,Minnesota,city,TRUE,27111,Otter Tail
+2718662,Elko New Market,Elko New Market,MN,Minnesota,city,TRUE,27139,Scott
+2718674,Elk River,Elk River,MN,Minnesota,city,TRUE,27141,Sherburne
+2718728,Elkton,Elkton,MN,Minnesota,city,TRUE,27099,Mower
+2718746,Ellendale,Ellendale,MN,Minnesota,city,TRUE,27147,Steele
+2718836,Ellsworth,Ellsworth,MN,Minnesota,city,TRUE,27105,Nobles
+2718872,Elmdale,Elmdale,MN,Minnesota,city,TRUE,27097,Morrison
+2718998,Elmore,Elmore,MN,Minnesota,city,TRUE,27043,Faribault
+2719088,Elrosa,Elrosa,MN,Minnesota,city,TRUE,27145,Stearns
+2719142,Ely,Ely,MN,Minnesota,city,TRUE,27137,St. Louis
+2719160,Elysian,Elysian,MN,Minnesota,city,TRUE,27079,Le Sueur
+2719286,Emily,Emily,MN,Minnesota,city,TRUE,27035,Crow Wing
+2719340,Emmons,Emmons,MN,Minnesota,city,TRUE,27047,Freeborn
+2719358,Empire,Empire,MN,Minnesota,city,TRUE,,
+2719556,Erhard,Erhard,MN,Minnesota,city,TRUE,27111,Otter Tail
+2719700,Erskine,Erskine,MN,Minnesota,city,TRUE,27119,Polk
+2719718,Esko,Esko,MN,Minnesota,cdp,FALSE,27017,Carlton
+2719754,Essig,Essig,MN,Minnesota,cdp,FALSE,27015,Brown
+2719880,Evan,Evan,MN,Minnesota,city,TRUE,27015,Brown
+2719898,Evansville,Evansville,MN,Minnesota,city,TRUE,27041,Douglas
+2719934,Eveleth,Eveleth,MN,Minnesota,city,TRUE,27137,St. Louis
+2720078,Excelsior,Excelsior,MN,Minnesota,city,TRUE,27053,Hennepin
+2720114,Eyota,Eyota,MN,Minnesota,city,TRUE,27109,Olmsted
+2720222,Fairfax,Fairfax,MN,Minnesota,city,TRUE,27129,Renville
+2720276,Fairhaven,Fairhaven,MN,Minnesota,cdp,FALSE,27145,Stearns
+2720330,Fairmont,Fairmont,MN,Minnesota,city,TRUE,27091,Martin
+2720420,Falcon Heights,Falcon Heights,MN,Minnesota,city,TRUE,27123,Ramsey
+2720546,Faribault,Faribault,MN,Minnesota,city,TRUE,27131,Rice
+2720618,Farmington,Farmington,MN,Minnesota,city,TRUE,27037,Dakota
+2720690,Farwell,Farwell,MN,Minnesota,city,TRUE,27121,Pope
+2720798,Federal Dam,Federal Dam,MN,Minnesota,city,TRUE,27021,Cass
+2720834,Felton,Felton,MN,Minnesota,city,TRUE,27027,Clay
+2720906,Fergus Falls,Fergus Falls,MN,Minnesota,city,TRUE,27111,Otter Tail
+2720978,Fertile,Fertile,MN,Minnesota,city,TRUE,27119,Polk
+2721032,Fifty Lakes,Fifty Lakes,MN,Minnesota,city,TRUE,27035,Crow Wing
+2721104,Finland,Finland,MN,Minnesota,cdp,FALSE,27075,Lake
+2721122,Finlayson,Finlayson,MN,Minnesota,city,TRUE,27115,Pine
+2721158,Fisher,Fisher,MN,Minnesota,city,TRUE,27119,Polk
+2721196,Fish Lake,Fish Lake,MN,Minnesota,cdp,FALSE,27063,Jackson
+2721266,Flensburg,Flensburg,MN,Minnesota,city,TRUE,27097,Morrison
+2721338,Floodwood,Floodwood,MN,Minnesota,city,TRUE,27137,St. Louis
+2721410,Florence,Florence,MN,Minnesota,city,TRUE,27083,Lyon
+2721536,Foley,Foley,MN,Minnesota,city,TRUE,27009,Benton
+2721608,Forada,Forada,MN,Minnesota,city,TRUE,27041,Douglas
+2721770,Forest Lake,Forest Lake,MN,Minnesota,city,TRUE,27163,Washington
+2721824,Foreston,Foreston,MN,Minnesota,city,TRUE,27095,Mille Lacs
+2721932,Fort Ripley,Fort Ripley,MN,Minnesota,city,TRUE,27035,Crow Wing
+2721986,Fosston,Fosston,MN,Minnesota,city,TRUE,27119,Polk
+2722094,Fountain,Fountain,MN,Minnesota,city,TRUE,27045,Fillmore
+2722202,Foxhome,Foxhome,MN,Minnesota,city,TRUE,27167,Wilkin
+2722364,Franklin,Franklin,MN,Minnesota,city,TRUE,27129,Renville
+2722472,Frazee,Frazee,MN,Minnesota,city,TRUE,27005,Becker
+2722526,Freeborn,Freeborn,MN,Minnesota,city,TRUE,27047,Freeborn
+2722652,Freeport,Freeport,MN,Minnesota,city,TRUE,27145,Stearns
+2722814,Fridley,Fridley,MN,Minnesota,city,TRUE,27003,Anoka
+2722904,Frontenac,Frontenac,MN,Minnesota,cdp,FALSE,27049,Goodhue
+2722940,Frost,Frost,MN,Minnesota,city,TRUE,27043,Faribault
+2722958,Fulda,Fulda,MN,Minnesota,city,TRUE,27101,Murray
+2722976,Funkley,Funkley,MN,Minnesota,city,TRUE,27007,Beltrami
+2723084,Garden City,Garden City,MN,Minnesota,cdp,FALSE,27013,Blue Earth
+2723120,Garfield,Garfield,MN,Minnesota,city,TRUE,27041,Douglas
+2723192,Garrison,Garrison,MN,Minnesota,city,TRUE,27035,Crow Wing
+2723228,Garvin,Garvin,MN,Minnesota,city,TRUE,27083,Lyon
+2723246,Gary,Gary,MN,Minnesota,city,TRUE,27107,Norman
+2723300,Gaylord,Gaylord,MN,Minnesota,city,TRUE,27143,Sibley
+2723318,Gem Lake,Gem Lake,MN,Minnesota,city,TRUE,27123,Ramsey
+2723354,Geneva,Geneva,MN,Minnesota,city,TRUE,27047,Freeborn
+2723444,Genola,Genola,MN,Minnesota,city,TRUE,27097,Morrison
+2723498,Georgetown,Georgetown,MN,Minnesota,city,TRUE,27027,Clay
+2723660,Ghent,Ghent,MN,Minnesota,city,TRUE,27083,Lyon
+2723678,Gibbon,Gibbon,MN,Minnesota,city,TRUE,27143,Sibley
+2723714,Gilbert,Gilbert,MN,Minnesota,city,TRUE,27137,St. Louis
+2723804,Gilman,Gilman,MN,Minnesota,city,TRUE,27009,Benton
+2723948,Glencoe,Glencoe,MN,Minnesota,city,TRUE,27085,McLeod
+2724056,Glenville,Glenville,MN,Minnesota,city,TRUE,27047,Freeborn
+2724074,Glenwood,Glenwood,MN,Minnesota,city,TRUE,27121,Pope
+2724182,Glyndon,Glyndon,MN,Minnesota,city,TRUE,27027,Clay
+2724308,Golden Valley,Golden Valley,MN,Minnesota,city,TRUE,27053,Hennepin
+2724344,Gonvick,Gonvick,MN,Minnesota,city,TRUE,27029,Clearwater
+2724398,Goodhue,Goodhue,MN,Minnesota,city,TRUE,27049,Goodhue
+2724434,Goodland,Goodland,MN,Minnesota,cdp,FALSE,27061,Itasca
+2724470,Goodridge,Goodridge,MN,Minnesota,city,TRUE,27113,Pennington
+2724506,Good Thunder,Good Thunder,MN,Minnesota,city,TRUE,27013,Blue Earth
+2724524,Goodview,Goodview,MN,Minnesota,city,TRUE,27169,Winona
+2724758,Graceville,Graceville,MN,Minnesota,city,TRUE,27011,Big Stone
+2724884,Granada,Granada,MN,Minnesota,city,TRUE,27091,Martin
+2724992,Grand Marais,Grand Marais,MN,Minnesota,city,TRUE,27031,Cook
+2725010,Grand Meadow,Grand Meadow,MN,Minnesota,city,TRUE,27099,Mower
+2725118,Grand Rapids,Grand Rapids,MN,Minnesota,city,TRUE,27061,Itasca
+2725280,Granite Falls,Granite Falls,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2725334,Grant,Grant,MN,Minnesota,city,TRUE,27163,Washington
+2725424,Grasston,Grasston,MN,Minnesota,city,TRUE,27065,Kanabec
+2725604,Greenbush,Greenbush,MN,Minnesota,city,TRUE,27135,Roseau
+2725622,Greenfield,Greenfield,MN,Minnesota,city,TRUE,27053,Hennepin
+2725658,Green Isle,Green Isle,MN,Minnesota,city,TRUE,27143,Sibley
+2725874,Greenwald,Greenwald,MN,Minnesota,city,TRUE,27145,Stearns
+2725918,Greenwood,Greenwood,MN,Minnesota,city,TRUE,27053,Hennepin
+2726000,Grey Eagle,Grey Eagle,MN,Minnesota,city,TRUE,27153,Todd
+2726126,Grove City,Grove City,MN,Minnesota,city,TRUE,27093,Meeker
+2726216,Grygla,Grygla,MN,Minnesota,city,TRUE,27089,Marshall
+2726270,Gully,Gully,MN,Minnesota,city,TRUE,27119,Polk
+2726378,Hackensack,Hackensack,MN,Minnesota,city,TRUE,27021,Cass
+2726450,Hadley,Hadley,MN,Minnesota,city,TRUE,27101,Murray
+2726576,Hallock,Hallock,MN,Minnesota,city,TRUE,27069,Kittson
+2726612,Halma,Halma,MN,Minnesota,city,TRUE,27069,Kittson
+2726630,Halstad,Halstad,MN,Minnesota,city,TRUE,27107,Norman
+2726666,Hamburg,Hamburg,MN,Minnesota,city,TRUE,27019,Carver
+2726738,Ham Lake,Ham Lake,MN,Minnesota,city,TRUE,27003,Anoka
+2726828,Hammond,Hammond,MN,Minnesota,city,TRUE,27157,Wabasha
+2726864,Hampton,Hampton,MN,Minnesota,city,TRUE,27037,Dakota
+2726936,Hancock,Hancock,MN,Minnesota,city,TRUE,27149,Stevens
+2726972,Hanley Falls,Hanley Falls,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2726990,Hanover,Hanover,MN,Minnesota,city,TRUE,27171,Wright
+2727008,Hanska,Hanska,MN,Minnesota,city,TRUE,27015,Brown
+2727098,Harding,Harding,MN,Minnesota,city,TRUE,27097,Morrison
+2727116,Hardwick,Hardwick,MN,Minnesota,city,TRUE,27133,Rock
+2727188,Harmony,Harmony,MN,Minnesota,city,TRUE,27045,Fillmore
+2727278,Harris,Harris,MN,Minnesota,city,TRUE,27025,Chisago
+2727404,Hartland,Hartland,MN,Minnesota,city,TRUE,27047,Freeborn
+2727530,Hastings,Hastings,MN,Minnesota,city,TRUE,27037,Dakota
+2727566,Hatfield,Hatfield,MN,Minnesota,city,TRUE,27117,Pipestone
+2727746,Hawley,Hawley,MN,Minnesota,city,TRUE,27027,Clay
+2727872,Hayfield,Hayfield,MN,Minnesota,city,TRUE,27039,Dodge
+2727944,Hayward,Hayward,MN,Minnesota,city,TRUE,27047,Freeborn
+2728016,Hazel Run,Hazel Run,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2728124,Hector,Hector,MN,Minnesota,city,TRUE,27129,Renville
+2728214,Heidelberg,Heidelberg,MN,Minnesota,city,TRUE,27079,Le Sueur
+2728394,Henderson,Henderson,MN,Minnesota,city,TRUE,27143,Sibley
+2728430,Hendricks,Hendricks,MN,Minnesota,city,TRUE,27081,Lincoln
+2728484,Hendrum,Hendrum,MN,Minnesota,city,TRUE,27107,Norman
+2728520,Henning,Henning,MN,Minnesota,city,TRUE,27111,Otter Tail
+2728574,Henriette,Henriette,MN,Minnesota,city,TRUE,27115,Pine
+2728646,Herman,Herman,MN,Minnesota,city,TRUE,27051,Grant
+2728682,Hermantown,Hermantown,MN,Minnesota,city,TRUE,27137,St. Louis
+2728700,Heron Lake,Heron Lake,MN,Minnesota,city,TRUE,27063,Jackson
+2728754,Hewitt,Hewitt,MN,Minnesota,city,TRUE,27153,Todd
+2728790,Hibbing,Hibbing,MN,Minnesota,city,TRUE,27137,St. Louis
+2728862,High Forest,High Forest,MN,Minnesota,cdp,FALSE,27109,Olmsted
+2729096,Hill City,Hill City,MN,Minnesota,city,TRUE,27001,Aitkin
+2729150,Hillman,Hillman,MN,Minnesota,city,TRUE,27097,Morrison
+2729204,Hills,Hills,MN,Minnesota,city,TRUE,27133,Rock
+2729258,Hilltop,Hilltop,MN,Minnesota,city,TRUE,27003,Anoka
+2729294,Hinckley,Hinckley,MN,Minnesota,city,TRUE,27115,Pine
+2729402,Hitterdal,Hitterdal,MN,Minnesota,city,TRUE,27027,Clay
+2729474,Hoffman,Hoffman,MN,Minnesota,city,TRUE,27051,Grant
+2729510,Hokah,Hokah,MN,Minnesota,city,TRUE,27055,Houston
+2729582,Holdingford,Holdingford,MN,Minnesota,city,TRUE,27145,Stearns
+2729618,Holland,Holland,MN,Minnesota,city,TRUE,27117,Pipestone
+2729636,Hollandale,Hollandale,MN,Minnesota,city,TRUE,27047,Freeborn
+2729672,Holloway,Holloway,MN,Minnesota,city,TRUE,27151,Swift
+2729870,Holt,Holt,MN,Minnesota,city,TRUE,27089,Marshall
+2730014,Homer,Homer,MN,Minnesota,cdp,FALSE,27169,Winona
+2730140,Hopkins,Hopkins,MN,Minnesota,city,TRUE,27053,Hennepin
+2730230,Houston,Houston,MN,Minnesota,city,TRUE,27055,Houston
+2730284,Howard Lake,Howard Lake,MN,Minnesota,city,TRUE,27171,Wright
+2730302,Hoyt Lakes,Hoyt Lakes,MN,Minnesota,city,TRUE,27137,St. Louis
+2730320,Hubbard,Hubbard,MN,Minnesota,cdp,FALSE,27057,Hubbard
+2730392,Hugo,Hugo,MN,Minnesota,city,TRUE,27163,Washington
+2730446,Humboldt,Humboldt,MN,Minnesota,city,TRUE,27069,Kittson
+2730644,Hutchinson,Hutchinson,MN,Minnesota,city,TRUE,27085,McLeod
+2730806,Ihlen,Ihlen,MN,Minnesota,city,TRUE,27117,Pipestone
+2730842,Independence,Independence,MN,Minnesota,city,TRUE,27053,Hennepin
+2730950,Inger,Inger,MN,Minnesota,cdp,FALSE,27061,Itasca
+2731040,International Falls,International Falls,MN,Minnesota,city,TRUE,27071,Koochiching
+2731076,Inver Grove Heights,Inver Grove Heights,MN,Minnesota,city,TRUE,27037,Dakota
+2731094,Iona,Iona,MN,Minnesota,city,TRUE,27101,Murray
+2731238,Iron Junction,Iron Junction,MN,Minnesota,city,TRUE,27137,St. Louis
+2731274,Ironton,Ironton,MN,Minnesota,city,TRUE,27035,Crow Wing
+2731328,Isanti,Isanti,MN,Minnesota,city,TRUE,27059,Isanti
+2731472,Isle,Isle,MN,Minnesota,city,TRUE,27095,Mille Lacs
+2731526,Ivanhoe,Ivanhoe,MN,Minnesota,city,TRUE,27081,Lincoln
+2731562,Jackson,Jackson,MN,Minnesota,city,TRUE,27063,Jackson
+2731706,Janesville,Janesville,MN,Minnesota,city,TRUE,27161,Waseca
+2731760,Jasper,Jasper,MN,Minnesota,city,TRUE,27133,Rock
+2731796,Jeffers,Jeffers,MN,Minnesota,city,TRUE,27033,Cottonwood
+2731832,Jenkins,Jenkins,MN,Minnesota,city,TRUE,27035,Crow Wing
+2732012,Johnson,Johnson,MN,Minnesota,city,TRUE,27011,Big Stone
+2732174,Jordan,Jordan,MN,Minnesota,city,TRUE,27139,Scott
+2732372,Kandiyohi,Kandiyohi,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2732444,Karlstad,Karlstad,MN,Minnesota,city,TRUE,27069,Kittson
+2732462,Kasota,Kasota,MN,Minnesota,city,TRUE,27079,Le Sueur
+2732498,Kasson,Kasson,MN,Minnesota,city,TRUE,27039,Dodge
+2732570,Keewatin,Keewatin,MN,Minnesota,city,TRUE,27061,Itasca
+2732606,Kelliher,Kelliher,MN,Minnesota,city,TRUE,27007,Beltrami
+2732642,Kellogg,Kellogg,MN,Minnesota,city,TRUE,27157,Wabasha
+2732732,Kennedy,Kennedy,MN,Minnesota,city,TRUE,27069,Kittson
+2732750,Kenneth,Kenneth,MN,Minnesota,city,TRUE,27133,Rock
+2732768,Kensington,Kensington,MN,Minnesota,city,TRUE,27041,Douglas
+2732786,Kent,Kent,MN,Minnesota,city,TRUE,27167,Wilkin
+2732840,Kenyon,Kenyon,MN,Minnesota,city,TRUE,27049,Goodhue
+2732876,Kerkhoven,Kerkhoven,MN,Minnesota,city,TRUE,27151,Swift
+2732912,Kerrick,Kerrick,MN,Minnesota,city,TRUE,27115,Pine
+2732966,Kettle River,Kettle River,MN,Minnesota,city,TRUE,27017,Carlton
+2733056,Kiester,Kiester,MN,Minnesota,city,TRUE,27043,Faribault
+2733110,Kilkenny,Kilkenny,MN,Minnesota,city,TRUE,27079,Le Sueur
+2733164,Kimball,Kimball,MN,Minnesota,city,TRUE,27145,Stearns
+2733236,Kinbrae,Kinbrae,MN,Minnesota,city,TRUE,27105,Nobles
+2733344,Kingston,Kingston,MN,Minnesota,city,TRUE,27093,Meeker
+2733416,Kinney,Kinney,MN,Minnesota,city,TRUE,27137,St. Louis
+2733578,Knife River,Knife River,MN,Minnesota,cdp,FALSE,27075,Lake
+2733866,La Crescent,La Crescent,MN,Minnesota,city,TRUE,27055,Houston
+2733920,Lafayette,Lafayette,MN,Minnesota,city,TRUE,27103,Nicollet
+2734100,Lake Benton,Lake Benton,MN,Minnesota,city,TRUE,27081,Lincoln
+2734136,Lake Bronson,Lake Bronson,MN,Minnesota,city,TRUE,27069,Kittson
+2734172,Lake City,Lake City,MN,Minnesota,city,TRUE,27157,Wabasha
+2734190,Lake Crystal,Lake Crystal,MN,Minnesota,city,TRUE,27013,Blue Earth
+2734244,Lake Elmo,Lake Elmo,MN,Minnesota,city,TRUE,27163,Washington
+2734316,Lakefield,Lakefield,MN,Minnesota,city,TRUE,27063,Jackson
+2734370,Lake George,Lake George,MN,Minnesota,cdp,FALSE,27057,Hubbard
+2734478,Lake Henry,Lake Henry,MN,Minnesota,city,TRUE,27145,Stearns
+2734622,Lakeland,Lakeland,MN,Minnesota,city,TRUE,27163,Washington
+2734658,Lakeland Shores,Lakeland Shores,MN,Minnesota,city,TRUE,27163,Washington
+2734676,Lake Lillian,Lake Lillian,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2734784,Lake Park,Lake Park,MN,Minnesota,city,TRUE,27005,Becker
+2734865,Lake St. Croix Beach,Lake St. Croix Beach,MN,Minnesota,city,TRUE,27163,Washington
+2734928,Lake Shore,Lake Shore,MN,Minnesota,city,TRUE,27021,Cass
+2735180,Lakeville,Lakeville,MN,Minnesota,city,TRUE,27037,Dakota
+2735198,Lake Wilson,Lake Wilson,MN,Minnesota,city,TRUE,27101,Murray
+2735288,Lamberton,Lamberton,MN,Minnesota,city,TRUE,27127,Redwood
+2735378,Lancaster,Lancaster,MN,Minnesota,city,TRUE,27069,Kittson
+2735414,Landfall,Landfall,MN,Minnesota,city,TRUE,27163,Washington
+2735450,Lanesboro,Lanesboro,MN,Minnesota,city,TRUE,27045,Fillmore
+2735558,Lansing,Lansing,MN,Minnesota,cdp,FALSE,27099,Mower
+2735612,Laporte,Laporte,MN,Minnesota,city,TRUE,27057,Hubbard
+2735648,La Prairie,La Prairie,MN,Minnesota,city,TRUE,27061,Itasca
+2735702,La Salle,La Salle,MN,Minnesota,city,TRUE,27165,Watonwan
+2735720,Lastrup,Lastrup,MN,Minnesota,city,TRUE,27097,Morrison
+2735738,Lauderdale,Lauderdale,MN,Minnesota,city,TRUE,27123,Ramsey
+2736134,Le Center,Le Center,MN,Minnesota,city,TRUE,27079,Le Sueur
+2736404,Lengby,Lengby,MN,Minnesota,city,TRUE,27119,Polk
+2736494,Leonard,Leonard,MN,Minnesota,city,TRUE,27029,Clearwater
+2736530,Leonidas,Leonidas,MN,Minnesota,city,TRUE,27137,St. Louis
+2736548,Leota,Leota,MN,Minnesota,cdp,FALSE,27105,Nobles
+2736620,Le Roy,Le Roy,MN,Minnesota,city,TRUE,27099,Mower
+2736728,Lester Prairie,Lester Prairie,MN,Minnesota,city,TRUE,27085,McLeod
+2736746,Le Sueur,Le Sueur,MN,Minnesota,city,TRUE,27079,Le Sueur
+2736800,Lewiston,Lewiston,MN,Minnesota,city,TRUE,27169,Winona
+2736818,Lewisville,Lewisville,MN,Minnesota,city,TRUE,27165,Watonwan
+2736836,Lexington,Lexington,MN,Minnesota,city,TRUE,27003,Anoka
+2737016,Lilydale,Lilydale,MN,Minnesota,city,TRUE,27037,Dakota
+2737304,Lindstrom,Lindstrom,MN,Minnesota,city,TRUE,27025,Chisago
+2737322,Lino Lakes,Lino Lakes,MN,Minnesota,city,TRUE,27003,Anoka
+2737412,Lismore,Lismore,MN,Minnesota,city,TRUE,27105,Nobles
+2737448,Litchfield,Litchfield,MN,Minnesota,city,TRUE,27093,Meeker
+2737502,Little Canada,Little Canada,MN,Minnesota,city,TRUE,27123,Ramsey
+2737556,Little Falls,Little Falls,MN,Minnesota,city,TRUE,27097,Morrison
+2737592,Littlefork,Littlefork,MN,Minnesota,city,TRUE,27071,Koochiching
+2737656,Little Rock,Little Rock,MN,Minnesota,cdp,FALSE,27007,Beltrami
+2737970,Long Beach,Long Beach,MN,Minnesota,city,TRUE,27121,Pope
+2738006,Long Lake,Long Lake,MN,Minnesota,city,TRUE,27053,Hennepin
+2738060,Long Prairie,Long Prairie,MN,Minnesota,city,TRUE,27153,Todd
+2738114,Longville,Longville,MN,Minnesota,city,TRUE,27021,Cass
+2738150,Lonsdale,Lonsdale,MN,Minnesota,city,TRUE,27131,Rice
+2738222,Loretto,Loretto,MN,Minnesota,city,TRUE,27053,Hennepin
+2738258,Louisburg,Louisburg,MN,Minnesota,city,TRUE,27073,Lac qui Parle
+2738366,Lowry,Lowry,MN,Minnesota,city,TRUE,27121,Pope
+2738420,Lucan,Lucan,MN,Minnesota,city,TRUE,27127,Redwood
+2738546,Lutsen,Lutsen,MN,Minnesota,cdp,FALSE,27031,Cook
+2738564,Luverne,Luverne,MN,Minnesota,city,TRUE,27133,Rock
+2738654,Lyle,Lyle,MN,Minnesota,city,TRUE,27099,Mower
+2738708,Lynd,Lynd,MN,Minnesota,city,TRUE,27083,Lyon
+2738888,Mabel,Mabel,MN,Minnesota,city,TRUE,27045,Fillmore
+2738996,McGrath,McGrath,MN,Minnesota,city,TRUE,27001,Aitkin
+2739014,McGregor,McGregor,MN,Minnesota,city,TRUE,27001,Aitkin
+2739050,McIntosh,McIntosh,MN,Minnesota,city,TRUE,27119,Polk
+2739140,McKinley,McKinley,MN,Minnesota,city,TRUE,27137,St. Louis
+2739230,Madelia,Madelia,MN,Minnesota,city,TRUE,27165,Watonwan
+2739266,Madison,Madison,MN,Minnesota,city,TRUE,27073,Lac qui Parle
+2739320,Madison Lake,Madison Lake,MN,Minnesota,city,TRUE,27013,Blue Earth
+2739338,Magnolia,Magnolia,MN,Minnesota,city,TRUE,27133,Rock
+2739392,Mahnomen,Mahnomen,MN,Minnesota,city,TRUE,27087,Mahnomen
+2739394,Mahnomen,Mahnomen,MN,Minnesota,cdp,FALSE,27137,St. Louis
+2739428,Mahtomedi,Mahtomedi,MN,Minnesota,city,TRUE,27163,Washington
+2739446,Mahtowa,Mahtowa,MN,Minnesota,cdp,FALSE,27017,Carlton
+2739716,Manchester,Manchester,MN,Minnesota,city,TRUE,27047,Freeborn
+2739806,Manhattan Beach,Manhattan Beach,MN,Minnesota,city,TRUE,27035,Crow Wing
+2739878,Mankato,Mankato,MN,Minnesota,city,TRUE,27013,Blue Earth
+2739986,Mantorville,Mantorville,MN,Minnesota,city,TRUE,27039,Dodge
+2740166,Maple Grove,Maple Grove,MN,Minnesota,city,TRUE,27053,Hennepin
+2740220,Maple Lake,Maple Lake,MN,Minnesota,city,TRUE,27171,Wright
+2740256,Maple Plain,Maple Plain,MN,Minnesota,city,TRUE,27053,Hennepin
+2740310,Mapleton,Mapleton,MN,Minnesota,city,TRUE,27013,Blue Earth
+2740346,Mapleview,Mapleview,MN,Minnesota,city,TRUE,27099,Mower
+2740382,Maplewood,Maplewood,MN,Minnesota,city,TRUE,27123,Ramsey
+2740418,Marble,Marble,MN,Minnesota,city,TRUE,27061,Itasca
+2740526,Marietta,Marietta,MN,Minnesota,city,TRUE,27073,Lac qui Parle
+2740562,Marine on St. Croix,Marine on St. Croix,MN,Minnesota,city,TRUE,27163,Washington
+2740598,Marion,Marion,MN,Minnesota,cdp,FALSE,27109,Olmsted
+2740688,Marshall,Marshall,MN,Minnesota,city,TRUE,27083,Lyon
+2740814,Martin Lake,Martin Lake,MN,Minnesota,cdp,FALSE,27003,Anoka
+2741138,Mayer,Mayer,MN,Minnesota,city,TRUE,27019,Carver
+2741210,Maynard,Maynard,MN,Minnesota,city,TRUE,27023,Chippewa
+2741282,Mazeppa,Mazeppa,MN,Minnesota,city,TRUE,27157,Wabasha
+2741372,Meadowlands,Meadowlands,MN,Minnesota,city,TRUE,27137,St. Louis
+2741426,Medford,Medford,MN,Minnesota,city,TRUE,27147,Steele
+2741462,Medicine Lake,Medicine Lake,MN,Minnesota,city,TRUE,27053,Hennepin
+2741480,Medina,Medina,MN,Minnesota,city,TRUE,27053,Hennepin
+2741534,Meire Grove,Meire Grove,MN,Minnesota,city,TRUE,27145,Stearns
+2741570,Melrose,Melrose,MN,Minnesota,city,TRUE,27145,Stearns
+2741660,Menahga,Menahga,MN,Minnesota,city,TRUE,27159,Wadena
+2741678,Mendota,Mendota,MN,Minnesota,city,TRUE,27037,Dakota
+2741696,Mendota Heights,Mendota Heights,MN,Minnesota,city,TRUE,27037,Dakota
+2741714,Mentor,Mentor,MN,Minnesota,city,TRUE,27119,Polk
+2741804,Merrifield,Merrifield,MN,Minnesota,cdp,FALSE,27035,Crow Wing
+2741912,Middle River,Middle River,MN,Minnesota,city,TRUE,27089,Marshall
+2742010,Midway,Midway,MN,Minnesota,cdp,FALSE,27087,Mahnomen
+2742092,Miesville,Miesville,MN,Minnesota,city,TRUE,27037,Dakota
+2742110,Milaca,Milaca,MN,Minnesota,city,TRUE,27095,Mille Lacs
+2742146,Milan,Milan,MN,Minnesota,city,TRUE,27023,Chippewa
+2742254,Millerville,Millerville,MN,Minnesota,city,TRUE,27041,Douglas
+2742290,Millville,Millville,MN,Minnesota,city,TRUE,27157,Wabasha
+2742362,Milroy,Milroy,MN,Minnesota,city,TRUE,27127,Redwood
+2742398,Miltona,Miltona,MN,Minnesota,city,TRUE,27041,Douglas
+2743000,Minneapolis,Minneapolis,MN,Minnesota,city,TRUE,27053,Hennepin
+2743036,Minneiska,Minneiska,MN,Minnesota,city,TRUE,27157,Wabasha
+2743126,Minneota,Minneota,MN,Minnesota,city,TRUE,27083,Lyon
+2743144,Minnesota City,Minnesota City,MN,Minnesota,city,TRUE,27169,Winona
+2743198,Minnesota Lake,Minnesota Lake,MN,Minnesota,city,TRUE,27043,Faribault
+2743252,Minnetonka,Minnetonka,MN,Minnesota,city,TRUE,27053,Hennepin
+2743306,Minnetrista,Minnetrista,MN,Minnesota,city,TRUE,27053,Hennepin
+2743540,Mizpah,Mizpah,MN,Minnesota,city,TRUE,27071,Koochiching
+2743720,Montevideo,Montevideo,MN,Minnesota,city,TRUE,27023,Chippewa
+2743738,Montgomery,Montgomery,MN,Minnesota,city,TRUE,27079,Le Sueur
+2743774,Monticello,Monticello,MN,Minnesota,city,TRUE,27171,Wright
+2743810,Montrose,Montrose,MN,Minnesota,city,TRUE,27171,Wright
+2743864,Moorhead,Moorhead,MN,Minnesota,city,TRUE,27027,Clay
+2743954,Moose Lake,Moose Lake,MN,Minnesota,city,TRUE,27017,Carlton
+2744044,Mora,Mora,MN,Minnesota,city,TRUE,27065,Kanabec
+2744116,Morgan,Morgan,MN,Minnesota,city,TRUE,27127,Redwood
+2744242,Morris,Morris,MN,Minnesota,city,TRUE,27149,Stevens
+2744296,Morristown,Morristown,MN,Minnesota,city,TRUE,27131,Rice
+2744368,Morton,Morton,MN,Minnesota,city,TRUE,27129,Renville
+2744422,Motley,Motley,MN,Minnesota,city,TRUE,27097,Morrison
+2744476,Mound,Mound,MN,Minnesota,city,TRUE,27053,Hennepin
+2744530,Mounds View,Mounds View,MN,Minnesota,city,TRUE,27123,Ramsey
+2744548,Mountain Iron,Mountain Iron,MN,Minnesota,city,TRUE,27137,St. Louis
+2744566,Mountain Lake,Mountain Lake,MN,Minnesota,city,TRUE,27033,Cottonwood
+2744818,Murdock,Murdock,MN,Minnesota,city,TRUE,27151,Swift
+2744890,Myrtle,Myrtle,MN,Minnesota,city,TRUE,27047,Freeborn
+2744944,Nashua,Nashua,MN,Minnesota,city,TRUE,27167,Wilkin
+2744980,Nashwauk,Nashwauk,MN,Minnesota,city,TRUE,27061,Itasca
+2745016,Nassau,Nassau,MN,Minnesota,city,TRUE,27073,Lac qui Parle
+2745052,Naytahwaush,Naytahwaush,MN,Minnesota,cdp,FALSE,27087,Mahnomen
+2745106,Nelson,Nelson,MN,Minnesota,city,TRUE,27041,Douglas
+2745196,Nerstrand,Nerstrand,MN,Minnesota,city,TRUE,27131,Rice
+2745279,Nett Lake,Nett Lake,MN,Minnesota,cdp,FALSE,27137,St. Louis
+2745340,Nevis,Nevis,MN,Minnesota,city,TRUE,27057,Hubbard
+2745376,New Auburn,New Auburn,MN,Minnesota,city,TRUE,27143,Sibley
+2745430,New Brighton,New Brighton,MN,Minnesota,city,TRUE,27123,Ramsey
+2745520,Newfolden,Newfolden,MN,Minnesota,city,TRUE,27089,Marshall
+2745556,New Germany,New Germany,MN,Minnesota,city,TRUE,27019,Carver
+2745628,New Hope,New Hope,MN,Minnesota,city,TRUE,27053,Hennepin
+2745682,New London,New London,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2745772,New Munich,New Munich,MN,Minnesota,city,TRUE,27145,Stearns
+2745790,Newport,Newport,MN,Minnesota,city,TRUE,27163,Washington
+2745808,New Prague,New Prague,MN,Minnesota,city,TRUE,27139,Scott
+2745862,New Richland,New Richland,MN,Minnesota,city,TRUE,27161,Waseca
+2746024,New Trier,New Trier,MN,Minnesota,city,TRUE,27037,Dakota
+2746042,New Ulm,New Ulm,MN,Minnesota,city,TRUE,27015,Brown
+2746060,New York Mills,New York Mills,MN,Minnesota,city,TRUE,27111,Otter Tail
+2746150,Nicollet,Nicollet,MN,Minnesota,city,TRUE,27103,Nicollet
+2746258,Nielsville,Nielsville,MN,Minnesota,city,TRUE,27119,Polk
+2746294,Nimrod,Nimrod,MN,Minnesota,city,TRUE,27159,Wadena
+2746348,Nisswa,Nisswa,MN,Minnesota,city,TRUE,27035,Crow Wing
+2746492,Norcross,Norcross,MN,Minnesota,city,TRUE,27051,Grant
+2746798,North Branch,North Branch,MN,Minnesota,city,TRUE,27025,Chisago
+2746924,Northfield,Northfield,MN,Minnesota,city,TRUE,27131,Rice
+2747068,North Mankato,North Mankato,MN,Minnesota,city,TRUE,27103,Nicollet
+2747104,North Oaks,North Oaks,MN,Minnesota,city,TRUE,27123,Ramsey
+2747122,Northome,Northome,MN,Minnesota,city,TRUE,27071,Koochiching
+2747212,Northrop,Northrop,MN,Minnesota,city,TRUE,27091,Martin
+2747221,North St. Paul,North St. Paul,MN,Minnesota,city,TRUE,27123,Ramsey
+2747520,Norwood Young America,Norwood Young America,MN,Minnesota,city,TRUE,27019,Carver
+2747536,Nowthen,Nowthen,MN,Minnesota,city,TRUE,27003,Anoka
+2747680,Oakdale,Oakdale,MN,Minnesota,city,TRUE,27163,Washington
+2747690,Oak Grove,Oak Grove,MN,Minnesota,city,TRUE,27003,Anoka
+2747914,Oak Park Heights,Oak Park Heights,MN,Minnesota,city,TRUE,27163,Washington
+2748058,Odessa,Odessa,MN,Minnesota,city,TRUE,27011,Big Stone
+2748094,Odin,Odin,MN,Minnesota,city,TRUE,27165,Watonwan
+2748130,Ogema,Ogema,MN,Minnesota,city,TRUE,27005,Becker
+2748166,Ogilvie,Ogilvie,MN,Minnesota,city,TRUE,27065,Kanabec
+2748184,Okabena,Okabena,MN,Minnesota,city,TRUE,27063,Jackson
+2748202,Oklee,Oklee,MN,Minnesota,city,TRUE,27125,Red Lake
+2748256,Olivia,Olivia,MN,Minnesota,city,TRUE,27129,Renville
+2748310,Onamia,Onamia,MN,Minnesota,city,TRUE,27095,Mille Lacs
+2748562,Ormsby,Ormsby,MN,Minnesota,city,TRUE,27165,Watonwan
+2748580,Orono,Orono,MN,Minnesota,city,TRUE,27053,Hennepin
+2748598,Oronoco,Oronoco,MN,Minnesota,city,TRUE,27109,Olmsted
+2748634,Orr,Orr,MN,Minnesota,city,TRUE,27137,St. Louis
+2748706,Ortonville,Ortonville,MN,Minnesota,city,TRUE,27011,Big Stone
+2748760,Osage,Osage,MN,Minnesota,cdp,FALSE,27005,Becker
+2748796,Osakis,Osakis,MN,Minnesota,city,TRUE,27041,Douglas
+2748976,Oslo,Oslo,MN,Minnesota,city,TRUE,27089,Marshall
+2749012,Osseo,Osseo,MN,Minnesota,city,TRUE,27053,Hennepin
+2749030,Ostrander,Ostrander,MN,Minnesota,city,TRUE,27045,Fillmore
+2749138,Otsego,Otsego,MN,Minnesota,city,TRUE,27171,Wright
+2749210,Ottertail,Ottertail,MN,Minnesota,city,TRUE,27111,Otter Tail
+2749300,Owatonna,Owatonna,MN,Minnesota,city,TRUE,27147,Steele
+2749498,Palisade,Palisade,MN,Minnesota,city,TRUE,27001,Aitkin
+2749732,Parkers Prairie,Parkers Prairie,MN,Minnesota,city,TRUE,27111,Otter Tail
+2749768,Park Rapids,Park Rapids,MN,Minnesota,city,TRUE,27057,Hubbard
+2749966,Paynesville,Paynesville,MN,Minnesota,city,TRUE,27145,Stearns
+2750056,Pease,Pease,MN,Minnesota,city,TRUE,27095,Mille Lacs
+2750164,Pelican Rapids,Pelican Rapids,MN,Minnesota,city,TRUE,27111,Otter Tail
+2750200,Pemberton,Pemberton,MN,Minnesota,city,TRUE,27013,Blue Earth
+2750344,Pennock,Pennock,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2750416,Pequot Lakes,Pequot Lakes,MN,Minnesota,city,TRUE,27035,Crow Wing
+2750470,Perham,Perham,MN,Minnesota,city,TRUE,27111,Otter Tail
+2750506,Perley,Perley,MN,Minnesota,city,TRUE,27107,Norman
+2750596,Peterson,Peterson,MN,Minnesota,city,TRUE,27045,Fillmore
+2750740,Pickwick,Pickwick,MN,Minnesota,cdp,FALSE,27169,Winona
+2750776,Pierz,Pierz,MN,Minnesota,city,TRUE,27097,Morrison
+2750902,Pillager,Pillager,MN,Minnesota,city,TRUE,27021,Cass
+2751028,Pine Bend,Pine Bend,MN,Minnesota,cdp,FALSE,27087,Mahnomen
+2751064,Pine City,Pine City,MN,Minnesota,city,TRUE,27115,Pine
+2751136,Pine Island,Pine Island,MN,Minnesota,city,TRUE,27049,Goodhue
+2751234,Pine Point,Pine Point,MN,Minnesota,cdp,FALSE,27005,Becker
+2751280,Pine River,Pine River,MN,Minnesota,city,TRUE,27021,Cass
+2751316,Pine Springs,Pine Springs,MN,Minnesota,city,TRUE,27163,Washington
+2751388,Pipestone,Pipestone,MN,Minnesota,city,TRUE,27117,Pipestone
+2751424,Plainview,Plainview,MN,Minnesota,city,TRUE,27157,Wabasha
+2751460,Plato,Plato,MN,Minnesota,city,TRUE,27085,McLeod
+2751712,Plummer,Plummer,MN,Minnesota,city,TRUE,27125,Red Lake
+2751730,Plymouth,Plymouth,MN,Minnesota,city,TRUE,27053,Hennepin
+2751892,Ponemah,Ponemah,MN,Minnesota,cdp,FALSE,27007,Beltrami
+2752144,Porter,Porter,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2752450,Preston,Preston,MN,Minnesota,city,TRUE,27045,Fillmore
+2752522,Princeton,Princeton,MN,Minnesota,city,TRUE,27095,Mille Lacs
+2752558,Prinsburg,Prinsburg,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2752594,Prior Lake,Prior Lake,MN,Minnesota,city,TRUE,27139,Scott
+2752630,Proctor,Proctor,MN,Minnesota,city,TRUE,27137,St. Louis
+2752756,Quamba,Quamba,MN,Minnesota,city,TRUE,27065,Kanabec
+2752882,Racine,Racine,MN,Minnesota,city,TRUE,27099,Mower
+2753026,Ramsey,Ramsey,MN,Minnesota,city,TRUE,27003,Anoka
+2753080,Randall,Randall,MN,Minnesota,city,TRUE,27097,Morrison
+2753098,Randolph,Randolph,MN,Minnesota,city,TRUE,27037,Dakota
+2753134,Ranier,Ranier,MN,Minnesota,city,TRUE,27071,Koochiching
+2753296,Raymond,Raymond,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2753386,Redby,Redby,MN,Minnesota,cdp,FALSE,27007,Beltrami
+2753458,Red Lake,Red Lake,MN,Minnesota,cdp,FALSE,27007,Beltrami
+2753476,Red Lake Falls,Red Lake Falls,MN,Minnesota,city,TRUE,27125,Red Lake
+2753620,Red Wing,Red Wing,MN,Minnesota,city,TRUE,27049,Goodhue
+2753656,Redwood Falls,Redwood Falls,MN,Minnesota,city,TRUE,27127,Redwood
+2753710,Regal,Regal,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2753782,Remer,Remer,MN,Minnesota,city,TRUE,27021,Cass
+2753890,Renville,Renville,MN,Minnesota,city,TRUE,27129,Renville
+2753908,Revere,Revere,MN,Minnesota,city,TRUE,27127,Redwood
+2753998,Rice,Rice,MN,Minnesota,city,TRUE,27009,Benton
+2754056,Rice Lake,Rice Lake,MN,Minnesota,cdp,FALSE,27029,Clearwater
+2754060,Rice Lake,Rice Lake,MN,Minnesota,city,TRUE,27137,St. Louis
+2754214,Richfield,Richfield,MN,Minnesota,city,TRUE,27053,Hennepin
+2754268,Richmond,Richmond,MN,Minnesota,city,TRUE,27145,Stearns
+2754340,Richville,Richville,MN,Minnesota,city,TRUE,27111,Otter Tail
+2754596,Riverland,Riverland,MN,Minnesota,cdp,FALSE,27087,Mahnomen
+2754736,Riverton,Riverton,MN,Minnesota,city,TRUE,27035,Crow Wing
+2754808,Robbinsdale,Robbinsdale,MN,Minnesota,city,TRUE,27053,Hennepin
+2754880,Rochester,Rochester,MN,Minnesota,city,TRUE,27109,Olmsted
+2754934,Rock Creek,Rock Creek,MN,Minnesota,city,TRUE,27115,Pine
+2755006,Rockford,Rockford,MN,Minnesota,city,TRUE,27171,Wright
+2755078,Rockville,Rockville,MN,Minnesota,city,TRUE,27145,Stearns
+2755186,Rogers,Rogers,MN,Minnesota,city,TRUE,27053,Hennepin
+2755276,Rollingstone,Rollingstone,MN,Minnesota,city,TRUE,27169,Winona
+2755366,Ronneby,Ronneby,MN,Minnesota,cdp,FALSE,27009,Benton
+2755438,Roosevelt,Roosevelt,MN,Minnesota,city,TRUE,27135,Roseau
+2755510,Roscoe,Roscoe,MN,Minnesota,city,TRUE,27145,Stearns
+2755546,Roseau,Roseau,MN,Minnesota,city,TRUE,27135,Roseau
+2755600,Rose Creek,Rose Creek,MN,Minnesota,city,TRUE,27099,Mower
+2755726,Rosemount,Rosemount,MN,Minnesota,city,TRUE,27037,Dakota
+2755852,Roseville,Roseville,MN,Minnesota,city,TRUE,27123,Ramsey
+2756014,Rothsay,Rothsay,MN,Minnesota,city,TRUE,27167,Wilkin
+2756086,Round Lake,Round Lake,MN,Minnesota,city,TRUE,27105,Nobles
+2756176,Royalton,Royalton,MN,Minnesota,city,TRUE,27097,Morrison
+2756212,Roy Lake,Roy Lake,MN,Minnesota,cdp,FALSE,27029,Clearwater
+2756266,Rush City,Rush City,MN,Minnesota,city,TRUE,27025,Chisago
+2756284,Rushford,Rushford,MN,Minnesota,city,TRUE,27045,Fillmore
+2756302,Rushford Village,Rushford Village,MN,Minnesota,city,TRUE,27045,Fillmore
+2756338,Rushmore,Rushmore,MN,Minnesota,city,TRUE,27105,Nobles
+2756428,Russell,Russell,MN,Minnesota,city,TRUE,27083,Lyon
+2756482,Ruthton,Ruthton,MN,Minnesota,city,TRUE,27117,Pipestone
+2756518,Rutledge,Rutledge,MN,Minnesota,city,TRUE,27115,Pine
+2756554,Sabin,Sabin,MN,Minnesota,city,TRUE,27027,Clay
+2756572,Sacred Heart,Sacred Heart,MN,Minnesota,city,TRUE,27129,Renville
+2756680,St. Anthony,St. Anthony,MN,Minnesota,city,TRUE,27053,Hennepin
+2756698,St. Anthony,St. Anthony,MN,Minnesota,city,TRUE,27145,Stearns
+2756724,St. Augusta,St. Augusta,MN,Minnesota,city,TRUE,27145,Stearns
+2756770,St. Bonifacius,St. Bonifacius,MN,Minnesota,city,TRUE,27053,Hennepin
+2756788,St. Charles,St. Charles,MN,Minnesota,city,TRUE,27169,Winona
+2756824,St. Clair,St. Clair,MN,Minnesota,city,TRUE,27013,Blue Earth
+2756896,St. Cloud,St. Cloud,MN,Minnesota,city,TRUE,27145,Stearns
+2756950,St. Francis,St. Francis,MN,Minnesota,city,TRUE,27003,Anoka
+2757022,St. Hilaire,St. Hilaire,MN,Minnesota,city,TRUE,27113,Pennington
+2757040,St. James,St. James,MN,Minnesota,city,TRUE,27165,Watonwan
+2757094,St. John's University,St. John's University,MN,Minnesota,cdp,FALSE,27145,Stearns
+2757130,St. Joseph,St. Joseph,MN,Minnesota,city,TRUE,27145,Stearns
+2757202,St. Leo,St. Leo,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2757220,St. Louis Park,St. Louis Park,MN,Minnesota,city,TRUE,27053,Hennepin
+2757238,St. Martin,St. Martin,MN,Minnesota,city,TRUE,27145,Stearns
+2757292,St. Marys Point,St. Marys Point,MN,Minnesota,city,TRUE,27163,Washington
+2757346,St. Michael,St. Michael,MN,Minnesota,city,TRUE,27171,Wright
+2758000,St. Paul,St. Paul,MN,Minnesota,city,TRUE,27123,Ramsey
+2758018,St. Paul Park,St. Paul Park,MN,Minnesota,city,TRUE,27163,Washington
+2758036,St. Peter,St. Peter,MN,Minnesota,city,TRUE,27103,Nicollet
+2758072,St. Rosa,St. Rosa,MN,Minnesota,city,TRUE,27145,Stearns
+2758090,St. Stephen,St. Stephen,MN,Minnesota,city,TRUE,27145,Stearns
+2758144,St. Vincent,St. Vincent,MN,Minnesota,city,TRUE,27069,Kittson
+2758306,Sanborn,Sanborn,MN,Minnesota,city,TRUE,27127,Redwood
+2758396,Sandstone,Sandstone,MN,Minnesota,city,TRUE,27115,Pine
+2758576,Sargeant,Sargeant,MN,Minnesota,city,TRUE,27099,Mower
+2758612,Sartell,Sartell,MN,Minnesota,city,TRUE,27145,Stearns
+2758648,Sauk Centre,Sauk Centre,MN,Minnesota,city,TRUE,27145,Stearns
+2758684,Sauk Rapids,Sauk Rapids,MN,Minnesota,city,TRUE,27009,Benton
+2758738,Savage,Savage,MN,Minnesota,city,TRUE,27139,Scott
+2758900,Scandia,Scandia,MN,Minnesota,city,TRUE,27163,Washington
+2758936,Scanlon,Scanlon,MN,Minnesota,city,TRUE,27017,Carlton
+2759098,Seaforth,Seaforth,MN,Minnesota,city,TRUE,27127,Redwood
+2759116,Searles,Searles,MN,Minnesota,cdp,FALSE,27015,Brown
+2759152,Sebeka,Sebeka,MN,Minnesota,city,TRUE,27159,Wadena
+2759188,Sedan,Sedan,MN,Minnesota,city,TRUE,27121,Pope
+2759314,Shafer,Shafer,MN,Minnesota,city,TRUE,27025,Chisago
+2759350,Shakopee,Shakopee,MN,Minnesota,city,TRUE,27139,Scott
+2759566,Shelly,Shelly,MN,Minnesota,city,TRUE,27107,Norman
+2759620,Sherburn,Sherburn,MN,Minnesota,city,TRUE,27091,Martin
+2759782,Shevlin,Shevlin,MN,Minnesota,city,TRUE,27029,Clearwater
+2759998,Shoreview,Shoreview,MN,Minnesota,city,TRUE,27123,Ramsey
+2760016,Shorewood,Shorewood,MN,Minnesota,city,TRUE,27053,Hennepin
+2760250,Silver Bay,Silver Bay,MN,Minnesota,city,TRUE,27075,Lake
+2760322,Silver Creek,Silver Creek,MN,Minnesota,cdp,FALSE,27171,Wright
+2760376,Silver Lake,Silver Lake,MN,Minnesota,city,TRUE,27085,McLeod
+2760754,Skyline,Skyline,MN,Minnesota,city,TRUE,27013,Blue Earth
+2760808,Slayton,Slayton,MN,Minnesota,city,TRUE,27101,Murray
+2760844,Sleepy Eye,Sleepy Eye,MN,Minnesota,city,TRUE,27015,Brown
+2761006,Sobieski,Sobieski,MN,Minnesota,city,TRUE,27097,Morrison
+2761114,Solway,Solway,MN,Minnesota,city,TRUE,27007,Beltrami
+2761204,Soudan,Soudan,MN,Minnesota,cdp,FALSE,27137,St. Louis
+2761340,South End,South End,MN,Minnesota,cdp,FALSE,27029,Clearwater
+2761402,South Haven,South Haven,MN,Minnesota,city,TRUE,27171,Wright
+2761492,South St. Paul,South St. Paul,MN,Minnesota,city,TRUE,27037,Dakota
+2761690,Spicer,Spicer,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2761816,Springfield,Springfield,MN,Minnesota,city,TRUE,27015,Brown
+2761852,Spring Grove,Spring Grove,MN,Minnesota,city,TRUE,27055,Houston
+2761888,Spring Hill,Spring Hill,MN,Minnesota,city,TRUE,27145,Stearns
+2761996,Spring Lake Park,Spring Lake Park,MN,Minnesota,city,TRUE,27003,Anoka
+2762014,Spring Park,Spring Park,MN,Minnesota,city,TRUE,27053,Hennepin
+2762104,Spring Valley,Spring Valley,MN,Minnesota,city,TRUE,27045,Fillmore
+2762284,Squaw Lake,Squaw Lake,MN,Minnesota,city,TRUE,27061,Itasca
+2762320,Stacy,Stacy,MN,Minnesota,city,TRUE,27025,Chisago
+2762356,Stanchfield,Stanchfield,MN,Minnesota,cdp,FALSE,27059,Isanti
+2762446,Staples,Staples,MN,Minnesota,city,TRUE,27159,Wadena
+2762500,Starbuck,Starbuck,MN,Minnesota,city,TRUE,27121,Pope
+2762662,Steen,Steen,MN,Minnesota,city,TRUE,27133,Rock
+2762698,Stephen,Stephen,MN,Minnesota,city,TRUE,27089,Marshall
+2762788,Stewart,Stewart,MN,Minnesota,city,TRUE,27085,McLeod
+2762806,Stewartville,Stewartville,MN,Minnesota,city,TRUE,27109,Olmsted
+2762824,Stillwater,Stillwater,MN,Minnesota,city,TRUE,27163,Washington
+2762896,Stockton,Stockton,MN,Minnesota,city,TRUE,27169,Winona
+2763022,Storden,Storden,MN,Minnesota,city,TRUE,27033,Cottonwood
+2763112,Strandquist,Strandquist,MN,Minnesota,city,TRUE,27089,Marshall
+2763130,Strathcona,Strathcona,MN,Minnesota,city,TRUE,27135,Roseau
+2763220,Sturgeon Lake,Sturgeon Lake,MN,Minnesota,city,TRUE,27115,Pine
+2763454,Sunburg,Sunburg,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2763544,Sunfish Lake,Sunfish Lake,MN,Minnesota,city,TRUE,27037,Dakota
+2763778,Swanville,Swanville,MN,Minnesota,city,TRUE,27097,Morrison
+2764048,Taconite,Taconite,MN,Minnesota,city,TRUE,27061,Itasca
+2764156,Tamarack,Tamarack,MN,Minnesota,city,TRUE,27001,Aitkin
+2764210,Taopi,Taopi,MN,Minnesota,city,TRUE,27099,Mower
+2764264,Taunton,Taunton,MN,Minnesota,city,TRUE,27083,Lyon
+2764318,Taylors Falls,Taylors Falls,MN,Minnesota,city,TRUE,27025,Chisago
+2764444,Tenstrike,Tenstrike,MN,Minnesota,city,TRUE,27007,Beltrami
+2764543,The Lakes,The Lakes,MN,Minnesota,cdp,FALSE,27101,Murray
+2764547,The Ranch,The Ranch,MN,Minnesota,cdp,FALSE,27087,Mahnomen
+2764570,Thief River Falls,Thief River Falls,MN,Minnesota,city,TRUE,27113,Pennington
+2764948,Tintah,Tintah,MN,Minnesota,city,TRUE,27155,Traverse
+2765164,Tonka Bay,Tonka Bay,MN,Minnesota,city,TRUE,27053,Hennepin
+2765272,Tower,Tower,MN,Minnesota,city,TRUE,27137,St. Louis
+2765308,Tracy,Tracy,MN,Minnesota,city,TRUE,27083,Lyon
+2765344,Trail,Trail,MN,Minnesota,city,TRUE,27119,Polk
+2765470,Trimont,Trimont,MN,Minnesota,city,TRUE,27091,Martin
+2765506,Trommald,Trommald,MN,Minnesota,city,TRUE,27035,Crow Wing
+2765542,Trosky,Trosky,MN,Minnesota,city,TRUE,27117,Pipestone
+2765668,Truman,Truman,MN,Minnesota,city,TRUE,27091,Martin
+2765794,Turtle River,Turtle River,MN,Minnesota,city,TRUE,27007,Beltrami
+2765920,Twin Lakes,Twin Lakes,MN,Minnesota,city,TRUE,27047,Freeborn
+2765927,Twin Lakes,Twin Lakes,MN,Minnesota,cdp,FALSE,27087,Mahnomen
+2765938,Twin Valley,Twin Valley,MN,Minnesota,city,TRUE,27107,Norman
+2765956,Two Harbors,Two Harbors,MN,Minnesota,city,TRUE,27075,Lake
+2766046,Tyler,Tyler,MN,Minnesota,city,TRUE,27081,Lincoln
+2766136,Ulen,Ulen,MN,Minnesota,city,TRUE,27027,Clay
+2766172,Underwood,Underwood,MN,Minnesota,city,TRUE,27111,Otter Tail
+2766334,Upsala,Upsala,MN,Minnesota,city,TRUE,27097,Morrison
+2766388,Urbank,Urbank,MN,Minnesota,city,TRUE,27111,Otter Tail
+2766424,Utica,Utica,MN,Minnesota,city,TRUE,27169,Winona
+2766460,Vadnais Heights,Vadnais Heights,MN,Minnesota,city,TRUE,27123,Ramsey
+2766766,Vergas,Vergas,MN,Minnesota,city,TRUE,27111,Otter Tail
+2766802,Vermillion,Vermillion,MN,Minnesota,city,TRUE,27037,Dakota
+2766874,Verndale,Verndale,MN,Minnesota,city,TRUE,27159,Wadena
+2766910,Vernon Center,Vernon Center,MN,Minnesota,city,TRUE,27013,Blue Earth
+2766982,Vesta,Vesta,MN,Minnesota,city,TRUE,27127,Redwood
+2767036,Victoria,Victoria,MN,Minnesota,city,TRUE,27019,Carver
+2767090,Viking,Viking,MN,Minnesota,city,TRUE,27089,Marshall
+2767130,Village of Minnetonka Beach,Village of Minnetonka Beach,MN,Minnesota,city,TRUE,27053,Hennepin
+2767144,Villard,Villard,MN,Minnesota,city,TRUE,27121,Pope
+2767180,Vineland,Vineland,MN,Minnesota,cdp,FALSE,27095,Mille Lacs
+2767216,Vining,Vining,MN,Minnesota,city,TRUE,27111,Otter Tail
+2767288,Virginia,Virginia,MN,Minnesota,city,TRUE,27137,St. Louis
+2767378,Wabasha,Wabasha,MN,Minnesota,city,TRUE,27157,Wabasha
+2767396,Wabasso,Wabasso,MN,Minnesota,city,TRUE,27127,Redwood
+2767432,Waconia,Waconia,MN,Minnesota,city,TRUE,27019,Carver
+2767504,Wadena,Wadena,MN,Minnesota,city,TRUE,27159,Wadena
+2767558,Wahkon,Wahkon,MN,Minnesota,city,TRUE,27095,Mille Lacs
+2767612,Waite Park,Waite Park,MN,Minnesota,city,TRUE,27145,Stearns
+2767756,Waldorf,Waldorf,MN,Minnesota,city,TRUE,27161,Waseca
+2767792,Walker,Walker,MN,Minnesota,city,TRUE,27021,Cass
+2767846,Walnut Grove,Walnut Grove,MN,Minnesota,city,TRUE,27127,Redwood
+2767900,Walters,Walters,MN,Minnesota,city,TRUE,27043,Faribault
+2767918,Waltham,Waltham,MN,Minnesota,city,TRUE,27099,Mower
+2767972,Wanamingo,Wanamingo,MN,Minnesota,city,TRUE,27049,Goodhue
+2768008,Wanda,Wanda,MN,Minnesota,city,TRUE,27127,Redwood
+2768080,Warba,Warba,MN,Minnesota,city,TRUE,27061,Itasca
+2768170,Warren,Warren,MN,Minnesota,city,TRUE,27089,Marshall
+2768224,Warroad,Warroad,MN,Minnesota,city,TRUE,27135,Roseau
+2768260,Warsaw,Warsaw,MN,Minnesota,cdp,FALSE,27131,Rice
+2768296,Waseca,Waseca,MN,Minnesota,city,TRUE,27161,Waseca
+2768548,Watertown,Watertown,MN,Minnesota,city,TRUE,27019,Carver
+2768584,Waterville,Waterville,MN,Minnesota,city,TRUE,27079,Le Sueur
+2768620,Watkins,Watkins,MN,Minnesota,city,TRUE,27093,Meeker
+2768656,Watson,Watson,MN,Minnesota,city,TRUE,27023,Chippewa
+2768674,Waubun,Waubun,MN,Minnesota,city,TRUE,27087,Mahnomen
+2768764,Waverly,Waverly,MN,Minnesota,city,TRUE,27171,Wright
+2768818,Wayzata,Wayzata,MN,Minnesota,city,TRUE,27053,Hennepin
+2769070,Welcome,Welcome,MN,Minnesota,city,TRUE,27091,Martin
+2769106,Wells,Wells,MN,Minnesota,city,TRUE,27043,Faribault
+2769142,Wendell,Wendell,MN,Minnesota,city,TRUE,27051,Grant
+2769250,Westbrook,Westbrook,MN,Minnesota,city,TRUE,27033,Cottonwood
+2769304,West Concord,West Concord,MN,Minnesota,city,TRUE,27039,Dodge
+2769628,Westport,Westport,MN,Minnesota,city,TRUE,27121,Pope
+2769690,West Roy Lake,West Roy Lake,MN,Minnesota,cdp,FALSE,27087,Mahnomen
+2769700,West St. Paul,West St. Paul,MN,Minnesota,city,TRUE,27037,Dakota
+2769736,West Union,West Union,MN,Minnesota,city,TRUE,27153,Todd
+2769808,Whalan,Whalan,MN,Minnesota,city,TRUE,27045,Fillmore
+2769844,Wheaton,Wheaton,MN,Minnesota,city,TRUE,27155,Traverse
+2769880,Whipholt,Whipholt,MN,Minnesota,cdp,FALSE,27021,Cass
+2769970,White Bear Lake,White Bear Lake,MN,Minnesota,city,TRUE,27123,Ramsey
+2770006,White Earth,White Earth,MN,Minnesota,cdp,FALSE,27005,Becker
+2770258,Wilder,Wilder,MN,Minnesota,city,TRUE,27063,Jackson
+2770366,Willernie,Willernie,MN,Minnesota,city,TRUE,27163,Washington
+2770402,Williams,Williams,MN,Minnesota,city,TRUE,27077,Lake of the Woods
+2770420,Willmar,Willmar,MN,Minnesota,city,TRUE,27067,Kandiyohi
+2770492,Willow River,Willow River,MN,Minnesota,city,TRUE,27115,Pine
+2770582,Wilmont,Wilmont,MN,Minnesota,city,TRUE,27105,Nobles
+2770708,Wilton,Wilton,MN,Minnesota,city,TRUE,27007,Beltrami
+2770798,Windom,Windom,MN,Minnesota,city,TRUE,27033,Cottonwood
+2770870,Winger,Winger,MN,Minnesota,city,TRUE,27119,Polk
+2770924,Winnebago,Winnebago,MN,Minnesota,city,TRUE,27043,Faribault
+2771032,Winona,Winona,MN,Minnesota,city,TRUE,27169,Winona
+2771086,Winsted,Winsted,MN,Minnesota,city,TRUE,27085,McLeod
+2771122,Winthrop,Winthrop,MN,Minnesota,city,TRUE,27143,Sibley
+2771140,Winton,Winton,MN,Minnesota,city,TRUE,27137,St. Louis
+2771338,Wolf Lake,Wolf Lake,MN,Minnesota,city,TRUE,27005,Becker
+2771392,Wolverton,Wolverton,MN,Minnesota,city,TRUE,27167,Wilkin
+2771428,Woodbury,Woodbury,MN,Minnesota,city,TRUE,27163,Washington
+2771446,Wood Lake,Wood Lake,MN,Minnesota,city,TRUE,27173,Yellow Medicine
+2771500,Woodland,Woodland,MN,Minnesota,city,TRUE,27053,Hennepin
+2771680,Woodstock,Woodstock,MN,Minnesota,city,TRUE,27117,Pipestone
+2771734,Worthington,Worthington,MN,Minnesota,city,TRUE,27105,Nobles
+2771788,Wrenshall,Wrenshall,MN,Minnesota,city,TRUE,27017,Carlton
+2771824,Wright,Wright,MN,Minnesota,city,TRUE,27017,Carlton
+2771950,Wykoff,Wykoff,MN,Minnesota,city,TRUE,27045,Fillmore
+2772022,Wyoming,Wyoming,MN,Minnesota,city,TRUE,27025,Chisago
+2772184,Zemple,Zemple,MN,Minnesota,city,TRUE,27061,Itasca
+2772238,Zimmerman,Zimmerman,MN,Minnesota,city,TRUE,27141,Sherburne
+2772310,Zumbro Falls,Zumbro Falls,MN,Minnesota,city,TRUE,27157,Wabasha
+2772328,Zumbrota,Zumbrota,MN,Minnesota,city,TRUE,27049,Goodhue
+2700100478,Aitkin,Aitkin,MN,Minnesota,township,FALSE,27001,Aitkin
+2700103358,Ball Bluff,Ball Bluff,MN,Minnesota,township,FALSE,27001,Aitkin
+2700103412,Balsam,Balsam,MN,Minnesota,township,FALSE,27001,Aitkin
+2700104384,Beaver,Beaver,MN,Minnesota,township,FALSE,27001,Aitkin
+2700111620,Clark,Clark,MN,Minnesota,township,FALSE,27001,Aitkin
+2700113330,Cornish,Cornish,MN,Minnesota,township,FALSE,27001,Aitkin
+2700120654,Farm Island,Farm Island,MN,Minnesota,township,FALSE,27001,Aitkin
+2700121230,Fleming,Fleming,MN,Minnesota,township,FALSE,27001,Aitkin
+2700123930,Glen,Glen,MN,Minnesota,township,FALSE,27001,Aitkin
+2700127602,Haugen,Haugen,MN,Minnesota,township,FALSE,27001,Aitkin
+2700128052,Hazelton,Hazelton,MN,Minnesota,township,FALSE,27001,Aitkin
+2700129114,Hill Lake,Hill Lake,MN,Minnesota,township,FALSE,27001,Aitkin
+2700130788,Idun,Idun,MN,Minnesota,township,FALSE,27001,Aitkin
+2700131958,Jevne,Jevne,MN,Minnesota,township,FALSE,27001,Aitkin
+2700133218,Kimberly,Kimberly,MN,Minnesota,township,FALSE,27001,Aitkin
+2700134982,Lakeside,Lakeside,MN,Minnesota,township,FALSE,27001,Aitkin
+2700136152,Lee,Lee,MN,Minnesota,township,FALSE,27001,Aitkin
+2700136908,Libby,Libby,MN,Minnesota,township,FALSE,27001,Aitkin
+2700137844,Logan,Logan,MN,Minnesota,township,FALSE,27001,Aitkin
+2700139032,McGregor,McGregor,MN,Minnesota,township,FALSE,27001,Aitkin
+2700139212,Macville,Macville,MN,Minnesota,township,FALSE,27001,Aitkin
+2700139590,Malmo,Malmo,MN,Minnesota,township,FALSE,27001,Aitkin
+2700142300,Millward,Millward,MN,Minnesota,township,FALSE,27001,Aitkin
+2700144278,Morrison,Morrison,MN,Minnesota,township,FALSE,27001,Aitkin
+2700146546,Nordland,Nordland,MN,Minnesota,township,FALSE,27001,Aitkin
+2700151694,Pliny,Pliny,MN,Minnesota,township,FALSE,27001,Aitkin
+2700154106,Rice River,Rice River,MN,Minnesota,township,FALSE,27001,Aitkin
+2700158270,Salo,Salo,MN,Minnesota,township,FALSE,27001,Aitkin
+2700159134,Seavey,Seavey,MN,Minnesota,township,FALSE,27001,Aitkin
+2700159368,Shamrock,Shamrock,MN,Minnesota,township,FALSE,27001,Aitkin
+2700161546,Spalding,Spalding,MN,Minnesota,township,FALSE,27001,Aitkin
+2700161654,Spencer,Spencer,MN,Minnesota,township,FALSE,27001,Aitkin
+2700165722,Turner,Turner,MN,Minnesota,township,FALSE,27001,Aitkin
+2700166748,Verdon,Verdon,MN,Minnesota,township,FALSE,27001,Aitkin
+2700167540,Wagner,Wagner,MN,Minnesota,township,FALSE,27001,Aitkin
+2700168692,Waukenabo,Waukenabo,MN,Minnesota,township,FALSE,27001,Aitkin
+2700168872,Wealthwood,Wealthwood,MN,Minnesota,township,FALSE,27001,Aitkin
+2700170132,White Pine,White Pine,MN,Minnesota,township,FALSE,27001,Aitkin
+2700170384,Williams,Williams,MN,Minnesota,township,FALSE,27001,Aitkin
+2700171716,Workman,Workman,MN,Minnesota,township,FALSE,27001,Aitkin
+2700337376,Linwood,Linwood,MN,Minnesota,township,FALSE,27003,Anoka
+2700502674,Atlanta,Atlanta,MN,Minnesota,township,FALSE,27005,Becker
+2700502746,Audubon,Audubon,MN,Minnesota,township,FALSE,27005,Becker
+2700508686,Burlington,Burlington,MN,Minnesota,township,FALSE,27005,Becker
+2700509298,Callaway,Callaway,MN,Minnesota,township,FALSE,27005,Becker
+2700510126,Carsonville,Carsonville,MN,Minnesota,township,FALSE,27005,Becker
+2700513294,Cormorant,Cormorant,MN,Minnesota,township,FALSE,27005,Becker
+2700514230,Cuba,Cuba,MN,Minnesota,township,FALSE,27005,Becker
+2700515814,Detroit,Detroit,MN,Minnesota,township,FALSE,27005,Becker
+2700517455,Eagle View,Eagle View,MN,Minnesota,township,FALSE,27005,Becker
+2700519646,Erie,Erie,MN,Minnesota,township,FALSE,27005,Becker
+2700520006,Evergreen,Evergreen,MN,Minnesota,township,FALSE,27005,Becker
+2700521671,Forest,Forest,MN,Minnesota,township,FALSE,27005,Becker
+2700525820,Green Valley,Green Valley,MN,Minnesota,township,FALSE,27005,Becker
+2700526684,Hamden,Hamden,MN,Minnesota,township,FALSE,27005,Becker
+2700528250,Height of Land,Height of Land,MN,Minnesota,township,FALSE,27005,Becker
+2700529816,Holmesville,Holmesville,MN,Minnesota,township,FALSE,27005,Becker
+2700534298,Lake Eunice,Lake Eunice,MN,Minnesota,township,FALSE,27005,Becker
+2700534802,Lake Park,Lake Park,MN,Minnesota,township,FALSE,27005,Becker
+2700535144,Lake View,Lake View,MN,Minnesota,township,FALSE,27005,Becker
+2700540130,Maple Grove,Maple Grove,MN,Minnesota,township,FALSE,27005,Becker
+2700548778,Osage,Osage,MN,Minnesota,township,FALSE,27005,Becker
+2700551244,Pine Point,Pine Point,MN,Minnesota,township,FALSE,27005,Becker
+2700554142,Riceville,Riceville,MN,Minnesota,township,FALSE,27005,Becker
+2700554376,Richwood,Richwood,MN,Minnesota,township,FALSE,27005,Becker
+2700556050,Round Lake,Round Lake,MN,Minnesota,township,FALSE,27005,Becker
+2700556248,Runeberg,Runeberg,MN,Minnesota,township,FALSE,27005,Becker
+2700558756,Savannah,Savannah,MN,Minnesota,township,FALSE,27005,Becker
+2700559512,Shell Lake,Shell Lake,MN,Minnesota,township,FALSE,27005,Becker
+2700560430,Silver Leaf,Silver Leaf,MN,Minnesota,township,FALSE,27005,Becker
+2700561762,Spring Creek,Spring Creek,MN,Minnesota,township,FALSE,27005,Becker
+2700562212,Spruce Grove,Spruce Grove,MN,Minnesota,township,FALSE,27005,Becker
+2700563256,Sugar Bush,Sugar Bush,MN,Minnesota,township,FALSE,27005,Becker
+2700565002,Toad Lake,Toad Lake,MN,Minnesota,township,FALSE,27005,Becker
+2700566010,Two Inlets,Two Inlets,MN,Minnesota,township,FALSE,27005,Becker
+2700567954,Walworth,Walworth,MN,Minnesota,township,FALSE,27005,Becker
+2700570024,White Earth,White Earth,MN,Minnesota,township,FALSE,27005,Becker
+2700571356,Wolf Lake,Wolf Lake,MN,Minnesota,township,FALSE,27005,Becker
+2700700586,Alaska,Alaska,MN,Minnesota,township,FALSE,27007,Beltrami
+2700703952,Battle,Battle,MN,Minnesota,township,FALSE,27007,Beltrami
+2700705086,Bemidji,Bemidji,MN,Minnesota,township,FALSE,27007,Beltrami
+2700705284,Benville,Benville,MN,Minnesota,township,FALSE,27007,Beltrami
+2700705914,Birch,Birch,MN,Minnesota,township,FALSE,27007,Beltrami
+2700709082,Buzzle,Buzzle,MN,Minnesota,township,FALSE,27007,Beltrami
+2700713258,Cormant,Cormant,MN,Minnesota,township,FALSE,27007,Beltrami
+2700717234,Durand,Durand,MN,Minnesota,township,FALSE,27007,Beltrami
+2700717954,Eckles,Eckles,MN,Minnesota,township,FALSE,27007,Beltrami
+2700722886,Frohn,Frohn,MN,Minnesota,township,FALSE,27007,Beltrami
+2700725352,Grant Valley,Grant Valley,MN,Minnesota,township,FALSE,27007,Beltrami
+2700726468,Hagali,Hagali,MN,Minnesota,township,FALSE,27007,Beltrami
+2700726900,Hamre,Hamre,MN,Minnesota,township,FALSE,27007,Beltrami
+2700729348,Hines,Hines,MN,Minnesota,township,FALSE,27007,Beltrami
+2700730194,Hornet,Hornet,MN,Minnesota,township,FALSE,27007,Beltrami
+2700732120,Jones,Jones,MN,Minnesota,township,FALSE,27007,Beltrami
+2700732624,Kelliher,Kelliher,MN,Minnesota,township,FALSE,27007,Beltrami
+2700735324,Lammers,Lammers,MN,Minnesota,township,FALSE,27007,Beltrami
+2700735540,Langor,Langor,MN,Minnesota,township,FALSE,27007,Beltrami
+2700736170,Lee,Lee,MN,Minnesota,township,FALSE,27007,Beltrami
+2700736926,Liberty,Liberty,MN,Minnesota,township,FALSE,27007,Beltrami
+2700740274,Maple Ridge,Maple Ridge,MN,Minnesota,township,FALSE,27007,Beltrami
+2700743360,Minnie,Minnie,MN,Minnesota,township,FALSE,27007,Beltrami
+2700743936,Moose Lake,Moose Lake,MN,Minnesota,township,FALSE,27007,Beltrami
+2700745088,Nebish,Nebish,MN,Minnesota,township,FALSE,27007,Beltrami
+2700746906,Northern,Northern,MN,Minnesota,township,FALSE,27007,Beltrami
+2700748040,O'Brien,O'Brien,MN,Minnesota,township,FALSE,27007,Beltrami
+2700752162,Port Hope,Port Hope,MN,Minnesota,township,FALSE,27007,Beltrami
+2700752828,Quiring,Quiring,MN,Minnesota,township,FALSE,27007,Beltrami
+2700755402,Roosevelt,Roosevelt,MN,Minnesota,township,FALSE,27007,Beltrami
+2700759926,Shooks,Shooks,MN,Minnesota,township,FALSE,27007,Beltrami
+2700760070,Shotley,Shotley,MN,Minnesota,township,FALSE,27007,Beltrami
+2700762230,Spruce Grove,Spruce Grove,MN,Minnesota,township,FALSE,27007,Beltrami
+2700762680,Steenerson,Steenerson,MN,Minnesota,township,FALSE,27007,Beltrami
+2700763274,Sugar Bush,Sugar Bush,MN,Minnesota,township,FALSE,27007,Beltrami
+2700763328,Summit,Summit,MN,Minnesota,township,FALSE,27007,Beltrami
+2700764291,Taylor,Taylor,MN,Minnesota,township,FALSE,27007,Beltrami
+2700764390,Ten Lake,Ten Lake,MN,Minnesota,township,FALSE,27007,Beltrami
+2700765758,Turtle Lake,Turtle Lake,MN,Minnesota,township,FALSE,27007,Beltrami
+2700765812,Turtle River,Turtle River,MN,Minnesota,township,FALSE,27007,Beltrami
+2700768440,Waskish,Waskish,MN,Minnesota,township,FALSE,27007,Beltrami
+2700771590,Woodrow,Woodrow,MN,Minnesota,township,FALSE,27007,Beltrami
+2700900668,Alberta,Alberta,MN,Minnesota,township,FALSE,27009,Benton
+2700923822,Gilmanton,Gilmanton,MN,Minnesota,township,FALSE,27009,Benton
+2700924020,Glendorado,Glendorado,MN,Minnesota,township,FALSE,27009,Benton
+2700924812,Graham,Graham,MN,Minnesota,township,FALSE,27009,Benton
+2700925298,Granite Ledge,Granite Ledge,MN,Minnesota,township,FALSE,27009,Benton
+2700935522,Langola,Langola,MN,Minnesota,township,FALSE,27009,Benton
+2700941192,Mayhew Lake,Mayhew Lake,MN,Minnesota,township,FALSE,27009,Benton
+2700941264,Maywood,Maywood,MN,Minnesota,township,FALSE,27009,Benton
+2700942434,Minden,Minden,MN,Minnesota,township,FALSE,27009,Benton
+2700956986,St. George,St. George,MN,Minnesota,township,FALSE,27009,Benton
+2700958702,Sauk Rapids,Sauk Rapids,MN,Minnesota,township,FALSE,27009,Benton
+2700968476,Watab,Watab,MN,Minnesota,township,FALSE,27009,Benton
+2701100532,Akron,Akron,MN,Minnesota,township,FALSE,27011,Big Stone
+2701101126,Almond,Almond,MN,Minnesota,township,FALSE,27011,Big Stone
+2701102350,Artichoke,Artichoke,MN,Minnesota,township,FALSE,27011,Big Stone
+2701105788,Big Stone,Big Stone,MN,Minnesota,township,FALSE,27011,Big Stone
+2701108182,Browns Valley,Browns Valley,MN,Minnesota,township,FALSE,27011,Big Stone
+2701122058,Foster,Foster,MN,Minnesota,township,FALSE,27011,Big Stone
+2701124776,Graceville,Graceville,MN,Minnesota,township,FALSE,27011,Big Stone
+2701139608,Malta,Malta,MN,Minnesota,township,FALSE,27011,Big Stone
+2701143828,Moonshine,Moonshine,MN,Minnesota,township,FALSE,27011,Big Stone
+2701148076,Odessa,Odessa,MN,Minnesota,township,FALSE,27011,Big Stone
+2701148724,Ortonville,Ortonville,MN,Minnesota,township,FALSE,27011,Big Stone
+2701149120,Otrey,Otrey,MN,Minnesota,township,FALSE,27011,Big Stone
+2701152576,Prior,Prior,MN,Minnesota,township,FALSE,27011,Big Stone
+2701165200,Toqua,Toqua,MN,Minnesota,township,FALSE,27011,Big Stone
+2701304330,Beauford,Beauford,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701309046,Butternut Valley,Butternut Valley,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701309352,Cambria,Cambria,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701310756,Ceresco,Ceresco,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701314752,Danville,Danville,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701315130,Decoria,Decoria,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701323102,Garden City,Garden City,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701331688,Jamestown,Jamestown,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701332210,Judson,Judson,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701336584,Le Ray,Le Ray,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701337052,Lime,Lime,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701337124,Lincoln,Lincoln,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701338870,Lyra,Lyra,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701339176,McPherson,McPherson,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701339896,Mankato,Mankato,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701340328,Mapleton,Mapleton,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701341498,Medo,Medo,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701351604,Pleasant Mound,Pleasant Mound,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701353206,Rapidan,Rapidan,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701359458,Shelby,Shelby,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701361240,South Bend,South Bend,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701362716,Sterling,Sterling,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701366928,Vernon Center,Vernon Center,MN,Minnesota,township,FALSE,27013,Blue Earth
+2701500748,Albin,Albin,MN,Minnesota,township,FALSE,27015,Brown
+2701503826,Bashaw,Bashaw,MN,Minnesota,township,FALSE,27015,Brown
+2701508776,Burnstown,Burnstown,MN,Minnesota,township,FALSE,27015,Brown
+2701513546,Cottonwood,Cottonwood,MN,Minnesota,township,FALSE,27015,Brown
+2701518026,Eden,Eden,MN,Minnesota,township,FALSE,27015,Brown
+2701529960,Home,Home,MN,Minnesota,township,FALSE,27015,Brown
+2701534442,Lake Hanska,Lake Hanska,MN,Minnesota,township,FALSE,27015,Brown
+2701536116,Leavenworth,Leavenworth,MN,Minnesota,township,FALSE,27015,Brown
+2701537214,Linden,Linden,MN,Minnesota,township,FALSE,27015,Brown
+2701542182,Milford,Milford,MN,Minnesota,township,FALSE,27015,Brown
+2701544746,Mulligan,Mulligan,MN,Minnesota,township,FALSE,27015,Brown
+2701547248,North Star,North Star,MN,Minnesota,township,FALSE,27015,Brown
+2701552342,Prairieville,Prairieville,MN,Minnesota,township,FALSE,27015,Brown
+2701560160,Sigel,Sigel,MN,Minnesota,township,FALSE,27015,Brown
+2701562518,Stark,Stark,MN,Minnesota,township,FALSE,27015,Brown
+2701562590,Stately,Stately,MN,Minnesota,township,FALSE,27015,Brown
+2701702656,Atkinson,Atkinson,MN,Minnesota,township,FALSE,27017,Carlton
+2701703016,Automba,Automba,MN,Minnesota,township,FALSE,27017,Carlton
+2701703646,Barnum,Barnum,MN,Minnesota,township,FALSE,27017,Carlton
+2701705518,Beseman,Beseman,MN,Minnesota,township,FALSE,27017,Carlton
+2701706328,Blackhoof,Blackhoof,MN,Minnesota,township,FALSE,27017,Carlton
+2701717332,Eagle,Eagle,MN,Minnesota,township,FALSE,27017,Carlton
+2701729942,Holyoke,Holyoke,MN,Minnesota,township,FALSE,27017,Carlton
+2701732264,Kalevala,Kalevala,MN,Minnesota,township,FALSE,27017,Carlton
+2701735162,Lakeview,Lakeview,MN,Minnesota,township,FALSE,27017,Carlton
+2701739464,Mahtowa,Mahtowa,MN,Minnesota,township,FALSE,27017,Carlton
+2701743972,Moose Lake,Moose Lake,MN,Minnesota,township,FALSE,27017,Carlton
+2701750446,Perch Lake,Perch Lake,MN,Minnesota,township,FALSE,27017,Carlton
+2701760232,Silver,Silver,MN,Minnesota,township,FALSE,27017,Carlton
+2701760268,Silver Brook,Silver Brook,MN,Minnesota,township,FALSE,27017,Carlton
+2701760664,Skelton,Skelton,MN,Minnesota,township,FALSE,27017,Carlton
+2701761708,Split Rock,Split Rock,MN,Minnesota,township,FALSE,27017,Carlton
+2701764768,Thomson,Thomson,MN,Minnesota,township,FALSE,27017,Carlton
+2701765902,Twin Lakes,Twin Lakes,MN,Minnesota,township,FALSE,27017,Carlton
+2701771806,Wrenshall,Wrenshall,MN,Minnesota,township,FALSE,27017,Carlton
+2701905266,Benton,Benton,MN,Minnesota,township,FALSE,27019,Carver
+2701909406,Camden,Camden,MN,Minnesota,township,FALSE,27019,Carver
+2701914482,Dahlgren,Dahlgren,MN,Minnesota,township,FALSE,27019,Carver
+2701926918,Hancock,Hancock,MN,Minnesota,township,FALSE,27019,Carver
+2701929726,Hollywood,Hollywood,MN,Minnesota,township,FALSE,27019,Carver
+2701935108,Laketown,Laketown,MN,Minnesota,township,FALSE,27019,Carver
+2701958486,San Francisco,San Francisco,MN,Minnesota,township,FALSE,27019,Carver
+2701967450,Waconia,Waconia,MN,Minnesota,township,FALSE,27019,Carver
+2701968566,Watertown,Watertown,MN,Minnesota,township,FALSE,27019,Carver
+2701972130,Young America,Young America,MN,Minnesota,township,FALSE,27019,Carver
+2702101738,Ansel,Ansel,MN,Minnesota,township,FALSE,27021,Cass
+2702103538,Barclay,Barclay,MN,Minnesota,township,FALSE,27021,Cass
+2702104600,Becker,Becker,MN,Minnesota,township,FALSE,27021,Cass
+2702105572,Beulah,Beulah,MN,Minnesota,township,FALSE,27021,Cass
+2702106040,Birch Lake,Birch Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702106454,Blind Lake,Blind Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702107156,Boy Lake,Boy Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702107192,Boy River,Boy River,MN,Minnesota,township,FALSE,27021,Cass
+2702108560,Bull Moose,Bull Moose,MN,Minnesota,township,FALSE,27021,Cass
+2702108596,Bungo,Bungo,MN,Minnesota,township,FALSE,27021,Cass
+2702109136,Byron,Byron,MN,Minnesota,township,FALSE,27021,Cass
+2702113834,Crooked Lake,Crooked Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702115220,Deerfield,Deerfield,MN,Minnesota,township,FALSE,27021,Cass
+2702120366,Fairview,Fairview,MN,Minnesota,township,FALSE,27021,Cass
+2702124686,Gould,Gould,MN,Minnesota,township,FALSE,27021,Cass
+2702129366,Hiram,Hiram,MN,Minnesota,township,FALSE,27021,Cass
+2702129978,Home Brook,Home Brook,MN,Minnesota,township,FALSE,27021,Cass
+2702130986,Inguadona,Inguadona,MN,Minnesota,township,FALSE,27021,Cass
+2702132588,Kego,Kego,MN,Minnesota,township,FALSE,27021,Cass
+2702136224,Leech Lake,Leech Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702138168,Loon Lake,Loon Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702139104,McKinley,McKinley,MN,Minnesota,township,FALSE,27021,Cass
+2702140076,Maple,Maple,MN,Minnesota,township,FALSE,27021,Cass
+2702141102,May,May,MN,Minnesota,township,FALSE,27021,Cass
+2702141354,Meadow Brook,Meadow Brook,MN,Minnesota,township,FALSE,27021,Cass
+2702143990,Moose Lake,Moose Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702149250,Otter Tail Peninsula,Otter Tail Peninsula,MN,Minnesota,township,FALSE,27021,Cass
+2702150848,Pike Bay,Pike Bay,MN,Minnesota,township,FALSE,27021,Cass
+2702151172,Pine Lake,Pine Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702151298,Pine River,Pine River,MN,Minnesota,township,FALSE,27021,Cass
+2702151928,Ponto Lake,Ponto Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702151964,Poplar,Poplar,MN,Minnesota,township,FALSE,27021,Cass
+2702152252,Powers,Powers,MN,Minnesota,township,FALSE,27021,Cass
+2702153800,Remer,Remer,MN,Minnesota,township,FALSE,27021,Cass
+2702155168,Rogers,Rogers,MN,Minnesota,township,FALSE,27021,Cass
+2702158216,Salem,Salem,MN,Minnesota,township,FALSE,27021,Cass
+2702159872,Shingobee,Shingobee,MN,Minnesota,township,FALSE,27021,Cass
+2702160790,Slater,Slater,MN,Minnesota,township,FALSE,27021,Cass
+2702160970,Smoky Hollow,Smoky Hollow,MN,Minnesota,township,FALSE,27021,Cass
+2702163958,Sylvan,Sylvan,MN,Minnesota,township,FALSE,27021,Cass
+2702164876,Thunder Lake,Thunder Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702165254,Torrey,Torrey,MN,Minnesota,township,FALSE,27021,Cass
+2702165434,Trelipe,Trelipe,MN,Minnesota,township,FALSE,27021,Cass
+2702165776,Turtle Lake,Turtle Lake,MN,Minnesota,township,FALSE,27021,Cass
+2702167414,Wabedo,Wabedo,MN,Minnesota,township,FALSE,27021,Cass
+2702167684,Walden,Walden,MN,Minnesota,township,FALSE,27021,Cass
+2702170348,Wilkinson,Wilkinson,MN,Minnesota,township,FALSE,27021,Cass
+2702170654,Wilson,Wilson,MN,Minnesota,township,FALSE,27021,Cass
+2702171608,Woodrow,Woodrow,MN,Minnesota,township,FALSE,27021,Cass
+2702305608,Big Bend,Big Bend,MN,Minnesota,township,FALSE,27023,Chippewa
+2702313672,Crate,Crate,MN,Minnesota,township,FALSE,27023,Chippewa
+2702324722,Grace,Grace,MN,Minnesota,township,FALSE,27023,Chippewa
+2702325262,Granite Falls,Granite Falls,MN,Minnesota,township,FALSE,27023,Chippewa
+2702327656,Havelock,Havelock,MN,Minnesota,township,FALSE,27023,Chippewa
+2702333668,Kragero,Kragero,MN,Minnesota,township,FALSE,27023,Chippewa
+2702336278,Leenthrop,Leenthrop,MN,Minnesota,township,FALSE,27023,Chippewa
+2702337952,Lone Tree,Lone Tree,MN,Minnesota,township,FALSE,27023,Chippewa
+2702338312,Louriston,Louriston,MN,Minnesota,township,FALSE,27023,Chippewa
+2702339752,Mandt,Mandt,MN,Minnesota,township,FALSE,27023,Chippewa
+2702353962,Rheiderland,Rheiderland,MN,Minnesota,township,FALSE,27023,Chippewa
+2702355870,Rosewood,Rosewood,MN,Minnesota,township,FALSE,27023,Chippewa
+2702361582,Sparta,Sparta,MN,Minnesota,township,FALSE,27023,Chippewa
+2702362950,Stoneham,Stoneham,MN,Minnesota,township,FALSE,27023,Chippewa
+2702365704,Tunsberg,Tunsberg,MN,Minnesota,township,FALSE,27023,Chippewa
+2702371626,Woods,Woods,MN,Minnesota,township,FALSE,27023,Chippewa
+2702501306,Amador,Amador,MN,Minnesota,township,FALSE,27025,Chisago
+2702511368,Chisago Lake,Chisago Lake,MN,Minnesota,township,FALSE,27025,Chisago
+2702521194,Fish Lake,Fish Lake,MN,Minnesota,township,FALSE,27025,Chisago
+2702522310,Franconia,Franconia,MN,Minnesota,township,FALSE,27025,Chisago
+2702545250,Nessel,Nessel,MN,Minnesota,township,FALSE,27025,Chisago
+2702556392,Rushseba,Rushseba,MN,Minnesota,township,FALSE,27025,Chisago
+2702559332,Shafer,Shafer,MN,Minnesota,township,FALSE,27025,Chisago
+2702563616,Sunrise,Sunrise,MN,Minnesota,township,FALSE,27025,Chisago
+2702701054,Alliance,Alliance,MN,Minnesota,township,FALSE,27027,Clay
+2702703592,Barnesville,Barnesville,MN,Minnesota,township,FALSE,27027,Clay
+2702713798,Cromwell,Cromwell,MN,Minnesota,township,FALSE,27027,Clay
+2702718314,Eglon,Eglon,MN,Minnesota,township,FALSE,27027,Clay
+2702718710,Elkton,Elkton,MN,Minnesota,township,FALSE,27027,Clay
+2702719052,Elmwood,Elmwood,MN,Minnesota,township,FALSE,27027,Clay
+2702720852,Felton,Felton,MN,Minnesota,township,FALSE,27027,Clay
+2702721482,Flowing,Flowing,MN,Minnesota,township,FALSE,27027,Clay
+2702723516,Georgetown,Georgetown,MN,Minnesota,township,FALSE,27027,Clay
+2702724200,Glyndon,Glyndon,MN,Minnesota,township,FALSE,27027,Clay
+2702724542,Goose Prairie,Goose Prairie,MN,Minnesota,township,FALSE,27027,Clay
+2702726504,Hagen,Hagen,MN,Minnesota,township,FALSE,27027,Clay
+2702727764,Hawley,Hawley,MN,Minnesota,township,FALSE,27027,Clay
+2702728988,Highland Grove,Highland Grove,MN,Minnesota,township,FALSE,27027,Clay
+2702729906,Holy Cross,Holy Cross,MN,Minnesota,township,FALSE,27027,Clay
+2702730428,Humboldt,Humboldt,MN,Minnesota,township,FALSE,27027,Clay
+2702732552,Keene,Keene,MN,Minnesota,township,FALSE,27027,Clay
+2702733704,Kragnes,Kragnes,MN,Minnesota,township,FALSE,27027,Clay
+2702733812,Kurtz,Kurtz,MN,Minnesota,township,FALSE,27027,Clay
+2702743576,Moland,Moland,MN,Minnesota,township,FALSE,27027,Clay
+2702743882,Moorhead,Moorhead,MN,Minnesota,township,FALSE,27027,Clay
+2702744170,Morken,Morken,MN,Minnesota,township,FALSE,27027,Clay
+2702747932,Oakport,Oakport,MN,Minnesota,township,FALSE,27027,Clay
+2702749678,Parke,Parke,MN,Minnesota,township,FALSE,27027,Clay
+2702754718,Riverton,Riverton,MN,Minnesota,township,FALSE,27027,Clay
+2702760718,Skree,Skree,MN,Minnesota,township,FALSE,27027,Clay
+2702762032,Spring Prairie,Spring Prairie,MN,Minnesota,township,FALSE,27027,Clay
+2702764192,Tansem,Tansem,MN,Minnesota,township,FALSE,27027,Clay
+2702766154,Ulen,Ulen,MN,Minnesota,township,FALSE,27027,Clay
+2702767054,Viding,Viding,MN,Minnesota,township,FALSE,27027,Clay
+2702904186,Bear Creek,Bear Creek,MN,Minnesota,township,FALSE,27029,Clearwater
+2702912214,Clover,Clover,MN,Minnesota,township,FALSE,27029,Clearwater
+2702913150,Copley,Copley,MN,Minnesota,township,FALSE,27029,Clearwater
+2702916462,Dudley,Dudley,MN,Minnesota,township,FALSE,27029,Clearwater
+2702918008,Eddy,Eddy,MN,Minnesota,township,FALSE,27029,Clearwater
+2702920438,Falk,Falk,MN,Minnesota,township,FALSE,27029,Clearwater
+2702925910,Greenwood,Greenwood,MN,Minnesota,township,FALSE,27029,Clearwater
+2702926954,Hangaard,Hangaard,MN,Minnesota,township,FALSE,27029,Clearwater
+2702929834,Holst,Holst,MN,Minnesota,township,FALSE,27029,Clearwater
+2702931508,Itasca,Itasca,MN,Minnesota,township,FALSE,27029,Clearwater
+2702935630,La Prairie,La Prairie,MN,Minnesota,township,FALSE,27029,Clearwater
+2702936458,Leon,Leon,MN,Minnesota,township,FALSE,27029,Clearwater
+2702938042,Long Lost Lake,Long Lost Lake,MN,Minnesota,township,FALSE,27029,Clearwater
+2702942452,Minerva,Minerva,MN,Minnesota,township,FALSE,27029,Clearwater
+2702943918,Moose Creek,Moose Creek,MN,Minnesota,township,FALSE,27029,Clearwater
+2702946438,Nora,Nora,MN,Minnesota,township,FALSE,27029,Clearwater
+2702951190,Pine Lake,Pine Lake,MN,Minnesota,township,FALSE,27029,Clearwater
+2702952018,Popple,Popple,MN,Minnesota,township,FALSE,27029,Clearwater
+2702954016,Rice,Rice,MN,Minnesota,township,FALSE,27029,Clearwater
+2702959800,Shevlin,Shevlin,MN,Minnesota,township,FALSE,27029,Clearwater
+2702960502,Sinclair,Sinclair,MN,Minnesota,township,FALSE,27029,Clearwater
+2702971068,Winsor,Winsor,MN,Minnesota,township,FALSE,27029,Clearwater
+2703138550,Lutsen,Lutsen,MN,Minnesota,township,FALSE,27031,Cook
+2703158999,Schroeder,Schroeder,MN,Minnesota,township,FALSE,27031,Cook
+2703165065,Tofte,Tofte,MN,Minnesota,township,FALSE,27031,Cook
+2703301342,Amboy,Amboy,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703301441,Amo,Amo,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703301666,Ann,Ann,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703310108,Carson,Carson,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703314608,Dale,Dale,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703315652,Delton,Delton,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703323570,Germantown,Germantown,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703325514,Great Bend,Great Bend,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703329060,Highwater,Highwater,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703335000,Lakeside,Lakeside,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703342002,Midway,Midway,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703344584,Mountain Lake,Mountain Lake,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703355672,Rose Hill,Rose Hill,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703359224,Selma,Selma,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703361294,Southbrook,Southbrook,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703361834,Springfield,Springfield,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703363040,Storden,Storden,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703369268,Westbrook,Westbrook,MN,Minnesota,township,FALSE,27033,Cottonwood
+2703504096,Bay Lake,Bay Lake,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703510567,Center,Center,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703514122,Crow Wing,Crow Wing,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703514464,Daggett Brook,Daggett Brook,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703515364,Deerwood,Deerwood,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703520240,Fairfield,Fairfield,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703521950,Fort Ripley,Fort Ripley,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703523012,Gail Lake,Gail Lake,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703523210,Garrison,Garrison,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703530734,Ideal,Ideal,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703531202,Irondale,Irondale,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703531850,Jenkins,Jenkins,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703534207,Lake Edward,Lake Edward,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703537646,Little Pine,Little Pine,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703537988,Long Lake,Long Lake,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703540148,Maple Grove,Maple Grove,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703543468,Mission,Mission,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703546384,Nokay Lake,Nokay Lake,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703547824,Oak Lawn,Oak Lawn,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703550092,Pelican,Pelican,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703550542,Perry Lake,Perry Lake,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703551496,Platte Lake,Platte Lake,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703552855,Rabbit Lake,Rabbit Lake,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703555420,Roosevelt,Roosevelt,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703555978,Ross Lake,Ross Lake,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703557328,St. Mathias,St. Mathias,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703564930,Timothy,Timothy,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703571374,Wolford,Wolford,MN,Minnesota,township,FALSE,27035,Crow Wing
+2703710306,Castle Rock,Castle Rock,MN,Minnesota,township,FALSE,27037,Dakota
+2703716228,Douglas,Douglas,MN,Minnesota,township,FALSE,27037,Dakota
+2703719871,Eureka,Eureka,MN,Minnesota,township,FALSE,27037,Dakota
+2703725802,Greenvale,Greenvale,MN,Minnesota,township,FALSE,27037,Dakota
+2703726882,Hampton,Hampton,MN,Minnesota,township,FALSE,27037,Dakota
+2703740724,Marshan,Marshan,MN,Minnesota,township,FALSE,27037,Dakota
+2703746330,Nininger,Nininger,MN,Minnesota,township,FALSE,27037,Dakota
+2703753116,Randolph,Randolph,MN,Minnesota,township,FALSE,27037,Dakota
+2703753260,Ravenna,Ravenna,MN,Minnesota,township,FALSE,27037,Dakota
+2703759008,Sciota,Sciota,MN,Minnesota,township,FALSE,27037,Dakota
+2703766820,Vermillion,Vermillion,MN,Minnesota,township,FALSE,27037,Dakota
+2703768530,Waterford,Waterford,MN,Minnesota,township,FALSE,27037,Dakota
+2703902512,Ashland,Ashland,MN,Minnesota,township,FALSE,27039,Dodge
+2703909640,Canisteo,Canisteo,MN,Minnesota,township,FALSE,27039,Dodge
+2703911584,Claremont,Claremont,MN,Minnesota,township,FALSE,27039,Dodge
+2703912934,Concord,Concord,MN,Minnesota,township,FALSE,27039,Dodge
+2703918764,Ellington,Ellington,MN,Minnesota,township,FALSE,27039,Dodge
+2703927890,Hayfield,Hayfield,MN,Minnesota,township,FALSE,27039,Dodge
+2703940004,Mantorville,Mantorville,MN,Minnesota,township,FALSE,27039,Dodge
+2703942380,Milton,Milton,MN,Minnesota,township,FALSE,27039,Dodge
+2703954502,Ripley,Ripley,MN,Minnesota,township,FALSE,27039,Dodge
+2703966892,Vernon,Vernon,MN,Minnesota,township,FALSE,27039,Dodge
+2703968404,Wasioja,Wasioja,MN,Minnesota,township,FALSE,27039,Dodge
+2703969448,Westfield,Westfield,MN,Minnesota,township,FALSE,27039,Dodge
+2704100946,Alexandria,Alexandria,MN,Minnesota,township,FALSE,27041,Douglas
+2704104924,Belle River,Belle River,MN,Minnesota,township,FALSE,27041,Douglas
+2704107354,Brandon,Brandon,MN,Minnesota,township,FALSE,27041,Douglas
+2704109982,Carlos,Carlos,MN,Minnesota,township,FALSE,27041,Douglas
+2704119916,Evansville,Evansville,MN,Minnesota,township,FALSE,27041,Douglas
+2704129798,Holmes City,Holmes City,MN,Minnesota,township,FALSE,27041,Douglas
+2704130374,Hudson,Hudson,MN,Minnesota,township,FALSE,27041,Douglas
+2704130716,Ida,Ida,MN,Minnesota,township,FALSE,27041,Douglas
+2704133992,La Grand,La Grand,MN,Minnesota,township,FALSE,27041,Douglas
+2704134730,Lake Mary,Lake Mary,MN,Minnesota,township,FALSE,27041,Douglas
+2704136062,Leaf Valley,Leaf Valley,MN,Minnesota,township,FALSE,27041,Douglas
+2704138510,Lund,Lund,MN,Minnesota,township,FALSE,27041,Douglas
+2704142272,Millerville,Millerville,MN,Minnesota,township,FALSE,27041,Douglas
+2704142416,Miltona,Miltona,MN,Minnesota,township,FALSE,27041,Douglas
+2704143558,Moe,Moe,MN,Minnesota,township,FALSE,27041,Douglas
+2704148472,Orange,Orange,MN,Minnesota,township,FALSE,27041,Douglas
+2704148814,Osakis,Osakis,MN,Minnesota,township,FALSE,27041,Douglas
+2704161078,Solem,Solem,MN,Minnesota,township,FALSE,27041,Douglas
+2704162248,Spruce Hill,Spruce Hill,MN,Minnesota,township,FALSE,27041,Douglas
+2704166406,Urness,Urness,MN,Minnesota,township,FALSE,27041,Douglas
+2704303520,Barber,Barber,MN,Minnesota,township,FALSE,27043,Faribault
+2704306706,Blue Earth City,Blue Earth City,MN,Minnesota,township,FALSE,27043,Faribault
+2704308380,Brush Creek,Brush Creek,MN,Minnesota,township,FALSE,27043,Faribault
+2704311638,Clark,Clark,MN,Minnesota,township,FALSE,27043,Faribault
+2704315490,Delavan,Delavan,MN,Minnesota,township,FALSE,27043,Faribault
+2704317108,Dunbar,Dunbar,MN,Minnesota,township,FALSE,27043,Faribault
+2704319016,Elmore,Elmore,MN,Minnesota,township,FALSE,27043,Faribault
+2704319268,Emerald,Emerald,MN,Minnesota,township,FALSE,27043,Faribault
+2704322076,Foster,Foster,MN,Minnesota,township,FALSE,27043,Faribault
+2704331976,Jo Daviess,Jo Daviess,MN,Minnesota,township,FALSE,27043,Faribault
+2704333074,Kiester,Kiester,MN,Minnesota,township,FALSE,27043,Faribault
+2704338528,Lura,Lura,MN,Minnesota,township,FALSE,27043,Faribault
+2704343216,Minnesota Lake,Minnesota Lake,MN,Minnesota,township,FALSE,27043,Faribault
+2704350974,Pilot Grove,Pilot Grove,MN,Minnesota,township,FALSE,27043,Faribault
+2704352432,Prescott,Prescott,MN,Minnesota,township,FALSE,27043,Faribault
+2704355348,Rome,Rome,MN,Minnesota,township,FALSE,27043,Faribault
+2704359206,Seely,Seely,MN,Minnesota,township,FALSE,27043,Faribault
+2704366946,Verona,Verona,MN,Minnesota,township,FALSE,27043,Faribault
+2704367864,Walnut Lake,Walnut Lake,MN,Minnesota,township,FALSE,27043,Faribault
+2704370978,Winnebago City,Winnebago City,MN,Minnesota,township,FALSE,27043,Faribault
+2704501396,Amherst,Amherst,MN,Minnesota,township,FALSE,27045,Fillmore
+2704502098,Arendahl,Arendahl,MN,Minnesota,township,FALSE,27045,Fillmore
+2704504402,Beaver,Beaver,MN,Minnesota,township,FALSE,27045,Fillmore
+2704506544,Bloomfield,Bloomfield,MN,Minnesota,township,FALSE,27045,Fillmore
+2704507804,Bristol,Bristol,MN,Minnesota,township,FALSE,27045,Fillmore
+2704509820,Canton,Canton,MN,Minnesota,township,FALSE,27045,Fillmore
+2704509910,Carimona,Carimona,MN,Minnesota,township,FALSE,27045,Fillmore
+2704510090,Carrolton,Carrolton,MN,Minnesota,township,FALSE,27045,Fillmore
+2704511026,Chatfield,Chatfield,MN,Minnesota,township,FALSE,27045,Fillmore
+2704521068,Fillmore,Fillmore,MN,Minnesota,township,FALSE,27045,Fillmore
+2704521860,Forestville,Forestville,MN,Minnesota,township,FALSE,27045,Fillmore
+2704522112,Fountain,Fountain,MN,Minnesota,township,FALSE,27045,Fillmore
+2704527206,Harmony,Harmony,MN,Minnesota,township,FALSE,27045,Fillmore
+2704529852,Holt,Holt,MN,Minnesota,township,FALSE,27045,Fillmore
+2704532156,Jordan,Jordan,MN,Minnesota,township,FALSE,27045,Fillmore
+2704545466,Newburg,Newburg,MN,Minnesota,township,FALSE,27045,Fillmore
+2704547392,Norway,Norway,MN,Minnesota,township,FALSE,27045,Fillmore
+2704551010,Pilot Mound,Pilot Mound,MN,Minnesota,township,FALSE,27045,Fillmore
+2704552396,Preble,Preble,MN,Minnesota,township,FALSE,27045,Fillmore
+2704552468,Preston,Preston,MN,Minnesota,township,FALSE,27045,Fillmore
+2704562122,Spring Valley,Spring Valley,MN,Minnesota,township,FALSE,27045,Fillmore
+2704563418,Sumner,Sumner,MN,Minnesota,township,FALSE,27045,Fillmore
+2704572076,York,York,MN,Minnesota,township,FALSE,27045,Fillmore
+2704700712,Albert Lea,Albert Lea,MN,Minnesota,township,FALSE,27047,Freeborn
+2704700856,Alden,Alden,MN,Minnesota,township,FALSE,27047,Freeborn
+2704703466,Bancroft,Bancroft,MN,Minnesota,township,FALSE,27047,Freeborn
+2704703934,Bath,Bath,MN,Minnesota,township,FALSE,27047,Freeborn
+2704710000,Carlston,Carlston,MN,Minnesota,township,FALSE,27047,Freeborn
+2704722544,Freeborn,Freeborn,MN,Minnesota,township,FALSE,27047,Freeborn
+2704722634,Freeman,Freeman,MN,Minnesota,township,FALSE,27047,Freeborn
+2704723372,Geneva,Geneva,MN,Minnesota,township,FALSE,27047,Freeborn
+2704727422,Hartland,Hartland,MN,Minnesota,township,FALSE,27047,Freeborn
+2704727962,Hayward,Hayward,MN,Minnesota,township,FALSE,27047,Freeborn
+2704737916,London,London,MN,Minnesota,township,FALSE,27047,Freeborn
+2704739734,Manchester,Manchester,MN,Minnesota,township,FALSE,27047,Freeborn
+2704739950,Mansfield,Mansfield,MN,Minnesota,township,FALSE,27047,Freeborn
+2704744404,Moscow,Moscow,MN,Minnesota,township,FALSE,27047,Freeborn
+2704745934,Newry,Newry,MN,Minnesota,township,FALSE,27047,Freeborn
+2704747608,Nunda,Nunda,MN,Minnesota,township,FALSE,27047,Freeborn
+2704747788,Oakland,Oakland,MN,Minnesota,township,FALSE,27047,Freeborn
+2704750722,Pickerel Lake,Pickerel Lake,MN,Minnesota,township,FALSE,27047,Freeborn
+2704754088,Riceland,Riceland,MN,Minnesota,township,FALSE,27047,Freeborn
+2704759548,Shell Rock,Shell Rock,MN,Minnesota,township,FALSE,27047,Freeborn
+2704904816,Belle Creek,Belle Creek,MN,Minnesota,township,FALSE,27049,Goodhue
+2704905032,Belvidere,Belvidere,MN,Minnesota,township,FALSE,27049,Goodhue
+2704909748,Cannon Falls,Cannon Falls,MN,Minnesota,township,FALSE,27049,Goodhue
+2704911188,Cherry Grove,Cherry Grove,MN,Minnesota,township,FALSE,27049,Goodhue
+2704920780,Featherstone,Featherstone,MN,Minnesota,township,FALSE,27049,Goodhue
+2704921392,Florence,Florence,MN,Minnesota,township,FALSE,27049,Goodhue
+2704924416,Goodhue,Goodhue,MN,Minnesota,township,FALSE,27049,Goodhue
+2704927818,Hay Creek,Hay Creek,MN,Minnesota,township,FALSE,27049,Goodhue
+2704929546,Holden,Holden,MN,Minnesota,township,FALSE,27049,Goodhue
+2704932858,Kenyon,Kenyon,MN,Minnesota,township,FALSE,27049,Goodhue
+2704936476,Leon,Leon,MN,Minnesota,township,FALSE,27049,Goodhue
+2704943072,Minneola,Minneola,MN,Minnesota,township,FALSE,27049,Goodhue
+2704951154,Pine Island,Pine Island,MN,Minnesota,township,FALSE,27049,Goodhue
+2704955492,Roscoe,Roscoe,MN,Minnesota,township,FALSE,27049,Goodhue
+2704962428,Stanton,Stanton,MN,Minnesota,township,FALSE,27049,Goodhue
+2704966640,Vasa,Vasa,MN,Minnesota,township,FALSE,27049,Goodhue
+2704967486,Wacouta,Wacouta,MN,Minnesota,township,FALSE,27049,Goodhue
+2704967990,Wanamingo,Wanamingo,MN,Minnesota,township,FALSE,27049,Goodhue
+2704968242,Warsaw,Warsaw,MN,Minnesota,township,FALSE,27049,Goodhue
+2704969052,Welch,Welch,MN,Minnesota,township,FALSE,27049,Goodhue
+2704972346,Zumbrota,Zumbrota,MN,Minnesota,township,FALSE,27049,Goodhue
+2705115508,Delaware,Delaware,MN,Minnesota,township,FALSE,27051,Grant
+2705118476,Elbow Lake,Elbow Lake,MN,Minnesota,township,FALSE,27051,Grant
+2705118620,Elk Lake,Elk Lake,MN,Minnesota,township,FALSE,27051,Grant
+2705119538,Erdahl,Erdahl,MN,Minnesota,township,FALSE,27051,Grant
+2705124650,Gorton,Gorton,MN,Minnesota,township,FALSE,27051,Grant
+2705135396,Land,Land,MN,Minnesota,township,FALSE,27051,Grant
+2705135882,Lawrence,Lawrence,MN,Minnesota,township,FALSE,27051,Grant
+2705136998,Lien,Lien,MN,Minnesota,township,FALSE,27051,Grant
+2705137862,Logan,Logan,MN,Minnesota,township,FALSE,27051,Grant
+2705139194,Macsville,Macsville,MN,Minnesota,township,FALSE,27051,Grant
+2705147140,North Ottawa,North Ottawa,MN,Minnesota,township,FALSE,27051,Grant
+2705150128,Pelican Lake,Pelican Lake,MN,Minnesota,township,FALSE,27051,Grant
+2705151838,Pomme de Terre,Pomme de Terre,MN,Minnesota,township,FALSE,27051,Grant
+2705155816,Roseville,Roseville,MN,Minnesota,township,FALSE,27051,Grant
+2705158468,Sanford,Sanford,MN,Minnesota,township,FALSE,27051,Grant
+2705162986,Stony Brook,Stony Brook,MN,Minnesota,township,FALSE,27051,Grant
+2705506292,Black Hammer,Black Hammer,MN,Minnesota,township,FALSE,27055,Houston
+2705508236,Brownsville,Brownsville,MN,Minnesota,township,FALSE,27055,Houston
+2705509244,Caledonia,Caledonia,MN,Minnesota,township,FALSE,27055,Houston
+2705513816,Crooked Creek,Crooked Creek,MN,Minnesota,township,FALSE,27055,Houston
+2705529528,Hokah,Hokah,MN,Minnesota,township,FALSE,27055,Houston
+2705530248,Houston,Houston,MN,Minnesota,township,FALSE,27055,Houston
+2705531814,Jefferson,Jefferson,MN,Minnesota,township,FALSE,27055,Houston
+2705533884,La Crescent,La Crescent,MN,Minnesota,township,FALSE,27055,Houston
+2705541228,Mayville,Mayville,MN,Minnesota,township,FALSE,27055,Houston
+2705543648,Money Creek,Money Creek,MN,Minnesota,township,FALSE,27055,Houston
+2705544512,Mound Prairie,Mound Prairie,MN,Minnesota,township,FALSE,27055,Houston
+2705559494,Sheldon,Sheldon,MN,Minnesota,township,FALSE,27055,Houston
+2705561870,Spring Grove,Spring Grove,MN,Minnesota,township,FALSE,27055,Houston
+2705566208,Union,Union,MN,Minnesota,township,FALSE,27055,Houston
+2705570564,Wilmington,Wilmington,MN,Minnesota,township,FALSE,27055,Houston
+2705570960,Winnebago,Winnebago,MN,Minnesota,township,FALSE,27055,Houston
+2705572166,Yucatan,Yucatan,MN,Minnesota,township,FALSE,27055,Houston
+2705700514,Akeley,Akeley,MN,Minnesota,township,FALSE,27057,Hubbard
+2705701918,Arago,Arago,MN,Minnesota,township,FALSE,27057,Hubbard
+2705703178,Badoura,Badoura,MN,Minnesota,township,FALSE,27057,Hubbard
+2705711682,Clay,Clay,MN,Minnesota,township,FALSE,27057,Hubbard
+2705712232,Clover,Clover,MN,Minnesota,township,FALSE,27057,Hubbard
+2705714140,Crow Wing Lake,Crow Wing Lake,MN,Minnesota,township,FALSE,27057,Hubbard
+2705720528,Farden,Farden,MN,Minnesota,township,FALSE,27057,Hubbard
+2705720942,Fern,Fern,MN,Minnesota,township,FALSE,27057,Hubbard
+2705726360,Guthrie,Guthrie,MN,Minnesota,township,FALSE,27057,Hubbard
+2705727386,Hart Lake,Hart Lake,MN,Minnesota,township,FALSE,27057,Hubbard
+2705728340,Helga,Helga,MN,Minnesota,township,FALSE,27057,Hubbard
+2705728466,Hendrickson,Hendrickson,MN,Minnesota,township,FALSE,27057,Hubbard
+2705728556,Henrietta,Henrietta,MN,Minnesota,township,FALSE,27057,Hubbard
+2705730338,Hubbard,Hubbard,MN,Minnesota,township,FALSE,27057,Hubbard
+2705734046,Lake Alice,Lake Alice,MN,Minnesota,township,FALSE,27057,Hubbard
+2705734262,Lake Emma,Lake Emma,MN,Minnesota,township,FALSE,27057,Hubbard
+2705734388,Lake George,Lake George,MN,Minnesota,township,FALSE,27057,Hubbard
+2705734460,Lake Hattie,Lake Hattie,MN,Minnesota,township,FALSE,27057,Hubbard
+2705734838,Lakeport,Lakeport,MN,Minnesota,township,FALSE,27057,Hubbard
+2705740022,Mantrap,Mantrap,MN,Minnesota,township,FALSE,27057,Hubbard
+2705745358,Nevis,Nevis,MN,Minnesota,township,FALSE,27057,Hubbard
+2705755132,Rockwood,Rockwood,MN,Minnesota,township,FALSE,27057,Hubbard
+2705758972,Schoolcraft,Schoolcraft,MN,Minnesota,township,FALSE,27057,Hubbard
+2705762618,Steamboat River,Steamboat River,MN,Minnesota,township,FALSE,27057,Hubbard
+2705763076,Straight River,Straight River,MN,Minnesota,township,FALSE,27057,Hubbard
+2705764804,Thorpe,Thorpe,MN,Minnesota,township,FALSE,27057,Hubbard
+2705765038,Todd,Todd,MN,Minnesota,township,FALSE,27057,Hubbard
+2705770114,White Oak,White Oak,MN,Minnesota,township,FALSE,27057,Hubbard
+2705902602,Athens,Athens,MN,Minnesota,township,FALSE,27059,Isanti
+2705907246,Bradford,Bradford,MN,Minnesota,township,FALSE,27059,Isanti
+2705909388,Cambridge,Cambridge,MN,Minnesota,township,FALSE,27059,Isanti
+2705914572,Dalbo,Dalbo,MN,Minnesota,township,FALSE,27059,Isanti
+2705931346,Isanti,Isanti,MN,Minnesota,township,FALSE,27059,Isanti
+2705940292,Maple Ridge,Maple Ridge,MN,Minnesota,township,FALSE,27059,Isanti
+2705946816,North Branch,North Branch,MN,Minnesota,township,FALSE,27059,Isanti
+2705949354,Oxford,Oxford,MN,Minnesota,township,FALSE,27059,Isanti
+2705961672,Spencer Brook,Spencer Brook,MN,Minnesota,township,FALSE,27059,Isanti
+2705962086,Springvale,Springvale,MN,Minnesota,township,FALSE,27059,Isanti
+2705962347,Stanchfield,Stanchfield,MN,Minnesota,township,FALSE,27059,Isanti
+2705962374,Stanford,Stanford,MN,Minnesota,township,FALSE,27059,Isanti
+2705971896,Wyanett,Wyanett,MN,Minnesota,township,FALSE,27059,Isanti
+2706101288,Alvwood,Alvwood,MN,Minnesota,township,FALSE,27061,Itasca
+2706101936,Arbo,Arbo,MN,Minnesota,township,FALSE,27061,Itasca
+2706102044,Ardenhurst,Ardenhurst,MN,Minnesota,township,FALSE,27061,Itasca
+2706103430,Balsam,Balsam,MN,Minnesota,township,FALSE,27061,Itasca
+2706104276,Bearville,Bearville,MN,Minnesota,township,FALSE,27061,Itasca
+2706105716,Bigfork,Bigfork,MN,Minnesota,township,FALSE,27061,Itasca
+2706106220,Blackberry,Blackberry,MN,Minnesota,township,FALSE,27061,Itasca
+2706107102,Bowstring,Bowstring,MN,Minnesota,township,FALSE,27061,Itasca
+2706110072,Carpenter,Carpenter,MN,Minnesota,township,FALSE,27061,Itasca
+2706115328,Deer River,Deer River,MN,Minnesota,township,FALSE,27061,Itasca
+2706120816,Feeley,Feeley,MN,Minnesota,township,FALSE,27061,Itasca
+2706124362,Good Hope,Good Hope,MN,Minnesota,township,FALSE,27061,Itasca
+2706124452,Goodland,Goodland,MN,Minnesota,township,FALSE,27061,Itasca
+2706125460,Grattan,Grattan,MN,Minnesota,township,FALSE,27061,Itasca
+2706125892,Greenway,Greenway,MN,Minnesota,township,FALSE,27061,Itasca
+2706127296,Harris,Harris,MN,Minnesota,township,FALSE,27061,Itasca
+2706133272,Kinghurst,Kinghurst,MN,Minnesota,township,FALSE,27061,Itasca
+2706134568,Lake Jessie,Lake Jessie,MN,Minnesota,township,FALSE,27061,Itasca
+2706135900,Lawrence,Lawrence,MN,Minnesota,township,FALSE,27061,Itasca
+2706137934,Lone Pine,Lone Pine,MN,Minnesota,township,FALSE,27061,Itasca
+2706140472,Marcell,Marcell,MN,Minnesota,township,FALSE,27061,Itasca
+2706141066,Max,Max,MN,Minnesota,township,FALSE,27061,Itasca
+2706144008,Moose Park,Moose Park,MN,Minnesota,township,FALSE,27061,Itasca
+2706144332,Morse,Morse,MN,Minnesota,township,FALSE,27061,Itasca
+2706144998,Nashwauk,Nashwauk,MN,Minnesota,township,FALSE,27061,Itasca
+2706146582,Nore,Nore,MN,Minnesota,township,FALSE,27061,Itasca
+2706149048,Oteneagen,Oteneagen,MN,Minnesota,township,FALSE,27061,Itasca
+2706151856,Pomroy,Pomroy,MN,Minnesota,township,FALSE,27061,Itasca
+2706156644,Sago,Sago,MN,Minnesota,township,FALSE,27061,Itasca
+2706158360,Sand Lake,Sand Lake,MN,Minnesota,township,FALSE,27061,Itasca
+2706161564,Spang,Spang,MN,Minnesota,township,FALSE,27061,Itasca
+2706161700,Splithand,Splithand,MN,Minnesota,township,FALSE,27061,Itasca
+2706162914,Stokes,Stokes,MN,Minnesota,township,FALSE,27061,Itasca
+2706164606,Third River,Third River,MN,Minnesota,township,FALSE,27061,Itasca
+2706165596,Trout Lake,Trout Lake,MN,Minnesota,township,FALSE,27061,Itasca
+2706167360,Wabana,Wabana,MN,Minnesota,township,FALSE,27061,Itasca
+2706168800,Wawina,Wawina,MN,Minnesota,township,FALSE,27061,Itasca
+2706170306,Wildwood,Wildwood,MN,Minnesota,township,FALSE,27061,Itasca
+2706171194,Wirt,Wirt,MN,Minnesota,township,FALSE,27061,Itasca
+2706300604,Alba,Alba,MN,Minnesota,township,FALSE,27063,Jackson
+2706304978,Belmont,Belmont,MN,Minnesota,township,FALSE,27063,Jackson
+2706311476,Christiania,Christiania,MN,Minnesota,township,FALSE,27063,Jackson
+2706315436,Delafield,Delafield,MN,Minnesota,township,FALSE,27063,Jackson
+2706315769,Des Moines,Des Moines,MN,Minnesota,township,FALSE,27063,Jackson
+2706319484,Enterprise,Enterprise,MN,Minnesota,township,FALSE,27063,Jackson
+2706320042,Ewington,Ewington,MN,Minnesota,township,FALSE,27063,Jackson
+2706328718,Heron Lake,Heron Lake,MN,Minnesota,township,FALSE,27063,Jackson
+2706330482,Hunter,Hunter,MN,Minnesota,township,FALSE,27063,Jackson
+2706333146,Kimball,Kimball,MN,Minnesota,township,FALSE,27063,Jackson
+2706333902,La Crosse,La Crosse,MN,Minnesota,township,FALSE,27063,Jackson
+2706341948,Middletown,Middletown,MN,Minnesota,township,FALSE,27063,Jackson
+2706343108,Minneota,Minneota,MN,Minnesota,township,FALSE,27063,Jackson
+2706350578,Petersburg,Petersburg,MN,Minnesota,township,FALSE,27063,Jackson
+2706355996,Rost,Rost,MN,Minnesota,township,FALSE,27063,Jackson
+2706356068,Round Lake,Round Lake,MN,Minnesota,township,FALSE,27063,Jackson
+2706360574,Sioux Valley,Sioux Valley,MN,Minnesota,township,FALSE,27063,Jackson
+2706369016,Weimer,Weimer,MN,Minnesota,township,FALSE,27063,Jackson
+2706369484,West Heron Lake,West Heron Lake,MN,Minnesota,township,FALSE,27063,Jackson
+2706371212,Wisconsin,Wisconsin,MN,Minnesota,township,FALSE,27063,Jackson
+2706501702,Ann Lake,Ann Lake,MN,Minnesota,township,FALSE,27065,Kanabec
+2706502296,Arthur,Arthur,MN,Minnesota,township,FALSE,27065,Kanabec
+2706508344,Brunswick,Brunswick,MN,Minnesota,township,FALSE,27065,Kanabec
+2706512754,Comfort,Comfort,MN,Minnesota,township,FALSE,27065,Kanabec
+2706521644,Ford,Ford,MN,Minnesota,township,FALSE,27065,Kanabec
+2706525406,Grass Lake,Grass Lake,MN,Minnesota,township,FALSE,27065,Kanabec
+2706527782,Hay Brook,Hay Brook,MN,Minnesota,township,FALSE,27065,Kanabec
+2706529132,Hillman,Hillman,MN,Minnesota,township,FALSE,27065,Kanabec
+2706532300,Kanabec,Kanabec,MN,Minnesota,township,FALSE,27065,Kanabec
+2706533560,Knife Lake,Knife Lake,MN,Minnesota,township,FALSE,27065,Kanabec
+2706533776,Kroschel,Kroschel,MN,Minnesota,township,FALSE,27065,Kanabec
+2706550002,Peace,Peace,MN,Minnesota,township,FALSE,27065,Kanabec
+2706551874,Pomroy,Pomroy,MN,Minnesota,township,FALSE,27065,Kanabec
+2706561348,South Fork,South Fork,MN,Minnesota,township,FALSE,27065,Kanabec
+2706569988,Whited,Whited,MN,Minnesota,township,FALSE,27065,Kanabec
+2706701990,Arctander,Arctander,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706708614,Burbank,Burbank,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706712538,Colfax,Colfax,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706716336,Dovre,Dovre,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706717702,East Lake Lillian,East Lake Lillian,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706718242,Edwards,Edwards,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706720150,Fahlun,Fahlun,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706723390,Gennessee,Gennessee,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706725694,Green Lake,Green Lake,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706727314,Harrison,Harrison,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706729600,Holland,Holland,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706731292,Irving,Irving,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706732390,Kandiyohi,Kandiyohi,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706734064,Lake Andrew,Lake Andrew,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706734226,Lake Elizabeth,Lake Elizabeth,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706734694,Lake Lillian,Lake Lillian,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706739662,Mamre,Mamre,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706745700,New London,New London,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706747464,Norway Lake,Norway Lake,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706755708,Roseland,Roseland,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706755834,Roseville,Roseville,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706757076,St. Johns,St. Johns,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706770078,Whitefield,Whitefield,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706770438,Willmar,Willmar,MN,Minnesota,township,FALSE,27067,Kandiyohi
+2706902386,Arveson,Arveson,MN,Minnesota,township,FALSE,27069,Kittson
+2706909676,Cannon,Cannon,MN,Minnesota,township,FALSE,27069,Kittson
+2706909874,Caribou,Caribou,MN,Minnesota,township,FALSE,27069,Kittson
+2706912340,Clow,Clow,MN,Minnesota,township,FALSE,27069,Kittson
+2706914950,Davis,Davis,MN,Minnesota,township,FALSE,27069,Kittson
+2706915382,Deerwood,Deerwood,MN,Minnesota,township,FALSE,27069,Kittson
+2706925370,Granville,Granville,MN,Minnesota,township,FALSE,27069,Kittson
+2706926594,Hallock,Hallock,MN,Minnesota,township,FALSE,27069,Kittson
+2706926846,Hampden,Hampden,MN,Minnesota,township,FALSE,27069,Kittson
+2706928070,Hazelton,Hazelton,MN,Minnesota,township,FALSE,27069,Kittson
+2706929078,Hill,Hill,MN,Minnesota,township,FALSE,27069,Kittson
+2706932228,Jupiter,Jupiter,MN,Minnesota,township,FALSE,27069,Kittson
+2706947410,Norway,Norway,MN,Minnesota,township,FALSE,27069,Kittson
+2706950074,Pelan,Pelan,MN,Minnesota,township,FALSE,27069,Kittson
+2706950452,Percy,Percy,MN,Minnesota,township,FALSE,27069,Kittson
+2706952072,Poppleton,Poppleton,MN,Minnesota,township,FALSE,27069,Kittson
+2706954196,Richardville,Richardville,MN,Minnesota,township,FALSE,27069,Kittson
+2706957112,St. Joseph,St. Joseph,MN,Minnesota,township,FALSE,27069,Kittson
+2706958162,St. Vincent,St. Vincent,MN,Minnesota,township,FALSE,27069,Kittson
+2706960646,Skane,Skane,MN,Minnesota,township,FALSE,27069,Kittson
+2706961456,South Red River,South Red River,MN,Minnesota,township,FALSE,27069,Kittson
+2706961744,Spring Brook,Spring Brook,MN,Minnesota,township,FALSE,27069,Kittson
+2706963652,Svea,Svea,MN,Minnesota,township,FALSE,27069,Kittson
+2706964336,Tegner,Tegner,MN,Minnesota,township,FALSE,27069,Kittson
+2706964354,Teien,Teien,MN,Minnesota,township,FALSE,27069,Kittson
+2706964642,Thompson,Thompson,MN,Minnesota,township,FALSE,27069,Kittson
+2707300352,Agassiz,Agassiz,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707302062,Arena,Arena,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707302800,Augusta,Augusta,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707304060,Baxter,Baxter,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707309550,Camp Release,Camp Release,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707310774,Cerro Gordo,Cerro Gordo,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707322616,Freeland,Freeland,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707323138,Garfield,Garfield,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707326774,Hamlin,Hamlin,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707327044,Hantho,Hantho,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707333848,Lac qui Parle,Lac qui Parle,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707334946,Lake Shore,Lake Shore,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707339284,Madison,Madison,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707339788,Manfred,Manfred,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707341084,Maxwell,Maxwell,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707341516,Mehurin,Mehurin,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707350524,Perry,Perry,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707352702,Providence,Providence,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707354646,Riverside,Riverside,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707364408,Ten Mile Lake,Ten Mile Lake,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707367882,Walter,Walter,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707372058,Yellow Bank,Yellow Bank,MN,Minnesota,township,FALSE,27073,Lac qui Parle
+2707504474,Beaver Bay,Beaver Bay,MN,Minnesota,township,FALSE,27075,Lake
+2707514194,Crystal Bay,Crystal Bay,MN,Minnesota,township,FALSE,27075,Lake
+2707520456,Fall Lake,Fall Lake,MN,Minnesota,township,FALSE,27075,Lake
+2707560304,Silver Creek,Silver Creek,MN,Minnesota,township,FALSE,27075,Lake
+2707562995,Stony River,Stony River,MN,Minnesota,township,FALSE,27075,Lake
+2707911890,Cleveland,Cleveland,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707913204,Cordova,Cordova,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707915760,Derrynane,Derrynane,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707919178,Elysian,Elysian,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707932480,Kasota,Kasota,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707933128,Kilkenny,Kilkenny,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707935468,Lanesburgh,Lanesburgh,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707936872,Lexington,Lexington,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707943756,Montgomery,Montgomery,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707949174,Ottawa,Ottawa,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707959386,Sharon,Sharon,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707966100,Tyrone,Tyrone,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707968350,Washington,Washington,MN,Minnesota,township,FALSE,27079,Le Sueur
+2707968602,Waterville,Waterville,MN,Minnesota,township,FALSE,27079,Le Sueur
+2708101180,Alta Vista,Alta Vista,MN,Minnesota,township,FALSE,27081,Lincoln
+2708102476,Ash Lake,Ash Lake,MN,Minnesota,township,FALSE,27081,Lincoln
+2708115940,Diamond Lake,Diamond Lake,MN,Minnesota,township,FALSE,27081,Lincoln
+2708116372,Drammen,Drammen,MN,Minnesota,township,FALSE,27081,Lincoln
+2708127026,Hansonville,Hansonville,MN,Minnesota,township,FALSE,27081,Lincoln
+2708128448,Hendricks,Hendricks,MN,Minnesota,township,FALSE,27081,Lincoln
+2708130104,Hope,Hope,MN,Minnesota,township,FALSE,27081,Lincoln
+2708134118,Lake Benton,Lake Benton,MN,Minnesota,township,FALSE,27081,Lincoln
+2708135054,Lake Stay,Lake Stay,MN,Minnesota,township,FALSE,27081,Lincoln
+2708137106,Limestone,Limestone,MN,Minnesota,township,FALSE,27081,Lincoln
+2708140436,Marble,Marble,MN,Minnesota,township,FALSE,27081,Lincoln
+2708140760,Marshfield,Marshfield,MN,Minnesota,township,FALSE,27081,Lincoln
+2708156158,Royal,Royal,MN,Minnesota,township,FALSE,27081,Lincoln
+2708159377,Shaokatan,Shaokatan,MN,Minnesota,township,FALSE,27081,Lincoln
+2708166730,Verdi,Verdi,MN,Minnesota,township,FALSE,27081,Lincoln
+2708301432,Amiret,Amiret,MN,Minnesota,township,FALSE,27083,Lyon
+2708311926,Clifton,Clifton,MN,Minnesota,township,FALSE,27083,Lyon
+2708313078,Coon Creek,Coon Creek,MN,Minnesota,township,FALSE,27083,Lyon
+2708314392,Custer,Custer,MN,Minnesota,township,FALSE,27083,Lyon
+2708318332,Eidsvold,Eidsvold,MN,Minnesota,township,FALSE,27083,Lyon
+2708320384,Fairview,Fairview,MN,Minnesota,township,FALSE,27083,Lyon
+2708325154,Grandview,Grandview,MN,Minnesota,township,FALSE,27083,Lyon
+2708331400,Island Lake,Island Lake,MN,Minnesota,township,FALSE,27083,Lyon
+2708334712,Lake Marshall,Lake Marshall,MN,Minnesota,township,FALSE,27083,Lyon
+2708338438,Lucas,Lucas,MN,Minnesota,township,FALSE,27083,Lyon
+2708338726,Lynd,Lynd,MN,Minnesota,township,FALSE,27083,Lyon
+2708338834,Lyons,Lyons,MN,Minnesota,township,FALSE,27083,Lyon
+2708343666,Monroe,Monroe,MN,Minnesota,township,FALSE,27083,Lyon
+2708346564,Nordland,Nordland,MN,Minnesota,township,FALSE,27083,Lyon
+2708355042,Rock Lake,Rock Lake,MN,Minnesota,township,FALSE,27083,Lyon
+2708359440,Shelburne,Shelburne,MN,Minnesota,township,FALSE,27083,Lyon
+2708361042,Sodus,Sodus,MN,Minnesota,township,FALSE,27083,Lyon
+2708362392,Stanley,Stanley,MN,Minnesota,township,FALSE,27083,Lyon
+2708366496,Vallers,Vallers,MN,Minnesota,township,FALSE,27083,Lyon
+2708369412,Westerheim,Westerheim,MN,Minnesota,township,FALSE,27083,Lyon
+2708500136,Acoma,Acoma,MN,Minnesota,township,FALSE,27085,McLeod
+2708505338,Bergen,Bergen,MN,Minnesota,township,FALSE,27085,McLeod
+2708512610,Collins,Collins,MN,Minnesota,township,FALSE,27085,McLeod
+2708523966,Glencoe,Glencoe,MN,Minnesota,township,FALSE,27085,McLeod
+2708526540,Hale,Hale,MN,Minnesota,township,FALSE,27085,McLeod
+2708527494,Hassan Valley,Hassan Valley,MN,Minnesota,township,FALSE,27085,McLeod
+2708528304,Helen,Helen,MN,Minnesota,township,FALSE,27085,McLeod
+2708530662,Hutchinson,Hutchinson,MN,Minnesota,township,FALSE,27085,McLeod
+2708538798,Lynn,Lynn,MN,Minnesota,township,FALSE,27085,McLeod
+2708550308,Penn,Penn,MN,Minnesota,township,FALSE,27085,McLeod
+2708554322,Rich Valley,Rich Valley,MN,Minnesota,township,FALSE,27085,McLeod
+2708556032,Round Grove,Round Grove,MN,Minnesota,township,FALSE,27085,McLeod
+2708563436,Sumter,Sumter,MN,Minnesota,township,FALSE,27085,McLeod
+2708571104,Winsted,Winsted,MN,Minnesota,township,FALSE,27085,McLeod
+2708704366,Beaulieu,Beaulieu,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708704690,Bejou,Bejou,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708711314,Chief,Chief,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708712250,Clover,Clover,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708725946,Gregory,Gregory,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708728232,Heier,Heier,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708731418,Island Lake,Island Lake,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708733956,La Garde,La Garde,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708734424,Lake Grove,Lake Grove,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708737530,Little Elbow,Little Elbow,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708740742,Marsh Creek,Marsh Creek,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708747806,Oakland,Oakland,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708750218,Pembina,Pembina,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708752054,Popple Grove,Popple Grove,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708755618,Rosedale,Rosedale,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708765929,Twin Lakes,Twin Lakes,MN,Minnesota,township,FALSE,27087,Mahnomen
+2708900388,Agder,Agder,MN,Minnesota,township,FALSE,27089,Marshall
+2708901072,Alma,Alma,MN,Minnesota,township,FALSE,27089,Marshall
+2708902764,Augsburg,Augsburg,MN,Minnesota,township,FALSE,27089,Marshall
+2708905842,Big Woods,Big Woods,MN,Minnesota,township,FALSE,27089,Marshall
+2708906535,Bloomer,Bloomer,MN,Minnesota,township,FALSE,27089,Marshall
+2708907120,Boxville,Boxville,MN,Minnesota,township,FALSE,27089,Marshall
+2708910360,Cedar,Cedar,MN,Minnesota,township,FALSE,27089,Marshall
+2708912808,Como,Como,MN,Minnesota,township,FALSE,27089,Marshall
+2708912880,Comstock,Comstock,MN,Minnesota,township,FALSE,27089,Marshall
+2708916066,Donnelly,Donnelly,MN,Minnesota,township,FALSE,27089,Marshall
+2708917414,Eagle Point,Eagle Point,MN,Minnesota,township,FALSE,27089,Marshall
+2708917756,East Park,East Park,MN,Minnesota,township,FALSE,27089,Marshall
+2708917864,East Valley,East Valley,MN,Minnesota,township,FALSE,27089,Marshall
+2708917972,Eckvoll,Eckvoll,MN,Minnesota,township,FALSE,27089,Marshall
+2708919736,Espelie,Espelie,MN,Minnesota,township,FALSE,27089,Marshall
+2708920060,Excel,Excel,MN,Minnesota,township,FALSE,27089,Marshall
+2708921500,Foldahl,Foldahl,MN,Minnesota,township,FALSE,27089,Marshall
+2708921878,Fork,Fork,MN,Minnesota,township,FALSE,27089,Marshall
+2708925046,Grand Plain,Grand Plain,MN,Minnesota,township,FALSE,27089,Marshall
+2708929888,Holt,Holt,MN,Minnesota,township,FALSE,27089,Marshall
+2708930572,Huntly,Huntly,MN,Minnesota,township,FALSE,27089,Marshall
+2708937142,Lincoln,Lincoln,MN,Minnesota,township,FALSE,27089,Marshall
+2708937340,Linsell,Linsell,MN,Minnesota,township,FALSE,27089,Marshall
+2708938942,McCrea,McCrea,MN,Minnesota,township,FALSE,27089,Marshall
+2708940778,Marsh Grove,Marsh Grove,MN,Minnesota,township,FALSE,27089,Marshall
+2708941930,Middle River,Middle River,MN,Minnesota,township,FALSE,27089,Marshall
+2708944026,Moose River,Moose River,MN,Minnesota,township,FALSE,27089,Marshall
+2708944692,Moylan,Moylan,MN,Minnesota,township,FALSE,27089,Marshall
+2708945142,Nelson Park,Nelson Park,MN,Minnesota,township,FALSE,27089,Marshall
+2708945538,New Folden,New Folden,MN,Minnesota,township,FALSE,27089,Marshall
+2708945718,New Maine,New Maine,MN,Minnesota,township,FALSE,27089,Marshall
+2708945970,New Solum,New Solum,MN,Minnesota,township,FALSE,27089,Marshall
+2708947878,Oak Park,Oak Park,MN,Minnesota,township,FALSE,27089,Marshall
+2708949696,Parker,Parker,MN,Minnesota,township,FALSE,27089,Marshall
+2708955330,Rollis,Rollis,MN,Minnesota,township,FALSE,27089,Marshall
+2708960520,Sinnott,Sinnott,MN,Minnesota,township,FALSE,27089,Marshall
+2708962266,Spruce Valley,Spruce Valley,MN,Minnesota,township,FALSE,27089,Marshall
+2708964138,Tamarac,Tamarac,MN,Minnesota,township,FALSE,27089,Marshall
+2708964552,Thief Lake,Thief Lake,MN,Minnesota,township,FALSE,27089,Marshall
+2708966514,Valley,Valley,MN,Minnesota,township,FALSE,27089,Marshall
+2708966676,Vega,Vega,MN,Minnesota,township,FALSE,27089,Marshall
+2708966694,Veldt,Veldt,MN,Minnesota,township,FALSE,27089,Marshall
+2708967108,Viking,Viking,MN,Minnesota,township,FALSE,27089,Marshall
+2708968044,Wanger,Wanger,MN,Minnesota,township,FALSE,27089,Marshall
+2708968206,Warrenton,Warrenton,MN,Minnesota,township,FALSE,27089,Marshall
+2708969772,West Valley,West Valley,MN,Minnesota,township,FALSE,27089,Marshall
+2708970096,Whiteford,Whiteford,MN,Minnesota,township,FALSE,27089,Marshall
+2708971842,Wright,Wright,MN,Minnesota,township,FALSE,27089,Marshall
+2709110378,Cedar,Cedar,MN,Minnesota,township,FALSE,27091,Martin
+2709110594,Center Creek,Center Creek,MN,Minnesota,township,FALSE,27091,Martin
+2709117522,East Chain,East Chain,MN,Minnesota,township,FALSE,27091,Martin
+2709118854,Elm Creek,Elm Creek,MN,Minnesota,township,FALSE,27091,Martin
+2709120348,Fairmont,Fairmont,MN,Minnesota,township,FALSE,27091,Martin
+2709122256,Fox Lake,Fox Lake,MN,Minnesota,township,FALSE,27091,Martin
+2709122436,Fraser,Fraser,MN,Minnesota,township,FALSE,27091,Martin
+2709123030,Galena,Galena,MN,Minnesota,township,FALSE,27091,Martin
+2709131778,Jay,Jay,MN,Minnesota,township,FALSE,27091,Martin
+2709134082,Lake Belt,Lake Belt,MN,Minnesota,township,FALSE,27091,Martin
+2709134334,Lake Fremont,Lake Fremont,MN,Minnesota,township,FALSE,27091,Martin
+2709140058,Manyaska,Manyaska,MN,Minnesota,township,FALSE,27091,Martin
+2709144962,Nashville,Nashville,MN,Minnesota,township,FALSE,27091,Martin
+2709151622,Pleasant Prairie,Pleasant Prairie,MN,Minnesota,township,FALSE,27091,Martin
+2709155258,Rolling Green,Rolling Green,MN,Minnesota,township,FALSE,27091,Martin
+2709156500,Rutland,Rutland,MN,Minnesota,township,FALSE,27091,Martin
+2709160412,Silver Lake,Silver Lake,MN,Minnesota,township,FALSE,27091,Martin
+2709164372,Tenhassen,Tenhassen,MN,Minnesota,township,FALSE,27091,Martin
+2709168746,Waverly,Waverly,MN,Minnesota,township,FALSE,27091,Martin
+2709169466,Westford,Westford,MN,Minnesota,township,FALSE,27091,Martin
+2709300154,Acton,Acton,MN,Minnesota,township,FALSE,27093,Meeker
+2709310486,Cedar Mills,Cedar Mills,MN,Minnesota,township,FALSE,27093,Meeker
+2709312628,Collinwood,Collinwood,MN,Minnesota,township,FALSE,27093,Meeker
+2709313438,Cosmos,Cosmos,MN,Minnesota,township,FALSE,27093,Meeker
+2709314698,Danielson,Danielson,MN,Minnesota,township,FALSE,27093,Meeker
+2709314860,Darwin,Darwin,MN,Minnesota,township,FALSE,27093,Meeker
+2709314896,Dassel,Dassel,MN,Minnesota,township,FALSE,27093,Meeker
+2709318818,Ellsworth,Ellsworth,MN,Minnesota,township,FALSE,27093,Meeker
+2709321734,Forest City,Forest City,MN,Minnesota,township,FALSE,27093,Meeker
+2709321842,Forest Prairie,Forest Prairie,MN,Minnesota,township,FALSE,27093,Meeker
+2709325730,Greenleaf,Greenleaf,MN,Minnesota,township,FALSE,27093,Meeker
+2709327440,Harvey,Harvey,MN,Minnesota,township,FALSE,27093,Meeker
+2709333362,Kingston,Kingston,MN,Minnesota,township,FALSE,27093,Meeker
+2709337466,Litchfield,Litchfield,MN,Minnesota,township,FALSE,27093,Meeker
+2709339698,Manannah,Manannah,MN,Minnesota,township,FALSE,27093,Meeker
+2709363832,Swede Grove,Swede Grove,MN,Minnesota,township,FALSE,27093,Meeker
+2709366226,Union Grove,Union Grove,MN,Minnesota,township,FALSE,27093,Meeker
+2709506850,Bogus Brook,Bogus Brook,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709507012,Borgholm,Borgholm,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709507210,Bradbury,Bradbury,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709514500,Dailey,Dailey,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709517810,East Side,East Side,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709525586,Greenbush,Greenbush,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709527908,Hayland,Hayland,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709531490,Isle Harbor,Isle Harbor,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709532516,Kathio,Kathio,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709536782,Lewis,Lewis,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709542128,Milaca,Milaca,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709542326,Milo,Milo,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709544710,Mudgett,Mudgett,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709548328,Onamia,Onamia,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709549480,Page,Page,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709552540,Princeton,Princeton,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709561384,South Harbor,South Harbor,MN,Minnesota,township,FALSE,27095,Mille Lacs
+2709700406,Agram,Agram,MN,Minnesota,township,FALSE,27097,Morrison
+2709704888,Belle Prairie,Belle Prairie,MN,Minnesota,township,FALSE,27097,Morrison
+2709704942,Bellevue,Bellevue,MN,Minnesota,township,FALSE,27097,Morrison
+2709708434,Buckman,Buckman,MN,Minnesota,township,FALSE,27097,Morrison
+2709708506,Buh,Buh,MN,Minnesota,township,FALSE,27097,Morrison
+2709714248,Culdrum,Culdrum,MN,Minnesota,township,FALSE,27097,Morrison
+2709714356,Cushing,Cushing,MN,Minnesota,township,FALSE,27097,Morrison
+2709714806,Darling,Darling,MN,Minnesota,township,FALSE,27097,Morrison
+2709718890,Elmdale,Elmdale,MN,Minnesota,township,FALSE,27097,Morrison
+2709725244,Granite,Granite,MN,Minnesota,township,FALSE,27097,Morrison
+2709725784,Green Prairie,Green Prairie,MN,Minnesota,township,FALSE,27097,Morrison
+2709729168,Hillman,Hillman,MN,Minnesota,township,FALSE,27097,Morrison
+2709735252,Lakin,Lakin,MN,Minnesota,township,FALSE,27097,Morrison
+2709736350,Leigh,Leigh,MN,Minnesota,township,FALSE,27097,Morrison
+2709737574,Little Falls,Little Falls,MN,Minnesota,township,FALSE,27097,Morrison
+2709744224,Morrill,Morrill,MN,Minnesota,township,FALSE,27097,Morrison
+2709744440,Motley,Motley,MN,Minnesota,township,FALSE,27097,Morrison
+2709744602,Mount Morris,Mount Morris,MN,Minnesota,township,FALSE,27097,Morrison
+2709749714,Parker,Parker,MN,Minnesota,township,FALSE,27097,Morrison
+2709750794,Pierz,Pierz,MN,Minnesota,township,FALSE,27097,Morrison
+2709750866,Pike Creek,Pike Creek,MN,Minnesota,township,FALSE,27097,Morrison
+2709751478,Platte,Platte,MN,Minnesota,township,FALSE,27097,Morrison
+2709752720,Pulaski,Pulaski,MN,Minnesota,township,FALSE,27097,Morrison
+2709754178,Richardson,Richardson,MN,Minnesota,township,FALSE,27097,Morrison
+2709754520,Ripley,Ripley,MN,Minnesota,township,FALSE,27097,Morrison
+2709755906,Rosing,Rosing,MN,Minnesota,township,FALSE,27097,Morrison
+2709758918,Scandia Valley,Scandia Valley,MN,Minnesota,township,FALSE,27097,Morrison
+2709763760,Swan River,Swan River,MN,Minnesota,township,FALSE,27097,Morrison
+2709763796,Swanville,Swanville,MN,Minnesota,township,FALSE,27097,Morrison
+2709766028,Two Rivers,Two Rivers,MN,Minnesota,township,FALSE,27097,Morrison
+2709900208,Adams,Adams,MN,Minnesota,township,FALSE,27099,Mower
+2709902926,Austin,Austin,MN,Minnesota,township,FALSE,27099,Mower
+2709905176,Bennington,Bennington,MN,Minnesota,township,FALSE,27099,Mower
+2709911728,Clayton,Clayton,MN,Minnesota,township,FALSE,27099,Mower
+2709915904,Dexter,Dexter,MN,Minnesota,township,FALSE,27099,Mower
+2709922328,Frankford,Frankford,MN,Minnesota,township,FALSE,27099,Mower
+2709925028,Grand Meadow,Grand Meadow,MN,Minnesota,township,FALSE,27099,Mower
+2709935576,Lansing,Lansing,MN,Minnesota,township,FALSE,27099,Mower
+2709936638,Le Roy,Le Roy,MN,Minnesota,township,FALSE,27099,Mower
+2709937808,Lodi,Lodi,MN,Minnesota,township,FALSE,27099,Mower
+2709938672,Lyle,Lyle,MN,Minnesota,township,FALSE,27099,Mower
+2709940706,Marshall,Marshall,MN,Minnesota,township,FALSE,27099,Mower
+2709945322,Nevada,Nevada,MN,Minnesota,township,FALSE,27099,Mower
+2709951640,Pleasant Valley,Pleasant Valley,MN,Minnesota,township,FALSE,27099,Mower
+2709952900,Racine,Racine,MN,Minnesota,township,FALSE,27099,Mower
+2709953584,Red Rock,Red Rock,MN,Minnesota,township,FALSE,27099,Mower
+2709958594,Sargeant,Sargeant,MN,Minnesota,township,FALSE,27099,Mower
+2709966118,Udolpho,Udolpho,MN,Minnesota,township,FALSE,27099,Mower
+2709967936,Waltham,Waltham,MN,Minnesota,township,FALSE,27099,Mower
+2709970816,Windom,Windom,MN,Minnesota,township,FALSE,27099,Mower
+2710104708,Belfast,Belfast,MN,Minnesota,township,FALSE,27101,Murray
+2710106922,Bondin,Bondin,MN,Minnesota,township,FALSE,27101,Murray
+2710109460,Cameron,Cameron,MN,Minnesota,township,FALSE,27101,Murray
+2710110882,Chanarambie,Chanarambie,MN,Minnesota,township,FALSE,27101,Murray
+2710115778,Des Moines River,Des Moines River,MN,Minnesota,township,FALSE,27101,Murray
+2710116318,Dovray,Dovray,MN,Minnesota,township,FALSE,27101,Murray
+2710118782,Ellsborough,Ellsborough,MN,Minnesota,township,FALSE,27101,Murray
+2710120888,Fenton,Fenton,MN,Minnesota,township,FALSE,27101,Murray
+2710129690,Holly,Holly,MN,Minnesota,township,FALSE,27101,Murray
+2710131112,Iona,Iona,MN,Minnesota,township,FALSE,27101,Murray
+2710134892,Lake Sarah,Lake Sarah,MN,Minnesota,township,FALSE,27101,Murray
+2710136260,Leeds,Leeds,MN,Minnesota,township,FALSE,27101,Murray
+2710137088,Lime Lake,Lime Lake,MN,Minnesota,township,FALSE,27101,Murray
+2710138402,Lowville,Lowville,MN,Minnesota,township,FALSE,27101,Murray
+2710140958,Mason,Mason,MN,Minnesota,township,FALSE,27101,Murray
+2710144458,Moulton,Moulton,MN,Minnesota,township,FALSE,27101,Murray
+2710144854,Murray,Murray,MN,Minnesota,township,FALSE,27101,Murray
+2710159764,Shetek,Shetek,MN,Minnesota,township,FALSE,27101,Murray
+2710160628,Skandia,Skandia,MN,Minnesota,township,FALSE,27101,Murray
+2710160826,Slayton,Slayton,MN,Minnesota,township,FALSE,27101,Murray
+2710304744,Belgrade,Belgrade,MN,Minnesota,township,FALSE,27103,Nicollet
+2710305410,Bernadotte,Bernadotte,MN,Minnesota,township,FALSE,27103,Nicollet
+2710307732,Brighton,Brighton,MN,Minnesota,township,FALSE,27103,Nicollet
+2710313600,Courtland,Courtland,MN,Minnesota,township,FALSE,27103,Nicollet
+2710324902,Granby,Granby,MN,Minnesota,township,FALSE,27103,Nicollet
+2710333938,Lafayette,Lafayette,MN,Minnesota,township,FALSE,27103,Nicollet
+2710334856,Lake Prairie,Lake Prairie,MN,Minnesota,township,FALSE,27103,Nicollet
+2710345988,New Sweden,New Sweden,MN,Minnesota,township,FALSE,27103,Nicollet
+2710346168,Nicollet,Nicollet,MN,Minnesota,township,FALSE,27103,Nicollet
+2710348922,Oshawa,Oshawa,MN,Minnesota,township,FALSE,27103,Nicollet
+2710354430,Ridgely,Ridgely,MN,Minnesota,township,FALSE,27103,Nicollet
+2710365416,Traverse,Traverse,MN,Minnesota,township,FALSE,27103,Nicollet
+2710369556,West Newton,West Newton,MN,Minnesota,township,FALSE,27103,Nicollet
+2710505662,Bigelow,Bigelow,MN,Minnesota,township,FALSE,27105,Nobles
+2710506508,Bloom,Bloom,MN,Minnesota,township,FALSE,27105,Nobles
+2710515850,Dewald,Dewald,MN,Minnesota,township,FALSE,27105,Nobles
+2710518602,Elk,Elk,MN,Minnesota,township,FALSE,27105,Nobles
+2710524848,Graham Lakes,Graham Lakes,MN,Minnesota,township,FALSE,27105,Nobles
+2710525100,Grand Prairie,Grand Prairie,MN,Minnesota,township,FALSE,27105,Nobles
+2710528736,Hersey,Hersey,MN,Minnesota,township,FALSE,27105,Nobles
+2710530878,Indian Lake,Indian Lake,MN,Minnesota,township,FALSE,27105,Nobles
+2710535666,Larkin,Larkin,MN,Minnesota,township,FALSE,27105,Nobles
+2710536566,Leota,Leota,MN,Minnesota,township,FALSE,27105,Nobles
+2710537430,Lismore,Lismore,MN,Minnesota,township,FALSE,27105,Nobles
+2710537682,Little Rock,Little Rock,MN,Minnesota,township,FALSE,27105,Nobles
+2710538204,Lorain,Lorain,MN,Minnesota,township,FALSE,27105,Nobles
+2710548274,Olney,Olney,MN,Minnesota,township,FALSE,27105,Nobles
+2710553152,Ransom,Ransom,MN,Minnesota,township,FALSE,27105,Nobles
+2710559260,Seward,Seward,MN,Minnesota,township,FALSE,27105,Nobles
+2710563400,Summit Lake,Summit Lake,MN,Minnesota,township,FALSE,27105,Nobles
+2710569718,Westside,Westside,MN,Minnesota,township,FALSE,27105,Nobles
+2710570600,Wilmont,Wilmont,MN,Minnesota,township,FALSE,27105,Nobles
+2710571752,Worthington,Worthington,MN,Minnesota,township,FALSE,27105,Nobles
+2710701774,Anthony,Anthony,MN,Minnesota,township,FALSE,27107,Norman
+2710704222,Bear Park,Bear Park,MN,Minnesota,township,FALSE,27107,Norman
+2710721320,Flom,Flom,MN,Minnesota,township,FALSE,27107,Norman
+2710722022,Fossum,Fossum,MN,Minnesota,township,FALSE,27107,Norman
+2710724380,Good Hope,Good Hope,MN,Minnesota,township,FALSE,27107,Norman
+2710725766,Green Meadow,Green Meadow,MN,Minnesota,township,FALSE,27107,Norman
+2710726648,Halstad,Halstad,MN,Minnesota,township,FALSE,27107,Norman
+2710728178,Hegne,Hegne,MN,Minnesota,township,FALSE,27107,Norman
+2710728502,Hendrum,Hendrum,MN,Minnesota,township,FALSE,27107,Norman
+2710729996,Home Lake,Home Lake,MN,Minnesota,township,FALSE,27107,Norman
+2710734532,Lake Ida,Lake Ida,MN,Minnesota,township,FALSE,27107,Norman
+2710736188,Lee,Lee,MN,Minnesota,township,FALSE,27107,Norman
+2710737790,Lockhart,Lockhart,MN,Minnesota,township,FALSE,27107,Norman
+2710738978,McDonaldsville,McDonaldsville,MN,Minnesota,township,FALSE,27107,Norman
+2710740868,Mary,Mary,MN,Minnesota,township,FALSE,27107,Norman
+2710751658,Pleasant View,Pleasant View,MN,Minnesota,township,FALSE,27107,Norman
+2710755114,Rockwell,Rockwell,MN,Minnesota,township,FALSE,27107,Norman
+2710759584,Shelly,Shelly,MN,Minnesota,township,FALSE,27107,Norman
+2710761780,Spring Creek,Spring Creek,MN,Minnesota,township,FALSE,27107,Norman
+2710763094,Strand,Strand,MN,Minnesota,township,FALSE,27107,Norman
+2710763508,Sundal,Sundal,MN,Minnesota,township,FALSE,27107,Norman
+2710768728,Waukon,Waukon,MN,Minnesota,township,FALSE,27107,Norman
+2710770276,Wild Rice,Wild Rice,MN,Minnesota,township,FALSE,27107,Norman
+2710770762,Winchester,Winchester,MN,Minnesota,township,FALSE,27107,Norman
+2710910180,Cascade,Cascade,MN,Minnesota,township,FALSE,27109,Olmsted
+2710916282,Dover,Dover,MN,Minnesota,township,FALSE,27109,Olmsted
+2710918962,Elmira,Elmira,MN,Minnesota,township,FALSE,27109,Olmsted
+2710920132,Eyota,Eyota,MN,Minnesota,township,FALSE,27109,Olmsted
+2710920636,Farmington,Farmington,MN,Minnesota,township,FALSE,27109,Olmsted
+2710927692,Haverhill,Haverhill,MN,Minnesota,township,FALSE,27109,Olmsted
+2710928880,High Forest,High Forest,MN,Minnesota,township,FALSE,27109,Olmsted
+2710932282,Kalmar,Kalmar,MN,Minnesota,township,FALSE,27109,Olmsted
+2710940616,Marion,Marion,MN,Minnesota,township,FALSE,27109,Olmsted
+2710945610,New Haven,New Haven,MN,Minnesota,township,FALSE,27109,Olmsted
+2710948526,Orion,Orion,MN,Minnesota,township,FALSE,27109,Olmsted
+2710948616,Oronoco,Oronoco,MN,Minnesota,township,FALSE,27109,Olmsted
+2710951550,Pleasant Grove,Pleasant Grove,MN,Minnesota,township,FALSE,27109,Olmsted
+2710952792,Quincy,Quincy,MN,Minnesota,township,FALSE,27109,Olmsted
+2710954898,Rochester,Rochester,MN,Minnesota,township,FALSE,27109,Olmsted
+2710954988,Rock Dell,Rock Dell,MN,Minnesota,township,FALSE,27109,Olmsted
+2710958234,Salem,Salem,MN,Minnesota,township,FALSE,27109,Olmsted
+2710967270,Viola,Viola,MN,Minnesota,township,FALSE,27109,Olmsted
+2711100100,Aastad,Aastad,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711101468,Amor,Amor,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711102836,Aurdal,Aurdal,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711106652,Blowers,Blowers,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711106796,Bluffton,Bluffton,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711108938,Buse,Buse,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711108974,Butler,Butler,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711109622,Candor,Candor,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711109946,Carlisle,Carlisle,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711112106,Clitherall,Clitherall,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711112844,Compton,Compton,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711113240,Corliss,Corliss,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711114644,Dane Prairie,Dane Prairie,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711115076,Dead Lake,Dead Lake,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711115202,Deer Creek,Deer Creek,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711116120,Dora,Dora,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711117162,Dunn,Dunn,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711117396,Eagle Lake,Eagle Lake,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711117576,Eastern,Eastern,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711118224,Edna,Edna,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711118278,Effington,Effington,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711118584,Elizabeth,Elizabeth,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711118980,Elmo,Elmo,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711119574,Erhards Grove,Erhards Grove,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711120024,Everts,Everts,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711120924,Fergus Falls,Fergus Falls,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711121518,Folden,Folden,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711122796,Friberg,Friberg,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711123840,Girard,Girard,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711124632,Gorman,Gorman,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711128538,Henning,Henning,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711129420,Hobart,Hobart,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711130050,Homestead,Homestead,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711131004,Inman,Inman,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711135990,Leaf Lake,Leaf Lake,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711136008,Leaf Mountain,Leaf Mountain,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711136980,Lida,Lida,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711139500,Maine,Maine,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711140364,Maplewood,Maplewood,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711146006,Newton,Newton,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711146240,Nidaros,Nidaros,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711147482,Norwegian Grove,Norwegian Grove,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711148004,Oak Valley,Oak Valley,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711148742,Orwell,Orwell,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711148850,Oscar,Oscar,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711149228,Otter Tail,Otter Tail,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711149264,Otto,Otto,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711149408,Paddock,Paddock,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711149750,Parkers Prairie,Parkers Prairie,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711150110,Pelican,Pelican,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711150488,Perham,Perham,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711151208,Pine Lake,Pine Lake,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711156320,Rush Lake,Rush Lake,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711157382,St. Olaf,St. Olaf,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711158864,Scambler,Scambler,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711162554,Star Lake,Star Lake,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711163688,Sverdrup,Sverdrup,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711165218,Tordenskjold,Tordenskjold,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711165524,Trondhjem,Trondhjem,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711165686,Tumuli,Tumuli,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711169430,Western,Western,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711171644,Woodside,Woodside,MN,Minnesota,township,FALSE,27111,Otter Tail
+2711306364,Black River,Black River,MN,Minnesota,township,FALSE,27113,Pennington
+2711307444,Bray,Bray,MN,Minnesota,township,FALSE,27113,Pennington
+2711312304,Cloverleaf,Cloverleaf,MN,Minnesota,township,FALSE,27113,Pennington
+2711315292,Deer Park,Deer Park,MN,Minnesota,township,FALSE,27113,Pennington
+2711324488,Goodridge,Goodridge,MN,Minnesota,township,FALSE,27113,Pennington
+2711328808,Hickory,Hickory,MN,Minnesota,township,FALSE,27113,Pennington
+2711329024,Highlanding,Highlanding,MN,Minnesota,township,FALSE,27113,Pennington
+2711333740,Kratka,Kratka,MN,Minnesota,township,FALSE,27113,Pennington
+2711341156,Mayfield,Mayfield,MN,Minnesota,township,FALSE,27113,Pennington
+2711346510,Norden,Norden,MN,Minnesota,township,FALSE,27113,Pennington
+2711346762,North,North,MN,Minnesota,township,FALSE,27113,Pennington
+2711347590,Numedal,Numedal,MN,Minnesota,township,FALSE,27113,Pennington
+2711351802,Polk Centre,Polk Centre,MN,Minnesota,township,FALSE,27113,Pennington
+2711353746,Reiner,Reiner,MN,Minnesota,township,FALSE,27113,Pennington
+2711354574,River Falls,River Falls,MN,Minnesota,township,FALSE,27113,Pennington
+2711355060,Rocksbury,Rocksbury,MN,Minnesota,township,FALSE,27113,Pennington
+2711358342,Sanders,Sanders,MN,Minnesota,township,FALSE,27113,Pennington
+2711360448,Silverton,Silverton,MN,Minnesota,township,FALSE,27113,Pennington
+2711360898,Smiley,Smiley,MN,Minnesota,township,FALSE,27113,Pennington
+2711362482,Star,Star,MN,Minnesota,township,FALSE,27113,Pennington
+2711371878,Wyandotte,Wyandotte,MN,Minnesota,township,FALSE,27113,Pennington
+2711502188,Arlone,Arlone,MN,Minnesota,township,FALSE,27115,Pine
+2711502224,Arna,Arna,MN,Minnesota,township,FALSE,27115,Pine
+2711503736,Barry,Barry,MN,Minnesota,township,FALSE,27115,Pine
+2711505986,Birch Creek,Birch Creek,MN,Minnesota,township,FALSE,27115,Pine
+2711507552,Bremen,Bremen,MN,Minnesota,township,FALSE,27115,Pine
+2711508002,Brook Park,Brook Park,MN,Minnesota,township,FALSE,27115,Pine
+2711508308,Bruno,Bruno,MN,Minnesota,township,FALSE,27115,Pine
+2711511098,Chengwatana,Chengwatana,MN,Minnesota,township,FALSE,27115,Pine
+2711512268,Clover,Clover,MN,Minnesota,township,FALSE,27115,Pine
+2711513942,Crosby,Crosby,MN,Minnesota,township,FALSE,27115,Pine
+2711514680,Danforth,Danforth,MN,Minnesota,township,FALSE,27115,Pine
+2711515598,Dell Grove,Dell Grove,MN,Minnesota,township,FALSE,27115,Pine
+2711521140,Finlayson,Finlayson,MN,Minnesota,township,FALSE,27115,Pine
+2711521248,Fleming,Fleming,MN,Minnesota,township,FALSE,27115,Pine
+2711529312,Hinckley,Hinckley,MN,Minnesota,township,FALSE,27115,Pine
+2711532930,Kerrick,Kerrick,MN,Minnesota,township,FALSE,27115,Pine
+2711532984,Kettle River,Kettle River,MN,Minnesota,township,FALSE,27115,Pine
+2711543486,Mission Creek,Mission Creek,MN,Minnesota,township,FALSE,27115,Pine
+2711544764,Munch,Munch,MN,Minnesota,township,FALSE,27115,Pine
+2711545484,New Dosey,New Dosey,MN,Minnesota,township,FALSE,27115,Pine
+2711546132,Nickerson,Nickerson,MN,Minnesota,township,FALSE,27115,Pine
+2711546618,Norman,Norman,MN,Minnesota,township,FALSE,27115,Pine
+2711548148,Ogema,Ogema,MN,Minnesota,township,FALSE,27115,Pine
+2711549660,Park,Park,MN,Minnesota,township,FALSE,27115,Pine
+2711549876,Partridge,Partridge,MN,Minnesota,township,FALSE,27115,Pine
+2711551082,Pine City,Pine City,MN,Minnesota,township,FALSE,27115,Pine
+2711551226,Pine Lake,Pine Lake,MN,Minnesota,township,FALSE,27115,Pine
+2711551784,Pokegama,Pokegama,MN,Minnesota,township,FALSE,27115,Pine
+2711556194,Royalton,Royalton,MN,Minnesota,township,FALSE,27115,Pine
+2711558414,Sandstone,Sandstone,MN,Minnesota,township,FALSE,27115,Pine
+2711563238,Sturgeon Lake,Sturgeon Lake,MN,Minnesota,township,FALSE,27115,Pine
+2711570528,Wilma,Wilma,MN,Minnesota,township,FALSE,27115,Pine
+2711570780,Windemere,Windemere,MN,Minnesota,township,FALSE,27115,Pine
+2711700298,Aetna,Aetna,MN,Minnesota,township,FALSE,27117,Pipestone
+2711701216,Altona,Altona,MN,Minnesota,township,FALSE,27117,Pipestone
+2711708650,Burke,Burke,MN,Minnesota,township,FALSE,27117,Pipestone
+2711718062,Eden,Eden,MN,Minnesota,township,FALSE,27117,Pipestone
+2711718908,Elmer,Elmer,MN,Minnesota,township,FALSE,27117,Pipestone
+2711722130,Fountain Prairie,Fountain Prairie,MN,Minnesota,township,FALSE,27117,Pipestone
+2711725208,Grange,Grange,MN,Minnesota,township,FALSE,27117,Pipestone
+2711725478,Gray,Gray,MN,Minnesota,township,FALSE,27117,Pipestone
+2711748832,Osborne,Osborne,MN,Minnesota,township,FALSE,27117,Pipestone
+2711754916,Rock,Rock,MN,Minnesota,township,FALSE,27117,Pipestone
+2711763886,Sweet,Sweet,MN,Minnesota,township,FALSE,27117,Pipestone
+2711765614,Troy,Troy,MN,Minnesota,township,FALSE,27117,Pipestone
+2711901504,Andover,Andover,MN,Minnesota,township,FALSE,27119,Polk
+2711901648,Angus,Angus,MN,Minnesota,township,FALSE,27119,Polk
+2711903142,Badger,Badger,MN,Minnesota,township,FALSE,27119,Polk
+2711904726,Belgium,Belgium,MN,Minnesota,township,FALSE,27119,Polk
+2711907390,Brandsvold,Brandsvold,MN,Minnesota,township,FALSE,27119,Polk
+2711907408,Brandt,Brandt,MN,Minnesota,township,FALSE,27119,Polk
+2711907768,Brislet,Brislet,MN,Minnesota,township,FALSE,27119,Polk
+2711909118,Bygland,Bygland,MN,Minnesota,township,FALSE,27119,Polk
+2711911224,Chester,Chester,MN,Minnesota,township,FALSE,27119,Polk
+2711912682,Columbia,Columbia,MN,Minnesota,township,FALSE,27119,Polk
+2711913888,Crookston,Crookston,MN,Minnesota,township,FALSE,27119,Polk
+2711918080,Eden,Eden,MN,Minnesota,township,FALSE,27119,Polk
+2711919790,Esther,Esther,MN,Minnesota,township,FALSE,27119,Polk
+2711919862,Euclid,Euclid,MN,Minnesota,township,FALSE,27119,Polk
+2711920204,Fairfax,Fairfax,MN,Minnesota,township,FALSE,27119,Polk
+2711920510,Fanny,Fanny,MN,Minnesota,township,FALSE,27119,Polk
+2711920564,Farley,Farley,MN,Minnesota,township,FALSE,27119,Polk
+2711921176,Fisher,Fisher,MN,Minnesota,township,FALSE,27119,Polk
+2711923066,Garden,Garden,MN,Minnesota,township,FALSE,27119,Polk
+2711923156,Garfield,Garfield,MN,Minnesota,township,FALSE,27119,Polk
+2711923480,Gentilly,Gentilly,MN,Minnesota,township,FALSE,27119,Polk
+2711924254,Godfrey,Godfrey,MN,Minnesota,township,FALSE,27119,Polk
+2711924938,Grand Forks,Grand Forks,MN,Minnesota,township,FALSE,27119,Polk
+2711926190,Grove Park-Tilden,Grove Park-Tilden,MN,Minnesota,township,FALSE,27119,Polk
+2711926288,Gully,Gully,MN,Minnesota,township,FALSE,27119,Polk
+2711926810,Hammond,Hammond,MN,Minnesota,township,FALSE,27119,Polk
+2711928358,Helgeland,Helgeland,MN,Minnesota,township,FALSE,27119,Polk
+2711928844,Higdem,Higdem,MN,Minnesota,township,FALSE,27119,Polk
+2711929186,Hill River,Hill River,MN,Minnesota,township,FALSE,27119,Polk
+2711930356,Hubbard,Hubbard,MN,Minnesota,township,FALSE,27119,Polk
+2711930590,Huntsville,Huntsville,MN,Minnesota,township,FALSE,27119,Polk
+2711932030,Johnson,Johnson,MN,Minnesota,township,FALSE,27119,Polk
+2711932948,Kertsonville,Kertsonville,MN,Minnesota,township,FALSE,27119,Polk
+2711933002,Keystone,Keystone,MN,Minnesota,township,FALSE,27119,Polk
+2711933254,King,King,MN,Minnesota,township,FALSE,27119,Polk
+2711933614,Knute,Knute,MN,Minnesota,township,FALSE,27119,Polk
+2711936692,Lessor,Lessor,MN,Minnesota,township,FALSE,27119,Polk
+2711936962,Liberty,Liberty,MN,Minnesota,township,FALSE,27119,Polk
+2711938330,Lowell,Lowell,MN,Minnesota,township,FALSE,27119,Polk
+2711945214,Nesbit,Nesbit,MN,Minnesota,township,FALSE,27119,Polk
+2711947032,Northland,Northland,MN,Minnesota,township,FALSE,27119,Polk
+2711948418,Onstad,Onstad,MN,Minnesota,township,FALSE,27119,Polk
+2711949840,Parnell,Parnell,MN,Minnesota,township,FALSE,27119,Polk
+2711952774,Queen,Queen,MN,Minnesota,township,FALSE,27119,Polk
+2711953764,Reis,Reis,MN,Minnesota,township,FALSE,27119,Polk
+2711953980,Rhinehart,Rhinehart,MN,Minnesota,township,FALSE,27119,Polk
+2711955384,Roome,Roome,MN,Minnesota,township,FALSE,27119,Polk
+2711955564,Rosebud,Rosebud,MN,Minnesota,township,FALSE,27119,Polk
+2711956446,Russia,Russia,MN,Minnesota,township,FALSE,27119,Polk
+2711958432,Sandsville,Sandsville,MN,Minnesota,township,FALSE,27119,Polk
+2711958882,Scandia,Scandia,MN,Minnesota,township,FALSE,27119,Polk
+2711960880,Sletten,Sletten,MN,Minnesota,township,FALSE,27119,Polk
+2711963310,Sullivan,Sullivan,MN,Minnesota,township,FALSE,27119,Polk
+2711964030,Tabor,Tabor,MN,Minnesota,township,FALSE,27119,Polk
+2711966064,Tynsid,Tynsid,MN,Minnesota,township,FALSE,27119,Polk
+2711967198,Vineland,Vineland,MN,Minnesota,township,FALSE,27119,Polk
+2711970888,Winger,Winger,MN,Minnesota,township,FALSE,27119,Polk
+2711971662,Woodside,Woodside,MN,Minnesota,township,FALSE,27119,Polk
+2712103502,Bangor,Bangor,MN,Minnesota,township,FALSE,27121,Pope
+2712103754,Barsness,Barsness,MN,Minnesota,township,FALSE,27121,Pope
+2712105302,Ben Wade,Ben Wade,MN,Minnesota,township,FALSE,27121,Pope
+2712106760,Blue Mounds,Blue Mounds,MN,Minnesota,township,FALSE,27121,Pope
+2712111332,Chippewa Falls,Chippewa Falls,MN,Minnesota,township,FALSE,27121,Pope
+2712123750,Gilchrist,Gilchrist,MN,Minnesota,township,FALSE,27121,Pope
+2712124092,Glenwood,Glenwood,MN,Minnesota,township,FALSE,27121,Pope
+2712126162,Grove Lake,Grove Lake,MN,Minnesota,township,FALSE,27121,Pope
+2712129456,Hoff,Hoff,MN,Minnesota,township,FALSE,27121,Pope
+2712134586,Lake Johanna,Lake Johanna,MN,Minnesota,township,FALSE,27121,Pope
+2712135504,Langhei,Langhei,MN,Minnesota,township,FALSE,27121,Pope
+2712136764,Leven,Leven,MN,Minnesota,township,FALSE,27121,Pope
+2712143342,Minnewaska,Minnewaska,MN,Minnesota,township,FALSE,27121,Pope
+2712145844,New Prairie,New Prairie,MN,Minnesota,township,FALSE,27121,Pope
+2712146456,Nora,Nora,MN,Minnesota,township,FALSE,27121,Pope
+2712153854,Reno,Reno,MN,Minnesota,township,FALSE,27121,Pope
+2712155240,Rolling Forks,Rolling Forks,MN,Minnesota,township,FALSE,27121,Pope
+2712167702,Walden,Walden,MN,Minnesota,township,FALSE,27121,Pope
+2712169646,Westport,Westport,MN,Minnesota,township,FALSE,27121,Pope
+2712169952,White Bear Lake,White Bear Lake,MN,Minnesota,township,FALSE,27121,Pope
+2712369916,White Bear,White Bear,MN,Minnesota,township,FALSE,27123,Ramsey
+2712508146,Browns Creek,Browns Creek,MN,Minnesota,township,FALSE,27125,Red Lake
+2712519196,Emardville,Emardville,MN,Minnesota,township,FALSE,27125,Red Lake
+2712519502,Equality,Equality,MN,Minnesota,township,FALSE,27125,Red Lake
+2712523174,Garnes,Garnes,MN,Minnesota,township,FALSE,27125,Red Lake
+2712523588,Gervais,Gervais,MN,Minnesota,township,FALSE,27125,Red Lake
+2712534820,Lake Pleasant,Lake Pleasant,MN,Minnesota,township,FALSE,27125,Red Lake
+2712535270,Lambert,Lambert,MN,Minnesota,township,FALSE,27125,Red Lake
+2712538276,Louisville,Louisville,MN,Minnesota,township,FALSE,27125,Red Lake
+2712552000,Poplar River,Poplar River,MN,Minnesota,township,FALSE,27125,Red Lake
+2712553494,Red Lake Falls,Red Lake Falls,MN,Minnesota,township,FALSE,27125,Red Lake
+2712554538,River,River,MN,Minnesota,township,FALSE,27125,Red Lake
+2712564498,Terrebonne,Terrebonne,MN,Minnesota,township,FALSE,27125,Red Lake
+2712571986,Wylie,Wylie,MN,Minnesota,township,FALSE,27125,Red Lake
+2712708074,Brookville,Brookville,MN,Minnesota,township,FALSE,27127,Redwood
+2712710936,Charlestown,Charlestown,MN,Minnesota,township,FALSE,27127,Redwood
+2712715562,Delhi,Delhi,MN,Minnesota,township,FALSE,27127,Redwood
+2712723048,Gales,Gales,MN,Minnesota,township,FALSE,27127,Redwood
+2712725316,Granite Rock,Granite Rock,MN,Minnesota,township,FALSE,27127,Redwood
+2712732048,Johnsonville,Johnsonville,MN,Minnesota,township,FALSE,27127,Redwood
+2712733434,Kintire,Kintire,MN,Minnesota,township,FALSE,27127,Redwood
+2712735306,Lamberton,Lamberton,MN,Minnesota,township,FALSE,27127,Redwood
+2712744134,Morgan,Morgan,MN,Minnesota,township,FALSE,27127,Redwood
+2712745412,New Avon,New Avon,MN,Minnesota,township,FALSE,27127,Redwood
+2712746996,North Hero,North Hero,MN,Minnesota,township,FALSE,27127,Redwood
+2712749894,Paxton,Paxton,MN,Minnesota,township,FALSE,27127,Redwood
+2712753674,Redwood Falls,Redwood Falls,MN,Minnesota,township,FALSE,27127,Redwood
+2712759656,Sheridan,Sheridan,MN,Minnesota,township,FALSE,27127,Redwood
+2712759692,Sherman,Sherman,MN,Minnesota,township,FALSE,27127,Redwood
+2712761798,Springdale,Springdale,MN,Minnesota,township,FALSE,27127,Redwood
+2712763526,Sundown,Sundown,MN,Minnesota,township,FALSE,27127,Redwood
+2712763868,Swedes Forest,Swedes Forest,MN,Minnesota,township,FALSE,27127,Redwood
+2712764822,Three Lakes,Three Lakes,MN,Minnesota,township,FALSE,27127,Redwood
+2712766190,Underwood,Underwood,MN,Minnesota,township,FALSE,27127,Redwood
+2712766478,Vail,Vail,MN,Minnesota,township,FALSE,27127,Redwood
+2712767000,Vesta,Vesta,MN,Minnesota,township,FALSE,27127,Redwood
+2712768494,Waterbury,Waterbury,MN,Minnesota,township,FALSE,27127,Redwood
+2712769538,Westline,Westline,MN,Minnesota,township,FALSE,27127,Redwood
+2712770474,Willow Lake,Willow Lake,MN,Minnesota,township,FALSE,27127,Redwood
+2712903484,Bandon,Bandon,MN,Minnesota,township,FALSE,27129,Renville
+2712904546,Beaver Falls,Beaver Falls,MN,Minnesota,township,FALSE,27129,Renville
+2712905968,Birch Cooley,Birch Cooley,MN,Minnesota,township,FALSE,27129,Renville
+2712906094,Bird Island,Bird Island,MN,Minnesota,township,FALSE,27129,Renville
+2712906976,Boon Lake,Boon Lake,MN,Minnesota,township,FALSE,27129,Renville
+2712907912,Brookfield,Brookfield,MN,Minnesota,township,FALSE,27129,Renville
+2712909208,Cairo,Cairo,MN,Minnesota,township,FALSE,27129,Renville
+2712909478,Camp,Camp,MN,Minnesota,township,FALSE,27129,Renville
+2712913852,Crooks,Crooks,MN,Minnesota,township,FALSE,27129,Renville
+2712919322,Emmet,Emmet,MN,Minnesota,township,FALSE,27129,Renville
+2712919628,Ericson,Ericson,MN,Minnesota,township,FALSE,27129,Renville
+2712921374,Flora,Flora,MN,Minnesota,township,FALSE,27129,Renville
+2712927728,Hawk Creek,Hawk Creek,MN,Minnesota,township,FALSE,27129,Renville
+2712928142,Hector,Hector,MN,Minnesota,township,FALSE,27129,Renville
+2712928610,Henryville,Henryville,MN,Minnesota,township,FALSE,27129,Renville
+2712933290,Kingman,Kingman,MN,Minnesota,township,FALSE,27129,Renville
+2712940832,Martinsburg,Martinsburg,MN,Minnesota,township,FALSE,27129,Renville
+2712941624,Melville,Melville,MN,Minnesota,township,FALSE,27129,Renville
+2712946600,Norfolk,Norfolk,MN,Minnesota,township,FALSE,27129,Renville
+2712948868,Osceola,Osceola,MN,Minnesota,township,FALSE,27129,Renville
+2712949606,Palmyra,Palmyra,MN,Minnesota,township,FALSE,27129,Renville
+2712952486,Preston Lake,Preston Lake,MN,Minnesota,township,FALSE,27129,Renville
+2712956590,Sacred Heart,Sacred Heart,MN,Minnesota,township,FALSE,27129,Renville
+2712965632,Troy,Troy,MN,Minnesota,township,FALSE,27129,Renville
+2712968026,Wang,Wang,MN,Minnesota,township,FALSE,27129,Renville
+2712969088,Wellington,Wellington,MN,Minnesota,township,FALSE,27129,Renville
+2712970852,Winfield,Winfield,MN,Minnesota,township,FALSE,27129,Renville
+2713107714,Bridgewater,Bridgewater,MN,Minnesota,township,FALSE,27131,Rice
+2713109712,Cannon City,Cannon City,MN,Minnesota,township,FALSE,27131,Rice
+2713119682,Erin,Erin,MN,Minnesota,township,FALSE,27131,Rice
+2713121680,Forest,Forest,MN,Minnesota,township,FALSE,27131,Rice
+2713144314,Morristown,Morristown,MN,Minnesota,township,FALSE,27131,Rice
+2713146942,Northfield,Northfield,MN,Minnesota,township,FALSE,27131,Rice
+2713154250,Richland,Richland,MN,Minnesota,township,FALSE,27131,Rice
+2713159854,Shieldsville,Shieldsville,MN,Minnesota,township,FALSE,27131,Rice
+2713167666,Walcott,Walcott,MN,Minnesota,township,FALSE,27131,Rice
+2713168278,Warsaw,Warsaw,MN,Minnesota,township,FALSE,27131,Rice
+2713168962,Webster,Webster,MN,Minnesota,township,FALSE,27131,Rice
+2713169124,Wells,Wells,MN,Minnesota,township,FALSE,27131,Rice
+2713169826,Wheatland,Wheatland,MN,Minnesota,township,FALSE,27131,Rice
+2713169862,Wheeling,Wheeling,MN,Minnesota,township,FALSE,27131,Rice
+2713303988,Battle Plain,Battle Plain,MN,Minnesota,township,FALSE,27133,Rock
+2713304510,Beaver Creek,Beaver Creek,MN,Minnesota,township,FALSE,27133,Rock
+2713311998,Clinton,Clinton,MN,Minnesota,township,FALSE,27133,Rock
+2713315742,Denver,Denver,MN,Minnesota,township,FALSE,27133,Rock
+2713332336,Kanaranzi,Kanaranzi,MN,Minnesota,township,FALSE,27133,Rock
+2713338582,Luverne,Luverne,MN,Minnesota,township,FALSE,27133,Rock
+2713339356,Magnolia,Magnolia,MN,Minnesota,township,FALSE,27133,Rock
+2713340796,Martin,Martin,MN,Minnesota,township,FALSE,27133,Rock
+2713344494,Mound,Mound,MN,Minnesota,township,FALSE,27133,Rock
+2713355654,Rose Dell,Rose Dell,MN,Minnesota,township,FALSE,27133,Rock
+2713362140,Springwater,Springwater,MN,Minnesota,township,FALSE,27133,Rock
+2713367072,Vienna,Vienna,MN,Minnesota,township,FALSE,27133,Rock
+2713503610,Barnett,Barnett,MN,Minnesota,township,FALSE,27135,Roseau
+2713503808,Barto,Barto,MN,Minnesota,township,FALSE,27135,Roseau
+2713504420,Beaver,Beaver,MN,Minnesota,township,FALSE,27135,Roseau
+2713510414,Cedarbend,Cedarbend,MN,Minnesota,township,FALSE,27135,Roseau
+2713515166,Deer,Deer,MN,Minnesota,township,FALSE,27135,Roseau
+2713515868,Dewey,Dewey,MN,Minnesota,township,FALSE,27135,Roseau
+2713515958,Dieter,Dieter,MN,Minnesota,township,FALSE,27135,Roseau
+2713519466,Enstrom,Enstrom,MN,Minnesota,township,FALSE,27135,Roseau
+2713520492,Falun,Falun,MN,Minnesota,township,FALSE,27135,Roseau
+2713524326,Golden Valley,Golden Valley,MN,Minnesota,township,FALSE,27135,Roseau
+2713526036,Grimstad,Grimstad,MN,Minnesota,township,FALSE,27135,Roseau
+2713528628,Hereim,Hereim,MN,Minnesota,township,FALSE,27135,Roseau
+2713530626,Huss,Huss,MN,Minnesota,township,FALSE,27135,Roseau
+2713531634,Jadis,Jadis,MN,Minnesota,township,FALSE,27135,Roseau
+2713534010,Lake,Lake,MN,Minnesota,township,FALSE,27135,Roseau
+2713535594,Laona,Laona,MN,Minnesota,township,FALSE,27135,Roseau
+2713537196,Lind,Lind,MN,Minnesota,township,FALSE,27135,Roseau
+2713539644,Malung,Malung,MN,Minnesota,township,FALSE,27135,Roseau
+2713541894,Mickinock,Mickinock,MN,Minnesota,township,FALSE,27135,Roseau
+2713543900,Moose,Moose,MN,Minnesota,township,FALSE,27135,Roseau
+2713544080,Moranville,Moranville,MN,Minnesota,township,FALSE,27135,Roseau
+2713545178,Nereson,Nereson,MN,Minnesota,township,FALSE,27135,Roseau
+2713549588,Palmville,Palmville,MN,Minnesota,township,FALSE,27135,Roseau
+2713551748,Pohlitz,Pohlitz,MN,Minnesota,township,FALSE,27135,Roseau
+2713551820,Polonia,Polonia,MN,Minnesota,township,FALSE,27135,Roseau
+2713551982,Poplar Grove,Poplar Grove,MN,Minnesota,township,FALSE,27135,Roseau
+2713553728,Reine,Reine,MN,Minnesota,township,FALSE,27135,Roseau
+2713555942,Ross,Ross,MN,Minnesota,township,FALSE,27135,Roseau
+2713560610,Skagen,Skagen,MN,Minnesota,township,FALSE,27135,Roseau
+2713561096,Soler,Soler,MN,Minnesota,township,FALSE,27135,Roseau
+2713562158,Spruce,Spruce,MN,Minnesota,township,FALSE,27135,Roseau
+2713562338,Stafford,Stafford,MN,Minnesota,township,FALSE,27135,Roseau
+2713562932,Stokes,Stokes,MN,Minnesota,township,FALSE,27135,Roseau
+2713700568,Alango,Alango,MN,Minnesota,township,FALSE,27137,St. Louis
+2713700820,Alborn,Alborn,MN,Minnesota,township,FALSE,27137,St. Louis
+2713700874,Alden,Alden,MN,Minnesota,township,FALSE,27137,St. Louis
+2713701612,Angora,Angora,MN,Minnesota,township,FALSE,27137,St. Louis
+2713702278,Arrowhead,Arrowhead,MN,Minnesota,township,FALSE,27137,St. Louis
+2713702818,Ault,Ault,MN,Minnesota,township,FALSE,27137,St. Louis
+2713703322,Balkan,Balkan,MN,Minnesota,township,FALSE,27137,St. Louis
+2713703880,Bassett,Bassett,MN,Minnesota,township,FALSE,27137,St. Louis
+2713704294,Beatty,Beatty,MN,Minnesota,township,FALSE,27137,St. Louis
+2713706166,Biwabik,Biwabik,MN,Minnesota,township,FALSE,27137,St. Louis
+2713707534,Breitung,Breitung,MN,Minnesota,township,FALSE,27137,St. Louis
+2713707606,Brevator,Brevator,MN,Minnesota,township,FALSE,27137,St. Louis
+2713709482,Camp 5,Camp 5,MN,Minnesota,township,FALSE,27137,St. Louis
+2713709784,Canosia,Canosia,MN,Minnesota,township,FALSE,27137,St. Louis
+2713710540,Cedar Valley,Cedar Valley,MN,Minnesota,township,FALSE,27137,St. Louis
+2713711134,Cherry,Cherry,MN,Minnesota,township,FALSE,27137,St. Louis
+2713712016,Clinton,Clinton,MN,Minnesota,township,FALSE,27137,St. Louis
+2713712736,Colvin,Colvin,MN,Minnesota,township,FALSE,27137,St. Louis
+2713713528,Cotton,Cotton,MN,Minnesota,township,FALSE,27137,St. Louis
+2713713656,Crane Lake,Crane Lake,MN,Minnesota,township,FALSE,27137,St. Louis
+2713714284,Culver,Culver,MN,Minnesota,township,FALSE,27137,St. Louis
+2713717018,Duluth,Duluth,MN,Minnesota,township,FALSE,27137,St. Louis
+2713717440,Eagles Nest,Eagles Nest,MN,Minnesota,township,FALSE,27137,St. Louis
+2713718800,Ellsburg,Ellsburg,MN,Minnesota,township,FALSE,27137,St. Louis
+2713718944,Elmer,Elmer,MN,Minnesota,township,FALSE,27137,St. Louis
+2713719232,Embarrass,Embarrass,MN,Minnesota,township,FALSE,27137,St. Louis
+2713720186,Fairbanks,Fairbanks,MN,Minnesota,township,FALSE,27137,St. Louis
+2713720762,Fayal,Fayal,MN,Minnesota,township,FALSE,27137,St. Louis
+2713720996,Field,Field,MN,Minnesota,township,FALSE,27137,St. Louis
+2713721086,Fine Lakes,Fine Lakes,MN,Minnesota,township,FALSE,27137,St. Louis
+2713721356,Floodwood,Floodwood,MN,Minnesota,township,FALSE,27137,St. Louis
+2713722508,Fredenberg,Fredenberg,MN,Minnesota,township,FALSE,27137,St. Louis
+2713722724,French,French,MN,Minnesota,township,FALSE,27137,St. Louis
+2713724218,Gnesen,Gnesen,MN,Minnesota,township,FALSE,27137,St. Louis
+2713724956,Grand Lake,Grand Lake,MN,Minnesota,township,FALSE,27137,St. Louis
+2713725550,Great Scott,Great Scott,MN,Minnesota,township,FALSE,27137,St. Louis
+2713725928,Greenwood,Greenwood,MN,Minnesota,township,FALSE,27137,St. Louis
+2713726522,Halden,Halden,MN,Minnesota,township,FALSE,27137,St. Louis
+2713730932,Industrial,Industrial,MN,Minnesota,township,FALSE,27137,St. Louis
+2713732252,Kabetogama,Kabetogama,MN,Minnesota,township,FALSE,27137,St. Louis
+2713732696,Kelsey,Kelsey,MN,Minnesota,township,FALSE,27137,St. Louis
+2713733794,Kugler,Kugler,MN,Minnesota,township,FALSE,27137,St. Louis
+2713735234,Lakewood,Lakewood,MN,Minnesota,township,FALSE,27137,St. Louis
+2713735774,Lavell,Lavell,MN,Minnesota,township,FALSE,27137,St. Louis
+2713736332,Leiding,Leiding,MN,Minnesota,township,FALSE,27137,St. Louis
+2713737250,Linden Grove,Linden Grove,MN,Minnesota,township,FALSE,27137,St. Louis
+2713738960,McDavitt,McDavitt,MN,Minnesota,township,FALSE,27137,St. Louis
+2713741390,Meadowlands,Meadowlands,MN,Minnesota,township,FALSE,27137,St. Louis
+2713742056,Midway,Midway,MN,Minnesota,township,FALSE,27137,St. Louis
+2713744098,Morcom,Morcom,MN,Minnesota,township,FALSE,27137,St. Louis
+2713744350,Morse,Morse,MN,Minnesota,township,FALSE,27137,St. Louis
+2713745232,Ness,Ness,MN,Minnesota,township,FALSE,27137,St. Louis
+2713745664,New Independence,New Independence,MN,Minnesota,township,FALSE,27137,St. Louis
+2713746708,Normanna,Normanna,MN,Minnesota,township,FALSE,27137,St. Louis
+2713747050,Northland,Northland,MN,Minnesota,township,FALSE,27137,St. Louis
+2713747255,North Star,North Star,MN,Minnesota,township,FALSE,27137,St. Louis
+2713749336,Owens,Owens,MN,Minnesota,township,FALSE,27137,St. Louis
+2713750389,Pequaywan,Pequaywan,MN,Minnesota,township,FALSE,27137,St. Louis
+2713750830,Pike,Pike,MN,Minnesota,township,FALSE,27137,St. Louis
+2713752090,Portage,Portage,MN,Minnesota,township,FALSE,27137,St. Louis
+2713752306,Prairie Lake,Prairie Lake,MN,Minnesota,township,FALSE,27137,St. Louis
+2713758450,Sandy,Sandy,MN,Minnesota,township,FALSE,27137,St. Louis
+2713761132,Solway,Solway,MN,Minnesota,township,FALSE,27137,St. Louis
+2713762968,Stoney Brook,Stoney Brook,MN,Minnesota,township,FALSE,27137,St. Louis
+2713763202,Sturgeon,Sturgeon,MN,Minnesota,township,FALSE,27137,St. Louis
+2713765146,Toivola,Toivola,MN,Minnesota,township,FALSE,27137,St. Louis
+2713766586,Van Buren,Van Buren,MN,Minnesota,township,FALSE,27137,St. Louis
+2713766784,Vermilion Lake,Vermilion Lake,MN,Minnesota,township,FALSE,27137,St. Louis
+2713767342,Waasa,Waasa,MN,Minnesota,township,FALSE,27137,St. Louis
+2713769898,White,White,MN,Minnesota,township,FALSE,27137,St. Louis
+2713770510,Willow Valley,Willow Valley,MN,Minnesota,township,FALSE,27137,St. Louis
+2713771869,Wuori,Wuori,MN,Minnesota,township,FALSE,27137,St. Louis
+2713904852,Belle Plaine,Belle Plaine,MN,Minnesota,township,FALSE,27139,Scott
+2713906418,Blakeley,Blakeley,MN,Minnesota,township,FALSE,27139,Scott
+2713910450,Cedar Lake,Cedar Lake,MN,Minnesota,township,FALSE,27139,Scott
+2713928322,Helena,Helena,MN,Minnesota,township,FALSE,27139,Scott
+2713931580,Jackson,Jackson,MN,Minnesota,township,FALSE,27139,Scott
+2713938294,Louisville,Louisville,MN,Minnesota,township,FALSE,27139,Scott
+2713945754,New Market,New Market,MN,Minnesota,township,FALSE,27139,Scott
+2713957184,St. Lawrence,St. Lawrence,MN,Minnesota,township,FALSE,27139,Scott
+2713958324,Sand Creek,Sand Creek,MN,Minnesota,township,FALSE,27139,Scott
+2713961978,Spring Lake,Spring Lake,MN,Minnesota,township,FALSE,27139,Scott
+2714103286,Baldwin,Baldwin,MN,Minnesota,township,FALSE,27141,Sherburne
+2714104636,Becker,Becker,MN,Minnesota,township,FALSE,27141,Sherburne
+2714105770,Big Lake,Big Lake,MN,Minnesota,township,FALSE,27141,Sherburne
+2714106742,Blue Hill,Blue Hill,MN,Minnesota,township,FALSE,27141,Sherburne
+2714111782,Clear Lake,Clear Lake,MN,Minnesota,township,FALSE,27141,Sherburne
+2714127674,Haven,Haven,MN,Minnesota,township,FALSE,27141,Sherburne
+2714137754,Livonia,Livonia,MN,Minnesota,township,FALSE,27141,Sherburne
+2714148670,Orrock,Orrock,MN,Minnesota,township,FALSE,27141,Sherburne
+2714149534,Palmer,Palmer,MN,Minnesota,township,FALSE,27141,Sherburne
+2714158522,Santiago,Santiago,MN,Minnesota,township,FALSE,27141,Sherburne
+2714300982,Alfsborg,Alfsborg,MN,Minnesota,township,FALSE,27143,Sibley
+2714302170,Arlington,Arlington,MN,Minnesota,township,FALSE,27143,Sibley
+2714306130,Bismarck,Bismarck,MN,Minnesota,township,FALSE,27143,Sibley
+2714313348,Cornish,Cornish,MN,Minnesota,township,FALSE,27143,Sibley
+2714316426,Dryden,Dryden,MN,Minnesota,township,FALSE,27143,Sibley
+2714320726,Faxon,Faxon,MN,Minnesota,township,FALSE,27143,Sibley
+2714324794,Grafton,Grafton,MN,Minnesota,township,FALSE,27143,Sibley
+2714325676,Green Isle,Green Isle,MN,Minnesota,township,FALSE,27143,Sibley
+2714328412,Henderson,Henderson,MN,Minnesota,township,FALSE,27143,Sibley
+2714331922,Jessenland,Jessenland,MN,Minnesota,township,FALSE,27143,Sibley
+2714332714,Kelso,Kelso,MN,Minnesota,township,FALSE,27143,Sibley
+2714343612,Moltke,Moltke,MN,Minnesota,township,FALSE,27143,Sibley
+2714345394,New Auburn,New Auburn,MN,Minnesota,township,FALSE,27143,Sibley
+2714359242,Severance,Severance,MN,Minnesota,township,FALSE,27143,Sibley
+2714360124,Sibley,Sibley,MN,Minnesota,township,FALSE,27143,Sibley
+2714365380,Transit,Transit,MN,Minnesota,township,FALSE,27143,Sibley
+2714368368,Washington Lake,Washington Lake,MN,Minnesota,township,FALSE,27143,Sibley
+2714500640,Albany,Albany,MN,Minnesota,township,FALSE,27145,Stearns
+2714502530,Ashley,Ashley,MN,Minnesota,township,FALSE,27145,Stearns
+2714503088,Avon,Avon,MN,Minnesota,township,FALSE,27145,Stearns
+2714507840,Brockway,Brockway,MN,Minnesota,township,FALSE,27145,Stearns
+2714512592,Collegeville,Collegeville,MN,Minnesota,township,FALSE,27145,Stearns
+2714514032,Crow Lake,Crow Lake,MN,Minnesota,township,FALSE,27145,Stearns
+2714514086,Crow River,Crow River,MN,Minnesota,township,FALSE,27145,Stearns
+2714518098,Eden Lake,Eden Lake,MN,Minnesota,township,FALSE,27145,Stearns
+2714520294,Fair Haven,Fair Haven,MN,Minnesota,township,FALSE,27145,Stearns
+2714520600,Farming,Farming,MN,Minnesota,township,FALSE,27145,Stearns
+2714523606,Getty,Getty,MN,Minnesota,township,FALSE,27145,Stearns
+2714526090,Grove,Grove,MN,Minnesota,township,FALSE,27145,Stearns
+2714529564,Holding,Holding,MN,Minnesota,township,FALSE,27145,Stearns
+2714533722,Krain,Krain,MN,Minnesota,township,FALSE,27145,Stearns
+2714534406,Lake George,Lake George,MN,Minnesota,township,FALSE,27145,Stearns
+2714534496,Lake Henry,Lake Henry,MN,Minnesota,township,FALSE,27145,Stearns
+2714536656,Le Sauk,Le Sauk,MN,Minnesota,township,FALSE,27145,Stearns
+2714538618,Luxemburg,Luxemburg,MN,Minnesota,township,FALSE,27145,Stearns
+2714538780,Lynden,Lynden,MN,Minnesota,township,FALSE,27145,Stearns
+2714539518,Maine Prairie,Maine Prairie,MN,Minnesota,township,FALSE,27145,Stearns
+2714541588,Melrose,Melrose,MN,Minnesota,township,FALSE,27145,Stearns
+2714542308,Millwood,Millwood,MN,Minnesota,township,FALSE,27145,Stearns
+2714544800,Munson,Munson,MN,Minnesota,township,FALSE,27145,Stearns
+2714546960,North Fork,North Fork,MN,Minnesota,township,FALSE,27145,Stearns
+2714547644,Oak,Oak,MN,Minnesota,township,FALSE,27145,Stearns
+2714549984,Paynesville,Paynesville,MN,Minnesota,township,FALSE,27145,Stearns
+2714553314,Raymond,Raymond,MN,Minnesota,township,FALSE,27145,Stearns
+2714557148,St. Joseph,St. Joseph,MN,Minnesota,township,FALSE,27145,Stearns
+2714557256,St. Martin,St. Martin,MN,Minnesota,township,FALSE,27145,Stearns
+2714558198,St. Wendel,St. Wendel,MN,Minnesota,township,FALSE,27145,Stearns
+2714558666,Sauk Centre,Sauk Centre,MN,Minnesota,township,FALSE,27145,Stearns
+2714561906,Spring Hill,Spring Hill,MN,Minnesota,township,FALSE,27145,Stearns
+2714567630,Wakefield,Wakefield,MN,Minnesota,township,FALSE,27145,Stearns
+2714572256,Zion,Zion,MN,Minnesota,township,FALSE,27145,Stearns
+2714702890,Aurora,Aurora,MN,Minnesota,township,FALSE,27147,Steele
+2714705374,Berlin,Berlin,MN,Minnesota,township,FALSE,27147,Steele
+2714706598,Blooming Prairie,Blooming Prairie,MN,Minnesota,township,FALSE,27147,Steele
+2714712052,Clinton Falls,Clinton Falls,MN,Minnesota,township,FALSE,27147,Steele
+2714715256,Deerfield,Deerfield,MN,Minnesota,township,FALSE,27147,Steele
+2714727638,Havana,Havana,MN,Minnesota,township,FALSE,27147,Steele
+2714736386,Lemond,Lemond,MN,Minnesota,township,FALSE,27147,Steele
+2714741444,Medford,Medford,MN,Minnesota,township,FALSE,27147,Steele
+2714741750,Meriden,Meriden,MN,Minnesota,township,FALSE,27147,Steele
+2714741840,Merton,Merton,MN,Minnesota,township,FALSE,27147,Steele
+2714749318,Owatonna,Owatonna,MN,Minnesota,township,FALSE,27147,Steele
+2714761150,Somerset,Somerset,MN,Minnesota,township,FALSE,27147,Steele
+2714763364,Summit,Summit,MN,Minnesota,township,FALSE,27147,Steele
+2714903232,Baker,Baker,MN,Minnesota,township,FALSE,27149,Stevens
+2714914824,Darnen,Darnen,MN,Minnesota,township,FALSE,27149,Stevens
+2714916102,Donnelly,Donnelly,MN,Minnesota,township,FALSE,27149,Stevens
+2714918494,Eldorado,Eldorado,MN,Minnesota,township,FALSE,27149,Stevens
+2714919970,Everglade,Everglade,MN,Minnesota,township,FALSE,27149,Stevens
+2714922274,Framnas,Framnas,MN,Minnesota,township,FALSE,27149,Stevens
+2714929438,Hodges,Hodges,MN,Minnesota,township,FALSE,27149,Stevens
+2714930212,Horton,Horton,MN,Minnesota,township,FALSE,27149,Stevens
+2714943846,Moore,Moore,MN,Minnesota,township,FALSE,27149,Stevens
+2714944260,Morris,Morris,MN,Minnesota,township,FALSE,27149,Stevens
+2714950380,Pepperton,Pepperton,MN,Minnesota,township,FALSE,27149,Stevens
+2714953818,Rendsville,Rendsville,MN,Minnesota,township,FALSE,27149,Stevens
+2714959044,Scott,Scott,MN,Minnesota,township,FALSE,27149,Stevens
+2714962752,Stevens,Stevens,MN,Minnesota,township,FALSE,27149,Stevens
+2714963724,Swan Lake,Swan Lake,MN,Minnesota,township,FALSE,27149,Stevens
+2714963976,Synnes,Synnes,MN,Minnesota,township,FALSE,27149,Stevens
+2715101882,Appleton,Appleton,MN,Minnesota,township,FALSE,27151,Swift
+2715105230,Benson,Benson,MN,Minnesota,township,FALSE,27151,Swift
+2715109532,Camp Lake,Camp Lake,MN,Minnesota,township,FALSE,27151,Swift
+2715110216,Cashel,Cashel,MN,Minnesota,township,FALSE,27151,Swift
+2715112142,Clontarf,Clontarf,MN,Minnesota,township,FALSE,27151,Swift
+2715116444,Dublin,Dublin,MN,Minnesota,township,FALSE,27151,Swift
+2715118206,Edison,Edison,MN,Minnesota,township,FALSE,27151,Swift
+2715120258,Fairfield,Fairfield,MN,Minnesota,township,FALSE,27151,Swift
+2715127854,Hayes,Hayes,MN,Minnesota,township,FALSE,27151,Swift
+2715128160,Hegbert,Hegbert,MN,Minnesota,township,FALSE,27151,Swift
+2715132894,Kerkhoven,Kerkhoven,MN,Minnesota,township,FALSE,27151,Swift
+2715133092,Kildare,Kildare,MN,Minnesota,township,FALSE,27151,Swift
+2715140904,Marysland,Marysland,MN,Minnesota,township,FALSE,27151,Swift
+2715144674,Moyer,Moyer,MN,Minnesota,township,FALSE,27151,Swift
+2715150920,Pillsbury,Pillsbury,MN,Minnesota,township,FALSE,27151,Swift
+2715159818,Shible,Shible,MN,Minnesota,township,FALSE,27151,Swift
+2715160592,Six Mile Grove,Six Mile Grove,MN,Minnesota,township,FALSE,27151,Swift
+2715163904,Swenoda,Swenoda,MN,Minnesota,township,FALSE,27151,Swift
+2715164228,Tara,Tara,MN,Minnesota,township,FALSE,27151,Swift
+2715165236,Torning,Torning,MN,Minnesota,township,FALSE,27151,Swift
+2715169214,West Bank,West Bank,MN,Minnesota,township,FALSE,27151,Swift
+2715303790,Bartlett,Bartlett,MN,Minnesota,township,FALSE,27153,Todd
+2715305500,Bertha,Bertha,MN,Minnesota,township,FALSE,27153,Todd
+2715306022,Birchdale,Birchdale,MN,Minnesota,township,FALSE,27153,Todd
+2715308272,Bruce,Bruce,MN,Minnesota,township,FALSE,27153,Todd
+2715308668,Burleene,Burleene,MN,Minnesota,township,FALSE,27153,Todd
+2715308722,Burnhamville,Burnhamville,MN,Minnesota,township,FALSE,27153,Todd
+2715317450,Eagle Valley,Eagle Valley,MN,Minnesota,township,FALSE,27153,Todd
+2715320708,Fawn Lake,Fawn Lake,MN,Minnesota,township,FALSE,27153,Todd
+2715323552,Germania,Germania,MN,Minnesota,township,FALSE,27153,Todd
+2715324578,Gordon,Gordon,MN,Minnesota,township,FALSE,27153,Todd
+2715326018,Grey Eagle,Grey Eagle,MN,Minnesota,township,FALSE,27153,Todd
+2715327368,Hartford,Hartford,MN,Minnesota,township,FALSE,27153,Todd
+2715331130,Iona,Iona,MN,Minnesota,township,FALSE,27153,Todd
+2715332408,Kandota,Kandota,MN,Minnesota,township,FALSE,27153,Todd
+2715336674,Leslie,Leslie,MN,Minnesota,township,FALSE,27153,Todd
+2715337538,Little Elk,Little Elk,MN,Minnesota,township,FALSE,27153,Todd
+2715337718,Little Sauk,Little Sauk,MN,Minnesota,township,FALSE,27153,Todd
+2715338078,Long Prairie,Long Prairie,MN,Minnesota,township,FALSE,27153,Todd
+2715344062,Moran,Moran,MN,Minnesota,township,FALSE,27153,Todd
+2715353926,Reynolds,Reynolds,MN,Minnesota,township,FALSE,27153,Todd
+2715356122,Round Prairie,Round Prairie,MN,Minnesota,township,FALSE,27153,Todd
+2715362464,Staples,Staples,MN,Minnesota,township,FALSE,27153,Todd
+2715363058,Stowe Prairie,Stowe Prairie,MN,Minnesota,township,FALSE,27153,Todd
+2715365740,Turtle Creek,Turtle Creek,MN,Minnesota,township,FALSE,27153,Todd
+2715367162,Villard,Villard,MN,Minnesota,township,FALSE,27153,Todd
+2715368098,Ward,Ward,MN,Minnesota,township,FALSE,27153,Todd
+2715369754,West Union,West Union,MN,Minnesota,township,FALSE,27153,Todd
+2715371932,Wykeham,Wykeham,MN,Minnesota,township,FALSE,27153,Todd
+2715502314,Arthur,Arthur,MN,Minnesota,township,FALSE,27155,Traverse
+2715511944,Clifton,Clifton,MN,Minnesota,township,FALSE,27155,Traverse
+2715513762,Croke,Croke,MN,Minnesota,township,FALSE,27155,Traverse
+2715516012,Dollymount,Dollymount,MN,Minnesota,township,FALSE,27155,Traverse
+2715521554,Folsom,Folsom,MN,Minnesota,township,FALSE,27155,Traverse
+2715535126,Lake Valley,Lake Valley,MN,Minnesota,township,FALSE,27155,Traverse
+2715536512,Leonardsville,Leonardsville,MN,Minnesota,township,FALSE,27155,Traverse
+2715543684,Monson,Monson,MN,Minnesota,township,FALSE,27155,Traverse
+2715549858,Parnell,Parnell,MN,Minnesota,township,FALSE,27155,Traverse
+2715553548,Redpath,Redpath,MN,Minnesota,township,FALSE,27155,Traverse
+2715564246,Tara,Tara,MN,Minnesota,township,FALSE,27155,Traverse
+2715564300,Taylor,Taylor,MN,Minnesota,township,FALSE,27155,Traverse
+2715564966,Tintah,Tintah,MN,Minnesota,township,FALSE,27155,Traverse
+2715567828,Walls,Walls,MN,Minnesota,township,FALSE,27155,Traverse
+2715570834,Windsor,Windsor,MN,Minnesota,township,FALSE,27155,Traverse
+2715711242,Chester,Chester,MN,Minnesota,township,FALSE,27157,Wabasha
+2715718548,Elgin,Elgin,MN,Minnesota,township,FALSE,27157,Wabasha
+2715723786,Gillford,Gillford,MN,Minnesota,township,FALSE,27157,Wabasha
+2715723894,Glasgow,Glasgow,MN,Minnesota,township,FALSE,27157,Wabasha
+2715725640,Greenfield,Greenfield,MN,Minnesota,township,FALSE,27157,Wabasha
+2715728952,Highland,Highland,MN,Minnesota,township,FALSE,27157,Wabasha
+2715730680,Hyde Park,Hyde Park,MN,Minnesota,township,FALSE,27157,Wabasha
+2715734028,Lake,Lake,MN,Minnesota,township,FALSE,27157,Wabasha
+2715741300,Mazeppa,Mazeppa,MN,Minnesota,township,FALSE,27157,Wabasha
+2715743054,Minneiska,Minneiska,MN,Minnesota,township,FALSE,27157,Wabasha
+2715744620,Mount Pleasant,Mount Pleasant,MN,Minnesota,township,FALSE,27157,Wabasha
+2715748022,Oakwood,Oakwood,MN,Minnesota,township,FALSE,27157,Wabasha
+2715750362,Pepin,Pepin,MN,Minnesota,township,FALSE,27157,Wabasha
+2715751442,Plainview,Plainview,MN,Minnesota,township,FALSE,27157,Wabasha
+2715768638,Watopa,Watopa,MN,Minnesota,township,FALSE,27157,Wabasha
+2715769178,West Albany,West Albany,MN,Minnesota,township,FALSE,27157,Wabasha
+2715772292,Zumbro,Zumbro,MN,Minnesota,township,FALSE,27157,Wabasha
+2715900910,Aldrich,Aldrich,MN,Minnesota,township,FALSE,27159,Wadena
+2715906670,Blueberry,Blueberry,MN,Minnesota,township,FALSE,27159,Wadena
+2715908542,Bullard,Bullard,MN,Minnesota,township,FALSE,27159,Wadena
+2715930536,Huntersville,Huntersville,MN,Minnesota,township,FALSE,27159,Wadena
+2715936026,Leaf River,Leaf River,MN,Minnesota,township,FALSE,27159,Wadena
+2715938852,Lyons,Lyons,MN,Minnesota,township,FALSE,27159,Wadena
+2715941336,Meadow,Meadow,MN,Minnesota,township,FALSE,27159,Wadena
+2715946978,North Germany,North Germany,MN,Minnesota,township,FALSE,27159,Wadena
+2715948688,Orton,Orton,MN,Minnesota,township,FALSE,27159,Wadena
+2715953422,Red Eye,Red Eye,MN,Minnesota,township,FALSE,27159,Wadena
+2715955150,Rockwood,Rockwood,MN,Minnesota,township,FALSE,27159,Wadena
+2715959530,Shell River,Shell River,MN,Minnesota,township,FALSE,27159,Wadena
+2715964624,Thomastown,Thomastown,MN,Minnesota,township,FALSE,27159,Wadena
+2715967522,Wadena,Wadena,MN,Minnesota,township,FALSE,27159,Wadena
+2715970906,Wing River,Wing River,MN,Minnesota,township,FALSE,27159,Wadena
+2716101198,Alton,Alton,MN,Minnesota,township,FALSE,27161,Waseca
+2716106562,Blooming Grove,Blooming Grove,MN,Minnesota,township,FALSE,27161,Waseca
+2716109172,Byron,Byron,MN,Minnesota,township,FALSE,27161,Waseca
+2716122598,Freedom,Freedom,MN,Minnesota,township,FALSE,27161,Waseca
+2716131166,Iosco,Iosco,MN,Minnesota,township,FALSE,27161,Waseca
+2716131724,Janesville,Janesville,MN,Minnesota,township,FALSE,27161,Waseca
+2716145880,New Richland,New Richland,MN,Minnesota,township,FALSE,27161,Waseca
+2716149084,Otisco,Otisco,MN,Minnesota,township,FALSE,27161,Waseca
+2716157274,St. Mary,St. Mary,MN,Minnesota,township,FALSE,27161,Waseca
+2716167324,Vivian,Vivian,MN,Minnesota,township,FALSE,27161,Waseca
+2716170744,Wilton,Wilton,MN,Minnesota,township,FALSE,27161,Waseca
+2716171698,Woodville,Woodville,MN,Minnesota,township,FALSE,27161,Waseca
+2716304132,Baytown,Baytown,MN,Minnesota,township,FALSE,27163,Washington
+2716315688,Denmark,Denmark,MN,Minnesota,township,FALSE,27163,Washington
+2716325982,Grey Cloud Island,Grey Cloud Island,MN,Minnesota,township,FALSE,27163,Washington
+2716341120,May,May,MN,Minnesota,township,FALSE,27163,Washington
+2716362842,Stillwater,Stillwater,MN,Minnesota,township,FALSE,27163,Washington
+2716369520,West Lakeland,West Lakeland,MN,Minnesota,township,FALSE,27163,Washington
+2716500280,Adrian,Adrian,MN,Minnesota,township,FALSE,27165,Watonwan
+2716501810,Antrim,Antrim,MN,Minnesota,township,FALSE,27165,Watonwan
+2716509010,Butterfield,Butterfield,MN,Minnesota,township,FALSE,27165,Watonwan
+2716521014,Fieldon,Fieldon,MN,Minnesota,township,FALSE,27165,Watonwan
+2716538024,Long Lake,Long Lake,MN,Minnesota,township,FALSE,27165,Watonwan
+2716539248,Madelia,Madelia,MN,Minnesota,township,FALSE,27165,Watonwan
+2716545124,Nelson,Nelson,MN,Minnesota,township,FALSE,27165,Watonwan
+2716548112,Odin,Odin,MN,Minnesota,township,FALSE,27165,Watonwan
+2716554556,Riverdale,Riverdale,MN,Minnesota,township,FALSE,27165,Watonwan
+2716555780,Rosendale,Rosendale,MN,Minnesota,township,FALSE,27165,Watonwan
+2716557058,St. James,St. James,MN,Minnesota,township,FALSE,27165,Watonwan
+2716561276,South Branch,South Branch,MN,Minnesota,township,FALSE,27165,Watonwan
+2716700550,Akron,Akron,MN,Minnesota,township,FALSE,27167,Wilkin
+2716701522,Andrea,Andrea,MN,Minnesota,township,FALSE,27167,Wilkin
+2716702620,Atherton,Atherton,MN,Minnesota,township,FALSE,27167,Wilkin
+2716707264,Bradford,Bradford,MN,Minnesota,township,FALSE,27167,Wilkin
+2716707372,Brandrup,Brandrup,MN,Minnesota,township,FALSE,27167,Wilkin
+2716707480,Breckenridge,Breckenridge,MN,Minnesota,township,FALSE,27167,Wilkin
+2716709514,Campbell,Campbell,MN,Minnesota,township,FALSE,27167,Wilkin
+2716710828,Champion,Champion,MN,Minnesota,township,FALSE,27167,Wilkin
+2716712970,Connelly,Connelly,MN,Minnesota,township,FALSE,27167,Wilkin
+2716715274,Deerhorn,Deerhorn,MN,Minnesota,township,FALSE,27167,Wilkin
+2716722220,Foxhome,Foxhome,MN,Minnesota,township,FALSE,27167,Wilkin
+2716738924,McCauleyville,McCauleyville,MN,Minnesota,township,FALSE,27167,Wilkin
+2716739968,Manston,Manston,MN,Minnesota,township,FALSE,27167,Wilkin
+2716741408,Meadows,Meadows,MN,Minnesota,township,FALSE,27167,Wilkin
+2716743522,Mitchell,Mitchell,MN,Minnesota,township,FALSE,27167,Wilkin
+2716746276,Nilsen,Nilsen,MN,Minnesota,township,FALSE,27167,Wilkin
+2716746528,Nordick,Nordick,MN,Minnesota,township,FALSE,27167,Wilkin
+2716752324,Prairie View,Prairie View,MN,Minnesota,township,FALSE,27167,Wilkin
+2716754826,Roberts,Roberts,MN,Minnesota,township,FALSE,27167,Wilkin
+2716763562,Sunnyside,Sunnyside,MN,Minnesota,township,FALSE,27167,Wilkin
+2716764174,Tanberg,Tanberg,MN,Minnesota,township,FALSE,27167,Wilkin
+2716771410,Wolverton,Wolverton,MN,Minnesota,township,FALSE,27167,Wilkin
+2716916408,Dresbach,Dresbach,MN,Minnesota,township,FALSE,27169,Winona
+2716918404,Elba,Elba,MN,Minnesota,township,FALSE,27169,Winona
+2716922688,Fremont,Fremont,MN,Minnesota,township,FALSE,27169,Winona
+2716927350,Hart,Hart,MN,Minnesota,township,FALSE,27169,Winona
+2716929222,Hillsdale,Hillsdale,MN,Minnesota,township,FALSE,27169,Winona
+2716930032,Homer,Homer,MN,Minnesota,township,FALSE,27169,Winona
+2716944656,Mount Vernon,Mount Vernon,MN,Minnesota,township,FALSE,27169,Winona
+2716945592,New Hartford,New Hartford,MN,Minnesota,township,FALSE,27169,Winona
+2716947374,Norton,Norton,MN,Minnesota,township,FALSE,27169,Winona
+2716951568,Pleasant Hill,Pleasant Hill,MN,Minnesota,township,FALSE,27169,Winona
+2716954286,Richmond,Richmond,MN,Minnesota,township,FALSE,27169,Winona
+2716955294,Rollingstone,Rollingstone,MN,Minnesota,township,FALSE,27169,Winona
+2716956806,St. Charles,St. Charles,MN,Minnesota,township,FALSE,27169,Winona
+2716958558,Saratoga,Saratoga,MN,Minnesota,township,FALSE,27169,Winona
+2716966442,Utica,Utica,MN,Minnesota,township,FALSE,27169,Winona
+2716968188,Warren,Warren,MN,Minnesota,township,FALSE,27169,Winona
+2716970168,Whitewater,Whitewater,MN,Minnesota,township,FALSE,27169,Winona
+2716970690,Wilson,Wilson,MN,Minnesota,township,FALSE,27169,Winona
+2716971230,Wiscoy,Wiscoy,MN,Minnesota,township,FALSE,27169,Winona
+2717100766,Albion,Albion,MN,Minnesota,township,FALSE,27171,Wright
+2717108470,Buffalo,Buffalo,MN,Minnesota,township,FALSE,27171,Wright
+2717111062,Chatham,Chatham,MN,Minnesota,township,FALSE,27171,Wright
+2717111818,Clearwater,Clearwater,MN,Minnesota,township,FALSE,27171,Wright
+2717112448,Cokato,Cokato,MN,Minnesota,township,FALSE,27171,Wright
+2717113222,Corinna,Corinna,MN,Minnesota,township,FALSE,27171,Wright
+2717122400,Franklin,Franklin,MN,Minnesota,township,FALSE,27171,Wright
+2717122760,French Lake,French Lake,MN,Minnesota,township,FALSE,27171,Wright
+2717140238,Maple Lake,Maple Lake,MN,Minnesota,township,FALSE,27171,Wright
+2717140940,Marysville,Marysville,MN,Minnesota,township,FALSE,27171,Wright
+2717141966,Middleville,Middleville,MN,Minnesota,township,FALSE,27171,Wright
+2717143792,Monticello,Monticello,MN,Minnesota,township,FALSE,27171,Wright
+2717155024,Rockford,Rockford,MN,Minnesota,township,FALSE,27171,Wright
+2717160340,Silver Creek,Silver Creek,MN,Minnesota,township,FALSE,27171,Wright
+2717161510,Southside,Southside,MN,Minnesota,township,FALSE,27171,Wright
+2717162878,Stockholm,Stockholm,MN,Minnesota,township,FALSE,27171,Wright
+2717167018,Victor,Victor,MN,Minnesota,township,FALSE,27171,Wright
+2717171554,Woodland,Woodland,MN,Minnesota,township,FALSE,27171,Wright
+2717308884,Burton,Burton,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717317918,Echo,Echo,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717321464,Florida,Florida,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717321914,Fortier,Fortier,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717322832,Friendship,Friendship,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717326792,Hammer,Hammer,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717328034,Hazel Run,Hazel Run,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717337394,Lisbon,Lisbon,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717343180,Minnesota Falls,Minnesota Falls,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717346636,Norman,Norman,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717346690,Normania,Normania,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717348292,Omro,Omro,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717348940,Oshkosh,Oshkosh,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717352180,Posen,Posen,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717358378,Sandnes,Sandnes,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717360538,Sioux Agency,Sioux Agency,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717363004,Stony Run,Stony Run,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717363850,Swede Prairie,Swede Prairie,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717366082,Tyro,Tyro,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717369160,Wergeland,Wergeland,MN,Minnesota,township,FALSE,27173,Yellow Medicine
+2717371464,Wood Lake,Wood Lake,MN,Minnesota,township,FALSE,27173,Yellow Medicine

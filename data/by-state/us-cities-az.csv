@@ -1,0 +1,468 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+0400730,Aguila,Aguila,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0400870,Ajo,Ajo,AZ,Arizona,cdp,FALSE,04019,Pima
+0400940,Ak Chin,Ak Chin,AZ,Arizona,cdp,FALSE,04019,Pima
+0401090,Ak-Chin Village,Ak-Chin Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0401170,Alamo Lake,Alamo Lake,AZ,Arizona,cdp,FALSE,04012,La Paz
+0401560,Ali Chuk,Ali Chuk,AZ,Arizona,cdp,FALSE,04019,Pima
+0401570,Ali Chukson,Ali Chukson,AZ,Arizona,cdp,FALSE,04019,Pima
+0401620,Ali Molina,Ali Molina,AZ,Arizona,cdp,FALSE,04019,Pima
+0401920,Alpine,Alpine,AZ,Arizona,cdp,FALSE,04001,Apache
+0401990,Amado,Amado,AZ,Arizona,cdp,FALSE,04023,Santa Cruz
+0402270,Anegam,Anegam,AZ,Arizona,cdp,FALSE,04019,Pima
+0402410,Antares,Antares,AZ,Arizona,cdp,FALSE,04015,Mohave
+0402430,Anthem,Anthem,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0402830,Apache Junction,Apache Junction,AZ,Arizona,city,TRUE,04021,Pinal
+0403320,Arivaca,Arivaca,AZ,Arizona,cdp,FALSE,04019,Pima
+0403380,Arivaca Junction,Arivaca Junction,AZ,Arizona,cdp,FALSE,04019,Pima
+0403530,Arizona City,Arizona City,AZ,Arizona,cdp,FALSE,04021,Pinal
+0403915,Arizona Village,Arizona Village,AZ,Arizona,cdp,FALSE,04015,Mohave
+0404020,Arlington,Arlington,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0404440,Ash Fork,Ash Fork,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0404710,Avenue B and C,Avenue B and C,AZ,Arizona,cdp,FALSE,04027,Yuma
+0404720,Avondale,Avondale,AZ,Arizona,city,TRUE,04013,Maricopa
+0404880,Avra Valley,Avra Valley,AZ,Arizona,cdp,FALSE,04019,Pima
+0404930,Aztec,Aztec,AZ,Arizona,cdp,FALSE,04027,Yuma
+0405140,Bagdad,Bagdad,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0405450,Bear Flat,Bear Flat,AZ,Arizona,cdp,FALSE,04007,Gila
+0405490,Beaver Dam,Beaver Dam,AZ,Arizona,cdp,FALSE,04015,Mohave
+0405495,Beaver Valley,Beaver Valley,AZ,Arizona,cdp,FALSE,04007,Gila
+0405700,Bellemont,Bellemont,AZ,Arizona,cdp,FALSE,04005,Coconino
+0405770,Benson,Benson,AZ,Arizona,city,TRUE,04003,Cochise
+0405970,Beyerville,Beyerville,AZ,Arizona,cdp,FALSE,04023,Santa Cruz
+0406260,Bisbee,Bisbee,AZ,Arizona,city,TRUE,04003,Cochise
+0406470,Bitter Springs,Bitter Springs,AZ,Arizona,cdp,FALSE,04005,Coconino
+0406610,Black Canyon City,Black Canyon City,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0406820,Blackwater,Blackwater,AZ,Arizona,cdp,FALSE,04021,Pinal
+0406997,Blue Ridge,Blue Ridge,AZ,Arizona,cdp,FALSE,04005,Coconino
+0407025,Bluewater,Bluewater,AZ,Arizona,cdp,FALSE,04012,La Paz
+0407310,Bouse,Bouse,AZ,Arizona,cdp,FALSE,04012,La Paz
+0407380,Bowie,Bowie,AZ,Arizona,cdp,FALSE,04003,Cochise
+0407590,Brenda,Brenda,AZ,Arizona,cdp,FALSE,04012,La Paz
+0407915,Bryce,Bryce,AZ,Arizona,cdp,FALSE,04009,Graham
+0407940,Buckeye,Buckeye,AZ,Arizona,city,TRUE,04013,Maricopa
+0408020,Buckshot,Buckshot,AZ,Arizona,cdp,FALSE,04027,Yuma
+0408220,Bullhead City,Bullhead City,AZ,Arizona,city,TRUE,04015,Mohave
+0408535,Burnside,Burnside,AZ,Arizona,cdp,FALSE,04001,Apache
+0408710,Bylas,Bylas,AZ,Arizona,cdp,FALSE,04009,Graham
+0408920,Cactus Flats,Cactus Flats,AZ,Arizona,cdp,FALSE,04009,Graham
+0408990,Cactus Forest,Cactus Forest,AZ,Arizona,cdp,FALSE,04021,Pinal
+0409340,Cameron,Cameron,AZ,Arizona,cdp,FALSE,04005,Coconino
+0409580,Campo Bonito,Campo Bonito,AZ,Arizona,cdp,FALSE,04021,Pinal
+0409690,Camp Verde,Camp Verde,AZ,Arizona,town,TRUE,04025,Yavapai
+0409900,Cane Beds,Cane Beds,AZ,Arizona,cdp,FALSE,04015,Mohave
+0410040,Canyon Day,Canyon Day,AZ,Arizona,cdp,FALSE,04007,Gila
+0410180,Carefree,Carefree,AZ,Arizona,town,TRUE,04013,Maricopa
+0410320,Carrizo,Carrizo,AZ,Arizona,cdp,FALSE,04007,Gila
+0410460,Casa Blanca,Casa Blanca,AZ,Arizona,cdp,FALSE,04021,Pinal
+0410530,Casa Grande,Casa Grande,AZ,Arizona,city,TRUE,04021,Pinal
+0410670,Casas Adobes,Casas Adobes,AZ,Arizona,cdp,FALSE,04019,Pima
+0411160,Catalina,Catalina,AZ,Arizona,cdp,FALSE,04019,Pima
+0411230,Catalina Foothills,Catalina Foothills,AZ,Arizona,cdp,FALSE,04019,Pima
+0411300,Cave Creek,Cave Creek,AZ,Arizona,town,TRUE,04013,Maricopa
+0411370,Cedar Creek,Cedar Creek,AZ,Arizona,cdp,FALSE,04007,Gila
+0411500,Centennial Park,Centennial Park,AZ,Arizona,cdp,FALSE,04015,Mohave
+0411580,Central,Central,AZ,Arizona,cdp,FALSE,04009,Graham
+0411720,Central Heights-Midland City,Central Heights-Midland City,AZ,Arizona,cdp,FALSE,04007,Gila
+0412000,Chandler,Chandler,AZ,Arizona,city,TRUE,04013,Maricopa
+0412150,Charco,Charco,AZ,Arizona,cdp,FALSE,04019,Pima
+0412560,Chiawuli Tak,Chiawuli Tak,AZ,Arizona,cdp,FALSE,04019,Pima
+0412630,Chilchinbito,Chilchinbito,AZ,Arizona,cdp,FALSE,04017,Navajo
+0412770,Chinle,Chinle,AZ,Arizona,cdp,FALSE,04001,Apache
+0412840,Chino Valley,Chino Valley,AZ,Arizona,town,TRUE,04025,Yavapai
+0412910,Chloride,Chloride,AZ,Arizona,cdp,FALSE,04015,Mohave
+0413140,Christopher Creek,Christopher Creek,AZ,Arizona,cdp,FALSE,04007,Gila
+0413190,Chuichu,Chuichu,AZ,Arizona,cdp,FALSE,04021,Pinal
+0413400,Cibecue,Cibecue,AZ,Arizona,cdp,FALSE,04017,Navajo
+0413470,Cibola,Cibola,AZ,Arizona,cdp,FALSE,04012,La Paz
+0413540,Cienega Springs,Cienega Springs,AZ,Arizona,cdp,FALSE,04012,La Paz
+0413610,Circle City,Circle City,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0413820,Citrus Park,Citrus Park,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0413850,Clacks Canyon,Clacks Canyon,AZ,Arizona,cdp,FALSE,04015,Mohave
+0413890,Clarkdale,Clarkdale,AZ,Arizona,town,TRUE,04025,Yavapai
+0413960,Claypool,Claypool,AZ,Arizona,cdp,FALSE,04007,Gila
+0414030,Clay Springs,Clay Springs,AZ,Arizona,cdp,FALSE,04017,Navajo
+0414380,Clifton,Clifton,AZ,Arizona,town,TRUE,04011,Greenlee
+0414870,Colorado City,Colorado City,AZ,Arizona,town,TRUE,04015,Mohave
+0415080,Comobabi,Comobabi,AZ,Arizona,cdp,FALSE,04019,Pima
+0415150,Concho,Concho,AZ,Arizona,cdp,FALSE,04001,Apache
+0415220,Congress,Congress,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0415500,Coolidge,Coolidge,AZ,Arizona,city,TRUE,04021,Pinal
+0415600,Copper Hill,Copper Hill,AZ,Arizona,cdp,FALSE,04007,Gila
+0415765,Cordes Lakes,Cordes Lakes,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0415850,Cornfields,Cornfields,AZ,Arizona,cdp,FALSE,04001,Apache
+0415920,Cornville,Cornville,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0416030,Corona de Tucson,Corona de Tucson,AZ,Arizona,cdp,FALSE,04019,Pima
+0416360,Cottonwood,Cottonwood,AZ,Arizona,cdp,FALSE,04001,Apache
+0416410,Cottonwood,Cottonwood,AZ,Arizona,city,TRUE,04025,Yavapai
+0416830,Cowlic,Cowlic,AZ,Arizona,cdp,FALSE,04019,Pima
+0417460,Crozier,Crozier,AZ,Arizona,cdp,FALSE,04015,Mohave
+0417500,Crystal Beach,Crystal Beach,AZ,Arizona,cdp,FALSE,04015,Mohave
+0417810,Cutter,Cutter,AZ,Arizona,cdp,FALSE,04007,Gila
+0418160,Dateland,Dateland,AZ,Arizona,cdp,FALSE,04027,Yuma
+0418448,Deer Creek,Deer Creek,AZ,Arizona,cdp,FALSE,04007,Gila
+0418490,Del Muerto,Del Muerto,AZ,Arizona,cdp,FALSE,04001,Apache
+0418580,Dennehotso,Dennehotso,AZ,Arizona,cdp,FALSE,04001,Apache
+0418740,Desert Hills,Desert Hills,AZ,Arizona,cdp,FALSE,04015,Mohave
+0419145,Dewey-Humboldt,Dewey-Humboldt,AZ,Arizona,town,TRUE,04025,Yavapai
+0419280,Dilkon,Dilkon,AZ,Arizona,cdp,FALSE,04017,Navajo
+0419630,Dolan Springs,Dolan Springs,AZ,Arizona,cdp,FALSE,04015,Mohave
+0419740,Doney Park,Doney Park,AZ,Arizona,cdp,FALSE,04005,Coconino
+0419790,Donovan Estates,Donovan Estates,AZ,Arizona,cdp,FALSE,04027,Yuma
+0420050,Douglas,Douglas,AZ,Arizona,city,TRUE,04003,Cochise
+0420330,Dragoon,Dragoon,AZ,Arizona,cdp,FALSE,04003,Cochise
+0420540,Drexel Heights,Drexel Heights,AZ,Arizona,cdp,FALSE,04019,Pima
+0420560,Dripping Springs,Dripping Springs,AZ,Arizona,cdp,FALSE,04007,Gila
+0420570,Drysdale,Drysdale,AZ,Arizona,cdp,FALSE,04027,Yuma
+0420680,Dudleyville,Dudleyville,AZ,Arizona,cdp,FALSE,04021,Pinal
+0420750,Duncan,Duncan,AZ,Arizona,town,TRUE,04011,Greenlee
+0420960,Eagar,Eagar,AZ,Arizona,town,TRUE,04001,Apache
+0421310,East Fork,East Fork,AZ,Arizona,cdp,FALSE,04017,Navajo
+0421410,East Globe,East Globe,AZ,Arizona,cdp,FALSE,04007,Gila
+0421545,East Verde Estates,East Verde Estates,AZ,Arizona,cdp,FALSE,04007,Gila
+0421800,Ehrenberg,Ehrenberg,AZ,Arizona,cdp,FALSE,04012,La Paz
+0421900,El Capitan,El Capitan,AZ,Arizona,cdp,FALSE,04007,Gila
+0421980,Elephant Head,Elephant Head,AZ,Arizona,cdp,FALSE,04019,Pima
+0422080,Elfrida,Elfrida,AZ,Arizona,cdp,FALSE,04003,Cochise
+0422150,Elgin,Elgin,AZ,Arizona,cdp,FALSE,04023,Santa Cruz
+0422220,El Mirage,El Mirage,AZ,Arizona,city,TRUE,04013,Maricopa
+0422360,Eloy,Eloy,AZ,Arizona,city,TRUE,04021,Pinal
+0422400,El Prado Estates,El Prado Estates,AZ,Arizona,cdp,FALSE,04027,Yuma
+0423512,First Mesa,First Mesa,AZ,Arizona,cdp,FALSE,04017,Navajo
+0423620,Flagstaff,Flagstaff,AZ,Arizona,city,TRUE,04005,Coconino
+0423760,Florence,Florence,AZ,Arizona,town,TRUE,04021,Pinal
+0423955,Flowing Springs,Flowing Springs,AZ,Arizona,cdp,FALSE,04007,Gila
+0423960,Flowing Wells,Flowing Wells,AZ,Arizona,cdp,FALSE,04019,Pima
+0424100,Forest Lakes,Forest Lakes,AZ,Arizona,cdp,FALSE,04005,Coconino
+0424250,Fort Apache,Fort Apache,AZ,Arizona,cdp,FALSE,04017,Navajo
+0424460,Fort Defiance,Fort Defiance,AZ,Arizona,cdp,FALSE,04001,Apache
+0424895,Fort Mohave,Fort Mohave,AZ,Arizona,cdp,FALSE,04015,Mohave
+0424950,Fort Thomas,Fort Thomas,AZ,Arizona,cdp,FALSE,04009,Graham
+0425030,Fortuna Foothills,Fortuna Foothills,AZ,Arizona,cdp,FALSE,04027,Yuma
+0425045,Fort Valley,Fort Valley,AZ,Arizona,cdp,FALSE,04005,Coconino
+0425300,Fountain Hills,Fountain Hills,AZ,Arizona,town,TRUE,04013,Maricopa
+0425650,Franklin,Franklin,AZ,Arizona,cdp,FALSE,04011,Greenlee
+0425720,Fredonia,Fredonia,AZ,Arizona,town,TRUE,04005,Coconino
+0425735,Freedom Acres,Freedom Acres,AZ,Arizona,cdp,FALSE,04007,Gila
+0426070,Gadsden,Gadsden,AZ,Arizona,cdp,FALSE,04027,Yuma
+0426210,Ganado,Ganado,AZ,Arizona,cdp,FALSE,04001,Apache
+0426780,Geronimo Estates,Geronimo Estates,AZ,Arizona,cdp,FALSE,04007,Gila
+0427050,Gila Bend,Gila Bend,AZ,Arizona,town,TRUE,04013,Maricopa
+0427260,Gila Crossing,Gila Crossing,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0427400,Gilbert,Gilbert,AZ,Arizona,town,TRUE,04013,Maricopa
+0427540,Gisela,Gisela,AZ,Arizona,cdp,FALSE,04007,Gila
+0427820,Glendale,Glendale,AZ,Arizona,city,TRUE,04013,Maricopa
+0428030,Globe,Globe,AZ,Arizona,city,TRUE,04007,Gila
+0428140,Gold Canyon,Gold Canyon,AZ,Arizona,cdp,FALSE,04021,Pinal
+0428190,Golden Shores,Golden Shores,AZ,Arizona,cdp,FALSE,04015,Mohave
+0428195,Golden Valley,Golden Valley,AZ,Arizona,cdp,FALSE,04015,Mohave
+0428380,Goodyear,Goodyear,AZ,Arizona,city,TRUE,04013,Maricopa
+0428465,Goodyear Village,Goodyear Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0428981,Grand Canyon Village,Grand Canyon Village,AZ,Arizona,cdp,FALSE,04005,Coconino
+0428985,Grand Canyon West,Grand Canyon West,AZ,Arizona,cdp,FALSE,04015,Mohave
+0429430,Greasewood,Greasewood,AZ,Arizona,cdp,FALSE,04017,Navajo
+0429603,Greenehaven,Greenehaven,AZ,Arizona,cdp,FALSE,04005,Coconino
+0429710,Green Valley,Green Valley,AZ,Arizona,cdp,FALSE,04019,Pima
+0429850,Greer,Greer,AZ,Arizona,cdp,FALSE,04001,Apache
+0430270,Guadalupe,Guadalupe,AZ,Arizona,town,TRUE,04013,Maricopa
+0430550,Gu Oidak,Gu Oidak,AZ,Arizona,cdp,FALSE,04019,Pima
+0430830,Hackberry,Hackberry,AZ,Arizona,cdp,FALSE,04015,Mohave
+0430840,Haigler Creek,Haigler Creek,AZ,Arizona,cdp,FALSE,04007,Gila
+0430850,Haivana Nakya,Haivana Nakya,AZ,Arizona,cdp,FALSE,04019,Pima
+0431182,Hard Rock,Hard Rock,AZ,Arizona,cdp,FALSE,04017,Navajo
+0432020,Hayden,Hayden,AZ,Arizona,town,TRUE,04007,Gila
+0432310,Heber-Overgaard,Heber-Overgaard,AZ,Arizona,cdp,FALSE,04017,Navajo
+0433280,Holbrook,Holbrook,AZ,Arizona,city,TRUE,04017,Navajo
+0433440,Hondah,Hondah,AZ,Arizona,cdp,FALSE,04017,Navajo
+0433945,Hotevilla-Bacavi,Hotevilla-Bacavi,AZ,Arizona,cdp,FALSE,04017,Navajo
+0433980,Houck,Houck,AZ,Arizona,cdp,FALSE,04001,Apache
+0434120,Huachuca City,Huachuca City,AZ,Arizona,town,TRUE,04003,Cochise
+0434700,Hunter Creek,Hunter Creek,AZ,Arizona,cdp,FALSE,04007,Gila
+0434980,Icehouse Canyon,Icehouse Canyon,AZ,Arizona,cdp,FALSE,04007,Gila
+0435310,Indian Wells,Indian Wells,AZ,Arizona,cdp,FALSE,04017,Navajo
+0436010,Jakes Corner,Jakes Corner,AZ,Arizona,cdp,FALSE,04007,Gila
+0436150,Jeddito,Jeddito,AZ,Arizona,cdp,FALSE,04017,Navajo
+0436290,Jerome,Jerome,AZ,Arizona,town,TRUE,04025,Yavapai
+0436430,Joseph City,Joseph City,AZ,Arizona,cdp,FALSE,04017,Navajo
+0436440,J-Six Ranchettes,J-Six Ranchettes,AZ,Arizona,cdp,FALSE,04019,Pima
+0436475,Kachina Village,Kachina Village,AZ,Arizona,cdp,FALSE,04005,Coconino
+0436500,Kaibab,Kaibab,AZ,Arizona,cdp,FALSE,04015,Mohave
+0436535,Kaibab Estates West,Kaibab Estates West,AZ,Arizona,cdp,FALSE,04005,Coconino
+0436640,Kaibito,Kaibito,AZ,Arizona,cdp,FALSE,04005,Coconino
+0436780,Kaka,Kaka,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0436920,Katherine,Katherine,AZ,Arizona,cdp,FALSE,04015,Mohave
+0436990,Kayenta,Kayenta,AZ,Arizona,cdp,FALSE,04017,Navajo
+0437130,Keams Canyon,Keams Canyon,AZ,Arizona,cdp,FALSE,04017,Navajo
+0437200,Kearny,Kearny,AZ,Arizona,town,TRUE,04021,Pinal
+0437620,Kingman,Kingman,AZ,Arizona,city,TRUE,04015,Mohave
+0437935,Kino Springs,Kino Springs,AZ,Arizona,cdp,FALSE,04023,Santa Cruz
+0438250,Klagetoh,Klagetoh,AZ,Arizona,cdp,FALSE,04001,Apache
+0438290,Kleindale,Kleindale,AZ,Arizona,cdp,FALSE,04019,Pima
+0438530,Kohatk,Kohatk,AZ,Arizona,cdp,FALSE,04021,Pinal
+0438600,Kohls Ranch,Kohls Ranch,AZ,Arizona,cdp,FALSE,04007,Gila
+0438655,Komatke,Komatke,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0438950,Ko Vaya,Ko Vaya,AZ,Arizona,cdp,FALSE,04019,Pima
+0439100,Kykotsmovi Village,Kykotsmovi Village,AZ,Arizona,cdp,FALSE,04017,Navajo
+0439370,Lake Havasu City,Lake Havasu City,AZ,Arizona,city,TRUE,04015,Mohave
+0439720,Lake Montezuma,Lake Montezuma,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0439790,Lake of the Woods,Lake of the Woods,AZ,Arizona,cdp,FALSE,04017,Navajo
+0440160,La Paz Valley,La Paz Valley,AZ,Arizona,cdp,FALSE,04012,La Paz
+0440400,Lazy Y U,Lazy Y U,AZ,Arizona,cdp,FALSE,04015,Mohave
+0440415,LeChee,LeChee,AZ,Arizona,cdp,FALSE,04005,Coconino
+0440630,Leupp,Leupp,AZ,Arizona,cdp,FALSE,04005,Coconino
+0441085,Linden,Linden,AZ,Arizona,cdp,FALSE,04017,Navajo
+0441330,Litchfield Park,Litchfield Park,AZ,Arizona,city,TRUE,04013,Maricopa
+0441470,Littlefield,Littlefield,AZ,Arizona,cdp,FALSE,04015,Mohave
+0442460,Lower Santan Village,Lower Santan Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0442590,Low Mountain,Low Mountain,AZ,Arizona,cdp,FALSE,04017,Navajo
+0442660,Lukachukai,Lukachukai,AZ,Arizona,cdp,FALSE,04001,Apache
+0442940,Lupton,Lupton,AZ,Arizona,cdp,FALSE,04001,Apache
+0443150,McConnico,McConnico,AZ,Arizona,cdp,FALSE,04015,Mohave
+0443430,McNary,McNary,AZ,Arizona,cdp,FALSE,04001,Apache
+0443570,McNeal,McNeal,AZ,Arizona,cdp,FALSE,04003,Cochise
+0443920,Maish Vaya,Maish Vaya,AZ,Arizona,cdp,FALSE,04019,Pima
+0443990,Mammoth,Mammoth,AZ,Arizona,town,TRUE,04021,Pinal
+0444200,Many Farms,Many Farms,AZ,Arizona,cdp,FALSE,04001,Apache
+0444270,Marana,Marana,AZ,Arizona,town,TRUE,04019,Pima
+0444410,Maricopa,Maricopa,AZ,Arizona,city,TRUE,04021,Pinal
+0444450,Maricopa Colony,Maricopa Colony,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0444830,Martinez Lake,Martinez Lake,AZ,Arizona,cdp,FALSE,04027,Yuma
+0445180,Mayer,Mayer,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0445275,Mead Ranch,Mead Ranch,AZ,Arizona,cdp,FALSE,04007,Gila
+0445285,Meadview,Meadview,AZ,Arizona,cdp,FALSE,04015,Mohave
+0446000,Mesa,Mesa,AZ,Arizona,city,TRUE,04013,Maricopa
+0446005,Mesa del Caballo,Mesa del Caballo,AZ,Arizona,cdp,FALSE,04007,Gila
+0446070,Mescal,Mescal,AZ,Arizona,cdp,FALSE,04003,Cochise
+0446087,Mesquite Creek,Mesquite Creek,AZ,Arizona,cdp,FALSE,04015,Mohave
+0446350,Miami,Miami,AZ,Arizona,town,TRUE,04007,Gila
+0446840,Miracle Valley,Miracle Valley,AZ,Arizona,cdp,FALSE,04003,Cochise
+0447190,Moccasin,Moccasin,AZ,Arizona,cdp,FALSE,04015,Mohave
+0447330,Moenkopi,Moenkopi,AZ,Arizona,cdp,FALSE,04005,Coconino
+0447400,Mohave Valley,Mohave Valley,AZ,Arizona,cdp,FALSE,04015,Mohave
+0447495,Mojave Ranch Estates,Mojave Ranch Estates,AZ,Arizona,cdp,FALSE,04015,Mohave
+0447610,Morenci,Morenci,AZ,Arizona,cdp,FALSE,04011,Greenlee
+0447680,Mormon Lake,Mormon Lake,AZ,Arizona,cdp,FALSE,04005,Coconino
+0447750,Morristown,Morristown,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0447820,Mountainaire,Mountainaire,AZ,Arizona,cdp,FALSE,04005,Coconino
+0447925,Mountain View Ranches,Mountain View Ranches,AZ,Arizona,cdp,FALSE,04005,Coconino
+0448170,Munds Park,Munds Park,AZ,Arizona,cdp,FALSE,04005,Coconino
+0448310,Naco,Naco,AZ,Arizona,cdp,FALSE,04003,Cochise
+0449010,Nazlini,Nazlini,AZ,Arizona,cdp,FALSE,04001,Apache
+0449100,Nelson,Nelson,AZ,Arizona,cdp,FALSE,04019,Pima
+0449270,New Kingman-Butler,New Kingman-Butler,AZ,Arizona,cdp,FALSE,04015,Mohave
+0449360,New River,New River,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0449640,Nogales,Nogales,AZ,Arizona,city,TRUE,04023,Santa Cruz
+0449710,Nolic,Nolic,AZ,Arizona,cdp,FALSE,04019,Pima
+0450000,North Fork,North Fork,AZ,Arizona,cdp,FALSE,04017,Navajo
+0450340,Nutrioso,Nutrioso,AZ,Arizona,cdp,FALSE,04001,Apache
+0450362,Oak Creek Canyon,Oak Creek Canyon,AZ,Arizona,cdp,FALSE,04005,Coconino
+0450480,Oak Springs,Oak Springs,AZ,Arizona,cdp,FALSE,04001,Apache
+0450620,Oatman,Oatman,AZ,Arizona,cdp,FALSE,04015,Mohave
+0451142,Oljato-Monument Valley,Oljato-Monument Valley,AZ,Arizona,cdp,FALSE,04017,Navajo
+0451180,Oracle,Oracle,AZ,Arizona,cdp,FALSE,04021,Pinal
+0451465,Orange Grove Mobile Manor,Orange Grove Mobile Manor,AZ,Arizona,cdp,FALSE,04027,Yuma
+0451600,Oro Valley,Oro Valley,AZ,Arizona,town,TRUE,04019,Pima
+0451775,Oxbow Estates,Oxbow Estates,AZ,Arizona,cdp,FALSE,04007,Gila
+0451800,Padre Ranchitos,Padre Ranchitos,AZ,Arizona,cdp,FALSE,04027,Yuma
+0451810,Page,Page,AZ,Arizona,city,TRUE,04005,Coconino
+0452230,Palominas,Palominas,AZ,Arizona,cdp,FALSE,04003,Cochise
+0452930,Paradise Valley,Paradise Valley,AZ,Arizona,town,TRUE,04013,Maricopa
+0453070,Parker,Parker,AZ,Arizona,town,TRUE,04012,La Paz
+0453210,Parker Strip,Parker Strip,AZ,Arizona,cdp,FALSE,04012,La Paz
+0453350,Parks,Parks,AZ,Arizona,cdp,FALSE,04005,Coconino
+0453490,Patagonia,Patagonia,AZ,Arizona,town,TRUE,04023,Santa Cruz
+0453560,Paulden,Paulden,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0453700,Payson,Payson,AZ,Arizona,town,TRUE,04007,Gila
+0453770,Peach Springs,Peach Springs,AZ,Arizona,cdp,FALSE,04015,Mohave
+0453910,Peeples Valley,Peeples Valley,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0454050,Peoria,Peoria,AZ,Arizona,city,TRUE,04013,Maricopa
+0454190,Peridot,Peridot,AZ,Arizona,cdp,FALSE,04007,Gila
+0455000,Phoenix,Phoenix,AZ,Arizona,city,TRUE,04013,Maricopa
+0455210,Picacho,Picacho,AZ,Arizona,cdp,FALSE,04021,Pinal
+0455300,Picture Rocks,Picture Rocks,AZ,Arizona,cdp,FALSE,04019,Pima
+0455560,Pima,Pima,AZ,Arizona,town,TRUE,04009,Graham
+0455630,Pinal,Pinal,AZ,Arizona,cdp,FALSE,04007,Gila
+0455700,Pine,Pine,AZ,Arizona,cdp,FALSE,04007,Gila
+0455840,Pinedale,Pinedale,AZ,Arizona,cdp,FALSE,04017,Navajo
+0455845,Pine Lake,Pine Lake,AZ,Arizona,cdp,FALSE,04015,Mohave
+0455880,Pinetop Country Club,Pinetop Country Club,AZ,Arizona,cdp,FALSE,04017,Navajo
+0455980,Pinetop-Lakeside,Pinetop-Lakeside,AZ,Arizona,town,TRUE,04017,Navajo
+0455983,Pinion Pines,Pinion Pines,AZ,Arizona,cdp,FALSE,04015,Mohave
+0456120,Pinon,Pinon,AZ,Arizona,cdp,FALSE,04017,Navajo
+0456400,Pirtleville,Pirtleville,AZ,Arizona,cdp,FALSE,04003,Cochise
+0456470,Pisinemo,Pisinemo,AZ,Arizona,cdp,FALSE,04019,Pima
+0457170,Poston,Poston,AZ,Arizona,cdp,FALSE,04012,La Paz
+0457380,Prescott,Prescott,AZ,Arizona,city,TRUE,04025,Yavapai
+0457450,Prescott Valley,Prescott Valley,AZ,Arizona,town,TRUE,04025,Yavapai
+0458010,Quartzsite,Quartzsite,AZ,Arizona,town,TRUE,04012,La Paz
+0458150,Queen Creek,Queen Creek,AZ,Arizona,town,TRUE,04013,Maricopa
+0458290,Queen Valley,Queen Valley,AZ,Arizona,cdp,FALSE,04021,Pinal
+0458620,Rainbow City,Rainbow City,AZ,Arizona,cdp,FALSE,04017,Navajo
+0458870,Rancho Mesa Verde,Rancho Mesa Verde,AZ,Arizona,cdp,FALSE,04027,Yuma
+0459372,Red Lake,Red Lake,AZ,Arizona,cdp,FALSE,04005,Coconino
+0459550,Red Mesa,Red Mesa,AZ,Arizona,cdp,FALSE,04001,Apache
+0459690,Red Rock,Red Rock,AZ,Arizona,cdp,FALSE,04001,Apache
+0459760,Red Rock,Red Rock,AZ,Arizona,cdp,FALSE,04021,Pinal
+0459900,Rillito,Rillito,AZ,Arizona,cdp,FALSE,04019,Pima
+0460120,Rincon Valley,Rincon Valley,AZ,Arizona,cdp,FALSE,04019,Pima
+0460180,Rio Rico,Rio Rico,AZ,Arizona,cdp,FALSE,04023,Santa Cruz
+0460250,Rio Verde,Rio Verde,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0460770,Rock House,Rock House,AZ,Arizona,cdp,FALSE,04007,Gila
+0460880,Rock Point,Rock Point,AZ,Arizona,cdp,FALSE,04001,Apache
+0461300,Roosevelt,Roosevelt,AZ,Arizona,cdp,FALSE,04007,Gila
+0461302,Roosevelt Estates,Roosevelt Estates,AZ,Arizona,cdp,FALSE,04007,Gila
+0461370,Rough Rock,Rough Rock,AZ,Arizona,cdp,FALSE,04001,Apache
+0461440,Round Rock,Round Rock,AZ,Arizona,cdp,FALSE,04001,Apache
+0461448,Round Valley,Round Valley,AZ,Arizona,cdp,FALSE,04007,Gila
+0461690,Rye,Rye,AZ,Arizona,cdp,FALSE,04007,Gila
+0461715,Sacate Village,Sacate Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0461720,Sacaton,Sacaton,AZ,Arizona,cdp,FALSE,04021,Pinal
+0461800,Sacaton Flats Village,Sacaton Flats Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0461940,Saddlebrooke,Saddlebrooke,AZ,Arizona,cdp,FALSE,04021,Pinal
+0462000,Safford,Safford,AZ,Arizona,city,TRUE,04009,Graham
+0462140,Sahuarita,Sahuarita,AZ,Arizona,town,TRUE,04019,Pima
+0462280,St. David,St. David,AZ,Arizona,cdp,FALSE,04003,Cochise
+0462350,St. Johns,St. Johns,AZ,Arizona,city,TRUE,04001,Apache
+0462362,St. Johns,St. Johns,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0462420,St. Michaels,St. Michaels,AZ,Arizona,cdp,FALSE,04001,Apache
+0462700,Salome,Salome,AZ,Arizona,cdp,FALSE,04012,La Paz
+0462910,San Carlos,San Carlos,AZ,Arizona,cdp,FALSE,04007,Gila
+0463050,Sanders,Sanders,AZ,Arizona,cdp,FALSE,04001,Apache
+0463260,San Jose,San Jose,AZ,Arizona,cdp,FALSE,04009,Graham
+0463470,San Luis,San Luis,AZ,Arizona,city,TRUE,04027,Yuma
+0463540,San Manuel,San Manuel,AZ,Arizona,cdp,FALSE,04021,Pinal
+0463610,San Miguel,San Miguel,AZ,Arizona,cdp,FALSE,04019,Pima
+0463820,San Simon,San Simon,AZ,Arizona,cdp,FALSE,04003,Cochise
+0463960,Santa Cruz,Santa Cruz,AZ,Arizona,cdp,FALSE,04021,Pinal
+0464210,San Tan Valley,San Tan Valley,AZ,Arizona,cdp,FALSE,04021,Pinal
+0464310,Santa Rosa,Santa Rosa,AZ,Arizona,cdp,FALSE,04019,Pima
+0464590,Sawmill,Sawmill,AZ,Arizona,cdp,FALSE,04001,Apache
+0464650,Scenic,Scenic,AZ,Arizona,cdp,FALSE,04015,Mohave
+0465000,Scottsdale,Scottsdale,AZ,Arizona,city,TRUE,04013,Maricopa
+0465167,Seba Dalkai,Seba Dalkai,AZ,Arizona,cdp,FALSE,04017,Navajo
+0465280,Second Mesa,Second Mesa,AZ,Arizona,cdp,FALSE,04017,Navajo
+0465350,Sedona,Sedona,AZ,Arizona,city,TRUE,04025,Yavapai
+0465400,Sehili,Sehili,AZ,Arizona,cdp,FALSE,04001,Apache
+0465420,Seligman,Seligman,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0465490,Sells,Sells,AZ,Arizona,cdp,FALSE,04019,Pima
+0465780,Seven Mile,Seven Mile,AZ,Arizona,cdp,FALSE,04017,Navajo
+0466190,Shongopovi,Shongopovi,AZ,Arizona,cdp,FALSE,04017,Navajo
+0466260,Shonto,Shonto,AZ,Arizona,cdp,FALSE,04017,Navajo
+0466470,Show Low,Show Low,AZ,Arizona,city,TRUE,04017,Navajo
+0466540,Shumway,Shumway,AZ,Arizona,cdp,FALSE,04017,Navajo
+0466820,Sierra Vista,Sierra Vista,AZ,Arizona,city,TRUE,04003,Cochise
+0466845,Sierra Vista Southeast,Sierra Vista Southeast,AZ,Arizona,cdp,FALSE,04003,Cochise
+0467295,Six Shooter Canyon,Six Shooter Canyon,AZ,Arizona,cdp,FALSE,04007,Gila
+0467800,Snowflake,Snowflake,AZ,Arizona,town,TRUE,04017,Navajo
+0467920,So-Hi,So-Hi,AZ,Arizona,cdp,FALSE,04015,Mohave
+0468010,Solomon,Solomon,AZ,Arizona,cdp,FALSE,04009,Graham
+0468080,Somerton,Somerton,AZ,Arizona,city,TRUE,04027,Yuma
+0468220,Sonoita,Sonoita,AZ,Arizona,cdp,FALSE,04023,Santa Cruz
+0468670,South Komelik,South Komelik,AZ,Arizona,cdp,FALSE,04019,Pima
+0468850,South Tucson,South Tucson,AZ,Arizona,city,TRUE,04019,Pima
+0468990,Springerville,Springerville,AZ,Arizona,town,TRUE,04001,Apache
+0469060,Spring Valley,Spring Valley,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0469130,Stanfield,Stanfield,AZ,Arizona,cdp,FALSE,04021,Pinal
+0469480,Star Valley,Star Valley,AZ,Arizona,town,TRUE,04007,Gila
+0469585,Steamboat,Steamboat,AZ,Arizona,cdp,FALSE,04001,Apache
+0469872,Stotonic Village,Stotonic Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0470040,Strawberry,Strawberry,AZ,Arizona,cdp,FALSE,04007,Gila
+0470175,Summerhaven,Summerhaven,AZ,Arizona,cdp,FALSE,04019,Pima
+0470240,Summit,Summit,AZ,Arizona,cdp,FALSE,04019,Pima
+0470320,Sun City,Sun City,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0470355,Sun City West,Sun City West,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0470460,Sunizona,Sunizona,AZ,Arizona,cdp,FALSE,04003,Cochise
+0470530,Sun Lakes,Sun Lakes,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0471020,Sunsites,Sunsites,AZ,Arizona,cdp,FALSE,04003,Cochise
+0471160,Sun Valley,Sun Valley,AZ,Arizona,cdp,FALSE,04017,Navajo
+0471220,Sunwest,Sunwest,AZ,Arizona,cdp,FALSE,04012,La Paz
+0471230,Supai,Supai,AZ,Arizona,cdp,FALSE,04005,Coconino
+0471300,Superior,Superior,AZ,Arizona,town,TRUE,04021,Pinal
+0471510,Surprise,Surprise,AZ,Arizona,city,TRUE,04013,Maricopa
+0471642,Sweet Water Village,Sweet Water Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0471650,Swift Trail Junction,Swift Trail Junction,AZ,Arizona,cdp,FALSE,04009,Graham
+0471790,Tacna,Tacna,AZ,Arizona,cdp,FALSE,04027,Yuma
+0472000,Tanque Verde,Tanque Verde,AZ,Arizona,cdp,FALSE,04019,Pima
+0472280,Tat Momoli,Tat Momoli,AZ,Arizona,cdp,FALSE,04021,Pinal
+0472420,Taylor,Taylor,AZ,Arizona,town,TRUE,04017,Navajo
+0472560,Teec Nos Pos,Teec Nos Pos,AZ,Arizona,cdp,FALSE,04001,Apache
+0472630,Tees Toh,Tees Toh,AZ,Arizona,cdp,FALSE,04017,Navajo
+0473000,Tempe,Tempe,AZ,Arizona,city,TRUE,04013,Maricopa
+0473420,Thatcher,Thatcher,AZ,Arizona,town,TRUE,04009,Graham
+0473490,Theba,Theba,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0473700,Three Points,Three Points,AZ,Arizona,cdp,FALSE,04019,Pima
+0473890,Timberline-Fernwood,Timberline-Fernwood,AZ,Arizona,cdp,FALSE,04005,Coconino
+0474120,Tolani Lake,Tolani Lake,AZ,Arizona,cdp,FALSE,04005,Coconino
+0474190,Tolleson,Tolleson,AZ,Arizona,city,TRUE,04013,Maricopa
+0474400,Tombstone,Tombstone,AZ,Arizona,city,TRUE,04003,Cochise
+0474470,Tonalea,Tonalea,AZ,Arizona,cdp,FALSE,04005,Coconino
+0474540,Tonopah,Tonopah,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0474610,Tonto Basin,Tonto Basin,AZ,Arizona,cdp,FALSE,04007,Gila
+0474665,Tonto Village,Tonto Village,AZ,Arizona,cdp,FALSE,04007,Gila
+0474680,Topawa,Topawa,AZ,Arizona,cdp,FALSE,04019,Pima
+0474750,Topock,Topock,AZ,Arizona,cdp,FALSE,04015,Mohave
+0474820,Top-of-the-World,Top-of-the-World,AZ,Arizona,cdp,FALSE,04021,Pinal
+0475310,Toyei,Toyei,AZ,Arizona,cdp,FALSE,04001,Apache
+0475590,Truxton,Truxton,AZ,Arizona,cdp,FALSE,04015,Mohave
+0475660,Tsaile,Tsaile,AZ,Arizona,cdp,FALSE,04001,Apache
+0475940,Tubac,Tubac,AZ,Arizona,cdp,FALSE,04023,Santa Cruz
+0476010,Tuba City,Tuba City,AZ,Arizona,cdp,FALSE,04005,Coconino
+0477000,Tucson,Tucson,AZ,Arizona,city,TRUE,04019,Pima
+0477035,Tucson Estates,Tucson Estates,AZ,Arizona,cdp,FALSE,04019,Pima
+0477179,Tucson Mountains,Tucson Mountains,AZ,Arizona,cdp,FALSE,04019,Pima
+0477367,Tumacacori-Carmen,Tumacacori-Carmen,AZ,Arizona,cdp,FALSE,04023,Santa Cruz
+0477415,Turkey Creek,Turkey Creek,AZ,Arizona,cdp,FALSE,04017,Navajo
+0477490,Tusayan,Tusayan,AZ,Arizona,town,TRUE,04005,Coconino
+0478300,Upper Santan Village,Upper Santan Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0478400,Utting,Utting,AZ,Arizona,cdp,FALSE,04012,La Paz
+0478540,Vail,Vail,AZ,Arizona,cdp,FALSE,04019,Pima
+0478680,Vaiva Vo,Vaiva Vo,AZ,Arizona,cdp,FALSE,04021,Pinal
+0478760,Valencia West,Valencia West,AZ,Arizona,cdp,FALSE,04019,Pima
+0478820,Valentine,Valentine,AZ,Arizona,cdp,FALSE,04015,Mohave
+0478855,Valle,Valle,AZ,Arizona,cdp,FALSE,04005,Coconino
+0478865,Valle Vista,Valle Vista,AZ,Arizona,cdp,FALSE,04015,Mohave
+0479590,Ventana,Ventana,AZ,Arizona,cdp,FALSE,04019,Pima
+0479830,Verde Village,Verde Village,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0479870,Vernon,Vernon,AZ,Arizona,cdp,FALSE,04001,Apache
+0479940,Vicksburg,Vicksburg,AZ,Arizona,cdp,FALSE,04012,La Paz
+0480095,Village of Oak Creek (Big Park),Village of Oak Creek (Big Park),AZ,Arizona,cdp,FALSE,04025,Yavapai
+0480380,Wagon Wheel,Wagon Wheel,AZ,Arizona,cdp,FALSE,04017,Navajo
+0480430,Wahak Hotrontk,Wahak Hotrontk,AZ,Arizona,cdp,FALSE,04019,Pima
+0480790,Wall Lane,Wall Lane,AZ,Arizona,cdp,FALSE,04027,Yuma
+0480825,Walnut Creek,Walnut Creek,AZ,Arizona,cdp,FALSE,04015,Mohave
+0481175,Washington Park,Washington Park,AZ,Arizona,cdp,FALSE,04007,Gila
+0481480,Wellton,Wellton,AZ,Arizona,town,TRUE,04027,Yuma
+0481490,Wellton Hills,Wellton Hills,AZ,Arizona,cdp,FALSE,04027,Yuma
+0481550,Wenden,Wenden,AZ,Arizona,cdp,FALSE,04012,La Paz
+0482060,Wet Camp Village,Wet Camp Village,AZ,Arizona,cdp,FALSE,04021,Pinal
+0482120,Wheatfields,Wheatfields,AZ,Arizona,cdp,FALSE,04007,Gila
+0482156,Whetstone,Whetstone,AZ,Arizona,cdp,FALSE,04003,Cochise
+0482270,Whispering Pines,Whispering Pines,AZ,Arizona,cdp,FALSE,04007,Gila
+0482390,Whitecone,Whitecone,AZ,Arizona,cdp,FALSE,04017,Navajo
+0482425,White Hills,White Hills,AZ,Arizona,cdp,FALSE,04015,Mohave
+0482450,White Mountain Lake,White Mountain Lake,AZ,Arizona,cdp,FALSE,04017,Navajo
+0482530,Whiteriver,Whiteriver,AZ,Arizona,cdp,FALSE,04017,Navajo
+0482670,Why,Why,AZ,Arizona,cdp,FALSE,04019,Pima
+0482740,Wickenburg,Wickenburg,AZ,Arizona,town,TRUE,04013,Maricopa
+0482810,Wide Ruins,Wide Ruins,AZ,Arizona,cdp,FALSE,04001,Apache
+0482880,Wikieup,Wikieup,AZ,Arizona,cdp,FALSE,04015,Mohave
+0482950,Wilhoit,Wilhoit,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0483090,Willcox,Willcox,AZ,Arizona,city,TRUE,04003,Cochise
+0483160,Williams,Williams,AZ,Arizona,city,TRUE,04005,Coconino
+0483388,Williamson,Williamson,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0483475,Willow Canyon,Willow Canyon,AZ,Arizona,cdp,FALSE,04019,Pima
+0483570,Willow Valley,Willow Valley,AZ,Arizona,cdp,FALSE,04015,Mohave
+0483720,Window Rock,Window Rock,AZ,Arizona,cdp,FALSE,04001,Apache
+0483790,Winkelman,Winkelman,AZ,Arizona,town,TRUE,04021,Pinal
+0483930,Winslow,Winslow,AZ,Arizona,city,TRUE,04017,Navajo
+0483960,Winslow West,Winslow West,AZ,Arizona,cdp,FALSE,04017,Navajo
+0484000,Wintersburg,Wintersburg,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0484140,Wittmann,Wittmann,AZ,Arizona,cdp,FALSE,04013,Maricopa
+0484350,Woodruff,Woodruff,AZ,Arizona,cdp,FALSE,04017,Navajo
+0484980,Yarnell,Yarnell,AZ,Arizona,cdp,FALSE,04025,Yavapai
+0485260,York,York,AZ,Arizona,cdp,FALSE,04011,Greenlee
+0485330,Young,Young,AZ,Arizona,cdp,FALSE,04007,Gila
+0485400,Youngtown,Youngtown,AZ,Arizona,town,TRUE,04013,Maricopa
+0485470,Yucca,Yucca,AZ,Arizona,cdp,FALSE,04015,Mohave
+0485540,Yuma,Yuma,AZ,Arizona,city,TRUE,04027,Yuma
+0485680,Yuma Proving Ground,Yuma Proving Ground,AZ,Arizona,cdp,FALSE,04027,Yuma

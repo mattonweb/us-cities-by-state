@@ -1,0 +1,80 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+1001400,Arden,Arden,DE,Delaware,village,TRUE,10003,New Castle
+1001530,Ardencroft,Ardencroft,DE,Delaware,village,TRUE,10003,New Castle
+1001660,Ardentown,Ardentown,DE,Delaware,village,TRUE,10003,New Castle
+1004130,Bear,Bear,DE,Delaware,cdp,FALSE,10003,New Castle
+1004650,Bellefonte,Bellefonte,DE,Delaware,town,TRUE,10003,New Castle
+1005690,Bethany Beach,Bethany Beach,DE,Delaware,town,TRUE,10005,Sussex
+1005820,Bethel,Bethel,DE,Delaware,town,TRUE,10005,Sussex
+1006730,Blades,Blades,DE,Delaware,town,TRUE,10005,Sussex
+1007250,Bowers,Bowers,DE,Delaware,town,TRUE,10001,Kent
+1008680,Bridgeville,Bridgeville,DE,Delaware,town,TRUE,10005,Sussex
+1009850,Brookside,Brookside,DE,Delaware,cdp,FALSE,10003,New Castle
+1010760,Camden,Camden,DE,Delaware,town,TRUE,10001,Kent
+1014660,Cheswold,Cheswold,DE,Delaware,town,TRUE,10001,Kent
+1015310,Claymont,Claymont,DE,Delaware,cdp,FALSE,10003,New Castle
+1015440,Clayton,Clayton,DE,Delaware,town,TRUE,10001,Kent
+1018950,Dagsboro,Dagsboro,DE,Delaware,town,TRUE,10005,Sussex
+1019730,Delaware City,Delaware City,DE,Delaware,city,TRUE,10003,New Castle
+1020380,Delmar,Delmar,DE,Delaware,town,TRUE,10005,Sussex
+1020900,Dewey Beach,Dewey Beach,DE,Delaware,town,TRUE,10005,Sussex
+1021200,Dover,Dover,DE,Delaware,city,TRUE,10001,Kent
+1021387,Dover Base Housing,Dover Base Housing,DE,Delaware,cdp,FALSE,10001,Kent
+1023240,Edgemoor,Edgemoor,DE,Delaware,cdp,FALSE,10003,New Castle
+1024020,Ellendale,Ellendale,DE,Delaware,town,TRUE,10005,Sussex
+1024540,Elsmere,Elsmere,DE,Delaware,town,TRUE,10003,New Castle
+1025840,Farmington,Farmington,DE,Delaware,town,TRUE,10001,Kent
+1026620,Felton,Felton,DE,Delaware,town,TRUE,10001,Kent
+1026880,Fenwick Island,Fenwick Island,DE,Delaware,town,TRUE,10005,Sussex
+1028310,Frankford,Frankford,DE,Delaware,town,TRUE,10005,Sussex
+1028440,Frederica,Frederica,DE,Delaware,town,TRUE,10001,Kent
+1029090,Georgetown,Georgetown,DE,Delaware,town,TRUE,10005,Sussex
+1029350,Glasgow,Glasgow,DE,Delaware,cdp,FALSE,10003,New Castle
+1031430,Greenville,Greenville,DE,Delaware,cdp,FALSE,10003,New Castle
+1031560,Greenwood,Greenwood,DE,Delaware,town,TRUE,10005,Sussex
+1033120,Harrington,Harrington,DE,Delaware,city,TRUE,10001,Kent
+1033250,Hartly,Hartly,DE,Delaware,town,TRUE,10001,Kent
+1033900,Henlopen Acres,Henlopen Acres,DE,Delaware,town,TRUE,10005,Sussex
+1034810,Highland Acres,Highland Acres,DE,Delaware,cdp,FALSE,10001,Kent
+1035850,Hockessin,Hockessin,DE,Delaware,cdp,FALSE,10003,New Castle
+1036760,Houston,Houston,DE,Delaware,town,TRUE,10001,Kent
+1038710,Kent Acres,Kent Acres,DE,Delaware,cdp,FALSE,10001,Kent
+1039100,Kenton,Kenton,DE,Delaware,town,TRUE,10001,Kent
+1041310,Laurel,Laurel,DE,Delaware,town,TRUE,10005,Sussex
+1041700,Leipsic,Leipsic,DE,Delaware,town,TRUE,10001,Kent
+1041830,Lewes,Lewes,DE,Delaware,city,TRUE,10005,Sussex
+1042480,Lincoln,Lincoln,DE,Delaware,cdp,FALSE,10005,Sussex
+1042870,Little Creek,Little Creek,DE,Delaware,town,TRUE,10001,Kent
+1043245,Long Neck,Long Neck,DE,Delaware,cdp,FALSE,10005,Sussex
+1044430,Magnolia,Magnolia,DE,Delaware,town,TRUE,10001,Kent
+1047030,Middletown,Middletown,DE,Delaware,town,TRUE,10003,New Castle
+1047420,Milford,Milford,DE,Delaware,city,TRUE,10005,Sussex
+1047940,Millsboro,Millsboro,DE,Delaware,town,TRUE,10005,Sussex
+1048200,Millville,Millville,DE,Delaware,town,TRUE,10005,Sussex
+1048330,Milton,Milton,DE,Delaware,town,TRUE,10005,Sussex
+1050670,Newark,Newark,DE,Delaware,city,TRUE,10003,New Castle
+1050800,New Castle,New Castle,DE,Delaware,city,TRUE,10003,New Castle
+1051190,Newport,Newport,DE,Delaware,town,TRUE,10003,New Castle
+1052490,North Star,North Star,DE,Delaware,cdp,FALSE,10003,New Castle
+1053920,Ocean View,Ocean View,DE,Delaware,town,TRUE,10005,Sussex
+1054050,Odessa,Odessa,DE,Delaware,town,TRUE,10003,New Castle
+1056490,Pike Creek,Pike Creek,DE,Delaware,cdp,FALSE,10003,New Castle
+1056500,Pike Creek Valley,Pike Creek Valley,DE,Delaware,cdp,FALSE,10003,New Castle
+1058600,Port Penn,Port Penn,DE,Delaware,cdp,FALSE,10003,New Castle
+1060290,Rehoboth Beach,Rehoboth Beach,DE,Delaware,city,TRUE,10005,Sussex
+1061265,Rising Sun-Lebanon,Rising Sun-Lebanon,DE,Delaware,cdp,FALSE,10001,Kent
+1061480,Riverview,Riverview,DE,Delaware,cdp,FALSE,10001,Kent
+1061720,Rodney Village,Rodney Village,DE,Delaware,cdp,FALSE,10001,Kent
+1063800,St. Georges,St. Georges,DE,Delaware,cdp,FALSE,10003,New Castle
+1064320,Seaford,Seaford,DE,Delaware,city,TRUE,10005,Sussex
+1064840,Selbyville,Selbyville,DE,Delaware,town,TRUE,10005,Sussex
+1067050,Slaughter Beach,Slaughter Beach,DE,Delaware,town,TRUE,10005,Sussex
+1067310,Smyrna,Smyrna,DE,Delaware,town,TRUE,10001,Kent
+1067700,South Bethany,South Bethany,DE,Delaware,town,TRUE,10005,Sussex
+1072510,Townsend,Townsend,DE,Delaware,town,TRUE,10003,New Castle
+1074330,Viola,Viola,DE,Delaware,town,TRUE,10001,Kent
+1077580,Wilmington,Wilmington,DE,Delaware,city,TRUE,10003,New Castle
+1077840,Wilmington Manor,Wilmington Manor,DE,Delaware,cdp,FALSE,10003,New Castle
+1080830,Woodside,Woodside,DE,Delaware,town,TRUE,10001,Kent
+1080895,Woodside East,Woodside East,DE,Delaware,cdp,FALSE,10001,Kent
+1081350,Wyoming,Wyoming,DE,Delaware,town,TRUE,10001,Kent

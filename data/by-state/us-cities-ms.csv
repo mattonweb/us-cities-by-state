@@ -1,0 +1,428 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2800100,Abbeville,Abbeville,MS,Mississippi,town,TRUE,28071,Lafayette
+2800180,Aberdeen,Aberdeen,MS,Mississippi,city,TRUE,28095,Monroe
+2800300,Ackerman,Ackerman,MS,Mississippi,town,TRUE,28019,Choctaw
+2800460,Agricola,Agricola,MS,Mississippi,cdp,FALSE,28039,George
+2800680,Alcorn State University,Alcorn State University,MS,Mississippi,cdp,FALSE,28021,Claiborne
+2800820,Algoma,Algoma,MS,Mississippi,town,TRUE,28115,Pontotoc
+2800940,Alligator,Alligator,MS,Mississippi,town,TRUE,28011,Bolivar
+2801260,Amory,Amory,MS,Mississippi,city,TRUE,28095,Monroe
+2801500,Anguilla,Anguilla,MS,Mississippi,town,TRUE,28125,Sharkey
+2801820,Arcola,Arcola,MS,Mississippi,town,TRUE,28151,Washington
+2801940,Arkabutla,Arkabutla,MS,Mississippi,cdp,FALSE,28137,Tate
+2802060,Arnold Line,Arnold Line,MS,Mississippi,cdp,FALSE,28073,Lamar
+2802100,Artesia,Artesia,MS,Mississippi,town,TRUE,28087,Lowndes
+2802140,Ashland,Ashland,MS,Mississippi,town,TRUE,28009,Benton
+2802380,Austin,Austin,MS,Mississippi,cdp,FALSE,28143,Tunica
+2802700,Baldwyn,Baldwyn,MS,Mississippi,city,TRUE,28081,Lee
+2803580,Bassfield,Bassfield,MS,Mississippi,town,TRUE,28065,Jefferson Davis
+2803620,Batesville,Batesville,MS,Mississippi,city,TRUE,28107,Panola
+2803940,Baxterville,Baxterville,MS,Mississippi,cdp,FALSE,28073,Lamar
+2803980,Bay St. Louis,Bay St. Louis,MS,Mississippi,city,TRUE,28045,Hancock
+2804060,Bay Springs,Bay Springs,MS,Mississippi,city,TRUE,28061,Jasper
+2804500,Beaumont,Beaumont,MS,Mississippi,town,TRUE,28111,Perry
+2804540,Beauregard,Beauregard,MS,Mississippi,village,TRUE,28029,Copiah
+2804705,Beechwood,Beechwood,MS,Mississippi,cdp,FALSE,28149,Warren
+2805100,Belmont,Belmont,MS,Mississippi,town,TRUE,28141,Tishomingo
+2805140,Belzoni,Belzoni,MS,Mississippi,city,TRUE,28053,Humphreys
+2805180,Benndale,Benndale,MS,Mississippi,cdp,FALSE,28039,George
+2805220,Benoit,Benoit,MS,Mississippi,town,TRUE,28011,Bolivar
+2805340,Benton,Benton,MS,Mississippi,cdp,FALSE,28163,Yazoo
+2805380,Bentonia,Bentonia,MS,Mississippi,town,TRUE,28163,Yazoo
+2805780,Bethlehem,Bethlehem,MS,Mississippi,cdp,FALSE,28093,Marshall
+2805820,Beulah,Beulah,MS,Mississippi,town,TRUE,28011,Bolivar
+2806060,Big Creek,Big Creek,MS,Mississippi,village,TRUE,28013,Calhoun
+2806100,Biggersville,Biggersville,MS,Mississippi,cdp,FALSE,28003,Alcorn
+2806180,Big Point,Big Point,MS,Mississippi,cdp,FALSE,28059,Jackson
+2806220,Biloxi,Biloxi,MS,Mississippi,city,TRUE,28047,Harrison
+2807060,Blue Mountain,Blue Mountain,MS,Mississippi,town,TRUE,28139,Tippah
+2807100,Blue Springs,Blue Springs,MS,Mississippi,village,TRUE,28145,Union
+2807220,Bobo,Bobo,MS,Mississippi,cdp,FALSE,28027,Coahoma
+2807322,Bogue Chitto,Bogue Chitto,MS,Mississippi,cdp,FALSE,28085,Lincoln
+2807330,Bogue Chitto,Bogue Chitto,MS,Mississippi,cdp,FALSE,28099,Neshoba
+2807460,Bolivar,Bolivar,MS,Mississippi,cdp,FALSE,28011,Bolivar
+2807540,Bolton,Bolton,MS,Mississippi,town,TRUE,28049,Hinds
+2807620,Bond,Bond,MS,Mississippi,cdp,FALSE,28131,Stone
+2807780,Booneville,Booneville,MS,Mississippi,city,TRUE,28117,Prentiss
+2807900,Bovina,Bovina,MS,Mississippi,cdp,FALSE,28149,Warren
+2808180,Boyle,Boyle,MS,Mississippi,town,TRUE,28011,Bolivar
+2808300,Brandon,Brandon,MS,Mississippi,city,TRUE,28121,Rankin
+2808460,Braxton,Braxton,MS,Mississippi,village,TRUE,28127,Simpson
+2808655,Bridgetown,Bridgetown,MS,Mississippi,cdp,FALSE,28033,DeSoto
+2808820,Brookhaven,Brookhaven,MS,Mississippi,city,TRUE,28085,Lincoln
+2808980,Brooksville,Brooksville,MS,Mississippi,town,TRUE,28103,Noxubee
+2809180,Bruce,Bruce,MS,Mississippi,town,TRUE,28013,Calhoun
+2809380,Buckatunna,Buckatunna,MS,Mississippi,cdp,FALSE,28153,Wayne
+2809460,Bude,Bude,MS,Mississippi,town,TRUE,28037,Franklin
+2809820,Burnsville,Burnsville,MS,Mississippi,town,TRUE,28141,Tishomingo
+2810060,Byhalia,Byhalia,MS,Mississippi,town,TRUE,28093,Marshall
+2810140,Byram,Byram,MS,Mississippi,city,TRUE,28049,Hinds
+2810460,Caledonia,Caledonia,MS,Mississippi,town,TRUE,28087,Lowndes
+2810580,Calhoun City,Calhoun City,MS,Mississippi,town,TRUE,28013,Calhoun
+2811100,Canton,Canton,MS,Mississippi,city,TRUE,28089,Madison
+2811580,Carrollton,Carrollton,MS,Mississippi,town,TRUE,28015,Carroll
+2811780,Carthage,Carthage,MS,Mississippi,city,TRUE,28079,Leake
+2811820,Cary,Cary,MS,Mississippi,town,TRUE,28125,Sharkey
+2812740,Centreville,Centreville,MS,Mississippi,town,TRUE,28157,Wilkinson
+2812780,Chalybeate,Chalybeate,MS,Mississippi,cdp,FALSE,28139,Tippah
+2812900,Charleston,Charleston,MS,Mississippi,city,TRUE,28135,Tallahatchie
+2813580,Chunky,Chunky,MS,Mississippi,town,TRUE,28101,Newton
+2813700,Clara,Clara,MS,Mississippi,cdp,FALSE,28153,Wayne
+2813820,Clarksdale,Clarksdale,MS,Mississippi,city,TRUE,28027,Coahoma
+2814140,Cleary,Cleary,MS,Mississippi,cdp,FALSE,28121,Rankin
+2814260,Cleveland,Cleveland,MS,Mississippi,city,TRUE,28011,Bolivar
+2814420,Clinton,Clinton,MS,Mississippi,city,TRUE,28049,Hinds
+2814540,Cloverdale,Cloverdale,MS,Mississippi,cdp,FALSE,28001,Adams
+2814580,Coahoma,Coahoma,MS,Mississippi,town,TRUE,28027,Coahoma
+2814740,Coffeeville,Coffeeville,MS,Mississippi,town,TRUE,28161,Yalobusha
+2814900,Coldwater,Coldwater,MS,Mississippi,town,TRUE,28137,Tate
+2815140,Collins,Collins,MS,Mississippi,city,TRUE,28031,Covington
+2815180,Collinsville,Collinsville,MS,Mississippi,cdp,FALSE,28075,Lauderdale
+2815340,Columbia,Columbia,MS,Mississippi,city,TRUE,28091,Marion
+2815380,Columbus,Columbus,MS,Mississippi,city,TRUE,28087,Lowndes
+2815420,Columbus AFB,Columbus AFB,MS,Mississippi,cdp,FALSE,28087,Lowndes
+2815500,Como,Como,MS,Mississippi,town,TRUE,28107,Panola
+2815540,Conehatta,Conehatta,MS,Mississippi,cdp,FALSE,28101,Newton
+2815700,Corinth,Corinth,MS,Mississippi,city,TRUE,28003,Alcorn
+2815980,Courtland,Courtland,MS,Mississippi,town,TRUE,28107,Panola
+2816420,Crawford,Crawford,MS,Mississippi,town,TRUE,28087,Lowndes
+2816460,Crenshaw,Crenshaw,MS,Mississippi,town,TRUE,28107,Panola
+2816620,Crosby,Crosby,MS,Mississippi,town,TRUE,28157,Wilkinson
+2816940,Crowder,Crowder,MS,Mississippi,town,TRUE,28119,Quitman
+2816980,Cruger,Cruger,MS,Mississippi,town,TRUE,28051,Holmes
+2817060,Crystal Springs,Crystal Springs,MS,Mississippi,city,TRUE,28029,Copiah
+2817700,Darling,Darling,MS,Mississippi,cdp,FALSE,28119,Quitman
+2818180,Decatur,Decatur,MS,Mississippi,town,TRUE,28101,Newton
+2818340,De Kalb,De Kalb,MS,Mississippi,town,TRUE,28069,Kemper
+2818420,DeLisle,DeLisle,MS,Mississippi,cdp,FALSE,28047,Harrison
+2818500,Delta City,Delta City,MS,Mississippi,cdp,FALSE,28125,Sharkey
+2818700,Dennis,Dennis,MS,Mississippi,cdp,FALSE,28141,Tishomingo
+2818940,Derma,Derma,MS,Mississippi,town,TRUE,28013,Calhoun
+2818980,De Soto,De Soto,MS,Mississippi,cdp,FALSE,28023,Clarke
+2819100,Diamondhead,Diamondhead,MS,Mississippi,city,TRUE,28045,Hancock
+2819180,D'Iberville,D'Iberville,MS,Mississippi,city,TRUE,28047,Harrison
+2819340,D'Lo,D'Lo,MS,Mississippi,town,TRUE,28127,Simpson
+2819420,Doddsville,Doddsville,MS,Mississippi,town,TRUE,28133,Sunflower
+2820020,Drew,Drew,MS,Mississippi,city,TRUE,28133,Sunflower
+2820220,Dublin,Dublin,MS,Mississippi,cdp,FALSE,28027,Coahoma
+2820260,Duck Hill,Duck Hill,MS,Mississippi,town,TRUE,28097,Montgomery
+2820340,Dumas,Dumas,MS,Mississippi,town,TRUE,28139,Tippah
+2820380,Duncan,Duncan,MS,Mississippi,town,TRUE,28011,Bolivar
+2820420,Dundee,Dundee,MS,Mississippi,cdp,FALSE,28143,Tunica
+2820500,Durant,Durant,MS,Mississippi,city,TRUE,28051,Holmes
+2820610,Eagle Bend,Eagle Bend,MS,Mississippi,cdp,FALSE,28149,Warren
+2820740,Eastabuchie,Eastabuchie,MS,Mississippi,cdp,FALSE,28035,Forrest
+2821340,Ecru,Ecru,MS,Mississippi,town,TRUE,28115,Pontotoc
+2821420,Eden,Eden,MS,Mississippi,village,TRUE,28163,Yazoo
+2821580,Edwards,Edwards,MS,Mississippi,town,TRUE,28049,Hinds
+2821860,Elizabeth,Elizabeth,MS,Mississippi,cdp,FALSE,28151,Washington
+2821940,Elliott,Elliott,MS,Mississippi,cdp,FALSE,28043,Grenada
+2822020,Ellisville,Ellisville,MS,Mississippi,city,TRUE,28067,Jones
+2822580,Enterprise,Enterprise,MS,Mississippi,town,TRUE,28023,Clarke
+2822900,Escatawpa,Escatawpa,MS,Mississippi,cdp,FALSE,28059,Jackson
+2823220,Ethel,Ethel,MS,Mississippi,town,TRUE,28007,Attala
+2823340,Eudora,Eudora,MS,Mississippi,cdp,FALSE,28033,DeSoto
+2823420,Eupora,Eupora,MS,Mississippi,city,TRUE,28155,Webster
+2824180,Falcon,Falcon,MS,Mississippi,town,TRUE,28119,Quitman
+2824220,Falkner,Falkner,MS,Mississippi,town,TRUE,28139,Tippah
+2824420,Farmington,Farmington,MS,Mississippi,town,TRUE,28003,Alcorn
+2824460,Farrell,Farrell,MS,Mississippi,cdp,FALSE,28027,Coahoma
+2824500,Fayette,Fayette,MS,Mississippi,city,TRUE,28063,Jefferson
+2824740,Fernwood,Fernwood,MS,Mississippi,cdp,FALSE,28113,Pike
+2824940,Flora,Flora,MS,Mississippi,town,TRUE,28089,Madison
+2824980,Florence,Florence,MS,Mississippi,city,TRUE,28121,Rankin
+2825100,Flowood,Flowood,MS,Mississippi,city,TRUE,28121,Rankin
+2825340,Forest,Forest,MS,Mississippi,city,TRUE,28123,Scott
+2825740,Foxworth,Foxworth,MS,Mississippi,cdp,FALSE,28091,Marion
+2826020,French Camp,French Camp,MS,Mississippi,town,TRUE,28019,Choctaw
+2826060,Friars Point,Friars Point,MS,Mississippi,town,TRUE,28027,Coahoma
+2826300,Fulton,Fulton,MS,Mississippi,city,TRUE,28057,Itawamba
+2826780,Gattman,Gattman,MS,Mississippi,village,TRUE,28095,Monroe
+2826860,Gautier,Gautier,MS,Mississippi,city,TRUE,28059,Jackson
+2826980,Georgetown,Georgetown,MS,Mississippi,town,TRUE,28029,Copiah
+2827540,Glen,Glen,MS,Mississippi,town,TRUE,28003,Alcorn
+2827580,Glen Allan,Glen Allan,MS,Mississippi,cdp,FALSE,28151,Washington
+2827620,Glendale,Glendale,MS,Mississippi,cdp,FALSE,28035,Forrest
+2827660,Glendora,Glendora,MS,Mississippi,village,TRUE,28135,Tallahatchie
+2827820,Gloster,Gloster,MS,Mississippi,town,TRUE,28005,Amite
+2827900,Gluckstadt,Gluckstadt,MS,Mississippi,city,TRUE,28089,Madison
+2827940,Golden,Golden,MS,Mississippi,town,TRUE,28141,Tishomingo
+2828220,Goodman,Goodman,MS,Mississippi,town,TRUE,28051,Holmes
+2828500,Grace,Grace,MS,Mississippi,cdp,FALSE,28055,Issaquena
+2829180,Greenville,Greenville,MS,Mississippi,city,TRUE,28151,Washington
+2829340,Greenwood,Greenwood,MS,Mississippi,city,TRUE,28083,Leflore
+2829460,Grenada,Grenada,MS,Mississippi,city,TRUE,28043,Grenada
+2829620,Gulf Hills,Gulf Hills,MS,Mississippi,cdp,FALSE,28059,Jackson
+2829660,Gulf Park Estates,Gulf Park Estates,MS,Mississippi,cdp,FALSE,28059,Jackson
+2829700,Gulfport,Gulfport,MS,Mississippi,city,TRUE,28047,Harrison
+2829900,Gunnison,Gunnison,MS,Mississippi,town,TRUE,28011,Bolivar
+2829940,Guntown,Guntown,MS,Mississippi,town,TRUE,28081,Lee
+2830220,Hamilton,Hamilton,MS,Mississippi,cdp,FALSE,28095,Monroe
+2830780,Harperville,Harperville,MS,Mississippi,cdp,FALSE,28123,Scott
+2830980,Hatley,Hatley,MS,Mississippi,town,TRUE,28095,Monroe
+2831020,Hattiesburg,Hattiesburg,MS,Mississippi,city,TRUE,28035,Forrest
+2831220,Hazlehurst,Hazlehurst,MS,Mississippi,city,TRUE,28029,Copiah
+2831420,Heidelberg,Heidelberg,MS,Mississippi,town,TRUE,28061,Jasper
+2831460,Helena,Helena,MS,Mississippi,cdp,FALSE,28059,Jackson
+2831540,Henderson Point,Henderson Point,MS,Mississippi,cdp,FALSE,28047,Harrison
+2831740,Hermanville,Hermanville,MS,Mississippi,cdp,FALSE,28021,Claiborne
+2831780,Hernando,Hernando,MS,Mississippi,city,TRUE,28033,DeSoto
+2831980,Hickory,Hickory,MS,Mississippi,town,TRUE,28101,Newton
+2832020,Hickory Flat,Hickory Flat,MS,Mississippi,town,TRUE,28009,Benton
+2832110,Hide-A-Way Lake,Hide-A-Way Lake,MS,Mississippi,cdp,FALSE,28109,Pearl River
+2832460,Hillsboro,Hillsboro,MS,Mississippi,cdp,FALSE,28123,Scott
+2832820,Holcomb,Holcomb,MS,Mississippi,cdp,FALSE,28043,Grenada
+2832900,Hollandale,Hollandale,MS,Mississippi,city,TRUE,28151,Washington
+2833100,Holly Springs,Holly Springs,MS,Mississippi,city,TRUE,28093,Marshall
+2833700,Horn Lake,Horn Lake,MS,Mississippi,city,TRUE,28033,DeSoto
+2833900,Houston,Houston,MS,Mississippi,city,TRUE,28017,Chickasaw
+2834340,Hurley,Hurley,MS,Mississippi,cdp,FALSE,28059,Jackson
+2834700,Independence,Independence,MS,Mississippi,cdp,FALSE,28137,Tate
+2834740,Indianola,Indianola,MS,Mississippi,city,TRUE,28133,Sunflower
+2835020,Inverness,Inverness,MS,Mississippi,town,TRUE,28133,Sunflower
+2835220,Isola,Isola,MS,Mississippi,town,TRUE,28053,Humphreys
+2835260,Itta Bena,Itta Bena,MS,Mississippi,city,TRUE,28083,Leflore
+2835300,Iuka,Iuka,MS,Mississippi,city,TRUE,28141,Tishomingo
+2835340,Jacinto,Jacinto,MS,Mississippi,cdp,FALSE,28003,Alcorn
+2836000,Jackson,Jackson,MS,Mississippi,city,TRUE,28049,Hinds
+2836800,Jonestown,Jonestown,MS,Mississippi,town,TRUE,28027,Coahoma
+2837040,Jumpertown,Jumpertown,MS,Mississippi,town,TRUE,28117,Prentiss
+2837190,Kearney Park,Kearney Park,MS,Mississippi,cdp,FALSE,28089,Madison
+2837560,Kilmichael,Kilmichael,MS,Mississippi,town,TRUE,28097,Montgomery
+2837600,Kiln,Kiln,MS,Mississippi,cdp,FALSE,28045,Hancock
+2837840,Kirkville,Kirkville,MS,Mississippi,cdp,FALSE,28057,Itawamba
+2838160,Kokomo,Kokomo,MS,Mississippi,cdp,FALSE,28091,Marion
+2838320,Kosciusko,Kosciusko,MS,Mississippi,city,TRUE,28007,Attala
+2838360,Kossuth,Kossuth,MS,Mississippi,village,TRUE,28003,Alcorn
+2838600,Lake,Lake,MS,Mississippi,town,TRUE,28101,Newton
+2838910,Lakeview,Lakeview,MS,Mississippi,cdp,FALSE,28033,DeSoto
+2839000,Lamar,Lamar,MS,Mississippi,cdp,FALSE,28009,Benton
+2839080,Lambert,Lambert,MS,Mississippi,town,TRUE,28119,Quitman
+2839520,Latimer,Latimer,MS,Mississippi,cdp,FALSE,28059,Jackson
+2839600,Lauderdale,Lauderdale,MS,Mississippi,cdp,FALSE,28075,Lauderdale
+2839640,Laurel,Laurel,MS,Mississippi,city,TRUE,28067,Jones
+2839800,Leaf,Leaf,MS,Mississippi,cdp,FALSE,28041,Greene
+2839840,Leakesville,Leakesville,MS,Mississippi,town,TRUE,28041,Greene
+2839880,Learned,Learned,MS,Mississippi,town,TRUE,28049,Hinds
+2840280,Leland,Leland,MS,Mississippi,city,TRUE,28151,Washington
+2840360,Lena,Lena,MS,Mississippi,town,TRUE,28079,Leake
+2840600,Lexington,Lexington,MS,Mississippi,city,TRUE,28051,Holmes
+2840640,Liberty,Liberty,MS,Mississippi,town,TRUE,28005,Amite
+2841680,Long Beach,Long Beach,MS,Mississippi,city,TRUE,28047,Harrison
+2841960,Longview,Longview,MS,Mississippi,cdp,FALSE,28105,Oktibbeha
+2842200,Louin,Louin,MS,Mississippi,town,TRUE,28061,Jasper
+2842240,Louise,Louise,MS,Mississippi,town,TRUE,28053,Humphreys
+2842280,Louisville,Louisville,MS,Mississippi,city,TRUE,28159,Winston
+2842440,Lucedale,Lucedale,MS,Mississippi,city,TRUE,28039,George
+2842600,Lula,Lula,MS,Mississippi,town,TRUE,28027,Coahoma
+2842640,Lumberton,Lumberton,MS,Mississippi,city,TRUE,28073,Lamar
+2842800,Lyman,Lyman,MS,Mississippi,cdp,FALSE,28047,Harrison
+2842840,Lynchburg,Lynchburg,MS,Mississippi,cdp,FALSE,28033,DeSoto
+2842960,Lyon,Lyon,MS,Mississippi,town,TRUE,28027,Coahoma
+2842980,Maben,Maben,MS,Mississippi,town,TRUE,28105,Oktibbeha
+2843280,McComb,McComb,MS,Mississippi,city,TRUE,28113,Pike
+2843400,McCool,McCool,MS,Mississippi,town,TRUE,28007,Attala
+2843840,McLain,McLain,MS,Mississippi,town,TRUE,28041,Greene
+2844240,Macon,Macon,MS,Mississippi,city,TRUE,28103,Noxubee
+2844520,Madison,Madison,MS,Mississippi,city,TRUE,28089,Madison
+2844600,Magee,Magee,MS,Mississippi,city,TRUE,28127,Simpson
+2844680,Magnolia,Magnolia,MS,Mississippi,city,TRUE,28113,Pike
+2844920,Mantachie,Mantachie,MS,Mississippi,town,TRUE,28057,Itawamba
+2844960,Mantee,Mantee,MS,Mississippi,village,TRUE,28155,Webster
+2845120,Marietta,Marietta,MS,Mississippi,town,TRUE,28117,Prentiss
+2845160,Marion,Marion,MS,Mississippi,town,TRUE,28075,Lauderdale
+2845240,Marks,Marks,MS,Mississippi,city,TRUE,28119,Quitman
+2845720,Mathiston,Mathiston,MS,Mississippi,town,TRUE,28155,Webster
+2846000,Mayersville,Mayersville,MS,Mississippi,town,TRUE,28055,Issaquena
+2846200,Meadville,Meadville,MS,Mississippi,town,TRUE,28037,Franklin
+2846600,Mendenhall,Mendenhall,MS,Mississippi,city,TRUE,28127,Simpson
+2846640,Meridian,Meridian,MS,Mississippi,city,TRUE,28075,Lauderdale
+2846680,Meridian Station,Meridian Station,MS,Mississippi,cdp,FALSE,28075,Lauderdale
+2846720,Merigold,Merigold,MS,Mississippi,town,TRUE,28011,Bolivar
+2846880,Metcalfe,Metcalfe,MS,Mississippi,town,TRUE,28151,Washington
+2848030,Mississippi State,Mississippi State,MS,Mississippi,cdp,FALSE,28105,Oktibbeha
+2848120,Mississippi Valley State University,Mississippi Valley State University,MS,Mississippi,cdp,FALSE,28083,Leflore
+2848240,Mize,Mize,MS,Mississippi,town,TRUE,28129,Smith
+2848560,Monticello,Monticello,MS,Mississippi,town,TRUE,28077,Lawrence
+2848640,Montrose,Montrose,MS,Mississippi,town,TRUE,28061,Jasper
+2848720,Mooreville,Mooreville,MS,Mississippi,cdp,FALSE,28081,Lee
+2848760,Moorhead,Moorhead,MS,Mississippi,city,TRUE,28133,Sunflower
+2848800,Morgan City,Morgan City,MS,Mississippi,town,TRUE,28083,Leflore
+2848880,Morgantown,Morgantown,MS,Mississippi,cdp,FALSE,28001,Adams
+2849080,Morton,Morton,MS,Mississippi,city,TRUE,28123,Scott
+2849160,Moselle,Moselle,MS,Mississippi,cdp,FALSE,28067,Jones
+2849240,Moss Point,Moss Point,MS,Mississippi,city,TRUE,28059,Jackson
+2849320,Mound Bayou,Mound Bayou,MS,Mississippi,city,TRUE,28011,Bolivar
+2849520,Mount Olive,Mount Olive,MS,Mississippi,town,TRUE,28031,Covington
+2849640,Mount Pleasant,Mount Pleasant,MS,Mississippi,cdp,FALSE,28093,Marshall
+2850280,Myrtle,Myrtle,MS,Mississippi,town,TRUE,28145,Union
+2850440,Natchez,Natchez,MS,Mississippi,city,TRUE,28001,Adams
+2850720,Nellieburg,Nellieburg,MS,Mississippi,cdp,FALSE,28075,Lauderdale
+2850880,Nettleton,Nettleton,MS,Mississippi,city,TRUE,28095,Monroe
+2851000,New Albany,New Albany,MS,Mississippi,city,TRUE,28145,Union
+2851040,New Augusta,New Augusta,MS,Mississippi,town,TRUE,28111,Perry
+2851240,New Hamilton,New Hamilton,MS,Mississippi,cdp,FALSE,28095,Monroe
+2851360,New Hebron,New Hebron,MS,Mississippi,town,TRUE,28077,Lawrence
+2851400,New Hope,New Hope,MS,Mississippi,cdp,FALSE,28087,Lowndes
+2851420,New Houlka,New Houlka,MS,Mississippi,town,TRUE,28017,Chickasaw
+2851680,New Site,New Site,MS,Mississippi,cdp,FALSE,28117,Prentiss
+2851720,Newton,Newton,MS,Mississippi,city,TRUE,28101,Newton
+2851840,Nicholson,Nicholson,MS,Mississippi,cdp,FALSE,28109,Pearl River
+2851960,Nitta Yuma,Nitta Yuma,MS,Mississippi,cdp,FALSE,28125,Sharkey
+2852400,North Carrollton,North Carrollton,MS,Mississippi,town,TRUE,28015,Carroll
+2852680,North Tunica,North Tunica,MS,Mississippi,cdp,FALSE,28143,Tunica
+2852880,Noxapater,Noxapater,MS,Mississippi,town,TRUE,28159,Winston
+2853080,Oak Grove,Oak Grove,MS,Mississippi,cdp,FALSE,28073,Lamar
+2853200,Oakland,Oakland,MS,Mississippi,town,TRUE,28161,Yalobusha
+2853520,Ocean Springs,Ocean Springs,MS,Mississippi,city,TRUE,28059,Jackson
+2853680,Okolona,Okolona,MS,Mississippi,city,TRUE,28017,Chickasaw
+2854040,Olive Branch,Olive Branch,MS,Mississippi,city,TRUE,28033,DeSoto
+2854640,Osyka,Osyka,MS,Mississippi,town,TRUE,28113,Pike
+2854680,Ovett,Ovett,MS,Mississippi,cdp,FALSE,28067,Jones
+2854840,Oxford,Oxford,MS,Mississippi,city,TRUE,28071,Lafayette
+2854920,Pace,Pace,MS,Mississippi,town,TRUE,28011,Bolivar
+2854960,Pachuta,Pachuta,MS,Mississippi,town,TRUE,28023,Clarke
+2855000,Paden,Paden,MS,Mississippi,village,TRUE,28141,Tishomingo
+2855160,Panther Burn,Panther Burn,MS,Mississippi,cdp,FALSE,28125,Sharkey
+2855280,Paris,Paris,MS,Mississippi,cdp,FALSE,28071,Lafayette
+2855360,Pascagoula,Pascagoula,MS,Mississippi,city,TRUE,28059,Jackson
+2855400,Pass Christian,Pass Christian,MS,Mississippi,city,TRUE,28047,Harrison
+2855560,Pattison,Pattison,MS,Mississippi,cdp,FALSE,28021,Claiborne
+2855760,Pearl,Pearl,MS,Mississippi,city,TRUE,28121,Rankin
+2855920,Pearlington,Pearlington,MS,Mississippi,cdp,FALSE,28045,Hancock
+2855930,Pearl River,Pearl River,MS,Mississippi,cdp,FALSE,28099,Neshoba
+2856200,Pelahatchie,Pelahatchie,MS,Mississippi,town,TRUE,28121,Rankin
+2856800,Petal,Petal,MS,Mississippi,city,TRUE,28035,Forrest
+2856920,Pheba,Pheba,MS,Mississippi,cdp,FALSE,28025,Clay
+2856960,Philadelphia,Philadelphia,MS,Mississippi,city,TRUE,28099,Neshoba
+2857160,Picayune,Picayune,MS,Mississippi,city,TRUE,28109,Pearl River
+2857200,Pickens,Pickens,MS,Mississippi,town,TRUE,28051,Holmes
+2858360,Pittsboro,Pittsboro,MS,Mississippi,village,TRUE,28013,Calhoun
+2858440,Plantersville,Plantersville,MS,Mississippi,town,TRUE,28081,Lee
+2858960,Polkville,Polkville,MS,Mississippi,town,TRUE,28129,Smith
+2859160,Pontotoc,Pontotoc,MS,Mississippi,city,TRUE,28115,Pontotoc
+2859240,Pope,Pope,MS,Mississippi,village,TRUE,28107,Panola
+2859480,Poplarville,Poplarville,MS,Mississippi,city,TRUE,28109,Pearl River
+2859520,Porterville,Porterville,MS,Mississippi,cdp,FALSE,28069,Kemper
+2859560,Port Gibson,Port Gibson,MS,Mississippi,city,TRUE,28021,Claiborne
+2859720,Potts Camp,Potts Camp,MS,Mississippi,town,TRUE,28093,Marshall
+2859920,Prentiss,Prentiss,MS,Mississippi,town,TRUE,28065,Jefferson Davis
+2860360,Puckett,Puckett,MS,Mississippi,village,TRUE,28121,Rankin
+2860480,Purvis,Purvis,MS,Mississippi,city,TRUE,28073,Lamar
+2860720,Quitman,Quitman,MS,Mississippi,city,TRUE,28023,Clarke
+2860840,Raleigh,Raleigh,MS,Mississippi,town,TRUE,28129,Smith
+2860880,Randolph,Randolph,MS,Mississippi,cdp,FALSE,28115,Pontotoc
+2861080,Rawls Springs,Rawls Springs,MS,Mississippi,cdp,FALSE,28035,Forrest
+2861160,Raymond,Raymond,MS,Mississippi,city,TRUE,28049,Hinds
+2861240,Red Banks,Red Banks,MS,Mississippi,cdp,FALSE,28093,Marshall
+2861400,Redwater,Redwater,MS,Mississippi,cdp,FALSE,28079,Leake
+2861440,Redwood,Redwood,MS,Mississippi,cdp,FALSE,28149,Warren
+2861840,Rena Lara,Rena Lara,MS,Mississippi,cdp,FALSE,28027,Coahoma
+2861890,Renova,Renova,MS,Mississippi,town,TRUE,28011,Bolivar
+2862400,Richland,Richland,MS,Mississippi,city,TRUE,28121,Rankin
+2862480,Richton,Richton,MS,Mississippi,town,TRUE,28111,Perry
+2862520,Ridgeland,Ridgeland,MS,Mississippi,city,TRUE,28089,Madison
+2862560,Rienzi,Rienzi,MS,Mississippi,town,TRUE,28003,Alcorn
+2862600,Ripley,Ripley,MS,Mississippi,city,TRUE,28139,Tippah
+2862900,Robinhood,Robinhood,MS,Mississippi,cdp,FALSE,28121,Rankin
+2863560,Rolling Fork,Rolling Fork,MS,Mississippi,city,TRUE,28125,Sharkey
+2863720,Rosedale,Rosedale,MS,Mississippi,city,TRUE,28011,Bolivar
+2864080,Roxie,Roxie,MS,Mississippi,town,TRUE,28037,Franklin
+2864200,Ruleville,Ruleville,MS,Mississippi,city,TRUE,28133,Sunflower
+2864240,Runnelstown,Runnelstown,MS,Mississippi,cdp,FALSE,28111,Perry
+2864680,St. Martin,St. Martin,MS,Mississippi,cdp,FALSE,28059,Jackson
+2864800,Sallis,Sallis,MS,Mississippi,town,TRUE,28007,Attala
+2864840,Saltillo,Saltillo,MS,Mississippi,city,TRUE,28081,Lee
+2864920,Sandersville,Sandersville,MS,Mississippi,town,TRUE,28067,Jones
+2865560,Sardis,Sardis,MS,Mississippi,town,TRUE,28107,Panola
+2865680,Satartia,Satartia,MS,Mississippi,village,TRUE,28163,Yazoo
+2865720,Saucier,Saucier,MS,Mississippi,cdp,FALSE,28047,Harrison
+2866080,Schlater,Schlater,MS,Mississippi,town,TRUE,28083,Leflore
+2866160,Scooba,Scooba,MS,Mississippi,town,TRUE,28069,Kemper
+2866240,Scott,Scott,MS,Mississippi,cdp,FALSE,28011,Bolivar
+2866280,Sebastopol,Sebastopol,MS,Mississippi,town,TRUE,28123,Scott
+2866400,Seminary,Seminary,MS,Mississippi,town,TRUE,28031,Covington
+2866440,Senatobia,Senatobia,MS,Mississippi,city,TRUE,28137,Tate
+2866720,Shannon,Shannon,MS,Mississippi,town,TRUE,28081,Lee
+2866840,Sharon,Sharon,MS,Mississippi,cdp,FALSE,28067,Jones
+2867000,Shaw,Shaw,MS,Mississippi,city,TRUE,28011,Bolivar
+2867040,Shelby,Shelby,MS,Mississippi,city,TRUE,28011,Bolivar
+2867200,Sherman,Sherman,MS,Mississippi,town,TRUE,28115,Pontotoc
+2867520,Shubuta,Shubuta,MS,Mississippi,town,TRUE,28023,Clarke
+2867640,Shuqualak,Shuqualak,MS,Mississippi,town,TRUE,28103,Noxubee
+2867840,Sidon,Sidon,MS,Mississippi,town,TRUE,28083,Leflore
+2867920,Silver City,Silver City,MS,Mississippi,town,TRUE,28053,Humphreys
+2867960,Silver Creek,Silver Creek,MS,Mississippi,town,TRUE,28077,Lawrence
+2868200,Skene,Skene,MS,Mississippi,cdp,FALSE,28011,Bolivar
+2868320,Slate Springs,Slate Springs,MS,Mississippi,village,TRUE,28013,Calhoun
+2868400,Sledge,Sledge,MS,Mississippi,town,TRUE,28119,Quitman
+2868720,Smithville,Smithville,MS,Mississippi,town,TRUE,28095,Monroe
+2868960,Snow Lake Shores,Snow Lake Shores,MS,Mississippi,town,TRUE,28009,Benton
+2869160,Soso,Soso,MS,Mississippi,town,TRUE,28067,Jones
+2869280,Southaven,Southaven,MS,Mississippi,city,TRUE,28033,DeSoto
+2870120,Standing Pine,Standing Pine,MS,Mississippi,cdp,FALSE,28079,Leake
+2870240,Starkville,Starkville,MS,Mississippi,city,TRUE,28105,Oktibbeha
+2870320,State Line,State Line,MS,Mississippi,town,TRUE,28153,Wayne
+2870640,Stewart,Stewart,MS,Mississippi,cdp,FALSE,28097,Montgomery
+2870720,Stoneville,Stoneville,MS,Mississippi,cdp,FALSE,28151,Washington
+2870760,Stonewall,Stonewall,MS,Mississippi,town,TRUE,28023,Clarke
+2871040,Strayhorn,Strayhorn,MS,Mississippi,cdp,FALSE,28137,Tate
+2871320,Sturgis,Sturgis,MS,Mississippi,town,TRUE,28105,Oktibbeha
+2871480,Summit,Summit,MS,Mississippi,town,TRUE,28113,Pike
+2871520,Sumner,Sumner,MS,Mississippi,town,TRUE,28135,Tallahatchie
+2871560,Sumrall,Sumrall,MS,Mississippi,town,TRUE,28073,Lamar
+2871600,Sunflower,Sunflower,MS,Mississippi,town,TRUE,28133,Sunflower
+2872040,Sylvarena,Sylvarena,MS,Mississippi,village,TRUE,28129,Smith
+2872080,Symonds,Symonds,MS,Mississippi,cdp,FALSE,28011,Bolivar
+2872360,Taylor,Taylor,MS,Mississippi,village,TRUE,28071,Lafayette
+2872400,Taylorsville,Taylorsville,MS,Mississippi,town,TRUE,28129,Smith
+2872440,Tchula,Tchula,MS,Mississippi,town,TRUE,28051,Holmes
+2872680,Terry,Terry,MS,Mississippi,town,TRUE,28049,Hinds
+2872760,Thaxton,Thaxton,MS,Mississippi,town,TRUE,28115,Pontotoc
+2873440,Tillatoba,Tillatoba,MS,Mississippi,town,TRUE,28161,Yalobusha
+2873720,Tishomingo,Tishomingo,MS,Mississippi,town,TRUE,28141,Tishomingo
+2873760,Toccopola,Toccopola,MS,Mississippi,town,TRUE,28115,Pontotoc
+2873880,Toomsuba,Toomsuba,MS,Mississippi,cdp,FALSE,28075,Lauderdale
+2874400,Tremont,Tremont,MS,Mississippi,town,TRUE,28057,Itawamba
+2874675,Tucker,Tucker,MS,Mississippi,cdp,FALSE,28099,Neshoba
+2874720,Tula,Tula,MS,Mississippi,cdp,FALSE,28071,Lafayette
+2874760,Tunica,Tunica,MS,Mississippi,town,TRUE,28143,Tunica
+2874820,Tunica Resorts,Tunica Resorts,MS,Mississippi,cdp,FALSE,28143,Tunica
+2874840,Tupelo,Tupelo,MS,Mississippi,city,TRUE,28081,Lee
+2875040,Tutwiler,Tutwiler,MS,Mississippi,town,TRUE,28135,Tallahatchie
+2875160,Tylertown,Tylertown,MS,Mississippi,town,TRUE,28147,Walthall
+2875360,Union,Union,MS,Mississippi,town,TRUE,28101,Newton
+2875520,University,University,MS,Mississippi,cdp,FALSE,28071,Lafayette
+2875760,Utica,Utica,MS,Mississippi,town,TRUE,28049,Hinds
+2875880,Vaiden,Vaiden,MS,Mississippi,town,TRUE,28015,Carroll
+2876040,Valley Park,Valley Park,MS,Mississippi,cdp,FALSE,28055,Issaquena
+2876200,Vancleave,Vancleave,MS,Mississippi,cdp,FALSE,28059,Jackson
+2876240,Van Vleet,Van Vleet,MS,Mississippi,cdp,FALSE,28017,Chickasaw
+2876320,Vardaman,Vardaman,MS,Mississippi,town,TRUE,28013,Calhoun
+2876560,Verona,Verona,MS,Mississippi,city,TRUE,28081,Lee
+2876720,Vicksburg,Vicksburg,MS,Mississippi,city,TRUE,28149,Warren
+2876760,Victoria,Victoria,MS,Mississippi,cdp,FALSE,28093,Marshall
+2877080,Wade,Wade,MS,Mississippi,cdp,FALSE,28059,Jackson
+2877400,Walls,Walls,MS,Mississippi,town,TRUE,28033,DeSoto
+2877480,Walnut,Walnut,MS,Mississippi,town,TRUE,28139,Tippah
+2877520,Walnut Grove,Walnut Grove,MS,Mississippi,town,TRUE,28079,Leake
+2877640,Walthall,Walthall,MS,Mississippi,village,TRUE,28155,Webster
+2877880,Waterford,Waterford,MS,Mississippi,cdp,FALSE,28093,Marshall
+2878000,Water Valley,Water Valley,MS,Mississippi,city,TRUE,28161,Yalobusha
+2878200,Waveland,Waveland,MS,Mississippi,city,TRUE,28045,Hancock
+2878360,Waynesboro,Waynesboro,MS,Mississippi,city,TRUE,28153,Wayne
+2878480,Webb,Webb,MS,Mississippi,town,TRUE,28135,Tallahatchie
+2878520,Weir,Weir,MS,Mississippi,town,TRUE,28019,Choctaw
+2878640,Wesson,Wesson,MS,Mississippi,town,TRUE,28029,Copiah
+2878680,West,West,MS,Mississippi,town,TRUE,28051,Holmes
+2878890,West Hattiesburg,West Hattiesburg,MS,Mississippi,cdp,FALSE,28073,Lamar
+2879120,West Point,West Point,MS,Mississippi,city,TRUE,28025,Clay
+2879280,Wheeler,Wheeler,MS,Mississippi,cdp,FALSE,28117,Prentiss
+2879620,White Oak,White Oak,MS,Mississippi,cdp,FALSE,28143,Tunica
+2880160,Wiggins,Wiggins,MS,Mississippi,city,TRUE,28131,Stone
+2880760,Winona,Winona,MS,Mississippi,city,TRUE,28097,Montgomery
+2880800,Winstonville,Winstonville,MS,Mississippi,town,TRUE,28011,Bolivar
+2880840,Winterville,Winterville,MS,Mississippi,cdp,FALSE,28151,Washington
+2881000,Woodland,Woodland,MS,Mississippi,village,TRUE,28017,Chickasaw
+2881120,Woodville,Woodville,MS,Mississippi,town,TRUE,28157,Wilkinson
+2881520,Yazoo City,Yazoo City,MS,Mississippi,city,TRUE,28163,Yazoo

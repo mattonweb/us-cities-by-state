@@ -1,0 +1,615 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2300695,Alfred,Alfred,ME,Maine,cdp,FALSE,23031,York
+2301360,Anson,Anson,ME,Maine,cdp,FALSE,23025,Somerset
+2301675,Ashland,Ashland,ME,Maine,cdp,FALSE,23003,Aroostook
+2302060,Auburn,Auburn,ME,Maine,city,TRUE,23001,Androscoggin
+2302100,Augusta,Augusta,ME,Maine,city,TRUE,23011,Kennebec
+2302795,Bangor,Bangor,ME,Maine,city,TRUE,23019,Penobscot
+2302830,Bar Harbor,Bar Harbor,ME,Maine,cdp,FALSE,23009,Hancock
+2303355,Bath,Bath,ME,Maine,city,TRUE,23023,Sagadahoc
+2303950,Belfast,Belfast,ME,Maine,city,TRUE,23027,Waldo
+2304685,Berwick,Berwick,ME,Maine,cdp,FALSE,23031,York
+2304790,Bethel,Bethel,ME,Maine,cdp,FALSE,23017,Oxford
+2304860,Biddeford,Biddeford,ME,Maine,city,TRUE,23031,York
+2304965,Bingham,Bingham,ME,Maine,cdp,FALSE,23025,Somerset
+2305350,Blaine,Blaine,ME,Maine,cdp,FALSE,23003,Aroostook
+2305665,Blue Hill,Blue Hill,ME,Maine,cdp,FALSE,23009,Hancock
+2306085,Boothbay Harbor,Boothbay Harbor,ME,Maine,cdp,FALSE,23015,Lincoln
+2306330,Bowdoinham,Bowdoinham,ME,Maine,cdp,FALSE,23023,Sagadahoc
+2306645,Bradley,Bradley,ME,Maine,cdp,FALSE,23019,Penobscot
+2306925,Brewer,Brewer,ME,Maine,city,TRUE,23019,Penobscot
+2307135,Bridgton,Bridgton,ME,Maine,cdp,FALSE,23005,Cumberland
+2308360,Brownville Junction,Brownville Junction,ME,Maine,cdp,FALSE,23021,Piscataquis
+2308395,Brunswick,Brunswick,ME,Maine,cdp,FALSE,23005,Cumberland
+2308780,Bucksport,Bucksport,ME,Maine,cdp,FALSE,23009,Hancock
+2309585,Calais,Calais,ME,Maine,city,TRUE,23029,Washington
+2309690,Camden,Camden,ME,Maine,cdp,FALSE,23013,Knox
+2310320,Cape Neddick,Cape Neddick,ME,Maine,cdp,FALSE,23031,York
+2310565,Caribou,Caribou,ME,Maine,city,TRUE,23003,Aroostook
+2311090,Casco,Casco,ME,Maine,cdp,FALSE,23005,Cumberland
+2311230,Castine,Castine,ME,Maine,cdp,FALSE,23009,Hancock
+2312770,Chisholm,Chisholm,ME,Maine,cdp,FALSE,23007,Franklin
+2313435,Clinton,Clinton,ME,Maine,cdp,FALSE,23011,Kennebec
+2314275,Corinna,Corinna,ME,Maine,cdp,FALSE,23019,Penobscot
+2314450,Cornish,Cornish,ME,Maine,cdp,FALSE,23031,York
+2314800,Cousins Island,Cousins Island,ME,Maine,cdp,FALSE,23005,Cumberland
+2315500,Cumberland Center,Cumberland Center,ME,Maine,cdp,FALSE,23005,Cumberland
+2316200,Damariscotta,Damariscotta,ME,Maine,cdp,FALSE,23015,Lincoln
+2316375,Danforth,Danforth,ME,Maine,cdp,FALSE,23029,Washington
+2317495,Dexter,Dexter,ME,Maine,cdp,FALSE,23019,Penobscot
+2317705,Dixfield,Dixfield,ME,Maine,cdp,FALSE,23017,Oxford
+2318230,Dover-Foxcroft,Dover-Foxcroft,ME,Maine,cdp,FALSE,23021,Piscataquis
+2318965,Dunstan,Dunstan,ME,Maine,cdp,FALSE,23005,Cumberland
+2319385,Eagle Lake,Eagle Lake,ME,Maine,cdp,FALSE,23003,Aroostook
+2321065,East Millinocket,East Millinocket,ME,Maine,cdp,FALSE,23019,Penobscot
+2321730,Eastport,Eastport,ME,Maine,city,TRUE,23029,Washington
+2323200,Ellsworth,Ellsworth,ME,Maine,city,TRUE,23009,Hancock
+2324285,Fairfield,Fairfield,ME,Maine,cdp,FALSE,23025,Somerset
+2324480,Falmouth,Falmouth,ME,Maine,cdp,FALSE,23005,Cumberland
+2324530,Falmouth Foreside,Falmouth Foreside,ME,Maine,cdp,FALSE,23005,Cumberland
+2324635,Farmingdale,Farmingdale,ME,Maine,cdp,FALSE,23011,Kennebec
+2324740,Farmington,Farmington,ME,Maine,cdp,FALSE,23007,Franklin
+2325580,Fort Fairfield,Fort Fairfield,ME,Maine,cdp,FALSE,23003,Aroostook
+2325720,Fort Kent,Fort Kent,ME,Maine,cdp,FALSE,23003,Aroostook
+2326490,Freeport,Freeport,ME,Maine,cdp,FALSE,23005,Cumberland
+2326875,Fryeburg,Fryeburg,ME,Maine,cdp,FALSE,23017,Oxford
+2327085,Gardiner,Gardiner,ME,Maine,city,TRUE,23011,Kennebec
+2328205,Gorham,Gorham,ME,Maine,cdp,FALSE,23005,Cumberland
+2328555,Grand Isle,Grand Isle,ME,Maine,cdp,FALSE,23003,Aroostook
+2328835,Gray,Gray,ME,Maine,cdp,FALSE,23005,Cumberland
+2329220,Greene,Greene,ME,Maine,cdp,FALSE,23001,Androscoggin
+2329500,Greenville,Greenville,ME,Maine,cdp,FALSE,23021,Piscataquis
+2330060,Guilford,Guilford,ME,Maine,cdp,FALSE,23021,Piscataquis
+2330550,Hallowell,Hallowell,ME,Maine,city,TRUE,23011,Kennebec
+2330760,Hampden,Hampden,ME,Maine,cdp,FALSE,23019,Penobscot
+2331705,Hartland,Hartland,ME,Maine,cdp,FALSE,23025,Somerset
+2333945,Houlton,Houlton,ME,Maine,cdp,FALSE,23003,Aroostook
+2334225,Howland,Howland,ME,Maine,cdp,FALSE,23019,Penobscot
+2335030,Island Falls,Island Falls,ME,Maine,cdp,FALSE,23003,Aroostook
+2335975,Jonesport,Jonesport,ME,Maine,cdp,FALSE,23029,Washington
+2336500,Kennebunk,Kennebunk,ME,Maine,cdp,FALSE,23031,York
+2336710,Kennebunkport,Kennebunkport,ME,Maine,cdp,FALSE,23031,York
+2336885,Kezar Falls,Kezar Falls,ME,Maine,cdp,FALSE,23031,York
+2336990,Kingfield,Kingfield,ME,Maine,cdp,FALSE,23007,Franklin
+2337235,Kittery,Kittery,ME,Maine,cdp,FALSE,23031,York
+2337375,Kittery Point,Kittery Point,ME,Maine,cdp,FALSE,23031,York
+2337795,Lake Arrowhead,Lake Arrowhead,ME,Maine,cdp,FALSE,23031,York
+2338740,Lewiston,Lewiston,ME,Maine,city,TRUE,23001,Androscoggin
+2339265,Limestone,Limestone,ME,Maine,cdp,FALSE,23003,Aroostook
+2339440,Lincoln,Lincoln,ME,Maine,cdp,FALSE,23019,Penobscot
+2340000,Lisbon,Lisbon,ME,Maine,cdp,FALSE,23001,Androscoggin
+2340105,Lisbon Falls,Lisbon Falls,ME,Maine,cdp,FALSE,23001,Androscoggin
+2340350,Little Falls,Little Falls,ME,Maine,cdp,FALSE,23005,Cumberland
+2340470,Littlejohn Island,Littlejohn Island,ME,Maine,cdp,FALSE,23005,Cumberland
+2340735,Livermore Falls,Livermore Falls,ME,Maine,cdp,FALSE,23001,Androscoggin
+2341575,Lubec,Lubec,ME,Maine,cdp,FALSE,23029,Washington
+2341925,Machias,Machias,ME,Maine,cdp,FALSE,23029,Washington
+2342485,Madawaska,Madawaska,ME,Maine,cdp,FALSE,23003,Aroostook
+2342625,Madison,Madison,ME,Maine,cdp,FALSE,23025,Somerset
+2343220,Mapleton,Mapleton,ME,Maine,cdp,FALSE,23003,Aroostook
+2343675,Mars Hill,Mars Hill,ME,Maine,cdp,FALSE,23003,Aroostook
+2344235,Mattawamkeag,Mattawamkeag,ME,Maine,cdp,FALSE,23019,Penobscot
+2344620,Mechanic Falls,Mechanic Falls,ME,Maine,cdp,FALSE,23001,Androscoggin
+2345250,Mexico,Mexico,ME,Maine,cdp,FALSE,23017,Oxford
+2345565,Milbridge,Milbridge,ME,Maine,cdp,FALSE,23029,Washington
+2345635,Milford,Milford,ME,Maine,cdp,FALSE,23019,Penobscot
+2345845,Millinocket,Millinocket,ME,Maine,cdp,FALSE,23019,Penobscot
+2345985,Milo,Milo,ME,Maine,cdp,FALSE,23021,Piscataquis
+2348050,Naples,Naples,ME,Maine,cdp,FALSE,23005,Cumberland
+2348610,Newcastle,Newcastle,ME,Maine,cdp,FALSE,23015,Lincoln
+2349100,Newport,Newport,ME,Maine,cdp,FALSE,23019,Penobscot
+2349800,Norridgewock,Norridgewock,ME,Maine,cdp,FALSE,23025,Somerset
+2349975,North Anson,North Anson,ME,Maine,cdp,FALSE,23025,Somerset
+2350290,North Berwick,North Berwick,ME,Maine,cdp,FALSE,23031,York
+2351095,Northeast Harbor,Northeast Harbor,ME,Maine,cdp,FALSE,23009,Hancock
+2353685,North Windham,North Windham,ME,Maine,cdp,FALSE,23005,Cumberland
+2353965,Norway,Norway,ME,Maine,cdp,FALSE,23017,Oxford
+2354350,Oakfield,Oakfield,ME,Maine,cdp,FALSE,23003,Aroostook
+2354490,Oak Hill,Oak Hill,ME,Maine,cdp,FALSE,23005,Cumberland
+2354525,Oakland,Oakland,ME,Maine,cdp,FALSE,23011,Kennebec
+2355120,Old Orchard Beach,Old Orchard Beach,ME,Maine,cdp,FALSE,23031,York
+2355225,Old Town,Old Town,ME,Maine,city,TRUE,23019,Penobscot
+2355575,Orono,Orono,ME,Maine,cdp,FALSE,23019,Penobscot
+2356240,Oxford,Oxford,ME,Maine,cdp,FALSE,23017,Oxford
+2357115,Patten,Patten,ME,Maine,cdp,FALSE,23019,Penobscot
+2358970,Pittsfield,Pittsfield,ME,Maine,cdp,FALSE,23025,Somerset
+2360545,Portland,Portland,ME,Maine,city,TRUE,23005,Cumberland
+2360825,Presque Isle,Presque Isle,ME,Maine,city,TRUE,23003,Aroostook
+2361735,Randolph,Randolph,ME,Maine,cdp,FALSE,23011,Kennebec
+2361805,Rangeley,Rangeley,ME,Maine,cdp,FALSE,23007,Franklin
+2362610,Richmond,Richmond,ME,Maine,cdp,FALSE,23023,Sagadahoc
+2363590,Rockland,Rockland,ME,Maine,city,TRUE,23013,Knox
+2364255,Rumford,Rumford,ME,Maine,cdp,FALSE,23017,Oxford
+2364535,Sabattus,Sabattus,ME,Maine,cdp,FALSE,23001,Androscoggin
+2364675,Saco,Saco,ME,Maine,city,TRUE,23031,York
+2365725,Sanford,Sanford,ME,Maine,city,TRUE,23031,York
+2366600,Searsport,Searsport,ME,Maine,cdp,FALSE,23027,Waldo
+2368875,Skowhegan,Skowhegan,ME,Maine,cdp,FALSE,23025,Somerset
+2369995,South Berwick,South Berwick,ME,Maine,cdp,FALSE,23031,York
+2370660,South Eliot,South Eliot,ME,Maine,cdp,FALSE,23031,York
+2371780,South Paris,South Paris,ME,Maine,cdp,FALSE,23017,Oxford
+2371990,South Portland,South Portland,ME,Maine,city,TRUE,23005,Cumberland
+2372830,Southwest Harbor,Southwest Harbor,ME,Maine,cdp,FALSE,23009,Hancock
+2372900,South Windham,South Windham,ME,Maine,cdp,FALSE,23005,Cumberland
+2373635,Standish,Standish,ME,Maine,cdp,FALSE,23005,Cumberland
+2373985,Steep Falls,Steep Falls,ME,Maine,cdp,FALSE,23005,Cumberland
+2376330,Thomaston,Thomaston,ME,Maine,cdp,FALSE,23013,Knox
+2376925,Topsham,Topsham,ME,Maine,cdp,FALSE,23023,Sagadahoc
+2377765,Turner,Turner,ME,Maine,cdp,FALSE,23001,Androscoggin
+2378220,Unity,Unity,ME,Maine,cdp,FALSE,23027,Waldo
+2378535,Van Buren,Van Buren,ME,Maine,cdp,FALSE,23003,Aroostook
+2378640,Vanceboro,Vanceboro,ME,Maine,cdp,FALSE,23029,Washington
+2378815,Veazie,Veazie,ME,Maine,cdp,FALSE,23019,Penobscot
+2379515,Waldoboro,Waldoboro,ME,Maine,cdp,FALSE,23015,Lincoln
+2380250,Washburn,Washburn,ME,Maine,cdp,FALSE,23003,Aroostook
+2380740,Waterville,Waterville,ME,Maine,city,TRUE,23011,Kennebec
+2382105,Westbrook,Westbrook,ME,Maine,city,TRUE,23005,Cumberland
+2383330,West Kennebunk,West Kennebunk,ME,Maine,cdp,FALSE,23031,York
+2385815,Wilton,Wilton,ME,Maine,cdp,FALSE,23007,Franklin
+2386480,Winslow,Winslow,ME,Maine,cdp,FALSE,23011,Kennebec
+2386620,Winter Harbor,Winter Harbor,ME,Maine,cdp,FALSE,23009,Hancock
+2386725,Winterport,Winterport,ME,Maine,cdp,FALSE,23027,Waldo
+2386935,Winthrop,Winthrop,ME,Maine,cdp,FALSE,23011,Kennebec
+2387040,Wiscasset,Wiscasset,ME,Maine,cdp,FALSE,23015,Lincoln
+2387250,Woodland,Woodland,ME,Maine,cdp,FALSE,23029,Washington
+2387810,Yarmouth,Yarmouth,ME,Maine,cdp,FALSE,23005,Cumberland
+2388160,York Harbor,York Harbor,ME,Maine,cdp,FALSE,23031,York
+2300119105,Durham,Durham,ME,Maine,township,FALSE,23001,Androscoggin
+2300129255,Greene,Greene,ME,Maine,township,FALSE,23001,Androscoggin
+2300138565,Leeds,Leeds,ME,Maine,township,FALSE,23001,Androscoggin
+2300140035,Lisbon,Lisbon,ME,Maine,township,FALSE,23001,Androscoggin
+2300140665,Livermore,Livermore,ME,Maine,township,FALSE,23001,Androscoggin
+2300140770,Livermore Falls,Livermore Falls,ME,Maine,township,FALSE,23001,Androscoggin
+2300144585,Mechanic Falls,Mechanic Falls,ME,Maine,township,FALSE,23001,Androscoggin
+2300146160,Minot,Minot,ME,Maine,township,FALSE,23001,Androscoggin
+2300160020,Poland,Poland,ME,Maine,township,FALSE,23001,Androscoggin
+2300164570,Sabattus,Sabattus,ME,Maine,township,FALSE,23001,Androscoggin
+2300177800,Turner,Turner,ME,Maine,township,FALSE,23001,Androscoggin
+2300179585,Wales,Wales,ME,Maine,township,FALSE,23001,Androscoggin
+2300300800,Allagash,Allagash,ME,Maine,township,FALSE,23003,Aroostook
+2300301220,Amity,Amity,ME,Maine,township,FALSE,23003,Aroostook
+2300301710,Ashland,Ashland,ME,Maine,township,FALSE,23003,Aroostook
+2300305385,Blaine,Blaine,ME,Maine,township,FALSE,23003,Aroostook
+2300307065,Bridgewater,Bridgewater,ME,Maine,township,FALSE,23003,Aroostook
+2300311300,Castle Hill,Castle Hill,ME,Maine,township,FALSE,23003,Aroostook
+2300311335,Caswell,Caswell,ME,Maine,township,FALSE,23003,Aroostook
+2300312000,Chapman,Chapman,ME,Maine,township,FALSE,23003,Aroostook
+2300315395,Crystal,Crystal,ME,Maine,township,FALSE,23003,Aroostook
+2300315990,Cyr,Cyr,ME,Maine,township,FALSE,23003,Aroostook
+2300319210,Dyer Brook,Dyer Brook,ME,Maine,township,FALSE,23003,Aroostook
+2300319420,Eagle Lake,Eagle Lake,ME,Maine,township,FALSE,23003,Aroostook
+2300321380,Easton,Easton,ME,Maine,township,FALSE,23003,Aroostook
+2300325615,Fort Fairfield,Fort Fairfield,ME,Maine,township,FALSE,23003,Aroostook
+2300325755,Fort Kent,Fort Kent,ME,Maine,township,FALSE,23003,Aroostook
+2300326735,Frenchville,Frenchville,ME,Maine,township,FALSE,23003,Aroostook
+2300327120,Garfield,Garfield,ME,Maine,township,FALSE,23003,Aroostook
+2300327855,Glenwood,Glenwood,ME,Maine,township,FALSE,23003,Aroostook
+2300328590,Grand Isle,Grand Isle,ME,Maine,township,FALSE,23003,Aroostook
+2300330690,Hamlin,Hamlin,ME,Maine,township,FALSE,23003,Aroostook
+2300330725,Hammond,Hammond,ME,Maine,township,FALSE,23003,Aroostook
+2300332195,Haynesville,Haynesville,ME,Maine,township,FALSE,23003,Aroostook
+2300332685,Hersey,Hersey,ME,Maine,township,FALSE,23003,Aroostook
+2300333385,Hodgdon,Hodgdon,ME,Maine,township,FALSE,23003,Aroostook
+2300333980,Houlton,Houlton,ME,Maine,township,FALSE,23003,Aroostook
+2300335065,Island Falls,Island Falls,ME,Maine,township,FALSE,23003,Aroostook
+2300339300,Limestone,Limestone,ME,Maine,township,FALSE,23003,Aroostook
+2300339965,Linneus,Linneus,ME,Maine,township,FALSE,23003,Aroostook
+2300340595,Littleton,Littleton,ME,Maine,township,FALSE,23003,Aroostook
+2300341715,Ludlow,Ludlow,ME,Maine,township,FALSE,23003,Aroostook
+2300342450,Macwahoc,Macwahoc,ME,Maine,township,FALSE,23003,Aroostook
+2300342520,Madawaska,Madawaska,ME,Maine,township,FALSE,23003,Aroostook
+2300343255,Mapleton,Mapleton,ME,Maine,township,FALSE,23003,Aroostook
+2300343710,Mars Hill,Mars Hill,ME,Maine,township,FALSE,23003,Aroostook
+2300343990,Masardis,Masardis,ME,Maine,township,FALSE,23003,Aroostook
+2300345180,Merrill,Merrill,ME,Maine,township,FALSE,23003,Aroostook
+2300346685,Monticello,Monticello,ME,Maine,township,FALSE,23003,Aroostook
+2300347175,Moro,Moro,ME,Maine,township,FALSE,23003,Aroostook
+2300348120,Nashville,Nashville,ME,Maine,township,FALSE,23003,Aroostook
+2300348575,New Canada,New Canada,ME,Maine,township,FALSE,23003,Aroostook
+2300348960,New Limerick,New Limerick,ME,Maine,township,FALSE,23003,Aroostook
+2300349415,New Sweden,New Sweden,ME,Maine,township,FALSE,23003,Aroostook
+2300354385,Oakfield,Oakfield,ME,Maine,township,FALSE,23003,Aroostook
+2300355435,Orient,Orient,ME,Maine,township,FALSE,23003,Aroostook
+2300358060,Perham,Perham,ME,Maine,township,FALSE,23003,Aroostook
+2300360300,Portage Lake,Portage Lake,ME,Maine,township,FALSE,23003,Aroostook
+2300362400,Reed,Reed,ME,Maine,township,FALSE,23003,Aroostook
+2300364780,St. Agatha,St. Agatha,ME,Maine,township,FALSE,23003,Aroostook
+2300365025,St. Francis,St. Francis,ME,Maine,township,FALSE,23003,Aroostook
+2300365200,St. John,St. John,ME,Maine,township,FALSE,23003,Aroostook
+2300367790,Sherman,Sherman,ME,Maine,township,FALSE,23003,Aroostook
+2300369260,Smyrna,Smyrna,ME,Maine,township,FALSE,23003,Aroostook
+2300374405,Stockholm,Stockholm,ME,Maine,township,FALSE,23003,Aroostook
+2300378570,Van Buren,Van Buren,ME,Maine,township,FALSE,23003,Aroostook
+2300379270,Wade,Wade,ME,Maine,township,FALSE,23003,Aroostook
+2300379865,Wallagrass,Wallagrass,ME,Maine,township,FALSE,23003,Aroostook
+2300380285,Washburn,Washburn,ME,Maine,township,FALSE,23003,Aroostook
+2300382770,Westfield,Westfield,ME,Maine,township,FALSE,23003,Aroostook
+2300383540,Westmanland,Westmanland,ME,Maine,township,FALSE,23003,Aroostook
+2300383785,Weston,Weston,ME,Maine,township,FALSE,23003,Aroostook
+2300386865,Winterville,Winterville,ME,Maine,township,FALSE,23003,Aroostook
+2300387215,Woodland,Woodland,ME,Maine,township,FALSE,23003,Aroostook
+2300502655,Baldwin,Baldwin,ME,Maine,township,FALSE,23005,Cumberland
+2300507170,Bridgton,Bridgton,ME,Maine,township,FALSE,23005,Cumberland
+2300508430,Brunswick,Brunswick,ME,Maine,township,FALSE,23005,Cumberland
+2300510180,Cape Elizabeth,Cape Elizabeth,ME,Maine,township,FALSE,23005,Cumberland
+2300511125,Casco,Casco,ME,Maine,township,FALSE,23005,Cumberland
+2300512300,Chebeague Island,Chebeague Island,ME,Maine,township,FALSE,23005,Cumberland
+2300515430,Cumberland,Cumberland,ME,Maine,township,FALSE,23005,Cumberland
+2300524495,Falmouth,Falmouth,ME,Maine,township,FALSE,23005,Cumberland
+2300526525,Freeport,Freeport,ME,Maine,township,FALSE,23005,Cumberland
+2300527025,Frye Island,Frye Island,ME,Maine,township,FALSE,23005,Cumberland
+2300528240,Gorham,Gorham,ME,Maine,township,FALSE,23005,Cumberland
+2300528870,Gray,Gray,ME,Maine,township,FALSE,23005,Cumberland
+2300531390,Harpswell,Harpswell,ME,Maine,township,FALSE,23005,Cumberland
+2300531600,Harrison,Harrison,ME,Maine,township,FALSE,23005,Cumberland
+2300541067,Long Island,Long Island,ME,Maine,township,FALSE,23005,Cumberland
+2300548085,Naples,Naples,ME,Maine,township,FALSE,23005,Cumberland
+2300548820,New Gloucester,New Gloucester,ME,Maine,township,FALSE,23005,Cumberland
+2300553860,North Yarmouth,North Yarmouth,ME,Maine,township,FALSE,23005,Cumberland
+2300560685,Pownal,Pownal,ME,Maine,township,FALSE,23005,Cumberland
+2300561945,Raymond,Raymond,ME,Maine,township,FALSE,23005,Cumberland
+2300566145,Scarborough,Scarborough,ME,Maine,township,FALSE,23005,Cumberland
+2300566775,Sebago,Sebago,ME,Maine,township,FALSE,23005,Cumberland
+2300573670,Standish,Standish,ME,Maine,township,FALSE,23005,Cumberland
+2300586025,Windham,Windham,ME,Maine,township,FALSE,23005,Cumberland
+2300587845,Yarmouth,Yarmouth,ME,Maine,township,FALSE,23005,Cumberland
+2300702235,Avon,Avon,ME,Maine,township,FALSE,23007,Franklin
+2300710740,Carrabassett Valley,Carrabassett Valley,ME,Maine,township,FALSE,23007,Franklin
+2300710915,Carthage,Carthage,ME,Maine,township,FALSE,23007,Franklin
+2300712595,Chesterville,Chesterville,ME,Maine,township,FALSE,23007,Franklin
+2300714205,Coplin,Coplin,ME,Maine,township,FALSE,23007,Franklin
+2300716165,Dallas,Dallas,ME,Maine,township,FALSE,23007,Franklin
+2300724005,Eustis,Eustis,ME,Maine,township,FALSE,23007,Franklin
+2300724775,Farmington,Farmington,ME,Maine,township,FALSE,23007,Franklin
+2300734820,Industry,Industry,ME,Maine,township,FALSE,23007,Franklin
+2300735625,Jay,Jay,ME,Maine,township,FALSE,23007,Franklin
+2300737025,Kingfield,Kingfield,ME,Maine,township,FALSE,23007,Franklin
+2300749345,New Sharon,New Sharon,ME,Maine,township,FALSE,23007,Franklin
+2300749520,New Vineyard,New Vineyard,ME,Maine,township,FALSE,23007,Franklin
+2300758445,Phillips,Phillips,ME,Maine,township,FALSE,23007,Franklin
+2300761840,Rangeley,Rangeley,ME,Maine,township,FALSE,23007,Franklin
+2300761875,Rangeley,Rangeley,ME,Maine,township,FALSE,23007,Franklin
+2300765655,Sandy River,Sandy River,ME,Maine,township,FALSE,23007,Franklin
+2300774825,Strong,Strong,ME,Maine,township,FALSE,23007,Franklin
+2300775980,Temple,Temple,ME,Maine,township,FALSE,23007,Franklin
+2300781300,Weld,Weld,ME,Maine,township,FALSE,23007,Franklin
+2300785850,Wilton,Wilton,ME,Maine,township,FALSE,23007,Franklin
+2300901185,Amherst,Amherst,ME,Maine,township,FALSE,23009,Hancock
+2300902165,Aurora,Aurora,ME,Maine,township,FALSE,23009,Hancock
+2300902865,Bar Harbor,Bar Harbor,ME,Maine,township,FALSE,23009,Hancock
+2300905700,Blue Hill,Blue Hill,ME,Maine,township,FALSE,23009,Hancock
+2300907800,Brooklin,Brooklin,ME,Maine,township,FALSE,23009,Hancock
+2300907975,Brooksville,Brooksville,ME,Maine,township,FALSE,23009,Hancock
+2300908815,Bucksport,Bucksport,ME,Maine,township,FALSE,23009,Hancock
+2300911265,Castine,Castine,ME,Maine,township,FALSE,23009,Hancock
+2300914905,Cranberry Isles,Cranberry Isles,ME,Maine,township,FALSE,23009,Hancock
+2300916935,Dedham,Dedham,ME,Maine,township,FALSE,23009,Hancock
+2300917145,Deer Isle,Deer Isle,ME,Maine,township,FALSE,23009,Hancock
+2300919770,Eastbrook,Eastbrook,ME,Maine,township,FALSE,23009,Hancock
+2300926350,Franklin,Franklin,ME,Maine,township,FALSE,23009,Hancock
+2300926595,Frenchboro,Frenchboro,ME,Maine,township,FALSE,23009,Hancock
+2300928450,Gouldsboro,Gouldsboro,ME,Maine,township,FALSE,23009,Hancock
+2300928975,Great Pond,Great Pond,ME,Maine,township,FALSE,23009,Hancock
+2300930970,Hancock,Hancock,ME,Maine,township,FALSE,23009,Hancock
+2300938180,Lamoine,Lamoine,ME,Maine,township,FALSE,23009,Hancock
+2300943430,Mariaville,Mariaville,ME,Maine,township,FALSE,23009,Hancock
+2300947630,Mount Desert,Mount Desert,ME,Maine,township,FALSE,23009,Hancock
+2300955505,Orland,Orland,ME,Maine,township,FALSE,23009,Hancock
+2300955855,Osborn,Osborn,ME,Maine,township,FALSE,23009,Hancock
+2300955890,Otis,Otis,ME,Maine,township,FALSE,23009,Hancock
+2300957920,Penobscot,Penobscot,ME,Maine,township,FALSE,23009,Hancock
+2300967300,Sedgwick,Sedgwick,ME,Maine,township,FALSE,23009,Hancock
+2300969750,Sorrento,Sorrento,ME,Maine,township,FALSE,23009,Hancock
+2300972865,Southwest Harbor,Southwest Harbor,ME,Maine,township,FALSE,23009,Hancock
+2300974580,Stonington,Stonington,ME,Maine,township,FALSE,23009,Hancock
+2300974965,Sullivan,Sullivan,ME,Maine,township,FALSE,23009,Hancock
+2300975280,Surry,Surry,ME,Maine,township,FALSE,23009,Hancock
+2300975455,Swans Island,Swans Island,ME,Maine,township,FALSE,23009,Hancock
+2300977345,Tremont,Tremont,ME,Maine,township,FALSE,23009,Hancock
+2300977415,Trenton,Trenton,ME,Maine,township,FALSE,23009,Hancock
+2300978925,Verona Island,Verona Island,ME,Maine,township,FALSE,23009,Hancock
+2300980040,Waltham,Waltham,ME,Maine,township,FALSE,23009,Hancock
+2300986655,Winter Harbor,Winter Harbor,ME,Maine,township,FALSE,23009,Hancock
+2301100590,Albion,Albion,ME,Maine,township,FALSE,23011,Kennebec
+2301104020,Belgrade,Belgrade,ME,Maine,township,FALSE,23011,Kennebec
+2301104475,Benton,Benton,ME,Maine,township,FALSE,23011,Kennebec
+2301112350,Chelsea,Chelsea,ME,Maine,township,FALSE,23011,Kennebec
+2301112735,China,China,ME,Maine,township,FALSE,23011,Kennebec
+2301113470,Clinton,Clinton,ME,Maine,township,FALSE,23011,Kennebec
+2301124670,Farmingdale,Farmingdale,ME,Maine,township,FALSE,23011,Kennebec
+2301124950,Fayette,Fayette,ME,Maine,township,FALSE,23011,Kennebec
+2301140175,Litchfield,Litchfield,ME,Maine,township,FALSE,23011,Kennebec
+2301143080,Manchester,Manchester,ME,Maine,township,FALSE,23011,Kennebec
+2301146405,Monmouth,Monmouth,ME,Maine,township,FALSE,23011,Kennebec
+2301147770,Mount Vernon,Mount Vernon,ME,Maine,township,FALSE,23011,Kennebec
+2301154560,Oakland,Oakland,ME,Maine,township,FALSE,23011,Kennebec
+2301159110,Pittston,Pittston,ME,Maine,township,FALSE,23011,Kennebec
+2301161700,Randolph,Randolph,ME,Maine,township,FALSE,23011,Kennebec
+2301162190,Readfield,Readfield,ME,Maine,township,FALSE,23011,Kennebec
+2301163835,Rome,Rome,ME,Maine,township,FALSE,23011,Kennebec
+2301168385,Sidney,Sidney,ME,Maine,township,FALSE,23011,Kennebec
+2301178745,Vassalboro,Vassalboro,ME,Maine,township,FALSE,23011,Kennebec
+2301179025,Vienna,Vienna,ME,Maine,township,FALSE,23011,Kennebec
+2301180880,Wayne,Wayne,ME,Maine,township,FALSE,23011,Kennebec
+2301182945,West Gardiner,West Gardiner,ME,Maine,township,FALSE,23011,Kennebec
+2301186165,Windsor,Windsor,ME,Maine,township,FALSE,23011,Kennebec
+2301186515,Winslow,Winslow,ME,Maine,township,FALSE,23011,Kennebec
+2301186970,Winthrop,Winthrop,ME,Maine,township,FALSE,23011,Kennebec
+2301301465,Appleton,Appleton,ME,Maine,township,FALSE,23013,Knox
+2301309725,Camden,Camden,ME,Maine,township,FALSE,23013,Knox
+2301315780,Cushing,Cushing,ME,Maine,township,FALSE,23013,Knox
+2301326805,Friendship,Friendship,ME,Maine,township,FALSE,23013,Knox
+2301333840,Hope,Hope,ME,Maine,township,FALSE,23013,Knox
+2301335135,Isle au Haut,Isle au Haut,ME,Maine,township,FALSE,23013,Knox
+2301344165,Matinicus Isle,Matinicus Isle,ME,Maine,township,FALSE,23013,Knox
+2301351620,North Haven,North Haven,ME,Maine,township,FALSE,23013,Knox
+2301356135,Owls Head,Owls Head,ME,Maine,township,FALSE,23013,Knox
+2301363660,Rockport,Rockport,ME,Maine,township,FALSE,23013,Knox
+2301365130,St. George,St. George,ME,Maine,township,FALSE,23013,Knox
+2301372585,South Thomaston,South Thomaston,ME,Maine,township,FALSE,23013,Knox
+2301376365,Thomaston,Thomaston,ME,Maine,township,FALSE,23013,Knox
+2301378115,Union,Union,ME,Maine,township,FALSE,23013,Knox
+2301379130,Vinalhaven,Vinalhaven,ME,Maine,township,FALSE,23013,Knox
+2301380215,Warren,Warren,ME,Maine,township,FALSE,23013,Knox
+2301380425,Washington,Washington,ME,Maine,township,FALSE,23013,Knox
+2301501010,Alna,Alna,ME,Maine,township,FALSE,23015,Lincoln
+2301506050,Boothbay,Boothbay,ME,Maine,township,FALSE,23015,Lincoln
+2301506120,Boothbay Harbor,Boothbay Harbor,ME,Maine,township,FALSE,23015,Lincoln
+2301506855,Bremen,Bremen,ME,Maine,township,FALSE,23015,Lincoln
+2301507485,Bristol,Bristol,ME,Maine,township,FALSE,23015,Lincoln
+2301516235,Damariscotta,Damariscotta,ME,Maine,township,FALSE,23015,Lincoln
+2301518475,Dresden,Dresden,ME,Maine,township,FALSE,23015,Lincoln
+2301522675,Edgecomb,Edgecomb,ME,Maine,township,FALSE,23015,Lincoln
+2301535695,Jefferson,Jefferson,ME,Maine,township,FALSE,23015,Lincoln
+2301546335,Monhegan,Monhegan,ME,Maine,township,FALSE,23015,Lincoln
+2301548645,Newcastle,Newcastle,ME,Maine,township,FALSE,23015,Lincoln
+2301549660,Nobleboro,Nobleboro,ME,Maine,township,FALSE,23015,Lincoln
+2301569645,Somerville,Somerville,ME,Maine,township,FALSE,23015,Lincoln
+2301570240,South Bristol,South Bristol,ME,Maine,township,FALSE,23015,Lincoln
+2301571955,Southport,Southport,ME,Maine,township,FALSE,23015,Lincoln
+2301579550,Waldoboro,Waldoboro,ME,Maine,township,FALSE,23015,Lincoln
+2301584140,Westport Island,Westport Island,ME,Maine,township,FALSE,23015,Lincoln
+2301585010,Whitefield,Whitefield,ME,Maine,township,FALSE,23015,Lincoln
+2301587075,Wiscasset,Wiscasset,ME,Maine,township,FALSE,23015,Lincoln
+2301701325,Andover,Andover,ME,Maine,township,FALSE,23017,Oxford
+2301704825,Bethel,Bethel,ME,Maine,township,FALSE,23017,Oxford
+2301708150,Brownfield,Brownfield,ME,Maine,township,FALSE,23017,Oxford
+2301708710,Buckfield,Buckfield,ME,Maine,township,FALSE,23017,Oxford
+2301709550,Byron,Byron,ME,Maine,township,FALSE,23017,Oxford
+2301710005,Canton,Canton,ME,Maine,township,FALSE,23017,Oxford
+2301717250,Denmark,Denmark,ME,Maine,township,FALSE,23017,Oxford
+2301717740,Dixfield,Dixfield,ME,Maine,township,FALSE,23017,Oxford
+2301726910,Fryeburg,Fryeburg,ME,Maine,township,FALSE,23017,Oxford
+2301727505,Gilead,Gilead,ME,Maine,township,FALSE,23017,Oxford
+2301729710,Greenwood,Greenwood,ME,Maine,township,FALSE,23017,Oxford
+2301731110,Hanover,Hanover,ME,Maine,township,FALSE,23017,Oxford
+2301731670,Hartford,Hartford,ME,Maine,township,FALSE,23017,Oxford
+2301732370,Hebron,Hebron,ME,Maine,township,FALSE,23017,Oxford
+2301733315,Hiram,Hiram,ME,Maine,township,FALSE,23017,Oxford
+2301739422,Lincoln,Lincoln,ME,Maine,township,FALSE,23017,Oxford
+2301741365,Lovell,Lovell,ME,Maine,township,FALSE,23017,Oxford
+2301745285,Mexico,Mexico,ME,Maine,township,FALSE,23017,Oxford
+2301749275,Newry,Newry,ME,Maine,township,FALSE,23017,Oxford
+2301754000,Norway,Norway,ME,Maine,township,FALSE,23017,Oxford
+2301755960,Otisfield,Otisfield,ME,Maine,township,FALSE,23017,Oxford
+2301756310,Oxford,Oxford,ME,Maine,township,FALSE,23017,Oxford
+2301756625,Paris,Paris,ME,Maine,township,FALSE,23017,Oxford
+2301758270,Peru,Peru,ME,Maine,township,FALSE,23017,Oxford
+2301760405,Porter,Porter,ME,Maine,township,FALSE,23017,Oxford
+2301764185,Roxbury,Roxbury,ME,Maine,township,FALSE,23017,Oxford
+2301764290,Rumford,Rumford,ME,Maine,township,FALSE,23017,Oxford
+2301774510,Stoneham,Stoneham,ME,Maine,township,FALSE,23017,Oxford
+2301774685,Stow,Stow,ME,Maine,township,FALSE,23017,Oxford
+2301775035,Sumner,Sumner,ME,Maine,township,FALSE,23017,Oxford
+2301775595,Sweden,Sweden,ME,Maine,township,FALSE,23017,Oxford
+2301778465,Upton,Upton,ME,Maine,township,FALSE,23017,Oxford
+2301780635,Waterford,Waterford,ME,Maine,township,FALSE,23017,Oxford
+2301783890,West Paris,West Paris,ME,Maine,township,FALSE,23017,Oxford
+2301787355,Woodstock,Woodstock,ME,Maine,township,FALSE,23017,Oxford
+2301901115,Alton,Alton,ME,Maine,township,FALSE,23019,Penobscot
+2301906575,Bradford,Bradford,ME,Maine,township,FALSE,23019,Penobscot
+2301906680,Bradley,Bradley,ME,Maine,township,FALSE,23019,Penobscot
+2301909200,Burlington,Burlington,ME,Maine,township,FALSE,23019,Penobscot
+2301910670,Carmel,Carmel,ME,Maine,township,FALSE,23019,Penobscot
+2301910810,Carroll,Carroll,ME,Maine,township,FALSE,23019,Penobscot
+2301912105,Charleston,Charleston,ME,Maine,township,FALSE,23019,Penobscot
+2301912525,Chester,Chester,ME,Maine,township,FALSE,23019,Penobscot
+2301913365,Clifton,Clifton,ME,Maine,township,FALSE,23019,Penobscot
+2301914310,Corinna,Corinna,ME,Maine,township,FALSE,23019,Penobscot
+2301914380,Corinth,Corinth,ME,Maine,township,FALSE,23019,Penobscot
+2301917530,Dexter,Dexter,ME,Maine,township,FALSE,23019,Penobscot
+2301917950,Dixmont,Dixmont,ME,Maine,township,FALSE,23019,Penobscot
+2301921030,East Millinocket,East Millinocket,ME,Maine,township,FALSE,23019,Penobscot
+2301922535,Eddington,Eddington,ME,Maine,township,FALSE,23019,Penobscot
+2301922710,Edinburg,Edinburg,ME,Maine,township,FALSE,23019,Penobscot
+2301923620,Enfield,Enfield,ME,Maine,township,FALSE,23019,Penobscot
+2301923865,Etna,Etna,ME,Maine,township,FALSE,23019,Penobscot
+2301924110,Exeter,Exeter,ME,Maine,township,FALSE,23019,Penobscot
+2301927190,Garland,Garland,ME,Maine,township,FALSE,23019,Penobscot
+2301927645,Glenburn,Glenburn,ME,Maine,township,FALSE,23019,Penobscot
+2301929185,Greenbush,Greenbush,ME,Maine,township,FALSE,23019,Penobscot
+2301930795,Hampden,Hampden,ME,Maine,township,FALSE,23019,Penobscot
+2301932510,Hermon,Hermon,ME,Maine,township,FALSE,23019,Penobscot
+2301933490,Holden,Holden,ME,Maine,township,FALSE,23019,Penobscot
+2301934190,Howland,Howland,ME,Maine,township,FALSE,23019,Penobscot
+2301934365,Hudson,Hudson,ME,Maine,township,FALSE,23019,Penobscot
+2301936325,Kenduskeag,Kenduskeag,ME,Maine,township,FALSE,23019,Penobscot
+2301937760,Lagrange,Lagrange,ME,Maine,township,FALSE,23019,Penobscot
+2301938005,Lakeville,Lakeville,ME,Maine,township,FALSE,23019,Penobscot
+2301938530,Lee,Lee,ME,Maine,township,FALSE,23019,Penobscot
+2301938705,Levant,Levant,ME,Maine,township,FALSE,23019,Penobscot
+2301939475,Lincoln,Lincoln,ME,Maine,township,FALSE,23019,Penobscot
+2301941435,Lowell,Lowell,ME,Maine,township,FALSE,23019,Penobscot
+2301944270,Mattawamkeag,Mattawamkeag,ME,Maine,township,FALSE,23019,Penobscot
+2301944340,Maxfield,Maxfield,ME,Maine,township,FALSE,23019,Penobscot
+2301945005,Medway,Medway,ME,Maine,township,FALSE,23019,Penobscot
+2301945670,Milford,Milford,ME,Maine,township,FALSE,23019,Penobscot
+2301945810,Millinocket,Millinocket,ME,Maine,township,FALSE,23019,Penobscot
+2301947560,Mount Chase,Mount Chase,ME,Maine,township,FALSE,23019,Penobscot
+2301948505,Newburgh,Newburgh,ME,Maine,township,FALSE,23019,Penobscot
+2301949065,Newport,Newport,ME,Maine,township,FALSE,23019,Penobscot
+2301955565,Orono,Orono,ME,Maine,township,FALSE,23019,Penobscot
+2301955680,Orrington,Orrington,ME,Maine,township,FALSE,23019,Penobscot
+2301957045,Passadumkeag,Passadumkeag,ME,Maine,township,FALSE,23019,Penobscot
+2301957150,Patten,Patten,ME,Maine,township,FALSE,23019,Penobscot
+2301959950,Plymouth,Plymouth,ME,Maine,township,FALSE,23019,Penobscot
+2301967160,Seboeis,Seboeis,ME,Maine,township,FALSE,23019,Penobscot
+2301973250,Springfield,Springfield,ME,Maine,township,FALSE,23019,Penobscot
+2301973600,Stacyville,Stacyville,ME,Maine,township,FALSE,23019,Penobscot
+2301974055,Stetson,Stetson,ME,Maine,township,FALSE,23019,Penobscot
+2301978780,Veazie,Veazie,ME,Maine,township,FALSE,23019,Penobscot
+2301981055,Webster,Webster,ME,Maine,township,FALSE,23019,Penobscot
+2301986305,Winn,Winn,ME,Maine,township,FALSE,23019,Penobscot
+2301987390,Woodville,Woodville,ME,Maine,township,FALSE,23019,Penobscot
+2302100100,Abbot,Abbot,ME,Maine,township,FALSE,23021,Piscataquis
+2302103740,Beaver Cove,Beaver Cove,ME,Maine,township,FALSE,23021,Piscataquis
+2302106400,Bowerbank,Bowerbank,ME,Maine,township,FALSE,23021,Piscataquis
+2302108325,Brownville,Brownville,ME,Maine,township,FALSE,23021,Piscataquis
+2302118195,Dover-Foxcroft,Dover-Foxcroft,ME,Maine,township,FALSE,23021,Piscataquis
+2302129535,Greenville,Greenville,ME,Maine,township,FALSE,23021,Piscataquis
+2302130095,Guilford,Guilford,ME,Maine,township,FALSE,23021,Piscataquis
+2302137095,Kingsbury,Kingsbury,ME,Maine,township,FALSE,23021,Piscataquis
+2302137970,Lake View,Lake View,ME,Maine,township,FALSE,23021,Piscataquis
+2302144830,Medford,Medford,ME,Maine,township,FALSE,23021,Piscataquis
+2302146020,Milo,Milo,ME,Maine,township,FALSE,23021,Piscataquis
+2302146580,Monson,Monson,ME,Maine,township,FALSE,23021,Piscataquis
+2302156765,Parkman,Parkman,ME,Maine,township,FALSE,23021,Piscataquis
+2302165865,Sangerville,Sangerville,ME,Maine,township,FALSE,23021,Piscataquis
+2302166950,Sebec,Sebec,ME,Maine,township,FALSE,23021,Piscataquis
+2302168140,Shirley,Shirley,ME,Maine,township,FALSE,23021,Piscataquis
+2302181405,Wellington,Wellington,ME,Maine,township,FALSE,23021,Piscataquis
+2302185710,Willimantic,Willimantic,ME,Maine,township,FALSE,23021,Piscataquis
+2302301570,Arrowsic,Arrowsic,ME,Maine,township,FALSE,23023,Sagadahoc
+2302306260,Bowdoin,Bowdoin,ME,Maine,township,FALSE,23023,Sagadahoc
+2302306365,Bowdoinham,Bowdoinham,ME,Maine,township,FALSE,23023,Sagadahoc
+2302327295,Georgetown,Georgetown,ME,Maine,township,FALSE,23023,Sagadahoc
+2302358515,Phippsburg,Phippsburg,ME,Maine,township,FALSE,23023,Sagadahoc
+2302362645,Richmond,Richmond,ME,Maine,township,FALSE,23023,Sagadahoc
+2302376960,Topsham,Topsham,ME,Maine,township,FALSE,23023,Sagadahoc
+2302381930,West Bath,West Bath,ME,Maine,township,FALSE,23023,Sagadahoc
+2302387460,Woolwich,Woolwich,ME,Maine,township,FALSE,23023,Sagadahoc
+2302501395,Anson,Anson,ME,Maine,township,FALSE,23025,Somerset
+2302501885,Athens,Athens,ME,Maine,township,FALSE,23025,Somerset
+2302505000,Bingham,Bingham,ME,Maine,township,FALSE,23025,Somerset
+2302507380,Brighton,Brighton,ME,Maine,township,FALSE,23025,Somerset
+2302509655,Cambridge,Cambridge,ME,Maine,township,FALSE,23025,Somerset
+2302509935,Canaan,Canaan,ME,Maine,township,FALSE,23025,Somerset
+2302510495,Caratunk,Caratunk,ME,Maine,township,FALSE,23025,Somerset
+2302514555,Cornville,Cornville,ME,Maine,township,FALSE,23025,Somerset
+2302517285,Dennistown,Dennistown,ME,Maine,township,FALSE,23025,Somerset
+2302517460,Detroit,Detroit,ME,Maine,township,FALSE,23025,Somerset
+2302523410,Embden,Embden,ME,Maine,township,FALSE,23025,Somerset
+2302524320,Fairfield,Fairfield,ME,Maine,township,FALSE,23025,Somerset
+2302531355,Harmony,Harmony,ME,Maine,township,FALSE,23025,Somerset
+2302531740,Hartland,Hartland,ME,Maine,township,FALSE,23025,Somerset
+2302532895,Highland,Highland,ME,Maine,township,FALSE,23025,Somerset
+2302535345,Jackman,Jackman,ME,Maine,township,FALSE,23025,Somerset
+2302542660,Madison,Madison,ME,Maine,township,FALSE,23025,Somerset
+2302545110,Mercer,Mercer,ME,Maine,township,FALSE,23025,Somerset
+2302547140,Moose River,Moose River,ME,Maine,township,FALSE,23025,Somerset
+2302547455,Moscow,Moscow,ME,Maine,township,FALSE,23025,Somerset
+2302549205,New Portland,New Portland,ME,Maine,township,FALSE,23025,Somerset
+2302549835,Norridgewock,Norridgewock,ME,Maine,township,FALSE,23025,Somerset
+2302556520,Palmyra,Palmyra,ME,Maine,township,FALSE,23025,Somerset
+2302559005,Pittsfield,Pittsfield,ME,Maine,township,FALSE,23025,Somerset
+2302559705,Pleasant Ridge,Pleasant Ridge,ME,Maine,township,FALSE,23025,Somerset
+2302562995,Ripley,Ripley,ME,Maine,township,FALSE,23025,Somerset
+2302564850,St. Albans,St. Albans,ME,Maine,township,FALSE,23025,Somerset
+2302568910,Skowhegan,Skowhegan,ME,Maine,township,FALSE,23025,Somerset
+2302569155,Smithfield,Smithfield,ME,Maine,township,FALSE,23025,Somerset
+2302569505,Solon,Solon,ME,Maine,township,FALSE,23025,Somerset
+2302573845,Starks,Starks,ME,Maine,township,FALSE,23025,Somerset
+2302576190,The Forks,The Forks,ME,Maine,township,FALSE,23025,Somerset
+2302582840,West Forks,West Forks,ME,Maine,township,FALSE,23025,Somerset
+2302704125,Belmont,Belmont,ME,Maine,township,FALSE,23027,Waldo
+2302707870,Brooks,Brooks,ME,Maine,township,FALSE,23027,Waldo
+2302709270,Burnham,Burnham,ME,Maine,township,FALSE,23027,Waldo
+2302726280,Frankfort,Frankfort,ME,Maine,township,FALSE,23027,Waldo
+2302726420,Freedom,Freedom,ME,Maine,township,FALSE,23027,Waldo
+2302735240,Islesboro,Islesboro,ME,Maine,township,FALSE,23027,Waldo
+2302735450,Jackson,Jackson,ME,Maine,township,FALSE,23027,Waldo
+2302737585,Knox,Knox,ME,Maine,township,FALSE,23027,Waldo
+2302739055,Liberty,Liberty,ME,Maine,township,FALSE,23027,Waldo
+2302739755,Lincolnville,Lincolnville,ME,Maine,township,FALSE,23027,Waldo
+2302746475,Monroe,Monroe,ME,Maine,township,FALSE,23027,Waldo
+2302746790,Montville,Montville,ME,Maine,township,FALSE,23027,Waldo
+2302747245,Morrill,Morrill,ME,Maine,township,FALSE,23027,Waldo
+2302752845,Northport,Northport,ME,Maine,township,FALSE,23027,Waldo
+2302756450,Palermo,Palermo,ME,Maine,township,FALSE,23027,Waldo
+2302761210,Prospect,Prospect,ME,Maine,township,FALSE,23027,Waldo
+2302766565,Searsmont,Searsmont,ME,Maine,township,FALSE,23027,Waldo
+2302766635,Searsport,Searsport,ME,Maine,township,FALSE,23027,Waldo
+2302774475,Stockton Springs,Stockton Springs,ME,Maine,township,FALSE,23027,Waldo
+2302775525,Swanville,Swanville,ME,Maine,township,FALSE,23027,Waldo
+2302776610,Thorndike,Thorndike,ME,Maine,township,FALSE,23027,Waldo
+2302777625,Troy,Troy,ME,Maine,township,FALSE,23027,Waldo
+2302778255,Unity,Unity,ME,Maine,township,FALSE,23027,Waldo
+2302779480,Waldo,Waldo,ME,Maine,township,FALSE,23027,Waldo
+2302786760,Winterport,Winterport,ME,Maine,township,FALSE,23027,Waldo
+2302900380,Addison,Addison,ME,Maine,township,FALSE,23029,Washington
+2302900660,Alexander,Alexander,ME,Maine,township,FALSE,23029,Washington
+2302902480,Baileyville,Baileyville,ME,Maine,township,FALSE,23029,Washington
+2302902970,Baring,Baring,ME,Maine,township,FALSE,23029,Washington
+2302903670,Beals,Beals,ME,Maine,township,FALSE,23029,Washington
+2302903810,Beddington,Beddington,ME,Maine,township,FALSE,23029,Washington
+2302912175,Charlotte,Charlotte,ME,Maine,township,FALSE,23029,Washington
+2302912455,Cherryfield,Cherryfield,ME,Maine,township,FALSE,23029,Washington
+2302913750,Columbia,Columbia,ME,Maine,township,FALSE,23029,Washington
+2302913820,Columbia Falls,Columbia Falls,ME,Maine,township,FALSE,23029,Washington
+2302914100,Cooper,Cooper,ME,Maine,township,FALSE,23029,Washington
+2302914940,Crawford,Crawford,ME,Maine,township,FALSE,23029,Washington
+2302915920,Cutler,Cutler,ME,Maine,township,FALSE,23029,Washington
+2302916410,Danforth,Danforth,ME,Maine,township,FALSE,23029,Washington
+2302916865,Deblois,Deblois,ME,Maine,township,FALSE,23029,Washington
+2302917355,Dennysville,Dennysville,ME,Maine,township,FALSE,23029,Washington
+2302920960,East Machias,East Machias,ME,Maine,township,FALSE,23029,Washington
+2302928660,Grand Lake Stream,Grand Lake Stream,ME,Maine,township,FALSE,23029,Washington
+2302931530,Harrington,Harrington,ME,Maine,township,FALSE,23029,Washington
+2302935905,Jonesboro,Jonesboro,ME,Maine,township,FALSE,23029,Washington
+2302936010,Jonesport,Jonesport,ME,Maine,township,FALSE,23029,Washington
+2302941610,Lubec,Lubec,ME,Maine,township,FALSE,23029,Washington
+2302941960,Machias,Machias,ME,Maine,township,FALSE,23029,Washington
+2302942100,Machiasport,Machiasport,ME,Maine,township,FALSE,23029,Washington
+2302943640,Marshfield,Marshfield,ME,Maine,township,FALSE,23029,Washington
+2302944760,Meddybemps,Meddybemps,ME,Maine,township,FALSE,23029,Washington
+2302945600,Milbridge,Milbridge,ME,Maine,township,FALSE,23029,Washington
+2302951375,Northfield,Northfield,ME,Maine,township,FALSE,23029,Washington
+2302957780,Pembroke,Pembroke,ME,Maine,township,FALSE,23029,Washington
+2302958165,Perry,Perry,ME,Maine,township,FALSE,23029,Washington
+2302961035,Princeton,Princeton,ME,Maine,township,FALSE,23029,Washington
+2302963275,Robbinston,Robbinston,ME,Maine,township,FALSE,23029,Washington
+2302963940,Roque Bluffs,Roque Bluffs,ME,Maine,township,FALSE,23029,Washington
+2302974125,Steuben,Steuben,ME,Maine,township,FALSE,23029,Washington
+2302975770,Talmadge,Talmadge,ME,Maine,township,FALSE,23029,Washington
+2302976895,Topsfield,Topsfield,ME,Maine,township,FALSE,23029,Washington
+2302978675,Vanceboro,Vanceboro,ME,Maine,township,FALSE,23029,Washington
+2302979375,Waite,Waite,ME,Maine,township,FALSE,23029,Washington
+2302981685,Wesley,Wesley,ME,Maine,township,FALSE,23029,Washington
+2302985185,Whiting,Whiting,ME,Maine,township,FALSE,23029,Washington
+2302985290,Whitneyville,Whitneyville,ME,Maine,township,FALSE,23029,Washington
+2303100275,Acton,Acton,ME,Maine,township,FALSE,23031,York
+2303100730,Alfred,Alfred,ME,Maine,township,FALSE,23031,York
+2303101605,Arundel,Arundel,ME,Maine,township,FALSE,23031,York
+2303104720,Berwick,Berwick,ME,Maine,township,FALSE,23031,York
+2303109410,Buxton,Buxton,ME,Maine,township,FALSE,23031,York
+2303114485,Cornish,Cornish,ME,Maine,township,FALSE,23031,York
+2303116725,Dayton,Dayton,ME,Maine,township,FALSE,23031,York
+2303122955,Eliot,Eliot,ME,Maine,township,FALSE,23031,York
+2303133665,Hollis,Hollis,ME,Maine,township,FALSE,23031,York
+2303136535,Kennebunk,Kennebunk,ME,Maine,township,FALSE,23031,York
+2303136745,Kennebunkport,Kennebunkport,ME,Maine,township,FALSE,23031,York
+2303137270,Kittery,Kittery,ME,Maine,township,FALSE,23031,York
+2303138425,Lebanon,Lebanon,ME,Maine,township,FALSE,23031,York
+2303139195,Limerick,Limerick,ME,Maine,township,FALSE,23031,York
+2303139405,Limington,Limington,ME,Maine,township,FALSE,23031,York
+2303141750,Lyman,Lyman,ME,Maine,township,FALSE,23031,York
+2303148750,Newfield,Newfield,ME,Maine,township,FALSE,23031,York
+2303150325,North Berwick,North Berwick,ME,Maine,township,FALSE,23031,York
+2303154980,Ogunquit,Ogunquit,ME,Maine,township,FALSE,23031,York
+2303155085,Old Orchard Beach,Old Orchard Beach,ME,Maine,township,FALSE,23031,York
+2303156870,Parsonsfield,Parsonsfield,ME,Maine,township,FALSE,23031,York
+2303167475,Shapleigh,Shapleigh,ME,Maine,township,FALSE,23031,York
+2303170030,South Berwick,South Berwick,ME,Maine,township,FALSE,23031,York
+2303180530,Waterboro,Waterboro,ME,Maine,township,FALSE,23031,York
+2303181475,Wells,Wells,ME,Maine,township,FALSE,23031,York
+2303187985,York,York,ME,Maine,township,FALSE,23031,York

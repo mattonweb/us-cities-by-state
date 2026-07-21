@@ -1,0 +1,476 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+4500100,Abbeville,Abbeville,SC,South Carolina,city,TRUE,45001,Abbeville
+4500165,Abney Crossroads,Abney Crossroads,SC,South Carolina,cdp,FALSE,45055,Kershaw
+4500370,Adams Run,Adams Run,SC,South Carolina,cdp,FALSE,45019,Charleston
+4500550,Aiken,Aiken,SC,South Carolina,city,TRUE,45003,Aiken
+4500775,Alcolu,Alcolu,SC,South Carolina,cdp,FALSE,45027,Clarendon
+4500955,Allendale,Allendale,SC,South Carolina,town,TRUE,45005,Allendale
+4501360,Anderson,Anderson,SC,South Carolina,city,TRUE,45007,Anderson
+4501450,Andrews,Andrews,SC,South Carolina,town,TRUE,45043,Georgetown
+4501810,Antreville,Antreville,SC,South Carolina,cdp,FALSE,45001,Abbeville
+4502080,Arcadia,Arcadia,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4502125,Arcadia Lakes,Arcadia Lakes,SC,South Carolina,town,TRUE,45079,Richland
+4502440,Arial,Arial,SC,South Carolina,cdp,FALSE,45077,Pickens
+4502530,Arkwright,Arkwright,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4502665,Arthurtown,Arthurtown,SC,South Carolina,cdp,FALSE,45079,Richland
+4503115,Ashwood,Ashwood,SC,South Carolina,cdp,FALSE,45061,Lee
+4503205,Atlantic Beach,Atlantic Beach,SC,South Carolina,town,TRUE,45051,Horry
+4503385,Awendaw,Awendaw,SC,South Carolina,town,TRUE,45019,Charleston
+4503430,Aynor,Aynor,SC,South Carolina,town,TRUE,45051,Horry
+4503790,Bamberg,Bamberg,SC,South Carolina,town,TRUE,45009,Bamberg
+4504060,Barnwell,Barnwell,SC,South Carolina,city,TRUE,45011,Barnwell
+4504300,Batesburg-Leesville,Batesburg-Leesville,SC,South Carolina,town,TRUE,45063,Lexington
+4504528,Baxter Village,Baxter Village,SC,South Carolina,cdp,FALSE,45091,York
+4504690,Beaufort,Beaufort,SC,South Carolina,city,TRUE,45013,Beaufort
+4504915,Beech Island,Beech Island,SC,South Carolina,cdp,FALSE,45003,Aiken
+4505365,Belton,Belton,SC,South Carolina,city,TRUE,45007,Anderson
+4505410,Belvedere,Belvedere,SC,South Carolina,cdp,FALSE,45003,Aiken
+4505545,Ben Avon,Ben Avon,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4505680,Bennettsville,Bennettsville,SC,South Carolina,city,TRUE,45069,Marlboro
+4505770,Berea,Berea,SC,South Carolina,cdp,FALSE,45045,Greenville
+4506040,Bethune,Bethune,SC,South Carolina,town,TRUE,45055,Kershaw
+4506310,Bishopville,Bishopville,SC,South Carolina,city,TRUE,45061,Lee
+4506400,Blacksburg,Blacksburg,SC,South Carolina,town,TRUE,45021,Cherokee
+4506490,Blackville,Blackville,SC,South Carolina,town,TRUE,45011,Barnwell
+4506850,Blenheim,Blenheim,SC,South Carolina,town,TRUE,45069,Marlboro
+4507210,Bluffton,Bluffton,SC,South Carolina,town,TRUE,45013,Beaufort
+4507255,Blythewood,Blythewood,SC,South Carolina,town,TRUE,45079,Richland
+4507345,Boiling Springs,Boiling Springs,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4507525,Bonneau,Bonneau,SC,South Carolina,town,TRUE,45015,Berkeley
+4507535,Bonneau Beach,Bonneau Beach,SC,South Carolina,cdp,FALSE,45015,Berkeley
+4507840,Bowman,Bowman,SC,South Carolina,town,TRUE,45075,Orangeburg
+4508110,Boykin,Boykin,SC,South Carolina,cdp,FALSE,45055,Kershaw
+4508155,Bradley,Bradley,SC,South Carolina,cdp,FALSE,45047,Greenwood
+4508245,Branchville,Branchville,SC,South Carolina,town,TRUE,45075,Orangeburg
+4508830,Briarcliffe Acres,Briarcliffe Acres,SC,South Carolina,town,TRUE,45051,Horry
+4509527,Brookdale,Brookdale,SC,South Carolina,cdp,FALSE,45075,Orangeburg
+4509782,Browntown,Browntown,SC,South Carolina,cdp,FALSE,45061,Lee
+4509865,Brunson,Brunson,SC,South Carolina,town,TRUE,45049,Hampton
+4510000,Bucksport,Bucksport,SC,South Carolina,cdp,FALSE,45051,Horry
+4510090,Buffalo,Buffalo,SC,South Carolina,cdp,FALSE,45087,Union
+4510135,Buford,Buford,SC,South Carolina,cdp,FALSE,45057,Lancaster
+4510270,Burnettown,Burnettown,SC,South Carolina,town,TRUE,45003,Aiken
+4510360,Burton,Burton,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4510585,Caesars Head,Caesars Head,SC,South Carolina,cdp,FALSE,45045,Greenville
+4510720,Calhoun Falls,Calhoun Falls,SC,South Carolina,town,TRUE,45001,Abbeville
+4510855,Camden,Camden,SC,South Carolina,city,TRUE,45055,Kershaw
+4510900,Cameron,Cameron,SC,South Carolina,town,TRUE,45017,Calhoun
+4511035,Camp Croft,Camp Croft,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4511125,Campobello,Campobello,SC,South Carolina,town,TRUE,45083,Spartanburg
+4511350,Cane Savannah,Cane Savannah,SC,South Carolina,cdp,FALSE,45085,Sumter
+4511620,Capitol View,Capitol View,SC,South Carolina,cdp,FALSE,45079,Richland
+4511755,Carlisle,Carlisle,SC,South Carolina,town,TRUE,45087,Union
+4511833,Carolina Forest,Carolina Forest,SC,South Carolina,cdp,FALSE,45051,Horry
+4512205,Cash,Cash,SC,South Carolina,cdp,FALSE,45025,Chesterfield
+4512430,Catawba,Catawba,SC,South Carolina,cdp,FALSE,45091,York
+4512520,Cateechee,Cateechee,SC,South Carolina,cdp,FALSE,45077,Pickens
+4512655,Cayce,Cayce,SC,South Carolina,city,TRUE,45063,Lexington
+4512925,Centenary,Centenary,SC,South Carolina,cdp,FALSE,45067,Marion
+4512965,Centerville,Centerville,SC,South Carolina,cdp,FALSE,45007,Anderson
+4513015,Central,Central,SC,South Carolina,town,TRUE,45077,Pickens
+4513060,Central Pacolet,Central Pacolet,SC,South Carolina,town,TRUE,45083,Spartanburg
+4513150,Chapin,Chapin,SC,South Carolina,town,TRUE,45063,Lexington
+4513330,Charleston,Charleston,SC,South Carolina,city,TRUE,45019,Charleston
+4513600,Cheraw,Cheraw,SC,South Carolina,town,TRUE,45025,Chesterfield
+4513735,Cherokee Falls,Cherokee Falls,SC,South Carolina,cdp,FALSE,45021,Cherokee
+4514018,Cherryvale,Cherryvale,SC,South Carolina,cdp,FALSE,45085,Sumter
+4514050,Chesnee,Chesnee,SC,South Carolina,city,TRUE,45083,Spartanburg
+4514095,Chester,Chester,SC,South Carolina,city,TRUE,45023,Chester
+4514140,Chesterfield,Chesterfield,SC,South Carolina,town,TRUE,45025,Chesterfield
+4514230,Chickasaw Point,Chickasaw Point,SC,South Carolina,cdp,FALSE,45073,Oconee
+4514455,City View,City View,SC,South Carolina,cdp,FALSE,45045,Greenville
+4514590,Clarks Hill,Clarks Hill,SC,South Carolina,cdp,FALSE,45065,McCormick
+4514860,Clearwater,Clearwater,SC,South Carolina,cdp,FALSE,45003,Aiken
+4514950,Clemson,Clemson,SC,South Carolina,city,TRUE,45077,Pickens
+4515040,Clemson University,Clemson University,SC,South Carolina,cdp,FALSE,45077,Pickens
+4515220,Clifton,Clifton,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4515295,Clinton,Clinton,SC,South Carolina,city,TRUE,45059,Laurens
+4515310,Clio,Clio,SC,South Carolina,town,TRUE,45069,Marlboro
+4515355,Clover,Clover,SC,South Carolina,town,TRUE,45091,York
+4515625,Cokesbury,Cokesbury,SC,South Carolina,cdp,FALSE,45047,Greenwood
+4516000,Columbia,Columbia,SC,South Carolina,city,TRUE,45079,Richland
+4516180,Conestee,Conestee,SC,South Carolina,cdp,FALSE,45045,Greenville
+4516360,Converse,Converse,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4516405,Conway,Conway,SC,South Carolina,city,TRUE,45051,Horry
+4516675,Coosawhatchie,Coosawhatchie,SC,South Carolina,cdp,FALSE,45053,Jasper
+4516720,Cope,Cope,SC,South Carolina,town,TRUE,45075,Orangeburg
+4516855,Cordova,Cordova,SC,South Carolina,town,TRUE,45075,Orangeburg
+4516945,Coronaca,Coronaca,SC,South Carolina,cdp,FALSE,45047,Greenwood
+4516990,Cottageville,Cottageville,SC,South Carolina,town,TRUE,45029,Colleton
+4517215,Coward,Coward,SC,South Carolina,town,TRUE,45041,Florence
+4517260,Cowpens,Cowpens,SC,South Carolina,town,TRUE,45083,Spartanburg
+4517845,Cross Anchor,Cross Anchor,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4517890,Cross Hill,Cross Hill,SC,South Carolina,town,TRUE,45059,Laurens
+4518250,Dacusville,Dacusville,SC,South Carolina,cdp,FALSE,45077,Pickens
+4518340,Dale,Dale,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4518430,Dalzell,Dalzell,SC,South Carolina,cdp,FALSE,45085,Sumter
+4518475,Danwood,Danwood,SC,South Carolina,cdp,FALSE,45041,Florence
+4518565,Darlington,Darlington,SC,South Carolina,city,TRUE,45031,Darlington
+4518610,Daufuskie Island,Daufuskie Island,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4518706,Daviston,Daviston,SC,South Carolina,cdp,FALSE,45067,Marion
+4518810,DeBordieu Colony,DeBordieu Colony,SC,South Carolina,cdp,FALSE,45043,Georgetown
+4519105,Denmark,Denmark,SC,South Carolina,city,TRUE,45009,Bamberg
+4519285,Dentsville,Dentsville,SC,South Carolina,cdp,FALSE,45079,Richland
+4519420,Dillon,Dillon,SC,South Carolina,city,TRUE,45033,Dillon
+4519870,Donalds,Donalds,SC,South Carolina,town,TRUE,45001,Abbeville
+4520365,Dovesville,Dovesville,SC,South Carolina,cdp,FALSE,45031,Darlington
+4520590,Drayton,Drayton,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4521040,Due West,Due West,SC,South Carolina,town,TRUE,45001,Abbeville
+4521130,Dunbar,Dunbar,SC,South Carolina,cdp,FALSE,45043,Georgetown
+4521265,Duncan,Duncan,SC,South Carolina,town,TRUE,45083,Spartanburg
+4521310,Dunean,Dunean,SC,South Carolina,cdp,FALSE,45045,Greenville
+4521985,Easley,Easley,SC,South Carolina,city,TRUE,45077,Pickens
+4522050,East Camden,East Camden,SC,South Carolina,cdp,FALSE,45055,Kershaw
+4522075,East Gaffney,East Gaffney,SC,South Carolina,cdp,FALSE,45021,Cherokee
+4522390,Eastover,Eastover,SC,South Carolina,town,TRUE,45079,Richland
+4522547,East Sumter,East Sumter,SC,South Carolina,cdp,FALSE,45085,Sumter
+4522795,Edgefield,Edgefield,SC,South Carolina,town,TRUE,45037,Edgefield
+4522997,Edisto,Edisto,SC,South Carolina,cdp,FALSE,45075,Orangeburg
+4523020,Edisto Beach,Edisto Beach,SC,South Carolina,town,TRUE,45029,Colleton
+4523110,Edmund,Edmund,SC,South Carolina,cdp,FALSE,45063,Lexington
+4523200,Ehrhardt,Ehrhardt,SC,South Carolina,town,TRUE,45009,Bamberg
+4523245,Elgin,Elgin,SC,South Carolina,town,TRUE,45055,Kershaw
+4523290,Elgin,Elgin,SC,South Carolina,cdp,FALSE,45057,Lancaster
+4523335,Elko,Elko,SC,South Carolina,town,TRUE,45011,Barnwell
+4523425,Elliott,Elliott,SC,South Carolina,cdp,FALSE,45061,Lee
+4523470,Elloree,Elloree,SC,South Carolina,town,TRUE,45075,Orangeburg
+4523605,Enoree,Enoree,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4523830,Estill,Estill,SC,South Carolina,town,TRUE,45049,Hampton
+4524020,Eureka Mill,Eureka Mill,SC,South Carolina,cdp,FALSE,45023,Chester
+4524100,Eutawville,Eutawville,SC,South Carolina,town,TRUE,45075,Orangeburg
+4524370,Fairfax,Fairfax,SC,South Carolina,town,TRUE,45005,Allendale
+4524505,Fairforest,Fairforest,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4524730,Fair Play,Fair Play,SC,South Carolina,cdp,FALSE,45073,Oconee
+4524865,Fairview Crossroads,Fairview Crossroads,SC,South Carolina,cdp,FALSE,45063,Lexington
+4525360,Fingerville,Fingerville,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4525405,Finklea,Finklea,SC,South Carolina,cdp,FALSE,45051,Horry
+4525540,Five Forks,Five Forks,SC,South Carolina,cdp,FALSE,45045,Greenville
+4525810,Florence,Florence,SC,South Carolina,city,TRUE,45041,Florence
+4525945,Floydale,Floydale,SC,South Carolina,cdp,FALSE,45033,Dillon
+4526035,Folly Beach,Folly Beach,SC,South Carolina,city,TRUE,45019,Charleston
+4526305,Forest Acres,Forest Acres,SC,South Carolina,city,TRUE,45079,Richland
+4526372,Forestbrook,Forestbrook,SC,South Carolina,cdp,FALSE,45051,Horry
+4526485,Foreston,Foreston,SC,South Carolina,cdp,FALSE,45027,Clarendon
+4526845,Fort Lawn,Fort Lawn,SC,South Carolina,town,TRUE,45023,Chester
+4526890,Fort Mill,Fort Mill,SC,South Carolina,town,TRUE,45091,York
+4527070,Fountain Inn,Fountain Inn,SC,South Carolina,city,TRUE,45045,Greenville
+4527565,Fripp Island,Fripp Island,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4527835,Furman,Furman,SC,South Carolina,town,TRUE,45049,Hampton
+4527970,Gadsden,Gadsden,SC,South Carolina,cdp,FALSE,45079,Richland
+4528060,Gaffney,Gaffney,SC,South Carolina,city,TRUE,45021,Cherokee
+4528375,Gantt,Gantt,SC,South Carolina,cdp,FALSE,45045,Greenville
+4528455,Garden City,Garden City,SC,South Carolina,cdp,FALSE,45051,Horry
+4528780,Gaston,Gaston,SC,South Carolina,town,TRUE,45063,Lexington
+4528825,Gayle Mill,Gayle Mill,SC,South Carolina,cdp,FALSE,45023,Chester
+4528870,Georgetown,Georgetown,SC,South Carolina,city,TRUE,45043,Georgetown
+4529005,Gifford,Gifford,SC,South Carolina,town,TRUE,45049,Hampton
+4529050,Gilbert,Gilbert,SC,South Carolina,town,TRUE,45063,Lexington
+4529140,Gillisonville,Gillisonville,SC,South Carolina,cdp,FALSE,45053,Jasper
+4529275,Glendale,Glendale,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4529320,Glenn Springs,Glenn Springs,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4529410,Gloverville,Gloverville,SC,South Carolina,cdp,FALSE,45003,Aiken
+4529635,Golden Grove,Golden Grove,SC,South Carolina,cdp,FALSE,45045,Greenville
+4529815,Goose Creek,Goose Creek,SC,South Carolina,city,TRUE,45015,Berkeley
+4529950,Govan,Govan,SC,South Carolina,town,TRUE,45009,Bamberg
+4530220,Gramling,Gramling,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4530265,Graniteville,Graniteville,SC,South Carolina,cdp,FALSE,45003,Aiken
+4530355,Gray Court,Gray Court,SC,South Carolina,town,TRUE,45059,Laurens
+4530490,Great Falls,Great Falls,SC,South Carolina,town,TRUE,45023,Chester
+4530535,Greeleyville,Greeleyville,SC,South Carolina,town,TRUE,45089,Williamsburg
+4530760,Green Sea,Green Sea,SC,South Carolina,cdp,FALSE,45051,Horry
+4530850,Greenville,Greenville,SC,South Carolina,city,TRUE,45045,Greenville
+4530895,Greenwood,Greenwood,SC,South Carolina,city,TRUE,45047,Greenwood
+4530985,Greer,Greer,SC,South Carolina,city,TRUE,45045,Greenville
+4531210,Grover,Grover,SC,South Carolina,cdp,FALSE,45035,Dorchester
+4531660,Hamer,Hamer,SC,South Carolina,cdp,FALSE,45033,Dillon
+4531885,Hampton,Hampton,SC,South Carolina,town,TRUE,45049,Hampton
+4532065,Hanahan,Hanahan,SC,South Carolina,city,TRUE,45015,Berkeley
+4532172,Harbor Island,Harbor Island,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4532245,Hardeeville,Hardeeville,SC,South Carolina,city,TRUE,45053,Jasper
+4532335,Harleyville,Harleyville,SC,South Carolina,town,TRUE,45035,Dorchester
+4532560,Hartsville,Hartsville,SC,South Carolina,city,TRUE,45031,Darlington
+4532965,Heath Springs,Heath Springs,SC,South Carolina,town,TRUE,45057,Lancaster
+4533100,Helena,Helena,SC,South Carolina,cdp,FALSE,45071,Newberry
+4533145,Hemingway,Hemingway,SC,South Carolina,town,TRUE,45089,Williamsburg
+4533640,Hickory Grove,Hickory Grove,SC,South Carolina,town,TRUE,45091,York
+4533820,Hilda,Hilda,SC,South Carolina,town,TRUE,45011,Barnwell
+4533977,Hilltop,Hilltop,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4534045,Hilton Head Island,Hilton Head Island,SC,South Carolina,town,TRUE,45013,Beaufort
+4534225,Hodges,Hodges,SC,South Carolina,town,TRUE,45047,Greenwood
+4534360,Holly Hill,Holly Hill,SC,South Carolina,town,TRUE,45075,Orangeburg
+4534495,Hollywood,Hollywood,SC,South Carolina,town,TRUE,45019,Charleston
+4534720,Homeland Park,Homeland Park,SC,South Carolina,cdp,FALSE,45007,Anderson
+4534765,Homewood,Homewood,SC,South Carolina,cdp,FALSE,45051,Horry
+4534810,Honea Path,Honea Path,SC,South Carolina,town,TRUE,45007,Anderson
+4534990,Hopkins,Hopkins,SC,South Carolina,cdp,FALSE,45079,Richland
+4535635,India Hook,India Hook,SC,South Carolina,cdp,FALSE,45091,York
+4535755,Inman,Inman,SC,South Carolina,city,TRUE,45083,Spartanburg
+4535800,Inman Mills,Inman Mills,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4535890,Irmo,Irmo,SC,South Carolina,town,TRUE,45079,Richland
+4535980,Irwin,Irwin,SC,South Carolina,cdp,FALSE,45057,Lancaster
+4536070,Islandton,Islandton,SC,South Carolina,cdp,FALSE,45029,Colleton
+4536115,Isle of Palms,Isle of Palms,SC,South Carolina,city,TRUE,45019,Charleston
+4536160,Iva,Iva,SC,South Carolina,town,TRUE,45007,Anderson
+4536205,Jackson,Jackson,SC,South Carolina,town,TRUE,45003,Aiken
+4536250,Jacksonboro,Jacksonboro,SC,South Carolina,cdp,FALSE,45029,Colleton
+4536430,James Island,James Island,SC,South Carolina,town,TRUE,45019,Charleston
+4536475,Jamestown,Jamestown,SC,South Carolina,town,TRUE,45015,Berkeley
+4536610,Jefferson,Jefferson,SC,South Carolina,town,TRUE,45025,Chesterfield
+4536655,Jenkinsville,Jenkinsville,SC,South Carolina,town,TRUE,45039,Fairfield
+4536790,Joanna,Joanna,SC,South Carolina,cdp,FALSE,45059,Laurens
+4537105,Johnsonville,Johnsonville,SC,South Carolina,city,TRUE,45041,Florence
+4537150,Johnston,Johnston,SC,South Carolina,town,TRUE,45037,Edgefield
+4537330,Jonesville,Jonesville,SC,South Carolina,town,TRUE,45087,Union
+4537465,Judson,Judson,SC,South Carolina,cdp,FALSE,45045,Greenville
+4538058,Keowee Key,Keowee Key,SC,South Carolina,cdp,FALSE,45073,Oconee
+4538095,Kershaw,Kershaw,SC,South Carolina,town,TRUE,45057,Lancaster
+4538110,Ketchuptown,Ketchuptown,SC,South Carolina,cdp,FALSE,45051,Horry
+4538162,Kiawah Island,Kiawah Island,SC,South Carolina,town,TRUE,45019,Charleston
+4538590,Kingstree,Kingstree,SC,South Carolina,town,TRUE,45089,Williamsburg
+4538950,Kline,Kline,SC,South Carolina,town,TRUE,45011,Barnwell
+4539220,Ladson,Ladson,SC,South Carolina,cdp,FALSE,45015,Berkeley
+4539265,La France,La France,SC,South Carolina,cdp,FALSE,45007,Anderson
+4539310,Lake City,Lake City,SC,South Carolina,city,TRUE,45041,Florence
+4539475,Lake Murray of Richland,Lake Murray of Richland,SC,South Carolina,cdp,FALSE,45079,Richland
+4539512,Lake Secession,Lake Secession,SC,South Carolina,cdp,FALSE,45001,Abbeville
+4539715,Lake View,Lake View,SC,South Carolina,town,TRUE,45033,Dillon
+4539772,Lakewood,Lakewood,SC,South Carolina,cdp,FALSE,45085,Sumter
+4539785,Lake Wylie,Lake Wylie,SC,South Carolina,cdp,FALSE,45091,York
+4539805,Lamar,Lamar,SC,South Carolina,town,TRUE,45031,Darlington
+4539895,Lancaster,Lancaster,SC,South Carolina,city,TRUE,45057,Lancaster
+4540075,Landrum,Landrum,SC,South Carolina,city,TRUE,45083,Spartanburg
+4540210,Lane,Lane,SC,South Carolina,town,TRUE,45089,Williamsburg
+4540390,Langley,Langley,SC,South Carolina,cdp,FALSE,45003,Aiken
+4540480,Latta,Latta,SC,South Carolina,town,TRUE,45033,Dillon
+4540525,Laurel Bay,Laurel Bay,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4540615,Laurens,Laurens,SC,South Carolina,city,TRUE,45059,Laurens
+4541065,Lesslie,Lesslie,SC,South Carolina,cdp,FALSE,45091,York
+4541335,Lexington,Lexington,SC,South Carolina,town,TRUE,45063,Lexington
+4541380,Liberty,Liberty,SC,South Carolina,city,TRUE,45077,Pickens
+4541740,Lincolnville,Lincolnville,SC,South Carolina,town,TRUE,45019,Charleston
+4541830,Litchfield Beach,Litchfield Beach,SC,South Carolina,cdp,FALSE,45043,Georgetown
+4541965,Little Mountain,Little Mountain,SC,South Carolina,town,TRUE,45071,Newberry
+4542010,Little River,Little River,SC,South Carolina,cdp,FALSE,45051,Horry
+4542055,Little Rock,Little Rock,SC,South Carolina,cdp,FALSE,45033,Dillon
+4542095,Live Oak,Live Oak,SC,South Carolina,cdp,FALSE,45051,Horry
+4542100,Livingston,Livingston,SC,South Carolina,town,TRUE,45075,Orangeburg
+4542145,Lobeco,Lobeco,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4542190,Lockhart,Lockhart,SC,South Carolina,town,TRUE,45087,Union
+4542280,Lodge,Lodge,SC,South Carolina,town,TRUE,45029,Colleton
+4542460,Longcreek,Longcreek,SC,South Carolina,cdp,FALSE,45073,Oconee
+4542730,Loris,Loris,SC,South Carolina,city,TRUE,45051,Horry
+4542820,Lowndesville,Lowndesville,SC,South Carolina,town,TRUE,45001,Abbeville
+4542865,Lowrys,Lowrys,SC,South Carolina,town,TRUE,45023,Chester
+4543000,Lugoff,Lugoff,SC,South Carolina,cdp,FALSE,45055,Kershaw
+4543090,Luray,Luray,SC,South Carolina,town,TRUE,45049,Hampton
+4543135,Lydia,Lydia,SC,South Carolina,cdp,FALSE,45031,Darlington
+4543315,Lyman,Lyman,SC,South Carolina,town,TRUE,45083,Spartanburg
+4543360,Lynchburg,Lynchburg,SC,South Carolina,town,TRUE,45061,Lee
+4543495,McBee,McBee,SC,South Carolina,town,TRUE,45025,Chesterfield
+4543585,McClellanville,McClellanville,SC,South Carolina,town,TRUE,45019,Charleston
+4543630,McColl,McColl,SC,South Carolina,town,TRUE,45069,Marlboro
+4543675,McConnells,McConnells,SC,South Carolina,town,TRUE,45091,York
+4543720,McCormick,McCormick,SC,South Carolina,town,TRUE,45065,McCormick
+4544350,Manning,Manning,SC,South Carolina,city,TRUE,45027,Clarendon
+4544395,Manville,Manville,SC,South Carolina,cdp,FALSE,45061,Lee
+4544575,Marion,Marion,SC,South Carolina,city,TRUE,45067,Marion
+4545115,Mauldin,Mauldin,SC,South Carolina,city,TRUE,45045,Greenville
+4545295,Mayesville,Mayesville,SC,South Carolina,town,TRUE,45085,Sumter
+4545430,Mayo,Mayo,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4545790,Meggett,Meggett,SC,South Carolina,town,TRUE,45019,Charleston
+4547050,Modoc,Modoc,SC,South Carolina,cdp,FALSE,45065,McCormick
+4547200,Monarch Mill,Monarch Mill,SC,South Carolina,cdp,FALSE,45087,Union
+4547275,Moncks Corner,Moncks Corner,SC,South Carolina,town,TRUE,45015,Berkeley
+4547320,Monetta,Monetta,SC,South Carolina,town,TRUE,45081,Saluda
+4548310,Mount Carmel,Mount Carmel,SC,South Carolina,cdp,FALSE,45065,McCormick
+4548355,Mount Croghan,Mount Croghan,SC,South Carolina,town,TRUE,45025,Chesterfield
+4548535,Mount Pleasant,Mount Pleasant,SC,South Carolina,town,TRUE,45019,Charleston
+4548670,Mountville,Mountville,SC,South Carolina,cdp,FALSE,45059,Laurens
+4548737,Mulberry,Mulberry,SC,South Carolina,cdp,FALSE,45085,Sumter
+4548805,Mullins,Mullins,SC,South Carolina,city,TRUE,45067,Marion
+4548900,Murphys Estates,Murphys Estates,SC,South Carolina,cdp,FALSE,45037,Edgefield
+4548985,Murrells Inlet,Murrells Inlet,SC,South Carolina,cdp,FALSE,45043,Georgetown
+4549075,Myrtle Beach,Myrtle Beach,SC,South Carolina,city,TRUE,45051,Horry
+4549390,Neeses,Neeses,SC,South Carolina,town,TRUE,45075,Orangeburg
+4549570,Newberry,Newberry,SC,South Carolina,city,TRUE,45071,Newberry
+4549705,New Ellenton,New Ellenton,SC,South Carolina,town,TRUE,45003,Aiken
+4549885,Newport,Newport,SC,South Carolina,cdp,FALSE,45091,York
+4549975,Newry,Newry,SC,South Carolina,cdp,FALSE,45073,Oconee
+4550020,Newtown,Newtown,SC,South Carolina,cdp,FALSE,45033,Dillon
+4550110,Nichols,Nichols,SC,South Carolina,town,TRUE,45067,Marion
+4550290,Ninety Six,Ninety Six,SC,South Carolina,town,TRUE,45047,Greenwood
+4550515,Norris,Norris,SC,South Carolina,town,TRUE,45077,Pickens
+4550560,North,North,SC,South Carolina,town,TRUE,45075,Orangeburg
+4550695,North Augusta,North Augusta,SC,South Carolina,city,TRUE,45003,Aiken
+4550875,North Charleston,North Charleston,SC,South Carolina,city,TRUE,45019,Charleston
+4551145,North Hartsville,North Hartsville,SC,South Carolina,cdp,FALSE,45031,Darlington
+4551180,Northlake,Northlake,SC,South Carolina,cdp,FALSE,45007,Anderson
+4551280,North Myrtle Beach,North Myrtle Beach,SC,South Carolina,city,TRUE,45051,Horry
+4551367,North Santee,North Santee,SC,South Carolina,cdp,FALSE,45027,Clarendon
+4551550,Norway,Norway,SC,South Carolina,town,TRUE,45075,Orangeburg
+4551720,Oak Grove,Oak Grove,SC,South Carolina,cdp,FALSE,45063,Lexington
+4551887,Oakland,Oakland,SC,South Carolina,cdp,FALSE,45085,Sumter
+4552540,Olanta,Olanta,SC,South Carolina,town,TRUE,45041,Florence
+4552585,Olar,Olar,SC,South Carolina,town,TRUE,45009,Bamberg
+4552900,Olympia,Olympia,SC,South Carolina,cdp,FALSE,45079,Richland
+4553080,Orangeburg,Orangeburg,SC,South Carolina,city,TRUE,45075,Orangeburg
+4553485,Oswego,Oswego,SC,South Carolina,cdp,FALSE,45085,Sumter
+4553845,Pacolet,Pacolet,SC,South Carolina,town,TRUE,45083,Spartanburg
+4554025,Pageland,Pageland,SC,South Carolina,town,TRUE,45025,Chesterfield
+4554340,Pamplico,Pamplico,SC,South Carolina,town,TRUE,45041,Florence
+4554535,Parker,Parker,SC,South Carolina,cdp,FALSE,45045,Greenville
+4554700,Parksville,Parksville,SC,South Carolina,town,TRUE,45065,McCormick
+4554925,Patrick,Patrick,SC,South Carolina,town,TRUE,45025,Chesterfield
+4554970,Pauline,Pauline,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4555015,Pawleys Island,Pawleys Island,SC,South Carolina,town,TRUE,45043,Georgetown
+4555060,Paxville,Paxville,SC,South Carolina,town,TRUE,45027,Clarendon
+4555150,Peak,Peak,SC,South Carolina,town,TRUE,45071,Newberry
+4555420,Pelion,Pelion,SC,South Carolina,town,TRUE,45063,Lexington
+4555465,Pelzer,Pelzer,SC,South Carolina,town,TRUE,45007,Anderson
+4555645,Pendleton,Pendleton,SC,South Carolina,town,TRUE,45007,Anderson
+4555960,Perry,Perry,SC,South Carolina,town,TRUE,45003,Aiken
+4556140,Pickens,Pickens,SC,South Carolina,city,TRUE,45077,Pickens
+4556365,Piedmont,Piedmont,SC,South Carolina,cdp,FALSE,45007,Anderson
+4556545,Pimlico,Pimlico,SC,South Carolina,cdp,FALSE,45015,Berkeley
+4556905,Pine Ridge,Pine Ridge,SC,South Carolina,cdp,FALSE,45031,Darlington
+4556950,Pine Ridge,Pine Ridge,SC,South Carolina,town,TRUE,45063,Lexington
+4557085,Pinewood,Pinewood,SC,South Carolina,town,TRUE,45085,Sumter
+4557175,Pinopolis,Pinopolis,SC,South Carolina,cdp,FALSE,45015,Berkeley
+4557670,Plum Branch,Plum Branch,SC,South Carolina,town,TRUE,45065,McCormick
+4557850,Pomaria,Pomaria,SC,South Carolina,town,TRUE,45071,Newberry
+4558030,Port Royal,Port Royal,SC,South Carolina,town,TRUE,45013,Beaufort
+4558170,Powdersville,Powdersville,SC,South Carolina,cdp,FALSE,45007,Anderson
+4558435,Princeton,Princeton,SC,South Carolina,cdp,FALSE,45059,Laurens
+4558570,Privateer,Privateer,SC,South Carolina,cdp,FALSE,45085,Sumter
+4558615,Promised Land,Promised Land,SC,South Carolina,cdp,FALSE,45047,Greenwood
+4558705,Prosperity,Prosperity,SC,South Carolina,town,TRUE,45071,Newberry
+4558795,Quinby,Quinby,SC,South Carolina,town,TRUE,45041,Florence
+4558930,Rains,Rains,SC,South Carolina,cdp,FALSE,45067,Marion
+4559020,Ravenel,Ravenel,SC,South Carolina,town,TRUE,45019,Charleston
+4559110,Red Bank,Red Bank,SC,South Carolina,cdp,FALSE,45063,Lexington
+4559190,Red Hill,Red Hill,SC,South Carolina,cdp,FALSE,45051,Horry
+4559380,Reevesville,Reevesville,SC,South Carolina,town,TRUE,45035,Dorchester
+4559425,Reidville,Reidville,SC,South Carolina,town,TRUE,45083,Spartanburg
+4559470,Rembert,Rembert,SC,South Carolina,cdp,FALSE,45085,Sumter
+4559920,Richburg,Richburg,SC,South Carolina,town,TRUE,45023,Chester
+4560280,Ridgeland,Ridgeland,SC,South Carolina,town,TRUE,45053,Jasper
+4560325,Ridge Spring,Ridge Spring,SC,South Carolina,town,TRUE,45081,Saluda
+4560370,Ridgeville,Ridgeville,SC,South Carolina,town,TRUE,45035,Dorchester
+4560415,Ridgeway,Ridgeway,SC,South Carolina,town,TRUE,45039,Fairfield
+4561112,Riverview,Riverview,SC,South Carolina,cdp,FALSE,45091,York
+4561405,Rock Hill,Rock Hill,SC,South Carolina,city,TRUE,45091,York
+4561495,Rockville,Rockville,SC,South Carolina,town,TRUE,45019,Charleston
+4561720,Roebuck,Roebuck,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4562035,Rowesville,Rowesville,SC,South Carolina,town,TRUE,45075,Orangeburg
+4562080,Ruby,Ruby,SC,South Carolina,town,TRUE,45025,Chesterfield
+4562305,Russellville,Russellville,SC,South Carolina,cdp,FALSE,45015,Berkeley
+4562395,St. Andrews,St. Andrews,SC,South Carolina,cdp,FALSE,45079,Richland
+4562485,St. Charles,St. Charles,SC,South Carolina,cdp,FALSE,45061,Lee
+4562530,St. George,St. George,SC,South Carolina,town,TRUE,45035,Dorchester
+4562620,St. Matthews,St. Matthews,SC,South Carolina,town,TRUE,45017,Calhoun
+4562755,St. Stephen,St. Stephen,SC,South Carolina,town,TRUE,45015,Berkeley
+4562980,Salem,Salem,SC,South Carolina,town,TRUE,45073,Oconee
+4563115,Salley,Salley,SC,South Carolina,town,TRUE,45003,Aiken
+4563250,Saluda,Saluda,SC,South Carolina,town,TRUE,45081,Saluda
+4563655,Sandy Springs,Sandy Springs,SC,South Carolina,cdp,FALSE,45007,Anderson
+4563665,Sangaree,Sangaree,SC,South Carolina,cdp,FALSE,45015,Berkeley
+4563700,Sans Souci,Sans Souci,SC,South Carolina,cdp,FALSE,45045,Greenville
+4563790,Santee,Santee,SC,South Carolina,town,TRUE,45075,Orangeburg
+4564240,Saxon,Saxon,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4564465,Scotia,Scotia,SC,South Carolina,town,TRUE,45049,Hampton
+4564600,Scranton,Scranton,SC,South Carolina,town,TRUE,45041,Florence
+4564690,Seabrook,Seabrook,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4564712,Seabrook Island,Seabrook Island,SC,South Carolina,town,TRUE,45019,Charleston
+4565005,Sellers,Sellers,SC,South Carolina,town,TRUE,45067,Marion
+4565095,Seneca,Seneca,SC,South Carolina,city,TRUE,45073,Oconee
+4565207,Seven Oaks,Seven Oaks,SC,South Carolina,cdp,FALSE,45063,Lexington
+4565410,Sharon,Sharon,SC,South Carolina,town,TRUE,45091,York
+4565590,Sheldon,Sheldon,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4565680,Shell Point,Shell Point,SC,South Carolina,cdp,FALSE,45013,Beaufort
+4565950,Shiloh,Shiloh,SC,South Carolina,cdp,FALSE,45085,Sumter
+4566400,Silverstreet,Silverstreet,SC,South Carolina,town,TRUE,45071,Newberry
+4566580,Simpsonville,Simpsonville,SC,South Carolina,city,TRUE,45045,Greenville
+4566760,Six Mile,Six Mile,SC,South Carolina,town,TRUE,45077,Pickens
+4566917,Slater-Marietta,Slater-Marietta,SC,South Carolina,cdp,FALSE,45045,Greenville
+4567165,Smoaks,Smoaks,SC,South Carolina,town,TRUE,45029,Colleton
+4567210,Smyrna,Smyrna,SC,South Carolina,town,TRUE,45091,York
+4567255,Snelling,Snelling,SC,South Carolina,town,TRUE,45011,Barnwell
+4567390,Socastee,Socastee,SC,South Carolina,cdp,FALSE,45051,Horry
+4567435,Society Hill,Society Hill,SC,South Carolina,town,TRUE,45031,Darlington
+4567705,South Congaree,South Congaree,SC,South Carolina,town,TRUE,45063,Lexington
+4567750,Southern Shops,Southern Shops,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4568177,South Sumter,South Sumter,SC,South Carolina,cdp,FALSE,45085,Sumter
+4568210,South Union,South Union,SC,South Carolina,cdp,FALSE,45073,Oconee
+4568290,Spartanburg,Spartanburg,SC,South Carolina,city,TRUE,45083,Spartanburg
+4568380,Springdale,Springdale,SC,South Carolina,cdp,FALSE,45057,Lancaster
+4568425,Springdale,Springdale,SC,South Carolina,town,TRUE,45063,Lexington
+4568470,Springfield,Springfield,SC,South Carolina,town,TRUE,45075,Orangeburg
+4568875,Starr,Starr,SC,South Carolina,town,TRUE,45007,Anderson
+4568920,Startex,Startex,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4569010,Stateburg,Stateburg,SC,South Carolina,cdp,FALSE,45085,Sumter
+4570045,Stuckey,Stuckey,SC,South Carolina,town,TRUE,45089,Williamsburg
+4570090,Sullivan's Island,Sullivan's Island,SC,South Carolina,town,TRUE,45019,Charleston
+4570225,Summerton,Summerton,SC,South Carolina,town,TRUE,45027,Clarendon
+4570270,Summerville,Summerville,SC,South Carolina,town,TRUE,45035,Dorchester
+4570315,Summit,Summit,SC,South Carolina,town,TRUE,45063,Lexington
+4570405,Sumter,Sumter,SC,South Carolina,city,TRUE,45085,Sumter
+4570585,Surfside Beach,Surfside Beach,SC,South Carolina,town,TRUE,45051,Horry
+4570675,Swansea,Swansea,SC,South Carolina,town,TRUE,45063,Lexington
+4570900,Sycamore,Sycamore,SC,South Carolina,town,TRUE,45005,Allendale
+4571170,Tamassee,Tamassee,SC,South Carolina,cdp,FALSE,45073,Oconee
+4571305,Tatum,Tatum,SC,South Carolina,town,TRUE,45069,Marlboro
+4571395,Taylors,Taylors,SC,South Carolina,cdp,FALSE,45045,Greenville
+4571417,Tega Cay,Tega Cay,SC,South Carolina,city,TRUE,45091,York
+4571658,The Cliffs Valley,The Cliffs Valley,SC,South Carolina,cdp,FALSE,45045,Greenville
+4571890,Tigerville,Tigerville,SC,South Carolina,cdp,FALSE,45045,Greenville
+4571980,Timmonsville,Timmonsville,SC,South Carolina,town,TRUE,45041,Florence
+4572295,Tradesville,Tradesville,SC,South Carolina,cdp,FALSE,45057,Lancaster
+4572430,Travelers Rest,Travelers Rest,SC,South Carolina,city,TRUE,45045,Greenville
+4572520,Trenton,Trenton,SC,South Carolina,town,TRUE,45037,Edgefield
+4572655,Troy,Troy,SC,South Carolina,town,TRUE,45047,Greenwood
+4572745,Turbeville,Turbeville,SC,South Carolina,town,TRUE,45027,Clarendon
+4572880,Ulmer,Ulmer,SC,South Carolina,town,TRUE,45005,Allendale
+4573105,Union,Union,SC,South Carolina,city,TRUE,45087,Union
+4573240,Unity,Unity,SC,South Carolina,cdp,FALSE,45057,Lancaster
+4573330,Utica,Utica,SC,South Carolina,cdp,FALSE,45073,Oconee
+4573465,Valley Falls,Valley Falls,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4573510,Vance,Vance,SC,South Carolina,town,TRUE,45075,Orangeburg
+4573555,Van Wyck,Van Wyck,SC,South Carolina,town,TRUE,45057,Lancaster
+4573600,Varnville,Varnville,SC,South Carolina,town,TRUE,45049,Hampton
+4573870,Wade Hampton,Wade Hampton,SC,South Carolina,cdp,FALSE,45045,Greenville
+4574050,Wagener,Wagener,SC,South Carolina,town,TRUE,45003,Aiken
+4574095,Walhalla,Walhalla,SC,South Carolina,city,TRUE,45073,Oconee
+4574140,Wallace,Wallace,SC,South Carolina,cdp,FALSE,45069,Marlboro
+4574275,Walterboro,Walterboro,SC,South Carolina,city,TRUE,45029,Colleton
+4574590,Ward,Ward,SC,South Carolina,town,TRUE,45081,Saluda
+4574635,Ware Place,Ware Place,SC,South Carolina,cdp,FALSE,45045,Greenville
+4574680,Ware Shoals,Ware Shoals,SC,South Carolina,town,TRUE,45047,Greenwood
+4574725,Warrenville,Warrenville,SC,South Carolina,cdp,FALSE,45003,Aiken
+4574995,Waterloo,Waterloo,SC,South Carolina,town,TRUE,45059,Laurens
+4575220,Watts Mills,Watts Mills,SC,South Carolina,cdp,FALSE,45059,Laurens
+4575445,Wedgefield,Wedgefield,SC,South Carolina,cdp,FALSE,45085,Sumter
+4575535,Welcome,Welcome,SC,South Carolina,cdp,FALSE,45045,Greenville
+4575580,Wellford,Wellford,SC,South Carolina,city,TRUE,45083,Spartanburg
+4575850,West Columbia,West Columbia,SC,South Carolina,city,TRUE,45063,Lexington
+4576165,Westminster,Westminster,SC,South Carolina,city,TRUE,45073,Oconee
+4576345,West Pelzer,West Pelzer,SC,South Carolina,town,TRUE,45007,Anderson
+4576435,West Union,West Union,SC,South Carolina,town,TRUE,45073,Oconee
+4577042,White Knoll,White Knoll,SC,South Carolina,cdp,FALSE,45063,Lexington
+4577380,Whitmire,Whitmire,SC,South Carolina,town,TRUE,45071,Newberry
+4577425,Whitney,Whitney,SC,South Carolina,cdp,FALSE,45083,Spartanburg
+4577672,Wilkinson Heights,Wilkinson Heights,SC,South Carolina,cdp,FALSE,45075,Orangeburg
+4577785,Williams,Williams,SC,South Carolina,town,TRUE,45029,Colleton
+4577875,Williamston,Williamston,SC,South Carolina,town,TRUE,45007,Anderson
+4577920,Willington,Willington,SC,South Carolina,cdp,FALSE,45065,McCormick
+4577965,Williston,Williston,SC,South Carolina,town,TRUE,45011,Barnwell
+4578190,Windsor,Windsor,SC,South Carolina,town,TRUE,45003,Aiken
+4578460,Winnsboro,Winnsboro,SC,South Carolina,town,TRUE,45039,Fairfield
+4578505,Winnsboro Mills,Winnsboro Mills,SC,South Carolina,cdp,FALSE,45039,Fairfield
+4578640,Wisacky,Wisacky,SC,South Carolina,cdp,FALSE,45061,Lee
+4578820,Woodfield,Woodfield,SC,South Carolina,cdp,FALSE,45079,Richland
+4578910,Woodford,Woodford,SC,South Carolina,town,TRUE,45075,Orangeburg
+4579090,Woodruff,Woodruff,SC,South Carolina,city,TRUE,45083,Spartanburg
+4579341,Wyboo,Wyboo,SC,South Carolina,cdp,FALSE,45027,Clarendon
+4579450,Yemassee,Yemassee,SC,South Carolina,town,TRUE,45013,Beaufort
+4579630,York,York,SC,South Carolina,city,TRUE,45091,York
+4579720,Zion,Zion,SC,South Carolina,cdp,FALSE,45067,Marion

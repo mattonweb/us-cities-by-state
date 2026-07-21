@@ -1,0 +1,335 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+4900540,Alpine,Alpine,UT,Utah,city,TRUE,49049,Utah
+4900650,Alta,Alta,UT,Utah,town,TRUE,49035,Salt Lake
+4900760,Altamont,Altamont,UT,Utah,town,TRUE,49013,Duchesne
+4900870,Alton,Alton,UT,Utah,town,TRUE,49025,Kane
+4901090,Amalga,Amalga,UT,Utah,town,TRUE,49005,Cache
+4901310,American Fork,American Fork,UT,Utah,city,TRUE,49049,Utah
+4901530,Aneth,Aneth,UT,Utah,cdp,FALSE,49037,San Juan
+4901750,Annabella,Annabella,UT,Utah,town,TRUE,49041,Sevier
+4901860,Antimony,Antimony,UT,Utah,town,TRUE,49017,Garfield
+4901905,Apple Valley,Apple Valley,UT,Utah,town,TRUE,49053,Washington
+4902740,Aurora,Aurora,UT,Utah,city,TRUE,49041,Sevier
+4902960,Avon,Avon,UT,Utah,cdp,FALSE,49005,Cache
+4903345,Ballard,Ballard,UT,Utah,town,TRUE,49047,Uintah
+4903950,Bear River City,Bear River City,UT,Utah,city,TRUE,49003,Box Elder
+4904060,Beaver,Beaver,UT,Utah,city,TRUE,49001,Beaver
+4904720,Benjamin,Benjamin,UT,Utah,cdp,FALSE,49049,Utah
+4905050,Benson,Benson,UT,Utah,cdp,FALSE,49005,Cache
+4905380,Beryl Junction,Beryl Junction,UT,Utah,cdp,FALSE,49021,Iron
+4905490,Bicknell,Bicknell,UT,Utah,town,TRUE,49055,Wayne
+4905534,Big Water,Big Water,UT,Utah,town,TRUE,49025,Kane
+4906370,Blanding,Blanding,UT,Utah,city,TRUE,49037,San Juan
+4906590,Bluebell,Bluebell,UT,Utah,cdp,FALSE,49013,Duchesne
+4906700,Bluff,Bluff,UT,Utah,town,TRUE,49037,San Juan
+4906810,Bluffdale,Bluffdale,UT,Utah,city,TRUE,49035,Salt Lake
+4906920,Bonanza,Bonanza,UT,Utah,cdp,FALSE,49047,Uintah
+4907470,Boulder,Boulder,UT,Utah,town,TRUE,49017,Garfield
+4907690,Bountiful,Bountiful,UT,Utah,city,TRUE,49011,Davis
+4908020,Brian Head,Brian Head,UT,Utah,town,TRUE,49021,Iron
+4908460,Brigham City,Brigham City,UT,Utah,city,TRUE,49003,Box Elder
+4908570,Brighton,Brighton,UT,Utah,town,TRUE,49035,Salt Lake
+4908787,Bryce Canyon City,Bryce Canyon City,UT,Utah,town,TRUE,49017,Garfield
+4909725,Cache,Cache,UT,Utah,cdp,FALSE,49005,Cache
+4910330,Cannonville,Cannonville,UT,Utah,town,TRUE,49017,Garfield
+4910440,Carbonville,Carbonville,UT,Utah,cdp,FALSE,49007,Carbon
+4910660,Castle Dale,Castle Dale,UT,Utah,city,TRUE,49015,Emery
+4911000,Castle Valley,Castle Valley,UT,Utah,town,TRUE,49019,Grand
+4911320,Cedar City,Cedar City,UT,Utah,city,TRUE,49021,Iron
+4911430,Cedar Fort,Cedar Fort,UT,Utah,town,TRUE,49049,Utah
+4911435,Cedar Highlands,Cedar Highlands,UT,Utah,cdp,FALSE,49021,Iron
+4911440,Cedar Hills,Cedar Hills,UT,Utah,city,TRUE,49049,Utah
+4911870,Centerfield,Centerfield,UT,Utah,town,TRUE,49039,Sanpete
+4911980,Centerville,Centerville,UT,Utah,city,TRUE,49011,Davis
+4912200,Central,Central,UT,Utah,cdp,FALSE,49053,Washington
+4912260,Central Valley,Central Valley,UT,Utah,town,TRUE,49041,Sevier
+4912420,Charleston,Charleston,UT,Utah,town,TRUE,49051,Wasatch
+4912970,Circleville,Circleville,UT,Utah,town,TRUE,49031,Piute
+4913190,Clarkston,Clarkston,UT,Utah,town,TRUE,49005,Cache
+4913300,Clawson,Clawson,UT,Utah,town,TRUE,49015,Emery
+4913740,Clear Creek,Clear Creek,UT,Utah,cdp,FALSE,49007,Carbon
+4913850,Clearfield,Clearfield,UT,Utah,city,TRUE,49011,Davis
+4914070,Cleveland,Cleveland,UT,Utah,town,TRUE,49015,Emery
+4914290,Clinton,Clinton,UT,Utah,city,TRUE,49011,Davis
+4914840,Coalville,Coalville,UT,Utah,city,TRUE,49043,Summit
+4915720,Copperton,Copperton,UT,Utah,consolidated_city,TRUE,49035,Salt Lake
+4915830,Corinne,Corinne,UT,Utah,city,TRUE,49003,Box Elder
+4915940,Cornish,Cornish,UT,Utah,town,TRUE,49005,Cache
+4916270,Cottonwood Heights,Cottonwood Heights,UT,Utah,city,TRUE,49035,Salt Lake
+4916490,Cove,Cove,UT,Utah,cdp,FALSE,49005,Cache
+4918090,Dammeron Valley,Dammeron Valley,UT,Utah,cdp,FALSE,49053,Washington
+4918140,Daniel,Daniel,UT,Utah,town,TRUE,49051,Wasatch
+4918910,Delta,Delta,UT,Utah,city,TRUE,49027,Millard
+4919020,Deseret,Deseret,UT,Utah,cdp,FALSE,49027,Millard
+4919680,Deweyville,Deweyville,UT,Utah,town,TRUE,49003,Box Elder
+4920120,Draper,Draper,UT,Utah,city,TRUE,49035,Salt Lake
+4920340,Duchesne,Duchesne,UT,Utah,city,TRUE,49013,Duchesne
+4920450,Dugway,Dugway,UT,Utah,cdp,FALSE,49045,Tooele
+4920780,Dutch John,Dutch John,UT,Utah,town,TRUE,49009,Daggett
+4920810,Eagle Mountain,Eagle Mountain,UT,Utah,city,TRUE,49049,Utah
+4920850,East Basin,East Basin,UT,Utah,cdp,FALSE,49043,Summit
+4920890,East Carbon,East Carbon,UT,Utah,city,TRUE,49007,Carbon
+4921880,Echo,Echo,UT,Utah,cdp,FALSE,49043,Summit
+4921990,Eden,Eden,UT,Utah,cdp,FALSE,49057,Weber
+4922210,Elberta,Elberta,UT,Utah,cdp,FALSE,49049,Utah
+4922370,Elk Ridge,Elk Ridge,UT,Utah,city,TRUE,49049,Utah
+4922540,Elmo,Elmo,UT,Utah,town,TRUE,49015,Emery
+4922650,Elsinore,Elsinore,UT,Utah,town,TRUE,49041,Sevier
+4922760,Elwood,Elwood,UT,Utah,town,TRUE,49003,Box Elder
+4922870,Emery,Emery,UT,Utah,town,TRUE,49015,Emery
+4922875,Emigration Canyon,Emigration Canyon,UT,Utah,consolidated_city,TRUE,49035,Salt Lake
+4923200,Enoch,Enoch,UT,Utah,city,TRUE,49021,Iron
+4923310,Enterprise,Enterprise,UT,Utah,cdp,FALSE,49029,Morgan
+4923420,Enterprise,Enterprise,UT,Utah,city,TRUE,49053,Washington
+4923530,Ephraim,Ephraim,UT,Utah,city,TRUE,49039,Sanpete
+4923640,Erda,Erda,UT,Utah,city,TRUE,49045,Tooele
+4923750,Escalante,Escalante,UT,Utah,city,TRUE,49017,Garfield
+4924080,Eureka,Eureka,UT,Utah,city,TRUE,49023,Juab
+4924410,Fairfield,Fairfield,UT,Utah,town,TRUE,49049,Utah
+4924630,Fairview,Fairview,UT,Utah,city,TRUE,49039,Sanpete
+4924740,Farmington,Farmington,UT,Utah,city,TRUE,49011,Davis
+4924850,Farr West,Farr West,UT,Utah,city,TRUE,49057,Weber
+4925070,Fayette,Fayette,UT,Utah,town,TRUE,49039,Sanpete
+4925180,Ferron,Ferron,UT,Utah,city,TRUE,49015,Emery
+4925290,Fielding,Fielding,UT,Utah,town,TRUE,49003,Box Elder
+4925510,Fillmore,Fillmore,UT,Utah,city,TRUE,49027,Millard
+4925910,Flaming Gorge,Flaming Gorge,UT,Utah,cdp,FALSE,49009,Daggett
+4926610,Fort Duchesne,Fort Duchesne,UT,Utah,cdp,FALSE,49047,Uintah
+4926720,Fountain Green,Fountain Green,UT,Utah,city,TRUE,49039,Sanpete
+4926940,Francis,Francis,UT,Utah,town,TRUE,49043,Summit
+4927270,Fremont,Fremont,UT,Utah,cdp,FALSE,49055,Wayne
+4927490,Fruit Heights,Fruit Heights,UT,Utah,city,TRUE,49011,Davis
+4927902,Garden,Garden,UT,Utah,cdp,FALSE,49033,Rich
+4927930,Garden City,Garden City,UT,Utah,town,TRUE,49033,Rich
+4928150,Garland,Garland,UT,Utah,city,TRUE,49003,Box Elder
+4928810,Genola,Genola,UT,Utah,town,TRUE,49049,Utah
+4929360,Glendale,Glendale,UT,Utah,town,TRUE,49025,Kane
+4929580,Glenwood,Glenwood,UT,Utah,town,TRUE,49041,Sevier
+4930130,Goshen,Goshen,UT,Utah,town,TRUE,49049,Utah
+4930900,Granite,Granite,UT,Utah,cdp,FALSE,49035,Salt Lake
+4931120,Grantsville,Grantsville,UT,Utah,city,TRUE,49045,Tooele
+4931670,Green River,Green River,UT,Utah,city,TRUE,49015,Emery
+4932660,Gunnison,Gunnison,UT,Utah,city,TRUE,49039,Sanpete
+4933002,Halchita,Halchita,UT,Utah,cdp,FALSE,49037,San Juan
+4933027,Halls Crossing,Halls Crossing,UT,Utah,cdp,FALSE,49037,San Juan
+4933100,Hanksville,Hanksville,UT,Utah,town,TRUE,49055,Wayne
+4933540,Harrisville,Harrisville,UT,Utah,city,TRUE,49057,Weber
+4933760,Hatch,Hatch,UT,Utah,town,TRUE,49017,Garfield
+4934200,Heber,Heber,UT,Utah,city,TRUE,49051,Wasatch
+4934530,Helper,Helper,UT,Utah,city,TRUE,49007,Carbon
+4934640,Henefer,Henefer,UT,Utah,town,TRUE,49043,Summit
+4934750,Henrieville,Henrieville,UT,Utah,town,TRUE,49017,Garfield
+4934970,Herriman,Herriman,UT,Utah,city,TRUE,49035,Salt Lake
+4935120,Hideout,Hideout,UT,Utah,town,TRUE,49051,Wasatch
+4935190,Highland,Highland,UT,Utah,city,TRUE,49049,Utah
+4935300,Hildale,Hildale,UT,Utah,city,TRUE,49053,Washington
+4935740,Hinckley,Hinckley,UT,Utah,town,TRUE,49027,Millard
+4935823,Hobble Creek,Hobble Creek,UT,Utah,cdp,FALSE,49049,Utah
+4935960,Holden,Holden,UT,Utah,town,TRUE,49027,Millard
+4936070,Holladay,Holladay,UT,Utah,city,TRUE,49035,Salt Lake
+4936290,Honeyville,Honeyville,UT,Utah,city,TRUE,49003,Box Elder
+4936400,Hooper,Hooper,UT,Utah,city,TRUE,49057,Weber
+4936620,Howell,Howell,UT,Utah,town,TRUE,49003,Box Elder
+4936730,Hoytsville,Hoytsville,UT,Utah,cdp,FALSE,49043,Summit
+4936950,Huntington,Huntington,UT,Utah,city,TRUE,49015,Emery
+4937060,Huntsville,Huntsville,UT,Utah,town,TRUE,49057,Weber
+4937170,Hurricane,Hurricane,UT,Utah,city,TRUE,49053,Washington
+4937390,Hyde Park,Hyde Park,UT,Utah,city,TRUE,49005,Cache
+4937500,Hyrum,Hyrum,UT,Utah,city,TRUE,49005,Cache
+4937690,Independence,Independence,UT,Utah,town,TRUE,49051,Wasatch
+4937924,Interlaken,Interlaken,UT,Utah,town,TRUE,49051,Wasatch
+4938710,Ivins,Ivins,UT,Utah,city,TRUE,49053,Washington
+4939040,Jensen,Jensen,UT,Utah,cdp,FALSE,49047,Uintah
+4939370,Joseph,Joseph,UT,Utah,town,TRUE,49041,Sevier
+4939590,Junction,Junction,UT,Utah,town,TRUE,49031,Piute
+4939810,Kamas,Kamas,UT,Utah,city,TRUE,49043,Summit
+4939920,Kanab,Kanab,UT,Utah,city,TRUE,49025,Kane
+4940030,Kanarraville,Kanarraville,UT,Utah,town,TRUE,49021,Iron
+4940250,Kanosh,Kanosh,UT,Utah,town,TRUE,49027,Millard
+4940360,Kaysville,Kaysville,UT,Utah,city,TRUE,49011,Davis
+4940470,Kearns,Kearns,UT,Utah,consolidated_city,TRUE,49035,Salt Lake
+4941020,Kenilworth,Kenilworth,UT,Utah,cdp,FALSE,49007,Carbon
+4941350,Kingston,Kingston,UT,Utah,town,TRUE,49031,Piute
+4941680,Koosharem,Koosharem,UT,Utah,town,TRUE,49041,Sevier
+4942010,Lake Point,Lake Point,UT,Utah,city,TRUE,49045,Tooele
+4942230,Lake Shore,Lake Shore,UT,Utah,cdp,FALSE,49049,Utah
+4942560,Laketown,Laketown,UT,Utah,town,TRUE,49033,Rich
+4942890,Lapoint,Lapoint,UT,Utah,cdp,FALSE,49047,Uintah
+4943110,La Sal,La Sal,UT,Utah,cdp,FALSE,49037,San Juan
+4943440,La Verkin,La Verkin,UT,Utah,city,TRUE,49053,Washington
+4943660,Layton,Layton,UT,Utah,city,TRUE,49011,Davis
+4943880,Leamington,Leamington,UT,Utah,town,TRUE,49027,Millard
+4944100,Leeds,Leeds,UT,Utah,town,TRUE,49053,Washington
+4944320,Lehi,Lehi,UT,Utah,city,TRUE,49049,Utah
+4944650,Levan,Levan,UT,Utah,town,TRUE,49023,Juab
+4944760,Lewiston,Lewiston,UT,Utah,city,TRUE,49005,Cache
+4944870,Liberty,Liberty,UT,Utah,cdp,FALSE,49057,Weber
+4945090,Lindon,Lindon,UT,Utah,city,TRUE,49049,Utah
+4945530,Loa,Loa,UT,Utah,town,TRUE,49055,Wayne
+4945860,Logan,Logan,UT,Utah,city,TRUE,49005,Cache
+4946410,Lyman,Lyman,UT,Utah,town,TRUE,49055,Wayne
+4946740,Lynndyl,Lynndyl,UT,Utah,town,TRUE,49027,Millard
+4947180,Maeser,Maeser,UT,Utah,cdp,FALSE,49047,Uintah
+4947290,Magna,Magna,UT,Utah,consolidated_city,TRUE,49035,Salt Lake
+4947620,Manila,Manila,UT,Utah,town,TRUE,49009,Daggett
+4947730,Manti,Manti,UT,Utah,city,TRUE,49039,Sanpete
+4947840,Mantua,Mantua,UT,Utah,town,TRUE,49003,Box Elder
+4947950,Mapleton,Mapleton,UT,Utah,city,TRUE,49049,Utah
+4948170,Marion,Marion,UT,Utah,cdp,FALSE,49043,Summit
+4948300,Marriott-Slaterville,Marriott-Slaterville,UT,Utah,city,TRUE,49057,Weber
+4948610,Marysvale,Marysvale,UT,Utah,town,TRUE,49031,Piute
+4948720,Mayfield,Mayfield,UT,Utah,town,TRUE,49039,Sanpete
+4948830,Meadow,Meadow,UT,Utah,town,TRUE,49027,Millard
+4949160,Mendon,Mendon,UT,Utah,city,TRUE,49005,Cache
+4949380,Mexican Hat,Mexican Hat,UT,Utah,cdp,FALSE,49037,San Juan
+4949710,Midvale,Midvale,UT,Utah,city,TRUE,49035,Salt Lake
+4949820,Midway,Midway,UT,Utah,city,TRUE,49051,Wasatch
+4950040,Milford,Milford,UT,Utah,city,TRUE,49001,Beaver
+4950150,Millcreek,Millcreek,UT,Utah,city,TRUE,49035,Salt Lake
+4950370,Millville,Millville,UT,Utah,city,TRUE,49005,Cache
+4950590,Minersville,Minersville,UT,Utah,town,TRUE,49001,Beaver
+4950700,Moab,Moab,UT,Utah,city,TRUE,49019,Grand
+4950810,Modena,Modena,UT,Utah,cdp,FALSE,49021,Iron
+4951140,Mona,Mona,UT,Utah,city,TRUE,49023,Juab
+4951360,Monroe,Monroe,UT,Utah,city,TRUE,49041,Sevier
+4951470,Montezuma Creek,Montezuma Creek,UT,Utah,cdp,FALSE,49037,San Juan
+4951580,Monticello,Monticello,UT,Utah,city,TRUE,49037,San Juan
+4951910,Morgan,Morgan,UT,Utah,city,TRUE,49029,Morgan
+4952130,Moroni,Moroni,UT,Utah,city,TRUE,49039,Sanpete
+4952460,Mountain Green,Mountain Green,UT,Utah,cdp,FALSE,49029,Morgan
+4953010,Mount Pleasant,Mount Pleasant,UT,Utah,city,TRUE,49039,Sanpete
+4953230,Murray,Murray,UT,Utah,city,TRUE,49035,Salt Lake
+4953340,Myton,Myton,UT,Utah,city,TRUE,49013,Duchesne
+4953560,Naples,Naples,UT,Utah,city,TRUE,49047,Uintah
+4953890,Navajo Mountain,Navajo Mountain,UT,Utah,cdp,FALSE,49037,San Juan
+4954110,Neola,Neola,UT,Utah,cdp,FALSE,49013,Duchesne
+4954220,Nephi,Nephi,UT,Utah,city,TRUE,49023,Juab
+4954330,Newcastle,Newcastle,UT,Utah,cdp,FALSE,49021,Iron
+4954440,New Harmony,New Harmony,UT,Utah,town,TRUE,49053,Washington
+4954550,Newton,Newton,UT,Utah,town,TRUE,49005,Cache
+4954660,Nibley,Nibley,UT,Utah,city,TRUE,49005,Cache
+4954990,North Logan,North Logan,UT,Utah,city,TRUE,49005,Cache
+4955100,North Ogden,North Ogden,UT,Utah,city,TRUE,49057,Weber
+4955210,North Salt Lake,North Salt Lake,UT,Utah,city,TRUE,49011,Davis
+4955430,Oak City,Oak City,UT,Utah,town,TRUE,49027,Millard
+4955650,Oakley,Oakley,UT,Utah,city,TRUE,49043,Summit
+4955760,Oasis,Oasis,UT,Utah,cdp,FALSE,49027,Millard
+4955980,Ogden,Ogden,UT,Utah,city,TRUE,49057,Weber
+4956440,Oljato-Monument Valley,Oljato-Monument Valley,UT,Utah,cdp,FALSE,49037,San Juan
+4956750,Ophir,Ophir,UT,Utah,cdp,FALSE,49045,Tooele
+4956860,Orangeville,Orangeville,UT,Utah,city,TRUE,49015,Emery
+4957080,Orderville,Orderville,UT,Utah,town,TRUE,49025,Kane
+4957300,Orem,Orem,UT,Utah,city,TRUE,49049,Utah
+4957630,Palmyra,Palmyra,UT,Utah,cdp,FALSE,49049,Utah
+4957740,Panguitch,Panguitch,UT,Utah,city,TRUE,49017,Garfield
+4957850,Paradise,Paradise,UT,Utah,town,TRUE,49005,Cache
+4957960,Paragonah,Paragonah,UT,Utah,town,TRUE,49021,Iron
+4958070,Park City,Park City,UT,Utah,city,TRUE,49043,Summit
+4958510,Parowan,Parowan,UT,Utah,city,TRUE,49021,Iron
+4958730,Payson,Payson,UT,Utah,city,TRUE,49049,Utah
+4959280,Peoa,Peoa,UT,Utah,cdp,FALSE,49043,Summit
+4959390,Perry,Perry,UT,Utah,city,TRUE,49003,Box Elder
+4959555,Peter,Peter,UT,Utah,cdp,FALSE,49005,Cache
+4960270,Pine Valley,Pine Valley,UT,Utah,cdp,FALSE,49053,Washington
+4960710,Plain City,Plain City,UT,Utah,city,TRUE,49057,Weber
+4960930,Pleasant Grove,Pleasant Grove,UT,Utah,city,TRUE,49049,Utah
+4961150,Pleasant View,Pleasant View,UT,Utah,city,TRUE,49057,Weber
+4961260,Plymouth,Plymouth,UT,Utah,town,TRUE,49003,Box Elder
+4961590,Portage,Portage,UT,Utah,town,TRUE,49003,Box Elder
+4962030,Price,Price,UT,Utah,city,TRUE,49007,Carbon
+4962360,Providence,Providence,UT,Utah,city,TRUE,49005,Cache
+4962470,Provo,Provo,UT,Utah,city,TRUE,49049,Utah
+4962910,Randlett,Randlett,UT,Utah,cdp,FALSE,49047,Uintah
+4963020,Randolph,Randolph,UT,Utah,town,TRUE,49033,Rich
+4963240,Redmond,Redmond,UT,Utah,town,TRUE,49041,Sevier
+4963570,Richfield,Richfield,UT,Utah,city,TRUE,49041,Sevier
+4963680,Richmond,Richmond,UT,Utah,city,TRUE,49005,Cache
+4964010,Riverdale,Riverdale,UT,Utah,city,TRUE,49057,Weber
+4964120,River Heights,River Heights,UT,Utah,city,TRUE,49005,Cache
+4964230,Riverside,Riverside,UT,Utah,cdp,FALSE,49003,Box Elder
+4964340,Riverton,Riverton,UT,Utah,city,TRUE,49035,Salt Lake
+4964560,Rockville,Rockville,UT,Utah,town,TRUE,49053,Washington
+4964590,Rocky Ridge,Rocky Ridge,UT,Utah,town,TRUE,49023,Juab
+4964670,Roosevelt,Roosevelt,UT,Utah,city,TRUE,49013,Duchesne
+4965110,Roy,Roy,UT,Utah,city,TRUE,49057,Weber
+4965240,Rush Valley,Rush Valley,UT,Utah,town,TRUE,49045,Tooele
+4965330,St. George,St. George,UT,Utah,city,TRUE,49053,Washington
+4965770,Salem,Salem,UT,Utah,city,TRUE,49049,Utah
+4965880,Salina,Salina,UT,Utah,city,TRUE,49041,Sevier
+4967000,Salt Lake City,Salt Lake City,UT,Utah,city,TRUE,49035,Salt Lake
+4967400,Samak,Samak,UT,Utah,cdp,FALSE,49043,Summit
+4967440,Sandy,Sandy,UT,Utah,city,TRUE,49035,Salt Lake
+4967660,Santa Clara,Santa Clara,UT,Utah,city,TRUE,49053,Washington
+4967770,Santaquin,Santaquin,UT,Utah,city,TRUE,49049,Utah
+4967825,Saratoga Springs,Saratoga Springs,UT,Utah,city,TRUE,49049,Utah
+4967880,Scipio,Scipio,UT,Utah,town,TRUE,49027,Millard
+4967990,Scofield,Scofield,UT,Utah,town,TRUE,49007,Carbon
+4968650,Sigurd,Sigurd,UT,Utah,town,TRUE,49041,Sevier
+4969280,Silver Summit,Silver Summit,UT,Utah,cdp,FALSE,49043,Summit
+4969640,Smithfield,Smithfield,UT,Utah,city,TRUE,49005,Cache
+4969970,Snowville,Snowville,UT,Utah,town,TRUE,49003,Box Elder
+4970190,Snyderville,Snyderville,UT,Utah,cdp,FALSE,49043,Summit
+4970850,South Jordan,South Jordan,UT,Utah,city,TRUE,49035,Salt Lake
+4970960,South Ogden,South Ogden,UT,Utah,city,TRUE,49057,Weber
+4971070,South Salt Lake,South Salt Lake,UT,Utah,city,TRUE,49035,Salt Lake
+4971180,South Weber,South Weber,UT,Utah,city,TRUE,49011,Davis
+4971255,South Willard,South Willard,UT,Utah,cdp,FALSE,49003,Box Elder
+4971290,Spanish Fork,Spanish Fork,UT,Utah,city,TRUE,49049,Utah
+4971455,Spanish Valley,Spanish Valley,UT,Utah,cdp,FALSE,49037,San Juan
+4971730,Spring City,Spring City,UT,Utah,city,TRUE,49039,Sanpete
+4971840,Springdale,Springdale,UT,Utah,town,TRUE,49053,Washington
+4972060,Spring Glen,Spring Glen,UT,Utah,cdp,FALSE,49007,Carbon
+4972170,Spring Lake,Spring Lake,UT,Utah,cdp,FALSE,49049,Utah
+4972280,Springville,Springville,UT,Utah,city,TRUE,49049,Utah
+4972720,Stansbury Park,Stansbury Park,UT,Utah,cdp,FALSE,49045,Tooele
+4972940,Sterling,Sterling,UT,Utah,town,TRUE,49039,Sanpete
+4973050,Stockton,Stockton,UT,Utah,town,TRUE,49045,Tooele
+4974040,Summit,Summit,UT,Utah,cdp,FALSE,49021,Iron
+4974095,Summit Park,Summit Park,UT,Utah,cdp,FALSE,49043,Summit
+4974260,Sundance,Sundance,UT,Utah,cdp,FALSE,49049,Utah
+4974480,Sunset,Sunset,UT,Utah,city,TRUE,49011,Davis
+4974590,Sutherland,Sutherland,UT,Utah,cdp,FALSE,49027,Millard
+4974810,Syracuse,Syracuse,UT,Utah,city,TRUE,49011,Davis
+4974920,Tabiona,Tabiona,UT,Utah,town,TRUE,49013,Duchesne
+4975360,Taylorsville,Taylorsville,UT,Utah,city,TRUE,49035,Salt Lake
+4975470,Teasdale,Teasdale,UT,Utah,cdp,FALSE,49055,Wayne
+4975800,Thatcher,Thatcher,UT,Utah,cdp,FALSE,49003,Box Elder
+4976180,Thompson Springs,Thompson Springs,UT,Utah,cdp,FALSE,49019,Grand
+4976280,Timber Lakes,Timber Lakes,UT,Utah,cdp,FALSE,49051,Wasatch
+4976680,Tooele,Tooele,UT,Utah,city,TRUE,49045,Tooele
+4976900,Toquerville,Toquerville,UT,Utah,city,TRUE,49053,Washington
+4977010,Torrey,Torrey,UT,Utah,town,TRUE,49055,Wayne
+4977120,Tremonton,Tremonton,UT,Utah,city,TRUE,49003,Box Elder
+4977230,Trenton,Trenton,UT,Utah,town,TRUE,49005,Cache
+4977560,Tropic,Tropic,UT,Utah,town,TRUE,49017,Garfield
+4977697,Tselakai Dezza,Tselakai Dezza,UT,Utah,cdp,FALSE,49037,San Juan
+4977890,Uintah,Uintah,UT,Utah,town,TRUE,49057,Weber
+4980090,Vernal,Vernal,UT,Utah,city,TRUE,49047,Uintah
+4980200,Vernon,Vernon,UT,Utah,town,TRUE,49045,Tooele
+4980310,Veyo,Veyo,UT,Utah,cdp,FALSE,49053,Washington
+4980420,Vineyard,Vineyard,UT,Utah,town,TRUE,49049,Utah
+4980530,Virgin,Virgin,UT,Utah,town,TRUE,49053,Washington
+4980860,Wales,Wales,UT,Utah,town,TRUE,49039,Sanpete
+4980970,Wallsburg,Wallsburg,UT,Utah,town,TRUE,49051,Wasatch
+4981190,Wanship,Wanship,UT,Utah,cdp,FALSE,49043,Summit
+4981960,Washington,Washington,UT,Utah,city,TRUE,49053,Washington
+4982070,Washington Terrace,Washington Terrace,UT,Utah,city,TRUE,49057,Weber
+4982510,Wellington,Wellington,UT,Utah,city,TRUE,49007,Carbon
+4982620,Wellsville,Wellsville,UT,Utah,city,TRUE,49005,Cache
+4982730,Wendover,Wendover,UT,Utah,city,TRUE,49045,Tooele
+4982840,West Bountiful,West Bountiful,UT,Utah,city,TRUE,49011,Davis
+4982930,West Haven,West Haven,UT,Utah,city,TRUE,49057,Weber
+4982950,West Jordan,West Jordan,UT,Utah,city,TRUE,49035,Salt Lake
+4983252,West Mountain,West Mountain,UT,Utah,cdp,FALSE,49049,Utah
+4983390,West Point,West Point,UT,Utah,city,TRUE,49011,Davis
+4983470,West Valley City,West Valley City,UT,Utah,city,TRUE,49035,Salt Lake
+4983730,West Wood,West Wood,UT,Utah,cdp,FALSE,49007,Carbon
+4984050,White City,White City,UT,Utah,consolidated_city,TRUE,49035,Salt Lake
+4984095,White Mesa,White Mesa,UT,Utah,cdp,FALSE,49037,San Juan
+4984160,Whiterocks,Whiterocks,UT,Utah,cdp,FALSE,49047,Uintah
+4984710,Willard,Willard,UT,Utah,city,TRUE,49003,Box Elder
+4984950,Wolf Creek,Wolf Creek,UT,Utah,cdp,FALSE,49057,Weber
+4985040,Woodland,Woodland,UT,Utah,cdp,FALSE,49043,Summit
+4985050,Woodland Hills,Woodland Hills,UT,Utah,city,TRUE,49049,Utah
+4985260,Woodruff,Woodruff,UT,Utah,town,TRUE,49033,Rich
+4985370,Woods Cross,Woods Cross,UT,Utah,city,TRUE,49011,Davis

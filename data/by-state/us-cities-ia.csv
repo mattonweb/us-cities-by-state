@@ -1,0 +1,1027 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+1900190,Ackley,Ackley,IA,Iowa,city,TRUE,19083,Hardin
+1900235,Ackworth,Ackworth,IA,Iowa,city,TRUE,19181,Warren
+1900370,Adair,Adair,IA,Iowa,city,TRUE,19001,Adair
+1900505,Adel,Adel,IA,Iowa,city,TRUE,19049,Dallas
+1900595,Afton,Afton,IA,Iowa,city,TRUE,19175,Union
+1900640,Agency,Agency,IA,Iowa,city,TRUE,19179,Wapello
+1900730,Ainsworth,Ainsworth,IA,Iowa,city,TRUE,19183,Washington
+1900775,Akron,Akron,IA,Iowa,city,TRUE,19149,Plymouth
+1900865,Albert City,Albert City,IA,Iowa,city,TRUE,19021,Buena Vista
+1900910,Albia,Albia,IA,Iowa,city,TRUE,19135,Monroe
+1900955,Albion,Albion,IA,Iowa,city,TRUE,19127,Marshall
+1901000,Alburnett,Alburnett,IA,Iowa,city,TRUE,19113,Linn
+1901045,Alden,Alden,IA,Iowa,city,TRUE,19083,Hardin
+1901090,Alexander,Alexander,IA,Iowa,city,TRUE,19069,Franklin
+1901135,Algona,Algona,IA,Iowa,city,TRUE,19109,Kossuth
+1901180,Alleman,Alleman,IA,Iowa,city,TRUE,19153,Polk
+1901270,Allerton,Allerton,IA,Iowa,city,TRUE,19185,Wayne
+1901315,Allison,Allison,IA,Iowa,city,TRUE,19023,Butler
+1901495,Alta,Alta,IA,Iowa,city,TRUE,19021,Buena Vista
+1901540,Alta Vista,Alta Vista,IA,Iowa,city,TRUE,19037,Chickasaw
+1901585,Alton,Alton,IA,Iowa,city,TRUE,19167,Sioux
+1901630,Altoona,Altoona,IA,Iowa,city,TRUE,19153,Polk
+1901675,Alvord,Alvord,IA,Iowa,city,TRUE,19119,Lyon
+1901720,Amana,Amana,IA,Iowa,cdp,FALSE,19095,Iowa
+1901855,Ames,Ames,IA,Iowa,city,TRUE,19169,Story
+1901990,Anamosa,Anamosa,IA,Iowa,city,TRUE,19105,Jones
+1902035,Anderson,Anderson,IA,Iowa,cdp,FALSE,19071,Fremont
+1902080,Andover,Andover,IA,Iowa,city,TRUE,19045,Clinton
+1902125,Andrew,Andrew,IA,Iowa,city,TRUE,19097,Jackson
+1902260,Anita,Anita,IA,Iowa,city,TRUE,19029,Cass
+1902305,Ankeny,Ankeny,IA,Iowa,city,TRUE,19153,Polk
+1902350,Anthon,Anthon,IA,Iowa,city,TRUE,19193,Woodbury
+1902395,Aplington,Aplington,IA,Iowa,city,TRUE,19023,Butler
+1902485,Arcadia,Arcadia,IA,Iowa,city,TRUE,19027,Carroll
+1902530,Archer,Archer,IA,Iowa,city,TRUE,19141,O'Brien
+1902620,Aredale,Aredale,IA,Iowa,city,TRUE,19023,Butler
+1902665,Argo,Argo,IA,Iowa,cdp,FALSE,19163,Scott
+1902710,Argyle,Argyle,IA,Iowa,cdp,FALSE,19111,Lee
+1902755,Arion,Arion,IA,Iowa,city,TRUE,19047,Crawford
+1902800,Arispe,Arispe,IA,Iowa,city,TRUE,19175,Union
+1902845,Arlington,Arlington,IA,Iowa,city,TRUE,19065,Fayette
+1902935,Armstrong,Armstrong,IA,Iowa,city,TRUE,19063,Emmet
+1903025,Arnolds Park,Arnolds Park,IA,Iowa,city,TRUE,19059,Dickinson
+1903115,Arthur,Arthur,IA,Iowa,city,TRUE,19093,Ida
+1903160,Asbury,Asbury,IA,Iowa,city,TRUE,19061,Dubuque
+1903295,Ashton,Ashton,IA,Iowa,city,TRUE,19143,Osceola
+1903340,Aspinwall,Aspinwall,IA,Iowa,city,TRUE,19047,Crawford
+1903385,Atalissa,Atalissa,IA,Iowa,city,TRUE,19139,Muscatine
+1903430,Athelstan,Athelstan,IA,Iowa,cdp,FALSE,19173,Taylor
+1903475,Atkins,Atkins,IA,Iowa,city,TRUE,19011,Benton
+1903520,Atlantic,Atlantic,IA,Iowa,city,TRUE,19029,Cass
+1903610,Auburn,Auburn,IA,Iowa,city,TRUE,19161,Sac
+1903655,Audubon,Audubon,IA,Iowa,city,TRUE,19009,Audubon
+1903700,Augusta,Augusta,IA,Iowa,cdp,FALSE,19057,Des Moines
+1903745,Aurelia,Aurelia,IA,Iowa,city,TRUE,19035,Cherokee
+1903835,Aurora,Aurora,IA,Iowa,city,TRUE,19019,Buchanan
+1903970,Avoca,Avoca,IA,Iowa,city,TRUE,19155,Pottawattamie
+1904105,Ayrshire,Ayrshire,IA,Iowa,city,TRUE,19147,Palo Alto
+1904195,Badger,Badger,IA,Iowa,city,TRUE,19187,Webster
+1904240,Bagley,Bagley,IA,Iowa,city,TRUE,19077,Guthrie
+1904330,Baldwin,Baldwin,IA,Iowa,city,TRUE,19097,Jackson
+1904375,Balltown,Balltown,IA,Iowa,city,TRUE,19061,Dubuque
+1904420,Bancroft,Bancroft,IA,Iowa,city,TRUE,19109,Kossuth
+1904510,Bankston,Bankston,IA,Iowa,city,TRUE,19061,Dubuque
+1904555,Barnes City,Barnes City,IA,Iowa,city,TRUE,19123,Mahaska
+1904645,Barnum,Barnum,IA,Iowa,city,TRUE,19187,Webster
+1904735,Bartlett,Bartlett,IA,Iowa,cdp,FALSE,19071,Fremont
+1904780,Bassett,Bassett,IA,Iowa,city,TRUE,19037,Chickasaw
+1904825,Batavia,Batavia,IA,Iowa,city,TRUE,19101,Jefferson
+1904870,Battle Creek,Battle Creek,IA,Iowa,city,TRUE,19093,Ida
+1904915,Baxter,Baxter,IA,Iowa,city,TRUE,19099,Jasper
+1904960,Bayard,Bayard,IA,Iowa,city,TRUE,19077,Guthrie
+1905050,Beacon,Beacon,IA,Iowa,city,TRUE,19123,Mahaska
+1905095,Beaconsfield,Beaconsfield,IA,Iowa,city,TRUE,19159,Ringgold
+1905140,Beaman,Beaman,IA,Iowa,city,TRUE,19075,Grundy
+1905185,Beaver,Beaver,IA,Iowa,city,TRUE,19015,Boone
+1905200,Beaverdale,Beaverdale,IA,Iowa,cdp,FALSE,19057,Des Moines
+1905365,Bedford,Bedford,IA,Iowa,city,TRUE,19173,Taylor
+1905590,Belle Plaine,Belle Plaine,IA,Iowa,city,TRUE,19011,Benton
+1905635,Bellevue,Bellevue,IA,Iowa,city,TRUE,19097,Jackson
+1905680,Belmond,Belmond,IA,Iowa,city,TRUE,19197,Wright
+1905770,Bennett,Bennett,IA,Iowa,city,TRUE,19031,Cedar
+1905870,Bentley,Bentley,IA,Iowa,cdp,FALSE,19155,Pottawattamie
+1905905,Benton,Benton,IA,Iowa,city,TRUE,19159,Ringgold
+1906040,Berkley,Berkley,IA,Iowa,city,TRUE,19015,Boone
+1906085,Bernard,Bernard,IA,Iowa,city,TRUE,19061,Dubuque
+1906175,Bertram,Bertram,IA,Iowa,city,TRUE,19113,Linn
+1906355,Bettendorf,Bettendorf,IA,Iowa,city,TRUE,19163,Scott
+1906490,Bevington,Bevington,IA,Iowa,city,TRUE,19181,Warren
+1906535,Big Rock,Big Rock,IA,Iowa,cdp,FALSE,19163,Scott
+1906625,Birmingham,Birmingham,IA,Iowa,city,TRUE,19177,Van Buren
+1906760,Blairsburg,Blairsburg,IA,Iowa,city,TRUE,19079,Hamilton
+1906805,Blairstown,Blairstown,IA,Iowa,city,TRUE,19011,Benton
+1906850,Blakesburg,Blakesburg,IA,Iowa,city,TRUE,19179,Wapello
+1906895,Blanchard,Blanchard,IA,Iowa,city,TRUE,19145,Page
+1906940,Blencoe,Blencoe,IA,Iowa,city,TRUE,19133,Monona
+1906985,Blockton,Blockton,IA,Iowa,city,TRUE,19173,Taylor
+1907030,Bloomfield,Bloomfield,IA,Iowa,city,TRUE,19051,Davis
+1907075,Blue Grass,Blue Grass,IA,Iowa,city,TRUE,19163,Scott
+1907210,Bode,Bode,IA,Iowa,city,TRUE,19091,Humboldt
+1907255,Bolan,Bolan,IA,Iowa,cdp,FALSE,19195,Worth
+1907345,Bonaparte,Bonaparte,IA,Iowa,city,TRUE,19177,Van Buren
+1907390,Bondurant,Bondurant,IA,Iowa,city,TRUE,19153,Polk
+1907480,Boone,Boone,IA,Iowa,city,TRUE,19015,Boone
+1907660,Bouton,Bouton,IA,Iowa,city,TRUE,19049,Dallas
+1907750,Boxholm,Boxholm,IA,Iowa,city,TRUE,19015,Boone
+1907840,Boyden,Boyden,IA,Iowa,city,TRUE,19167,Sioux
+1907930,Braddyville,Braddyville,IA,Iowa,city,TRUE,19145,Page
+1908020,Bradford,Bradford,IA,Iowa,cdp,FALSE,19069,Franklin
+1908065,Bradgate,Bradgate,IA,Iowa,city,TRUE,19091,Humboldt
+1908155,Brandon,Brandon,IA,Iowa,city,TRUE,19019,Buchanan
+1908200,Brayton,Brayton,IA,Iowa,city,TRUE,19009,Audubon
+1908290,Breda,Breda,IA,Iowa,city,TRUE,19027,Carroll
+1908425,Bridgewater,Bridgewater,IA,Iowa,city,TRUE,19001,Adair
+1908470,Brighton,Brighton,IA,Iowa,city,TRUE,19183,Washington
+1908560,Bristow,Bristow,IA,Iowa,city,TRUE,19023,Butler
+1908605,Britt,Britt,IA,Iowa,city,TRUE,19081,Hancock
+1908650,Bronson,Bronson,IA,Iowa,city,TRUE,19193,Woodbury
+1908695,Brooklyn,Brooklyn,IA,Iowa,city,TRUE,19157,Poweshiek
+1908875,Brunsville,Brunsville,IA,Iowa,city,TRUE,19149,Plymouth
+1909100,Buckeye,Buckeye,IA,Iowa,city,TRUE,19083,Hardin
+1909145,Buck Grove,Buck Grove,IA,Iowa,city,TRUE,19047,Crawford
+1909235,Buffalo,Buffalo,IA,Iowa,city,TRUE,19163,Scott
+1909280,Buffalo Center,Buffalo Center,IA,Iowa,city,TRUE,19189,Winnebago
+1909415,Burchinal,Burchinal,IA,Iowa,cdp,FALSE,19033,Cerro Gordo
+1909550,Burlington,Burlington,IA,Iowa,city,TRUE,19057,Des Moines
+1909640,Burr Oak,Burr Oak,IA,Iowa,cdp,FALSE,19191,Winneshiek
+1909685,Burt,Burt,IA,Iowa,city,TRUE,19109,Kossuth
+1909730,Bussey,Bussey,IA,Iowa,city,TRUE,19125,Marion
+1909820,Calamus,Calamus,IA,Iowa,city,TRUE,19045,Clinton
+1909910,California Junction,California Junction,IA,Iowa,cdp,FALSE,19085,Harrison
+1909955,Callender,Callender,IA,Iowa,city,TRUE,19187,Webster
+1910045,Calmar,Calmar,IA,Iowa,city,TRUE,19191,Winneshiek
+1910090,Calumet,Calumet,IA,Iowa,city,TRUE,19141,O'Brien
+1910135,Camanche,Camanche,IA,Iowa,city,TRUE,19045,Clinton
+1910225,Cambridge,Cambridge,IA,Iowa,city,TRUE,19169,Story
+1910450,Cantril,Cantril,IA,Iowa,city,TRUE,19177,Van Buren
+1910585,Carbon,Carbon,IA,Iowa,city,TRUE,19003,Adams
+1910765,Carlisle,Carlisle,IA,Iowa,city,TRUE,19153,Polk
+1911035,Carpenter,Carpenter,IA,Iowa,city,TRUE,19131,Mitchell
+1911080,Carroll,Carroll,IA,Iowa,city,TRUE,19027,Carroll
+1911170,Carson,Carson,IA,Iowa,city,TRUE,19155,Pottawattamie
+1911215,Carter Lake,Carter Lake,IA,Iowa,city,TRUE,19155,Pottawattamie
+1911305,Cascade,Cascade,IA,Iowa,city,TRUE,19061,Dubuque
+1911395,Casey,Casey,IA,Iowa,city,TRUE,19077,Guthrie
+1911485,Castalia,Castalia,IA,Iowa,city,TRUE,19191,Winneshiek
+1911530,Castana,Castana,IA,Iowa,city,TRUE,19133,Monona
+1911755,Cedar Falls,Cedar Falls,IA,Iowa,city,TRUE,19013,Black Hawk
+1912000,Cedar Rapids,Cedar Rapids,IA,Iowa,city,TRUE,19113,Linn
+1912225,Center Junction,Center Junction,IA,Iowa,cdp,FALSE,19105,Jones
+1912270,Center Point,Center Point,IA,Iowa,city,TRUE,19113,Linn
+1912315,Centerville,Centerville,IA,Iowa,city,TRUE,19007,Appanoose
+1912495,Central City,Central City,IA,Iowa,city,TRUE,19113,Linn
+1912630,Centralia,Centralia,IA,Iowa,city,TRUE,19061,Dubuque
+1912675,Chapin,Chapin,IA,Iowa,cdp,FALSE,19069,Franklin
+1912720,Chariton,Chariton,IA,Iowa,city,TRUE,19117,Lucas
+1912765,Charles City,Charles City,IA,Iowa,city,TRUE,19067,Floyd
+1912855,Charlotte,Charlotte,IA,Iowa,city,TRUE,19045,Clinton
+1912900,Charter Oak,Charter Oak,IA,Iowa,city,TRUE,19047,Crawford
+1912945,Chatsworth,Chatsworth,IA,Iowa,city,TRUE,19167,Sioux
+1912990,Chelsea,Chelsea,IA,Iowa,city,TRUE,19171,Tama
+1913080,Cherokee,Cherokee,IA,Iowa,city,TRUE,19035,Cherokee
+1913125,Chester,Chester,IA,Iowa,city,TRUE,19089,Howard
+1913215,Chillicothe,Chillicothe,IA,Iowa,city,TRUE,19179,Wapello
+1913350,Churdan,Churdan,IA,Iowa,city,TRUE,19073,Greene
+1913395,Cincinnati,Cincinnati,IA,Iowa,city,TRUE,19007,Appanoose
+1913485,Clare,Clare,IA,Iowa,city,TRUE,19187,Webster
+1913530,Clarence,Clarence,IA,Iowa,city,TRUE,19031,Cedar
+1913575,Clarinda,Clarinda,IA,Iowa,city,TRUE,19145,Page
+1913620,Clarion,Clarion,IA,Iowa,city,TRUE,19197,Wright
+1913755,Clarksville,Clarksville,IA,Iowa,city,TRUE,19023,Butler
+1913845,Clayton,Clayton,IA,Iowa,city,TRUE,19043,Clayton
+1913980,Clearfield,Clearfield,IA,Iowa,city,TRUE,19173,Taylor
+1914025,Clear Lake,Clear Lake,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1914115,Cleghorn,Cleghorn,IA,Iowa,city,TRUE,19035,Cherokee
+1914160,Clemons,Clemons,IA,Iowa,city,TRUE,19127,Marshall
+1914250,Clermont,Clermont,IA,Iowa,city,TRUE,19065,Fayette
+1914385,Climbing Hill,Climbing Hill,IA,Iowa,cdp,FALSE,19193,Woodbury
+1914430,Clinton,Clinton,IA,Iowa,city,TRUE,19045,Clinton
+1914475,Clio,Clio,IA,Iowa,city,TRUE,19185,Wayne
+1914520,Clive,Clive,IA,Iowa,city,TRUE,19153,Polk
+1914655,Clutier,Clutier,IA,Iowa,city,TRUE,19171,Tama
+1914835,Coalville,Coalville,IA,Iowa,cdp,FALSE,19187,Webster
+1914880,Coburg,Coburg,IA,Iowa,city,TRUE,19137,Montgomery
+1914925,Coggon,Coggon,IA,Iowa,city,TRUE,19113,Linn
+1914970,Coin,Coin,IA,Iowa,city,TRUE,19145,Page
+1915015,Colesburg,Colesburg,IA,Iowa,city,TRUE,19055,Delaware
+1915060,Colfax,Colfax,IA,Iowa,city,TRUE,19099,Jasper
+1915105,College Springs,College Springs,IA,Iowa,city,TRUE,19145,Page
+1915195,Collins,Collins,IA,Iowa,city,TRUE,19169,Story
+1915240,Colo,Colo,IA,Iowa,city,TRUE,19169,Story
+1915375,Columbus City,Columbus City,IA,Iowa,city,TRUE,19115,Louisa
+1915420,Columbus Junction,Columbus Junction,IA,Iowa,city,TRUE,19115,Louisa
+1915465,Colwell,Colwell,IA,Iowa,city,TRUE,19067,Floyd
+1915645,Conesville,Conesville,IA,Iowa,city,TRUE,19139,Muscatine
+1915825,Conrad,Conrad,IA,Iowa,city,TRUE,19075,Grundy
+1915870,Conroy,Conroy,IA,Iowa,cdp,FALSE,19095,Iowa
+1915960,Conway,Conway,IA,Iowa,city,TRUE,19173,Taylor
+1916050,Coon Rapids,Coon Rapids,IA,Iowa,city,TRUE,19027,Carroll
+1916140,Coppock,Coppock,IA,Iowa,city,TRUE,19183,Washington
+1916230,Coralville,Coralville,IA,Iowa,city,TRUE,19103,Johnson
+1916320,Corley,Corley,IA,Iowa,cdp,FALSE,19165,Shelby
+1916500,Corning,Corning,IA,Iowa,city,TRUE,19003,Adams
+1916545,Correctionville,Correctionville,IA,Iowa,city,TRUE,19193,Woodbury
+1916590,Corwith,Corwith,IA,Iowa,city,TRUE,19081,Hancock
+1916635,Corydon,Corydon,IA,Iowa,city,TRUE,19185,Wayne
+1916725,Cotter,Cotter,IA,Iowa,city,TRUE,19115,Louisa
+1916815,Coulter,Coulter,IA,Iowa,city,TRUE,19069,Franklin
+1916860,Council Bluffs,Council Bluffs,IA,Iowa,city,TRUE,19155,Pottawattamie
+1916950,Craig,Craig,IA,Iowa,city,TRUE,19149,Plymouth
+1917130,Crawfordsville,Crawfordsville,IA,Iowa,city,TRUE,19183,Washington
+1917175,Crescent,Crescent,IA,Iowa,city,TRUE,19155,Pottawattamie
+1917220,Cresco,Cresco,IA,Iowa,city,TRUE,19089,Howard
+1917265,Creston,Creston,IA,Iowa,city,TRUE,19175,Union
+1917490,Cromwell,Cromwell,IA,Iowa,city,TRUE,19175,Union
+1917670,Crystal Lake,Crystal Lake,IA,Iowa,city,TRUE,19081,Hancock
+1917760,Cumberland,Cumberland,IA,Iowa,city,TRUE,19029,Cass
+1917850,Cumming,Cumming,IA,Iowa,city,TRUE,19181,Warren
+1917895,Curlew,Curlew,IA,Iowa,city,TRUE,19147,Palo Alto
+1917940,Cushing,Cushing,IA,Iowa,city,TRUE,19193,Woodbury
+1917985,Cylinder,Cylinder,IA,Iowa,city,TRUE,19147,Palo Alto
+1918075,Dakota City,Dakota City,IA,Iowa,city,TRUE,19091,Humboldt
+1918255,Dallas Center,Dallas Center,IA,Iowa,city,TRUE,19049,Dallas
+1918345,Dana,Dana,IA,Iowa,city,TRUE,19073,Greene
+1918390,Danbury,Danbury,IA,Iowa,city,TRUE,19193,Woodbury
+1918435,Danville,Danville,IA,Iowa,city,TRUE,19057,Des Moines
+1919000,Davenport,Davenport,IA,Iowa,city,TRUE,19163,Scott
+1919090,Davis City,Davis City,IA,Iowa,city,TRUE,19053,Decatur
+1919135,Dawson,Dawson,IA,Iowa,city,TRUE,19049,Dallas
+1919180,Dayton,Dayton,IA,Iowa,city,TRUE,19187,Webster
+1919315,Decatur,Decatur,IA,Iowa,city,TRUE,19053,Decatur
+1919405,Decorah,Decorah,IA,Iowa,city,TRUE,19191,Winneshiek
+1919450,Dedham,Dedham,IA,Iowa,city,TRUE,19027,Carroll
+1919495,Deep River,Deep River,IA,Iowa,city,TRUE,19157,Poweshiek
+1919585,Defiance,Defiance,IA,Iowa,city,TRUE,19165,Shelby
+1919630,Delaware,Delaware,IA,Iowa,city,TRUE,19055,Delaware
+1919675,Delhi,Delhi,IA,Iowa,city,TRUE,19055,Delaware
+1919720,Delmar,Delmar,IA,Iowa,city,TRUE,19045,Clinton
+1919765,Deloit,Deloit,IA,Iowa,city,TRUE,19047,Crawford
+1919810,Delphos,Delphos,IA,Iowa,cdp,FALSE,19159,Ringgold
+1919855,Delta,Delta,IA,Iowa,city,TRUE,19107,Keokuk
+1919945,Denison,Denison,IA,Iowa,city,TRUE,19047,Crawford
+1919990,Denmark,Denmark,IA,Iowa,cdp,FALSE,19111,Lee
+1920035,Denver,Denver,IA,Iowa,city,TRUE,19017,Bremer
+1920125,Derby,Derby,IA,Iowa,city,TRUE,19117,Lucas
+1921000,Des Moines,Des Moines,IA,Iowa,city,TRUE,19153,Polk
+1921045,De Soto,De Soto,IA,Iowa,city,TRUE,19049,Dallas
+1921180,DeWitt,DeWitt,IA,Iowa,city,TRUE,19045,Clinton
+1921225,Dexter,Dexter,IA,Iowa,city,TRUE,19049,Dallas
+1921270,Diagonal,Diagonal,IA,Iowa,city,TRUE,19159,Ringgold
+1921320,Diamondhead Lake,Diamondhead Lake,IA,Iowa,cdp,FALSE,19077,Guthrie
+1921360,Dickens,Dickens,IA,Iowa,city,TRUE,19041,Clay
+1921405,Dike,Dike,IA,Iowa,city,TRUE,19075,Grundy
+1921540,Dixon,Dixon,IA,Iowa,city,TRUE,19163,Scott
+1921675,Dolliver,Dolliver,IA,Iowa,city,TRUE,19063,Emmet
+1921720,Donahue,Donahue,IA,Iowa,city,TRUE,19163,Scott
+1921810,Donnellson,Donnellson,IA,Iowa,city,TRUE,19111,Lee
+1921900,Doon,Doon,IA,Iowa,city,TRUE,19119,Lyon
+1922035,Douds,Douds,IA,Iowa,cdp,FALSE,19177,Van Buren
+1922080,Dougherty,Dougherty,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1922215,Dow City,Dow City,IA,Iowa,city,TRUE,19047,Crawford
+1922260,Downey,Downey,IA,Iowa,cdp,FALSE,19031,Cedar
+1922305,Dows,Dows,IA,Iowa,city,TRUE,19197,Wright
+1922350,Drakesville,Drakesville,IA,Iowa,city,TRUE,19051,Davis
+1922395,Dubuque,Dubuque,IA,Iowa,city,TRUE,19061,Dubuque
+1922620,Dumont,Dumont,IA,Iowa,city,TRUE,19023,Butler
+1922710,Duncan,Duncan,IA,Iowa,cdp,FALSE,19081,Hancock
+1922755,Duncombe,Duncombe,IA,Iowa,city,TRUE,19187,Webster
+1922800,Dundee,Dundee,IA,Iowa,city,TRUE,19055,Delaware
+1922845,Dunkerton,Dunkerton,IA,Iowa,city,TRUE,19013,Black Hawk
+1922890,Dunlap,Dunlap,IA,Iowa,city,TRUE,19085,Harrison
+1922935,Durango,Durango,IA,Iowa,city,TRUE,19061,Dubuque
+1922980,Durant,Durant,IA,Iowa,city,TRUE,19031,Cedar
+1923115,Dyersville,Dyersville,IA,Iowa,city,TRUE,19061,Dubuque
+1923160,Dysart,Dysart,IA,Iowa,city,TRUE,19171,Tama
+1923250,Eagle Grove,Eagle Grove,IA,Iowa,city,TRUE,19197,Wright
+1923340,Earlham,Earlham,IA,Iowa,city,TRUE,19121,Madison
+1923385,Earling,Earling,IA,Iowa,city,TRUE,19165,Shelby
+1923430,Earlville,Earlville,IA,Iowa,city,TRUE,19055,Delaware
+1923475,Early,Early,IA,Iowa,city,TRUE,19161,Sac
+1923520,East Amana,East Amana,IA,Iowa,cdp,FALSE,19095,Iowa
+1923790,East Peru,East Peru,IA,Iowa,city,TRUE,19121,Madison
+1923970,Eddyville,Eddyville,IA,Iowa,city,TRUE,19179,Wapello
+1924060,Edgewood,Edgewood,IA,Iowa,city,TRUE,19055,Delaware
+1924375,Elberon,Elberon,IA,Iowa,city,TRUE,19171,Tama
+1924420,Eldon,Eldon,IA,Iowa,city,TRUE,19179,Wapello
+1924465,Eldora,Eldora,IA,Iowa,city,TRUE,19083,Hardin
+1924600,Eldridge,Eldridge,IA,Iowa,city,TRUE,19163,Scott
+1924645,Elgin,Elgin,IA,Iowa,city,TRUE,19065,Fayette
+1924690,Elkader,Elkader,IA,Iowa,city,TRUE,19043,Clayton
+1924735,Elkhart,Elkhart,IA,Iowa,city,TRUE,19153,Polk
+1924780,Elk Horn,Elk Horn,IA,Iowa,city,TRUE,19165,Shelby
+1924825,Elkport,Elkport,IA,Iowa,city,TRUE,19043,Clayton
+1924870,Elk Run Heights,Elk Run Heights,IA,Iowa,city,TRUE,19013,Black Hawk
+1924915,Elliott,Elliott,IA,Iowa,city,TRUE,19137,Montgomery
+1925005,Ellston,Ellston,IA,Iowa,city,TRUE,19159,Ringgold
+1925050,Ellsworth,Ellsworth,IA,Iowa,city,TRUE,19079,Hamilton
+1925095,Elma,Elma,IA,Iowa,city,TRUE,19089,Howard
+1925365,Ely,Ely,IA,Iowa,city,TRUE,19113,Linn
+1925500,Emerson,Emerson,IA,Iowa,city,TRUE,19129,Mills
+1925590,Emmetsburg,Emmetsburg,IA,Iowa,city,TRUE,19147,Palo Alto
+1925725,Epworth,Epworth,IA,Iowa,city,TRUE,19061,Dubuque
+1925815,Essex,Essex,IA,Iowa,city,TRUE,19145,Page
+1925860,Estherville,Estherville,IA,Iowa,city,TRUE,19063,Emmet
+1925995,Evansdale,Evansdale,IA,Iowa,city,TRUE,19013,Black Hawk
+1926175,Everly,Everly,IA,Iowa,city,TRUE,19041,Clay
+1926265,Exira,Exira,IA,Iowa,city,TRUE,19009,Audubon
+1926310,Exline,Exline,IA,Iowa,city,TRUE,19007,Appanoose
+1926355,Fairbank,Fairbank,IA,Iowa,city,TRUE,19019,Buchanan
+1926400,Fairfax,Fairfax,IA,Iowa,city,TRUE,19113,Linn
+1926445,Fairfield,Fairfield,IA,Iowa,city,TRUE,19101,Jefferson
+1926580,Fairport,Fairport,IA,Iowa,cdp,FALSE,19139,Muscatine
+1926760,Farley,Farley,IA,Iowa,city,TRUE,19061,Dubuque
+1926850,Farmersburg,Farmersburg,IA,Iowa,city,TRUE,19043,Clayton
+1926895,Farmington,Farmington,IA,Iowa,city,TRUE,19177,Van Buren
+1926940,Farnhamville,Farnhamville,IA,Iowa,city,TRUE,19025,Calhoun
+1926985,Farragut,Farragut,IA,Iowa,city,TRUE,19071,Fremont
+1927165,Fayette,Fayette,IA,Iowa,city,TRUE,19065,Fayette
+1927210,Fenton,Fenton,IA,Iowa,city,TRUE,19109,Kossuth
+1927255,Ferguson,Ferguson,IA,Iowa,city,TRUE,19127,Marshall
+1927390,Fertile,Fertile,IA,Iowa,city,TRUE,19195,Worth
+1927975,Floris,Floris,IA,Iowa,city,TRUE,19051,Davis
+1928020,Floyd,Floyd,IA,Iowa,city,TRUE,19067,Floyd
+1928245,Fonda,Fonda,IA,Iowa,city,TRUE,19151,Pocahontas
+1928290,Fontanelle,Fontanelle,IA,Iowa,city,TRUE,19001,Adair
+1928380,Forest City,Forest City,IA,Iowa,city,TRUE,19189,Winnebago
+1928425,Fort Atkinson,Fort Atkinson,IA,Iowa,city,TRUE,19191,Winneshiek
+1928515,Fort Dodge,Fort Dodge,IA,Iowa,city,TRUE,19187,Webster
+1928605,Fort Madison,Fort Madison,IA,Iowa,city,TRUE,19111,Lee
+1928650,Fostoria,Fostoria,IA,Iowa,city,TRUE,19041,Clay
+1928740,Franklin,Franklin,IA,Iowa,city,TRUE,19111,Lee
+1928920,Fraser,Fraser,IA,Iowa,city,TRUE,19015,Boone
+1928965,Fredericksburg,Fredericksburg,IA,Iowa,city,TRUE,19037,Chickasaw
+1929010,Frederika,Frederika,IA,Iowa,city,TRUE,19017,Bremer
+1929055,Fredonia,Fredonia,IA,Iowa,city,TRUE,19115,Louisa
+1929190,Fremont,Fremont,IA,Iowa,city,TRUE,19123,Mahaska
+1929280,Fruitland,Fruitland,IA,Iowa,city,TRUE,19139,Muscatine
+1929325,Frytown,Frytown,IA,Iowa,cdp,FALSE,19103,Johnson
+1929550,Galt,Galt,IA,Iowa,city,TRUE,19197,Wright
+1929595,Galva,Galva,IA,Iowa,city,TRUE,19093,Ida
+1929685,Garber,Garber,IA,Iowa,city,TRUE,19043,Clayton
+1929730,Garden City,Garden City,IA,Iowa,cdp,FALSE,19083,Hardin
+1929775,Garden Grove,Garden Grove,IA,Iowa,city,TRUE,19053,Decatur
+1929910,Garnavillo,Garnavillo,IA,Iowa,city,TRUE,19043,Clayton
+1929955,Garner,Garner,IA,Iowa,city,TRUE,19081,Hancock
+1930000,Garrison,Garrison,IA,Iowa,city,TRUE,19011,Benton
+1930045,Garwin,Garwin,IA,Iowa,city,TRUE,19171,Tama
+1930135,Geneva,Geneva,IA,Iowa,city,TRUE,19069,Franklin
+1930225,George,George,IA,Iowa,city,TRUE,19119,Lyon
+1930540,Gibson,Gibson,IA,Iowa,city,TRUE,19107,Keokuk
+1930630,Gilbert,Gilbert,IA,Iowa,city,TRUE,19169,Story
+1930675,Gilbertville,Gilbertville,IA,Iowa,city,TRUE,19013,Black Hawk
+1930810,Gillett Grove,Gillett Grove,IA,Iowa,city,TRUE,19041,Clay
+1930900,Gilman,Gilman,IA,Iowa,city,TRUE,19127,Marshall
+1930945,Gilmore City,Gilmore City,IA,Iowa,city,TRUE,19091,Humboldt
+1931035,Gladbrook,Gladbrook,IA,Iowa,city,TRUE,19171,Tama
+1931350,Glenwood,Glenwood,IA,Iowa,city,TRUE,19129,Mills
+1931395,Glidden,Glidden,IA,Iowa,city,TRUE,19027,Carroll
+1931530,Goldfield,Goldfield,IA,Iowa,city,TRUE,19197,Wright
+1931575,Goodell,Goodell,IA,Iowa,city,TRUE,19081,Hancock
+1931665,Goose Lake,Goose Lake,IA,Iowa,city,TRUE,19045,Clinton
+1931710,Gowrie,Gowrie,IA,Iowa,city,TRUE,19187,Webster
+1931800,Graettinger,Graettinger,IA,Iowa,city,TRUE,19147,Palo Alto
+1931845,Graf,Graf,IA,Iowa,city,TRUE,19061,Dubuque
+1931890,Grafton,Grafton,IA,Iowa,city,TRUE,19195,Worth
+1931980,Grand Junction,Grand Junction,IA,Iowa,city,TRUE,19073,Greene
+1932025,Grand Mound,Grand Mound,IA,Iowa,city,TRUE,19045,Clinton
+1932070,Grand River,Grand River,IA,Iowa,city,TRUE,19053,Decatur
+1932115,Grandview,Grandview,IA,Iowa,city,TRUE,19115,Louisa
+1932160,Granger,Granger,IA,Iowa,city,TRUE,19049,Dallas
+1932295,Grant,Grant,IA,Iowa,city,TRUE,19137,Montgomery
+1932475,Granville,Granville,IA,Iowa,city,TRUE,19167,Sioux
+1932520,Gravity,Gravity,IA,Iowa,city,TRUE,19173,Taylor
+1932565,Gray,Gray,IA,Iowa,city,TRUE,19009,Audubon
+1932610,Greeley,Greeley,IA,Iowa,city,TRUE,19055,Delaware
+1932745,Greene,Greene,IA,Iowa,city,TRUE,19023,Butler
+1932790,Greenfield,Greenfield,IA,Iowa,city,TRUE,19001,Adair
+1932925,Green Mountain,Green Mountain,IA,Iowa,cdp,FALSE,19127,Marshall
+1932970,Greenville,Greenville,IA,Iowa,city,TRUE,19041,Clay
+1933060,Grimes,Grimes,IA,Iowa,city,TRUE,19153,Polk
+1933105,Grinnell,Grinnell,IA,Iowa,city,TRUE,19157,Poweshiek
+1933150,Griswold,Griswold,IA,Iowa,city,TRUE,19029,Cass
+1933195,Grundy Center,Grundy Center,IA,Iowa,city,TRUE,19075,Grundy
+1933240,Gruver,Gruver,IA,Iowa,city,TRUE,19063,Emmet
+1933285,Guernsey,Guernsey,IA,Iowa,city,TRUE,19157,Poweshiek
+1933420,Guthrie Center,Guthrie Center,IA,Iowa,city,TRUE,19077,Guthrie
+1933465,Guttenberg,Guttenberg,IA,Iowa,city,TRUE,19043,Clayton
+1933645,Halbur,Halbur,IA,Iowa,city,TRUE,19027,Carroll
+1933780,Hamburg,Hamburg,IA,Iowa,city,TRUE,19071,Fremont
+1933870,Hamilton,Hamilton,IA,Iowa,city,TRUE,19125,Marion
+1933960,Hampton,Hampton,IA,Iowa,city,TRUE,19069,Franklin
+1934005,Hancock,Hancock,IA,Iowa,city,TRUE,19155,Pottawattamie
+1934185,Hanlontown,Hanlontown,IA,Iowa,city,TRUE,19195,Worth
+1934365,Hansell,Hansell,IA,Iowa,city,TRUE,19069,Franklin
+1934410,Harcourt,Harcourt,IA,Iowa,city,TRUE,19187,Webster
+1934455,Hardy,Hardy,IA,Iowa,city,TRUE,19091,Humboldt
+1934500,Harlan,Harlan,IA,Iowa,city,TRUE,19165,Shelby
+1934545,Harper,Harper,IA,Iowa,city,TRUE,19107,Keokuk
+1934590,Harpers Ferry,Harpers Ferry,IA,Iowa,city,TRUE,19005,Allamakee
+1934635,Harris,Harris,IA,Iowa,city,TRUE,19143,Osceola
+1934680,Hartford,Hartford,IA,Iowa,city,TRUE,19181,Warren
+1934725,Hartley,Hartley,IA,Iowa,city,TRUE,19141,O'Brien
+1934770,Hartwick,Hartwick,IA,Iowa,city,TRUE,19157,Poweshiek
+1934860,Harvey,Harvey,IA,Iowa,city,TRUE,19125,Marion
+1934995,Hastings,Hastings,IA,Iowa,city,TRUE,19129,Mills
+1935130,Havelock,Havelock,IA,Iowa,city,TRUE,19151,Pocahontas
+1935220,Haverhill,Haverhill,IA,Iowa,city,TRUE,19127,Marshall
+1935265,Hawarden,Hawarden,IA,Iowa,city,TRUE,19167,Sioux
+1935310,Hawkeye,Hawkeye,IA,Iowa,city,TRUE,19065,Fayette
+1935445,Hayesville,Hayesville,IA,Iowa,city,TRUE,19107,Keokuk
+1935490,Hayfield,Hayfield,IA,Iowa,cdp,FALSE,19081,Hancock
+1935580,Hazleton,Hazleton,IA,Iowa,city,TRUE,19019,Buchanan
+1935670,Hedrick,Hedrick,IA,Iowa,city,TRUE,19107,Keokuk
+1935715,Henderson,Henderson,IA,Iowa,city,TRUE,19129,Mills
+1935940,Hiawatha,Hiawatha,IA,Iowa,city,TRUE,19113,Linn
+1936030,High Amana,High Amana,IA,Iowa,cdp,FALSE,19095,Iowa
+1936345,Hills,Hills,IA,Iowa,city,TRUE,19103,Johnson
+1936390,Hillsboro,Hillsboro,IA,Iowa,city,TRUE,19087,Henry
+1936480,Hinton,Hinton,IA,Iowa,city,TRUE,19149,Plymouth
+1936660,Holiday Lake,Holiday Lake,IA,Iowa,cdp,FALSE,19157,Poweshiek
+1936705,Holland,Holland,IA,Iowa,city,TRUE,19075,Grundy
+1936840,Holstein,Holstein,IA,Iowa,city,TRUE,19093,Ida
+1936885,Holy Cross,Holy Cross,IA,Iowa,city,TRUE,19061,Dubuque
+1936975,Homestead,Homestead,IA,Iowa,cdp,FALSE,19095,Iowa
+1937155,Hopkinton,Hopkinton,IA,Iowa,city,TRUE,19055,Delaware
+1937200,Hornick,Hornick,IA,Iowa,city,TRUE,19193,Woodbury
+1937290,Hospers,Hospers,IA,Iowa,city,TRUE,19167,Sioux
+1937335,Houghton,Houghton,IA,Iowa,city,TRUE,19111,Lee
+1937425,Hubbard,Hubbard,IA,Iowa,city,TRUE,19083,Hardin
+1937470,Hudson,Hudson,IA,Iowa,city,TRUE,19013,Black Hawk
+1937515,Hull,Hull,IA,Iowa,city,TRUE,19167,Sioux
+1937560,Humboldt,Humboldt,IA,Iowa,city,TRUE,19091,Humboldt
+1937605,Humeston,Humeston,IA,Iowa,city,TRUE,19185,Wayne
+1937875,Hutchins,Hutchins,IA,Iowa,cdp,FALSE,19081,Hancock
+1937920,Huxley,Huxley,IA,Iowa,city,TRUE,19169,Story
+1938010,Ida Grove,Ida Grove,IA,Iowa,city,TRUE,19093,Ida
+1938055,Imogene,Imogene,IA,Iowa,city,TRUE,19071,Fremont
+1938100,Independence,Independence,IA,Iowa,city,TRUE,19019,Buchanan
+1938280,Indianola,Indianola,IA,Iowa,city,TRUE,19181,Warren
+1938415,Inwood,Inwood,IA,Iowa,city,TRUE,19119,Lyon
+1938460,Ionia,Ionia,IA,Iowa,city,TRUE,19037,Chickasaw
+1938595,Iowa City,Iowa City,IA,Iowa,city,TRUE,19103,Johnson
+1938640,Iowa Falls,Iowa Falls,IA,Iowa,city,TRUE,19083,Hardin
+1938820,Ireton,Ireton,IA,Iowa,city,TRUE,19167,Sioux
+1938955,Irvington,Irvington,IA,Iowa,cdp,FALSE,19109,Kossuth
+1939000,Irwin,Irwin,IA,Iowa,city,TRUE,19165,Shelby
+1939135,Jackson Junction,Jackson Junction,IA,Iowa,city,TRUE,19191,Winneshiek
+1939180,Jacksonville,Jacksonville,IA,Iowa,cdp,FALSE,19165,Shelby
+1939225,Jamaica,Jamaica,IA,Iowa,city,TRUE,19077,Guthrie
+1939405,Janesville,Janesville,IA,Iowa,city,TRUE,19017,Bremer
+1939450,Jefferson,Jefferson,IA,Iowa,city,TRUE,19073,Greene
+1939585,Jesup,Jesup,IA,Iowa,city,TRUE,19019,Buchanan
+1939675,Jewell Junction,Jewell Junction,IA,Iowa,city,TRUE,19079,Hamilton
+1939765,Johnston,Johnston,IA,Iowa,city,TRUE,19153,Polk
+1939855,Joice,Joice,IA,Iowa,city,TRUE,19195,Worth
+1939900,Jolley,Jolley,IA,Iowa,city,TRUE,19025,Calhoun
+1940170,Kalona,Kalona,IA,Iowa,city,TRUE,19183,Washington
+1940215,Kamrar,Kamrar,IA,Iowa,city,TRUE,19079,Hamilton
+1940260,Kanawha,Kanawha,IA,Iowa,city,TRUE,19081,Hancock
+1940350,Kellerton,Kellerton,IA,Iowa,city,TRUE,19159,Ringgold
+1940395,Kelley,Kelley,IA,Iowa,city,TRUE,19169,Story
+1940440,Kellogg,Kellogg,IA,Iowa,city,TRUE,19099,Jasper
+1940665,Kensett,Kensett,IA,Iowa,city,TRUE,19195,Worth
+1940710,Kent,Kent,IA,Iowa,cdp,FALSE,19175,Union
+1940733,Kent Estates,Kent Estates,IA,Iowa,cdp,FALSE,19139,Muscatine
+1940845,Keokuk,Keokuk,IA,Iowa,city,TRUE,19111,Lee
+1940890,Keomah Village,Keomah Village,IA,Iowa,city,TRUE,19123,Mahaska
+1940935,Keosauqua,Keosauqua,IA,Iowa,city,TRUE,19177,Van Buren
+1940980,Keota,Keota,IA,Iowa,city,TRUE,19107,Keokuk
+1941070,Keswick,Keswick,IA,Iowa,city,TRUE,19107,Keokuk
+1941115,Keystone,Keystone,IA,Iowa,city,TRUE,19011,Benton
+1941295,Kimballton,Kimballton,IA,Iowa,city,TRUE,19009,Audubon
+1941385,Kingsley,Kingsley,IA,Iowa,city,TRUE,19149,Plymouth
+1941430,Kingston,Kingston,IA,Iowa,cdp,FALSE,19057,Des Moines
+1941475,Kinross,Kinross,IA,Iowa,city,TRUE,19107,Keokuk
+1941520,Kirkman,Kirkman,IA,Iowa,city,TRUE,19165,Shelby
+1941565,Kirkville,Kirkville,IA,Iowa,city,TRUE,19179,Wapello
+1941610,Kiron,Kiron,IA,Iowa,city,TRUE,19047,Crawford
+1941655,Klemme,Klemme,IA,Iowa,city,TRUE,19081,Hancock
+1941790,Knierim,Knierim,IA,Iowa,city,TRUE,19025,Calhoun
+1942015,Knoxville,Knoxville,IA,Iowa,city,TRUE,19125,Marion
+1942285,Lacona,Lacona,IA,Iowa,city,TRUE,19181,Warren
+1942330,Ladora,Ladora,IA,Iowa,city,TRUE,19095,Iowa
+1942465,Lake City,Lake City,IA,Iowa,city,TRUE,19025,Calhoun
+1942555,Lake Mills,Lake Mills,IA,Iowa,city,TRUE,19189,Winnebago
+1942575,Lake Panorama,Lake Panorama,IA,Iowa,cdp,FALSE,19077,Guthrie
+1942600,Lake Park,Lake Park,IA,Iowa,city,TRUE,19059,Dickinson
+1942645,Lakeside,Lakeside,IA,Iowa,city,TRUE,19021,Buena Vista
+1942690,Lake View,Lake View,IA,Iowa,city,TRUE,19161,Sac
+1942825,Lakota,Lakota,IA,Iowa,city,TRUE,19109,Kossuth
+1942870,Lambs Grove,Lambs Grove,IA,Iowa,city,TRUE,19099,Jasper
+1942960,Lamoni,Lamoni,IA,Iowa,city,TRUE,19053,Decatur
+1943005,Lamont,Lamont,IA,Iowa,city,TRUE,19019,Buchanan
+1943050,La Motte,La Motte,IA,Iowa,city,TRUE,19097,Jackson
+1943140,Lanesboro,Lanesboro,IA,Iowa,city,TRUE,19027,Carroll
+1943275,Lansing,Lansing,IA,Iowa,city,TRUE,19005,Allamakee
+1943365,La Porte City,La Porte City,IA,Iowa,city,TRUE,19013,Black Hawk
+1943410,Larchwood,Larchwood,IA,Iowa,city,TRUE,19119,Lyon
+1943500,Larrabee,Larrabee,IA,Iowa,city,TRUE,19035,Cherokee
+1943590,Latimer,Latimer,IA,Iowa,city,TRUE,19069,Franklin
+1943680,Laurel,Laurel,IA,Iowa,city,TRUE,19127,Marshall
+1943725,Laurens,Laurens,IA,Iowa,city,TRUE,19151,Pocahontas
+1943815,Lawler,Lawler,IA,Iowa,city,TRUE,19037,Chickasaw
+1943905,Lawton,Lawton,IA,Iowa,city,TRUE,19193,Woodbury
+1943950,Leando,Leando,IA,Iowa,cdp,FALSE,19177,Van Buren
+1944085,Le Claire,Le Claire,IA,Iowa,city,TRUE,19163,Scott
+1944130,Ledyard,Ledyard,IA,Iowa,city,TRUE,19109,Kossuth
+1944220,Le Grand,Le Grand,IA,Iowa,city,TRUE,19127,Marshall
+1944265,Lehigh,Lehigh,IA,Iowa,city,TRUE,19187,Webster
+1944310,Leighton,Leighton,IA,Iowa,city,TRUE,19123,Mahaska
+1944355,Leland,Leland,IA,Iowa,city,TRUE,19189,Winnebago
+1944400,Le Mars,Le Mars,IA,Iowa,city,TRUE,19149,Plymouth
+1944490,Lenox,Lenox,IA,Iowa,city,TRUE,19173,Taylor
+1944535,Leon,Leon,IA,Iowa,city,TRUE,19053,Decatur
+1944580,Le Roy,Le Roy,IA,Iowa,city,TRUE,19053,Decatur
+1944670,Lester,Lester,IA,Iowa,city,TRUE,19119,Lyon
+1944715,Letts,Letts,IA,Iowa,city,TRUE,19115,Louisa
+1944805,Lewis,Lewis,IA,Iowa,city,TRUE,19029,Cass
+1944985,Libertyville,Libertyville,IA,Iowa,city,TRUE,19101,Jefferson
+1945030,Lidderdale,Lidderdale,IA,Iowa,city,TRUE,19027,Carroll
+1945165,Lime Springs,Lime Springs,IA,Iowa,city,TRUE,19089,Howard
+1945255,Lincoln,Lincoln,IA,Iowa,city,TRUE,19171,Tama
+1945390,Linden,Linden,IA,Iowa,city,TRUE,19049,Dallas
+1945435,Lineville,Lineville,IA,Iowa,city,TRUE,19185,Wayne
+1945480,Linn Grove,Linn Grove,IA,Iowa,city,TRUE,19021,Buena Vista
+1945615,Lisbon,Lisbon,IA,Iowa,city,TRUE,19113,Linn
+1945660,Liscomb,Liscomb,IA,Iowa,city,TRUE,19127,Marshall
+1945705,Little Cedar,Little Cedar,IA,Iowa,cdp,FALSE,19131,Mitchell
+1945795,Little Rock,Little Rock,IA,Iowa,city,TRUE,19119,Lyon
+1945840,Little Sioux,Little Sioux,IA,Iowa,city,TRUE,19085,Harrison
+1945975,Livermore,Livermore,IA,Iowa,city,TRUE,19091,Humboldt
+1946065,Lockridge,Lockridge,IA,Iowa,city,TRUE,19101,Jefferson
+1946155,Logan,Logan,IA,Iowa,city,TRUE,19085,Harrison
+1946245,Lohrville,Lohrville,IA,Iowa,city,TRUE,19025,Calhoun
+1946290,Lone Rock,Lone Rock,IA,Iowa,city,TRUE,19109,Kossuth
+1946335,Lone Tree,Lone Tree,IA,Iowa,city,TRUE,19103,Johnson
+1946425,Long Grove,Long Grove,IA,Iowa,city,TRUE,19163,Scott
+1946515,Lorimor,Lorimor,IA,Iowa,city,TRUE,19175,Union
+1946605,Lost Nation,Lost Nation,IA,Iowa,city,TRUE,19045,Clinton
+1946785,Loveland,Loveland,IA,Iowa,cdp,FALSE,19155,Pottawattamie
+1946830,Lovilia,Lovilia,IA,Iowa,city,TRUE,19135,Monroe
+1946920,Lowden,Lowden,IA,Iowa,city,TRUE,19031,Cedar
+1946965,Lowell,Lowell,IA,Iowa,cdp,FALSE,19087,Henry
+1947010,Low Moor,Low Moor,IA,Iowa,city,TRUE,19045,Clinton
+1947055,Luana,Luana,IA,Iowa,city,TRUE,19043,Clayton
+1947100,Lucas,Lucas,IA,Iowa,city,TRUE,19117,Lucas
+1947280,Luther,Luther,IA,Iowa,city,TRUE,19015,Boone
+1947370,Lu Verne,Lu Verne,IA,Iowa,city,TRUE,19109,Kossuth
+1947460,Luxemburg,Luxemburg,IA,Iowa,city,TRUE,19061,Dubuque
+1947505,Luzerne,Luzerne,IA,Iowa,city,TRUE,19011,Benton
+1947595,Lynnville,Lynnville,IA,Iowa,city,TRUE,19099,Jasper
+1947730,Lytton,Lytton,IA,Iowa,city,TRUE,19161,Sac
+1947775,McCallsburg,McCallsburg,IA,Iowa,city,TRUE,19169,Story
+1947820,McCausland,McCausland,IA,Iowa,city,TRUE,19163,Scott
+1947865,McClelland,McClelland,IA,Iowa,city,TRUE,19155,Pottawattamie
+1947955,Macedonia,Macedonia,IA,Iowa,city,TRUE,19155,Pottawattamie
+1948000,McGregor,McGregor,IA,Iowa,city,TRUE,19043,Clayton
+1948045,McIntire,McIntire,IA,Iowa,city,TRUE,19131,Mitchell
+1948180,Macksburg,Macksburg,IA,Iowa,city,TRUE,19121,Madison
+1948450,Madrid,Madrid,IA,Iowa,city,TRUE,19015,Boone
+1948495,Magnolia,Magnolia,IA,Iowa,city,TRUE,19085,Harrison
+1948500,Maharishi Vedic City,Maharishi Vedic City,IA,Iowa,city,TRUE,19101,Jefferson
+1948540,Malcom,Malcom,IA,Iowa,city,TRUE,19157,Poweshiek
+1948585,Mallard,Mallard,IA,Iowa,city,TRUE,19147,Palo Alto
+1948675,Maloy,Maloy,IA,Iowa,city,TRUE,19159,Ringgold
+1948720,Malvern,Malvern,IA,Iowa,city,TRUE,19129,Mills
+1948810,Manchester,Manchester,IA,Iowa,city,TRUE,19055,Delaware
+1948855,Manilla,Manilla,IA,Iowa,city,TRUE,19047,Crawford
+1948900,Manly,Manly,IA,Iowa,city,TRUE,19195,Worth
+1948945,Manning,Manning,IA,Iowa,city,TRUE,19027,Carroll
+1948990,Manson,Manson,IA,Iowa,city,TRUE,19025,Calhoun
+1949170,Mapleton,Mapleton,IA,Iowa,city,TRUE,19133,Monona
+1949215,Maquoketa,Maquoketa,IA,Iowa,city,TRUE,19097,Jackson
+1949260,Marathon,Marathon,IA,Iowa,city,TRUE,19021,Buena Vista
+1949305,Marble Rock,Marble Rock,IA,Iowa,city,TRUE,19067,Floyd
+1949350,Marcus,Marcus,IA,Iowa,city,TRUE,19035,Cherokee
+1949395,Marengo,Marengo,IA,Iowa,city,TRUE,19095,Iowa
+1949485,Marion,Marion,IA,Iowa,city,TRUE,19113,Linn
+1949575,Marne,Marne,IA,Iowa,city,TRUE,19029,Cass
+1949620,Marquette,Marquette,IA,Iowa,city,TRUE,19043,Clayton
+1949755,Marshalltown,Marshalltown,IA,Iowa,city,TRUE,19127,Marshall
+1949845,Martelle,Martelle,IA,Iowa,city,TRUE,19105,Jones
+1949890,Martensdale,Martensdale,IA,Iowa,city,TRUE,19181,Warren
+1949935,Martinsburg,Martinsburg,IA,Iowa,city,TRUE,19107,Keokuk
+1950070,Marysville,Marysville,IA,Iowa,city,TRUE,19125,Marion
+1950160,Mason City,Mason City,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1950205,Masonville,Masonville,IA,Iowa,city,TRUE,19055,Delaware
+1950250,Massena,Massena,IA,Iowa,city,TRUE,19029,Cass
+1950385,Matlock,Matlock,IA,Iowa,city,TRUE,19167,Sioux
+1950430,Maurice,Maurice,IA,Iowa,city,TRUE,19167,Sioux
+1950520,Maxwell,Maxwell,IA,Iowa,city,TRUE,19169,Story
+1950610,Maynard,Maynard,IA,Iowa,city,TRUE,19065,Fayette
+1950655,Maysville,Maysville,IA,Iowa,city,TRUE,19163,Scott
+1950700,Mechanicsville,Mechanicsville,IA,Iowa,city,TRUE,19031,Cedar
+1950790,Mediapolis,Mediapolis,IA,Iowa,city,TRUE,19057,Des Moines
+1950880,Melbourne,Melbourne,IA,Iowa,city,TRUE,19127,Marshall
+1950935,Melcher-Dallas,Melcher-Dallas,IA,Iowa,city,TRUE,19125,Marion
+1950970,Melrose,Melrose,IA,Iowa,city,TRUE,19135,Monroe
+1951060,Melvin,Melvin,IA,Iowa,city,TRUE,19143,Osceola
+1951105,Menlo,Menlo,IA,Iowa,city,TRUE,19077,Guthrie
+1951150,Meriden,Meriden,IA,Iowa,city,TRUE,19035,Cherokee
+1951375,Merrill,Merrill,IA,Iowa,city,TRUE,19149,Plymouth
+1951420,Meservey,Meservey,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1951510,Meyer,Meyer,IA,Iowa,cdp,FALSE,19131,Mitchell
+1951600,Middle Amana,Middle Amana,IA,Iowa,cdp,FALSE,19095,Iowa
+1951735,Middletown,Middletown,IA,Iowa,city,TRUE,19057,Des Moines
+1952050,Miles,Miles,IA,Iowa,city,TRUE,19097,Jackson
+1952095,Milford,Milford,IA,Iowa,city,TRUE,19059,Dickinson
+1952140,Miller,Miller,IA,Iowa,cdp,FALSE,19081,Hancock
+1952230,Millersburg,Millersburg,IA,Iowa,city,TRUE,19095,Iowa
+1952275,Millerton,Millerton,IA,Iowa,city,TRUE,19185,Wayne
+1952455,Milo,Milo,IA,Iowa,city,TRUE,19181,Warren
+1952500,Milton,Milton,IA,Iowa,city,TRUE,19177,Van Buren
+1952545,Minburn,Minburn,IA,Iowa,city,TRUE,19049,Dallas
+1952590,Minden,Minden,IA,Iowa,city,TRUE,19155,Pottawattamie
+1952635,Mineola,Mineola,IA,Iowa,cdp,FALSE,19129,Mills
+1952815,Mingo,Mingo,IA,Iowa,city,TRUE,19099,Jasper
+1952860,Missouri Valley,Missouri Valley,IA,Iowa,city,TRUE,19085,Harrison
+1952905,Mitchell,Mitchell,IA,Iowa,city,TRUE,19131,Mitchell
+1952950,Mitchellville,Mitchellville,IA,Iowa,city,TRUE,19153,Polk
+1952995,Modale,Modale,IA,Iowa,city,TRUE,19085,Harrison
+1953085,Mona,Mona,IA,Iowa,cdp,FALSE,19131,Mitchell
+1953175,Mondamin,Mondamin,IA,Iowa,city,TRUE,19085,Harrison
+1953265,Monmouth,Monmouth,IA,Iowa,city,TRUE,19097,Jackson
+1953310,Monona,Monona,IA,Iowa,city,TRUE,19043,Clayton
+1953355,Monroe,Monroe,IA,Iowa,city,TRUE,19099,Jasper
+1953490,Montezuma,Montezuma,IA,Iowa,city,TRUE,19157,Poweshiek
+1953625,Monticello,Monticello,IA,Iowa,city,TRUE,19105,Jones
+1953670,Montour,Montour,IA,Iowa,city,TRUE,19171,Tama
+1953715,Montpelier,Montpelier,IA,Iowa,cdp,FALSE,19139,Muscatine
+1953760,Montrose,Montrose,IA,Iowa,city,TRUE,19111,Lee
+1953805,Mooar,Mooar,IA,Iowa,cdp,FALSE,19111,Lee
+1953850,Moorhead,Moorhead,IA,Iowa,city,TRUE,19133,Monona
+1953895,Moorland,Moorland,IA,Iowa,city,TRUE,19187,Webster
+1953985,Moravia,Moravia,IA,Iowa,city,TRUE,19007,Appanoose
+1954030,Morley,Morley,IA,Iowa,city,TRUE,19105,Jones
+1954120,Morning Sun,Morning Sun,IA,Iowa,city,TRUE,19115,Louisa
+1954165,Morrison,Morrison,IA,Iowa,city,TRUE,19075,Grundy
+1954345,Moscow,Moscow,IA,Iowa,cdp,FALSE,19139,Muscatine
+1954390,Moulton,Moulton,IA,Iowa,city,TRUE,19007,Appanoose
+1954435,Mount Auburn,Mount Auburn,IA,Iowa,city,TRUE,19011,Benton
+1954480,Mount Ayr,Mount Ayr,IA,Iowa,city,TRUE,19159,Ringgold
+1954705,Mount Pleasant,Mount Pleasant,IA,Iowa,city,TRUE,19087,Henry
+1954750,Mount Sterling,Mount Sterling,IA,Iowa,cdp,FALSE,19177,Van Buren
+1954795,Mount Union,Mount Union,IA,Iowa,cdp,FALSE,19087,Henry
+1954840,Mount Vernon,Mount Vernon,IA,Iowa,city,TRUE,19113,Linn
+1954930,Moville,Moville,IA,Iowa,city,TRUE,19193,Woodbury
+1955065,Murray,Murray,IA,Iowa,city,TRUE,19039,Clarke
+1955110,Muscatine,Muscatine,IA,Iowa,city,TRUE,19139,Muscatine
+1955200,Mystic,Mystic,IA,Iowa,city,TRUE,19007,Appanoose
+1955335,Nashua,Nashua,IA,Iowa,city,TRUE,19037,Chickasaw
+1955515,Nemaha,Nemaha,IA,Iowa,city,TRUE,19161,Sac
+1955560,Neola,Neola,IA,Iowa,city,TRUE,19155,Pottawattamie
+1955695,Nevada,Nevada,IA,Iowa,city,TRUE,19169,Story
+1955785,New Albin,New Albin,IA,Iowa,city,TRUE,19005,Allamakee
+1955965,Newell,Newell,IA,Iowa,city,TRUE,19021,Buena Vista
+1956055,Newhall,Newhall,IA,Iowa,city,TRUE,19011,Benton
+1956100,New Hampton,New Hampton,IA,Iowa,city,TRUE,19037,Chickasaw
+1956145,New Hartford,New Hartford,IA,Iowa,city,TRUE,19023,Butler
+1956190,New Haven,New Haven,IA,Iowa,cdp,FALSE,19131,Mitchell
+1956280,New Liberty,New Liberty,IA,Iowa,city,TRUE,19163,Scott
+1956325,New London,New London,IA,Iowa,city,TRUE,19087,Henry
+1956370,New Market,New Market,IA,Iowa,city,TRUE,19173,Taylor
+1956415,New Providence,New Providence,IA,Iowa,city,TRUE,19083,Hardin
+1956460,New Sharon,New Sharon,IA,Iowa,city,TRUE,19123,Mahaska
+1956505,Newton,Newton,IA,Iowa,city,TRUE,19099,Jasper
+1956550,New Vienna,New Vienna,IA,Iowa,city,TRUE,19061,Dubuque
+1956595,New Virginia,New Virginia,IA,Iowa,city,TRUE,19181,Warren
+1956685,Nichols,Nichols,IA,Iowa,city,TRUE,19139,Muscatine
+1956865,Nodaway,Nodaway,IA,Iowa,city,TRUE,19003,Adams
+1956910,Nora Springs,Nora Springs,IA,Iowa,city,TRUE,19067,Floyd
+1957045,Northboro,Northboro,IA,Iowa,city,TRUE,19145,Page
+1957135,North Buena Vista,North Buena Vista,IA,Iowa,city,TRUE,19043,Clayton
+1957225,North English,North English,IA,Iowa,city,TRUE,19095,Iowa
+1957360,North Liberty,North Liberty,IA,Iowa,city,TRUE,19103,Johnson
+1957495,North Washington,North Washington,IA,Iowa,city,TRUE,19037,Chickasaw
+1957630,Northwood,Northwood,IA,Iowa,city,TRUE,19195,Worth
+1957675,Norwalk,Norwalk,IA,Iowa,city,TRUE,19181,Warren
+1957720,Norway,Norway,IA,Iowa,city,TRUE,19011,Benton
+1957945,Numa,Numa,IA,Iowa,city,TRUE,19007,Appanoose
+1958048,Oak Hills,Oak Hills,IA,Iowa,cdp,FALSE,19057,Des Moines
+1958080,Oakland,Oakland,IA,Iowa,city,TRUE,19155,Pottawattamie
+1958170,Oakland Acres,Oakland Acres,IA,Iowa,city,TRUE,19099,Jasper
+1958395,Oakville,Oakville,IA,Iowa,city,TRUE,19115,Louisa
+1958530,Ocheyedan,Ocheyedan,IA,Iowa,city,TRUE,19143,Osceola
+1958575,Odebolt,Odebolt,IA,Iowa,city,TRUE,19161,Sac
+1958620,Oelwein,Oelwein,IA,Iowa,city,TRUE,19065,Fayette
+1958665,Ogden,Ogden,IA,Iowa,city,TRUE,19015,Boone
+1958710,Okoboji,Okoboji,IA,Iowa,city,TRUE,19059,Dickinson
+1958890,Olds,Olds,IA,Iowa,city,TRUE,19087,Henry
+1958980,Olin,Olin,IA,Iowa,city,TRUE,19105,Jones
+1959070,Ollie,Ollie,IA,Iowa,city,TRUE,19107,Keokuk
+1959115,Onawa,Onawa,IA,Iowa,city,TRUE,19133,Monona
+1959250,Onslow,Onslow,IA,Iowa,city,TRUE,19105,Jones
+1959475,Orange City,Orange City,IA,Iowa,city,TRUE,19167,Sioux
+1959520,Orchard,Orchard,IA,Iowa,city,TRUE,19131,Mitchell
+1959565,Orient,Orient,IA,Iowa,city,TRUE,19001,Adair
+1959655,Orleans,Orleans,IA,Iowa,city,TRUE,19059,Dickinson
+1959745,Osage,Osage,IA,Iowa,city,TRUE,19131,Mitchell
+1959835,Osceola,Osceola,IA,Iowa,city,TRUE,19039,Clarke
+1959925,Oskaloosa,Oskaloosa,IA,Iowa,city,TRUE,19123,Mahaska
+1959970,Ossian,Ossian,IA,Iowa,city,TRUE,19191,Winneshiek
+1960015,Osterdock,Osterdock,IA,Iowa,city,TRUE,19043,Clayton
+1960105,Otho,Otho,IA,Iowa,city,TRUE,19187,Webster
+1960240,Oto,Oto,IA,Iowa,city,TRUE,19193,Woodbury
+1960285,Otranto,Otranto,IA,Iowa,cdp,FALSE,19131,Mitchell
+1960420,Ottosen,Ottosen,IA,Iowa,city,TRUE,19091,Humboldt
+1960465,Ottumwa,Ottumwa,IA,Iowa,city,TRUE,19179,Wapello
+1960555,Owasa,Owasa,IA,Iowa,city,TRUE,19083,Hardin
+1960645,Oxford,Oxford,IA,Iowa,city,TRUE,19103,Johnson
+1960690,Oxford Junction,Oxford Junction,IA,Iowa,city,TRUE,19105,Jones
+1960780,Oyens,Oyens,IA,Iowa,city,TRUE,19149,Plymouth
+1960825,Pacific Junction,Pacific Junction,IA,Iowa,city,TRUE,19129,Mills
+1960915,Packwood,Packwood,IA,Iowa,city,TRUE,19101,Jefferson
+1961050,Palmer,Palmer,IA,Iowa,city,TRUE,19151,Pocahontas
+1961230,Palo,Palo,IA,Iowa,city,TRUE,19113,Linn
+1961275,Panama,Panama,IA,Iowa,city,TRUE,19165,Shelby
+1961320,Panora,Panora,IA,Iowa,city,TRUE,19077,Guthrie
+1961365,Panorama Park,Panorama Park,IA,Iowa,city,TRUE,19163,Scott
+1961590,Parkersburg,Parkersburg,IA,Iowa,city,TRUE,19023,Butler
+1961725,Park View,Park View,IA,Iowa,cdp,FALSE,19163,Scott
+1961770,Parnell,Parnell,IA,Iowa,city,TRUE,19095,Iowa
+1961815,Paton,Paton,IA,Iowa,city,TRUE,19073,Greene
+1961860,Patterson,Patterson,IA,Iowa,city,TRUE,19121,Madison
+1961905,Paullina,Paullina,IA,Iowa,city,TRUE,19141,O'Brien
+1962040,Pella,Pella,IA,Iowa,city,TRUE,19125,Marion
+1962130,Peosta,Peosta,IA,Iowa,city,TRUE,19061,Dubuque
+1962175,Percival,Percival,IA,Iowa,cdp,FALSE,19071,Fremont
+1962355,Perry,Perry,IA,Iowa,city,TRUE,19049,Dallas
+1962445,Persia,Persia,IA,Iowa,city,TRUE,19085,Harrison
+1962625,Peterson,Peterson,IA,Iowa,city,TRUE,19041,Clay
+1962760,Pierson,Pierson,IA,Iowa,city,TRUE,19193,Woodbury
+1962850,Pilot Mound,Pilot Mound,IA,Iowa,city,TRUE,19015,Boone
+1963075,Pisgah,Pisgah,IA,Iowa,city,TRUE,19085,Harrison
+1963210,Plainfield,Plainfield,IA,Iowa,city,TRUE,19017,Bremer
+1963300,Plainview,Plainview,IA,Iowa,cdp,FALSE,19163,Scott
+1963345,Plano,Plano,IA,Iowa,city,TRUE,19007,Appanoose
+1963525,Pleasant Hill,Pleasant Hill,IA,Iowa,city,TRUE,19153,Polk
+1963570,Pleasanton,Pleasanton,IA,Iowa,city,TRUE,19053,Decatur
+1963615,Pleasant Plain,Pleasant Plain,IA,Iowa,city,TRUE,19101,Jefferson
+1963750,Pleasantville,Pleasantville,IA,Iowa,city,TRUE,19125,Marion
+1963840,Plover,Plover,IA,Iowa,city,TRUE,19151,Pocahontas
+1963885,Plymouth,Plymouth,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1963975,Pocahontas,Pocahontas,IA,Iowa,city,TRUE,19151,Pocahontas
+1964020,Polk City,Polk City,IA,Iowa,city,TRUE,19153,Polk
+1964065,Pomeroy,Pomeroy,IA,Iowa,city,TRUE,19025,Calhoun
+1964110,Popejoy,Popejoy,IA,Iowa,city,TRUE,19069,Franklin
+1964155,Portland,Portland,IA,Iowa,cdp,FALSE,19033,Cerro Gordo
+1964200,Portsmouth,Portsmouth,IA,Iowa,city,TRUE,19165,Shelby
+1964290,Postville,Postville,IA,Iowa,city,TRUE,19005,Allamakee
+1964425,Prairieburg,Prairieburg,IA,Iowa,city,TRUE,19113,Linn
+1964470,Prairie City,Prairie City,IA,Iowa,city,TRUE,19099,Jasper
+1964560,Prescott,Prescott,IA,Iowa,city,TRUE,19003,Adams
+1964605,Preston,Preston,IA,Iowa,city,TRUE,19097,Jackson
+1964650,Primghar,Primghar,IA,Iowa,city,TRUE,19141,O'Brien
+1964740,Princeton,Princeton,IA,Iowa,city,TRUE,19163,Scott
+1964875,Promise City,Promise City,IA,Iowa,city,TRUE,19185,Wayne
+1965010,Protivin,Protivin,IA,Iowa,city,TRUE,19089,Howard
+1965055,Pulaski,Pulaski,IA,Iowa,city,TRUE,19051,Davis
+1965235,Quasqueton,Quasqueton,IA,Iowa,city,TRUE,19019,Buchanan
+1965280,Quimby,Quimby,IA,Iowa,city,TRUE,19035,Cherokee
+1965370,Radcliffe,Radcliffe,IA,Iowa,city,TRUE,19083,Hardin
+1965415,Rake,Rake,IA,Iowa,city,TRUE,19189,Winnebago
+1965505,Ralston,Ralston,IA,Iowa,city,TRUE,19027,Carroll
+1965550,Randalia,Randalia,IA,Iowa,city,TRUE,19065,Fayette
+1965595,Randall,Randall,IA,Iowa,city,TRUE,19079,Hamilton
+1965640,Randolph,Randolph,IA,Iowa,city,TRUE,19071,Fremont
+1965730,Rathbun,Rathbun,IA,Iowa,city,TRUE,19007,Appanoose
+1965820,Raymond,Raymond,IA,Iowa,city,TRUE,19013,Black Hawk
+1965910,Readlyn,Readlyn,IA,Iowa,city,TRUE,19017,Bremer
+1965955,Reasnor,Reasnor,IA,Iowa,city,TRUE,19099,Jasper
+1966000,Redding,Redding,IA,Iowa,city,TRUE,19159,Ringgold
+1966045,Redfield,Redfield,IA,Iowa,city,TRUE,19049,Dallas
+1966135,Red Oak,Red Oak,IA,Iowa,city,TRUE,19137,Montgomery
+1966315,Reinbeck,Reinbeck,IA,Iowa,city,TRUE,19075,Grundy
+1966360,Rembrandt,Rembrandt,IA,Iowa,city,TRUE,19021,Buena Vista
+1966405,Remsen,Remsen,IA,Iowa,city,TRUE,19149,Plymouth
+1966450,Renwick,Renwick,IA,Iowa,city,TRUE,19091,Humboldt
+1966540,Rhodes,Rhodes,IA,Iowa,city,TRUE,19127,Marshall
+1966585,Riceville,Riceville,IA,Iowa,city,TRUE,19089,Howard
+1966720,Richland,Richland,IA,Iowa,city,TRUE,19107,Keokuk
+1966810,Rickardsville,Rickardsville,IA,Iowa,city,TRUE,19061,Dubuque
+1966855,Ricketts,Ricketts,IA,Iowa,city,TRUE,19047,Crawford
+1967035,Ridgeway,Ridgeway,IA,Iowa,city,TRUE,19191,Winneshiek
+1967125,Rinard,Rinard,IA,Iowa,city,TRUE,19025,Calhoun
+1967170,Ringsted,Ringsted,IA,Iowa,city,TRUE,19063,Emmet
+1967215,Rippey,Rippey,IA,Iowa,city,TRUE,19073,Greene
+1967350,Riverdale,Riverdale,IA,Iowa,city,TRUE,19163,Scott
+1967440,Riverside,Riverside,IA,Iowa,city,TRUE,19183,Washington
+1967530,River Sioux,River Sioux,IA,Iowa,cdp,FALSE,19085,Harrison
+1967575,Riverton,Riverton,IA,Iowa,city,TRUE,19071,Fremont
+1967800,Robins,Robins,IA,Iowa,city,TRUE,19113,Linn
+1967890,Rochester,Rochester,IA,Iowa,cdp,FALSE,19031,Cedar
+1968025,Rock Falls,Rock Falls,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1968070,Rockford,Rockford,IA,Iowa,city,TRUE,19067,Floyd
+1968160,Rock Rapids,Rock Rapids,IA,Iowa,city,TRUE,19119,Lyon
+1968205,Rock Valley,Rock Valley,IA,Iowa,city,TRUE,19167,Sioux
+1968250,Rockwell,Rockwell,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1968295,Rockwell City,Rockwell City,IA,Iowa,city,TRUE,19025,Calhoun
+1968340,Rodman,Rodman,IA,Iowa,city,TRUE,19147,Palo Alto
+1968385,Rodney,Rodney,IA,Iowa,city,TRUE,19133,Monona
+1968475,Roland,Roland,IA,Iowa,city,TRUE,19169,Story
+1968520,Rolfe,Rolfe,IA,Iowa,city,TRUE,19151,Pocahontas
+1968565,Rome,Rome,IA,Iowa,city,TRUE,19087,Henry
+1968700,Rose Hill,Rose Hill,IA,Iowa,city,TRUE,19123,Mahaska
+1968800,Roseville,Roseville,IA,Iowa,cdp,FALSE,19067,Floyd
+1968925,Rossie,Rossie,IA,Iowa,city,TRUE,19041,Clay
+1969015,Rowan,Rowan,IA,Iowa,city,TRUE,19197,Wright
+1969060,Rowley,Rowley,IA,Iowa,city,TRUE,19019,Buchanan
+1969105,Royal,Royal,IA,Iowa,city,TRUE,19041,Clay
+1969195,Rudd,Rudd,IA,Iowa,city,TRUE,19067,Floyd
+1969240,Runnells,Runnells,IA,Iowa,city,TRUE,19153,Polk
+1969285,Russell,Russell,IA,Iowa,city,TRUE,19117,Lucas
+1969330,Ruthven,Ruthven,IA,Iowa,city,TRUE,19147,Palo Alto
+1969375,Rutland,Rutland,IA,Iowa,city,TRUE,19091,Humboldt
+1969465,Ryan,Ryan,IA,Iowa,city,TRUE,19055,Delaware
+1969510,Sabula,Sabula,IA,Iowa,city,TRUE,19097,Jackson
+1969645,Sac City,Sac City,IA,Iowa,city,TRUE,19161,Sac
+1969690,Sageville,Sageville,IA,Iowa,city,TRUE,19061,Dubuque
+1969735,St. Ansgar,St. Ansgar,IA,Iowa,city,TRUE,19131,Mitchell
+1969780,St. Anthony,St. Anthony,IA,Iowa,city,TRUE,19127,Marshall
+1969825,St. Benedict,St. Benedict,IA,Iowa,cdp,FALSE,19109,Kossuth
+1969915,St. Charles,St. Charles,IA,Iowa,city,TRUE,19121,Madison
+1969960,St. Donatus,St. Donatus,IA,Iowa,city,TRUE,19097,Jackson
+1970005,St. Joseph,St. Joseph,IA,Iowa,cdp,FALSE,19109,Kossuth
+1970050,St. Lucas,St. Lucas,IA,Iowa,city,TRUE,19065,Fayette
+1970095,St. Marys,St. Marys,IA,Iowa,city,TRUE,19181,Warren
+1970140,St. Olaf,St. Olaf,IA,Iowa,city,TRUE,19043,Clayton
+1970185,St. Paul,St. Paul,IA,Iowa,city,TRUE,19111,Lee
+1970230,Salem,Salem,IA,Iowa,city,TRUE,19087,Henry
+1970320,Salix,Salix,IA,Iowa,city,TRUE,19193,Woodbury
+1970410,Sanborn,Sanborn,IA,Iowa,city,TRUE,19141,O'Brien
+1970545,Sandusky,Sandusky,IA,Iowa,cdp,FALSE,19111,Lee
+1970590,Sandyville,Sandyville,IA,Iowa,city,TRUE,19181,Warren
+1970995,Saylorville,Saylorville,IA,Iowa,cdp,FALSE,19153,Polk
+1971040,Scarville,Scarville,IA,Iowa,city,TRUE,19189,Winnebago
+1971085,Schaller,Schaller,IA,Iowa,city,TRUE,19161,Sac
+1971130,Schleswig,Schleswig,IA,Iowa,city,TRUE,19047,Crawford
+1971310,Scranton,Scranton,IA,Iowa,city,TRUE,19073,Greene
+1971355,Searsboro,Searsboro,IA,Iowa,city,TRUE,19157,Poweshiek
+1971625,Sergeant Bluff,Sergeant Bluff,IA,Iowa,city,TRUE,19193,Woodbury
+1971715,Sexton,Sexton,IA,Iowa,cdp,FALSE,19109,Kossuth
+1971760,Seymour,Seymour,IA,Iowa,city,TRUE,19185,Wayne
+1971895,Shambaugh,Shambaugh,IA,Iowa,city,TRUE,19145,Page
+1971940,Shannon City,Shannon City,IA,Iowa,city,TRUE,19175,Union
+1972075,Sharpsburg,Sharpsburg,IA,Iowa,city,TRUE,19173,Taylor
+1972210,Sheffield,Sheffield,IA,Iowa,city,TRUE,19069,Franklin
+1972300,Shelby,Shelby,IA,Iowa,city,TRUE,19155,Pottawattamie
+1972345,Sheldahl,Sheldahl,IA,Iowa,city,TRUE,19169,Story
+1972390,Sheldon,Sheldon,IA,Iowa,city,TRUE,19141,O'Brien
+1972435,Shell Rock,Shell Rock,IA,Iowa,city,TRUE,19023,Butler
+1972480,Shellsburg,Shellsburg,IA,Iowa,city,TRUE,19011,Benton
+1972525,Shenandoah,Shenandoah,IA,Iowa,city,TRUE,19145,Page
+1972660,Sherrill,Sherrill,IA,Iowa,city,TRUE,19061,Dubuque
+1972840,Shueyville,Shueyville,IA,Iowa,city,TRUE,19103,Johnson
+1972975,Sibley,Sibley,IA,Iowa,city,TRUE,19143,Osceola
+1973065,Sidney,Sidney,IA,Iowa,city,TRUE,19071,Fremont
+1973110,Sigourney,Sigourney,IA,Iowa,city,TRUE,19107,Keokuk
+1973155,Silver City,Silver City,IA,Iowa,city,TRUE,19129,Mills
+1973290,Sioux Center,Sioux Center,IA,Iowa,city,TRUE,19167,Sioux
+1973335,Sioux City,Sioux City,IA,Iowa,city,TRUE,19193,Woodbury
+1973425,Sioux Rapids,Sioux Rapids,IA,Iowa,city,TRUE,19021,Buena Vista
+1973515,Slater,Slater,IA,Iowa,city,TRUE,19169,Story
+1973605,Sloan,Sloan,IA,Iowa,city,TRUE,19193,Woodbury
+1973650,Smithland,Smithland,IA,Iowa,city,TRUE,19193,Woodbury
+1973785,Soldier,Soldier,IA,Iowa,city,TRUE,19133,Monona
+1973875,Solon,Solon,IA,Iowa,city,TRUE,19103,Johnson
+1973920,Somers,Somers,IA,Iowa,city,TRUE,19025,Calhoun
+1973965,South Amana,South Amana,IA,Iowa,cdp,FALSE,19095,Iowa
+1974055,South English,South English,IA,Iowa,city,TRUE,19107,Keokuk
+1974280,Spencer,Spencer,IA,Iowa,city,TRUE,19041,Clay
+1974325,Sperry,Sperry,IA,Iowa,cdp,FALSE,19057,Des Moines
+1974370,Spillville,Spillville,IA,Iowa,city,TRUE,19191,Winneshiek
+1974415,Spirit Lake,Spirit Lake,IA,Iowa,city,TRUE,19059,Dickinson
+1974460,Spragueville,Spragueville,IA,Iowa,city,TRUE,19097,Jackson
+1974505,Springbrook,Springbrook,IA,Iowa,city,TRUE,19097,Jackson
+1974685,Spring Hill,Spring Hill,IA,Iowa,city,TRUE,19181,Warren
+1974775,Springville,Springville,IA,Iowa,city,TRUE,19113,Linn
+1974820,Stacyville,Stacyville,IA,Iowa,city,TRUE,19131,Mitchell
+1974910,Stanhope,Stanhope,IA,Iowa,city,TRUE,19079,Hamilton
+1974955,Stanley,Stanley,IA,Iowa,city,TRUE,19019,Buchanan
+1975000,Stanton,Stanton,IA,Iowa,city,TRUE,19137,Montgomery
+1975045,Stanwood,Stanwood,IA,Iowa,city,TRUE,19031,Cedar
+1975135,State Center,State Center,IA,Iowa,city,TRUE,19127,Marshall
+1975180,Steamboat Rock,Steamboat Rock,IA,Iowa,city,TRUE,19083,Hardin
+1975405,Stockport,Stockport,IA,Iowa,city,TRUE,19177,Van Buren
+1975450,Stockton,Stockton,IA,Iowa,city,TRUE,19139,Muscatine
+1975540,Stone City,Stone City,IA,Iowa,cdp,FALSE,19105,Jones
+1975630,Storm Lake,Storm Lake,IA,Iowa,city,TRUE,19021,Buena Vista
+1975675,Story City,Story City,IA,Iowa,city,TRUE,19169,Story
+1975720,Stout,Stout,IA,Iowa,city,TRUE,19075,Grundy
+1975810,Stratford,Stratford,IA,Iowa,city,TRUE,19079,Hamilton
+1975855,Strawberry Point,Strawberry Point,IA,Iowa,city,TRUE,19043,Clayton
+1975945,Struble,Struble,IA,Iowa,city,TRUE,19149,Plymouth
+1975990,Stuart,Stuart,IA,Iowa,city,TRUE,19001,Adair
+1976035,Sully,Sully,IA,Iowa,city,TRUE,19099,Jasper
+1976260,Sumner,Sumner,IA,Iowa,city,TRUE,19017,Bremer
+1976415,Sun Valley Lake,Sun Valley Lake,IA,Iowa,cdp,FALSE,19159,Ringgold
+1976440,Superior,Superior,IA,Iowa,city,TRUE,19059,Dickinson
+1976485,Sutherland,Sutherland,IA,Iowa,city,TRUE,19141,O'Brien
+1976620,Swaledale,Swaledale,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1976665,Swan,Swan,IA,Iowa,city,TRUE,19125,Marion
+1976755,Swea City,Swea City,IA,Iowa,city,TRUE,19109,Kossuth
+1976800,Swedesburg,Swedesburg,IA,Iowa,cdp,FALSE,19087,Henry
+1976890,Swisher,Swisher,IA,Iowa,city,TRUE,19103,Johnson
+1976935,Tabor,Tabor,IA,Iowa,city,TRUE,19071,Fremont
+1977115,Tama,Tama,IA,Iowa,city,TRUE,19171,Tama
+1977340,Templeton,Templeton,IA,Iowa,city,TRUE,19027,Carroll
+1977430,Tennant,Tennant,IA,Iowa,city,TRUE,19165,Shelby
+1977520,Terril,Terril,IA,Iowa,city,TRUE,19059,Dickinson
+1977565,Thayer,Thayer,IA,Iowa,city,TRUE,19175,Union
+1977745,Thompson,Thompson,IA,Iowa,city,TRUE,19189,Winnebago
+1977790,Thor,Thor,IA,Iowa,city,TRUE,19091,Humboldt
+1977835,Thornburg,Thornburg,IA,Iowa,city,TRUE,19107,Keokuk
+1977880,Thornton,Thornton,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1977970,Thurman,Thurman,IA,Iowa,city,TRUE,19071,Fremont
+1978060,Tiffin,Tiffin,IA,Iowa,city,TRUE,19103,Johnson
+1978195,Tingley,Tingley,IA,Iowa,city,TRUE,19159,Ringgold
+1978285,Tipton,Tipton,IA,Iowa,city,TRUE,19031,Cedar
+1978330,Titonka,Titonka,IA,Iowa,city,TRUE,19109,Kossuth
+1978465,Toeterville,Toeterville,IA,Iowa,cdp,FALSE,19131,Mitchell
+1978510,Toledo,Toledo,IA,Iowa,city,TRUE,19171,Tama
+1978600,Toronto,Toronto,IA,Iowa,city,TRUE,19045,Clinton
+1978735,Traer,Traer,IA,Iowa,city,TRUE,19171,Tama
+1978780,Trenton,Trenton,IA,Iowa,cdp,FALSE,19087,Henry
+1978825,Treynor,Treynor,IA,Iowa,city,TRUE,19155,Pottawattamie
+1978915,Tripoli,Tripoli,IA,Iowa,city,TRUE,19017,Bremer
+1979095,Truesdale,Truesdale,IA,Iowa,city,TRUE,19021,Buena Vista
+1979140,Truro,Truro,IA,Iowa,city,TRUE,19121,Madison
+1979185,Turin,Turin,IA,Iowa,city,TRUE,19133,Monona
+1979335,Twin Lakes,Twin Lakes,IA,Iowa,cdp,FALSE,19025,Calhoun
+1979410,Udell,Udell,IA,Iowa,city,TRUE,19007,Appanoose
+1979500,Underwood,Underwood,IA,Iowa,city,TRUE,19155,Pottawattamie
+1979545,Union,Union,IA,Iowa,city,TRUE,19083,Hardin
+1979680,Unionville,Unionville,IA,Iowa,city,TRUE,19007,Appanoose
+1979770,University Heights,University Heights,IA,Iowa,city,TRUE,19103,Johnson
+1979815,University Park,University Park,IA,Iowa,city,TRUE,19123,Mahaska
+1979905,Urbana,Urbana,IA,Iowa,city,TRUE,19011,Benton
+1979950,Urbandale,Urbandale,IA,Iowa,city,TRUE,19153,Polk
+1979995,Ute,Ute,IA,Iowa,city,TRUE,19133,Monona
+1980130,Vail,Vail,IA,Iowa,city,TRUE,19047,Crawford
+1980175,Valeria,Valeria,IA,Iowa,city,TRUE,19099,Jasper
+1980400,Van Horne,Van Horne,IA,Iowa,city,TRUE,19011,Benton
+1980445,Van Meter,Van Meter,IA,Iowa,city,TRUE,19049,Dallas
+1980490,Van Wert,Van Wert,IA,Iowa,city,TRUE,19053,Decatur
+1980535,Varina,Varina,IA,Iowa,city,TRUE,19151,Pocahontas
+1980580,Ventura,Ventura,IA,Iowa,city,TRUE,19033,Cerro Gordo
+1980805,Victor,Victor,IA,Iowa,city,TRUE,19095,Iowa
+1980985,Villisca,Villisca,IA,Iowa,city,TRUE,19137,Montgomery
+1981075,Vincent,Vincent,IA,Iowa,city,TRUE,19187,Webster
+1981120,Vining,Vining,IA,Iowa,city,TRUE,19171,Tama
+1981210,Vinton,Vinton,IA,Iowa,city,TRUE,19011,Benton
+1981345,Volga,Volga,IA,Iowa,city,TRUE,19043,Clayton
+1981570,Wadena,Wadena,IA,Iowa,city,TRUE,19065,Fayette
+1981615,Wahpeton,Wahpeton,IA,Iowa,city,TRUE,19059,Dickinson
+1981705,Walcott,Walcott,IA,Iowa,city,TRUE,19163,Scott
+1981840,Walford,Walford,IA,Iowa,city,TRUE,19113,Linn
+1981885,Walker,Walker,IA,Iowa,city,TRUE,19113,Linn
+1981975,Wallingford,Wallingford,IA,Iowa,city,TRUE,19063,Emmet
+1982020,Wall Lake,Wall Lake,IA,Iowa,city,TRUE,19161,Sac
+1982065,Walnut,Walnut,IA,Iowa,city,TRUE,19155,Pottawattamie
+1982200,Wapello,Wapello,IA,Iowa,city,TRUE,19115,Louisa
+1982290,Washburn,Washburn,IA,Iowa,cdp,FALSE,19013,Black Hawk
+1982335,Washington,Washington,IA,Iowa,city,TRUE,19183,Washington
+1982380,Washta,Washta,IA,Iowa,city,TRUE,19035,Cherokee
+1982425,Waterloo,Waterloo,IA,Iowa,city,TRUE,19013,Black Hawk
+1982470,Waterville,Waterville,IA,Iowa,city,TRUE,19005,Allamakee
+1982515,Watkins,Watkins,IA,Iowa,cdp,FALSE,19011,Benton
+1982650,Waucoma,Waucoma,IA,Iowa,city,TRUE,19065,Fayette
+1982695,Waukee,Waukee,IA,Iowa,city,TRUE,19049,Dallas
+1982740,Waukon,Waukon,IA,Iowa,city,TRUE,19005,Allamakee
+1982875,Waverly,Waverly,IA,Iowa,city,TRUE,19017,Bremer
+1982965,Wayland,Wayland,IA,Iowa,city,TRUE,19087,Henry
+1983010,Webb,Webb,IA,Iowa,city,TRUE,19041,Clay
+1983055,Webster,Webster,IA,Iowa,city,TRUE,19107,Keokuk
+1983145,Webster City,Webster City,IA,Iowa,city,TRUE,19079,Hamilton
+1983190,Weldon,Weldon,IA,Iowa,city,TRUE,19053,Decatur
+1983280,Wellman,Wellman,IA,Iowa,city,TRUE,19183,Washington
+1983325,Wellsburg,Wellsburg,IA,Iowa,city,TRUE,19075,Grundy
+1983370,Welton,Welton,IA,Iowa,city,TRUE,19045,Clinton
+1983415,Wesley,Wesley,IA,Iowa,city,TRUE,19109,Kossuth
+1983505,West Amana,West Amana,IA,Iowa,cdp,FALSE,19095,Iowa
+1983550,West Bend,West Bend,IA,Iowa,city,TRUE,19147,Palo Alto
+1983595,West Branch,West Branch,IA,Iowa,city,TRUE,19031,Cedar
+1983685,West Burlington,West Burlington,IA,Iowa,city,TRUE,19057,Des Moines
+1983775,West Chester,West Chester,IA,Iowa,city,TRUE,19183,Washington
+1983910,West Des Moines,West Des Moines,IA,Iowa,city,TRUE,19153,Polk
+1984090,Westfield,Westfield,IA,Iowa,city,TRUE,19149,Plymouth
+1984180,Westgate,Westgate,IA,Iowa,city,TRUE,19065,Fayette
+1984315,West Liberty,West Liberty,IA,Iowa,city,TRUE,19139,Muscatine
+1984450,West Okoboji,West Okoboji,IA,Iowa,city,TRUE,19059,Dickinson
+1984495,Weston,Weston,IA,Iowa,cdp,FALSE,19155,Pottawattamie
+1984540,Westphalia,Westphalia,IA,Iowa,city,TRUE,19165,Shelby
+1984585,West Point,West Point,IA,Iowa,city,TRUE,19111,Lee
+1984630,Westside,Westside,IA,Iowa,city,TRUE,19047,Crawford
+1984765,West Union,West Union,IA,Iowa,city,TRUE,19065,Fayette
+1984835,Westwood,Westwood,IA,Iowa,city,TRUE,19087,Henry
+1984855,Wever,Wever,IA,Iowa,cdp,FALSE,19111,Lee
+1984900,What Cheer,What Cheer,IA,Iowa,city,TRUE,19107,Keokuk
+1984945,Wheatland,Wheatland,IA,Iowa,city,TRUE,19045,Clinton
+1985215,Whiting,Whiting,IA,Iowa,city,TRUE,19133,Monona
+1985260,Whittemore,Whittemore,IA,Iowa,city,TRUE,19109,Kossuth
+1985305,Whitten,Whitten,IA,Iowa,city,TRUE,19083,Hardin
+1985710,Willey,Willey,IA,Iowa,city,TRUE,19027,Carroll
+1985800,Williams,Williams,IA,Iowa,city,TRUE,19079,Hamilton
+1985845,Williamsburg,Williamsburg,IA,Iowa,city,TRUE,19095,Iowa
+1985935,Williamson,Williamson,IA,Iowa,city,TRUE,19117,Lucas
+1986070,Wilton,Wilton,IA,Iowa,city,TRUE,19139,Muscatine
+1986250,Windsor Heights,Windsor Heights,IA,Iowa,city,TRUE,19153,Polk
+1986385,Winfield,Winfield,IA,Iowa,city,TRUE,19087,Henry
+1986520,Winterset,Winterset,IA,Iowa,city,TRUE,19121,Madison
+1986565,Winthrop,Winthrop,IA,Iowa,city,TRUE,19019,Buchanan
+1986610,Wiota,Wiota,IA,Iowa,city,TRUE,19029,Cass
+1986700,Woden,Woden,IA,Iowa,city,TRUE,19081,Hancock
+1986835,Woodbine,Woodbine,IA,Iowa,city,TRUE,19085,Harrison
+1986880,Woodburn,Woodburn,IA,Iowa,city,TRUE,19039,Clarke
+1986970,Woodward,Woodward,IA,Iowa,city,TRUE,19049,Dallas
+1987015,Woolstock,Woolstock,IA,Iowa,city,TRUE,19197,Wright
+1987060,Worthington,Worthington,IA,Iowa,city,TRUE,19061,Dubuque
+1987240,Wyoming,Wyoming,IA,Iowa,city,TRUE,19105,Jones
+1987285,Yale,Yale,IA,Iowa,city,TRUE,19077,Guthrie
+1987330,Yarmouth,Yarmouth,IA,Iowa,cdp,FALSE,19057,Des Moines
+1987375,Yetter,Yetter,IA,Iowa,city,TRUE,19025,Calhoun
+1987420,Yorktown,Yorktown,IA,Iowa,city,TRUE,19145,Page
+1987555,Zearing,Zearing,IA,Iowa,city,TRUE,19169,Story
+1987690,Zwingle,Zwingle,IA,Iowa,city,TRUE,19061,Dubuque

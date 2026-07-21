@@ -1,0 +1,1713 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3800100,Abercrombie,Abercrombie,ND,North Dakota,city,TRUE,38077,Richland
+3800340,Adams,Adams,ND,North Dakota,city,TRUE,38099,Walsh
+3800940,Alamo,Alamo,ND,North Dakota,city,TRUE,38105,Williams
+3801180,Alexander,Alexander,ND,North Dakota,city,TRUE,38053,McKenzie
+3801420,Alice,Alice,ND,North Dakota,city,TRUE,38017,Cass
+3801700,Almont,Almont,ND,North Dakota,city,TRUE,38059,Morton
+3801740,Alsen,Alsen,ND,North Dakota,city,TRUE,38019,Cavalier
+3801860,Ambrose,Ambrose,ND,North Dakota,city,TRUE,38023,Divide
+3801940,Amenia,Amenia,ND,North Dakota,city,TRUE,38017,Cass
+3802060,Amidon,Amidon,ND,North Dakota,city,TRUE,38087,Slope
+3802220,Anamoose,Anamoose,ND,North Dakota,city,TRUE,38049,McHenry
+3802380,Aneta,Aneta,ND,North Dakota,city,TRUE,38063,Nelson
+3802660,Antler,Antler,ND,North Dakota,city,TRUE,38009,Bottineau
+3802820,Apple Valley,Apple Valley,ND,North Dakota,cdp,FALSE,38015,Burleigh
+3802860,Ardoch,Ardoch,ND,North Dakota,city,TRUE,38099,Walsh
+3803020,Argusville,Argusville,ND,North Dakota,city,TRUE,38017,Cass
+3803220,Arnegard,Arnegard,ND,North Dakota,city,TRUE,38053,McKenzie
+3803300,Arthur,Arthur,ND,North Dakota,city,TRUE,38017,Cass
+3803540,Ashley,Ashley,ND,North Dakota,city,TRUE,38051,McIntosh
+3803740,Auburn,Auburn,ND,North Dakota,cdp,FALSE,38099,Walsh
+3804020,Ayr,Ayr,ND,North Dakota,city,TRUE,38017,Cass
+3804460,Balfour,Balfour,ND,North Dakota,city,TRUE,38049,McHenry
+3804580,Balta,Balta,ND,North Dakota,city,TRUE,38069,Pierce
+3804740,Bantry,Bantry,ND,North Dakota,cdp,FALSE,38049,McHenry
+3804940,Barney,Barney,ND,North Dakota,city,TRUE,38077,Richland
+3805220,Barton,Barton,ND,North Dakota,cdp,FALSE,38069,Pierce
+3805260,Bathgate,Bathgate,ND,North Dakota,city,TRUE,38067,Pembina
+3805420,Beach,Beach,ND,North Dakota,city,TRUE,38033,Golden Valley
+3805740,Belcourt,Belcourt,ND,North Dakota,cdp,FALSE,38079,Rolette
+3805820,Belfield,Belfield,ND,North Dakota,city,TRUE,38089,Stark
+3805980,Benedict,Benedict,ND,North Dakota,city,TRUE,38055,McLean
+3806180,Bergen,Bergen,ND,North Dakota,city,TRUE,38049,McHenry
+3806300,Berlin,Berlin,ND,North Dakota,city,TRUE,38045,LaMoure
+3806460,Berthold,Berthold,ND,North Dakota,city,TRUE,38101,Ward
+3806660,Beulah,Beulah,ND,North Dakota,city,TRUE,38057,Mercer
+3807020,Binford,Binford,ND,North Dakota,city,TRUE,38039,Griggs
+3807180,Bisbee,Bisbee,ND,North Dakota,city,TRUE,38095,Towner
+3807200,Bismarck,Bismarck,ND,North Dakota,city,TRUE,38015,Burleigh
+3807456,Blacktail,Blacktail,ND,North Dakota,cdp,FALSE,38105,Williams
+3807620,Blanchard,Blanchard,ND,North Dakota,cdp,FALSE,38097,Traill
+3808460,Bottineau,Bottineau,ND,North Dakota,city,TRUE,38009,Bottineau
+3808500,Bowbells,Bowbells,ND,North Dakota,city,TRUE,38013,Burke
+3808580,Bowdon,Bowdon,ND,North Dakota,city,TRUE,38103,Wells
+3808700,Bowman,Bowman,ND,North Dakota,city,TRUE,38011,Bowman
+3808900,Braddock,Braddock,ND,North Dakota,city,TRUE,38029,Emmons
+3809320,Briarwood,Briarwood,ND,North Dakota,city,TRUE,38017,Cass
+3809460,Brinsmade,Brinsmade,ND,North Dakota,city,TRUE,38005,Benson
+3809700,Brocket,Brocket,ND,North Dakota,city,TRUE,38071,Ramsey
+3809830,Brooktree Park,Brooktree Park,ND,North Dakota,cdp,FALSE,38017,Cass
+3810060,Buchanan,Buchanan,ND,North Dakota,city,TRUE,38093,Stutsman
+3810300,Bucyrus,Bucyrus,ND,North Dakota,city,TRUE,38001,Adams
+3810420,Buffalo,Buffalo,ND,North Dakota,city,TRUE,38017,Cass
+3810940,Burlington,Burlington,ND,North Dakota,city,TRUE,38101,Ward
+3811180,Butte,Butte,ND,North Dakota,city,TRUE,38055,McLean
+3811340,Buxton,Buxton,ND,North Dakota,city,TRUE,38097,Traill
+3811500,Caledonia,Caledonia,ND,North Dakota,cdp,FALSE,38097,Traill
+3811580,Calio,Calio,ND,North Dakota,city,TRUE,38019,Cavalier
+3811700,Calvin,Calvin,ND,North Dakota,city,TRUE,38019,Cavalier
+3811860,Cando,Cando,ND,North Dakota,city,TRUE,38095,Towner
+3812020,Cannon Ball,Cannon Ball,ND,North Dakota,cdp,FALSE,38085,Sioux
+3812060,Canton City (Hensel),Canton City (Hensel),ND,North Dakota,city,TRUE,38067,Pembina
+3812260,Carpio,Carpio,ND,North Dakota,city,TRUE,38101,Ward
+3812340,Carrington,Carrington,ND,North Dakota,city,TRUE,38031,Foster
+3812460,Carson,Carson,ND,North Dakota,city,TRUE,38037,Grant
+3812700,Casselton,Casselton,ND,North Dakota,city,TRUE,38017,Cass
+3812820,Cathay,Cathay,ND,North Dakota,city,TRUE,38103,Wells
+3812940,Cavalier,Cavalier,ND,North Dakota,city,TRUE,38067,Pembina
+3813020,Cayuga,Cayuga,ND,North Dakota,city,TRUE,38081,Sargent
+3813180,Center,Center,ND,North Dakota,city,TRUE,38065,Oliver
+3814100,Christine,Christine,ND,North Dakota,city,TRUE,38077,Richland
+3814140,Churchs Ferry,Churchs Ferry,ND,North Dakota,cdp,FALSE,38071,Ramsey
+3814660,Cleveland,Cleveland,ND,North Dakota,city,TRUE,38093,Stutsman
+3814740,Clifford,Clifford,ND,North Dakota,city,TRUE,38097,Traill
+3815100,Cogswell,Cogswell,ND,North Dakota,city,TRUE,38081,Sargent
+3815140,Coleharbor,Coleharbor,ND,North Dakota,city,TRUE,38055,McLean
+3815180,Colfax,Colfax,ND,North Dakota,city,TRUE,38077,Richland
+3815460,Columbus,Columbus,ND,North Dakota,city,TRUE,38013,Burke
+3815820,Conway,Conway,ND,North Dakota,city,TRUE,38099,Walsh
+3815900,Cooperstown,Cooperstown,ND,North Dakota,city,TRUE,38039,Griggs
+3816380,Courtenay,Courtenay,ND,North Dakota,city,TRUE,38093,Stutsman
+3816580,Crary,Crary,ND,North Dakota,city,TRUE,38071,Ramsey
+3816940,Crosby,Crosby,ND,North Dakota,city,TRUE,38023,Divide
+3817060,Crystal,Crystal,ND,North Dakota,city,TRUE,38067,Pembina
+3817620,Dahlen,Dahlen,ND,North Dakota,cdp,FALSE,38063,Nelson
+3818180,Davenport,Davenport,ND,North Dakota,city,TRUE,38017,Cass
+3818260,Dawson,Dawson,ND,North Dakota,city,TRUE,38043,Kidder
+3818340,Dazey,Dazey,ND,North Dakota,city,TRUE,38003,Barnes
+3818620,Deering,Deering,ND,North Dakota,city,TRUE,38049,McHenry
+3818820,De Lamere,De Lamere,ND,North Dakota,cdp,FALSE,38081,Sargent
+3819060,Denhoff,Denhoff,ND,North Dakota,cdp,FALSE,38083,Sheridan
+3819300,Des Lacs,Des Lacs,ND,North Dakota,city,TRUE,38101,Ward
+3819420,Devils Lake,Devils Lake,ND,North Dakota,city,TRUE,38071,Ramsey
+3819580,Dickey,Dickey,ND,North Dakota,city,TRUE,38045,LaMoure
+3819620,Dickinson,Dickinson,ND,North Dakota,city,TRUE,38089,Stark
+3819820,Dodge,Dodge,ND,North Dakota,city,TRUE,38025,Dunn
+3819900,Donnybrook,Donnybrook,ND,North Dakota,city,TRUE,38101,Ward
+3820020,Douglas,Douglas,ND,North Dakota,city,TRUE,38101,Ward
+3820300,Drake,Drake,ND,North Dakota,city,TRUE,38049,McHenry
+3820340,Drayton,Drayton,ND,North Dakota,city,TRUE,38067,Pembina
+3820500,Driscoll,Driscoll,ND,North Dakota,cdp,FALSE,38015,Burleigh
+3820940,Dunn Center,Dunn Center,ND,North Dakota,city,TRUE,38025,Dunn
+3821020,Dunseith,Dunseith,ND,North Dakota,city,TRUE,38079,Rolette
+3821220,Dwight,Dwight,ND,North Dakota,city,TRUE,38077,Richland
+3821520,East Dunseith,East Dunseith,ND,North Dakota,cdp,FALSE,38079,Rolette
+3821580,East Fairview,East Fairview,ND,North Dakota,cdp,FALSE,38053,McKenzie
+3822140,Edgeley,Edgeley,ND,North Dakota,city,TRUE,38045,LaMoure
+3822260,Edinburg,Edinburg,ND,North Dakota,city,TRUE,38099,Walsh
+3822340,Edmore,Edmore,ND,North Dakota,city,TRUE,38071,Ramsey
+3822540,Egeland,Egeland,ND,North Dakota,city,TRUE,38095,Towner
+3823020,Elgin,Elgin,ND,North Dakota,city,TRUE,38037,Grant
+3823220,Ellendale,Ellendale,ND,North Dakota,city,TRUE,38021,Dickey
+3823340,Elliott,Elliott,ND,North Dakota,city,TRUE,38073,Ransom
+3824020,Embden,Embden,ND,North Dakota,cdp,FALSE,38017,Cass
+3824060,Emerado,Emerado,ND,North Dakota,city,TRUE,38035,Grand Forks
+3824260,Enderlin,Enderlin,ND,North Dakota,city,TRUE,38073,Ransom
+3824380,Englevale,Englevale,ND,North Dakota,cdp,FALSE,38073,Ransom
+3824540,Epping,Epping,ND,North Dakota,city,TRUE,38105,Williams
+3824620,Erie,Erie,ND,North Dakota,cdp,FALSE,38017,Cass
+3824780,Esmond,Esmond,ND,North Dakota,city,TRUE,38005,Benson
+3825180,Fairdale,Fairdale,ND,North Dakota,city,TRUE,38099,Walsh
+3825300,Fairmount,Fairmount,ND,North Dakota,city,TRUE,38077,Richland
+3825700,Fargo,Fargo,ND,North Dakota,city,TRUE,38017,Cass
+3826180,Fessenden,Fessenden,ND,North Dakota,city,TRUE,38103,Wells
+3826380,Fingal,Fingal,ND,North Dakota,city,TRUE,38003,Barnes
+3826420,Finley,Finley,ND,North Dakota,city,TRUE,38091,Steele
+3826660,Flasher,Flasher,ND,North Dakota,city,TRUE,38059,Morton
+3826700,Flaxton,Flaxton,ND,North Dakota,city,TRUE,38013,Burke
+3826980,Forbes,Forbes,ND,North Dakota,city,TRUE,38021,Dickey
+3827060,Fordville,Fordville,ND,North Dakota,city,TRUE,38099,Walsh
+3827100,Forest River,Forest River,ND,North Dakota,city,TRUE,38099,Walsh
+3827260,Forman,Forman,ND,North Dakota,city,TRUE,38081,Sargent
+3827580,Fort Ransom,Fort Ransom,ND,North Dakota,city,TRUE,38073,Ransom
+3827700,Fort Totten,Fort Totten,ND,North Dakota,cdp,FALSE,38005,Benson
+3827820,Fortuna,Fortuna,ND,North Dakota,city,TRUE,38023,Divide
+3827860,Fort Yates,Fort Yates,ND,North Dakota,city,TRUE,38085,Sioux
+3827950,Four Bears Village,Four Bears Village,ND,North Dakota,cdp,FALSE,38053,McKenzie
+3827980,Foxholm,Foxholm,ND,North Dakota,cdp,FALSE,38101,Ward
+3828380,Fredonia,Fredonia,ND,North Dakota,city,TRUE,38047,Logan
+3828720,Frontier,Frontier,ND,North Dakota,city,TRUE,38017,Cass
+3828780,Fullerton,Fullerton,ND,North Dakota,city,TRUE,38021,Dickey
+3828860,Gackle,Gackle,ND,North Dakota,city,TRUE,38047,Logan
+3828980,Galesburg,Galesburg,ND,North Dakota,city,TRUE,38097,Traill
+3829180,Gardena,Gardena,ND,North Dakota,city,TRUE,38009,Bottineau
+3829220,Gardner,Gardner,ND,North Dakota,city,TRUE,38017,Cass
+3829460,Garrison,Garrison,ND,North Dakota,city,TRUE,38055,McLean
+3829540,Gascoyne,Gascoyne,ND,North Dakota,city,TRUE,38011,Bowman
+3830180,Gilby,Gilby,ND,North Dakota,city,TRUE,38035,Grand Forks
+3830460,Gladstone,Gladstone,ND,North Dakota,city,TRUE,38089,Stark
+3830580,Glenburn,Glenburn,ND,North Dakota,city,TRUE,38075,Renville
+3830660,Glenfield,Glenfield,ND,North Dakota,city,TRUE,38031,Foster
+3830860,Glen Ullin,Glen Ullin,ND,North Dakota,city,TRUE,38059,Morton
+3831180,Golden Valley,Golden Valley,ND,North Dakota,city,TRUE,38057,Mercer
+3831420,Golva,Golva,ND,North Dakota,city,TRUE,38033,Golden Valley
+3831500,Goodrich,Goodrich,ND,North Dakota,city,TRUE,38083,Sheridan
+3831740,Grace City,Grace City,ND,North Dakota,city,TRUE,38031,Foster
+3831820,Grafton,Grafton,ND,North Dakota,city,TRUE,38099,Walsh
+3832060,Grand Forks,Grand Forks,ND,North Dakota,city,TRUE,38035,Grand Forks
+3832140,Grand Forks AFB,Grand Forks AFB,ND,North Dakota,cdp,FALSE,38035,Grand Forks
+3832300,Grandin,Grandin,ND,North Dakota,city,TRUE,38017,Cass
+3832580,Grano,Grano,ND,North Dakota,city,TRUE,38075,Renville
+3832660,Granville,Granville,ND,North Dakota,city,TRUE,38049,McHenry
+3832900,Great Bend,Great Bend,ND,North Dakota,city,TRUE,38077,Richland
+3833050,Green Acres,Green Acres,ND,North Dakota,cdp,FALSE,38079,Rolette
+3833500,Grenora,Grenora,ND,North Dakota,city,TRUE,38105,Williams
+3834020,Gwinner,Gwinner,ND,North Dakota,city,TRUE,38081,Sargent
+3834180,Hague,Hague,ND,North Dakota,city,TRUE,38029,Emmons
+3834340,Halliday,Halliday,ND,North Dakota,city,TRUE,38025,Dunn
+3834460,Hamberg,Hamberg,ND,North Dakota,city,TRUE,38103,Wells
+3834620,Hamilton,Hamilton,ND,North Dakota,city,TRUE,38067,Pembina
+3834860,Hampden,Hampden,ND,North Dakota,city,TRUE,38071,Ramsey
+3834900,Hankinson,Hankinson,ND,North Dakota,city,TRUE,38077,Richland
+3835020,Hannaford,Hannaford,ND,North Dakota,city,TRUE,38039,Griggs
+3835060,Hannah,Hannah,ND,North Dakota,city,TRUE,38019,Cavalier
+3835140,Hansboro,Hansboro,ND,North Dakota,city,TRUE,38095,Towner
+3835500,Harmon,Harmon,ND,North Dakota,cdp,FALSE,38059,Morton
+3835900,Harvey,Harvey,ND,North Dakota,city,TRUE,38103,Wells
+3835940,Harwood,Harwood,ND,North Dakota,city,TRUE,38017,Cass
+3836100,Hatton,Hatton,ND,North Dakota,city,TRUE,38097,Traill
+3836140,Havana,Havana,ND,North Dakota,city,TRUE,38081,Sargent
+3836540,Haynes,Haynes,ND,North Dakota,city,TRUE,38001,Adams
+3836700,Hazelton,Hazelton,ND,North Dakota,city,TRUE,38029,Emmons
+3836780,Hazen,Hazen,ND,North Dakota,city,TRUE,38057,Mercer
+3836860,Hebron,Hebron,ND,North Dakota,city,TRUE,38059,Morton
+3836980,Heil,Heil,ND,North Dakota,cdp,FALSE,38037,Grant
+3837020,Heimdal,Heimdal,ND,North Dakota,cdp,FALSE,38103,Wells
+3837700,Hettinger,Hettinger,ND,North Dakota,city,TRUE,38001,Adams
+3838100,Hillsboro,Hillsboro,ND,North Dakota,city,TRUE,38097,Traill
+3838780,Hoople,Hoople,ND,North Dakota,city,TRUE,38099,Walsh
+3838860,Hope,Hope,ND,North Dakota,city,TRUE,38091,Steele
+3838900,Horace,Horace,ND,North Dakota,city,TRUE,38017,Cass
+3839460,Hunter,Hunter,ND,North Dakota,city,TRUE,38017,Cass
+3839580,Hurdsfield,Hurdsfield,ND,North Dakota,city,TRUE,38103,Wells
+3839980,Inkster,Inkster,ND,North Dakota,city,TRUE,38035,Grand Forks
+3840580,Jamestown,Jamestown,ND,North Dakota,city,TRUE,38093,Stutsman
+3840740,Jessie,Jessie,ND,North Dakota,cdp,FALSE,38039,Griggs
+3841180,Jud,Jud,ND,North Dakota,city,TRUE,38045,LaMoure
+3841380,Karlsruhe,Karlsruhe,ND,North Dakota,city,TRUE,38049,McHenry
+3841500,Kathryn,Kathryn,ND,North Dakota,city,TRUE,38003,Barnes
+3842020,Kenmare,Kenmare,ND,North Dakota,city,TRUE,38101,Ward
+3842180,Kensal,Kensal,ND,North Dakota,city,TRUE,38093,Stutsman
+3842660,Kief,Kief,ND,North Dakota,city,TRUE,38049,McHenry
+3842700,Killdeer,Killdeer,ND,North Dakota,city,TRUE,38025,Dunn
+3842780,Kindred,Kindred,ND,North Dakota,city,TRUE,38017,Cass
+3843260,Knox,Knox,ND,North Dakota,city,TRUE,38005,Benson
+3843500,Kramer,Kramer,ND,North Dakota,city,TRUE,38009,Bottineau
+3843580,Kulm,Kulm,ND,North Dakota,city,TRUE,38045,LaMoure
+3844300,Lakota,Lakota,ND,North Dakota,city,TRUE,38063,Nelson
+3844540,LaMoure,LaMoure,ND,North Dakota,city,TRUE,38045,LaMoure
+3844700,Landa,Landa,ND,North Dakota,city,TRUE,38009,Bottineau
+3844780,Langdon,Langdon,ND,North Dakota,city,TRUE,38019,Cavalier
+3844860,Lankin,Lankin,ND,North Dakota,city,TRUE,38099,Walsh
+3844900,Lansford,Lansford,ND,North Dakota,city,TRUE,38009,Bottineau
+3845020,Larimore,Larimore,ND,North Dakota,city,TRUE,38035,Grand Forks
+3845220,Larson,Larson,ND,North Dakota,cdp,FALSE,38013,Burke
+3845300,Lawton,Lawton,ND,North Dakota,city,TRUE,38071,Ramsey
+3845460,Leal,Leal,ND,North Dakota,city,TRUE,38003,Barnes
+3845580,Leeds,Leeds,ND,North Dakota,city,TRUE,38005,Benson
+3845740,Lehr,Lehr,ND,North Dakota,city,TRUE,38051,McIntosh
+3845860,Leith,Leith,ND,North Dakota,city,TRUE,38037,Grant
+3845980,Leonard,Leonard,ND,North Dakota,city,TRUE,38017,Cass
+3846460,Lidgerwood,Lidgerwood,ND,North Dakota,city,TRUE,38077,Richland
+3846540,Lignite,Lignite,ND,North Dakota,city,TRUE,38013,Burke
+3846640,Lincoln,Lincoln,ND,North Dakota,city,TRUE,38015,Burleigh
+3846980,Linton,Linton,ND,North Dakota,city,TRUE,38029,Emmons
+3847100,Lisbon,Lisbon,ND,North Dakota,city,TRUE,38073,Ransom
+3847140,Litchville,Litchville,ND,North Dakota,city,TRUE,38003,Barnes
+3847540,Logan,Logan,ND,North Dakota,cdp,FALSE,38101,Ward
+3847660,Loma,Loma,ND,North Dakota,city,TRUE,38019,Cavalier
+3847796,Long Creek,Long Creek,ND,North Dakota,cdp,FALSE,38105,Williams
+3848020,Loraine,Loraine,ND,North Dakota,city,TRUE,38075,Renville
+3848460,Ludden,Ludden,ND,North Dakota,city,TRUE,38021,Dickey
+3848580,Luverne,Luverne,ND,North Dakota,city,TRUE,38091,Steele
+3849020,McClusky,McClusky,ND,North Dakota,city,TRUE,38083,Sheridan
+3849220,McGregor,McGregor,ND,North Dakota,cdp,FALSE,38105,Williams
+3849260,McHenry,McHenry,ND,North Dakota,city,TRUE,38031,Foster
+3849540,McLeod,McLeod,ND,North Dakota,cdp,FALSE,38073,Ransom
+3849580,McVille,McVille,ND,North Dakota,city,TRUE,38063,Nelson
+3849620,Maddock,Maddock,ND,North Dakota,city,TRUE,38005,Benson
+3849820,Makoti,Makoti,ND,North Dakota,city,TRUE,38101,Ward
+3849900,Mandan,Mandan,ND,North Dakota,city,TRUE,38059,Morton
+3849980,Mandaree,Mandaree,ND,North Dakota,cdp,FALSE,38053,McKenzie
+3850220,Manning,Manning,ND,North Dakota,cdp,FALSE,38025,Dunn
+3850380,Mantador,Mantador,ND,North Dakota,city,TRUE,38077,Richland
+3850420,Manvel,Manvel,ND,North Dakota,city,TRUE,38035,Grand Forks
+3850580,Mapleton,Mapleton,ND,North Dakota,city,TRUE,38017,Cass
+3850780,Marion,Marion,ND,North Dakota,city,TRUE,38045,LaMoure
+3850860,Marmarth,Marmarth,ND,North Dakota,city,TRUE,38087,Slope
+3851060,Martin,Martin,ND,North Dakota,city,TRUE,38083,Sheridan
+3851380,Max,Max,ND,North Dakota,city,TRUE,38055,McLean
+3851420,Maxbass,Maxbass,ND,North Dakota,city,TRUE,38009,Bottineau
+3851500,Mayville,Mayville,ND,North Dakota,city,TRUE,38097,Traill
+3851860,Medina,Medina,ND,North Dakota,city,TRUE,38093,Stutsman
+3851900,Medora,Medora,ND,North Dakota,city,TRUE,38007,Billings
+3852180,Menoken,Menoken,ND,North Dakota,cdp,FALSE,38015,Burleigh
+3852340,Mercer,Mercer,ND,North Dakota,city,TRUE,38055,McLean
+3852740,Michigan City,Michigan City,ND,North Dakota,city,TRUE,38063,Nelson
+3852940,Milnor,Milnor,ND,North Dakota,city,TRUE,38081,Sargent
+3853020,Milton,Milton,ND,North Dakota,city,TRUE,38019,Cavalier
+3853220,Minnewaukan,Minnewaukan,ND,North Dakota,city,TRUE,38005,Benson
+3853380,Minot,Minot,ND,North Dakota,city,TRUE,38101,Ward
+3853420,Minot AFB,Minot AFB,ND,North Dakota,cdp,FALSE,38101,Ward
+3853540,Minto,Minto,ND,North Dakota,city,TRUE,38099,Walsh
+3853780,Mohall,Mohall,ND,North Dakota,city,TRUE,38075,Renville
+3853820,Monango,Monango,ND,North Dakota,city,TRUE,38021,Dickey
+3853980,Montpelier,Montpelier,ND,North Dakota,city,TRUE,38093,Stutsman
+3854220,Mooreton,Mooreton,ND,North Dakota,city,TRUE,38077,Richland
+3854620,Mott,Mott,ND,North Dakota,city,TRUE,38041,Hettinger
+3854740,Mountain,Mountain,ND,North Dakota,city,TRUE,38067,Pembina
+3855020,Munich,Munich,ND,North Dakota,city,TRUE,38019,Cavalier
+3855220,Mylo,Mylo,ND,North Dakota,city,TRUE,38079,Rolette
+3855420,Napoleon,Napoleon,ND,North Dakota,city,TRUE,38047,Logan
+3855500,Nash,Nash,ND,North Dakota,cdp,FALSE,38099,Walsh
+3855620,Neche,Neche,ND,North Dakota,city,TRUE,38067,Pembina
+3855740,Nekoma,Nekoma,ND,North Dakota,city,TRUE,38019,Cavalier
+3856020,Newburg,Newburg,ND,North Dakota,city,TRUE,38009,Bottineau
+3856180,New England,New England,ND,North Dakota,city,TRUE,38041,Hettinger
+3856420,New Leipzig,New Leipzig,ND,North Dakota,city,TRUE,38037,Grant
+3856620,New Rockford,New Rockford,ND,North Dakota,city,TRUE,38027,Eddy
+3856700,New Salem,New Salem,ND,North Dakota,city,TRUE,38059,Morton
+3856740,New Town,New Town,ND,North Dakota,city,TRUE,38061,Mountrail
+3856780,Niagara,Niagara,ND,North Dakota,city,TRUE,38035,Grand Forks
+3857180,Nome,Nome,ND,North Dakota,city,TRUE,38003,Barnes
+3857220,Noonan,Noonan,ND,North Dakota,city,TRUE,38023,Divide
+3858120,North River,North River,ND,North Dakota,city,TRUE,38017,Cass
+3858300,Northwood,Northwood,ND,North Dakota,city,TRUE,38035,Grand Forks
+3858740,Oakes,Oakes,ND,North Dakota,city,TRUE,38021,Dickey
+3859020,Oberon,Oberon,ND,North Dakota,city,TRUE,38005,Benson
+3859660,Oriska,Oriska,ND,North Dakota,city,TRUE,38003,Barnes
+3859820,Orrin,Orrin,ND,North Dakota,cdp,FALSE,38069,Pierce
+3860100,Osnabrock,Osnabrock,ND,North Dakota,city,TRUE,38019,Cavalier
+3860380,Overly,Overly,ND,North Dakota,city,TRUE,38009,Bottineau
+3860480,Oxbow,Oxbow,ND,North Dakota,city,TRUE,38017,Cass
+3860500,Page,Page,ND,North Dakota,city,TRUE,38017,Cass
+3860620,Palermo,Palermo,ND,North Dakota,city,TRUE,38061,Mountrail
+3860900,Park River,Park River,ND,North Dakota,city,TRUE,38099,Walsh
+3860940,Parshall,Parshall,ND,North Dakota,city,TRUE,38061,Mountrail
+3861460,Pekin,Pekin,ND,North Dakota,city,TRUE,38063,Nelson
+3861580,Pembina,Pembina,ND,North Dakota,city,TRUE,38067,Pembina
+3861780,Perth,Perth,ND,North Dakota,city,TRUE,38095,Towner
+3861860,Petersburg,Petersburg,ND,North Dakota,city,TRUE,38063,Nelson
+3862060,Pettibone,Pettibone,ND,North Dakota,city,TRUE,38043,Kidder
+3862260,Pick City,Pick City,ND,North Dakota,city,TRUE,38057,Mercer
+3862540,Pillsbury,Pillsbury,ND,North Dakota,city,TRUE,38003,Barnes
+3862620,Pingree,Pingree,ND,North Dakota,city,TRUE,38093,Stutsman
+3862780,Pisek,Pisek,ND,North Dakota,city,TRUE,38099,Walsh
+3862980,Plaza,Plaza,ND,North Dakota,city,TRUE,38061,Mountrail
+3863700,Porcupine,Porcupine,ND,North Dakota,cdp,FALSE,38085,Sioux
+3863740,Portal,Portal,ND,North Dakota,city,TRUE,38013,Burke
+3863900,Portland,Portland,ND,North Dakota,city,TRUE,38097,Traill
+3864140,Powers Lake,Powers Lake,ND,North Dakota,city,TRUE,38013,Burke
+3864320,Prairie Rose,Prairie Rose,ND,North Dakota,city,TRUE,38017,Cass
+3865100,Raleigh,Raleigh,ND,North Dakota,cdp,FALSE,38037,Grant
+3865580,Ray,Ray,ND,North Dakota,city,TRUE,38105,Williams
+3865900,Reeder,Reeder,ND,North Dakota,city,TRUE,38001,Adams
+3865980,Regan,Regan,ND,North Dakota,city,TRUE,38015,Burleigh
+3866020,Regent,Regent,ND,North Dakota,city,TRUE,38041,Hettinger
+3866040,Reile's Acres,Reile's Acres,ND,North Dakota,city,TRUE,38017,Cass
+3866260,Reynolds,Reynolds,ND,North Dakota,city,TRUE,38097,Traill
+3866300,Rhame,Rhame,ND,North Dakota,city,TRUE,38011,Bowman
+3866500,Richardton,Richardton,ND,North Dakota,city,TRUE,38089,Stark
+3866980,Riverdale,Riverdale,ND,North Dakota,city,TRUE,38055,McLean
+3867180,Robinson,Robinson,ND,North Dakota,city,TRUE,38043,Kidder
+3867500,Rocklake,Rocklake,ND,North Dakota,city,TRUE,38095,Towner
+3867620,Rogers,Rogers,ND,North Dakota,city,TRUE,38003,Barnes
+3867780,Rolette,Rolette,ND,North Dakota,city,TRUE,38079,Rolette
+3867820,Rolla,Rolla,ND,North Dakota,city,TRUE,38079,Rolette
+3868540,Ross,Ross,ND,North Dakota,city,TRUE,38061,Mountrail
+3868860,Rugby,Rugby,ND,North Dakota,city,TRUE,38069,Pierce
+3869140,Ruso,Ruso,ND,North Dakota,city,TRUE,38055,McLean
+3869300,Ruthville,Ruthville,ND,North Dakota,cdp,FALSE,38101,Ward
+3869340,Rutland,Rutland,ND,North Dakota,city,TRUE,38081,Sargent
+3869460,Ryder,Ryder,ND,North Dakota,city,TRUE,38101,Ward
+3869980,St. John,St. John,ND,North Dakota,city,TRUE,38079,Rolette
+3870260,St. Thomas,St. Thomas,ND,North Dakota,city,TRUE,38067,Pembina
+3870380,Sanborn,Sanborn,ND,North Dakota,city,TRUE,38003,Barnes
+3870780,Sarles,Sarles,ND,North Dakota,city,TRUE,38019,Cavalier
+3870980,Sawyer,Sawyer,ND,North Dakota,city,TRUE,38101,Ward
+3871500,Scranton,Scranton,ND,North Dakota,city,TRUE,38011,Bowman
+3871660,Selfridge,Selfridge,ND,North Dakota,city,TRUE,38085,Sioux
+3871700,Selz,Selz,ND,North Dakota,cdp,FALSE,38069,Pierce
+3871780,Sentinel Butte,Sentinel Butte,ND,North Dakota,city,TRUE,38033,Golden Valley
+3871940,Sharon,Sharon,ND,North Dakota,city,TRUE,38091,Steele
+3872180,Sheldon,Sheldon,ND,North Dakota,city,TRUE,38073,Ransom
+3872250,Shell Valley,Shell Valley,ND,North Dakota,cdp,FALSE,38079,Rolette
+3872540,Sherwood,Sherwood,ND,North Dakota,city,TRUE,38075,Renville
+3872580,Sheyenne,Sheyenne,ND,North Dakota,city,TRUE,38027,Eddy
+3872820,Sibley,Sibley,ND,North Dakota,city,TRUE,38003,Barnes
+3873820,Solen,Solen,ND,North Dakota,city,TRUE,38085,Sioux
+3874020,Souris,Souris,ND,North Dakota,city,TRUE,38009,Bottineau
+3874185,South Heart,South Heart,ND,North Dakota,city,TRUE,38089,Stark
+3874660,Spiritwood,Spiritwood,ND,North Dakota,cdp,FALSE,38093,Stutsman
+3874740,Spiritwood Lake,Spiritwood Lake,ND,North Dakota,city,TRUE,38093,Stutsman
+3874780,Springbrook,Springbrook,ND,North Dakota,city,TRUE,38105,Williams
+3875380,Stanley,Stanley,ND,North Dakota,city,TRUE,38061,Mountrail
+3875420,Stanton,Stanton,ND,North Dakota,city,TRUE,38057,Mercer
+3875580,Starkweather,Starkweather,ND,North Dakota,city,TRUE,38071,Ramsey
+3875780,Steele,Steele,ND,North Dakota,city,TRUE,38043,Kidder
+3876500,Strasburg,Strasburg,ND,North Dakota,city,TRUE,38029,Emmons
+3876620,Streeter,Streeter,ND,North Dakota,city,TRUE,38093,Stutsman
+3877180,Surrey,Surrey,ND,North Dakota,city,TRUE,38101,Ward
+3877260,Sutton,Sutton,ND,North Dakota,cdp,FALSE,38039,Griggs
+3877660,Sykeston,Sykeston,ND,North Dakota,city,TRUE,38103,Wells
+3877980,Tappen,Tappen,ND,North Dakota,city,TRUE,38043,Kidder
+3878180,Taylor,Taylor,ND,North Dakota,city,TRUE,38089,Stark
+3878660,Thompson,Thompson,ND,North Dakota,city,TRUE,38035,Grand Forks
+3878940,Tioga,Tioga,ND,North Dakota,city,TRUE,38105,Williams
+3879140,Tolley,Tolley,ND,North Dakota,city,TRUE,38075,Renville
+3879180,Tolna,Tolna,ND,North Dakota,city,TRUE,38063,Nelson
+3879340,Tower City,Tower City,ND,North Dakota,city,TRUE,38017,Cass
+3879420,Towner,Towner,ND,North Dakota,city,TRUE,38049,McHenry
+3879460,Trenton,Trenton,ND,North Dakota,cdp,FALSE,38105,Williams
+3879940,Turtle Lake,Turtle Lake,ND,North Dakota,city,TRUE,38055,McLean
+3880140,Tuttle,Tuttle,ND,North Dakota,city,TRUE,38043,Kidder
+3880660,Underwood,Underwood,ND,North Dakota,city,TRUE,38055,McLean
+3880860,Upham,Upham,ND,North Dakota,city,TRUE,38049,McHenry
+3881180,Valley City,Valley City,ND,North Dakota,city,TRUE,38003,Barnes
+3881620,Velva,Velva,ND,North Dakota,city,TRUE,38049,McHenry
+3881700,Venturia,Venturia,ND,North Dakota,city,TRUE,38051,McIntosh
+3881900,Verona,Verona,ND,North Dakota,city,TRUE,38045,LaMoure
+3882380,Voltaire,Voltaire,ND,North Dakota,city,TRUE,38049,McHenry
+3882660,Wahpeton,Wahpeton,ND,North Dakota,city,TRUE,38077,Richland
+3882780,Walcott,Walcott,ND,North Dakota,city,TRUE,38077,Richland
+3882940,Wales,Wales,ND,North Dakota,city,TRUE,38019,Cavalier
+3882980,Walhalla,Walhalla,ND,North Dakota,city,TRUE,38067,Pembina
+3883580,Warwick,Warwick,ND,North Dakota,city,TRUE,38005,Benson
+3883700,Washburn,Washburn,ND,North Dakota,city,TRUE,38055,McLean
+3883860,Watford City,Watford City,ND,North Dakota,city,TRUE,38053,McKenzie
+3884780,West Fargo,West Fargo,ND,North Dakota,city,TRUE,38017,Cass
+3885020,Westhope,Westhope,ND,North Dakota,city,TRUE,38009,Bottineau
+3885180,Wheatland,Wheatland,ND,North Dakota,cdp,FALSE,38017,Cass
+3885540,White Earth,White Earth,ND,North Dakota,city,TRUE,38061,Mountrail
+3885660,White Shield,White Shield,ND,North Dakota,cdp,FALSE,38055,McLean
+3886020,Wildrose,Wildrose,ND,North Dakota,city,TRUE,38105,Williams
+3886220,Williston,Williston,ND,North Dakota,city,TRUE,38105,Williams
+3886380,Willow City,Willow City,ND,North Dakota,city,TRUE,38009,Bottineau
+3886580,Wilton,Wilton,ND,North Dakota,city,TRUE,38055,McLean
+3886620,Wimbledon,Wimbledon,ND,North Dakota,city,TRUE,38003,Barnes
+3886780,Wing,Wing,ND,North Dakota,city,TRUE,38015,Burleigh
+3887020,Wishek,Wishek,ND,North Dakota,city,TRUE,38051,McIntosh
+3887180,Wolford,Wolford,ND,North Dakota,city,TRUE,38069,Pierce
+3887580,Woodworth,Woodworth,ND,North Dakota,city,TRUE,38093,Stutsman
+3887740,Wyndmere,Wyndmere,ND,North Dakota,city,TRUE,38077,Richland
+3887860,York,York,ND,North Dakota,city,TRUE,38005,Benson
+3888020,Ypsilanti,Ypsilanti,ND,North Dakota,cdp,FALSE,38093,Stutsman
+3888140,Zap,Zap,ND,North Dakota,city,TRUE,38057,Mercer
+3888180,Zeeland,Zeeland,ND,North Dakota,city,TRUE,38051,McIntosh
+3800105700,Beisigl,Beisigl,ND,North Dakota,township,FALSE,38001,Adams
+3800110340,Bucyrus,Bucyrus,ND,North Dakota,township,FALSE,38001,Adams
+3800113100,Cedar,Cedar,ND,North Dakota,township,FALSE,38001,Adams
+3800113500,Chandler,Chandler,ND,North Dakota,township,FALSE,38001,Adams
+3800114620,Clermont,Clermont,ND,North Dakota,township,FALSE,38001,Adams
+3800118100,Darling Springs,Darling Springs,ND,North Dakota,township,FALSE,38001,Adams
+3800120700,Duck Creek,Duck Creek,ND,North Dakota,township,FALSE,38001,Adams
+3800130340,Gilstrap,Gilstrap,ND,North Dakota,township,FALSE,38001,Adams
+3800137740,Hettinger,Hettinger,ND,North Dakota,township,FALSE,38001,Adams
+3800146500,Lightning Creek,Lightning Creek,ND,North Dakota,township,FALSE,38001,Adams
+3800149780,Maine,Maine,ND,North Dakota,township,FALSE,38001,Adams
+3800159620,Orange,Orange,ND,North Dakota,township,FALSE,38001,Adams
+3800165940,Reeder,Reeder,ND,North Dakota,township,FALSE,38001,Adams
+3800171380,Scott,Scott,ND,North Dakota,township,FALSE,38001,Adams
+3800174140,South Fork,South Fork,ND,North Dakota,township,FALSE,38001,Adams
+3800178220,Taylor Butte,Taylor Butte,ND,North Dakota,township,FALSE,38001,Adams
+3800187140,Wolf Butte,Wolf Butte,ND,North Dakota,township,FALSE,38001,Adams
+3800301780,Alta,Alta,ND,North Dakota,township,FALSE,38003,Barnes
+3800302300,Anderson,Anderson,ND,North Dakota,township,FALSE,38003,Barnes
+3800303580,Ashtabula,Ashtabula,ND,North Dakota,township,FALSE,38003,Barnes
+3800304340,Baldwin,Baldwin,ND,North Dakota,township,FALSE,38003,Barnes
+3800307100,Binghampton,Binghampton,ND,North Dakota,township,FALSE,38003,Barnes
+3800309420,Brimer,Brimer,ND,North Dakota,township,FALSE,38003,Barnes
+3800317300,Cuba,Cuba,ND,North Dakota,township,FALSE,38003,Barnes
+3800318380,Dazey,Dazey,ND,North Dakota,township,FALSE,38003,Barnes
+3800321820,Eckelson,Eckelson,ND,North Dakota,township,FALSE,38003,Barnes
+3800322460,Edna,Edna,ND,North Dakota,township,FALSE,38003,Barnes
+3800323500,Ellsbury,Ellsbury,ND,North Dakota,township,FALSE,38003,Barnes
+3800330060,Getchell,Getchell,ND,North Dakota,township,FALSE,38003,Barnes
+3800332340,Grand Prairie,Grand Prairie,ND,North Dakota,township,FALSE,38003,Barnes
+3800333020,Green,Green,ND,North Dakota,township,FALSE,38003,Barnes
+3800333380,Greenland,Greenland,ND,North Dakota,township,FALSE,38003,Barnes
+3800337180,Hemen,Hemen,ND,North Dakota,township,FALSE,38003,Barnes
+3800338300,Hobart,Hobart,ND,North Dakota,township,FALSE,38003,Barnes
+3800343980,Lake Town,Lake Town,ND,North Dakota,township,FALSE,38003,Barnes
+3800350340,Mansfield,Mansfield,ND,North Dakota,township,FALSE,38003,Barnes
+3800350900,Marsh,Marsh,ND,North Dakota,township,FALSE,38003,Barnes
+3800351700,Meadow Lake,Meadow Lake,ND,North Dakota,township,FALSE,38003,Barnes
+3800353340,Minnie Lake,Minnie Lake,ND,North Dakota,township,FALSE,38003,Barnes
+3800355820,Nelson,Nelson,ND,North Dakota,township,FALSE,38003,Barnes
+3800357140,Noltimier,Noltimier,ND,North Dakota,township,FALSE,38003,Barnes
+3800357420,Norma,Norma,ND,North Dakota,township,FALSE,38003,Barnes
+3800358780,Oakhill,Oakhill,ND,North Dakota,township,FALSE,38003,Barnes
+3800359700,Oriska,Oriska,ND,North Dakota,township,FALSE,38003,Barnes
+3800362460,Pierce,Pierce,ND,North Dakota,township,FALSE,38003,Barnes
+3800364020,Potter,Potter,ND,North Dakota,township,FALSE,38003,Barnes
+3800365380,Raritan,Raritan,ND,North Dakota,township,FALSE,38003,Barnes
+3800367660,Rogers,Rogers,ND,North Dakota,township,FALSE,38003,Barnes
+3800368140,Rosebud,Rosebud,ND,North Dakota,township,FALSE,38003,Barnes
+3800372940,Sibley Trail,Sibley Trail,ND,North Dakota,township,FALSE,38003,Barnes
+3800373500,Skandia,Skandia,ND,North Dakota,township,FALSE,38003,Barnes
+3800374900,Spring Creek,Spring Creek,ND,North Dakota,township,FALSE,38003,Barnes
+3800375100,Springvale,Springvale,ND,North Dakota,township,FALSE,38003,Barnes
+3800376020,Stewart,Stewart,ND,North Dakota,township,FALSE,38003,Barnes
+3800377300,Svea,Svea,ND,North Dakota,township,FALSE,38003,Barnes
+3800378700,Thordenskjold,Thordenskjold,ND,North Dakota,township,FALSE,38003,Barnes
+3800380980,Uxbridge,Uxbridge,ND,North Dakota,township,FALSE,38003,Barnes
+3800381080,Valley,Valley,ND,North Dakota,township,FALSE,38003,Barnes
+3800384220,Weimer,Weimer,ND,North Dakota,township,FALSE,38003,Barnes
+3800500980,Albert,Albert,ND,North Dakota,township,FALSE,38005,Benson
+3800503180,Arne,Arne,ND,North Dakota,township,FALSE,38005,Benson
+3800503860,Aurora,Aurora,ND,North Dakota,township,FALSE,38005,Benson
+3800505620,Beaver,Beaver,ND,North Dakota,township,FALSE,38005,Benson
+3800509740,Broe,Broe,ND,North Dakota,township,FALSE,38005,Benson
+3800511260,Butte Valley,Butte Valley,ND,North Dakota,township,FALSE,38005,Benson
+3800521620,East Fork,East Fork,ND,North Dakota,township,FALSE,38005,Benson
+3800522780,Eldon,Eldon,ND,North Dakota,township,FALSE,38005,Benson
+3800524820,Esmond,Esmond,ND,North Dakota,township,FALSE,38005,Benson
+3800537660,Hesper,Hesper,ND,North Dakota,township,FALSE,38005,Benson
+3800539860,Impark,Impark,ND,North Dakota,township,FALSE,38005,Benson
+3800540180,Iowa,Iowa,ND,North Dakota,township,FALSE,38005,Benson
+3800540220,Irvine,Irvine,ND,North Dakota,township,FALSE,38005,Benson
+3800540260,Isabel,Isabel,ND,North Dakota,township,FALSE,38005,Benson
+3800543300,Knox,Knox,ND,North Dakota,township,FALSE,38005,Benson
+3800543900,Lake Ibsen,Lake Ibsen,ND,North Dakota,township,FALSE,38005,Benson
+3800544420,Lallie,Lallie,ND,North Dakota,township,FALSE,38005,Benson
+3800545620,Leeds,Leeds,ND,North Dakota,township,FALSE,38005,Benson
+3800547620,Lohnes,Lohnes,ND,North Dakota,township,FALSE,38005,Benson
+3800548980,McClellan,McClellan,ND,North Dakota,township,FALSE,38005,Benson
+3800553060,Minco,Minco,ND,North Dakota,township,FALSE,38005,Benson
+3800553580,Mission,Mission,ND,North Dakota,township,FALSE,38005,Benson
+3800557580,Normania,Normania,ND,North Dakota,township,FALSE,38005,Benson
+3800558180,North Viking,North Viking,ND,North Dakota,township,FALSE,38005,Benson
+3800559060,Oberon,Oberon,ND,North Dakota,township,FALSE,38005,Benson
+3800563200,Pleasant Lake,Pleasant Lake,ND,North Dakota,township,FALSE,38005,Benson
+3800566660,Rich Valley,Rich Valley,ND,North Dakota,township,FALSE,38005,Benson
+3800566820,Riggin,Riggin,ND,North Dakota,township,FALSE,38005,Benson
+3800567300,Rock,Rock,ND,North Dakota,township,FALSE,38005,Benson
+3800574380,South Viking,South Viking,ND,North Dakota,township,FALSE,38005,Benson
+3800580380,Twin Lake,Twin Lake,ND,North Dakota,township,FALSE,38005,Benson
+3800580420,Twin Tree,Twin Tree,ND,North Dakota,township,FALSE,38005,Benson
+3800583620,Warwick,Warwick,ND,North Dakota,township,FALSE,38005,Benson
+3800584540,West Antelope,West Antelope,ND,North Dakota,township,FALSE,38005,Benson
+3800584620,West Bay,West Bay,ND,North Dakota,township,FALSE,38005,Benson
+3800587420,Wood Lake,Wood Lake,ND,North Dakota,township,FALSE,38005,Benson
+3800587900,York,York,ND,North Dakota,township,FALSE,38005,Benson
+3800902100,Amity,Amity,ND,North Dakota,township,FALSE,38009,Bottineau
+3800902700,Antler,Antler,ND,North Dakota,township,FALSE,38009,Bottineau
+3800906020,Bentinck,Bentinck,ND,North Dakota,township,FALSE,38009,Bottineau
+3800907540,Blaine,Blaine,ND,North Dakota,township,FALSE,38009,Bottineau
+3800909060,Brander,Brander,ND,North Dakota,township,FALSE,38009,Bottineau
+3800913780,Chatfield,Chatfield,ND,North Dakota,township,FALSE,38009,Bottineau
+3800915980,Cordelia,Cordelia,ND,North Dakota,township,FALSE,38009,Bottineau
+3800917540,Cut Bank,Cut Bank,ND,North Dakota,township,FALSE,38009,Bottineau
+3800917780,Dalen,Dalen,ND,North Dakota,township,FALSE,38009,Bottineau
+3800922620,Eidsvold,Eidsvold,ND,North Dakota,township,FALSE,38009,Bottineau
+3800923780,Elms,Elms,ND,North Dakota,township,FALSE,38009,Bottineau
+3800923980,Elysian,Elysian,ND,North Dakota,township,FALSE,38009,Bottineau
+3800935220,Haram,Haram,ND,North Dakota,township,FALSE,38009,Bottineau
+3800936060,Hastings,Hastings,ND,North Dakota,township,FALSE,38009,Bottineau
+3800938380,Hoffman,Hoffman,ND,North Dakota,township,FALSE,38009,Bottineau
+3800938540,Homen,Homen,ND,North Dakota,township,FALSE,38009,Bottineau
+3800941300,Kane,Kane,ND,North Dakota,township,FALSE,38009,Bottineau
+3800944940,Lansford,Lansford,ND,North Dakota,township,FALSE,38009,Bottineau
+3800946260,Lewis,Lewis,ND,North Dakota,township,FALSE,38009,Bottineau
+3800948060,Lordsburg,Lordsburg,ND,North Dakota,township,FALSE,38009,Bottineau
+3800954900,Mount Rose,Mount Rose,ND,North Dakota,township,FALSE,38009,Bottineau
+3800955940,Newborg,Newborg,ND,North Dakota,township,FALSE,38009,Bottineau
+3800958700,Oak Creek,Oak Creek,ND,North Dakota,township,FALSE,38009,Bottineau
+3800958860,Oak Valley,Oak Valley,ND,North Dakota,township,FALSE,38009,Bottineau
+3800960180,Ostby,Ostby,ND,North Dakota,township,FALSE,38009,Bottineau
+3800961180,Peabody,Peabody,ND,North Dakota,township,FALSE,38009,Bottineau
+3800962300,Pickering,Pickering,ND,North Dakota,township,FALSE,38009,Bottineau
+3800966100,Renville,Renville,ND,North Dakota,township,FALSE,38009,Bottineau
+3800966540,Richburg,Richburg,ND,North Dakota,township,FALSE,38009,Bottineau
+3800967740,Roland,Roland,ND,North Dakota,township,FALSE,38009,Bottineau
+3800971060,Scandia,Scandia,ND,North Dakota,township,FALSE,38009,Bottineau
+3800971340,Scotia,Scotia,ND,North Dakota,township,FALSE,38009,Bottineau
+3800971820,Sergius,Sergius,ND,North Dakota,township,FALSE,38009,Bottineau
+3800972500,Sherman,Sherman,ND,North Dakota,township,FALSE,38009,Bottineau
+3800975500,Starbuck,Starbuck,ND,North Dakota,township,FALSE,38009,Bottineau
+3800976260,Stone Creek,Stone Creek,ND,North Dakota,township,FALSE,38009,Bottineau
+3800977740,Tacoma,Tacoma,ND,North Dakota,township,FALSE,38009,Bottineau
+3800983980,Wayne,Wayne,ND,North Dakota,township,FALSE,38009,Bottineau
+3800984340,Wellington,Wellington,ND,North Dakota,township,FALSE,38009,Bottineau
+3800985260,Wheaton,Wheaton,ND,North Dakota,township,FALSE,38009,Bottineau
+3800985860,Whitteron,Whitteron,ND,North Dakota,township,FALSE,38009,Bottineau
+3800986500,Willow Vale,Willow Vale,ND,North Dakota,township,FALSE,38009,Bottineau
+3801100540,Adelaide,Adelaide,ND,North Dakota,township,FALSE,38011,Bowman
+3801102140,Amor,Amor,ND,North Dakota,township,FALSE,38011,Bowman
+3801108740,Bowman,Bowman,ND,North Dakota,township,FALSE,38011,Bowman
+3801108820,Boyesen,Boyesen,ND,North Dakota,township,FALSE,38011,Bowman
+3801110380,Buena Vista,Buena Vista,ND,North Dakota,township,FALSE,38011,Bowman
+3801126540,Fischbein,Fischbein,ND,North Dakota,township,FALSE,38011,Bowman
+3801129580,Gascoyne,Gascoyne,ND,North Dakota,township,FALSE,38011,Bowman
+3801129740,Gem,Gem,ND,North Dakota,township,FALSE,38011,Bowman
+3801131300,Goldfield,Goldfield,ND,North Dakota,township,FALSE,38011,Bowman
+3801131940,Grainbelt,Grainbelt,ND,North Dakota,township,FALSE,38011,Bowman
+3801132460,Grand River,Grand River,ND,North Dakota,township,FALSE,38011,Bowman
+3801134260,Haley,Haley,ND,North Dakota,township,FALSE,38011,Bowman
+3801143700,Ladd,Ladd,ND,North Dakota,township,FALSE,38011,Bowman
+3801144740,Langberg,Langberg,ND,North Dakota,township,FALSE,38011,Bowman
+3801150740,Marion,Marion,ND,North Dakota,township,FALSE,38011,Bowman
+3801153140,Minnehaha,Minnehaha,ND,North Dakota,township,FALSE,38011,Bowman
+3801155580,Nebo,Nebo,ND,North Dakota,township,FALSE,38011,Bowman
+3801166340,Rhame,Rhame,ND,North Dakota,township,FALSE,38011,Bowman
+3801171540,Scranton,Scranton,ND,North Dakota,township,FALSE,38011,Bowman
+3801175460,Star,Star,ND,North Dakota,township,FALSE,38011,Bowman
+3801176140,Stillwater,Stillwater,ND,North Dakota,township,FALSE,38011,Bowman
+3801177060,Sunny Slope,Sunny Slope,ND,North Dakota,township,FALSE,38011,Bowman
+3801177900,Talbot,Talbot,ND,North Dakota,township,FALSE,38011,Bowman
+3801185780,Whiting,Whiting,ND,North Dakota,township,FALSE,38011,Bowman
+3801305380,Battleview,Battleview,ND,North Dakota,township,FALSE,38013,Burke
+3801308540,Bowbells,Bowbells,ND,North Dakota,township,FALSE,38013,Burke
+3801314300,Clayton,Clayton,ND,North Dakota,township,FALSE,38013,Burke
+3801314500,Cleary,Cleary,ND,North Dakota,township,FALSE,38013,Burke
+3801315500,Colville,Colville,ND,North Dakota,township,FALSE,38013,Burke
+3801317740,Dale,Dale,ND,North Dakota,township,FALSE,38013,Burke
+3801319660,Dimond,Dimond,ND,North Dakota,township,FALSE,38013,Burke
+3801325940,Fay,Fay,ND,North Dakota,township,FALSE,38013,Burke
+3801326940,Foothills,Foothills,ND,North Dakota,township,FALSE,38013,Burke
+3801327460,Forthun,Forthun,ND,North Dakota,township,FALSE,38013,Burke
+3801329380,Garness,Garness,ND,North Dakota,township,FALSE,38013,Burke
+3801335540,Harmonious,Harmonious,ND,North Dakota,township,FALSE,38013,Burke
+3801341280,Kandiyohi,Kandiyohi,ND,North Dakota,township,FALSE,38013,Burke
+3801341660,Keller,Keller,ND,North Dakota,township,FALSE,38013,Burke
+3801344020,Lakeview,Lakeview,ND,North Dakota,township,FALSE,38013,Burke
+3801345420,Leaf Mountain,Leaf Mountain,ND,North Dakota,township,FALSE,38013,Burke
+3801348420,Lucy,Lucy,ND,North Dakota,township,FALSE,38013,Burke
+3801353180,Minnesota,Minnesota,ND,North Dakota,township,FALSE,38013,Burke
+3801358140,North Star,North Star,ND,North Dakota,township,FALSE,38013,Burke
+3801363780,Portal,Portal,ND,North Dakota,township,FALSE,38013,Burke
+3801366580,Richland,Richland,ND,North Dakota,township,FALSE,38013,Burke
+3801368340,Roseland,Roseland,ND,North Dakota,township,FALSE,38013,Burke
+3801372740,Short Creek,Short Creek,ND,North Dakota,township,FALSE,38013,Burke
+3801373900,Soo,Soo,ND,North Dakota,township,FALSE,38013,Burke
+3801378780,Thorson,Thorson,ND,North Dakota,township,FALSE,38013,Burke
+3801381020,Vale,Vale,ND,North Dakota,township,FALSE,38013,Burke
+3801381500,Vanville,Vanville,ND,North Dakota,township,FALSE,38013,Burke
+3801383420,Ward,Ward,ND,North Dakota,township,FALSE,38013,Burke
+3801502780,Apple Creek,Apple Creek,ND,North Dakota,township,FALSE,38015,Burleigh
+3801508780,Boyd,Boyd,ND,North Dakota,township,FALSE,38015,Burleigh
+3801511940,Canfield,Canfield,ND,North Dakota,township,FALSE,38015,Burleigh
+3801514060,Christiania,Christiania,ND,North Dakota,township,FALSE,38015,Burleigh
+3801514380,Clear Lake,Clear Lake,ND,North Dakota,township,FALSE,38015,Burleigh
+3801516860,Crofte,Crofte,ND,North Dakota,township,FALSE,38015,Burleigh
+3801516900,Cromwell,Cromwell,ND,North Dakota,township,FALSE,38015,Burleigh
+3801520540,Driscoll,Driscoll,ND,North Dakota,township,FALSE,38015,Burleigh
+3801521860,Ecklund,Ecklund,ND,North Dakota,township,FALSE,38015,Burleigh
+3801524940,Estherville,Estherville,ND,North Dakota,township,FALSE,38015,Burleigh
+3801528100,Francis,Francis,ND,North Dakota,township,FALSE,38015,Burleigh
+3801530100,Ghylin,Ghylin,ND,North Dakota,township,FALSE,38015,Burleigh
+3801530140,Gibbs,Gibbs,ND,North Dakota,township,FALSE,38015,Burleigh
+3801530900,Glenview,Glenview,ND,North Dakota,township,FALSE,38015,Burleigh
+3801532740,Grass Lake,Grass Lake,ND,North Dakota,township,FALSE,38015,Burleigh
+3801535670,Harriet-Lein,Harriet-Lein,ND,North Dakota,township,FALSE,38015,Burleigh
+3801536460,Hay Creek,Hay Creek,ND,North Dakota,township,FALSE,38015,Burleigh
+3801536660,Hazel Grove,Hazel Grove,ND,North Dakota,township,FALSE,38015,Burleigh
+3801547500,Logan,Logan,ND,North Dakota,township,FALSE,38015,Burleigh
+3801547860,Long Lake,Long Lake,ND,North Dakota,township,FALSE,38015,Burleigh
+3801549380,McKenzie,McKenzie,ND,North Dakota,township,FALSE,38015,Burleigh
+3801552220,Menoken,Menoken,ND,North Dakota,township,FALSE,38015,Burleigh
+3801553620,Missouri,Missouri,ND,North Dakota,township,FALSE,38015,Burleigh
+3801554460,Morton,Morton,ND,North Dakota,township,FALSE,38015,Burleigh
+3801555540,Naughton,Naughton,ND,North Dakota,township,FALSE,38015,Burleigh
+3801560580,Painted Woods,Painted Woods,ND,North Dakota,township,FALSE,38015,Burleigh
+3801566635,Richmond,Richmond,ND,North Dakota,township,FALSE,38015,Burleigh
+3801567420,Rock Hill,Rock Hill,ND,North Dakota,township,FALSE,38015,Burleigh
+3801571223,Schrunk-Steiber,Schrunk-Steiber,ND,North Dakota,township,FALSE,38015,Burleigh
+3801572900,Sibley Butte,Sibley Butte,ND,North Dakota,township,FALSE,38015,Burleigh
+3801575940,Sterling,Sterling,ND,North Dakota,township,FALSE,38015,Burleigh
+3801577780,Taft,Taft,ND,North Dakota,township,FALSE,38015,Burleigh
+3801578300,Telfer,Telfer,ND,North Dakota,township,FALSE,38015,Burleigh
+3801578580,Thelma,Thelma,ND,North Dakota,township,FALSE,38015,Burleigh
+3801579820,Trygg,Trygg,ND,North Dakota,township,FALSE,38015,Burleigh
+3801585980,Wild Rose,Wild Rose,ND,North Dakota,township,FALSE,38015,Burleigh
+3801586540,Wilson,Wilson,ND,North Dakota,township,FALSE,38015,Burleigh
+3801586820,Wing,Wing,ND,North Dakota,township,FALSE,38015,Burleigh
+3801700500,Addison,Addison,ND,North Dakota,township,FALSE,38017,Cass
+3801701980,Amenia,Amenia,ND,North Dakota,township,FALSE,38017,Cass
+3801703340,Arthur,Arthur,ND,North Dakota,township,FALSE,38017,Cass
+3801704060,Ayr,Ayr,ND,North Dakota,township,FALSE,38017,Cass
+3801704900,Barnes,Barnes,ND,North Dakota,township,FALSE,38017,Cass
+3801705900,Bell,Bell,ND,North Dakota,township,FALSE,38017,Cass
+3801706260,Berlin,Berlin,ND,North Dakota,township,FALSE,38017,Cass
+3801710460,Buffalo,Buffalo,ND,North Dakota,township,FALSE,38017,Cass
+3801712740,Casselton,Casselton,ND,North Dakota,township,FALSE,38017,Cass
+3801714780,Clifton,Clifton,ND,North Dakota,township,FALSE,38017,Cass
+3801716100,Cornell,Cornell,ND,North Dakota,township,FALSE,38017,Cass
+3801718220,Davenport,Davenport,ND,North Dakota,township,FALSE,38017,Cass
+3801720220,Dows,Dows,ND,North Dakota,township,FALSE,38017,Cass
+3801721100,Durbin,Durbin,ND,North Dakota,township,FALSE,38017,Cass
+3801722860,Eldred,Eldred,ND,North Dakota,township,FALSE,38017,Cass
+3801724140,Empire,Empire,ND,North Dakota,township,FALSE,38017,Cass
+3801724660,Erie,Erie,ND,North Dakota,township,FALSE,38017,Cass
+3801725020,Everest,Everest,ND,North Dakota,township,FALSE,38017,Cass
+3801729260,Gardner,Gardner,ND,North Dakota,township,FALSE,38017,Cass
+3801730260,Gill,Gill,ND,North Dakota,township,FALSE,38017,Cass
+3801733820,Gunkel,Gunkel,ND,North Dakota,township,FALSE,38017,Cass
+3801735580,Harmony,Harmony,ND,North Dakota,township,FALSE,38017,Cass
+3801735980,Harwood,Harwood,ND,North Dakota,township,FALSE,38017,Cass
+3801737900,Highland,Highland,ND,North Dakota,township,FALSE,38017,Cass
+3801738060,Hill,Hill,ND,North Dakota,township,FALSE,38017,Cass
+3801739140,Howes,Howes,ND,North Dakota,township,FALSE,38017,Cass
+3801739500,Hunter,Hunter,ND,North Dakota,township,FALSE,38017,Cass
+3801742980,Kinyon,Kinyon,ND,North Dakota,township,FALSE,38017,Cass
+3801743780,Lake,Lake,ND,North Dakota,township,FALSE,38017,Cass
+3801746020,Leonard,Leonard,ND,North Dakota,township,FALSE,38017,Cass
+3801750540,Maple River,Maple River,ND,North Dakota,township,FALSE,38017,Cass
+3801750620,Mapleton,Mapleton,ND,North Dakota,township,FALSE,38017,Cass
+3801757020,Noble,Noble,ND,North Dakota,township,FALSE,38017,Cass
+3801757620,Normanna,Normanna,ND,North Dakota,township,FALSE,38017,Cass
+3801760540,Page,Page,ND,North Dakota,township,FALSE,38017,Cass
+3801763100,Pleasant,Pleasant,ND,North Dakota,township,FALSE,38017,Cass
+3801763580,Pontiac,Pontiac,ND,North Dakota,township,FALSE,38017,Cass
+3801765620,Raymond,Raymond,ND,North Dakota,township,FALSE,38017,Cass
+3801765860,Reed,Reed,ND,North Dakota,township,FALSE,38017,Cass
+3801766460,Rich,Rich,ND,North Dakota,township,FALSE,38017,Cass
+3801767260,Rochester,Rochester,ND,North Dakota,township,FALSE,38017,Cass
+3801769020,Rush River,Rush River,ND,North Dakota,township,FALSE,38017,Cass
+3801775340,Stanley,Stanley,ND,North Dakota,township,FALSE,38017,Cass
+3801779300,Tower,Tower,ND,North Dakota,township,FALSE,38017,Cass
+3801782740,Walburg,Walburg,ND,North Dakota,township,FALSE,38017,Cass
+3801783500,Warren,Warren,ND,North Dakota,township,FALSE,38017,Cass
+3801783940,Watson,Watson,ND,North Dakota,township,FALSE,38017,Cass
+3801785220,Wheatland,Wheatland,ND,North Dakota,township,FALSE,38017,Cass
+3801786980,Wiser,Wiser,ND,North Dakota,township,FALSE,38017,Cass
+3801901660,Alma,Alma,ND,North Dakota,township,FALSE,38019,Cavalier
+3801904660,Banner,Banner,ND,North Dakota,township,FALSE,38019,Cavalier
+3801906940,Billings,Billings,ND,North Dakota,township,FALSE,38019,Cavalier
+3801909900,Bruce,Bruce,ND,North Dakota,township,FALSE,38019,Cavalier
+3801911460,Byron,Byron,ND,North Dakota,township,FALSE,38019,Cavalier
+3801917580,Cypress,Cypress,ND,North Dakota,township,FALSE,38019,Cavalier
+3801920460,Dresden,Dresden,ND,North Dakota,township,FALSE,38019,Cavalier
+3801921460,Easby,Easby,ND,North Dakota,township,FALSE,38019,Cavalier
+3801921500,East Alma,East Alma,ND,North Dakota,township,FALSE,38019,Cavalier
+3801922980,Elgin,Elgin,ND,North Dakota,township,FALSE,38019,Cavalier
+3801928540,Fremont,Fremont,ND,North Dakota,township,FALSE,38019,Cavalier
+3801930780,Glenila,Glenila,ND,North Dakota,township,FALSE,38019,Cavalier
+3801931620,Gordon,Gordon,ND,North Dakota,township,FALSE,38019,Cavalier
+3801933580,Grey,Grey,ND,North Dakota,township,FALSE,38019,Cavalier
+3801935860,Harvey,Harvey,ND,North Dakota,township,FALSE,38019,Cavalier
+3801936420,Hay,Hay,ND,North Dakota,township,FALSE,38019,Cavalier
+3801937220,Henderson,Henderson,ND,North Dakota,township,FALSE,38019,Cavalier
+3801938820,Hope,Hope,ND,North Dakota,township,FALSE,38019,Cavalier
+3801939660,Huron,Huron,ND,North Dakota,township,FALSE,38019,Cavalier
+3801944820,Langdon,Langdon,ND,North Dakota,township,FALSE,38019,Cavalier
+3801946940,Linden,Linden,ND,North Dakota,township,FALSE,38019,Cavalier
+3801947380,Loam,Loam,ND,North Dakota,township,FALSE,38019,Cavalier
+3801950100,Manilla,Manilla,ND,North Dakota,township,FALSE,38019,Cavalier
+3801953500,Minto,Minto,ND,North Dakota,township,FALSE,38019,Cavalier
+3801954060,Montrose,Montrose,ND,North Dakota,township,FALSE,38019,Cavalier
+3801954500,Moscow,Moscow,ND,North Dakota,township,FALSE,38019,Cavalier
+3801954820,Mount Carmel,Mount Carmel,ND,North Dakota,township,FALSE,38019,Cavalier
+3801955780,Nekoma,Nekoma,ND,North Dakota,township,FALSE,38019,Cavalier
+3801958020,North Loma,North Loma,ND,North Dakota,township,FALSE,38019,Cavalier
+3801958060,North Olga,North Olga,ND,North Dakota,township,FALSE,38019,Cavalier
+3801959980,Osford,Osford,ND,North Dakota,township,FALSE,38019,Cavalier
+3801960140,Osnabrock,Osnabrock,ND,North Dakota,township,FALSE,38019,Cavalier
+3801961740,Perry,Perry,ND,North Dakota,township,FALSE,38019,Cavalier
+3801971620,Seivert,Seivert,ND,North Dakota,township,FALSE,38019,Cavalier
+3801974100,South Dresden,South Dresden,ND,North Dakota,township,FALSE,38019,Cavalier
+3801974300,South Olga,South Olga,ND,North Dakota,township,FALSE,38019,Cavalier
+3801976380,Storlie,Storlie,ND,North Dakota,township,FALSE,38019,Cavalier
+3801979540,Trier,Trier,ND,North Dakota,township,FALSE,38019,Cavalier
+3801983820,Waterloo,Waterloo,ND,North Dakota,township,FALSE,38019,Cavalier
+3801985060,West Hope,West Hope,ND,North Dakota,township,FALSE,38019,Cavalier
+3802100300,Ada,Ada,ND,North Dakota,township,FALSE,38021,Dickey
+3802101020,Albertha,Albertha,ND,North Dakota,township,FALSE,38021,Dickey
+3802101060,Albion,Albion,ND,North Dakota,township,FALSE,38021,Dickey
+3802105500,Bear Creek,Bear Creek,ND,North Dakota,township,FALSE,38021,Dickey
+3802114540,Clement,Clement,ND,North Dakota,township,FALSE,38021,Dickey
+3802119700,Divide,Divide,ND,North Dakota,township,FALSE,38021,Dickey
+3802122740,Elden,Elden,ND,North Dakota,township,FALSE,38021,Dickey
+3802123260,Ellendale,Ellendale,ND,North Dakota,township,FALSE,38021,Dickey
+3802123540,Elm,Elm,ND,North Dakota,township,FALSE,38021,Dickey
+3802129900,German,German,ND,North Dakota,township,FALSE,38021,Dickey
+3802132500,Grand Valley,Grand Valley,ND,North Dakota,township,FALSE,38021,Dickey
+3802134500,Hamburg,Hamburg,ND,North Dakota,township,FALSE,38021,Dickey
+3802139220,Hudson,Hudson,ND,North Dakota,township,FALSE,38021,Dickey
+3802140540,James River Valley,James River Valley,ND,North Dakota,township,FALSE,38021,Dickey
+3802142300,Kent,Kent,ND,North Dakota,township,FALSE,38021,Dickey
+3802142340,Kentner,Kentner,ND,North Dakota,township,FALSE,38021,Dickey
+3802142500,Keystone,Keystone,ND,North Dakota,township,FALSE,38021,Dickey
+3802148140,Lorraine,Lorraine,ND,North Dakota,township,FALSE,38021,Dickey
+3802148260,Lovell,Lovell,ND,North Dakota,township,FALSE,38021,Dickey
+3802150500,Maple,Maple,ND,North Dakota,township,FALSE,38021,Dickey
+3802158220,Northwest,Northwest,ND,North Dakota,township,FALSE,38021,Dickey
+3802163820,Port Emma,Port Emma,ND,North Dakota,township,FALSE,38021,Dickey
+3802163860,Porter,Porter,ND,North Dakota,township,FALSE,38021,Dickey
+3802163980,Potsdam,Potsdam,ND,North Dakota,township,FALSE,38021,Dickey
+3802166940,Riverdale,Riverdale,ND,North Dakota,township,FALSE,38021,Dickey
+3802175140,Spring Valley,Spring Valley,ND,North Dakota,township,FALSE,38021,Dickey
+3802181100,Valley,Valley,ND,North Dakota,township,FALSE,38021,Dickey
+3802181460,Van Meter,Van Meter,ND,North Dakota,township,FALSE,38021,Dickey
+3802185700,Whitestone,Whitestone,ND,North Dakota,township,FALSE,38021,Dickey
+3802187620,Wright,Wright,ND,North Dakota,township,FALSE,38021,Dickey
+3802187940,Yorktown,Yorktown,ND,North Dakota,township,FALSE,38021,Dickey
+3802187980,Young,Young,ND,North Dakota,township,FALSE,38021,Dickey
+3802301300,Alexandria,Alexandria,ND,North Dakota,township,FALSE,38023,Divide
+3802301900,Ambrose,Ambrose,ND,North Dakota,township,FALSE,38023,Divide
+3802307900,Blooming Prairie,Blooming Prairie,ND,North Dakota,township,FALSE,38023,Divide
+3802307940,Blooming Valley,Blooming Valley,ND,North Dakota,township,FALSE,38023,Divide
+3802308340,Border,Border,ND,North Dakota,township,FALSE,38023,Divide
+3802310780,Burg,Burg,ND,North Dakota,township,FALSE,38023,Divide
+3802314900,Clinton,Clinton,ND,North Dakota,township,FALSE,38023,Divide
+3802315020,Coalfield,Coalfield,ND,North Dakota,township,FALSE,38023,Divide
+3802317940,Daneville,Daneville,ND,North Dakota,township,FALSE,38023,Divide
+3802319500,De Witt,De Witt,ND,North Dakota,township,FALSE,38023,Divide
+3802323140,Elkhorn,Elkhorn,ND,North Dakota,township,FALSE,38023,Divide
+3802326140,Fertile Valley,Fertile Valley,ND,North Dakota,township,FALSE,38023,Divide
+3802326340,Fillmore,Fillmore,ND,North Dakota,township,FALSE,38023,Divide
+3802328220,Frazier,Frazier,ND,North Dakota,township,FALSE,38023,Divide
+3802328340,Frederick,Frederick,ND,North Dakota,township,FALSE,38023,Divide
+3802329420,Garnet,Garnet,ND,North Dakota,township,FALSE,38023,Divide
+3802331580,Gooseneck,Gooseneck,ND,North Dakota,township,FALSE,38023,Divide
+3802336300,Hawkeye,Hawkeye,ND,North Dakota,township,FALSE,38023,Divide
+3802336500,Hayland,Hayland,ND,North Dakota,township,FALSE,38023,Divide
+3802346740,Lincoln Valley,Lincoln Valley,ND,North Dakota,township,FALSE,38023,Divide
+3802347780,Long Creek,Long Creek,ND,North Dakota,township,FALSE,38023,Divide
+3802352260,Mentor,Mentor,ND,North Dakota,township,FALSE,38023,Divide
+3802360700,Palmer,Palmer,ND,North Dakota,township,FALSE,38023,Divide
+3802363340,Plumer,Plumer,ND,North Dakota,township,FALSE,38023,Divide
+3802373420,Sioux Trail,Sioux Trail,ND,North Dakota,township,FALSE,38023,Divide
+3802373700,Smoky Butte,Smoky Butte,ND,North Dakota,township,FALSE,38023,Divide
+3802376300,Stoneview,Stoneview,ND,North Dakota,township,FALSE,38023,Divide
+3802379660,Troy,Troy,ND,North Dakota,township,FALSE,38023,Divide
+3802380260,Twin Butte,Twin Butte,ND,North Dakota,township,FALSE,38023,Divide
+3802380900,Upland,Upland,ND,North Dakota,township,FALSE,38023,Divide
+3802384660,Westby,Westby,ND,North Dakota,township,FALSE,38023,Divide
+3802387660,Writing Rock,Writing Rock,ND,North Dakota,township,FALSE,38023,Divide
+3802711140,Bush,Bush,ND,North Dakota,township,FALSE,38027,Eddy
+3802713820,Cherry Lake,Cherry Lake,ND,North Dakota,township,FALSE,38027,Eddy
+3802715420,Columbia,Columbia,ND,North Dakota,township,FALSE,38027,Eddy
+3802715540,Colvin,Colvin,ND,North Dakota,township,FALSE,38027,Eddy
+3802721980,Eddy,Eddy,ND,North Dakota,township,FALSE,38027,Eddy
+3802728420,Freeborn,Freeborn,ND,North Dakota,township,FALSE,38027,Eddy
+3802729700,Gates,Gates,ND,North Dakota,township,FALSE,38027,Eddy
+3802732020,Grandfield,Grandfield,ND,North Dakota,township,FALSE,38027,Eddy
+3802738180,Hillsdale,Hillsdale,ND,North Dakota,township,FALSE,38027,Eddy
+3802744100,Lake Washington,Lake Washington,ND,North Dakota,township,FALSE,38027,Eddy
+3802755100,Munster,Munster,ND,North Dakota,township,FALSE,38027,Eddy
+3802756660,New Rockford,New Rockford,ND,North Dakota,township,FALSE,38027,Eddy
+3802760740,Paradise,Paradise,ND,North Dakota,township,FALSE,38027,Eddy
+3802763220,Pleasant Prairie,Pleasant Prairie,ND,North Dakota,township,FALSE,38027,Eddy
+3802768180,Rosefield,Rosefield,ND,North Dakota,township,FALSE,38027,Eddy
+3802772140,Sheldon,Sheldon,ND,North Dakota,township,FALSE,38027,Eddy
+3802777140,Superior,Superior,ND,North Dakota,township,FALSE,38027,Eddy
+3802778860,Tiffany,Tiffany,ND,North Dakota,township,FALSE,38027,Eddy
+3802911780,Campbell,Campbell,ND,North Dakota,township,FALSE,38029,Emmons
+3803107140,Birtsell,Birtsell,ND,North Dakota,township,FALSE,38031,Foster
+3803108420,Bordulac,Bordulac,ND,North Dakota,township,FALSE,38031,Foster
+3803110020,Bucephalia,Bucephalia,ND,North Dakota,township,FALSE,38031,Foster
+3803112380,Carrington,Carrington,ND,North Dakota,township,FALSE,38031,Foster
+3803121700,Eastman,Eastman,ND,North Dakota,township,FALSE,38031,Foster
+3803124900,Estabrook,Estabrook,ND,North Dakota,township,FALSE,38031,Foster
+3803126820,Florance,Florance,ND,North Dakota,township,FALSE,38031,Foster
+3803130700,Glenfield,Glenfield,ND,North Dakota,township,FALSE,38031,Foster
+3803136260,Haven,Haven,ND,North Dakota,township,FALSE,38031,Foster
+3803145180,Larrabee,Larrabee,ND,North Dakota,township,FALSE,38031,Foster
+3803147900,Longview,Longview,ND,North Dakota,township,FALSE,38031,Foster
+3803149300,McHenry,McHenry,ND,North Dakota,township,FALSE,38031,Foster
+3803149500,McKinnon,McKinnon,ND,North Dakota,township,FALSE,38031,Foster
+3803152100,Melville,Melville,ND,North Dakota,township,FALSE,38031,Foster
+3803157380,Nordmore,Nordmore,ND,North Dakota,township,FALSE,38031,Foster
+3803167900,Rolling Prairie,Rolling Prairie,ND,North Dakota,township,FALSE,38031,Foster
+3803168300,Rose Hill,Rose Hill,ND,North Dakota,township,FALSE,38031,Foster
+3803187700,Wyard,Wyard,ND,North Dakota,township,FALSE,38031,Foster
+3803305460,Beach,Beach,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803310660,Bullion,Bullion,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803318900,Delhi,Delhi,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803323100,Elk Creek,Elk Creek,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803329340,Garner,Garner,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803337340,Henry,Henry,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803347700,Lone Tree,Lone Tree,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803361340,Pearl,Pearl,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803369580,Saddle Butte,Saddle Butte,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803371740,Sentinel,Sentinel,ND,North Dakota,township,FALSE,38033,Golden Valley
+3803500820,Agnes,Agnes,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803501620,Allendale,Allendale,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803502020,Americus,Americus,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803503420,Arvilla,Arvilla,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803503940,Avon,Avon,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803506100,Bentru,Bentru,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803507860,Blooming,Blooming,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803509300,Brenna,Brenna,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803513860,Chester,Chester,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803523180,Elkmount,Elkmount,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803523700,Elm Grove,Elm Grove,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803525260,Fairfield,Fairfield,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803525540,Falconer,Falconer,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803526020,Ferry,Ferry,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803530220,Gilby,Gilby,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803531700,Grace,Grace,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803532100,Grand Forks,Grand Forks,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803536940,Hegton,Hegton,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803540020,Inkster,Inkster,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803540940,Johnstown,Johnstown,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803544060,Lakeville,Lakeville,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803545060,Larimore,Larimore,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803546180,Levant,Levant,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803546820,Lind,Lind,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803547580,Logan Center,Logan Center,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803548100,Loretta,Loretta,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803551980,Mekinock,Mekinock,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803552620,Michigan,Michigan,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803554300,Moraine,Moraine,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803556820,Niagara,Niagara,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803558340,Northwood,Northwood,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803558900,Oakville,Oakville,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803563300,Pleasant View,Pleasant View,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803563380,Plymouth,Plymouth,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803569540,Rye,Rye,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803576420,Strabane,Strabane,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803580060,Turtle River,Turtle River,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803580740,Union,Union,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803583140,Walle,Walle,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803583740,Washington,Washington,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803585140,Wheatfield,Wheatfield,ND,North Dakota,township,FALSE,38035,Grand Forks
+3803723580,Elm,Elm,ND,North Dakota,township,FALSE,38037,Grant
+3803726580,Fisher,Fisher,ND,North Dakota,township,FALSE,38037,Grant
+3803728300,Freda,Freda,ND,North Dakota,township,FALSE,38037,Grant
+3803739060,Howe,Howe,ND,North Dakota,township,FALSE,38037,Grant
+3803745140,Lark,Lark,ND,North Dakota,township,FALSE,38037,Grant
+3803745820,Leipzig,Leipzig,ND,North Dakota,township,FALSE,38037,Grant
+3803753300,Minnie,Minnie,ND,North Dakota,township,FALSE,38037,Grant
+3803764580,Pretty Rock,Pretty Rock,ND,North Dakota,township,FALSE,38037,Grant
+3803765140,Raleigh,Raleigh,ND,North Dakota,township,FALSE,38037,Grant
+3803767340,Rock,Rock,ND,North Dakota,township,FALSE,38037,Grant
+3803786900,Winona,Winona,ND,North Dakota,township,FALSE,38037,Grant
+3803900420,Addie,Addie,ND,North Dakota,township,FALSE,38039,Griggs
+3803904540,Ball Hill,Ball Hill,ND,North Dakota,township,FALSE,38039,Griggs
+3803905180,Bartley,Bartley,ND,North Dakota,township,FALSE,38039,Griggs
+3803909660,Broadview,Broadview,ND,North Dakota,township,FALSE,38039,Griggs
+3803909940,Bryan,Bryan,ND,North Dakota,township,FALSE,38039,Griggs
+3803914340,Clearfield,Clearfield,ND,North Dakota,township,FALSE,38039,Griggs
+3803915940,Cooperstown,Cooperstown,ND,North Dakota,township,FALSE,38039,Griggs
+3803920060,Dover,Dover,ND,North Dakota,township,FALSE,38039,Griggs
+3803933260,Greenfield,Greenfield,ND,North Dakota,township,FALSE,38039,Griggs
+3803937100,Helena,Helena,ND,North Dakota,township,FALSE,38039,Griggs
+3803942820,Kingsley,Kingsley,ND,North Dakota,township,FALSE,38039,Griggs
+3803945900,Lenora,Lenora,ND,North Dakota,township,FALSE,38039,Griggs
+3803948820,Mabel,Mabel,ND,North Dakota,township,FALSE,38039,Griggs
+3803962580,Pilot Mound,Pilot Mound,ND,North Dakota,township,FALSE,38039,Griggs
+3803967980,Romness,Romness,ND,North Dakota,township,FALSE,38039,Griggs
+3803968460,Rosendal,Rosendal,ND,North Dakota,township,FALSE,38039,Griggs
+3803977340,Sverdrup,Sverdrup,ND,North Dakota,township,FALSE,38039,Griggs
+3803980580,Tyrol,Tyrol,ND,North Dakota,township,FALSE,38039,Griggs
+3803983660,Washburn,Washburn,ND,North Dakota,township,FALSE,38039,Griggs
+3803986300,Willow,Willow,ND,North Dakota,township,FALSE,38039,Griggs
+3804100220,Acme,Acme,ND,North Dakota,township,FALSE,38041,Hettinger
+3804103460,Ashby,Ashby,ND,North Dakota,township,FALSE,38041,Hettinger
+3804104220,Baer,Baer,ND,North Dakota,township,FALSE,38041,Hettinger
+3804105680,Beery,Beery,ND,North Dakota,township,FALSE,38041,Hettinger
+3804107380,Black Butte,Black Butte,ND,North Dakota,township,FALSE,38041,Hettinger
+3804109580,Brittian,Brittian,ND,North Dakota,township,FALSE,38041,Hettinger
+3804111820,Campbell,Campbell,ND,North Dakota,township,FALSE,38041,Hettinger
+3804111980,Cannon Ball,Cannon Ball,ND,North Dakota,township,FALSE,38041,Hettinger
+3804112780,Castle Rock,Castle Rock,ND,North Dakota,township,FALSE,38041,Hettinger
+3804113980,Chilton,Chilton,ND,North Dakota,township,FALSE,38041,Hettinger
+3804114220,Clark,Clark,ND,North Dakota,township,FALSE,38041,Hettinger
+3804125780,Farina,Farina,ND,North Dakota,township,FALSE,38041,Hettinger
+3804136220,Havelock,Havelock,ND,North Dakota,township,FALSE,38041,Hettinger
+3804137940,Highland,Highland,ND,North Dakota,township,FALSE,38041,Hettinger
+3804142100,Kennedy,Kennedy,ND,North Dakota,township,FALSE,38041,Hettinger
+3804142420,Kern,Kern,ND,North Dakota,township,FALSE,38041,Hettinger
+3804143620,Kunze,Kunze,ND,North Dakota,township,FALSE,38041,Hettinger
+3804149660,Madison,Madison,ND,North Dakota,township,FALSE,38041,Hettinger
+3804152540,Merrill,Merrill,ND,North Dakota,township,FALSE,38041,Hettinger
+3804154660,Mott,Mott,ND,North Dakota,township,FALSE,38041,Hettinger
+3804156220,New England,New England,ND,North Dakota,township,FALSE,38041,Hettinger
+3804159100,Odessa,Odessa,ND,North Dakota,township,FALSE,38041,Hettinger
+3804166740,Rifle,Rifle,ND,North Dakota,township,FALSE,38041,Hettinger
+3804169820,St. Croix,St. Croix,ND,North Dakota,township,FALSE,38041,Hettinger
+3804173860,Solon,Solon,ND,North Dakota,township,FALSE,38041,Hettinger
+3804175860,Steiner,Steiner,ND,North Dakota,township,FALSE,38041,Hettinger
+3804176740,Strehlow,Strehlow,ND,North Dakota,township,FALSE,38041,Hettinger
+3804178460,Tepee Butte,Tepee Butte,ND,North Dakota,township,FALSE,38041,Hettinger
+3804182620,Wagendorf,Wagendorf,ND,North Dakota,township,FALSE,38041,Hettinger
+3804183060,Walker,Walker,ND,North Dakota,township,FALSE,38041,Hettinger
+3804301580,Allen,Allen,ND,North Dakota,township,FALSE,38043,Kidder
+3804303700,Atwood,Atwood,ND,North Dakota,township,FALSE,38043,Kidder
+3804304300,Baker,Baker,ND,North Dakota,township,FALSE,38043,Kidder
+3804310180,Buckeye,Buckeye,ND,North Dakota,township,FALSE,38043,Kidder
+3804310740,Bunker,Bunker,ND,North Dakota,township,FALSE,38043,Kidder
+3804313900,Chestina,Chestina,ND,North Dakota,township,FALSE,38043,Kidder
+3804314420,Clear Lake,Clear Lake,ND,North Dakota,township,FALSE,38043,Kidder
+3804317020,Crown Hill,Crown Hill,ND,North Dakota,township,FALSE,38043,Kidder
+3804317220,Crystal Springs,Crystal Springs,ND,North Dakota,township,FALSE,38043,Kidder
+3804325100,Excelsior,Excelsior,ND,North Dakota,township,FALSE,38043,Kidder
+3804328620,Frettim,Frettim,ND,North Dakota,township,FALSE,38043,Kidder
+3804331780,Graf,Graf,ND,North Dakota,township,FALSE,38043,Kidder
+3804336580,Haynes,Haynes,ND,North Dakota,township,FALSE,38043,Kidder
+3804344180,Lake Williams,Lake Williams,ND,North Dakota,township,FALSE,38043,Kidder
+3804350260,Manning,Manning,ND,North Dakota,township,FALSE,38043,Kidder
+3804352420,Merkel,Merkel,ND,North Dakota,township,FALSE,38043,Kidder
+3804358260,Northwest,Northwest,ND,North Dakota,township,FALSE,38043,Kidder
+3804361220,Peace,Peace,ND,North Dakota,township,FALSE,38043,Kidder
+3804361980,Petersville,Petersville,ND,North Dakota,township,FALSE,38043,Kidder
+3804362100,Pettibone,Pettibone,ND,North Dakota,township,FALSE,38043,Kidder
+3804363140,Pleasant Hill,Pleasant Hill,ND,North Dakota,township,FALSE,38043,Kidder
+3804364940,Quinby,Quinby,ND,North Dakota,township,FALSE,38043,Kidder
+3804366220,Rexine,Rexine,ND,North Dakota,township,FALSE,38043,Kidder
+3804367220,Robinson,Robinson,ND,North Dakota,township,FALSE,38043,Kidder
+3804372860,Sibley,Sibley,ND,North Dakota,township,FALSE,38043,Kidder
+3804376060,Stewart,Stewart,ND,North Dakota,township,FALSE,38043,Kidder
+3804377940,Tanner,Tanner,ND,North Dakota,township,FALSE,38043,Kidder
+3804378020,Tappen,Tappen,ND,North Dakota,township,FALSE,38043,Kidder
+3804380180,Tuttle,Tuttle,ND,North Dakota,township,FALSE,38043,Kidder
+3804381140,Valley,Valley,ND,North Dakota,township,FALSE,38043,Kidder
+3804381820,Vernon,Vernon,ND,North Dakota,township,FALSE,38043,Kidder
+3804383100,Wallace,Wallace,ND,North Dakota,township,FALSE,38043,Kidder
+3804384260,Weiser,Weiser,ND,North Dakota,township,FALSE,38043,Kidder
+3804384980,Westford,Westford,ND,North Dakota,township,FALSE,38043,Kidder
+3804386100,Williams,Williams,ND,North Dakota,township,FALSE,38043,Kidder
+3804387460,Woodlawn,Woodlawn,ND,North Dakota,township,FALSE,38043,Kidder
+3804500660,Adrian,Adrian,ND,North Dakota,township,FALSE,38045,LaMoure
+3804504180,Badger,Badger,ND,North Dakota,township,FALSE,38045,LaMoure
+3804507420,Black Loam,Black Loam,ND,North Dakota,township,FALSE,38045,LaMoure
+3804507980,Bluebird,Bluebird,ND,North Dakota,township,FALSE,38045,LaMoure
+3804518420,Dean,Dean,ND,North Dakota,township,FALSE,38045,LaMoure
+3804530420,Gladstone,Gladstone,ND,North Dakota,township,FALSE,38045,LaMoure
+3804530540,Glen,Glen,ND,North Dakota,township,FALSE,38045,LaMoure
+3804530820,Glenmore,Glenmore,ND,North Dakota,township,FALSE,38045,LaMoure
+3804531100,Golden Glen,Golden Glen,ND,North Dakota,township,FALSE,38045,LaMoure
+3804532420,Grand Rapids,Grand Rapids,ND,North Dakota,township,FALSE,38045,LaMoure
+3804532540,Grandview,Grandview,ND,North Dakota,township,FALSE,38045,LaMoure
+3804533460,Greenville,Greenville,ND,North Dakota,township,FALSE,38045,LaMoure
+3804537300,Henrietta,Henrietta,ND,North Dakota,township,FALSE,38045,LaMoure
+3804542140,Kennison,Kennison,ND,North Dakota,township,FALSE,38045,LaMoure
+3804547180,Litchville,Litchville,ND,North Dakota,township,FALSE,38045,LaMoure
+3804552860,Mikkelson,Mikkelson,ND,North Dakota,township,FALSE,38045,LaMoure
+3804557300,Nora,Nora,ND,North Dakota,township,FALSE,38045,LaMoure
+3804557340,Norden,Norden,ND,North Dakota,township,FALSE,38045,LaMoure
+3804560420,Ovid,Ovid,ND,North Dakota,township,FALSE,38045,LaMoure
+3804561380,Pearl Lake,Pearl Lake,ND,North Dakota,township,FALSE,38045,LaMoure
+3804563500,Pomona View,Pomona View,ND,North Dakota,township,FALSE,38045,LaMoure
+3804564220,Prairie,Prairie,ND,North Dakota,township,FALSE,38045,LaMoure
+3804565260,Raney,Raney,ND,North Dakota,township,FALSE,38045,LaMoure
+3804565540,Ray,Ray,ND,North Dakota,township,FALSE,38045,LaMoure
+3804568060,Roscoe,Roscoe,ND,North Dakota,township,FALSE,38045,LaMoure
+3804569220,Russell,Russell,ND,North Dakota,township,FALSE,38045,LaMoure
+3804569420,Ryan,Ryan,ND,North Dakota,township,FALSE,38045,LaMoure
+3804570660,Saratoga,Saratoga,ND,North Dakota,township,FALSE,38045,LaMoure
+3804572460,Sheridan,Sheridan,ND,North Dakota,township,FALSE,38045,LaMoure
+3804577380,Swede,Swede,ND,North Dakota,township,FALSE,38045,LaMoure
+3804583380,Wano,Wano,ND,North Dakota,township,FALSE,38045,LaMoure
+3804586340,Willowbank,Willowbank,ND,North Dakota,township,FALSE,38045,LaMoure
+3804726500,Finn,Finn,ND,North Dakota,township,FALSE,38047,Logan
+3804730620,Glendale,Glendale,ND,North Dakota,township,FALSE,38047,Logan
+3804733940,Gutschmidt,Gutschmidt,ND,North Dakota,township,FALSE,38047,Logan
+3804734060,Haag,Haag,ND,North Dakota,township,FALSE,38047,Logan
+3804740620,Janke,Janke,ND,North Dakota,township,FALSE,38047,Logan
+3804765700,Red Lake,Red Lake,ND,North Dakota,township,FALSE,38047,Logan
+3804771580,Sealy,Sealy,ND,North Dakota,township,FALSE,38047,Logan
+3804902260,Anamoose,Anamoose,ND,North Dakota,township,FALSE,38049,McHenry
+3804904500,Balfour,Balfour,ND,North Dakota,township,FALSE,38049,McHenry
+3804904780,Bantry,Bantry,ND,North Dakota,township,FALSE,38049,McHenry
+3804906580,Berwick,Berwick,ND,North Dakota,township,FALSE,38049,McHenry
+3804907300,Bjornson,Bjornson,ND,North Dakota,township,FALSE,38049,McHenry
+3804909860,Brown,Brown,ND,North Dakota,township,FALSE,38049,McHenry
+3804916260,Cottonwood Lake,Cottonwood Lake,ND,North Dakota,township,FALSE,38049,McHenry
+3804918540,Deep River,Deep River,ND,North Dakota,township,FALSE,38049,McHenry
+3804918660,Deering,Deering,ND,North Dakota,township,FALSE,38049,McHenry
+3804919020,Denbigh,Denbigh,ND,North Dakota,township,FALSE,38049,McHenry
+3804922580,Egg Creek,Egg Creek,ND,North Dakota,township,FALSE,38049,McHenry
+3804925620,Falsen,Falsen,ND,North Dakota,township,FALSE,38049,McHenry
+3804930300,Gilmore,Gilmore,ND,North Dakota,township,FALSE,38049,McHenry
+3804932700,Granville,Granville,ND,North Dakota,township,FALSE,38049,McHenry
+3804933700,Grilley,Grilley,ND,North Dakota,township,FALSE,38049,McHenry
+3804937260,Hendrickson,Hendrickson,ND,North Dakota,township,FALSE,38049,McHenry
+3804941420,Karlsruhe,Karlsruhe,ND,North Dakota,township,FALSE,38049,McHenry
+3804943460,Kottke Valley,Kottke Valley,ND,North Dakota,township,FALSE,38049,McHenry
+3804943820,Lake George,Lake George,ND,North Dakota,township,FALSE,38049,McHenry
+3804943860,Lake Hester,Lake Hester,ND,North Dakota,township,FALSE,38049,McHenry
+3804944660,Land,Land,ND,North Dakota,township,FALSE,38049,McHenry
+3804945380,Layton,Layton,ND,North Dakota,township,FALSE,38049,McHenry
+3804945500,Lebanon,Lebanon,ND,North Dakota,township,FALSE,38049,McHenry
+3804947260,Little Deep,Little Deep,ND,North Dakota,township,FALSE,38049,McHenry
+3804951660,Meadow,Meadow,ND,North Dakota,township,FALSE,38049,McHenry
+3804954980,Mouse River,Mouse River,ND,North Dakota,township,FALSE,38049,McHenry
+3804956540,Newport,Newport,ND,North Dakota,township,FALSE,38049,McHenry
+3804957500,Normal,Normal,ND,North Dakota,township,FALSE,38049,McHenry
+3804958100,North Prairie,North Prairie,ND,North Dakota,township,FALSE,38049,McHenry
+3804958660,Norwich,Norwich,ND,North Dakota,township,FALSE,38049,McHenry
+3804959180,Odin,Odin,ND,North Dakota,township,FALSE,38049,McHenry
+3804959300,Olivia,Olivia,ND,North Dakota,township,FALSE,38049,McHenry
+3804964420,Pratt,Pratt,ND,North Dakota,township,FALSE,38049,McHenry
+3804966780,Riga,Riga,ND,North Dakota,township,FALSE,38049,McHenry
+3804968310,Rose Hill,Rose Hill,ND,North Dakota,township,FALSE,38049,McHenry
+3804968660,Round Lake,Round Lake,ND,North Dakota,township,FALSE,38049,McHenry
+3804970340,Saline,Saline,ND,North Dakota,township,FALSE,38049,McHenry
+3804971180,Schiller,Schiller,ND,North Dakota,township,FALSE,38049,McHenry
+3804975020,Spring Grove,Spring Grove,ND,North Dakota,township,FALSE,38049,McHenry
+3804976700,Strege,Strege,ND,North Dakota,township,FALSE,38049,McHenry
+3804981660,Velva,Velva,ND,North Dakota,township,FALSE,38049,McHenry
+3804982220,Villard,Villard,ND,North Dakota,township,FALSE,38049,McHenry
+3804982420,Voltaire,Voltaire,ND,North Dakota,township,FALSE,38049,McHenry
+3804982580,Wagar,Wagar,ND,North Dakota,township,FALSE,38049,McHenry
+3804986420,Willow Creek,Willow Creek,ND,North Dakota,township,FALSE,38049,McHenry
+3805167940,Roloff,Roloff,ND,North Dakota,township,FALSE,38051,McIntosh
+3805301140,Alex,Alex,ND,North Dakota,township,FALSE,38053,McKenzie
+3805302600,Antelope Creek,Antelope Creek,ND,North Dakota,township,FALSE,38053,McKenzie
+3805303260,Arnegard,Arnegard,ND,North Dakota,township,FALSE,38053,McKenzie
+3805308020,Blue Butte,Blue Butte,ND,North Dakota,township,FALSE,38053,McKenzie
+3805313540,Charbon,Charbon,ND,North Dakota,township,FALSE,38053,McKenzie
+3805323820,Elm Tree,Elm Tree,ND,North Dakota,township,FALSE,38053,McKenzie
+3805331900,Grail,Grail,ND,North Dakota,township,FALSE,38053,McKenzie
+3805336340,Hawkeye,Hawkeye,ND,North Dakota,township,FALSE,38053,McKenzie
+3805341580,Keene,Keene,ND,North Dakota,township,FALSE,38053,McKenzie
+3805365220,Randolph,Randolph,ND,North Dakota,township,FALSE,38053,McKenzie
+3805367140,Riverview,Riverview,ND,North Dakota,township,FALSE,38053,McKenzie
+3805373380,Sioux,Sioux,ND,North Dakota,township,FALSE,38053,McKenzie
+3805379520,Tri,Tri,ND,North Dakota,township,FALSE,38053,McKenzie
+3805380460,Twin Valley,Twin Valley,ND,North Dakota,township,FALSE,38053,McKenzie
+3805387820,Yellowstone,Yellowstone,ND,North Dakota,township,FALSE,38053,McKenzie
+3805502180,Amundsville,Amundsville,ND,North Dakota,township,FALSE,38055,McLean
+3805502340,Andrews,Andrews,ND,North Dakota,township,FALSE,38055,McLean
+3805503820,Aurena,Aurena,ND,North Dakota,township,FALSE,38055,McLean
+3805507500,Blackwater,Blackwater,ND,North Dakota,township,FALSE,38055,McLean
+3805511220,Butte,Butte,ND,North Dakota,township,FALSE,38055,McLean
+3805511420,Byersville,Byersville,ND,North Dakota,township,FALSE,38055,McLean
+3805516700,Cremerville,Cremerville,ND,North Dakota,township,FALSE,38055,McLean
+3805518580,Deepwater,Deepwater,ND,North Dakota,township,FALSE,38055,McLean
+3805519860,Dogden,Dogden,ND,North Dakota,township,FALSE,38055,McLean
+3805519980,Douglas,Douglas,ND,North Dakota,township,FALSE,38055,McLean
+3805529660,Gate,Gate,ND,North Dakota,township,FALSE,38055,McLean
+3805532940,Greatstone,Greatstone,ND,North Dakota,township,FALSE,38055,McLean
+3805538940,Horseshoe Valley,Horseshoe Valley,ND,North Dakota,township,FALSE,38055,McLean
+3805544220,Lake Williams,Lake Williams,ND,North Dakota,township,FALSE,38055,McLean
+3805547820,Longfellow,Longfellow,ND,North Dakota,township,FALSE,38055,McLean
+3805547940,Loquemont,Loquemont,ND,North Dakota,township,FALSE,38055,McLean
+3805549180,McGinnis,McGinnis,ND,North Dakota,township,FALSE,38055,McLean
+3805549860,Malcolm,Malcolm,ND,North Dakota,township,FALSE,38055,McLean
+3805551820,Medicine Hill,Medicine Hill,ND,North Dakota,township,FALSE,38055,McLean
+3805552380,Mercer,Mercer,ND,North Dakota,township,FALSE,38055,McLean
+3805560260,Otis,Otis,ND,North Dakota,township,FALSE,38055,McLean
+3805568260,Roseglen,Roseglen,ND,North Dakota,township,FALSE,38055,McLean
+3805568420,Rosemont,Rosemont,ND,North Dakota,township,FALSE,38055,McLean
+3805570060,St. Mary,St. Mary,ND,North Dakota,township,FALSE,38055,McLean
+3805573780,Snow,Snow,ND,North Dakota,township,FALSE,38055,McLean
+3805579980,Turtle Lake,Turtle Lake,ND,North Dakota,township,FALSE,38055,McLean
+3805582060,Victoria,Victoria,ND,North Dakota,township,FALSE,38055,McLean
+3805586940,Wise,Wise,ND,North Dakota,township,FALSE,38055,McLean
+3805912080,Captain's Landing,Captain's Landing,ND,North Dakota,township,FALSE,38059,Morton
+3806101380,Alger,Alger,ND,North Dakota,township,FALSE,38061,Mountrail
+3806103900,Austin,Austin,ND,North Dakota,township,FALSE,38061,Mountrail
+3806104700,Banner,Banner,ND,North Dakota,township,FALSE,38061,Mountrail
+3806106700,Bicker,Bicker,ND,North Dakota,township,FALSE,38061,Mountrail
+3806106800,Big Bend,Big Bend,ND,North Dakota,township,FALSE,38061,Mountrail
+3806109780,Brookbank,Brookbank,ND,North Dakota,township,FALSE,38061,Mountrail
+3806110860,Burke,Burke,ND,North Dakota,township,FALSE,38061,Mountrail
+3806114460,Clearwater,Clearwater,ND,North Dakota,township,FALSE,38061,Mountrail
+3806116220,Cottonwood,Cottonwood,ND,North Dakota,township,FALSE,38061,Mountrail
+3806116540,Crane Creek,Crane Creek,ND,North Dakota,township,FALSE,38061,Mountrail
+3806116980,Crowfoot,Crowfoot,ND,North Dakota,township,FALSE,38061,Mountrail
+3806118460,Debing,Debing,ND,North Dakota,township,FALSE,38061,Mountrail
+3806122500,Egan,Egan,ND,North Dakota,township,FALSE,38061,Mountrail
+3806126060,Fertile,Fertile,ND,North Dakota,township,FALSE,38061,Mountrail
+3806139180,Howie,Howie,ND,North Dakota,township,FALSE,38061,Mountrail
+3806139740,Idaho,Idaho,ND,North Dakota,township,FALSE,38061,Mountrail
+3806140500,James Hill,James Hill,ND,North Dakota,township,FALSE,38061,Mountrail
+3806142620,Kickapoo,Kickapoo,ND,North Dakota,township,FALSE,38061,Mountrail
+3806143220,Knife River,Knife River,ND,North Dakota,township,FALSE,38061,Mountrail
+3806146340,Liberty,Liberty,ND,North Dakota,township,FALSE,38061,Mountrail
+3806148220,Lostwood,Lostwood,ND,North Dakota,township,FALSE,38061,Mountrail
+3806148340,Lowland,Lowland,ND,North Dakota,township,FALSE,38061,Mountrail
+3806148860,McAlmond,McAlmond,ND,North Dakota,township,FALSE,38061,Mountrail
+3806149140,McGahan,McGahan,ND,North Dakota,township,FALSE,38061,Mountrail
+3806150180,Manitou,Manitou,ND,North Dakota,township,FALSE,38061,Mountrail
+3806153700,Model,Model,ND,North Dakota,township,FALSE,38061,Mountrail
+3806154860,Mountrail,Mountrail,ND,North Dakota,township,FALSE,38061,Mountrail
+3806155300,Myrtle,Myrtle,ND,North Dakota,township,FALSE,38061,Mountrail
+3806158820,Oakland,Oakland,ND,North Dakota,township,FALSE,38061,Mountrail
+3806159940,Osborn,Osborn,ND,North Dakota,township,FALSE,38061,Mountrail
+3806160060,Osloe,Osloe,ND,North Dakota,township,FALSE,38061,Mountrail
+3806160660,Palermo,Palermo,ND,North Dakota,township,FALSE,38061,Mountrail
+3806160980,Parshall,Parshall,ND,North Dakota,township,FALSE,38061,Mountrail
+3806163020,Plaza,Plaza,ND,North Dakota,township,FALSE,38061,Mountrail
+3806164100,Powers,Powers,ND,North Dakota,township,FALSE,38061,Mountrail
+3806164180,Powers Lake,Powers Lake,ND,North Dakota,township,FALSE,38061,Mountrail
+3806164900,Purcell,Purcell,ND,North Dakota,township,FALSE,38061,Mountrail
+3806165420,Rat Lake,Rat Lake,ND,North Dakota,township,FALSE,38061,Mountrail
+3806165740,Redmond,Redmond,ND,North Dakota,township,FALSE,38061,Mountrail
+3806168580,Ross,Ross,ND,North Dakota,township,FALSE,38061,Mountrail
+3806172220,Shell,Shell,ND,North Dakota,township,FALSE,38061,Mountrail
+3806173020,Sidonia,Sidonia,ND,North Dakota,township,FALSE,38061,Mountrail
+3806173060,Sikes,Sikes,ND,North Dakota,township,FALSE,38061,Mountrail
+3806173980,Sorkness,Sorkness,ND,North Dakota,township,FALSE,38061,Mountrail
+3806174860,Spring Coulee,Spring Coulee,ND,North Dakota,township,FALSE,38061,Mountrail
+3806175740,Stave,Stave,ND,North Dakota,township,FALSE,38061,Mountrail
+3806181420,Van Hook,Van Hook,ND,North Dakota,township,FALSE,38061,Mountrail
+3806184020,Wayzetta,Wayzetta,ND,North Dakota,township,FALSE,38061,Mountrail
+3806185580,White Earth,White Earth,ND,North Dakota,township,FALSE,38061,Mountrail
+3806300580,Adler,Adler,ND,North Dakota,township,FALSE,38063,Nelson
+3806306220,Bergen,Bergen,ND,North Dakota,township,FALSE,38063,Nelson
+3806313260,Central,Central,ND,North Dakota,township,FALSE,38063,Nelson
+3806314180,Clara,Clara,ND,North Dakota,township,FALSE,38063,Nelson
+3806317660,Dahlen,Dahlen,ND,North Dakota,township,FALSE,38063,Nelson
+3806318300,Dayton,Dayton,ND,North Dakota,township,FALSE,38063,Nelson
+3806319780,Dodds,Dodds,ND,North Dakota,township,FALSE,38063,Nelson
+3806324500,Enterprise,Enterprise,ND,North Dakota,township,FALSE,38063,Nelson
+3806326220,Field,Field,ND,North Dakota,township,FALSE,38063,Nelson
+3806327020,Forde,Forde,ND,North Dakota,township,FALSE,38063,Nelson
+3806334780,Hamlin,Hamlin,ND,North Dakota,township,FALSE,38063,Nelson
+3806339820,Illinois,Illinois,ND,North Dakota,township,FALSE,38063,Nelson
+3806344340,Lakota,Lakota,ND,North Dakota,township,FALSE,38063,Nelson
+3806345540,Lee,Lee,ND,North Dakota,township,FALSE,38063,Nelson
+3806346140,Leval,Leval,ND,North Dakota,township,FALSE,38063,Nelson
+3806352140,Melvin,Melvin,ND,North Dakota,township,FALSE,38063,Nelson
+3806352640,Michigan,Michigan,ND,North Dakota,township,FALSE,38063,Nelson
+3806355460,Nash,Nash,ND,North Dakota,township,FALSE,38063,Nelson
+3806355860,Nesheim,Nesheim,ND,North Dakota,township,FALSE,38063,Nelson
+3806359580,Ora,Ora,ND,North Dakota,township,FALSE,38063,Nelson
+3806359900,Osago,Osago,ND,North Dakota,township,FALSE,38063,Nelson
+3806361900,Petersburg,Petersburg,ND,North Dakota,township,FALSE,38063,Nelson
+3806368820,Rubin,Rubin,ND,North Dakota,township,FALSE,38063,Nelson
+3806368900,Rugh,Rugh,ND,North Dakota,township,FALSE,38063,Nelson
+3806370820,Sarnia,Sarnia,ND,North Dakota,township,FALSE,38063,Nelson
+3806383340,Wamduska,Wamduska,ND,North Dakota,township,FALSE,38063,Nelson
+3806386140,Williams,Williams,ND,North Dakota,township,FALSE,38063,Nelson
+3806700700,Advance,Advance,ND,North Dakota,township,FALSE,38067,Pembina
+3806700900,Akra,Akra,ND,North Dakota,township,FALSE,38067,Pembina
+3806705300,Bathgate,Bathgate,ND,North Dakota,township,FALSE,38067,Pembina
+3806705580,Beaulieu,Beaulieu,ND,North Dakota,township,FALSE,38067,Pembina
+3806712180,Carlisle,Carlisle,ND,North Dakota,township,FALSE,38067,Pembina
+3806712980,Cavalier,Cavalier,ND,North Dakota,township,FALSE,38067,Pembina
+3806717100,Crystal,Crystal,ND,North Dakota,township,FALSE,38067,Pembina
+3806720380,Drayton,Drayton,ND,North Dakota,township,FALSE,38067,Pembina
+3806723900,Elora,Elora,ND,North Dakota,township,FALSE,38067,Pembina
+3806725980,Felson,Felson,ND,North Dakota,township,FALSE,38067,Pembina
+3806729140,Gardar,Gardar,ND,North Dakota,township,FALSE,38067,Pembina
+3806734660,Hamilton,Hamilton,ND,North Dakota,township,FALSE,38067,Pembina
+3806741020,Joliette,Joliette,ND,North Dakota,township,FALSE,38067,Pembina
+3806744580,La Moure,La Moure,ND,North Dakota,township,FALSE,38067,Pembina
+3806746660,Lincoln,Lincoln,ND,North Dakota,township,FALSE,38067,Pembina
+3806747460,Lodema,Lodema,ND,North Dakota,township,FALSE,38067,Pembina
+3806752780,Midland,Midland,ND,North Dakota,township,FALSE,38067,Pembina
+3806755660,Neche,Neche,ND,North Dakota,township,FALSE,38067,Pembina
+3806760820,Park,Park,ND,North Dakota,township,FALSE,38067,Pembina
+3806761620,Pembina,Pembina,ND,North Dakota,township,FALSE,38067,Pembina
+3806770020,St. Joseph,St. Joseph,ND,North Dakota,township,FALSE,38067,Pembina
+3806770300,St. Thomas,St. Thomas,ND,North Dakota,township,FALSE,38067,Pembina
+3806778620,Thingvalla,Thingvalla,ND,North Dakota,township,FALSE,38067,Pembina
+3806783020,Walhalla,Walhalla,ND,North Dakota,township,FALSE,38067,Pembina
+3806901320,Alexanter,Alexanter,ND,North Dakota,township,FALSE,38069,Pierce
+3806902620,Antelope Lake,Antelope Lake,ND,North Dakota,township,FALSE,38069,Pierce
+3806904620,Balta,Balta,ND,North Dakota,township,FALSE,38069,Pierce
+3806923300,Elling,Elling,ND,North Dakota,township,FALSE,38069,Pierce
+3806923940,Elverum,Elverum,ND,North Dakota,township,FALSE,38069,Pierce
+3806934140,Hagel,Hagel,ND,North Dakota,township,FALSE,38069,Pierce
+3806940700,Jefferson,Jefferson,ND,North Dakota,township,FALSE,38069,Pierce
+3806952580,Meyer,Meyer,ND,North Dakota,township,FALSE,38069,Pierce
+3806955900,Ness,Ness,ND,North Dakota,township,FALSE,38069,Pierce
+3806966060,Reno Valley,Reno Valley,ND,North Dakota,township,FALSE,38069,Pierce
+3806968980,Rush Lake,Rush Lake,ND,North Dakota,township,FALSE,38069,Pierce
+3806979220,Torgerson,Torgerson,ND,North Dakota,township,FALSE,38069,Pierce
+3806979780,Truman,Truman,ND,North Dakota,township,FALSE,38069,Pierce
+3806980100,Tuscarora,Tuscarora,ND,North Dakota,township,FALSE,38069,Pierce
+3806985460,White,White,ND,North Dakota,township,FALSE,38069,Pierce
+3807105140,Bartlett,Bartlett,ND,North Dakota,township,FALSE,38071,Ramsey
+3807112900,Cato,Cato,ND,North Dakota,township,FALSE,38071,Ramsey
+3807113380,Chain Lakes,Chain Lakes,ND,North Dakota,township,FALSE,38071,Ramsey
+3807116340,Coulee,Coulee,ND,North Dakota,township,FALSE,38071,Ramsey
+3807116660,Creel,Creel,ND,North Dakota,township,FALSE,38071,Ramsey
+3807118740,De Groat,De Groat,ND,North Dakota,township,FALSE,38071,Ramsey
+3807120620,Dry Lake,Dry Lake,ND,North Dakota,township,FALSE,38071,Ramsey
+3807125660,Fancher,Fancher,ND,North Dakota,township,FALSE,38071,Ramsey
+3807128580,Freshwater,Freshwater,ND,North Dakota,township,FALSE,38071,Ramsey
+3807132260,Grand Harbor,Grand Harbor,ND,North Dakota,township,FALSE,38071,Ramsey
+3807134820,Hammer,Hammer,ND,North Dakota,township,FALSE,38071,Ramsey
+3807135300,Harding,Harding,ND,North Dakota,township,FALSE,38071,Ramsey
+3807138020,Highland Center,Highland Center,ND,North Dakota,township,FALSE,38071,Ramsey
+3807138840,Hope,Hope,ND,North Dakota,township,FALSE,38071,Ramsey
+3807143100,Klingstrup,Klingstrup,ND,North Dakota,township,FALSE,38071,Ramsey
+3807145340,Lawton,Lawton,ND,North Dakota,township,FALSE,38071,Ramsey
+3807146620,Lillehoff,Lillehoff,ND,North Dakota,township,FALSE,38071,Ramsey
+3807153260,Minnewaukan,Minnewaukan,ND,North Dakota,township,FALSE,38071,Ramsey
+3807154420,Morris,Morris,ND,North Dakota,township,FALSE,38071,Ramsey
+3807155980,Newbre,Newbre,ND,North Dakota,township,FALSE,38071,Ramsey
+3807156380,Newland,Newland,ND,North Dakota,township,FALSE,38071,Ramsey
+3807157260,Noonan,Noonan,ND,North Dakota,township,FALSE,38071,Ramsey
+3807157722,North Creel,North Creel,ND,North Dakota,township,FALSE,38071,Ramsey
+3807157780,Northfield,Northfield,ND,North Dakota,township,FALSE,38071,Ramsey
+3807159140,Odessa,Odessa,ND,North Dakota,township,FALSE,38071,Ramsey
+3807159460,Ontario,Ontario,ND,North Dakota,township,FALSE,38071,Ramsey
+3807160340,Overland,Overland,ND,North Dakota,township,FALSE,38071,Ramsey
+3807161500,Pelican,Pelican,ND,North Dakota,township,FALSE,38071,Ramsey
+3807163680,Poplar Grove,Poplar Grove,ND,North Dakota,township,FALSE,38071,Ramsey
+3807164740,Prospect,Prospect,ND,North Dakota,township,FALSE,38071,Ramsey
+3807168780,Royal,Royal,ND,North Dakota,township,FALSE,38071,Ramsey
+3807174280,South Minnewaukan,South Minnewaukan,ND,North Dakota,township,FALSE,38071,Ramsey
+3807175980,Stevens,Stevens,ND,North Dakota,township,FALSE,38071,Ramsey
+3807176860,Sullivan,Sullivan,ND,North Dakota,township,FALSE,38071,Ramsey
+3807179580,Triumph,Triumph,ND,North Dakota,township,FALSE,38071,Ramsey
+3807184180,Webster,Webster,ND,North Dakota,township,FALSE,38071,Ramsey
+3807301460,Aliceton,Aliceton,ND,North Dakota,township,FALSE,38073,Ransom
+3807301540,Alleghany,Alleghany,ND,North Dakota,township,FALSE,38073,Ransom
+3807304420,Bale,Bale,ND,North Dakota,township,FALSE,38073,Ransom
+3807306820,Big Bend,Big Bend,ND,North Dakota,township,FALSE,38073,Ransom
+3807312580,Casey,Casey,ND,North Dakota,township,FALSE,38073,Ransom
+3807315060,Coburn,Coburn,ND,North Dakota,township,FALSE,38073,Ransom
+3807323380,Elliott,Elliott,ND,North Dakota,township,FALSE,38073,Ransom
+3807327620,Fort Ransom,Fort Ransom,ND,North Dakota,township,FALSE,38073,Ransom
+3807333180,Greene,Greene,ND,North Dakota,township,FALSE,38073,Ransom
+3807335180,Hanson,Hanson,ND,North Dakota,township,FALSE,38073,Ransom
+3807340300,Island Park,Island Park,ND,North Dakota,township,FALSE,38073,Ransom
+3807340340,Isley,Isley,ND,North Dakota,township,FALSE,38073,Ransom
+3807346380,Liberty,Liberty,ND,North Dakota,township,FALSE,38073,Ransom
+3807354180,Moore,Moore,ND,North Dakota,township,FALSE,38073,Ransom
+3807357900,Northland,Northland,ND,North Dakota,township,FALSE,38073,Ransom
+3807360460,Owego,Owego,ND,North Dakota,township,FALSE,38073,Ransom
+3807364500,Preston,Preston,ND,North Dakota,township,FALSE,38073,Ransom
+3807368380,Rosemeade,Rosemeade,ND,North Dakota,township,FALSE,38073,Ransom
+3807370460,Sandoun,Sandoun,ND,North Dakota,township,FALSE,38073,Ransom
+3807371460,Scoville,Scoville,ND,North Dakota,township,FALSE,38073,Ransom
+3807372300,Shenford,Shenford,ND,North Dakota,township,FALSE,38073,Ransom
+3807374940,Springer,Springer,ND,North Dakota,township,FALSE,38073,Ransom
+3807377540,Sydna,Sydna,ND,North Dakota,township,FALSE,38073,Ransom
+3807379860,Tuller,Tuller,ND,North Dakota,township,FALSE,38073,Ransom
+3807509100,Brandon,Brandon,ND,North Dakota,township,FALSE,38075,Renville
+3807511620,Callahan,Callahan,ND,North Dakota,township,FALSE,38075,Renville
+3807514260,Clay,Clay,ND,North Dakota,township,FALSE,38075,Renville
+3807515380,Colquhoun,Colquhoun,ND,North Dakota,township,FALSE,38075,Renville
+3807522100,Eden Valley,Eden Valley,ND,North Dakota,township,FALSE,38075,Renville
+3807524460,Ensign,Ensign,ND,North Dakota,township,FALSE,38075,Renville
+3807525140,Fairbanks,Fairbanks,ND,North Dakota,township,FALSE,38075,Renville
+3807532780,Grassland,Grassland,ND,North Dakota,township,FALSE,38075,Renville
+3807533740,Grover,Grover,ND,North Dakota,township,FALSE,38075,Renville
+3807534580,Hamerly,Hamerly,ND,North Dakota,township,FALSE,38075,Renville
+3807534700,Hamlet,Hamlet,ND,North Dakota,township,FALSE,38075,Renville
+3807539620,Hurley,Hurley,ND,North Dakota,township,FALSE,38075,Renville
+3807540380,Ivanhoe,Ivanhoe,ND,North Dakota,township,FALSE,38075,Renville
+3807547420,Lockwood,Lockwood,ND,North Dakota,township,FALSE,38075,Renville
+3807549460,McKinney,McKinney,ND,North Dakota,township,FALSE,38075,Renville
+3807555180,Muskego,Muskego,ND,North Dakota,township,FALSE,38075,Renville
+3807562900,Plain,Plain,ND,North Dakota,township,FALSE,38075,Renville
+3807564460,Prescott,Prescott,ND,North Dakota,township,FALSE,38075,Renville
+3807564820,Prosperity,Prosperity,ND,North Dakota,township,FALSE,38075,Renville
+3807567380,Rockford,Rockford,ND,North Dakota,township,FALSE,38075,Renville
+3807568020,Roosevelt,Roosevelt,ND,North Dakota,township,FALSE,38075,Renville
+3807575180,Stafford,Stafford,ND,North Dakota,township,FALSE,38075,Renville
+3807581300,Van Buren,Van Buren,ND,North Dakota,township,FALSE,38075,Renville
+3807585500,White Ash,White Ash,ND,North Dakota,township,FALSE,38075,Renville
+3807700140,Abercrombie,Abercrombie,ND,North Dakota,township,FALSE,38077,Richland
+3807702540,Antelope,Antelope,ND,North Dakota,township,FALSE,38077,Richland
+3807704980,Barney,Barney,ND,North Dakota,township,FALSE,38077,Richland
+3807705060,Barrie,Barrie,ND,North Dakota,township,FALSE,38077,Richland
+3807705860,Belford,Belford,ND,North Dakota,township,FALSE,38077,Richland
+3807709020,Brandenburg,Brandenburg,ND,North Dakota,township,FALSE,38077,Richland
+3807709340,Brightwood,Brightwood,ND,North Dakota,township,FALSE,38077,Richland
+3807713220,Center,Center,ND,North Dakota,township,FALSE,38077,Richland
+3807715220,Colfax,Colfax,ND,North Dakota,township,FALSE,38077,Richland
+3807717980,Danton,Danton,ND,North Dakota,township,FALSE,38077,Richland
+3807719380,Devillo,Devillo,ND,North Dakota,township,FALSE,38077,Richland
+3807719540,Dexter,Dexter,ND,North Dakota,township,FALSE,38077,Richland
+3807720740,Duerr,Duerr,ND,North Dakota,township,FALSE,38077,Richland
+3807721260,Dwight,Dwight,ND,North Dakota,township,FALSE,38077,Richland
+3807721300,Eagle,Eagle,ND,North Dakota,township,FALSE,38077,Richland
+3807723620,Elma,Elma,ND,North Dakota,township,FALSE,38077,Richland
+3807725340,Fairmount,Fairmount,ND,North Dakota,township,FALSE,38077,Richland
+3807728500,Freeman,Freeman,ND,North Dakota,township,FALSE,38077,Richland
+3807729060,Garborg,Garborg,ND,North Dakota,township,FALSE,38077,Richland
+3807732620,Grant,Grant,ND,North Dakota,township,FALSE,38077,Richland
+3807733140,Greendale,Greendale,ND,North Dakota,township,FALSE,38077,Richland
+3807737140,Helendale,Helendale,ND,North Dakota,township,FALSE,38077,Richland
+3807738660,Homestead,Homestead,ND,North Dakota,township,FALSE,38077,Richland
+3807739700,Ibsen,Ibsen,ND,North Dakota,township,FALSE,38077,Richland
+3807744500,LaMars,LaMars,ND,North Dakota,township,FALSE,38077,Richland
+3807746420,Liberty Grove,Liberty Grove,ND,North Dakota,township,FALSE,38077,Richland
+3807754260,Mooreton,Mooreton,ND,North Dakota,township,FALSE,38077,Richland
+3807754340,Moran,Moran,ND,North Dakota,township,FALSE,38077,Richland
+3807755340,Nansen,Nansen,ND,North Dakota,township,FALSE,38077,Richland
+3807772620,Sheyenne,Sheyenne,ND,North Dakota,township,FALSE,38077,Richland
+3807776940,Summit,Summit,ND,North Dakota,township,FALSE,38077,Richland
+3807782140,Viking,Viking,ND,North Dakota,township,FALSE,38077,Richland
+3807782820,Walcott,Walcott,ND,North Dakota,township,FALSE,38077,Richland
+3807782900,Waldo,Waldo,ND,North Dakota,township,FALSE,38077,Richland
+3807784700,West End,West End,ND,North Dakota,township,FALSE,38077,Richland
+3807787780,Wyndmere,Wyndmere,ND,North Dakota,township,FALSE,38077,Richland
+3807943340,Kohlmeier,Kohlmeier,ND,North Dakota,township,FALSE,38079,Rolette
+3807972260,Shell Valley,Shell Valley,ND,North Dakota,township,FALSE,38079,Rolette
+3807974340,South Valley,South Valley,ND,North Dakota,township,FALSE,38079,Rolette
+3808108620,Bowen,Bowen,ND,North Dakota,township,FALSE,38081,Sargent
+3808108980,Brampton,Brampton,ND,North Dakota,township,FALSE,38081,Sargent
+3808119180,Denver,Denver,ND,North Dakota,township,FALSE,38081,Sargent
+3808120820,Dunbar,Dunbar,ND,North Dakota,township,FALSE,38081,Sargent
+3808127300,Forman,Forman,ND,North Dakota,township,FALSE,38081,Sargent
+3808134300,Hall,Hall,ND,North Dakota,township,FALSE,38081,Sargent
+3808135420,Harlem,Harlem,ND,North Dakota,township,FALSE,38081,Sargent
+3808137500,Herman,Herman,ND,North Dakota,township,FALSE,38081,Sargent
+3808140460,Jackson,Jackson,ND,North Dakota,township,FALSE,38081,Sargent
+3808142860,Kingston,Kingston,ND,North Dakota,township,FALSE,38081,Sargent
+3808150660,Marboe,Marboe,ND,North Dakota,township,FALSE,38081,Sargent
+3808152980,Milnor,Milnor,ND,North Dakota,township,FALSE,38081,Sargent
+3808165340,Ransom,Ransom,ND,North Dakota,township,FALSE,38081,Sargent
+3808169380,Rutland,Rutland,ND,North Dakota,township,FALSE,38081,Sargent
+3808170740,Sargent,Sargent,ND,North Dakota,township,FALSE,38081,Sargent
+3808172780,Shuman,Shuman,ND,North Dakota,township,FALSE,38081,Sargent
+3808174460,Southwest,Southwest,ND,North Dakota,township,FALSE,38081,Sargent
+3808178140,Taylor,Taylor,ND,North Dakota,township,FALSE,38081,Sargent
+3808178500,Tewaukon,Tewaukon,ND,North Dakota,township,FALSE,38081,Sargent
+3808181780,Verner,Verner,ND,North Dakota,township,FALSE,38081,Sargent
+3808182340,Vivian,Vivian,ND,North Dakota,township,FALSE,38081,Sargent
+3808184100,Weber,Weber,ND,North Dakota,township,FALSE,38081,Sargent
+3808185740,Whitestone Hill,Whitestone Hill,ND,North Dakota,township,FALSE,38081,Sargent
+3808186060,Willey,Willey,ND,North Dakota,township,FALSE,38081,Sargent
+3808306340,Berlin,Berlin,ND,North Dakota,township,FALSE,38083,Sheridan
+3808308300,Boone,Boone,ND,North Dakota,township,FALSE,38083,Sheridan
+3808319100,Denhoff,Denhoff,ND,North Dakota,township,FALSE,38083,Sheridan
+3808322220,Edgemont,Edgemont,ND,North Dakota,township,FALSE,38083,Sheridan
+3808325420,Fairview,Fairview,ND,North Dakota,township,FALSE,38083,Sheridan
+3808337980,Highland,Highland,ND,North Dakota,township,FALSE,38083,Sheridan
+3808346700,Lincoln Dale,Lincoln Dale,ND,North Dakota,township,FALSE,38083,Sheridan
+3808349060,McClusky,McClusky,ND,North Dakota,township,FALSE,38083,Sheridan
+3808351100,Martin,Martin,ND,North Dakota,township,FALSE,38083,Sheridan
+3808351350,Mauch,Mauch,ND,North Dakota,township,FALSE,38083,Sheridan
+3808356265,New Germantown/Schiller,New Germantown/Schiller,ND,North Dakota,township,FALSE,38083,Sheridan
+3808364715,Prophets,Prophets,ND,North Dakota,township,FALSE,38083,Sheridan
+3808368470,Rosenfield,Rosenfield,ND,North Dakota,township,FALSE,38083,Sheridan
+3808374600,Sperry/Goodrich,Sperry/Goodrich,ND,North Dakota,township,FALSE,38083,Sheridan
+3808376540,Strassburg,Strassburg,ND,North Dakota,township,FALSE,38083,Sheridan
+3808552300,Menz,Menz,ND,North Dakota,township,FALSE,38085,Sioux
+3808710220,Bucklin,Bucklin,ND,North Dakota,township,FALSE,38087,Slope
+3808712420,Carroll,Carroll,ND,North Dakota,township,FALSE,38087,Slope
+3808712620,Cash,Cash,ND,North Dakota,township,FALSE,38087,Slope
+3808713140,Cedar Creek,Cedar Creek,ND,North Dakota,township,FALSE,38087,Slope
+3808715740,Connor,Connor,ND,North Dakota,township,FALSE,38087,Slope
+3808716620,Crawford,Crawford,ND,North Dakota,township,FALSE,38087,Slope
+3808735620,Harper,Harper,ND,North Dakota,township,FALSE,38087,Slope
+3808739300,Hughes,Hughes,ND,North Dakota,township,FALSE,38087,Slope
+3808739420,Hume,Hume,ND,North Dakota,township,FALSE,38087,Slope
+3808753100,Mineral Springs,Mineral Springs,ND,North Dakota,township,FALSE,38087,Slope
+3808754140,Moord,Moord,ND,North Dakota,township,FALSE,38087,Slope
+3808754700,Mound,Mound,ND,North Dakota,township,FALSE,38087,Slope
+3808761260,Peaceful Valley,Peaceful Valley,ND,North Dakota,township,FALSE,38087,Slope
+3808765060,Rainy Butte,Rainy Butte,ND,North Dakota,township,FALSE,38087,Slope
+3808766620,Richland Center,Richland Center,ND,North Dakota,township,FALSE,38087,Slope
+3808770420,Sand Creek,Sand Creek,ND,North Dakota,township,FALSE,38087,Slope
+3808772100,Sheets,Sheets,ND,North Dakota,township,FALSE,38087,Slope
+3808785620,White Lake,White Lake,ND,North Dakota,township,FALSE,38087,Slope
+3808787340,Woodberry,Woodberry,ND,North Dakota,township,FALSE,38087,Slope
+3809105660,Beaver Creek,Beaver Creek,ND,North Dakota,township,FALSE,38091,Steele
+3809109620,Broadlawn,Broadlawn,ND,North Dakota,township,FALSE,38091,Steele
+3809112220,Carpenter,Carpenter,ND,North Dakota,township,FALSE,38091,Steele
+3809115340,Colgate,Colgate,ND,North Dakota,township,FALSE,38091,Steele
+3809121740,Easton,Easton,ND,North Dakota,township,FALSE,38091,Steele
+3809122060,Edendale,Edendale,ND,North Dakota,township,FALSE,38091,Steele
+3809124340,Enger,Enger,ND,North Dakota,township,FALSE,38091,Steele
+3809126460,Finley,Finley,ND,North Dakota,township,FALSE,38091,Steele
+3809128140,Franklin,Franklin,ND,North Dakota,township,FALSE,38091,Steele
+3809131140,Golden Lake,Golden Lake,ND,North Dakota,township,FALSE,38091,Steele
+3809133420,Greenview,Greenview,ND,North Dakota,township,FALSE,38091,Steele
+3809139340,Hugo,Hugo,ND,North Dakota,township,FALSE,38091,Steele
+3809152020,Melrose,Melrose,ND,North Dakota,township,FALSE,38091,Steele
+3809156060,Newburgh,Newburgh,ND,North Dakota,township,FALSE,38091,Steele
+3809164660,Primrose,Primrose,ND,North Dakota,township,FALSE,38091,Steele
+3809167100,Riverside,Riverside,ND,North Dakota,township,FALSE,38091,Steele
+3809171980,Sharon,Sharon,ND,North Dakota,township,FALSE,38091,Steele
+3809172420,Sherbrooke,Sherbrooke,ND,North Dakota,township,FALSE,38091,Steele
+3809184940,Westfield,Westfield,ND,North Dakota,township,FALSE,38091,Steele
+3809186460,Willow Lake,Willow Lake,ND,North Dakota,township,FALSE,38091,Steele
+3809301260,Alexander,Alexander,ND,North Dakota,township,FALSE,38093,Stutsman
+3809303500,Ashland,Ashland,ND,North Dakota,township,FALSE,38093,Stutsman
+3809307740,Bloom,Bloom,ND,North Dakota,township,FALSE,38093,Stutsman
+3809307780,Bloomenfield,Bloomenfield,ND,North Dakota,township,FALSE,38093,Stutsman
+3809310100,Buchanan,Buchanan,ND,North Dakota,township,FALSE,38093,Stutsman
+3809313940,Chicago,Chicago,ND,North Dakota,township,FALSE,38093,Stutsman
+3809315700,Conklin,Conklin,ND,North Dakota,township,FALSE,38093,Stutsman
+3809316020,Corinne,Corinne,ND,North Dakota,township,FALSE,38093,Stutsman
+3809316140,Corwin,Corwin,ND,North Dakota,township,FALSE,38093,Stutsman
+3809316420,Courtenay,Courtenay,ND,North Dakota,township,FALSE,38093,Stutsman
+3809317460,Cusator,Cusator,ND,North Dakota,township,FALSE,38093,Stutsman
+3809318700,Deer Lake,Deer Lake,ND,North Dakota,township,FALSE,38093,Stutsman
+3809321140,Durham,Durham,ND,North Dakota,township,FALSE,38093,Stutsman
+3809322420,Edmunds,Edmunds,ND,North Dakota,township,FALSE,38093,Stutsman
+3809322940,Eldridge,Eldridge,ND,North Dakota,township,FALSE,38093,Stutsman
+3809326740,Flint,Flint,ND,North Dakota,township,FALSE,38093,Stutsman
+3809328700,Fried,Fried,ND,North Dakota,township,FALSE,38093,Stutsman
+3809329860,Gerber,Gerber,ND,North Dakota,township,FALSE,38093,Stutsman
+3809329940,Germania,Germania,ND,North Dakota,township,FALSE,38093,Stutsman
+3809330380,Glacier,Glacier,ND,North Dakota,township,FALSE,38093,Stutsman
+3809332860,Gray,Gray,ND,North Dakota,township,FALSE,38093,Stutsman
+3809333660,Griffin,Griffin,ND,North Dakota,township,FALSE,38093,Stutsman
+3809337820,Hidden,Hidden,ND,North Dakota,township,FALSE,38093,Stutsman
+3809338620,Homer,Homer,ND,North Dakota,township,FALSE,38093,Stutsman
+3809340100,Iosco,Iosco,ND,North Dakota,township,FALSE,38093,Stutsman
+3809340780,Jim River Valley,Jim River Valley,ND,North Dakota,township,FALSE,38093,Stutsman
+3809342220,Kensal,Kensal,ND,North Dakota,township,FALSE,38093,Stutsman
+3809345940,Lenton,Lenton,ND,North Dakota,township,FALSE,38093,Stutsman
+3809347060,Lippert,Lippert,ND,North Dakota,township,FALSE,38093,Stutsman
+3809348300,Lowery,Lowery,ND,North Dakota,township,FALSE,38093,Stutsman
+3809348740,Lyon,Lyon,ND,North Dakota,township,FALSE,38093,Stutsman
+3809350300,Manns,Manns,ND,North Dakota,township,FALSE,38093,Stutsman
+3809351020,Marstonmoor,Marstonmoor,ND,North Dakota,township,FALSE,38093,Stutsman
+3809352820,Midway,Midway,ND,North Dakota,township,FALSE,38093,Stutsman
+3809354020,Montpelier,Montpelier,ND,North Dakota,township,FALSE,38093,Stutsman
+3809354100,Moon Lake,Moon Lake,ND,North Dakota,township,FALSE,38093,Stutsman
+3809356100,Newbury,Newbury,ND,North Dakota,township,FALSE,38093,Stutsman
+3809357060,Nogosek,Nogosek,ND,North Dakota,township,FALSE,38093,Stutsman
+3809360780,Paris,Paris,ND,North Dakota,township,FALSE,38093,Stutsman
+3809361940,Peterson,Peterson,ND,North Dakota,township,FALSE,38093,Stutsman
+3809362660,Pingree,Pingree,ND,North Dakota,township,FALSE,38093,Stutsman
+3809362740,Pipestem Valley,Pipestem Valley,ND,North Dakota,township,FALSE,38093,Stutsman
+3809362940,Plainview,Plainview,ND,North Dakota,township,FALSE,38093,Stutsman
+3809368100,Rose,Rose,ND,North Dakota,township,FALSE,38093,Stutsman
+3809368740,Round Top,Round Top,ND,North Dakota,township,FALSE,38093,Stutsman
+3809370180,St. Paul,St. Paul,ND,North Dakota,township,FALSE,38093,Stutsman
+3809371860,Severn,Severn,ND,North Dakota,township,FALSE,38093,Stutsman
+3809371900,Sharlow,Sharlow,ND,North Dakota,township,FALSE,38093,Stutsman
+3809373340,Sinclair,Sinclair,ND,North Dakota,township,FALSE,38093,Stutsman
+3809374700,Spiritwood,Spiritwood,ND,North Dakota,township,FALSE,38093,Stutsman
+3809376180,Stirton,Stirton,ND,North Dakota,township,FALSE,38093,Stutsman
+3809376660,Streeter,Streeter,ND,North Dakota,township,FALSE,38093,Stutsman
+3809376780,Strong,Strong,ND,North Dakota,township,FALSE,38093,Stutsman
+3809377620,Sydney,Sydney,ND,North Dakota,township,FALSE,38093,Stutsman
+3809381260,Valley Spring,Valley Spring,ND,North Dakota,township,FALSE,38093,Stutsman
+3809382540,Wadsworth,Wadsworth,ND,North Dakota,township,FALSE,38093,Stutsman
+3809383260,Walters,Walters,ND,North Dakota,township,FALSE,38093,Stutsman
+3809384300,Weld,Weld,ND,North Dakota,township,FALSE,38093,Stutsman
+3809386700,Windsor,Windsor,ND,North Dakota,township,FALSE,38093,Stutsman
+3809386740,Winfield,Winfield,ND,North Dakota,township,FALSE,38093,Stutsman
+3809387380,Woodbury,Woodbury,ND,North Dakota,township,FALSE,38093,Stutsman
+3809388060,Ypsilanti,Ypsilanti,ND,North Dakota,township,FALSE,38093,Stutsman
+3809503100,Armourdale,Armourdale,ND,North Dakota,township,FALSE,38095,Towner
+3809503660,Atkins,Atkins,ND,North Dakota,township,FALSE,38095,Towner
+3809506620,Bethel,Bethel,ND,North Dakota,township,FALSE,38095,Towner
+3809511900,Cando,Cando,ND,North Dakota,township,FALSE,38095,Towner
+3809515860,Coolin,Coolin,ND,North Dakota,township,FALSE,38095,Towner
+3809516820,Crocus,Crocus,ND,North Dakota,township,FALSE,38095,Towner
+3809518140,Dash,Dash,ND,North Dakota,township,FALSE,38095,Towner
+3809530020,Gerrard,Gerrard,ND,North Dakota,township,FALSE,38095,Towner
+3809531980,Grainfield,Grainfield,ND,North Dakota,township,FALSE,38095,Towner
+3809539100,Howell,Howell,ND,North Dakota,township,FALSE,38095,Towner
+3809544980,Lansing,Lansing,ND,North Dakota,township,FALSE,38095,Towner
+3809551620,Maza,Maza,ND,North Dakota,township,FALSE,38095,Towner
+3809553900,Monroe,Monroe,ND,North Dakota,township,FALSE,38095,Towner
+3809554940,Mount View,Mount View,ND,North Dakota,township,FALSE,38095,Towner
+3809556140,New City,New City,ND,North Dakota,township,FALSE,38095,Towner
+3809559380,Olson,Olson,ND,North Dakota,township,FALSE,38095,Towner
+3809561140,Paulson,Paulson,ND,North Dakota,township,FALSE,38095,Towner
+3809562420,Picton,Picton,ND,North Dakota,township,FALSE,38095,Towner
+3809567540,Rock Lake,Rock Lake,ND,North Dakota,township,FALSE,38095,Towner
+3809572980,Sidney,Sidney,ND,North Dakota,township,FALSE,38095,Towner
+3809573660,Smith,Smith,ND,North Dakota,township,FALSE,38095,Towner
+3809573940,Sorenson,Sorenson,ND,North Dakota,township,FALSE,38095,Towner
+3809574980,Springfield,Springfield,ND,North Dakota,township,FALSE,38095,Towner
+3809578260,Teddy,Teddy,ND,North Dakota,township,FALSE,38095,Towner
+3809580340,Twin Hill,Twin Hill,ND,North Dakota,township,FALSE,38095,Towner
+3809582020,Victor,Victor,ND,North Dakota,township,FALSE,38095,Towner
+3809582300,Virginia,Virginia,ND,North Dakota,township,FALSE,38095,Towner
+3809588220,Zion,Zion,ND,North Dakota,township,FALSE,38095,Towner
+3809705940,Belmont,Belmont,ND,North Dakota,township,FALSE,38097,Traill
+3809707060,Bingham,Bingham,ND,North Dakota,township,FALSE,38097,Traill
+3809707660,Blanchard,Blanchard,ND,North Dakota,township,FALSE,38097,Traill
+3809707820,Bloomfield,Bloomfield,ND,North Dakota,township,FALSE,38097,Traill
+3809708140,Bohnsack,Bohnsack,ND,North Dakota,township,FALSE,38097,Traill
+3809711380,Buxton,Buxton,ND,North Dakota,township,FALSE,38097,Traill
+3809711540,Caledonia,Caledonia,ND,North Dakota,township,FALSE,38097,Traill
+3809722820,Eldorado,Eldorado,ND,North Dakota,township,FALSE,38097,Traill
+3809723740,Elm River,Elm River,ND,North Dakota,township,FALSE,38097,Traill
+3809724740,Ervin,Ervin,ND,North Dakota,township,FALSE,38097,Traill
+3809729020,Galesburg,Galesburg,ND,North Dakota,township,FALSE,38097,Traill
+3809729300,Garfield,Garfield,ND,North Dakota,township,FALSE,38097,Traill
+3809733340,Greenfield,Greenfield,ND,North Dakota,township,FALSE,38097,Traill
+3809737460,Herberg,Herberg,ND,North Dakota,township,FALSE,38097,Traill
+3809738140,Hillsboro,Hillsboro,ND,North Dakota,township,FALSE,38097,Traill
+3809741860,Kelso,Kelso,ND,North Dakota,township,FALSE,38097,Traill
+3809746860,Lindaas,Lindaas,ND,North Dakota,township,FALSE,38097,Traill
+3809751540,Mayville,Mayville,ND,North Dakota,township,FALSE,38097,Traill
+3809754380,Morgan,Morgan,ND,North Dakota,township,FALSE,38097,Traill
+3809757540,Norman,Norman,ND,North Dakota,township,FALSE,38097,Traill
+3809758540,Norway,Norway,ND,North Dakota,township,FALSE,38097,Traill
+3809768500,Roseville,Roseville,ND,North Dakota,township,FALSE,38097,Traill
+3809775700,Stavanger,Stavanger,ND,North Dakota,township,FALSE,38097,Traill
+3809782180,Viking,Viking,ND,North Dakota,township,FALSE,38097,Traill
+3809787100,Wold,Wold,ND,North Dakota,township,FALSE,38097,Traill
+3809900260,Acton,Acton,ND,North Dakota,township,FALSE,38099,Walsh
+3809900380,Adams,Adams,ND,North Dakota,township,FALSE,38099,Walsh
+3809902900,Ardoch,Ardoch,ND,North Dakota,township,FALSE,38099,Walsh
+3809914700,Cleveland,Cleveland,ND,North Dakota,township,FALSE,38099,Walsh
+3809919460,Dewey,Dewey,ND,North Dakota,township,FALSE,38099,Walsh
+3809920900,Dundee,Dundee,ND,North Dakota,township,FALSE,38099,Walsh
+3809922020,Eden,Eden,ND,North Dakota,township,FALSE,38099,Walsh
+3809925860,Farmington,Farmington,ND,North Dakota,township,FALSE,38099,Walsh
+3809926100,Fertile,Fertile,ND,North Dakota,township,FALSE,38099,Walsh
+3809927140,Forest River,Forest River,ND,North Dakota,township,FALSE,38099,Walsh
+3809930940,Glenwood,Glenwood,ND,North Dakota,township,FALSE,38099,Walsh
+3809931060,Golden,Golden,ND,North Dakota,township,FALSE,38099,Walsh
+3809931860,Grafton,Grafton,ND,North Dakota,township,FALSE,38099,Walsh
+3809935740,Harriston,Harriston,ND,North Dakota,township,FALSE,38099,Walsh
+3809942260,Kensington,Kensington,ND,North Dakota,township,FALSE,38099,Walsh
+3809942900,Kinloss,Kinloss,ND,North Dakota,township,FALSE,38099,Walsh
+3809944620,Lampton,Lampton,ND,North Dakota,township,FALSE,38099,Walsh
+3809945260,Latona,Latona,ND,North Dakota,township,FALSE,38099,Walsh
+3809951140,Martin,Martin,ND,North Dakota,township,FALSE,38099,Walsh
+3809951780,Medford,Medford,ND,North Dakota,township,FALSE,38099,Walsh
+3809958380,Norton,Norton,ND,North Dakota,township,FALSE,38099,Walsh
+3809958980,Oakwood,Oakwood,ND,North Dakota,township,FALSE,38099,Walsh
+3809959540,Ops,Ops,ND,North Dakota,township,FALSE,38099,Walsh
+3809961820,Perth,Perth,ND,North Dakota,township,FALSE,38099,Walsh
+3809964270,Prairie Centre,Prairie Centre,ND,North Dakota,township,FALSE,38099,Walsh
+3809964860,Pulaski,Pulaski,ND,North Dakota,township,FALSE,38099,Walsh
+3809968940,Rushford,Rushford,ND,North Dakota,township,FALSE,38099,Walsh
+3809969620,St. Andrews,St. Andrews,ND,North Dakota,township,FALSE,38099,Walsh
+3809970940,Sauter,Sauter,ND,North Dakota,township,FALSE,38099,Walsh
+3809972380,Shepherd,Shepherd,ND,North Dakota,township,FALSE,38099,Walsh
+3809973220,Silvesta,Silvesta,ND,North Dakota,township,FALSE,38099,Walsh
+3809978820,Tiber,Tiber,ND,North Dakota,township,FALSE,38099,Walsh
+3809981860,Vernon,Vernon,ND,North Dakota,township,FALSE,38099,Walsh
+3809981980,Vesta,Vesta,ND,North Dakota,township,FALSE,38099,Walsh
+3809983180,Walsh Centre,Walsh Centre,ND,North Dakota,township,FALSE,38099,Walsh
+3809983220,Walshville,Walshville,ND,North Dakota,township,FALSE,38099,Walsh
+3810100740,Afton,Afton,ND,North Dakota,township,FALSE,38101,Ward
+3810102420,Anna,Anna,ND,North Dakota,township,FALSE,38101,Ward
+3810104140,Baden,Baden,ND,North Dakota,township,FALSE,38101,Ward
+3810106500,Berthold,Berthold,ND,North Dakota,township,FALSE,38101,Ward
+3810109380,Brillian,Brillian,ND,North Dakota,township,FALSE,38101,Ward
+3810110980,Burlington,Burlington,ND,North Dakota,township,FALSE,38101,Ward
+3810111100,Burt,Burt,ND,North Dakota,township,FALSE,38101,Ward
+3810111740,Cameron,Cameron,ND,North Dakota,township,FALSE,38101,Ward
+3810112100,Carbondale,Carbondale,ND,North Dakota,township,FALSE,38101,Ward
+3810112300,Carpio,Carpio,ND,North Dakota,township,FALSE,38101,Ward
+3810119140,Denmark,Denmark,ND,North Dakota,township,FALSE,38101,Ward
+3810119340,Des Lacs,Des Lacs,ND,North Dakota,township,FALSE,38101,Ward
+3810123660,Elmdale,Elmdale,ND,North Dakota,township,FALSE,38101,Ward
+3810124980,Eureka,Eureka,ND,North Dakota,township,FALSE,38101,Ward
+3810125060,Evergreen,Evergreen,ND,North Dakota,township,FALSE,38101,Ward
+3810128020,Foxholm,Foxholm,ND,North Dakota,township,FALSE,38101,Ward
+3810128460,Freedom,Freedom,ND,North Dakota,township,FALSE,38101,Ward
+3810129620,Gasman,Gasman,ND,North Dakota,township,FALSE,38101,Ward
+3810132980,Greely,Greely,ND,North Dakota,township,FALSE,38101,Ward
+3810133100,Greenbush,Greenbush,ND,North Dakota,township,FALSE,38101,Ward
+3810135700,Harrison,Harrison,ND,North Dakota,township,FALSE,38101,Ward
+3810137860,Hiddenwood,Hiddenwood,ND,North Dakota,township,FALSE,38101,Ward
+3810138260,Hilton,Hilton,ND,North Dakota,township,FALSE,38101,Ward
+3810140140,Iota Flat,Iota Flat,ND,North Dakota,township,FALSE,38101,Ward
+3810142060,Kenmare,Kenmare,ND,North Dakota,township,FALSE,38101,Ward
+3810143020,Kirkelie,Kirkelie,ND,North Dakota,township,FALSE,38101,Ward
+3810147020,Linton,Linton,ND,North Dakota,township,FALSE,38101,Ward
+3810148500,Lund,Lund,ND,North Dakota,township,FALSE,38101,Ward
+3810149420,McKinley,McKinley,ND,North Dakota,township,FALSE,38101,Ward
+3810149940,Mandan,Mandan,ND,North Dakota,township,FALSE,38101,Ward
+3810150700,Margaret,Margaret,ND,North Dakota,township,FALSE,38101,Ward
+3810151220,Maryland,Maryland,ND,North Dakota,township,FALSE,38101,Ward
+3810151460,Mayland,Mayland,ND,North Dakota,township,FALSE,38101,Ward
+3810155700,Nedrose,Nedrose,ND,North Dakota,township,FALSE,38101,Ward
+3810156500,Newman,Newman,ND,North Dakota,township,FALSE,38101,Ward
+3810156580,New Prairie,New Prairie,ND,North Dakota,township,FALSE,38101,Ward
+3810159740,Orlien,Orlien,ND,North Dakota,township,FALSE,38101,Ward
+3810161060,Passport,Passport,ND,North Dakota,township,FALSE,38101,Ward
+3810165820,Ree,Ree,ND,North Dakota,township,FALSE,38101,Ward
+3810166420,Rice Lake,Rice Lake,ND,North Dakota,township,FALSE,38101,Ward
+3810167860,Rolling Green,Rolling Green,ND,North Dakota,township,FALSE,38101,Ward
+3810169500,Ryder,Ryder,ND,North Dakota,township,FALSE,38101,Ward
+3810170100,St. Marys,St. Marys,ND,North Dakota,township,FALSE,38101,Ward
+3810170860,Sauk Prairie,Sauk Prairie,ND,North Dakota,township,FALSE,38101,Ward
+3810171020,Sawyer,Sawyer,ND,North Dakota,township,FALSE,38101,Ward
+3810172075,Shealy,Shealy,ND,North Dakota,township,FALSE,38101,Ward
+3810174580,Spencer,Spencer,ND,North Dakota,township,FALSE,38101,Ward
+3810175060,Spring Lake,Spring Lake,ND,North Dakota,township,FALSE,38101,Ward
+3810176980,Sundre,Sundre,ND,North Dakota,township,FALSE,38101,Ward
+3810177220,Surrey,Surrey,ND,North Dakota,township,FALSE,38101,Ward
+3810178100,Tatman,Tatman,ND,North Dakota,township,FALSE,38101,Ward
+3810179100,Tolgen,Tolgen,ND,North Dakota,township,FALSE,38101,Ward
+3810179260,Torning,Torning,ND,North Dakota,township,FALSE,38101,Ward
+3810181380,Vang,Vang,ND,North Dakota,township,FALSE,38101,Ward
+3810183780,Waterford,Waterford,ND,North Dakota,township,FALSE,38101,Ward
+3810186180,Willis,Willis,ND,North Dakota,township,FALSE,38101,Ward
+3810306380,Berlin,Berlin,ND,North Dakota,township,FALSE,38103,Wells
+3810306980,Bilodeau,Bilodeau,ND,North Dakota,township,FALSE,38103,Wells
+3810309260,Bremen,Bremen,ND,North Dakota,township,FALSE,38103,Wells
+3810310700,Bull Moose,Bull Moose,ND,North Dakota,township,FALSE,38103,Wells
+3810312860,Cathay,Cathay,ND,North Dakota,township,FALSE,38103,Wells
+3810313740,Chaseley,Chaseley,ND,North Dakota,township,FALSE,38103,Wells
+3810317140,Crystal Lake,Crystal Lake,ND,North Dakota,township,FALSE,38103,Wells
+3810318860,Delger,Delger,ND,North Dakota,township,FALSE,38103,Wells
+3810325500,Fairville,Fairville,ND,North Dakota,township,FALSE,38103,Wells
+3810327900,Forward,Forward,ND,North Dakota,township,FALSE,38103,Wells
+3810328060,Fram,Fram,ND,North Dakota,township,FALSE,38103,Wells
+3810329980,Germantown,Germantown,ND,North Dakota,township,FALSE,38103,Wells
+3810334100,Haaland,Haaland,ND,North Dakota,township,FALSE,38103,Wells
+3810334540,Hamburg,Hamburg,ND,North Dakota,township,FALSE,38103,Wells
+3810336380,Hawksnest,Hawksnest,ND,North Dakota,township,FALSE,38103,Wells
+3810337060,Heimdal,Heimdal,ND,North Dakota,township,FALSE,38103,Wells
+3810338220,Hillsdale,Hillsdale,ND,North Dakota,township,FALSE,38103,Wells
+3810340820,Johnson,Johnson,ND,North Dakota,township,FALSE,38103,Wells
+3810348660,Lynn,Lynn,ND,North Dakota,township,FALSE,38103,Wells
+3810350060,Manfred,Manfred,ND,North Dakota,township,FALSE,38103,Wells
+3810358580,Norway Lake,Norway Lake,ND,North Dakota,township,FALSE,38103,Wells
+3810360020,Oshkosh,Oshkosh,ND,North Dakota,township,FALSE,38103,Wells
+3810363620,Pony Gulch,Pony Gulch,ND,North Dakota,township,FALSE,38103,Wells
+3810364700,Progress,Progress,ND,North Dakota,township,FALSE,38103,Wells
+3810369100,Rusland,Rusland,ND,North Dakota,township,FALSE,38103,Wells
+3810369660,St. Anna,St. Anna,ND,North Dakota,township,FALSE,38103,Wells
+3810373140,Silver Lake,Silver Lake,ND,North Dakota,township,FALSE,38103,Wells
+3810374080,South Cottonwood,South Cottonwood,ND,North Dakota,township,FALSE,38103,Wells
+3810374540,Speedwell,Speedwell,ND,North Dakota,township,FALSE,38103,Wells
+3810377700,Sykeston,Sykeston,ND,North Dakota,township,FALSE,38103,Wells
+3810381060,Valhalla,Valhalla,ND,North Dakota,township,FALSE,38103,Wells
+3810384380,Wells,Wells,ND,North Dakota,township,FALSE,38103,Wells
+3810384740,Western,Western,ND,North Dakota,township,FALSE,38103,Wells
+3810385100,West Norway,West Norway,ND,North Dakota,township,FALSE,38103,Wells
+3810385120,West Ontario,West Ontario,ND,North Dakota,township,FALSE,38103,Wells
+3810387540,Woodward,Woodward,ND,North Dakota,township,FALSE,38103,Wells
+3810503620,Athens,Athens,ND,North Dakota,township,FALSE,38105,Williams
+3810505020,Barr Butte,Barr Butte,ND,North Dakota,township,FALSE,38105,Williams
+3810506860,Big Meadow,Big Meadow,ND,North Dakota,township,FALSE,38105,Williams
+3810506900,Big Stone,Big Stone,ND,North Dakota,township,FALSE,38105,Williams
+3810507460,Blacktail,Blacktail,ND,North Dakota,township,FALSE,38105,Williams
+3810508100,Blue Ridge,Blue Ridge,ND,North Dakota,township,FALSE,38105,Williams
+3810508260,Bonetraill,Bonetraill,ND,North Dakota,township,FALSE,38105,Williams
+3810509820,Brooklyn,Brooklyn,ND,North Dakota,township,FALSE,38105,Williams
+3810510540,Buford,Buford,ND,North Dakota,township,FALSE,38105,Williams
+3810510620,Bull Butte,Bull Butte,ND,North Dakota,township,FALSE,38105,Williams
+3810513460,Champion,Champion,ND,North Dakota,township,FALSE,38105,Williams
+3810514860,Climax,Climax,ND,North Dakota,township,FALSE,38105,Williams
+3810520580,Dry Fork,Dry Fork,ND,North Dakota,township,FALSE,38105,Williams
+3810520660,Dublin,Dublin,ND,North Dakota,township,FALSE,38105,Williams
+3810521660,East Fork,East Fork,ND,North Dakota,township,FALSE,38105,Williams
+3810523420,Ellisville,Ellisville,ND,North Dakota,township,FALSE,38105,Williams
+3810524580,Equality,Equality,ND,North Dakota,township,FALSE,38105,Williams
+3810525900,Farmvale,Farmvale,ND,North Dakota,township,FALSE,38105,Williams
+3810531460,Good Luck,Good Luck,ND,North Dakota,township,FALSE,38105,Williams
+3810533540,Grenora,Grenora,ND,North Dakota,township,FALSE,38105,Williams
+3810535340,Hardscrabble,Hardscrabble,ND,North Dakota,township,FALSE,38105,Williams
+3810536620,Hazel,Hazel,ND,North Dakota,township,FALSE,38105,Williams
+3810536900,Hebron,Hebron,ND,North Dakota,township,FALSE,38105,Williams
+3810541260,Judson,Judson,ND,North Dakota,township,FALSE,38105,Williams
+3810546900,Lindahl,Lindahl,ND,North Dakota,township,FALSE,38105,Williams
+3810550980,Marshall,Marshall,ND,North Dakota,township,FALSE,38105,Williams
+3810553660,Missouri Ridge,Missouri Ridge,ND,North Dakota,township,FALSE,38105,Williams
+3810553940,Mont,Mont,ND,North Dakota,township,FALSE,38105,Williams
+3810559260,Oliver,Oliver,ND,North Dakota,township,FALSE,38105,Williams
+3810559860,Orthell,Orthell,ND,North Dakota,township,FALSE,38105,Williams
+3810562140,Pherrin,Pherrin,ND,North Dakota,township,FALSE,38105,Williams
+3810563260,Pleasant Valley,Pleasant Valley,ND,North Dakota,township,FALSE,38105,Williams
+3810565020,Rainbow,Rainbow,ND,North Dakota,township,FALSE,38105,Williams
+3810567460,Rock Island,Rock Island,ND,North Dakota,township,FALSE,38105,Williams
+3810568700,Round Prairie,Round Prairie,ND,North Dakota,township,FALSE,38105,Williams
+3810570900,Sauk Valley,Sauk Valley,ND,North Dakota,township,FALSE,38105,Williams
+3810571300,Scorio,Scorio,ND,North Dakota,township,FALSE,38105,Williams
+3810574260,South Meadow,South Meadow,ND,North Dakota,township,FALSE,38105,Williams
+3810574820,Springbrook,Springbrook,ND,North Dakota,township,FALSE,38105,Williams
+3810576340,Stony Creek,Stony Creek,ND,North Dakota,township,FALSE,38105,Williams
+3810576460,Strandahl,Strandahl,ND,North Dakota,township,FALSE,38105,Williams
+3810578980,Tioga,Tioga,ND,North Dakota,township,FALSE,38105,Williams
+3810579500,Trenton,Trenton,ND,North Dakota,township,FALSE,38105,Williams
+3810579740,Truax,Truax,ND,North Dakota,township,FALSE,38105,Williams
+3810580220,Twelve Mile,Twelve Mile,ND,North Dakota,township,FALSE,38105,Williams
+3810580620,Tyrone,Tyrone,ND,North Dakota,township,FALSE,38105,Williams
+3810582100,View,View,ND,North Dakota,township,FALSE,38105,Williams
+3810584580,West Bank,West Bank,ND,North Dakota,township,FALSE,38105,Williams
+3810585340,Wheelock,Wheelock,ND,North Dakota,township,FALSE,38105,Williams
+3810586260,Williston,Williston,ND,North Dakota,township,FALSE,38105,Williams
+3810586860,Winner,Winner,ND,North Dakota,township,FALSE,38105,Williams

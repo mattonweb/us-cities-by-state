@@ -1,0 +1,847 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+4000100,Achille,Achille,OK,Oklahoma,town,TRUE,40013,Bryan
+4000200,Ada,Ada,OK,Oklahoma,city,TRUE,40123,Pontotoc
+4000250,Adair,Adair,OK,Oklahoma,town,TRUE,40097,Mayes
+4000300,Adams,Adams,OK,Oklahoma,cdp,FALSE,40139,Texas
+4000350,Adamson,Adamson,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4000450,Addington,Addington,OK,Oklahoma,town,TRUE,40067,Jefferson
+4000600,Afton,Afton,OK,Oklahoma,town,TRUE,40115,Ottawa
+4000700,Agra,Agra,OK,Oklahoma,town,TRUE,40081,Lincoln
+4000900,Akins,Akins,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4000950,Albany,Albany,OK,Oklahoma,cdp,FALSE,40013,Bryan
+4001050,Albion,Albion,OK,Oklahoma,town,TRUE,40127,Pushmataha
+4001150,Alderson,Alderson,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4001250,Alex,Alex,OK,Oklahoma,town,TRUE,40051,Grady
+4001350,Aline,Aline,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4001400,Allen,Allen,OK,Oklahoma,town,TRUE,40123,Pontotoc
+4001700,Altus,Altus,OK,Oklahoma,city,TRUE,40065,Jackson
+4001800,Alva,Alva,OK,Oklahoma,city,TRUE,40151,Woods
+4001900,Amber,Amber,OK,Oklahoma,town,TRUE,40051,Grady
+4001950,Ames,Ames,OK,Oklahoma,town,TRUE,40093,Major
+4002000,Amorita,Amorita,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4002050,Anadarko,Anadarko,OK,Oklahoma,city,TRUE,40015,Caddo
+4002250,Antlers,Antlers,OK,Oklahoma,city,TRUE,40127,Pushmataha
+4002300,Apache,Apache,OK,Oklahoma,town,TRUE,40015,Caddo
+4002500,Arapaho,Arapaho,OK,Oklahoma,town,TRUE,40039,Custer
+4002550,Arcadia,Arcadia,OK,Oklahoma,town,TRUE,40109,Oklahoma
+4002600,Ardmore,Ardmore,OK,Oklahoma,city,TRUE,40019,Carter
+4002650,Arkoma,Arkoma,OK,Oklahoma,town,TRUE,40079,Le Flore
+4002750,Armstrong,Armstrong,OK,Oklahoma,town,TRUE,40013,Bryan
+4002800,Arnett,Arnett,OK,Oklahoma,town,TRUE,40045,Ellis
+4002900,Arpelar,Arpelar,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4003000,Asher,Asher,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4003050,Ashland,Ashland,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4003300,Atoka,Atoka,OK,Oklahoma,city,TRUE,40005,Atoka
+4003350,Atwood,Atwood,OK,Oklahoma,town,TRUE,40063,Hughes
+4003500,Avant,Avant,OK,Oklahoma,town,TRUE,40113,Osage
+4003550,Avard,Avard,OK,Oklahoma,cdp,FALSE,40151,Woods
+4003750,Bache,Bache,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4003815,Badger Lee,Badger Lee,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4003900,Baker,Baker,OK,Oklahoma,cdp,FALSE,40139,Texas
+4004075,Ballou,Ballou,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4004200,Barber,Barber,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4004250,Barnsdall,Barnsdall,OK,Oklahoma,city,TRUE,40113,Osage
+4004350,Baron,Baron,OK,Oklahoma,cdp,FALSE,40001,Adair
+4004450,Bartlesville,Bartlesville,OK,Oklahoma,city,TRUE,40147,Washington
+4004700,Bearden,Bearden,OK,Oklahoma,town,TRUE,40107,Okfuskee
+4004750,Beaver,Beaver,OK,Oklahoma,town,TRUE,40007,Beaver
+4004950,Bee,Bee,OK,Oklahoma,cdp,FALSE,40069,Johnston
+4005000,Beggs,Beggs,OK,Oklahoma,city,TRUE,40111,Okmulgee
+4005070,Belfonte,Belfonte,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4005090,Bell,Bell,OK,Oklahoma,cdp,FALSE,40001,Adair
+4005400,Bennington,Bennington,OK,Oklahoma,town,TRUE,40013,Bryan
+4005450,Bentley,Bentley,OK,Oklahoma,cdp,FALSE,40005,Atoka
+4005550,Bernice,Bernice,OK,Oklahoma,town,TRUE,40041,Delaware
+4005650,Bessie,Bessie,OK,Oklahoma,town,TRUE,40149,Washita
+4005700,Bethany,Bethany,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4005800,Bethel Acres,Bethel Acres,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4005900,Big Cabin,Big Cabin,OK,Oklahoma,town,TRUE,40035,Craig
+4006100,Billings,Billings,OK,Oklahoma,town,TRUE,40103,Noble
+4006200,Binger,Binger,OK,Oklahoma,town,TRUE,40015,Caddo
+4006350,Bison,Bison,OK,Oklahoma,cdp,FALSE,40047,Garfield
+4006400,Bixby,Bixby,OK,Oklahoma,city,TRUE,40143,Tulsa
+4006450,Blackburn,Blackburn,OK,Oklahoma,town,TRUE,40117,Pawnee
+4006500,Blackgum,Blackgum,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4006600,Blackwell,Blackwell,OK,Oklahoma,city,TRUE,40071,Kay
+4006650,Blair,Blair,OK,Oklahoma,town,TRUE,40065,Jackson
+4006700,Blanchard,Blanchard,OK,Oklahoma,city,TRUE,40087,McClain
+4006750,Blanco,Blanco,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4006900,Blue,Blue,OK,Oklahoma,cdp,FALSE,40013,Bryan
+4006950,Bluejacket,Bluejacket,OK,Oklahoma,town,TRUE,40035,Craig
+4007300,Boise City,Boise City,OK,Oklahoma,city,TRUE,40025,Cimarron
+4007350,Bokchito,Bokchito,OK,Oklahoma,town,TRUE,40013,Bryan
+4007450,Bokoshe,Bokoshe,OK,Oklahoma,town,TRUE,40079,Le Flore
+4007500,Boley,Boley,OK,Oklahoma,town,TRUE,40107,Okfuskee
+4007750,Boswell,Boswell,OK,Oklahoma,town,TRUE,40023,Choctaw
+4007950,Bowlegs,Bowlegs,OK,Oklahoma,town,TRUE,40133,Seminole
+4008000,Bowring,Bowring,OK,Oklahoma,cdp,FALSE,40113,Osage
+4008050,Box,Box,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4008150,Boynton,Boynton,OK,Oklahoma,town,TRUE,40101,Muskogee
+4008300,Bradley,Bradley,OK,Oklahoma,town,TRUE,40051,Grady
+4008400,Braggs,Braggs,OK,Oklahoma,town,TRUE,40101,Muskogee
+4008450,Braman,Braman,OK,Oklahoma,town,TRUE,40071,Kay
+4008550,Bray,Bray,OK,Oklahoma,town,TRUE,40137,Stephens
+4008600,Breckenridge,Breckenridge,OK,Oklahoma,town,TRUE,40047,Garfield
+4008650,Brent,Brent,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4008700,Briartown,Briartown,OK,Oklahoma,cdp,FALSE,40101,Muskogee
+4008725,Bridge Creek,Bridge Creek,OK,Oklahoma,town,TRUE,40051,Grady
+4008750,Bridgeport,Bridgeport,OK,Oklahoma,city,TRUE,40015,Caddo
+4008775,Briggs,Briggs,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4008900,Bristow,Bristow,OK,Oklahoma,city,TRUE,40037,Creek
+4009050,Broken Arrow,Broken Arrow,OK,Oklahoma,city,TRUE,40143,Tulsa
+4009100,Broken Bow,Broken Bow,OK,Oklahoma,city,TRUE,40089,McCurtain
+4009150,Bromide,Bromide,OK,Oklahoma,town,TRUE,40069,Johnston
+4009400,Brooksville,Brooksville,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4009612,Brush Creek,Brush Creek,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4009650,Brushy,Brushy,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4009700,Bryant,Bryant,OK,Oklahoma,cdp,FALSE,40111,Okmulgee
+4009850,Buffalo,Buffalo,OK,Oklahoma,town,TRUE,40059,Harper
+4009875,Bug Tussle,Bug Tussle,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4009887,Bull Hollow,Bull Hollow,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4009900,Bunch,Bunch,OK,Oklahoma,cdp,FALSE,40001,Adair
+4009950,Burbank,Burbank,OK,Oklahoma,town,TRUE,40113,Osage
+4010050,Burlington,Burlington,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4010150,Burneyville,Burneyville,OK,Oklahoma,cdp,FALSE,40085,Love
+4010250,Burns Flat,Burns Flat,OK,Oklahoma,town,TRUE,40149,Washita
+4010400,Bushyhead,Bushyhead,OK,Oklahoma,cdp,FALSE,40131,Rogers
+4010450,Butler,Butler,OK,Oklahoma,town,TRUE,40039,Custer
+4010460,Butler,Butler,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4010550,Byars,Byars,OK,Oklahoma,town,TRUE,40087,McClain
+4010600,Byng,Byng,OK,Oklahoma,town,TRUE,40123,Pontotoc
+4010650,Byron,Byron,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4010700,Cache,Cache,OK,Oklahoma,city,TRUE,40031,Comanche
+4010800,Caddo,Caddo,OK,Oklahoma,town,TRUE,40013,Bryan
+4010950,Calera,Calera,OK,Oklahoma,town,TRUE,40013,Bryan
+4011050,Calumet,Calumet,OK,Oklahoma,town,TRUE,40017,Canadian
+4011100,Calvin,Calvin,OK,Oklahoma,town,TRUE,40063,Hughes
+4011150,Camargo,Camargo,OK,Oklahoma,town,TRUE,40043,Dewey
+4011300,Cameron,Cameron,OK,Oklahoma,town,TRUE,40079,Le Flore
+4011450,Canadian,Canadian,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4011530,Canadian Shores,Canadian Shores,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4011550,Caney,Caney,OK,Oklahoma,town,TRUE,40005,Atoka
+4011562,Caney,Caney,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4011575,Caney Ridge,Caney Ridge,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4011600,Canton,Canton,OK,Oklahoma,town,TRUE,40011,Blaine
+4011650,Canute,Canute,OK,Oklahoma,town,TRUE,40149,Washita
+4011750,Capron,Capron,OK,Oklahoma,town,TRUE,40151,Woods
+4011975,Carlisle,Carlisle,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4011990,Carlton Landing,Carlton Landing,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4012000,Carmen,Carmen,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4012050,Carnegie,Carnegie,OK,Oklahoma,town,TRUE,40015,Caddo
+4012100,Carney,Carney,OK,Oklahoma,town,TRUE,40081,Lincoln
+4012200,Carrier,Carrier,OK,Oklahoma,town,TRUE,40047,Garfield
+4012300,Carter,Carter,OK,Oklahoma,town,TRUE,40009,Beckham
+4012550,Cartwright,Cartwright,OK,Oklahoma,cdp,FALSE,40013,Bryan
+4012650,Cashion,Cashion,OK,Oklahoma,town,TRUE,40073,Kingfisher
+4012750,Castle,Castle,OK,Oklahoma,town,TRUE,40107,Okfuskee
+4012900,Catoosa,Catoosa,OK,Oklahoma,city,TRUE,40131,Rogers
+4012910,Cave Spring,Cave Spring,OK,Oklahoma,cdp,FALSE,40001,Adair
+4012915,Cayuga,Cayuga,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4012930,Cedar Crest,Cedar Crest,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4012937,Cedar Lake,Cedar Lake,OK,Oklahoma,cdp,FALSE,40017,Canadian
+4012960,Cedar Valley,Cedar Valley,OK,Oklahoma,city,TRUE,40083,Logan
+4013000,Cement,Cement,OK,Oklahoma,town,TRUE,40015,Caddo
+4013100,Centrahoma,Centrahoma,OK,Oklahoma,city,TRUE,40029,Coal
+4013135,Central High,Central High,OK,Oklahoma,town,TRUE,40137,Stephens
+4013475,Chance,Chance,OK,Oklahoma,cdp,FALSE,40001,Adair
+4013500,Chandler,Chandler,OK,Oklahoma,city,TRUE,40081,Lincoln
+4013600,Chattanooga,Chattanooga,OK,Oklahoma,town,TRUE,40031,Comanche
+4013650,Checotah,Checotah,OK,Oklahoma,city,TRUE,40091,McIntosh
+4013700,Chelsea,Chelsea,OK,Oklahoma,town,TRUE,40131,Rogers
+4013750,Cherokee,Cherokee,OK,Oklahoma,city,TRUE,40003,Alfalfa
+4013775,Cherry Tree,Cherry Tree,OK,Oklahoma,cdp,FALSE,40001,Adair
+4013800,Chester,Chester,OK,Oklahoma,cdp,FALSE,40093,Major
+4013850,Chewey,Chewey,OK,Oklahoma,cdp,FALSE,40001,Adair
+4013900,Cheyenne,Cheyenne,OK,Oklahoma,town,TRUE,40129,Roger Mills
+4013950,Chickasha,Chickasha,OK,Oklahoma,city,TRUE,40051,Grady
+4014200,Choctaw,Choctaw,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4014300,Chouteau,Chouteau,OK,Oklahoma,town,TRUE,40097,Mayes
+4014350,Christie,Christie,OK,Oklahoma,cdp,FALSE,40001,Adair
+4014500,Cimarron City,Cimarron City,OK,Oklahoma,town,TRUE,40083,Logan
+4014700,Claremore,Claremore,OK,Oklahoma,city,TRUE,40131,Rogers
+4014750,Clarita,Clarita,OK,Oklahoma,cdp,FALSE,40029,Coal
+4014800,Clarksville,Clarksville,OK,Oklahoma,cdp,FALSE,40145,Wagoner
+4014900,Clayton,Clayton,OK,Oklahoma,town,TRUE,40127,Pushmataha
+4015050,Clearview,Clearview,OK,Oklahoma,town,TRUE,40107,Okfuskee
+4015250,Cleora,Cleora,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4015300,Cleo Springs,Cleo Springs,OK,Oklahoma,town,TRUE,40093,Major
+4015350,Cleveland,Cleveland,OK,Oklahoma,city,TRUE,40117,Pawnee
+4015400,Clinton,Clinton,OK,Oklahoma,city,TRUE,40039,Custer
+4015625,Cloud Creek,Cloud Creek,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4015800,Coalgate,Coalgate,OK,Oklahoma,city,TRUE,40029,Coal
+4016050,Colbert,Colbert,OK,Oklahoma,town,TRUE,40013,Bryan
+4016100,Colcord,Colcord,OK,Oklahoma,town,TRUE,40041,Delaware
+4016200,Cole,Cole,OK,Oklahoma,town,TRUE,40087,McClain
+4016250,Coleman,Coleman,OK,Oklahoma,cdp,FALSE,40069,Johnston
+4016350,Collinsville,Collinsville,OK,Oklahoma,city,TRUE,40143,Tulsa
+4016400,Colony,Colony,OK,Oklahoma,town,TRUE,40149,Washita
+4016450,Comanche,Comanche,OK,Oklahoma,city,TRUE,40137,Stephens
+4016500,Commerce,Commerce,OK,Oklahoma,city,TRUE,40115,Ottawa
+4016700,Connerville,Connerville,OK,Oklahoma,cdp,FALSE,40069,Johnston
+4016950,Cookson,Cookson,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4017050,Cooperton,Cooperton,OK,Oklahoma,town,TRUE,40075,Kiowa
+4017100,Copan,Copan,OK,Oklahoma,town,TRUE,40147,Washington
+4017110,Copeland,Copeland,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4017300,Corn,Corn,OK,Oklahoma,town,TRUE,40149,Washita
+4017350,Cornish,Cornish,OK,Oklahoma,town,TRUE,40067,Jefferson
+4017450,Cottonwood,Cottonwood,OK,Oklahoma,cdp,FALSE,40029,Coal
+4017550,Council Hill,Council Hill,OK,Oklahoma,town,TRUE,40101,Muskogee
+4017700,Covington,Covington,OK,Oklahoma,town,TRUE,40047,Garfield
+4017800,Coweta,Coweta,OK,Oklahoma,city,TRUE,40145,Wagoner
+4017850,Cowlington,Cowlington,OK,Oklahoma,town,TRUE,40079,Le Flore
+4017950,Coyle,Coyle,OK,Oklahoma,town,TRUE,40083,Logan
+4018250,Crescent,Crescent,OK,Oklahoma,city,TRUE,40083,Logan
+4018275,Crescent Springs,Crescent Springs,OK,Oklahoma,cdp,FALSE,40083,Logan
+4018450,Cromwell,Cromwell,OK,Oklahoma,town,TRUE,40133,Seminole
+4018550,Crowder,Crowder,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4018750,Cumberland,Cumberland,OK,Oklahoma,cdp,FALSE,40095,Marshall
+4018850,Cushing,Cushing,OK,Oklahoma,city,TRUE,40119,Payne
+4018950,Custer City,Custer City,OK,Oklahoma,town,TRUE,40039,Custer
+4019000,Cyril,Cyril,OK,Oklahoma,town,TRUE,40015,Caddo
+4019050,Dacoma,Dacoma,OK,Oklahoma,town,TRUE,40151,Woods
+4019150,Dale,Dale,OK,Oklahoma,cdp,FALSE,40125,Pottawatomie
+4019350,Davenport,Davenport,OK,Oklahoma,town,TRUE,40081,Lincoln
+4019400,Davidson,Davidson,OK,Oklahoma,town,TRUE,40141,Tillman
+4019450,Davis,Davis,OK,Oklahoma,city,TRUE,40099,Murray
+4019650,Deer Creek,Deer Creek,OK,Oklahoma,town,TRUE,40053,Grant
+4019665,Deer Lick,Deer Lick,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4019850,Delaware,Delaware,OK,Oklahoma,town,TRUE,40105,Nowata
+4019900,Del City,Del City,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4020100,Dennis,Dennis,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4020300,Depew,Depew,OK,Oklahoma,town,TRUE,40037,Creek
+4020450,Devol,Devol,OK,Oklahoma,town,TRUE,40033,Cotton
+4020500,Dewar,Dewar,OK,Oklahoma,town,TRUE,40111,Okmulgee
+4020550,Dewey,Dewey,OK,Oklahoma,city,TRUE,40147,Washington
+4020650,Dibble,Dibble,OK,Oklahoma,town,TRUE,40087,McClain
+4020700,Dickson,Dickson,OK,Oklahoma,town,TRUE,40019,Carter
+4020850,Dill City,Dill City,OK,Oklahoma,town,TRUE,40149,Washita
+4020900,Disney,Disney,OK,Oklahoma,town,TRUE,40097,Mayes
+4021000,Dixon,Dixon,OK,Oklahoma,cdp,FALSE,40133,Seminole
+4021020,Dodge,Dodge,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4021150,Dotyville,Dotyville,OK,Oklahoma,cdp,FALSE,40115,Ottawa
+4021200,Dougherty,Dougherty,OK,Oklahoma,town,TRUE,40099,Murray
+4021250,Douglas,Douglas,OK,Oklahoma,town,TRUE,40047,Garfield
+4021350,Dover,Dover,OK,Oklahoma,town,TRUE,40073,Kingfisher
+4021672,Dripping Springs,Dripping Springs,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4021676,Drowning Creek,Drowning Creek,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4021700,Drummond,Drummond,OK,Oklahoma,town,TRUE,40047,Garfield
+4021750,Drumright,Drumright,OK,Oklahoma,city,TRUE,40037,Creek
+4021755,Dry Creek,Dry Creek,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4021760,Duchess Landing,Duchess Landing,OK,Oklahoma,cdp,FALSE,40091,McIntosh
+4021900,Duncan,Duncan,OK,Oklahoma,city,TRUE,40137,Stephens
+4022050,Durant,Durant,OK,Oklahoma,city,TRUE,40013,Bryan
+4022100,Durham,Durham,OK,Oklahoma,cdp,FALSE,40129,Roger Mills
+4022200,Dustin,Dustin,OK,Oklahoma,town,TRUE,40063,Hughes
+4022275,Dwight Mission,Dwight Mission,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4022300,Eagle City,Eagle City,OK,Oklahoma,cdp,FALSE,40011,Blaine
+4022350,Eagletown,Eagletown,OK,Oklahoma,cdp,FALSE,40089,McCurtain
+4022400,Eakly,Eakly,OK,Oklahoma,town,TRUE,40015,Caddo
+4022450,Earl,Earl,OK,Oklahoma,cdp,FALSE,40069,Johnston
+4022500,Earlsboro,Earlsboro,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4022550,East Duke,East Duke,OK,Oklahoma,town,TRUE,40065,Jackson
+4023100,Edgewater Park,Edgewater Park,OK,Oklahoma,cdp,FALSE,40031,Comanche
+4023200,Edmond,Edmond,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4023300,Eldon,Eldon,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4023350,Eldorado,Eldorado,OK,Oklahoma,town,TRUE,40065,Jackson
+4023450,Elgin,Elgin,OK,Oklahoma,city,TRUE,40031,Comanche
+4023500,Elk City,Elk City,OK,Oklahoma,city,TRUE,40009,Beckham
+4023550,Elmer,Elmer,OK,Oklahoma,town,TRUE,40065,Jackson
+4023575,Elm Grove,Elm Grove,OK,Oklahoma,cdp,FALSE,40001,Adair
+4023600,Elmore City,Elmore City,OK,Oklahoma,town,TRUE,40049,Garvin
+4023675,Elohim City,Elohim City,OK,Oklahoma,cdp,FALSE,40001,Adair
+4023700,El Reno,El Reno,OK,Oklahoma,city,TRUE,40017,Canadian
+4023850,Emet,Emet,OK,Oklahoma,cdp,FALSE,40069,Johnston
+4023900,Empire City,Empire City,OK,Oklahoma,town,TRUE,40137,Stephens
+4023950,Enid,Enid,OK,Oklahoma,city,TRUE,40047,Garfield
+4024050,Enterprise,Enterprise,OK,Oklahoma,cdp,FALSE,40061,Haskell
+4024200,Erick,Erick,OK,Oklahoma,city,TRUE,40009,Beckham
+4024300,Erin Springs,Erin Springs,OK,Oklahoma,town,TRUE,40049,Garvin
+4024460,Etowah,Etowah,OK,Oklahoma,town,TRUE,40027,Cleveland
+4024500,Etta,Etta,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4024650,Eufaula,Eufaula,OK,Oklahoma,city,TRUE,40091,McIntosh
+4024762,Evening Shade,Evening Shade,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4024850,Fairfax,Fairfax,OK,Oklahoma,town,TRUE,40113,Osage
+4024875,Fairfield,Fairfield,OK,Oklahoma,cdp,FALSE,40001,Adair
+4024900,Fairland,Fairland,OK,Oklahoma,town,TRUE,40115,Ottawa
+4024950,Fairmont,Fairmont,OK,Oklahoma,town,TRUE,40047,Garfield
+4025000,Fair Oaks,Fair Oaks,OK,Oklahoma,town,TRUE,40145,Wagoner
+4025100,Fairview,Fairview,OK,Oklahoma,city,TRUE,40093,Major
+4025250,Fallis,Fallis,OK,Oklahoma,town,TRUE,40081,Lincoln
+4025400,Fanshawe,Fanshawe,OK,Oklahoma,town,TRUE,40079,Le Flore
+4025450,Fargo,Fargo,OK,Oklahoma,town,TRUE,40045,Ellis
+4025650,Faxon,Faxon,OK,Oklahoma,town,TRUE,40031,Comanche
+4025700,Fay,Fay,OK,Oklahoma,cdp,FALSE,40043,Dewey
+4025850,Felt,Felt,OK,Oklahoma,cdp,FALSE,40025,Cimarron
+4026000,Finley,Finley,OK,Oklahoma,cdp,FALSE,40127,Pushmataha
+4026200,Fittstown,Fittstown,OK,Oklahoma,cdp,FALSE,40123,Pontotoc
+4026250,Fitzhugh,Fitzhugh,OK,Oklahoma,town,TRUE,40123,Pontotoc
+4026350,Fletcher,Fletcher,OK,Oklahoma,town,TRUE,40031,Comanche
+4026415,Flint Creek,Flint Creek,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4026525,Flute Springs,Flute Springs,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4026750,Foraker,Foraker,OK,Oklahoma,town,TRUE,40113,Osage
+4026850,Forest Park,Forest Park,OK,Oklahoma,town,TRUE,40109,Oklahoma
+4026900,Forgan,Forgan,OK,Oklahoma,town,TRUE,40007,Beaver
+4027100,Fort Cobb,Fort Cobb,OK,Oklahoma,town,TRUE,40015,Caddo
+4027150,Fort Coffee,Fort Coffee,OK,Oklahoma,town,TRUE,40079,Le Flore
+4027200,Fort Gibson,Fort Gibson,OK,Oklahoma,town,TRUE,40101,Muskogee
+4027350,Fort Supply,Fort Supply,OK,Oklahoma,town,TRUE,40153,Woodward
+4027400,Fort Towson,Fort Towson,OK,Oklahoma,town,TRUE,40023,Choctaw
+4027450,Foss,Foss,OK,Oklahoma,town,TRUE,40149,Washita
+4027500,Foster,Foster,OK,Oklahoma,town,TRUE,40049,Garvin
+4027550,Fox,Fox,OK,Oklahoma,cdp,FALSE,40019,Carter
+4027600,Foyil,Foyil,OK,Oklahoma,town,TRUE,40131,Rogers
+4027650,Francis,Francis,OK,Oklahoma,town,TRUE,40123,Pontotoc
+4027800,Frederick,Frederick,OK,Oklahoma,city,TRUE,40141,Tillman
+4027850,Freedom,Freedom,OK,Oklahoma,town,TRUE,40151,Woods
+4027900,Friendship,Friendship,OK,Oklahoma,town,TRUE,40065,Jackson
+4028250,Gage,Gage,OK,Oklahoma,town,TRUE,40045,Ellis
+4028350,Gans,Gans,OK,Oklahoma,town,TRUE,40135,Sequoyah
+4028500,Garber,Garber,OK,Oklahoma,city,TRUE,40047,Garfield
+4028700,Garvin,Garvin,OK,Oklahoma,town,TRUE,40089,McCurtain
+4028800,Gate,Gate,OK,Oklahoma,town,TRUE,40007,Beaver
+4028900,Geary,Geary,OK,Oklahoma,city,TRUE,40017,Canadian
+4028950,Gene Autry,Gene Autry,OK,Oklahoma,town,TRUE,40019,Carter
+4029100,Geronimo,Geronimo,OK,Oklahoma,town,TRUE,40031,Comanche
+4029150,Gerty,Gerty,OK,Oklahoma,town,TRUE,40063,Hughes
+4029300,Gideon,Gideon,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4029400,Glencoe,Glencoe,OK,Oklahoma,town,TRUE,40119,Payne
+4029600,Glenpool,Glenpool,OK,Oklahoma,city,TRUE,40143,Tulsa
+4029800,Golden,Golden,OK,Oklahoma,cdp,FALSE,40089,McCurtain
+4029850,Goldsby,Goldsby,OK,Oklahoma,town,TRUE,40087,McClain
+4029900,Goltry,Goltry,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4030200,Goodwell,Goodwell,OK,Oklahoma,town,TRUE,40139,Texas
+4030300,Gore,Gore,OK,Oklahoma,town,TRUE,40135,Sequoyah
+4030350,Gotebo,Gotebo,OK,Oklahoma,town,TRUE,40075,Kiowa
+4030400,Gould,Gould,OK,Oklahoma,town,TRUE,40057,Harmon
+4030500,Gowen,Gowen,OK,Oklahoma,cdp,FALSE,40077,Latimer
+4030600,Gracemont,Gracemont,OK,Oklahoma,town,TRUE,40015,Caddo
+4030750,Grainola,Grainola,OK,Oklahoma,town,TRUE,40113,Osage
+4030850,Grandfield,Grandfield,OK,Oklahoma,city,TRUE,40141,Tillman
+4030900,Grand Lake Towne,Grand Lake Towne,OK,Oklahoma,town,TRUE,40097,Mayes
+4030915,Grandview,Grandview,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4030950,Granite,Granite,OK,Oklahoma,town,TRUE,40055,Greer
+4031000,Grant,Grant,OK,Oklahoma,cdp,FALSE,40023,Choctaw
+4031150,Grayson,Grayson,OK,Oklahoma,town,TRUE,40111,Okmulgee
+4031165,Greasy,Greasy,OK,Oklahoma,cdp,FALSE,40001,Adair
+4031250,Greenfield,Greenfield,OK,Oklahoma,town,TRUE,40011,Blaine
+4031375,Greenville,Greenville,OK,Oklahoma,cdp,FALSE,40085,Love
+4031425,Gregory,Gregory,OK,Oklahoma,cdp,FALSE,40131,Rogers
+4031600,Grove,Grove,OK,Oklahoma,city,TRUE,40041,Delaware
+4031700,Guthrie,Guthrie,OK,Oklahoma,city,TRUE,40083,Logan
+4031750,Guymon,Guymon,OK,Oklahoma,city,TRUE,40139,Texas
+4031900,Haileyville,Haileyville,OK,Oklahoma,city,TRUE,40121,Pittsburg
+4032050,Hallett,Hallett,OK,Oklahoma,town,TRUE,40117,Pawnee
+4032250,Hammon,Hammon,OK,Oklahoma,town,TRUE,40129,Roger Mills
+4032350,Hanna,Hanna,OK,Oklahoma,town,TRUE,40091,McIntosh
+4032400,Hanson,Hanson,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4032550,Hardesty,Hardesty,OK,Oklahoma,town,TRUE,40139,Texas
+4032750,Harrah,Harrah,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4032850,Hartshorne,Hartshorne,OK,Oklahoma,city,TRUE,40121,Pittsburg
+4032900,Haskell,Haskell,OK,Oklahoma,town,TRUE,40101,Muskogee
+4033000,Hastings,Hastings,OK,Oklahoma,town,TRUE,40067,Jefferson
+4033150,Haworth,Haworth,OK,Oklahoma,town,TRUE,40089,McCurtain
+4033250,Haywood,Haywood,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4033300,Headrick,Headrick,OK,Oklahoma,town,TRUE,40065,Jackson
+4033350,Healdton,Healdton,OK,Oklahoma,city,TRUE,40019,Carter
+4033400,Heavener,Heavener,OK,Oklahoma,city,TRUE,40079,Le Flore
+4033450,Helena,Helena,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4033600,Hendrix,Hendrix,OK,Oklahoma,town,TRUE,40013,Bryan
+4033650,Hennepin,Hennepin,OK,Oklahoma,cdp,FALSE,40049,Garvin
+4033700,Hennessey,Hennessey,OK,Oklahoma,town,TRUE,40073,Kingfisher
+4033750,Henryetta,Henryetta,OK,Oklahoma,city,TRUE,40111,Okmulgee
+4034150,Hickory,Hickory,OK,Oklahoma,town,TRUE,40099,Murray
+4034650,Hillsdale,Hillsdale,OK,Oklahoma,town,TRUE,40047,Garfield
+4034750,Hinton,Hinton,OK,Oklahoma,town,TRUE,40015,Caddo
+4034850,Hitchcock,Hitchcock,OK,Oklahoma,town,TRUE,40011,Blaine
+4034900,Hitchita,Hitchita,OK,Oklahoma,town,TRUE,40091,McIntosh
+4035000,Hobart,Hobart,OK,Oklahoma,city,TRUE,40075,Kiowa
+4035030,Hochatown,Hochatown,OK,Oklahoma,town,TRUE,40089,McCurtain
+4035150,Hodgen,Hodgen,OK,Oklahoma,cdp,FALSE,40079,Le Flore
+4035300,Hoffman,Hoffman,OK,Oklahoma,town,TRUE,40111,Okmulgee
+4035400,Holdenville,Holdenville,OK,Oklahoma,city,TRUE,40063,Hughes
+4035500,Hollis,Hollis,OK,Oklahoma,city,TRUE,40057,Harmon
+4035550,Hollister,Hollister,OK,Oklahoma,town,TRUE,40141,Tillman
+4035800,Homestead,Homestead,OK,Oklahoma,cdp,FALSE,40011,Blaine
+4035850,Hominy,Hominy,OK,Oklahoma,city,TRUE,40113,Osage
+4035875,Honey Hill,Honey Hill,OK,Oklahoma,cdp,FALSE,40001,Adair
+4036000,Hooker,Hooker,OK,Oklahoma,city,TRUE,40139,Texas
+4036020,Hoot Owl,Hoot Owl,OK,Oklahoma,town,TRUE,40097,Mayes
+4036050,Hopeton,Hopeton,OK,Oklahoma,cdp,FALSE,40151,Woods
+4036090,Horntown,Horntown,OK,Oklahoma,town,TRUE,40063,Hughes
+4036115,Hough,Hough,OK,Oklahoma,cdp,FALSE,40139,Texas
+4036150,Howe,Howe,OK,Oklahoma,town,TRUE,40079,Le Flore
+4036200,Hoyt,Hoyt,OK,Oklahoma,cdp,FALSE,40061,Haskell
+4036300,Hugo,Hugo,OK,Oklahoma,city,TRUE,40023,Choctaw
+4036400,Hulbert,Hulbert,OK,Oklahoma,town,TRUE,40021,Cherokee
+4036600,Hunter,Hunter,OK,Oklahoma,town,TRUE,40047,Garfield
+4036700,Hydro,Hydro,OK,Oklahoma,town,TRUE,40015,Caddo
+4036750,Idabel,Idabel,OK,Oklahoma,city,TRUE,40089,McCurtain
+4036850,Indiahoma,Indiahoma,OK,Oklahoma,town,TRUE,40031,Comanche
+4036945,Indianola,Indianola,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4036950,Indianola,Indianola,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4037000,Ingalls,Ingalls,OK,Oklahoma,cdp,FALSE,40119,Payne
+4037100,Inola,Inola,OK,Oklahoma,town,TRUE,40131,Rogers
+4037275,Iron Post,Iron Post,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4037350,Isabella,Isabella,OK,Oklahoma,cdp,FALSE,40093,Major
+4037410,Ixl,Ixl,OK,Oklahoma,town,TRUE,40107,Okfuskee
+4037650,Jay,Jay,OK,Oklahoma,city,TRUE,40041,Delaware
+4037750,Jefferson,Jefferson,OK,Oklahoma,town,TRUE,40053,Grant
+4037800,Jenks,Jenks,OK,Oklahoma,city,TRUE,40143,Tulsa
+4037850,Jennings,Jennings,OK,Oklahoma,town,TRUE,40117,Pawnee
+4038000,Jet,Jet,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4038200,Johnson,Johnson,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4038201,Johnson Prairie,Johnson Prairie,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4038350,Jones,Jones,OK,Oklahoma,town,TRUE,40109,Oklahoma
+4038475,Justice,Justice,OK,Oklahoma,cdp,FALSE,40131,Rogers
+4038600,Kansas,Kansas,OK,Oklahoma,town,TRUE,40041,Delaware
+4038700,Katie,Katie,OK,Oklahoma,town,TRUE,40049,Garvin
+4038800,Kaw City,Kaw City,OK,Oklahoma,city,TRUE,40071,Kay
+4038850,Keefton,Keefton,OK,Oklahoma,cdp,FALSE,40101,Muskogee
+4039000,Kellyville,Kellyville,OK,Oklahoma,town,TRUE,40037,Creek
+4039050,Kemp,Kemp,OK,Oklahoma,town,TRUE,40013,Bryan
+4039150,Kendrick,Kendrick,OK,Oklahoma,town,TRUE,40081,Lincoln
+4039200,Kenefic,Kenefic,OK,Oklahoma,town,TRUE,40013,Bryan
+4039400,Kenton,Kenton,OK,Oklahoma,cdp,FALSE,40025,Cimarron
+4039450,Kenwood,Kenwood,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4039500,Keota,Keota,OK,Oklahoma,town,TRUE,40061,Haskell
+4039550,Ketchum,Ketchum,OK,Oklahoma,town,TRUE,40035,Craig
+4039600,Keyes,Keyes,OK,Oklahoma,town,TRUE,40025,Cimarron
+4039625,Keys,Keys,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4039750,Kiefer,Kiefer,OK,Oklahoma,town,TRUE,40037,Creek
+4039800,Kildare,Kildare,OK,Oklahoma,town,TRUE,40071,Kay
+4039850,Kingfisher,Kingfisher,OK,Oklahoma,city,TRUE,40073,Kingfisher
+4039900,Kingston,Kingston,OK,Oklahoma,town,TRUE,40095,Marshall
+4039950,Kinta,Kinta,OK,Oklahoma,town,TRUE,40061,Haskell
+4040000,Kiowa,Kiowa,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4040100,Knowles,Knowles,OK,Oklahoma,town,TRUE,40007,Beaver
+4040200,Konawa,Konawa,OK,Oklahoma,city,TRUE,40133,Seminole
+4040300,Krebs,Krebs,OK,Oklahoma,city,TRUE,40121,Pittsburg
+4040400,Kremlin,Kremlin,OK,Oklahoma,town,TRUE,40047,Garfield
+4040700,Lahoma,Lahoma,OK,Oklahoma,town,TRUE,40047,Garfield
+4040800,Lake Aluma,Lake Aluma,OK,Oklahoma,town,TRUE,40109,Oklahoma
+4040875,Lake Ellsworth Addition,Lake Ellsworth Addition,OK,Oklahoma,cdp,FALSE,40031,Comanche
+4041050,Lakeside Village,Lakeside Village,OK,Oklahoma,cdp,FALSE,40031,Comanche
+4041250,Lamar,Lamar,OK,Oklahoma,town,TRUE,40063,Hughes
+4041300,Lambert,Lambert,OK,Oklahoma,town,TRUE,40003,Alfalfa
+4041350,Lamont,Lamont,OK,Oklahoma,town,TRUE,40053,Grant
+4041400,Lane,Lane,OK,Oklahoma,cdp,FALSE,40005,Atoka
+4041500,Langley,Langley,OK,Oklahoma,town,TRUE,40097,Mayes
+4041550,Langston,Langston,OK,Oklahoma,town,TRUE,40083,Logan
+4041680,Latta,Latta,OK,Oklahoma,cdp,FALSE,40123,Pontotoc
+4041700,Laverne,Laverne,OK,Oklahoma,town,TRUE,40059,Harper
+4041760,Lawrence Creek,Lawrence Creek,OK,Oklahoma,town,TRUE,40037,Creek
+4041850,Lawton,Lawton,OK,Oklahoma,city,TRUE,40031,Comanche
+4041856,Lawtonka Acres,Lawtonka Acres,OK,Oklahoma,cdp,FALSE,40031,Comanche
+4041900,Leach,Leach,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4041950,Lebanon,Lebanon,OK,Oklahoma,cdp,FALSE,40095,Marshall
+4042050,Leedey,Leedey,OK,Oklahoma,town,TRUE,40043,Dewey
+4042150,Le Flore,Le Flore,OK,Oklahoma,town,TRUE,40079,Le Flore
+4042200,Lehigh,Lehigh,OK,Oklahoma,city,TRUE,40029,Coal
+4042300,Lenapah,Lenapah,OK,Oklahoma,town,TRUE,40105,Nowata
+4042450,Leon,Leon,OK,Oklahoma,town,TRUE,40085,Love
+4042500,Leonard,Leonard,OK,Oklahoma,cdp,FALSE,40143,Tulsa
+4042600,Lequire,Lequire,OK,Oklahoma,cdp,FALSE,40061,Haskell
+4042700,Lexington,Lexington,OK,Oklahoma,city,TRUE,40027,Cleveland
+4042850,Liberty,Liberty,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4042860,Liberty,Liberty,OK,Oklahoma,town,TRUE,40111,Okmulgee
+4043000,Lima,Lima,OK,Oklahoma,town,TRUE,40133,Seminole
+4043057,Limestone,Limestone,OK,Oklahoma,cdp,FALSE,40131,Rogers
+4043150,Lindsay,Lindsay,OK,Oklahoma,city,TRUE,40049,Garvin
+4043400,Little City,Little City,OK,Oklahoma,cdp,FALSE,40095,Marshall
+4043425,Little Ponderosa,Little Ponderosa,OK,Oklahoma,cdp,FALSE,40007,Beaver
+4043442,Little Rock,Little Rock,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4043450,Loco,Loco,OK,Oklahoma,town,TRUE,40137,Stephens
+4043500,Locust Grove,Locust Grove,OK,Oklahoma,town,TRUE,40097,Mayes
+4043725,Lone Chimney,Lone Chimney,OK,Oklahoma,town,TRUE,40117,Pawnee
+4043750,Lone Grove,Lone Grove,OK,Oklahoma,city,TRUE,40019,Carter
+4043850,Lone Wolf,Lone Wolf,OK,Oklahoma,town,TRUE,40075,Kiowa
+4043900,Long,Long,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4043950,Longdale,Longdale,OK,Oklahoma,town,TRUE,40011,Blaine
+4043975,Longtown,Longtown,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4044000,Lookeba,Lookeba,OK,Oklahoma,town,TRUE,40015,Caddo
+4044075,Lost City,Lost City,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4044100,Lotsee,Lotsee,OK,Oklahoma,town,TRUE,40143,Tulsa
+4044150,Loveland,Loveland,OK,Oklahoma,town,TRUE,40141,Tillman
+4044200,Lovell,Lovell,OK,Oklahoma,cdp,FALSE,40083,Logan
+4044275,Lowrey,Lowrey,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4044300,Loyal,Loyal,OK,Oklahoma,town,TRUE,40073,Kingfisher
+4044350,Lucien,Lucien,OK,Oklahoma,cdp,FALSE,40103,Noble
+4044500,Luther,Luther,OK,Oklahoma,town,TRUE,40109,Oklahoma
+4044775,Lyons Switch,Lyons Switch,OK,Oklahoma,cdp,FALSE,40001,Adair
+4044800,McAlester,McAlester,OK,Oklahoma,city,TRUE,40121,Pittsburg
+4044900,McBride,McBride,OK,Oklahoma,cdp,FALSE,40095,Marshall
+4044925,McCord,McCord,OK,Oklahoma,cdp,FALSE,40113,Osage
+4044950,McCurtain,McCurtain,OK,Oklahoma,town,TRUE,40061,Haskell
+4045350,McLoud,McLoud,OK,Oklahoma,city,TRUE,40125,Pottawatomie
+4045500,Macomb,Macomb,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4045750,Madill,Madill,OK,Oklahoma,city,TRUE,40095,Marshall
+4045930,Mallard Bay,Mallard Bay,OK,Oklahoma,cdp,FALSE,40145,Wagoner
+4046000,Manchester,Manchester,OK,Oklahoma,town,TRUE,40053,Grant
+4046050,Mangum,Mangum,OK,Oklahoma,city,TRUE,40055,Greer
+4046150,Manitou,Manitou,OK,Oklahoma,town,TRUE,40141,Tillman
+4046200,Mannford,Mannford,OK,Oklahoma,town,TRUE,40037,Creek
+4046300,Mannsville,Mannsville,OK,Oklahoma,town,TRUE,40069,Johnston
+4046400,Maramec,Maramec,OK,Oklahoma,town,TRUE,40117,Pawnee
+4046450,Marble City,Marble City,OK,Oklahoma,town,TRUE,40135,Sequoyah
+4046488,Marietta,Marietta,OK,Oklahoma,cdp,FALSE,40001,Adair
+4046500,Marietta,Marietta,OK,Oklahoma,city,TRUE,40085,Love
+4046550,Marland,Marland,OK,Oklahoma,town,TRUE,40103,Noble
+4046600,Marlow,Marlow,OK,Oklahoma,city,TRUE,40137,Stephens
+4046650,Marshall,Marshall,OK,Oklahoma,town,TRUE,40083,Logan
+4046700,Martha,Martha,OK,Oklahoma,town,TRUE,40065,Jackson
+4046900,Maud,Maud,OK,Oklahoma,city,TRUE,40125,Pottawatomie
+4047000,May,May,OK,Oklahoma,town,TRUE,40059,Harper
+4047150,Maysville,Maysville,OK,Oklahoma,town,TRUE,40087,McClain
+4047200,Mazie,Mazie,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4047250,Mead,Mead,OK,Oklahoma,town,TRUE,40013,Bryan
+4047300,Medford,Medford,OK,Oklahoma,city,TRUE,40053,Grant
+4047350,Medicine Park,Medicine Park,OK,Oklahoma,town,TRUE,40031,Comanche
+4047450,Meeker,Meeker,OK,Oklahoma,town,TRUE,40081,Lincoln
+4047550,Mehan,Mehan,OK,Oklahoma,cdp,FALSE,40119,Payne
+4047750,Meno,Meno,OK,Oklahoma,town,TRUE,40093,Major
+4047800,Meridian,Meridian,OK,Oklahoma,town,TRUE,40083,Logan
+4048000,Miami,Miami,OK,Oklahoma,city,TRUE,40115,Ottawa
+4048100,Middleberg,Middleberg,OK,Oklahoma,cdp,FALSE,40051,Grady
+4048350,Midwest City,Midwest City,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4048400,Milburn,Milburn,OK,Oklahoma,town,TRUE,40069,Johnston
+4048450,Milfay,Milfay,OK,Oklahoma,cdp,FALSE,40037,Creek
+4048500,Mill Creek,Mill Creek,OK,Oklahoma,town,TRUE,40069,Johnston
+4048600,Millerton,Millerton,OK,Oklahoma,town,TRUE,40089,McCurtain
+4048750,Minco,Minco,OK,Oklahoma,city,TRUE,40051,Grady
+4049000,Moffett,Moffett,OK,Oklahoma,town,TRUE,40135,Sequoyah
+4049050,Monroe,Monroe,OK,Oklahoma,cdp,FALSE,40079,Le Flore
+4049100,Moodys,Moodys,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4049200,Moore,Moore,OK,Oklahoma,city,TRUE,40027,Cleveland
+4049250,Mooreland,Mooreland,OK,Oklahoma,town,TRUE,40153,Woodward
+4049400,Morris,Morris,OK,Oklahoma,city,TRUE,40111,Okmulgee
+4049450,Morrison,Morrison,OK,Oklahoma,town,TRUE,40103,Noble
+4049550,Mounds,Mounds,OK,Oklahoma,town,TRUE,40037,Creek
+4049600,Mountain Park,Mountain Park,OK,Oklahoma,town,TRUE,40075,Kiowa
+4049650,Mountain View,Mountain View,OK,Oklahoma,town,TRUE,40075,Kiowa
+4049750,Moyers,Moyers,OK,Oklahoma,cdp,FALSE,40127,Pushmataha
+4049825,Mulberry,Mulberry,OK,Oklahoma,cdp,FALSE,40001,Adair
+4049850,Muldrow,Muldrow,OK,Oklahoma,town,TRUE,40135,Sequoyah
+4049860,Mule Barn,Mule Barn,OK,Oklahoma,town,TRUE,40117,Pawnee
+4049900,Mulhall,Mulhall,OK,Oklahoma,town,TRUE,40083,Logan
+4049950,Murphy,Murphy,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4050050,Muskogee,Muskogee,OK,Oklahoma,city,TRUE,40101,Muskogee
+4050100,Mustang,Mustang,OK,Oklahoma,city,TRUE,40017,Canadian
+4050150,Mutual,Mutual,OK,Oklahoma,town,TRUE,40153,Woodward
+4050200,Narcissa,Narcissa,OK,Oklahoma,cdp,FALSE,40115,Ottawa
+4050250,Nardin,Nardin,OK,Oklahoma,cdp,FALSE,40071,Kay
+4050300,Nash,Nash,OK,Oklahoma,town,TRUE,40053,Grant
+4050350,Nashoba,Nashoba,OK,Oklahoma,cdp,FALSE,40127,Pushmataha
+4050800,Nelagoney,Nelagoney,OK,Oklahoma,cdp,FALSE,40113,Osage
+4050975,Nescatunga,Nescatunga,OK,Oklahoma,cdp,FALSE,40003,Alfalfa
+4051050,New Alluwe,New Alluwe,OK,Oklahoma,town,TRUE,40105,Nowata
+4051150,Newcastle,Newcastle,OK,Oklahoma,city,TRUE,40087,McClain
+4051250,New Cordell,New Cordell,OK,Oklahoma,city,TRUE,40149,Washita
+4051275,New Eucha,New Eucha,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4051300,Newkirk,Newkirk,OK,Oklahoma,city,TRUE,40071,Kay
+4051750,New Woodville,New Woodville,OK,Oklahoma,town,TRUE,40095,Marshall
+4051800,Nichols Hills,Nichols Hills,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4051850,Nicoma Park,Nicoma Park,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4051900,Nicut,Nicut,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4052100,Ninnekah,Ninnekah,OK,Oklahoma,town,TRUE,40051,Grady
+4052150,Noble,Noble,OK,Oklahoma,city,TRUE,40027,Cleveland
+4052450,Norge,Norge,OK,Oklahoma,town,TRUE,40051,Grady
+4052500,Norman,Norman,OK,Oklahoma,city,TRUE,40027,Cleveland
+4052600,North Enid,North Enid,OK,Oklahoma,town,TRUE,40047,Garfield
+4052700,North Miami,North Miami,OK,Oklahoma,town,TRUE,40115,Ottawa
+4052859,Norwood,Norwood,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4052862,Notchietown,Notchietown,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4052900,Nowata,Nowata,OK,Oklahoma,city,TRUE,40105,Nowata
+4053210,Oak Grove,Oak Grove,OK,Oklahoma,town,TRUE,40117,Pawnee
+4053301,Oak Hill-Piney,Oak Hill-Piney,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4053350,Oakhurst,Oakhurst,OK,Oklahoma,cdp,FALSE,40143,Tulsa
+4053400,Oakland,Oakland,OK,Oklahoma,town,TRUE,40095,Marshall
+4053550,Oaks,Oaks,OK,Oklahoma,town,TRUE,40041,Delaware
+4053600,Oakwood,Oakwood,OK,Oklahoma,town,TRUE,40043,Dewey
+4053700,Ochelata,Ochelata,OK,Oklahoma,town,TRUE,40147,Washington
+4054000,Oilton,Oilton,OK,Oklahoma,city,TRUE,40037,Creek
+4054050,Okarche,Okarche,OK,Oklahoma,town,TRUE,40017,Canadian
+4054100,Okay,Okay,OK,Oklahoma,town,TRUE,40145,Wagoner
+4054150,Okeene,Okeene,OK,Oklahoma,town,TRUE,40011,Blaine
+4054200,Okemah,Okemah,OK,Oklahoma,city,TRUE,40107,Okfuskee
+4055000,Oklahoma City,Oklahoma City,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4055150,Okmulgee,Okmulgee,OK,Oklahoma,city,TRUE,40111,Okmulgee
+4055200,Oktaha,Oktaha,OK,Oklahoma,town,TRUE,40101,Muskogee
+4055275,Old Eucha,Old Eucha,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4055285,Old Green,Old Green,OK,Oklahoma,cdp,FALSE,40001,Adair
+4055350,Olive,Olive,OK,Oklahoma,cdp,FALSE,40037,Creek
+4055450,Olustee,Olustee,OK,Oklahoma,town,TRUE,40065,Jackson
+4055750,Oologah,Oologah,OK,Oklahoma,town,TRUE,40131,Rogers
+4055850,Optima,Optima,OK,Oklahoma,town,TRUE,40139,Texas
+4056050,Orlando,Orlando,OK,Oklahoma,town,TRUE,40083,Logan
+4056150,Osage,Osage,OK,Oklahoma,town,TRUE,40113,Osage
+4056650,Owasso,Owasso,OK,Oklahoma,city,TRUE,40143,Tulsa
+4056800,Paden,Paden,OK,Oklahoma,town,TRUE,40107,Okfuskee
+4056900,Panama,Panama,OK,Oklahoma,town,TRUE,40079,Le Flore
+4056950,Panola,Panola,OK,Oklahoma,cdp,FALSE,40077,Latimer
+4057100,Paoli,Paoli,OK,Oklahoma,town,TRUE,40049,Garvin
+4057150,Paradise Hill,Paradise Hill,OK,Oklahoma,town,TRUE,40135,Sequoyah
+4057300,Park Hill,Park Hill,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4057550,Pauls Valley,Pauls Valley,OK,Oklahoma,city,TRUE,40049,Garvin
+4057600,Pawhuska,Pawhuska,OK,Oklahoma,city,TRUE,40113,Osage
+4057650,Pawnee,Pawnee,OK,Oklahoma,city,TRUE,40117,Pawnee
+4057875,Peavine,Peavine,OK,Oklahoma,cdp,FALSE,40001,Adair
+4057900,Peckham,Peckham,OK,Oklahoma,cdp,FALSE,40071,Kay
+4057950,Peggs,Peggs,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4058050,Pensacola,Pensacola,OK,Oklahoma,town,TRUE,40097,Mayes
+4058100,Peoria,Peoria,OK,Oklahoma,town,TRUE,40115,Ottawa
+4058150,Perkins,Perkins,OK,Oklahoma,city,TRUE,40119,Payne
+4058250,Perry,Perry,OK,Oklahoma,city,TRUE,40103,Noble
+4058300,Pershing,Pershing,OK,Oklahoma,cdp,FALSE,40113,Osage
+4058400,Pettit,Pettit,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4058500,Phillips,Phillips,OK,Oklahoma,town,TRUE,40029,Coal
+4058650,Pickett,Pickett,OK,Oklahoma,cdp,FALSE,40123,Pontotoc
+4058700,Piedmont,Piedmont,OK,Oklahoma,city,TRUE,40017,Canadian
+4059100,Piney,Piney,OK,Oklahoma,cdp,FALSE,40001,Adair
+4059125,Pinhook Corner,Pinhook Corner,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4059150,Pink,Pink,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4059175,Pin Oak Acres,Pin Oak Acres,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4059350,Pittsburg,Pittsburg,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4059500,Platter,Platter,OK,Oklahoma,cdp,FALSE,40013,Bryan
+4059700,Pocasset,Pocasset,OK,Oklahoma,town,TRUE,40051,Grady
+4059750,Pocola,Pocola,OK,Oklahoma,town,TRUE,40079,Le Flore
+4059850,Ponca City,Ponca City,OK,Oklahoma,city,TRUE,40071,Kay
+4059950,Pond Creek,Pond Creek,OK,Oklahoma,city,TRUE,40053,Grant
+4060000,Pontotoc,Pontotoc,OK,Oklahoma,cdp,FALSE,40069,Johnston
+4060150,Porter,Porter,OK,Oklahoma,town,TRUE,40145,Wagoner
+4060250,Porum,Porum,OK,Oklahoma,town,TRUE,40101,Muskogee
+4060350,Poteau,Poteau,OK,Oklahoma,city,TRUE,40079,Le Flore
+4060500,Prague,Prague,OK,Oklahoma,city,TRUE,40081,Lincoln
+4060650,Preston,Preston,OK,Oklahoma,cdp,FALSE,40111,Okmulgee
+4060750,Proctor,Proctor,OK,Oklahoma,cdp,FALSE,40001,Adair
+4060850,Prue,Prue,OK,Oklahoma,town,TRUE,40113,Osage
+4061000,Pryor Creek,Pryor Creek,OK,Oklahoma,city,TRUE,40097,Mayes
+4061020,Pump Back,Pump Back,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4061113,Pumpkin Hollow,Pumpkin Hollow,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4061150,Purcell,Purcell,OK,Oklahoma,city,TRUE,40087,McClain
+4061250,Putnam,Putnam,OK,Oklahoma,town,TRUE,40043,Dewey
+4061400,Quapaw,Quapaw,OK,Oklahoma,town,TRUE,40115,Ottawa
+4061450,Quay,Quay,OK,Oklahoma,cdp,FALSE,40117,Pawnee
+4061500,Quinlan,Quinlan,OK,Oklahoma,cdp,FALSE,40153,Woodward
+4061550,Quinton,Quinton,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4061650,Ralston,Ralston,OK,Oklahoma,town,TRUE,40117,Pawnee
+4061700,Ramona,Ramona,OK,Oklahoma,town,TRUE,40147,Washington
+4061850,Randlett,Randlett,OK,Oklahoma,town,TRUE,40033,Cotton
+4061900,Ratliff City,Ratliff City,OK,Oklahoma,town,TRUE,40019,Carter
+4061950,Rattan,Rattan,OK,Oklahoma,town,TRUE,40127,Pushmataha
+4062000,Ravia,Ravia,OK,Oklahoma,town,TRUE,40069,Johnston
+4062100,Reagan,Reagan,OK,Oklahoma,cdp,FALSE,40069,Johnston
+4062200,Redbird,Redbird,OK,Oklahoma,town,TRUE,40145,Wagoner
+4062275,Redbird Smith,Redbird Smith,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4062550,Red Oak,Red Oak,OK,Oklahoma,town,TRUE,40077,Latimer
+4062650,Red Rock,Red Rock,OK,Oklahoma,town,TRUE,40103,Noble
+4062875,Remy,Remy,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4062900,Renfrow,Renfrow,OK,Oklahoma,town,TRUE,40053,Grant
+4062950,Rentiesville,Rentiesville,OK,Oklahoma,town,TRUE,40091,McIntosh
+4063100,Reydon,Reydon,OK,Oklahoma,town,TRUE,40129,Roger Mills
+4063350,Ringling,Ringling,OK,Oklahoma,town,TRUE,40067,Jefferson
+4063450,Ringwood,Ringwood,OK,Oklahoma,town,TRUE,40093,Major
+4063500,Ripley,Ripley,OK,Oklahoma,town,TRUE,40119,Payne
+4063537,River Bottom,River Bottom,OK,Oklahoma,cdp,FALSE,40101,Muskogee
+4063600,Rock Island,Rock Island,OK,Oklahoma,town,TRUE,40079,Le Flore
+4063700,Rocky,Rocky,OK,Oklahoma,town,TRUE,40149,Washita
+4063715,Rocky Ford,Rocky Ford,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4063720,Rocky Mountain,Rocky Mountain,OK,Oklahoma,cdp,FALSE,40001,Adair
+4063730,Rocky Point,Rocky Point,OK,Oklahoma,cdp,FALSE,40145,Wagoner
+4063750,Roff,Roff,OK,Oklahoma,town,TRUE,40123,Pontotoc
+4063800,Roland,Roland,OK,Oklahoma,town,TRUE,40135,Sequoyah
+4063900,Roosevelt,Roosevelt,OK,Oklahoma,town,TRUE,40075,Kiowa
+4063950,Rose,Rose,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4064000,Rosedale,Rosedale,OK,Oklahoma,town,TRUE,40087,McClain
+4064050,Rosston,Rosston,OK,Oklahoma,town,TRUE,40059,Harper
+4064300,Rush Springs,Rush Springs,OK,Oklahoma,town,TRUE,40051,Grady
+4064600,Ryan,Ryan,OK,Oklahoma,town,TRUE,40067,Jefferson
+4064850,St. Louis,St. Louis,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4064950,Salina,Salina,OK,Oklahoma,town,TRUE,40097,Mayes
+4065000,Sallisaw,Sallisaw,OK,Oklahoma,city,TRUE,40135,Sequoyah
+4065062,Sams Corner,Sams Corner,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4065240,Sand Hill,Sand Hill,OK,Oklahoma,cdp,FALSE,40101,Muskogee
+4065250,Sand Point,Sand Point,OK,Oklahoma,cdp,FALSE,40013,Bryan
+4065300,Sand Springs,Sand Springs,OK,Oklahoma,city,TRUE,40143,Tulsa
+4065400,Sapulpa,Sapulpa,OK,Oklahoma,city,TRUE,40037,Creek
+4065500,Sasakwa,Sasakwa,OK,Oklahoma,town,TRUE,40133,Seminole
+4065600,Savanna,Savanna,OK,Oklahoma,town,TRUE,40121,Pittsburg
+4065650,Sawyer,Sawyer,OK,Oklahoma,town,TRUE,40023,Choctaw
+4065700,Sayre,Sayre,OK,Oklahoma,city,TRUE,40009,Beckham
+4065900,Schulter,Schulter,OK,Oklahoma,town,TRUE,40111,Okmulgee
+4065950,Scipio,Scipio,OK,Oklahoma,cdp,FALSE,40121,Pittsburg
+4066250,Seiling,Seiling,OK,Oklahoma,city,TRUE,40043,Dewey
+4066300,Selman,Selman,OK,Oklahoma,cdp,FALSE,40059,Harper
+4066350,Seminole,Seminole,OK,Oklahoma,city,TRUE,40133,Seminole
+4066400,Sentinel,Sentinel,OK,Oklahoma,town,TRUE,40149,Washita
+4066450,Sequoyah,Sequoyah,OK,Oklahoma,cdp,FALSE,40131,Rogers
+4066500,Seward,Seward,OK,Oklahoma,cdp,FALSE,40083,Logan
+4066510,Shady Grove,Shady Grove,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4066520,Shady Grove,Shady Grove,OK,Oklahoma,cdp,FALSE,40091,McIntosh
+4066550,Shady Point,Shady Point,OK,Oklahoma,town,TRUE,40079,Le Flore
+4066600,Shamrock,Shamrock,OK,Oklahoma,town,TRUE,40037,Creek
+4066650,Sharon,Sharon,OK,Oklahoma,town,TRUE,40153,Woodward
+4066750,Shattuck,Shattuck,OK,Oklahoma,town,TRUE,40045,Ellis
+4066800,Shawnee,Shawnee,OK,Oklahoma,city,TRUE,40125,Pottawatomie
+4067200,Shidler,Shidler,OK,Oklahoma,city,TRUE,40113,Osage
+4067400,Short,Short,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4067550,Silo,Silo,OK,Oklahoma,town,TRUE,40013,Bryan
+4067625,Simms,Simms,OK,Oklahoma,cdp,FALSE,40101,Muskogee
+4067800,Skedee,Skedee,OK,Oklahoma,town,TRUE,40117,Pawnee
+4067850,Skiatook,Skiatook,OK,Oklahoma,city,TRUE,40113,Osage
+4067950,Slaughterville,Slaughterville,OK,Oklahoma,town,TRUE,40027,Cleveland
+4068000,Slick,Slick,OK,Oklahoma,town,TRUE,40037,Creek
+4068200,Smith Village,Smith Village,OK,Oklahoma,town,TRUE,40109,Oklahoma
+4068250,Smithville,Smithville,OK,Oklahoma,town,TRUE,40089,McCurtain
+4068275,Snake Creek,Snake Creek,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4068400,Snyder,Snyder,OK,Oklahoma,city,TRUE,40075,Kiowa
+4068500,Soper,Soper,OK,Oklahoma,town,TRUE,40023,Choctaw
+4068537,Sour John,Sour John,OK,Oklahoma,cdp,FALSE,40101,Muskogee
+4068600,South Coffeyville,South Coffeyville,OK,Oklahoma,town,TRUE,40105,Nowata
+4068950,Sparks,Sparks,OK,Oklahoma,town,TRUE,40081,Lincoln
+4068951,Sparrowhawk,Sparrowhawk,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4069000,Spaulding,Spaulding,OK,Oklahoma,town,TRUE,40063,Hughes
+4069050,Spavinaw,Spavinaw,OK,Oklahoma,town,TRUE,40097,Mayes
+4069200,Spencer,Spencer,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4069300,Sperry,Sperry,OK,Oklahoma,town,TRUE,40143,Tulsa
+4069350,Spiro,Spiro,OK,Oklahoma,town,TRUE,40079,Le Flore
+4069392,Sportmans Shores,Sportmans Shores,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4069400,Sportsmen Acres,Sportsmen Acres,OK,Oklahoma,town,TRUE,40097,Mayes
+4069500,Springer,Springer,OK,Oklahoma,town,TRUE,40019,Carter
+4070037,Steely Hollow,Steely Hollow,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4070150,Sterling,Sterling,OK,Oklahoma,town,TRUE,40031,Comanche
+4070200,Stidham,Stidham,OK,Oklahoma,town,TRUE,40091,McIntosh
+4070250,Stigler,Stigler,OK,Oklahoma,city,TRUE,40061,Haskell
+4070300,Stillwater,Stillwater,OK,Oklahoma,city,TRUE,40119,Payne
+4070350,Stilwell,Stilwell,OK,Oklahoma,city,TRUE,40001,Adair
+4070500,Stonewall,Stonewall,OK,Oklahoma,town,TRUE,40123,Pontotoc
+4070512,Stoney Point,Stoney Point,OK,Oklahoma,cdp,FALSE,40135,Sequoyah
+4070750,Strang,Strang,OK,Oklahoma,town,TRUE,40097,Mayes
+4070800,Stratford,Stratford,OK,Oklahoma,town,TRUE,40049,Garvin
+4070850,Stringtown,Stringtown,OK,Oklahoma,town,TRUE,40005,Atoka
+4070950,Strong City,Strong City,OK,Oklahoma,town,TRUE,40129,Roger Mills
+4071000,Stroud,Stroud,OK,Oklahoma,city,TRUE,40081,Lincoln
+4071050,Stuart,Stuart,OK,Oklahoma,town,TRUE,40063,Hughes
+4071250,Sugden,Sugden,OK,Oklahoma,town,TRUE,40067,Jefferson
+4071350,Sulphur,Sulphur,OK,Oklahoma,city,TRUE,40099,Murray
+4071450,Summit,Summit,OK,Oklahoma,town,TRUE,40101,Muskogee
+4071500,Sumner,Sumner,OK,Oklahoma,cdp,FALSE,40103,Noble
+4071650,Sunray,Sunray,OK,Oklahoma,cdp,FALSE,40137,Stephens
+4071900,Sweetwater,Sweetwater,OK,Oklahoma,town,TRUE,40009,Beckham
+4071950,Swink,Swink,OK,Oklahoma,cdp,FALSE,40023,Choctaw
+4071965,Sycamore,Sycamore,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4072050,Taft,Taft,OK,Oklahoma,town,TRUE,40101,Muskogee
+4072075,Tagg Flats,Tagg Flats,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4072100,Tahlequah,Tahlequah,OK,Oklahoma,city,TRUE,40021,Cherokee
+4072200,Talala,Talala,OK,Oklahoma,town,TRUE,40131,Rogers
+4072250,Talihina,Talihina,OK,Oklahoma,town,TRUE,40079,Le Flore
+4072350,Taloga,Taloga,OK,Oklahoma,town,TRUE,40043,Dewey
+4072400,Tamaha,Tamaha,OK,Oklahoma,town,TRUE,40061,Haskell
+4072500,Tatums,Tatums,OK,Oklahoma,town,TRUE,40019,Carter
+4072610,Taylor Ferry,Taylor Ferry,OK,Oklahoma,cdp,FALSE,40145,Wagoner
+4072650,Tecumseh,Tecumseh,OK,Oklahoma,city,TRUE,40125,Pottawatomie
+4072750,Temple,Temple,OK,Oklahoma,town,TRUE,40033,Cotton
+4072775,Tenkiller,Tenkiller,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4072800,Teresita,Teresita,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4072850,Terlton,Terlton,OK,Oklahoma,town,TRUE,40117,Pawnee
+4072900,Terral,Terral,OK,Oklahoma,town,TRUE,40067,Jefferson
+4072950,Texanna,Texanna,OK,Oklahoma,cdp,FALSE,40091,McIntosh
+4073100,Texhoma,Texhoma,OK,Oklahoma,town,TRUE,40139,Texas
+4073150,Texola,Texola,OK,Oklahoma,town,TRUE,40009,Beckham
+4073200,Thackerville,Thackerville,OK,Oklahoma,town,TRUE,40085,Love
+4073250,The Village,The Village,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4073450,Thomas,Thomas,OK,Oklahoma,city,TRUE,40039,Custer
+4073600,Tiawah,Tiawah,OK,Oklahoma,cdp,FALSE,40131,Rogers
+4073850,Tipton,Tipton,OK,Oklahoma,town,TRUE,40141,Tillman
+4073900,Tishomingo,Tishomingo,OK,Oklahoma,city,TRUE,40069,Johnston
+4073950,Titanic,Titanic,OK,Oklahoma,cdp,FALSE,40001,Adair
+4074150,Tonkawa,Tonkawa,OK,Oklahoma,city,TRUE,40071,Kay
+4074159,Tonkawa Tribal Housing,Tonkawa Tribal Housing,OK,Oklahoma,cdp,FALSE,40071,Kay
+4074180,Toppers,Toppers,OK,Oklahoma,cdp,FALSE,40145,Wagoner
+4074400,Tribbey,Tribbey,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4074550,Tryon,Tryon,OK,Oklahoma,town,TRUE,40081,Lincoln
+4074650,Tullahassee,Tullahassee,OK,Oklahoma,town,TRUE,40145,Wagoner
+4075000,Tulsa,Tulsa,OK,Oklahoma,city,TRUE,40143,Tulsa
+4075050,Tupelo,Tupelo,OK,Oklahoma,city,TRUE,40029,Coal
+4075150,Turley,Turley,OK,Oklahoma,cdp,FALSE,40143,Tulsa
+4075200,Turpin,Turpin,OK,Oklahoma,cdp,FALSE,40007,Beaver
+4075250,Tushka,Tushka,OK,Oklahoma,town,TRUE,40005,Atoka
+4075300,Tuskahoma,Tuskahoma,OK,Oklahoma,cdp,FALSE,40127,Pushmataha
+4075450,Tuttle,Tuttle,OK,Oklahoma,city,TRUE,40051,Grady
+4075575,Twin Lakes,Twin Lakes,OK,Oklahoma,cdp,FALSE,40083,Logan
+4075600,Twin Oaks,Twin Oaks,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4075750,Tyrone,Tyrone,OK,Oklahoma,town,TRUE,40139,Texas
+4075950,Union City,Union City,OK,Oklahoma,town,TRUE,40017,Canadian
+4076350,Utica,Utica,OK,Oklahoma,cdp,FALSE,40013,Bryan
+4076500,Valley Brook,Valley Brook,OK,Oklahoma,town,TRUE,40109,Oklahoma
+4076600,Valley Park,Valley Park,OK,Oklahoma,town,TRUE,40131,Rogers
+4076650,Valliant,Valliant,OK,Oklahoma,town,TRUE,40089,McCurtain
+4076850,Vanoss,Vanoss,OK,Oklahoma,cdp,FALSE,40123,Pontotoc
+4076900,Velma,Velma,OK,Oklahoma,town,TRUE,40137,Stephens
+4076950,Vera,Vera,OK,Oklahoma,town,TRUE,40147,Washington
+4077000,Verden,Verden,OK,Oklahoma,town,TRUE,40051,Grady
+4077050,Verdigris,Verdigris,OK,Oklahoma,town,TRUE,40131,Rogers
+4077150,Vernon,Vernon,OK,Oklahoma,town,TRUE,40091,McIntosh
+4077250,Vian,Vian,OK,Oklahoma,town,TRUE,40135,Sequoyah
+4077300,Vici,Vici,OK,Oklahoma,town,TRUE,40043,Dewey
+4077550,Vinita,Vinita,OK,Oklahoma,city,TRUE,40035,Craig
+4077850,Wagoner,Wagoner,OK,Oklahoma,city,TRUE,40145,Wagoner
+4077900,Wainwright,Wainwright,OK,Oklahoma,town,TRUE,40101,Muskogee
+4077950,Wakita,Wakita,OK,Oklahoma,town,TRUE,40053,Grant
+4078150,Walters,Walters,OK,Oklahoma,city,TRUE,40033,Cotton
+4078200,Wanette,Wanette,OK,Oklahoma,town,TRUE,40125,Pottawatomie
+4078250,Wann,Wann,OK,Oklahoma,town,TRUE,40105,Nowata
+4078300,Wapanucka,Wapanucka,OK,Oklahoma,town,TRUE,40069,Johnston
+4078350,Wardville,Wardville,OK,Oklahoma,cdp,FALSE,40005,Atoka
+4078400,Warner,Warner,OK,Oklahoma,town,TRUE,40101,Muskogee
+4078500,Warr Acres,Warr Acres,OK,Oklahoma,city,TRUE,40109,Oklahoma
+4078650,Warwick,Warwick,OK,Oklahoma,town,TRUE,40081,Lincoln
+4078700,Washington,Washington,OK,Oklahoma,town,TRUE,40087,McClain
+4078750,Washita,Washita,OK,Oklahoma,cdp,FALSE,40015,Caddo
+4078950,Watonga,Watonga,OK,Oklahoma,city,TRUE,40011,Blaine
+4079000,Watova,Watova,OK,Oklahoma,cdp,FALSE,40105,Nowata
+4079100,Watts,Watts,OK,Oklahoma,town,TRUE,40001,Adair
+4079150,Wauhillau,Wauhillau,OK,Oklahoma,cdp,FALSE,40001,Adair
+4079200,Waukomis,Waukomis,OK,Oklahoma,town,TRUE,40047,Garfield
+4079250,Waurika,Waurika,OK,Oklahoma,city,TRUE,40067,Jefferson
+4079300,Wayne,Wayne,OK,Oklahoma,town,TRUE,40087,McClain
+4079350,Waynoka,Waynoka,OK,Oklahoma,city,TRUE,40151,Woods
+4079450,Weatherford,Weatherford,OK,Oklahoma,city,TRUE,40039,Custer
+4079600,Webb City,Webb City,OK,Oklahoma,town,TRUE,40113,Osage
+4079650,Webbers Falls,Webbers Falls,OK,Oklahoma,town,TRUE,40101,Muskogee
+4079750,Welch,Welch,OK,Oklahoma,town,TRUE,40035,Craig
+4079800,Weleetka,Weleetka,OK,Oklahoma,town,TRUE,40107,Okfuskee
+4079850,Welling,Welling,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4079900,Wellston,Wellston,OK,Oklahoma,town,TRUE,40081,Lincoln
+4080000,Welty,Welty,OK,Oklahoma,cdp,FALSE,40107,Okfuskee
+4080230,West Peavine,West Peavine,OK,Oklahoma,cdp,FALSE,40001,Adair
+4080250,Westport,Westport,OK,Oklahoma,town,TRUE,40117,Pawnee
+4080350,West Siloam Springs,West Siloam Springs,OK,Oklahoma,town,TRUE,40041,Delaware
+4080450,Westville,Westville,OK,Oklahoma,town,TRUE,40001,Adair
+4080500,Wetumka,Wetumka,OK,Oklahoma,city,TRUE,40063,Hughes
+4080550,Wewoka,Wewoka,OK,Oklahoma,city,TRUE,40133,Seminole
+4080675,Whippoorwill,Whippoorwill,OK,Oklahoma,cdp,FALSE,40113,Osage
+4080750,White Eagle,White Eagle,OK,Oklahoma,cdp,FALSE,40071,Kay
+4080800,Whitefield,Whitefield,OK,Oklahoma,town,TRUE,40061,Haskell
+4080813,Whitehorn Cove,Whitehorn Cove,OK,Oklahoma,cdp,FALSE,40145,Wagoner
+4080850,White Oak,White Oak,OK,Oklahoma,cdp,FALSE,40035,Craig
+4080900,Whitesboro,Whitesboro,OK,Oklahoma,cdp,FALSE,40079,Le Flore
+4080912,White Water,White Water,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4080975,Wickliffe,Wickliffe,OK,Oklahoma,cdp,FALSE,40097,Mayes
+4081000,Wilburton,Wilburton,OK,Oklahoma,city,TRUE,40077,Latimer
+4081300,Willow,Willow,OK,Oklahoma,town,TRUE,40055,Greer
+4081500,Wilson,Wilson,OK,Oklahoma,city,TRUE,40019,Carter
+4081575,Winchester,Winchester,OK,Oklahoma,town,TRUE,40111,Okmulgee
+4081750,Wister,Wister,OK,Oklahoma,town,TRUE,40079,Le Flore
+4081912,Woodall,Woodall,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4082000,Woodlawn Park,Woodlawn Park,OK,Oklahoma,town,TRUE,40109,Oklahoma
+4082150,Woodward,Woodward,OK,Oklahoma,city,TRUE,40153,Woodward
+4082200,Wright City,Wright City,OK,Oklahoma,town,TRUE,40089,McCurtain
+4082250,Wyandotte,Wyandotte,OK,Oklahoma,town,TRUE,40115,Ottawa
+4082400,Wynnewood,Wynnewood,OK,Oklahoma,city,TRUE,40049,Garvin
+4082450,Wynona,Wynona,OK,Oklahoma,town,TRUE,40113,Osage
+4082500,Yale,Yale,OK,Oklahoma,city,TRUE,40119,Payne
+4082650,Yeager,Yeager,OK,Oklahoma,town,TRUE,40063,Hughes
+4082950,Yukon,Yukon,OK,Oklahoma,city,TRUE,40017,Canadian
+4083030,Zeb,Zeb,OK,Oklahoma,cdp,FALSE,40021,Cherokee
+4083050,Zena,Zena,OK,Oklahoma,cdp,FALSE,40041,Delaware
+4083125,Zion,Zion,OK,Oklahoma,cdp,FALSE,40001,Adair

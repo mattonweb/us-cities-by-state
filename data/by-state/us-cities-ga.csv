@@ -1,0 +1,676 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+1300184,Abbeville,Abbeville,GA,Georgia,city,TRUE,13315,Wilcox
+1300408,Acworth,Acworth,GA,Georgia,city,TRUE,13067,Cobb
+1300436,Adairsville,Adairsville,GA,Georgia,city,TRUE,13015,Bartow
+1300576,Adel,Adel,GA,Georgia,city,TRUE,13075,Cook
+1300660,Adrian,Adrian,GA,Georgia,city,TRUE,13107,Emanuel
+1300828,Ailey,Ailey,GA,Georgia,city,TRUE,13209,Montgomery
+1300996,Alamo,Alamo,GA,Georgia,town,TRUE,13309,Wheeler
+1301024,Alapaha,Alapaha,GA,Georgia,town,TRUE,13019,Berrien
+1301052,Albany,Albany,GA,Georgia,city,TRUE,13095,Dougherty
+1301248,Aldora,Aldora,GA,Georgia,town,TRUE,13171,Lamar
+1301472,Allenhurst,Allenhurst,GA,Georgia,city,TRUE,13179,Liberty
+1301500,Allentown,Allentown,GA,Georgia,city,TRUE,13319,Wilkinson
+1301612,Alma,Alma,GA,Georgia,city,TRUE,13005,Bacon
+1301696,Alpharetta,Alpharetta,GA,Georgia,city,TRUE,13121,Fulton
+1301808,Alston,Alston,GA,Georgia,town,TRUE,13209,Montgomery
+1301948,Alto,Alto,GA,Georgia,town,TRUE,13011,Banks
+1302060,Ambrose,Ambrose,GA,Georgia,city,TRUE,13069,Coffee
+1302116,Americus,Americus,GA,Georgia,city,TRUE,13261,Sumter
+1302256,Andersonville,Andersonville,GA,Georgia,city,TRUE,13261,Sumter
+1302364,Antioch,Antioch,GA,Georgia,cdp,FALSE,13145,Harris
+1302536,Appling,Appling,GA,Georgia,cdp,FALSE,13073,Columbia
+1302564,Arabi,Arabi,GA,Georgia,town,TRUE,13081,Crisp
+1302592,Aragon,Aragon,GA,Georgia,city,TRUE,13233,Polk
+1302648,Arcade,Arcade,GA,Georgia,city,TRUE,13157,Jackson
+1302844,Argyle,Argyle,GA,Georgia,town,TRUE,13065,Clinch
+1302928,Arlington,Arlington,GA,Georgia,city,TRUE,13037,Calhoun
+1303124,Arnoldsville,Arnoldsville,GA,Georgia,city,TRUE,13221,Oglethorpe
+1303236,Ashburn,Ashburn,GA,Georgia,city,TRUE,13287,Turner
+1303440,Athens,Athens,GA,Georgia,balance,FALSE,13059,Clarke
+1304000,Atlanta,Atlanta,GA,Georgia,city,TRUE,13121,Fulton
+1304084,Attapulgus,Attapulgus,GA,Georgia,city,TRUE,13087,Decatur
+1304140,Auburn,Auburn,GA,Georgia,city,TRUE,13013,Barrow
+1304204,Augusta,Augusta,GA,Georgia,balance,FALSE,13245,Richmond
+1304252,Austell,Austell,GA,Georgia,city,TRUE,13067,Cobb
+1304392,Avalon,Avalon,GA,Georgia,town,TRUE,13257,Stephens
+1304448,Avera,Avera,GA,Georgia,city,TRUE,13163,Jefferson
+1304644,Avondale Estates,Avondale Estates,GA,Georgia,city,TRUE,13089,DeKalb
+1304700,Axson,Axson,GA,Georgia,cdp,FALSE,13003,Atkinson
+1304840,Baconton,Baconton,GA,Georgia,city,TRUE,13205,Mitchell
+1304896,Bainbridge,Bainbridge,GA,Georgia,city,TRUE,13087,Decatur
+1304980,Baldwin,Baldwin,GA,Georgia,city,TRUE,13137,Habersham
+1305036,Ball Ground,Ball Ground,GA,Georgia,city,TRUE,13057,Cherokee
+1305344,Barnesville,Barnesville,GA,Georgia,city,TRUE,13171,Lamar
+1305680,Bartow,Bartow,GA,Georgia,town,TRUE,13163,Jefferson
+1305708,Barwick,Barwick,GA,Georgia,city,TRUE,13027,Brooks
+1306016,Baxley,Baxley,GA,Georgia,city,TRUE,13001,Appling
+1306688,Bellville,Bellville,GA,Georgia,city,TRUE,13109,Evans
+1306884,Belvedere Park,Belvedere Park,GA,Georgia,cdp,FALSE,13089,DeKalb
+1306968,Bemiss,Bemiss,GA,Georgia,cdp,FALSE,13185,Lowndes
+1307248,Berkeley Lake,Berkeley Lake,GA,Georgia,city,TRUE,13135,Gwinnett
+1307304,Berlin,Berlin,GA,Georgia,city,TRUE,13071,Colquitt
+1307380,Berry College,Berry College,GA,Georgia,cdp,FALSE,13115,Floyd
+1307612,Bethlehem,Bethlehem,GA,Georgia,town,TRUE,13013,Barrow
+1307640,Between,Between,GA,Georgia,town,TRUE,13297,Walton
+1308200,Bishop,Bishop,GA,Georgia,town,TRUE,13219,Oconee
+1308284,Blackshear,Blackshear,GA,Georgia,city,TRUE,13229,Pierce
+1308480,Blairsville,Blairsville,GA,Georgia,city,TRUE,13291,Union
+1308536,Blakely,Blakely,GA,Georgia,city,TRUE,13099,Early
+1308844,Bloomingdale,Bloomingdale,GA,Georgia,city,TRUE,13051,Chatham
+1308928,Blue Ridge,Blue Ridge,GA,Georgia,city,TRUE,13111,Fannin
+1308956,Bluffton,Bluffton,GA,Georgia,town,TRUE,13061,Clay
+1309040,Blythe,Blythe,GA,Georgia,city,TRUE,13245,Richmond
+1309068,Bogart,Bogart,GA,Georgia,town,TRUE,13219,Oconee
+1309152,Bolingbroke,Bolingbroke,GA,Georgia,cdp,FALSE,13207,Monroe
+1309272,Bonanza,Bonanza,GA,Georgia,cdp,FALSE,13063,Clayton
+1309460,Boston,Boston,GA,Georgia,city,TRUE,13275,Thomas
+1309488,Bostwick,Bostwick,GA,Georgia,city,TRUE,13211,Morgan
+1309544,Bowdon,Bowdon,GA,Georgia,city,TRUE,13045,Carroll
+1309656,Bowersville,Bowersville,GA,Georgia,town,TRUE,13147,Hart
+1309712,Bowman,Bowman,GA,Georgia,city,TRUE,13105,Elbert
+1309768,Box Springs,Box Springs,GA,Georgia,cdp,FALSE,13263,Talbot
+1309852,Boykin,Boykin,GA,Georgia,cdp,FALSE,13201,Miller
+1310076,Braselton,Braselton,GA,Georgia,town,TRUE,13013,Barrow
+1310104,Braswell,Braswell,GA,Georgia,town,TRUE,13223,Paulding
+1310132,Bremen,Bremen,GA,Georgia,city,TRUE,13143,Haralson
+1310608,Brinson,Brinson,GA,Georgia,town,TRUE,13087,Decatur
+1310664,Bristol,Bristol,GA,Georgia,cdp,FALSE,13229,Pierce
+1310860,Bronwood,Bronwood,GA,Georgia,town,TRUE,13273,Terrell
+1310944,Brookhaven,Brookhaven,GA,Georgia,city,TRUE,13089,DeKalb
+1311000,Brooklet,Brooklet,GA,Georgia,city,TRUE,13031,Bulloch
+1311056,Brooks,Brooks,GA,Georgia,town,TRUE,13113,Fayette
+1311504,Broxton,Broxton,GA,Georgia,city,TRUE,13069,Coffee
+1311560,Brunswick,Brunswick,GA,Georgia,city,TRUE,13127,Glynn
+1311616,Buchanan,Buchanan,GA,Georgia,city,TRUE,13143,Haralson
+1311626,Buckhead,Buckhead,GA,Georgia,cdp,FALSE,13029,Bryan
+1311672,Buckhead,Buckhead,GA,Georgia,town,TRUE,13211,Morgan
+1311728,Buena Vista,Buena Vista,GA,Georgia,city,TRUE,13197,Marion
+1311784,Buford,Buford,GA,Georgia,city,TRUE,13135,Gwinnett
+1312120,Butler,Butler,GA,Georgia,city,TRUE,13269,Taylor
+1312232,Byromville,Byromville,GA,Georgia,town,TRUE,13093,Dooly
+1312260,Byron,Byron,GA,Georgia,city,TRUE,13225,Peach
+1312344,Cadwell,Cadwell,GA,Georgia,town,TRUE,13175,Laurens
+1312400,Cairo,Cairo,GA,Georgia,city,TRUE,13131,Grady
+1312456,Calhoun,Calhoun,GA,Georgia,city,TRUE,13129,Gordon
+1312484,Calvary,Calvary,GA,Georgia,cdp,FALSE,13131,Grady
+1312512,Camak,Camak,GA,Georgia,town,TRUE,13301,Warren
+1312624,Camilla,Camilla,GA,Georgia,city,TRUE,13205,Mitchell
+1312834,Candler-McAfee,Candler-McAfee,GA,Georgia,cdp,FALSE,13089,DeKalb
+1312932,Canon,Canon,GA,Georgia,city,TRUE,13119,Franklin
+1312960,Canoochee,Canoochee,GA,Georgia,cdp,FALSE,13107,Emanuel
+1312988,Canton,Canton,GA,Georgia,city,TRUE,13057,Cherokee
+1313184,Carl,Carl,GA,Georgia,town,TRUE,13013,Barrow
+1313212,Carlton,Carlton,GA,Georgia,city,TRUE,13195,Madison
+1313352,Carnesville,Carnesville,GA,Georgia,city,TRUE,13119,Franklin
+1313492,Carrollton,Carrollton,GA,Georgia,city,TRUE,13045,Carroll
+1313688,Cartersville,Cartersville,GA,Georgia,city,TRUE,13015,Bartow
+1314024,Cataula,Cataula,GA,Georgia,cdp,FALSE,13145,Harris
+1314108,Cave Spring,Cave Spring,GA,Georgia,city,TRUE,13115,Floyd
+1314192,Cecil,Cecil,GA,Georgia,city,TRUE,13075,Cook
+1314472,Cedar Springs,Cedar Springs,GA,Georgia,cdp,FALSE,13099,Early
+1314500,Cedartown,Cedartown,GA,Georgia,city,TRUE,13233,Polk
+1314920,Centerville,Centerville,GA,Georgia,city,TRUE,13153,Houston
+1315026,Centralhatchee,Centralhatchee,GA,Georgia,town,TRUE,13149,Heard
+1315172,Chamblee,Chamblee,GA,Georgia,city,TRUE,13089,DeKalb
+1315508,Chatsworth,Chatsworth,GA,Georgia,city,TRUE,13213,Murray
+1315552,Chattahoochee Hills,Chattahoochee Hills,GA,Georgia,city,TRUE,13121,Fulton
+1315585,Chattanooga Valley,Chattanooga Valley,GA,Georgia,cdp,FALSE,13295,Walker
+1315648,Chauncey,Chauncey,GA,Georgia,city,TRUE,13091,Dodge
+1315844,Cherry Log,Cherry Log,GA,Georgia,cdp,FALSE,13123,Gilmer
+1315900,Chester,Chester,GA,Georgia,town,TRUE,13091,Dodge
+1315984,Chickamauga,Chickamauga,GA,Georgia,city,TRUE,13295,Walker
+1316460,Clarkesville,Clarkesville,GA,Georgia,city,TRUE,13137,Habersham
+1316544,Clarkston,Clarkston,GA,Georgia,city,TRUE,13089,DeKalb
+1316600,Claxton,Claxton,GA,Georgia,city,TRUE,13109,Evans
+1316656,Clayton,Clayton,GA,Georgia,city,TRUE,13241,Rabun
+1316796,Clermont,Clermont,GA,Georgia,town,TRUE,13139,Hall
+1316824,Cleveland,Cleveland,GA,Georgia,city,TRUE,13311,White
+1316908,Climax,Climax,GA,Georgia,city,TRUE,13087,Decatur
+1317132,Clyattville,Clyattville,GA,Georgia,cdp,FALSE,13185,Lowndes
+1317272,Cobbtown,Cobbtown,GA,Georgia,city,TRUE,13267,Tattnall
+1317328,Cochran,Cochran,GA,Georgia,city,TRUE,13023,Bleckley
+1317468,Cogdell,Cogdell,GA,Georgia,cdp,FALSE,13065,Clinch
+1317496,Cohutta,Cohutta,GA,Georgia,city,TRUE,13313,Whitfield
+1317552,Colbert,Colbert,GA,Georgia,city,TRUE,13195,Madison
+1317580,Coleman,Coleman,GA,Georgia,cdp,FALSE,13243,Randolph
+1317776,College Park,College Park,GA,Georgia,city,TRUE,13121,Fulton
+1317832,Collins,Collins,GA,Georgia,city,TRUE,13267,Tattnall
+1318000,Colquitt,Colquitt,GA,Georgia,city,TRUE,13201,Miller
+1319000,Columbus,Columbus,GA,Georgia,city,TRUE,13215,Muscogee
+1319084,Comer,Comer,GA,Georgia,city,TRUE,13195,Madison
+1319112,Commerce,Commerce,GA,Georgia,city,TRUE,13157,Jackson
+1319168,Concord,Concord,GA,Georgia,city,TRUE,13231,Pike
+1319280,Conley,Conley,GA,Georgia,cdp,FALSE,13063,Clayton
+1319336,Conyers,Conyers,GA,Georgia,city,TRUE,13247,Rockdale
+1319392,Coolidge,Coolidge,GA,Georgia,city,TRUE,13275,Thomas
+1319616,Cordele,Cordele,GA,Georgia,city,TRUE,13081,Crisp
+1319728,Cornelia,Cornelia,GA,Georgia,city,TRUE,13137,Habersham
+1319830,Country Club Estates,Country Club Estates,GA,Georgia,cdp,FALSE,13127,Glynn
+1320064,Covington,Covington,GA,Georgia,city,TRUE,13217,Newton
+1320288,Crawford,Crawford,GA,Georgia,city,TRUE,13221,Oglethorpe
+1320316,Crawfordville,Crawfordville,GA,Georgia,city,TRUE,13265,Taliaferro
+1320372,Crescent,Crescent,GA,Georgia,cdp,FALSE,13191,McIntosh
+1320550,Crooked Creek,Crooked Creek,GA,Georgia,cdp,FALSE,13237,Putnam
+1320848,Culloden,Culloden,GA,Georgia,city,TRUE,13207,Monroe
+1320932,Cumming,Cumming,GA,Georgia,city,TRUE,13117,Forsyth
+1321017,Cusseta,Cusseta,GA,Georgia,consolidated_city,TRUE,13053,Chattahoochee
+1321072,Cuthbert,Cuthbert,GA,Georgia,city,TRUE,13243,Randolph
+1321184,Dacula,Dacula,GA,Georgia,city,TRUE,13135,Gwinnett
+1321240,Dahlonega,Dahlonega,GA,Georgia,city,TRUE,13187,Lumpkin
+1321268,Daisy,Daisy,GA,Georgia,city,TRUE,13109,Evans
+1321324,Dallas,Dallas,GA,Georgia,city,TRUE,13223,Paulding
+1321380,Dalton,Dalton,GA,Georgia,city,TRUE,13313,Whitfield
+1321436,Damascus,Damascus,GA,Georgia,city,TRUE,13099,Early
+1321632,Danielsville,Danielsville,GA,Georgia,city,TRUE,13195,Madison
+1321688,Danville,Danville,GA,Georgia,town,TRUE,13289,Twiggs
+1321716,Darien,Darien,GA,Georgia,city,TRUE,13191,McIntosh
+1321744,Dasher,Dasher,GA,Georgia,town,TRUE,13185,Lowndes
+1321800,Davisboro,Davisboro,GA,Georgia,city,TRUE,13303,Washington
+1321912,Dawson,Dawson,GA,Georgia,city,TRUE,13273,Terrell
+1321940,Dawsonville,Dawsonville,GA,Georgia,city,TRUE,13085,Dawson
+1322024,Dearing,Dearing,GA,Georgia,town,TRUE,13189,McDuffie
+1322052,Decatur,Decatur,GA,Georgia,city,TRUE,13089,DeKalb
+1322080,Deenwood,Deenwood,GA,Georgia,cdp,FALSE,13299,Ware
+1322108,Deepstep,Deepstep,GA,Georgia,town,TRUE,13303,Washington
+1322304,Demorest,Demorest,GA,Georgia,city,TRUE,13137,Habersham
+1322388,Denton,Denton,GA,Georgia,city,TRUE,13161,Jeff Davis
+1322472,De Soto,De Soto,GA,Georgia,city,TRUE,13261,Sumter
+1322724,Dewy Rose,Dewy Rose,GA,Georgia,cdp,FALSE,13105,Elbert
+1322752,Dexter,Dexter,GA,Georgia,town,TRUE,13175,Laurens
+1322976,Dillard,Dillard,GA,Georgia,city,TRUE,13241,Rabun
+1323060,Dixie,Dixie,GA,Georgia,cdp,FALSE,13027,Brooks
+1323144,Dixie Union,Dixie Union,GA,Georgia,cdp,FALSE,13299,Ware
+1323200,Dock Junction,Dock Junction,GA,Georgia,cdp,FALSE,13127,Glynn
+1323284,Doerun,Doerun,GA,Georgia,city,TRUE,13071,Colquitt
+1323368,Donalsonville,Donalsonville,GA,Georgia,city,TRUE,13253,Seminole
+1323480,Dooling,Dooling,GA,Georgia,town,TRUE,13093,Dooly
+1323536,Doraville,Doraville,GA,Georgia,city,TRUE,13089,DeKalb
+1323872,Douglas,Douglas,GA,Georgia,city,TRUE,13069,Coffee
+1323900,Douglasville,Douglasville,GA,Georgia,city,TRUE,13097,Douglas
+1324264,Druid Hills,Druid Hills,GA,Georgia,cdp,FALSE,13089,DeKalb
+1324376,Dublin,Dublin,GA,Georgia,city,TRUE,13175,Laurens
+1324488,Dudley,Dudley,GA,Georgia,city,TRUE,13175,Laurens
+1324600,Duluth,Duluth,GA,Georgia,city,TRUE,13135,Gwinnett
+1324768,Dunwoody,Dunwoody,GA,Georgia,city,TRUE,13089,DeKalb
+1324796,Du Pont,Du Pont,GA,Georgia,town,TRUE,13065,Clinch
+1324876,Dutch Island,Dutch Island,GA,Georgia,cdp,FALSE,13051,Chatham
+1324964,Eagle Grove,Eagle Grove,GA,Georgia,cdp,FALSE,13147,Hart
+1325300,East Dublin,East Dublin,GA,Georgia,city,TRUE,13175,Laurens
+1325356,East Ellijay,East Ellijay,GA,Georgia,city,TRUE,13123,Gilmer
+1325440,East Griffin,East Griffin,GA,Georgia,cdp,FALSE,13255,Spalding
+1325552,Eastman,Eastman,GA,Georgia,city,TRUE,13091,Dodge
+1325692,East Newnan,East Newnan,GA,Georgia,cdp,FALSE,13077,Coweta
+1325720,East Point,East Point,GA,Georgia,city,TRUE,13121,Fulton
+1326084,Eatonton,Eatonton,GA,Georgia,city,TRUE,13237,Putnam
+1326156,Echols,Echols,GA,Georgia,consolidated_city,TRUE,13101,Echols
+1326224,Edge Hill,Edge Hill,GA,Georgia,city,TRUE,13125,Glascock
+1326448,Edison,Edison,GA,Georgia,city,TRUE,13037,Calhoun
+1326616,Elberton,Elberton,GA,Georgia,city,TRUE,13105,Elbert
+1326980,Ellaville,Ellaville,GA,Georgia,city,TRUE,13249,Schley
+1327008,Ellenton,Ellenton,GA,Georgia,town,TRUE,13071,Colquitt
+1327064,Ellerslie,Ellerslie,GA,Georgia,cdp,FALSE,13145,Harris
+1327092,Ellijay,Ellijay,GA,Georgia,city,TRUE,13123,Gilmer
+1327344,Emerson,Emerson,GA,Georgia,city,TRUE,13015,Bartow
+1327512,Empire,Empire,GA,Georgia,cdp,FALSE,13091,Dodge
+1327596,Enigma,Enigma,GA,Georgia,town,TRUE,13019,Berrien
+1327708,Ephesus,Ephesus,GA,Georgia,city,TRUE,13149,Heard
+1327736,Epworth,Epworth,GA,Georgia,cdp,FALSE,13111,Fannin
+1327932,Eton,Eton,GA,Georgia,city,TRUE,13213,Murray
+1327988,Euharlee,Euharlee,GA,Georgia,city,TRUE,13015,Bartow
+1328016,Eulonia,Eulonia,GA,Georgia,cdp,FALSE,13191,McIntosh
+1328044,Evans,Evans,GA,Georgia,cdp,FALSE,13073,Columbia
+1328100,Everett,Everett,GA,Georgia,cdp,FALSE,13127,Glynn
+1328296,Experiment,Experiment,GA,Georgia,cdp,FALSE,13255,Spalding
+1328324,Faceville,Faceville,GA,Georgia,cdp,FALSE,13087,Decatur
+1328380,Fairburn,Fairburn,GA,Georgia,city,TRUE,13121,Fulton
+1328440,Fairfield Plantation,Fairfield Plantation,GA,Georgia,cdp,FALSE,13045,Carroll
+1328492,Fairmount,Fairmount,GA,Georgia,city,TRUE,13129,Gordon
+1328520,Fair Oaks,Fair Oaks,GA,Georgia,cdp,FALSE,13067,Cobb
+1328548,Fairplay,Fairplay,GA,Georgia,cdp,FALSE,13097,Douglas
+1328632,Fairview,Fairview,GA,Georgia,cdp,FALSE,13295,Walker
+1328744,Fargo,Fargo,GA,Georgia,city,TRUE,13065,Clinch
+1328968,Fayetteville,Fayetteville,GA,Georgia,city,TRUE,13113,Fayette
+1329528,Fitzgerald,Fitzgerald,GA,Georgia,city,TRUE,13017,Ben Hill
+1330088,Flemington,Flemington,GA,Georgia,city,TRUE,13179,Liberty
+1330312,Flovilla,Flovilla,GA,Georgia,city,TRUE,13035,Butts
+1330340,Flowery Branch,Flowery Branch,GA,Georgia,city,TRUE,13139,Hall
+1330424,Folkston,Folkston,GA,Georgia,city,TRUE,13049,Charlton
+1330536,Forest Park,Forest Park,GA,Georgia,city,TRUE,13063,Clayton
+1330732,Forsyth,Forsyth,GA,Georgia,city,TRUE,13207,Monroe
+1330816,Fort Gaines,Fort Gaines,GA,Georgia,city,TRUE,13061,Clay
+1330956,Fort Oglethorpe,Fort Oglethorpe,GA,Georgia,city,TRUE,13047,Catoosa
+1331068,Fort Stewart,Fort Stewart,GA,Georgia,cdp,FALSE,13179,Liberty
+1331096,Fort Valley,Fort Valley,GA,Georgia,city,TRUE,13225,Peach
+1331292,Franklin,Franklin,GA,Georgia,city,TRUE,13149,Heard
+1331320,Franklin Springs,Franklin Springs,GA,Georgia,city,TRUE,13119,Franklin
+1331684,Funston,Funston,GA,Georgia,city,TRUE,13071,Colquitt
+1331908,Gainesville,Gainesville,GA,Georgia,city,TRUE,13139,Hall
+1332048,Garden City,Garden City,GA,Georgia,city,TRUE,13051,Chatham
+1332132,Gardi,Gardi,GA,Georgia,cdp,FALSE,13305,Wayne
+1332188,Garfield,Garfield,GA,Georgia,city,TRUE,13107,Emanuel
+1332384,Gay,Gay,GA,Georgia,town,TRUE,13199,Meriwether
+1332412,Geneva,Geneva,GA,Georgia,town,TRUE,13263,Talbot
+1332482,Georgetown,Georgetown,GA,Georgia,cdp,FALSE,13051,Chatham
+1332528,Georgetown,Georgetown,GA,Georgia,consolidated_city,TRUE,13239,Quitman
+1332748,Gibson,Gibson,GA,Georgia,city,TRUE,13125,Glascock
+1332860,Gillsville,Gillsville,GA,Georgia,city,TRUE,13139,Hall
+1332916,Girard,Girard,GA,Georgia,town,TRUE,13033,Burke
+1333280,Glenn,Glenn,GA,Georgia,cdp,FALSE,13149,Heard
+1333336,Glennville,Glennville,GA,Georgia,city,TRUE,13267,Tattnall
+1333392,Glenwood,Glenwood,GA,Georgia,city,TRUE,13309,Wheeler
+1333672,Godfrey,Godfrey,GA,Georgia,cdp,FALSE,13211,Morgan
+1333896,Good Hope,Good Hope,GA,Georgia,city,TRUE,13297,Walton
+1333980,Gordon,Gordon,GA,Georgia,city,TRUE,13319,Wilkinson
+1334176,Gough,Gough,GA,Georgia,cdp,FALSE,13033,Burke
+1334260,Graham,Graham,GA,Georgia,city,TRUE,13001,Appling
+1334428,Grantville,Grantville,GA,Georgia,city,TRUE,13077,Coweta
+1334512,Gray,Gray,GA,Georgia,city,TRUE,13169,Jones
+1334596,Grayson,Grayson,GA,Georgia,city,TRUE,13135,Gwinnett
+1334876,Greensboro,Greensboro,GA,Georgia,city,TRUE,13133,Greene
+1335016,Greenville,Greenville,GA,Georgia,city,TRUE,13199,Meriwether
+1335240,Gresham Park,Gresham Park,GA,Georgia,cdp,FALSE,13089,DeKalb
+1335324,Griffin,Griffin,GA,Georgia,city,TRUE,13255,Spalding
+1335716,Grovetown,Grovetown,GA,Georgia,city,TRUE,13073,Columbia
+1335800,Gumbranch,Gumbranch,GA,Georgia,city,TRUE,13179,Liberty
+1335814,Gumlog,Gumlog,GA,Georgia,cdp,FALSE,13119,Franklin
+1335884,Guyton,Guyton,GA,Georgia,city,TRUE,13103,Effingham
+1336024,Hagan,Hagan,GA,Georgia,city,TRUE,13109,Evans
+1336052,Hahira,Hahira,GA,Georgia,city,TRUE,13185,Lowndes
+1336220,Hamilton,Hamilton,GA,Georgia,city,TRUE,13145,Harris
+1336276,Hampton,Hampton,GA,Georgia,city,TRUE,13151,Henry
+1336416,Hannahs Mill,Hannahs Mill,GA,Georgia,cdp,FALSE,13293,Upson
+1336472,Hapeville,Hapeville,GA,Georgia,city,TRUE,13121,Fulton
+1336528,Haralson,Haralson,GA,Georgia,town,TRUE,13077,Coweta
+1336668,Hardwick,Hardwick,GA,Georgia,cdp,FALSE,13009,Baldwin
+1336696,Harlem,Harlem,GA,Georgia,city,TRUE,13073,Columbia
+1336920,Harrison,Harrison,GA,Georgia,town,TRUE,13303,Washington
+1337144,Hartwell,Hartwell,GA,Georgia,city,TRUE,13147,Hart
+1337396,Hawkinsville,Hawkinsville,GA,Georgia,city,TRUE,13235,Pulaski
+1337564,Hazlehurst,Hazlehurst,GA,Georgia,city,TRUE,13161,Jeff Davis
+1337788,Helen,Helen,GA,Georgia,city,TRUE,13311,White
+1337910,Henderson,Henderson,GA,Georgia,cdp,FALSE,13051,Chatham
+1338040,Hephzibah,Hephzibah,GA,Georgia,city,TRUE,13245,Richmond
+1338105,Heron Bay,Heron Bay,GA,Georgia,cdp,FALSE,13151,Henry
+1338124,Hiawassee,Hiawassee,GA,Georgia,city,TRUE,13281,Towns
+1338292,Hickox,Hickox,GA,Georgia,cdp,FALSE,13025,Brantley
+1338348,Higgston,Higgston,GA,Georgia,town,TRUE,13209,Montgomery
+1338866,Hilltop,Hilltop,GA,Georgia,cdp,FALSE,13231,Pike
+1338920,Hiltonia,Hiltonia,GA,Georgia,town,TRUE,13251,Screven
+1338964,Hinesville,Hinesville,GA,Georgia,city,TRUE,13179,Liberty
+1339076,Hiram,Hiram,GA,Georgia,city,TRUE,13223,Paulding
+1339216,Hoboken,Hoboken,GA,Georgia,city,TRUE,13025,Brantley
+1339244,Hogansville,Hogansville,GA,Georgia,city,TRUE,13285,Troup
+1339524,Holly Springs,Holly Springs,GA,Georgia,city,TRUE,13057,Cherokee
+1339692,Homeland,Homeland,GA,Georgia,city,TRUE,13049,Charlton
+1339720,Homer,Homer,GA,Georgia,town,TRUE,13011,Banks
+1339748,Homerville,Homerville,GA,Georgia,city,TRUE,13065,Clinch
+1340028,Hortense,Hortense,GA,Georgia,cdp,FALSE,13025,Brantley
+1340056,Hoschton,Hoschton,GA,Georgia,city,TRUE,13157,Jackson
+1340196,Howard,Howard,GA,Georgia,cdp,FALSE,13269,Taylor
+1340532,Hull,Hull,GA,Georgia,city,TRUE,13195,Madison
+1340812,Ideal,Ideal,GA,Georgia,city,TRUE,13193,Macon
+1340840,Ila,Ila,GA,Georgia,city,TRUE,13195,Madison
+1341036,Indian Springs,Indian Springs,GA,Georgia,cdp,FALSE,13047,Catoosa
+1341344,Iron City,Iron City,GA,Georgia,town,TRUE,13253,Seminole
+1341347,Irondale,Irondale,GA,Georgia,cdp,FALSE,13063,Clayton
+1341400,Irwinton,Irwinton,GA,Georgia,city,TRUE,13319,Wilkinson
+1341484,Isle of Hope,Isle of Hope,GA,Georgia,cdp,FALSE,13051,Chatham
+1341540,Ivey,Ivey,GA,Georgia,city,TRUE,13319,Wilkinson
+1341596,Jackson,Jackson,GA,Georgia,city,TRUE,13035,Butts
+1341708,Jacksonville,Jacksonville,GA,Georgia,city,TRUE,13271,Telfair
+1341792,Jakin,Jakin,GA,Georgia,city,TRUE,13099,Early
+1341932,Jasper,Jasper,GA,Georgia,city,TRUE,13227,Pickens
+1341988,Jefferson,Jefferson,GA,Georgia,city,TRUE,13157,Jackson
+1342100,Jeffersonville,Jeffersonville,GA,Georgia,city,TRUE,13289,Twiggs
+1342128,Jekyll Island,Jekyll Island,GA,Georgia,cdp,FALSE,13127,Glynn
+1342156,Jenkinsburg,Jenkinsburg,GA,Georgia,city,TRUE,13035,Butts
+1342184,Jersey,Jersey,GA,Georgia,city,TRUE,13297,Walton
+1342268,Jesup,Jesup,GA,Georgia,city,TRUE,13305,Wayne
+1342425,Johns Creek,Johns Creek,GA,Georgia,city,TRUE,13121,Fulton
+1342604,Jonesboro,Jonesboro,GA,Georgia,city,TRUE,13063,Clayton
+1342772,Juliette,Juliette,GA,Georgia,cdp,FALSE,13207,Monroe
+1342800,Junction City,Junction City,GA,Georgia,town,TRUE,13263,Talbot
+1343192,Kennesaw,Kennesaw,GA,Georgia,city,TRUE,13067,Cobb
+1343210,Kennesaw State University,Kennesaw State University,GA,Georgia,cdp,FALSE,13067,Cobb
+1343360,Keysville,Keysville,GA,Georgia,city,TRUE,13033,Burke
+1343580,Kings Bay Base,Kings Bay Base,GA,Georgia,cdp,FALSE,13039,Camden
+1343640,Kingsland,Kingsland,GA,Georgia,city,TRUE,13039,Camden
+1343668,Kingston,Kingston,GA,Georgia,city,TRUE,13015,Bartow
+1343892,Kite,Kite,GA,Georgia,city,TRUE,13167,Johnson
+1344060,Knoxville,Knoxville,GA,Georgia,cdp,FALSE,13079,Crawford
+1344312,LaFayette,LaFayette,GA,Georgia,city,TRUE,13295,Walker
+1344340,LaGrange,LaGrange,GA,Georgia,city,TRUE,13285,Troup
+1344508,Lake City,Lake City,GA,Georgia,city,TRUE,13063,Clayton
+1344592,Lakeland,Lakeland,GA,Georgia,city,TRUE,13173,Lanier
+1344704,Lake Park,Lake Park,GA,Georgia,city,TRUE,13185,Lowndes
+1344900,Lakeview,Lakeview,GA,Georgia,cdp,FALSE,13047,Catoosa
+1344956,Lakeview Estates,Lakeview Estates,GA,Georgia,cdp,FALSE,13247,Rockdale
+1345460,Lavonia,Lavonia,GA,Georgia,city,TRUE,13119,Franklin
+1345488,Lawrenceville,Lawrenceville,GA,Georgia,city,TRUE,13135,Gwinnett
+1345600,Leary,Leary,GA,Georgia,city,TRUE,13037,Calhoun
+1345768,Leesburg,Leesburg,GA,Georgia,city,TRUE,13177,Lee
+1345936,Lenox,Lenox,GA,Georgia,town,TRUE,13075,Cook
+1346020,Leslie,Leslie,GA,Georgia,city,TRUE,13261,Sumter
+1346188,Lexington,Lexington,GA,Georgia,city,TRUE,13221,Oglethorpe
+1346356,Lilburn,Lilburn,GA,Georgia,city,TRUE,13135,Gwinnett
+1346384,Lilly,Lilly,GA,Georgia,city,TRUE,13093,Dooly
+1346524,Lincoln Park,Lincoln Park,GA,Georgia,cdp,FALSE,13293,Upson
+1346552,Lincolnton,Lincolnton,GA,Georgia,city,TRUE,13181,Lincoln
+1346580,Lindale,Lindale,GA,Georgia,cdp,FALSE,13115,Floyd
+1346832,Lithia Springs,Lithia Springs,GA,Georgia,cdp,FALSE,13097,Douglas
+1346860,Lithonia,Lithonia,GA,Georgia,city,TRUE,13089,DeKalb
+1347140,Locust Grove,Locust Grove,GA,Georgia,city,TRUE,13151,Henry
+1347196,Loganville,Loganville,GA,Georgia,city,TRUE,13297,Walton
+1347252,Lone Oak,Lone Oak,GA,Georgia,town,TRUE,13199,Meriwether
+1347336,Lookout Mountain,Lookout Mountain,GA,Georgia,city,TRUE,13295,Walker
+1347560,Louisville,Louisville,GA,Georgia,city,TRUE,13163,Jefferson
+1347616,Lovejoy,Lovejoy,GA,Georgia,city,TRUE,13063,Clayton
+1347784,Ludowici,Ludowici,GA,Georgia,city,TRUE,13183,Long
+1347896,Lula,Lula,GA,Georgia,city,TRUE,13139,Hall
+1347952,Lumber City,Lumber City,GA,Georgia,city,TRUE,13271,Telfair
+1347980,Lumpkin,Lumpkin,GA,Georgia,city,TRUE,13259,Stewart
+1348008,Luthersville,Luthersville,GA,Georgia,city,TRUE,13199,Meriwether
+1348092,Lyerly,Lyerly,GA,Georgia,town,TRUE,13055,Chattooga
+1348232,Lyons,Lyons,GA,Georgia,city,TRUE,13279,Toombs
+1348288,Mableton,Mableton,GA,Georgia,city,TRUE,13067,Cobb
+1348428,McCaysville,McCaysville,GA,Georgia,city,TRUE,13111,Fannin
+1348624,McDonough,McDonough,GA,Georgia,city,TRUE,13151,Henry
+1348848,McIntyre,McIntyre,GA,Georgia,town,TRUE,13319,Wilkinson
+1349008,Macon-Bibb County,Macon-Bibb County,GA,Georgia,balance,FALSE,13021,Bibb
+1349100,McRae-Helena,McRae-Helena,GA,Georgia,city,TRUE,13271,Telfair
+1349196,Madison,Madison,GA,Georgia,city,TRUE,13211,Morgan
+1349504,Manassas,Manassas,GA,Georgia,city,TRUE,13267,Tattnall
+1349532,Manchester,Manchester,GA,Georgia,city,TRUE,13199,Meriwether
+1349588,Manor,Manor,GA,Georgia,cdp,FALSE,13299,Ware
+1349616,Mansfield,Mansfield,GA,Georgia,city,TRUE,13217,Newton
+1349756,Marietta,Marietta,GA,Georgia,city,TRUE,13067,Cobb
+1349924,Marshallville,Marshallville,GA,Georgia,city,TRUE,13193,Macon
+1350008,Martin,Martin,GA,Georgia,town,TRUE,13257,Stephens
+1350036,Martinez,Martinez,GA,Georgia,cdp,FALSE,13073,Columbia
+1350176,Matthews,Matthews,GA,Georgia,cdp,FALSE,13163,Jefferson
+1350260,Maxeys,Maxeys,GA,Georgia,town,TRUE,13221,Oglethorpe
+1350484,Maysville,Maysville,GA,Georgia,town,TRUE,13011,Banks
+1350596,Meansville,Meansville,GA,Georgia,city,TRUE,13231,Pike
+1350680,Meigs,Meigs,GA,Georgia,city,TRUE,13275,Thomas
+1350820,Mendes,Mendes,GA,Georgia,cdp,FALSE,13267,Tattnall
+1350848,Menlo,Menlo,GA,Georgia,city,TRUE,13055,Chattooga
+1350960,Mershon,Mershon,GA,Georgia,cdp,FALSE,13229,Pierce
+1351072,Metter,Metter,GA,Georgia,city,TRUE,13043,Candler
+1351240,Midville,Midville,GA,Georgia,city,TRUE,13033,Burke
+1351352,Midway,Midway,GA,Georgia,city,TRUE,13179,Liberty
+1351408,Milan,Milan,GA,Georgia,city,TRUE,13271,Telfair
+1351492,Milledgeville,Milledgeville,GA,Georgia,city,TRUE,13009,Baldwin
+1351520,Millen,Millen,GA,Georgia,city,TRUE,13165,Jenkins
+1351576,Millwood,Millwood,GA,Georgia,cdp,FALSE,13299,Ware
+1351604,Milner,Milner,GA,Georgia,city,TRUE,13171,Lamar
+1351660,Milstead,Milstead,GA,Georgia,cdp,FALSE,13247,Rockdale
+1351670,Milton,Milton,GA,Georgia,city,TRUE,13121,Fulton
+1351744,Mineral Bluff,Mineral Bluff,GA,Georgia,cdp,FALSE,13111,Fannin
+1351968,Mitchell,Mitchell,GA,Georgia,town,TRUE,13125,Glascock
+1352108,Molena,Molena,GA,Georgia,city,TRUE,13231,Pike
+1352192,Monroe,Monroe,GA,Georgia,city,TRUE,13297,Walton
+1352304,Montezuma,Montezuma,GA,Georgia,city,TRUE,13193,Macon
+1352332,Montgomery,Montgomery,GA,Georgia,cdp,FALSE,13051,Chatham
+1352416,Monticello,Monticello,GA,Georgia,city,TRUE,13159,Jasper
+1352500,Montrose,Montrose,GA,Georgia,town,TRUE,13175,Laurens
+1352556,Moody AFB,Moody AFB,GA,Georgia,cdp,FALSE,13185,Lowndes
+1352668,Moreland,Moreland,GA,Georgia,town,TRUE,13077,Coweta
+1352696,Morgan,Morgan,GA,Georgia,city,TRUE,13037,Calhoun
+1352724,Morganton,Morganton,GA,Georgia,city,TRUE,13111,Fannin
+1353004,Morrow,Morrow,GA,Georgia,city,TRUE,13063,Clayton
+1353032,Morven,Morven,GA,Georgia,city,TRUE,13027,Brooks
+1353060,Moultrie,Moultrie,GA,Georgia,city,TRUE,13071,Colquitt
+1353116,Mountain City,Mountain City,GA,Georgia,town,TRUE,13241,Rabun
+1353172,Mountain Park,Mountain Park,GA,Georgia,city,TRUE,13121,Fulton
+1353186,Mountain Park,Mountain Park,GA,Georgia,cdp,FALSE,13135,Gwinnett
+1353284,Mount Airy,Mount Airy,GA,Georgia,town,TRUE,13137,Habersham
+1353508,Mount Vernon,Mount Vernon,GA,Georgia,city,TRUE,13209,Montgomery
+1353620,Mount Zion,Mount Zion,GA,Georgia,city,TRUE,13045,Carroll
+1354012,Musella,Musella,GA,Georgia,cdp,FALSE,13079,Crawford
+1354124,Nahunta,Nahunta,GA,Georgia,city,TRUE,13025,Brantley
+1354264,Nashville,Nashville,GA,Georgia,city,TRUE,13019,Berrien
+1354404,Naylor,Naylor,GA,Georgia,cdp,FALSE,13185,Lowndes
+1354572,Nelson,Nelson,GA,Georgia,city,TRUE,13057,Cherokee
+1354656,Newborn,Newborn,GA,Georgia,town,TRUE,13217,Newton
+1354768,New England,New England,GA,Georgia,cdp,FALSE,13083,Dade
+1354992,Newington,Newington,GA,Georgia,town,TRUE,13251,Screven
+1355020,Newnan,Newnan,GA,Georgia,city,TRUE,13077,Coweta
+1355244,Newton,Newton,GA,Georgia,city,TRUE,13007,Baker
+1355440,Nicholls,Nicholls,GA,Georgia,city,TRUE,13069,Coffee
+1355468,Nicholson,Nicholson,GA,Georgia,city,TRUE,13157,Jackson
+1355776,Norcross,Norcross,GA,Georgia,city,TRUE,13135,Gwinnett
+1355860,Norman Park,Norman Park,GA,Georgia,city,TRUE,13071,Colquitt
+1355944,Norristown,Norristown,GA,Georgia,cdp,FALSE,13107,Emanuel
+1356112,North Decatur,North Decatur,GA,Georgia,cdp,FALSE,13089,DeKalb
+1356168,North Druid Hills,North Druid Hills,GA,Georgia,cdp,FALSE,13089,DeKalb
+1356308,North High Shoals,North High Shoals,GA,Georgia,town,TRUE,13219,Oconee
+1356560,Norwood,Norwood,GA,Georgia,city,TRUE,13301,Warren
+1356644,Nunez,Nunez,GA,Georgia,city,TRUE,13107,Emanuel
+1357232,Oak Park,Oak Park,GA,Georgia,town,TRUE,13107,Emanuel
+1357260,Oakwood,Oakwood,GA,Georgia,city,TRUE,13139,Hall
+1357372,Ochlocknee,Ochlocknee,GA,Georgia,town,TRUE,13275,Thomas
+1357428,Ocilla,Ocilla,GA,Georgia,city,TRUE,13155,Irwin
+1357456,Oconee,Oconee,GA,Georgia,city,TRUE,13303,Washington
+1357540,Odum,Odum,GA,Georgia,city,TRUE,13305,Wayne
+1357568,Offerman,Offerman,GA,Georgia,city,TRUE,13229,Pierce
+1357736,Oglethorpe,Oglethorpe,GA,Georgia,city,TRUE,13193,Macon
+1357876,Ohoopee,Ohoopee,GA,Georgia,cdp,FALSE,13279,Toombs
+1358100,Oliver,Oliver,GA,Georgia,city,TRUE,13251,Screven
+1358184,Omega,Omega,GA,Georgia,city,TRUE,13277,Tift
+1358296,Orchard Hill,Orchard Hill,GA,Georgia,town,TRUE,13255,Spalding
+1358744,Oxford,Oxford,GA,Georgia,city,TRUE,13217,Newton
+1358884,Palmetto,Palmetto,GA,Georgia,city,TRUE,13121,Fulton
+1359080,Panthersville,Panthersville,GA,Georgia,cdp,FALSE,13089,DeKalb
+1359416,Parrott,Parrott,GA,Georgia,town,TRUE,13273,Terrell
+1359500,Patterson,Patterson,GA,Georgia,city,TRUE,13229,Pierce
+1359556,Pavo,Pavo,GA,Georgia,city,TRUE,13275,Thomas
+1359724,Peachtree City,Peachtree City,GA,Georgia,city,TRUE,13113,Fayette
+1359735,Peachtree Corners,Peachtree Corners,GA,Georgia,city,TRUE,13135,Gwinnett
+1359808,Pearson,Pearson,GA,Georgia,city,TRUE,13003,Atkinson
+1359976,Pelham,Pelham,GA,Georgia,city,TRUE,13205,Mitchell
+1360004,Pembroke,Pembroke,GA,Georgia,city,TRUE,13029,Bryan
+1360032,Pendergrass,Pendergrass,GA,Georgia,town,TRUE,13157,Jackson
+1360312,Perkins,Perkins,GA,Georgia,cdp,FALSE,13165,Jenkins
+1360340,Perry,Perry,GA,Georgia,city,TRUE,13153,Houston
+1360508,Phillipsburg,Phillipsburg,GA,Georgia,cdp,FALSE,13277,Tift
+1360984,Pinehurst,Pinehurst,GA,Georgia,city,TRUE,13093,Dooly
+1361040,Pine Lake,Pine Lake,GA,Georgia,city,TRUE,13089,DeKalb
+1361124,Pine Mountain,Pine Mountain,GA,Georgia,town,TRUE,13145,Harris
+1361320,Pineview,Pineview,GA,Georgia,town,TRUE,13315,Wilcox
+1361376,Piney Grove,Piney Grove,GA,Georgia,cdp,FALSE,13145,Harris
+1361544,Pitts,Pitts,GA,Georgia,city,TRUE,13315,Wilcox
+1361628,Plains,Plains,GA,Georgia,city,TRUE,13261,Sumter
+1361684,Plainville,Plainville,GA,Georgia,city,TRUE,13129,Gordon
+1362104,Pooler,Pooler,GA,Georgia,city,TRUE,13051,Chatham
+1362216,Portal,Portal,GA,Georgia,town,TRUE,13031,Bulloch
+1362244,Porterdale,Porterdale,GA,Georgia,city,TRUE,13217,Newton
+1362328,Port Wentworth,Port Wentworth,GA,Georgia,city,TRUE,13051,Chatham
+1362496,Poulan,Poulan,GA,Georgia,city,TRUE,13321,Worth
+1362524,Powder Springs,Powder Springs,GA,Georgia,city,TRUE,13067,Cobb
+1363000,Pulaski,Pulaski,GA,Georgia,town,TRUE,13043,Candler
+1363084,Putney,Putney,GA,Georgia,cdp,FALSE,13095,Dougherty
+1363224,Quitman,Quitman,GA,Georgia,city,TRUE,13027,Brooks
+1363560,Ranger,Ranger,GA,Georgia,cdp,FALSE,13129,Gordon
+1363588,Raoul,Raoul,GA,Georgia,cdp,FALSE,13137,Habersham
+1363728,Ray City,Ray City,GA,Georgia,city,TRUE,13019,Berrien
+1363756,Rayle,Rayle,GA,Georgia,town,TRUE,13317,Wilkes
+1363840,Rebecca,Rebecca,GA,Georgia,town,TRUE,13287,Turner
+1363952,Redan,Redan,GA,Georgia,cdp,FALSE,13089,DeKalb
+1364288,Reed Creek,Reed Creek,GA,Georgia,cdp,FALSE,13147,Hart
+1364372,Register,Register,GA,Georgia,town,TRUE,13031,Bulloch
+1364512,Reidsville,Reidsville,GA,Georgia,city,TRUE,13267,Tattnall
+1364596,Remerton,Remerton,GA,Georgia,city,TRUE,13185,Lowndes
+1364680,Rentz,Rentz,GA,Georgia,city,TRUE,13175,Laurens
+1364736,Resaca,Resaca,GA,Georgia,town,TRUE,13129,Gordon
+1364792,Rest Haven,Rest Haven,GA,Georgia,town,TRUE,13135,Gwinnett
+1364876,Reynolds,Reynolds,GA,Georgia,city,TRUE,13269,Taylor
+1364932,Rhine,Rhine,GA,Georgia,town,TRUE,13091,Dodge
+1364960,Riceboro,Riceboro,GA,Georgia,city,TRUE,13179,Liberty
+1365016,Richland,Richland,GA,Georgia,city,TRUE,13259,Stewart
+1365044,Richmond Hill,Richmond Hill,GA,Georgia,city,TRUE,13029,Bryan
+1365156,Riddleville,Riddleville,GA,Georgia,town,TRUE,13303,Washington
+1365296,Rincon,Rincon,GA,Georgia,city,TRUE,13103,Effingham
+1365324,Ringgold,Ringgold,GA,Georgia,city,TRUE,13047,Catoosa
+1365464,Riverdale,Riverdale,GA,Georgia,city,TRUE,13063,Clayton
+1365856,Roberta,Roberta,GA,Georgia,city,TRUE,13079,Crawford
+1365968,Robins AFB,Robins AFB,GA,Georgia,cdp,FALSE,13153,Houston
+1366024,Rochelle,Rochelle,GA,Georgia,city,TRUE,13315,Wilcox
+1366220,Rockingham,Rockingham,GA,Georgia,cdp,FALSE,13005,Bacon
+1366276,Rockmart,Rockmart,GA,Georgia,city,TRUE,13233,Polk
+1366304,Rock Spring,Rock Spring,GA,Georgia,cdp,FALSE,13295,Walker
+1366444,Rocky Ford,Rocky Ford,GA,Georgia,town,TRUE,13251,Screven
+1366668,Rome,Rome,GA,Georgia,city,TRUE,13115,Floyd
+1366696,Roopville,Roopville,GA,Georgia,town,TRUE,13045,Carroll
+1367256,Rossville,Rossville,GA,Georgia,city,TRUE,13295,Walker
+1367284,Roswell,Roswell,GA,Georgia,city,TRUE,13121,Fulton
+1367452,Royston,Royston,GA,Georgia,city,TRUE,13119,Franklin
+1367676,Russell,Russell,GA,Georgia,cdp,FALSE,13013,Barrow
+1367760,Rutledge,Rutledge,GA,Georgia,city,TRUE,13211,Morgan
+1367984,St. Marys,St. Marys,GA,Georgia,city,TRUE,13039,Camden
+1368040,St. Simons,St. Simons,GA,Georgia,cdp,FALSE,13127,Glynn
+1368096,Sale City,Sale City,GA,Georgia,city,TRUE,13205,Mitchell
+1368129,Salem,Salem,GA,Georgia,cdp,FALSE,13293,Upson
+1368208,Sandersville,Sandersville,GA,Georgia,city,TRUE,13303,Washington
+1368516,Sandy Springs,Sandy Springs,GA,Georgia,city,TRUE,13121,Fulton
+1368600,Santa Claus,Santa Claus,GA,Georgia,city,TRUE,13279,Toombs
+1368740,Sardis,Sardis,GA,Georgia,city,TRUE,13033,Burke
+1368796,Sasser,Sasser,GA,Georgia,town,TRUE,13273,Terrell
+1368805,Satilla,Satilla,GA,Georgia,cdp,FALSE,13161,Jeff Davis
+1368880,Sautee-Nacoochee,Sautee-Nacoochee,GA,Georgia,cdp,FALSE,13311,White
+1369000,Savannah,Savannah,GA,Georgia,city,TRUE,13051,Chatham
+1369336,Scotland,Scotland,GA,Georgia,city,TRUE,13271,Telfair
+1369392,Scottdale,Scottdale,GA,Georgia,cdp,FALSE,13089,DeKalb
+1369448,Screven,Screven,GA,Georgia,city,TRUE,13305,Wayne
+1369672,Senoia,Senoia,GA,Georgia,city,TRUE,13077,Coweta
+1369728,Seville,Seville,GA,Georgia,cdp,FALSE,13315,Wilcox
+1369784,Shady Dale,Shady Dale,GA,Georgia,town,TRUE,13159,Jasper
+1369868,Shannon,Shannon,GA,Georgia,cdp,FALSE,13115,Floyd
+1369896,Sharon,Sharon,GA,Georgia,city,TRUE,13265,Taliaferro
+1369980,Sharpsburg,Sharpsburg,GA,Georgia,town,TRUE,13077,Coweta
+1370120,Shellman,Shellman,GA,Georgia,city,TRUE,13243,Randolph
+1370428,Shiloh,Shiloh,GA,Georgia,city,TRUE,13145,Harris
+1370932,Siloam,Siloam,GA,Georgia,town,TRUE,13133,Greene
+1371184,Skidaway Island,Skidaway Island,GA,Georgia,cdp,FALSE,13051,Chatham
+1371282,Sky Valley,Sky Valley,GA,Georgia,city,TRUE,13241,Rabun
+1371296,Smarr,Smarr,GA,Georgia,cdp,FALSE,13207,Monroe
+1371464,Smithville,Smithville,GA,Georgia,city,TRUE,13177,Lee
+1371492,Smyrna,Smyrna,GA,Georgia,city,TRUE,13067,Cobb
+1371604,Snellville,Snellville,GA,Georgia,city,TRUE,13135,Gwinnett
+1371660,Social Circle,Social Circle,GA,Georgia,city,TRUE,13297,Walton
+1371772,Soperton,Soperton,GA,Georgia,city,TRUE,13283,Treutlen
+1372122,South Fulton,South Fulton,GA,Georgia,city,TRUE,13121,Fulton
+1372556,Sparks,Sparks,GA,Georgia,town,TRUE,13075,Cook
+1372584,Sparta,Sparta,GA,Georgia,city,TRUE,13141,Hancock
+1372780,Springfield,Springfield,GA,Georgia,city,TRUE,13103,Effingham
+1373004,Stapleton,Stapleton,GA,Georgia,city,TRUE,13163,Jefferson
+1373256,Statesboro,Statesboro,GA,Georgia,city,TRUE,13031,Bulloch
+1373312,Statham,Statham,GA,Georgia,city,TRUE,13013,Barrow
+1373452,Sterling,Sterling,GA,Georgia,cdp,FALSE,13127,Glynn
+1373620,Stillmore,Stillmore,GA,Georgia,city,TRUE,13107,Emanuel
+1373704,Stockbridge,Stockbridge,GA,Georgia,city,TRUE,13151,Henry
+1373760,Stockton,Stockton,GA,Georgia,cdp,FALSE,13173,Lanier
+1373784,Stonecrest,Stonecrest,GA,Georgia,city,TRUE,13089,DeKalb
+1373816,Stone Mountain,Stone Mountain,GA,Georgia,city,TRUE,13089,DeKalb
+1374180,Sugar Hill,Sugar Hill,GA,Georgia,city,TRUE,13135,Gwinnett
+1374348,Summertown,Summertown,GA,Georgia,city,TRUE,13107,Emanuel
+1374376,Summerville,Summerville,GA,Georgia,city,TRUE,13055,Chattooga
+1374432,Sumner,Sumner,GA,Georgia,town,TRUE,13321,Worth
+1374572,Sunny Side,Sunny Side,GA,Georgia,cdp,FALSE,13255,Spalding
+1374628,Sunnyside,Sunnyside,GA,Georgia,cdp,FALSE,13299,Ware
+1374768,Sunset Village,Sunset Village,GA,Georgia,cdp,FALSE,13293,Upson
+1374852,Surrency,Surrency,GA,Georgia,town,TRUE,13001,Appling
+1374936,Suwanee,Suwanee,GA,Georgia,city,TRUE,13135,Gwinnett
+1374964,Swainsboro,Swainsboro,GA,Georgia,city,TRUE,13107,Emanuel
+1375104,Sycamore,Sycamore,GA,Georgia,city,TRUE,13287,Turner
+1375160,Sylvania,Sylvania,GA,Georgia,city,TRUE,13251,Screven
+1375188,Sylvester,Sylvester,GA,Georgia,city,TRUE,13321,Worth
+1375239,Talahi Island,Talahi Island,GA,Georgia,cdp,FALSE,13051,Chatham
+1375244,Talbotton,Talbotton,GA,Georgia,city,TRUE,13263,Talbot
+1375272,Talking Rock,Talking Rock,GA,Georgia,town,TRUE,13227,Pickens
+1375300,Tallapoosa,Tallapoosa,GA,Georgia,city,TRUE,13143,Haralson
+1375328,Tallulah Falls,Tallulah Falls,GA,Georgia,town,TRUE,13137,Habersham
+1375412,Talmo,Talmo,GA,Georgia,town,TRUE,13157,Jackson
+1375496,Tarrytown,Tarrytown,GA,Georgia,town,TRUE,13209,Montgomery
+1375580,Tate City,Tate City,GA,Georgia,cdp,FALSE,13281,Towns
+1375664,Taylorsville,Taylorsville,GA,Georgia,town,TRUE,13015,Bartow
+1375692,Tazewell,Tazewell,GA,Georgia,cdp,FALSE,13197,Marion
+1375832,Temple,Temple,GA,Georgia,city,TRUE,13045,Carroll
+1375888,Tennille,Tennille,GA,Georgia,city,TRUE,13303,Washington
+1376112,The Rock,The Rock,GA,Georgia,cdp,FALSE,13293,Upson
+1376168,Thomaston,Thomaston,GA,Georgia,city,TRUE,13293,Upson
+1376224,Thomasville,Thomasville,GA,Georgia,city,TRUE,13275,Thomas
+1376280,Thomson,Thomson,GA,Georgia,city,TRUE,13189,McDuffie
+1376364,Thunderbolt,Thunderbolt,GA,Georgia,town,TRUE,13051,Chatham
+1376476,Tifton,Tifton,GA,Georgia,city,TRUE,13277,Tift
+1376504,Tiger,Tiger,GA,Georgia,town,TRUE,13241,Rabun
+1376532,Tignall,Tignall,GA,Georgia,town,TRUE,13317,Wilkes
+1376756,Toccoa,Toccoa,GA,Georgia,city,TRUE,13257,Stephens
+1376952,Toomsboro,Toomsboro,GA,Georgia,city,TRUE,13319,Wilkinson
+1377372,Trenton,Trenton,GA,Georgia,city,TRUE,13083,Dade
+1377540,Trion,Trion,GA,Georgia,town,TRUE,13055,Chattooga
+1377652,Tucker,Tucker,GA,Georgia,city,TRUE,13089,DeKalb
+1377736,Tunnel Hill,Tunnel Hill,GA,Georgia,city,TRUE,13313,Whitfield
+1377764,Turin,Turin,GA,Georgia,town,TRUE,13077,Coweta
+1377988,Twin City,Twin City,GA,Georgia,city,TRUE,13107,Emanuel
+1378036,Tybee Island,Tybee Island,GA,Georgia,city,TRUE,13051,Chatham
+1378044,Tyrone,Tyrone,GA,Georgia,town,TRUE,13113,Fayette
+1378100,Ty Ty,Ty Ty,GA,Georgia,city,TRUE,13277,Tift
+1378156,Unadilla,Unadilla,GA,Georgia,city,TRUE,13093,Dooly
+1378324,Union City,Union City,GA,Georgia,city,TRUE,13121,Fulton
+1378380,Union Point,Union Point,GA,Georgia,city,TRUE,13133,Greene
+1378464,Unionville,Unionville,GA,Georgia,cdp,FALSE,13277,Tift
+1378744,Uvalda,Uvalda,GA,Georgia,city,TRUE,13209,Montgomery
+1378800,Valdosta,Valdosta,GA,Georgia,city,TRUE,13185,Lowndes
+1378996,Varnell,Varnell,GA,Georgia,city,TRUE,13313,Whitfield
+1379164,Vernonburg,Vernonburg,GA,Georgia,town,TRUE,13051,Chatham
+1379388,Vidalia,Vidalia,GA,Georgia,city,TRUE,13279,Toombs
+1379416,Vidette,Vidette,GA,Georgia,city,TRUE,13033,Burke
+1379444,Vienna,Vienna,GA,Georgia,city,TRUE,13093,Dooly
+1379528,Villa Rica,Villa Rica,GA,Georgia,city,TRUE,13045,Carroll
+1379612,Vinings,Vinings,GA,Georgia,cdp,FALSE,13067,Cobb
+1379808,Waco,Waco,GA,Georgia,city,TRUE,13143,Haralson
+1379864,Wadley,Wadley,GA,Georgia,city,TRUE,13163,Jefferson
+1379948,Waleska,Waleska,GA,Georgia,city,TRUE,13057,Cherokee
+1380228,Walnut Grove,Walnut Grove,GA,Georgia,city,TRUE,13297,Walton
+1380256,Walthourville,Walthourville,GA,Georgia,city,TRUE,13179,Liberty
+1380368,Waresboro,Waresboro,GA,Georgia,cdp,FALSE,13299,Ware
+1380480,Warm Springs,Warm Springs,GA,Georgia,city,TRUE,13199,Meriwether
+1380508,Warner Robins,Warner Robins,GA,Georgia,city,TRUE,13153,Houston
+1380592,Warrenton,Warrenton,GA,Georgia,city,TRUE,13301,Warren
+1380648,Warthen,Warthen,GA,Georgia,cdp,FALSE,13303,Washington
+1380676,Warwick,Warwick,GA,Georgia,city,TRUE,13321,Worth
+1380704,Washington,Washington,GA,Georgia,city,TRUE,13317,Wilkes
+1380788,Watkinsville,Watkinsville,GA,Georgia,city,TRUE,13219,Oconee
+1380816,Waverly,Waverly,GA,Georgia,cdp,FALSE,13039,Camden
+1380844,Waverly Hall,Waverly Hall,GA,Georgia,town,TRUE,13145,Harris
+1380956,Waycross,Waycross,GA,Georgia,city,TRUE,13299,Ware
+1380984,Waynesboro,Waynesboro,GA,Georgia,city,TRUE,13033,Burke
+1381012,Waynesville,Waynesville,GA,Georgia,cdp,FALSE,13025,Brantley
+1381128,Webster,Webster,GA,Georgia,consolidated_city,TRUE,13307,Webster
+1381208,Wenona,Wenona,GA,Georgia,cdp,FALSE,13081,Crisp
+1381488,West Brow,West Brow,GA,Georgia,cdp,FALSE,13083,Dade
+1382132,West Point,West Point,GA,Georgia,city,TRUE,13285,Troup
+1382412,Whigham,Whigham,GA,Georgia,city,TRUE,13131,Grady
+1382468,White,White,GA,Georgia,city,TRUE,13015,Bartow
+1382636,Whitemarsh Island,Whitemarsh Island,GA,Georgia,cdp,FALSE,13051,Chatham
+1382692,White Plains,White Plains,GA,Georgia,city,TRUE,13133,Greene
+1382720,Whitesburg,Whitesburg,GA,Georgia,city,TRUE,13045,Carroll
+1382916,Wildwood,Wildwood,GA,Georgia,cdp,FALSE,13083,Dade
+1382972,Willacoochee,Willacoochee,GA,Georgia,city,TRUE,13003,Atkinson
+1383084,Williamson,Williamson,GA,Georgia,city,TRUE,13231,Pike
+1383168,Wilmington Island,Wilmington Island,GA,Georgia,cdp,FALSE,13051,Chatham
+1383420,Winder,Winder,GA,Georgia,city,TRUE,13013,Barrow
+1383728,Winterville,Winterville,GA,Georgia,city,TRUE,13059,Clarke
+1383868,Woodbine,Woodbine,GA,Georgia,city,TRUE,13039,Camden
+1383896,Woodbury,Woodbury,GA,Georgia,city,TRUE,13199,Meriwether
+1383952,Woodland,Woodland,GA,Georgia,city,TRUE,13263,Talbot
+1384176,Woodstock,Woodstock,GA,Georgia,city,TRUE,13057,Cherokee
+1384260,Woodville,Woodville,GA,Georgia,city,TRUE,13133,Greene
+1384288,Woolsey,Woolsey,GA,Georgia,town,TRUE,13113,Fayette
+1384456,Wrens,Wrens,GA,Georgia,city,TRUE,13163,Jefferson
+1384512,Wrightsville,Wrightsville,GA,Georgia,city,TRUE,13167,Johnson
+1384708,Yatesville,Yatesville,GA,Georgia,town,TRUE,13293,Upson
+1384832,Yonah,Yonah,GA,Georgia,cdp,FALSE,13311,White
+1384960,Young Harris,Young Harris,GA,Georgia,city,TRUE,13281,Towns
+1385128,Zebulon,Zebulon,GA,Georgia,city,TRUE,13231,Pike

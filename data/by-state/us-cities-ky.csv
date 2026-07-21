@@ -1,0 +1,556 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2100298,Adairville,Adairville,KY,Kentucky,city,TRUE,21141,Logan
+2100514,Ages,Ages,KY,Kentucky,cdp,FALSE,21095,Harlan
+2100694,Albany,Albany,KY,Kentucky,city,TRUE,21053,Clinton
+2100802,Alexandria,Alexandria,KY,Kentucky,city,TRUE,21037,Campbell
+2100946,Allen,Allen,KY,Kentucky,city,TRUE,21071,Floyd
+2101000,Allensville,Allensville,KY,Kentucky,cdp,FALSE,21219,Todd
+2101504,Anchorage,Anchorage,KY,Kentucky,city,TRUE,21111,Jefferson
+2101648,Annville,Annville,KY,Kentucky,cdp,FALSE,21109,Jackson
+2101720,Anthoston,Anthoston,KY,Kentucky,cdp,FALSE,21101,Henderson
+2101972,Arjay,Arjay,KY,Kentucky,cdp,FALSE,21013,Bell
+2102044,Arlington,Arlington,KY,Kentucky,city,TRUE,21039,Carlisle
+2102188,Artemus,Artemus,KY,Kentucky,cdp,FALSE,21121,Knox
+2102368,Ashland,Ashland,KY,Kentucky,city,TRUE,21019,Boyd
+2102638,Auburn,Auburn,KY,Kentucky,city,TRUE,21141,Logan
+2102656,Audubon Park,Audubon Park,KY,Kentucky,city,TRUE,21111,Jefferson
+2102674,Augusta,Augusta,KY,Kentucky,city,TRUE,21023,Bracken
+2102764,Auxier,Auxier,KY,Kentucky,cdp,FALSE,21071,Floyd
+2103376,Bancroft,Bancroft,KY,Kentucky,city,TRUE,21111,Jefferson
+2103412,Bandana,Bandana,KY,Kentucky,cdp,FALSE,21007,Ballard
+2103556,Barbourmeade,Barbourmeade,KY,Kentucky,city,TRUE,21111,Jefferson
+2103574,Barbourville,Barbourville,KY,Kentucky,city,TRUE,21121,Knox
+2103628,Bardstown,Bardstown,KY,Kentucky,city,TRUE,21179,Nelson
+2103664,Bardwell,Bardwell,KY,Kentucky,city,TRUE,21039,Carlisle
+2103718,Barlow,Barlow,KY,Kentucky,city,TRUE,21007,Ballard
+2104546,Beattyville,Beattyville,KY,Kentucky,city,TRUE,21129,Lee
+2104654,Beaver Dam,Beaver Dam,KY,Kentucky,city,TRUE,21183,Ohio
+2104816,Bedford,Bedford,KY,Kentucky,city,TRUE,21223,Trimble
+2104978,Beech Grove,Beech Grove,KY,Kentucky,cdp,FALSE,21149,McLean
+2105014,Beechmont,Beechmont,KY,Kentucky,cdp,FALSE,21177,Muhlenberg
+2105068,Beechwood Village,Beechwood Village,KY,Kentucky,city,TRUE,21111,Jefferson
+2105266,Belfry,Belfry,KY,Kentucky,cdp,FALSE,21195,Pike
+2105374,Bellefonte,Bellefonte,KY,Kentucky,city,TRUE,21089,Greenup
+2105392,Bellemeade,Bellemeade,KY,Kentucky,city,TRUE,21111,Jefferson
+2105428,Belleview,Belleview,KY,Kentucky,cdp,FALSE,21015,Boone
+2105446,Bellevue,Bellevue,KY,Kentucky,city,TRUE,21037,Campbell
+2105464,Bellewood,Bellewood,KY,Kentucky,city,TRUE,21111,Jefferson
+2105662,Benham,Benham,KY,Kentucky,city,TRUE,21095,Harlan
+2105824,Benton,Benton,KY,Kentucky,city,TRUE,21157,Marshall
+2105842,Berea,Berea,KY,Kentucky,city,TRUE,21151,Madison
+2105968,Berry,Berry,KY,Kentucky,city,TRUE,21097,Harrison
+2106220,Betsy Layne,Betsy Layne,KY,Kentucky,cdp,FALSE,21071,Floyd
+2106508,Big Clifty,Big Clifty,KY,Kentucky,cdp,FALSE,21085,Grayson
+2107012,Blackey,Blackey,KY,Kentucky,cdp,FALSE,21133,Letcher
+2107264,Blaine,Blaine,KY,Kentucky,city,TRUE,21127,Lawrence
+2107390,Blandville,Blandville,KY,Kentucky,city,TRUE,21007,Ballard
+2107516,Bloomfield,Bloomfield,KY,Kentucky,city,TRUE,21179,Nelson
+2107858,Blue Ridge Manor,Blue Ridge Manor,KY,Kentucky,city,TRUE,21111,Jefferson
+2108488,Bonnieville,Bonnieville,KY,Kentucky,city,TRUE,21099,Hart
+2108614,Booneville,Booneville,KY,Kentucky,city,TRUE,21189,Owsley
+2108722,Boston,Boston,KY,Kentucky,cdp,FALSE,21179,Nelson
+2108902,Bowling Green,Bowling Green,KY,Kentucky,city,TRUE,21227,Warren
+2109100,Bradfordsville,Bradfordsville,KY,Kentucky,city,TRUE,21155,Marion
+2109226,Brandenburg,Brandenburg,KY,Kentucky,city,TRUE,21163,Meade
+2109379,Breckinridge Center,Breckinridge Center,KY,Kentucky,cdp,FALSE,21225,Union
+2109406,Bremen,Bremen,KY,Kentucky,city,TRUE,21177,Muhlenberg
+2109532,Briarwood,Briarwood,KY,Kentucky,city,TRUE,21111,Jefferson
+2109838,Brodhead,Brodhead,KY,Kentucky,city,TRUE,21203,Rockcastle
+2109847,Broeck Pointe,Broeck Pointe,KY,Kentucky,city,TRUE,21111,Jefferson
+2109856,Bromley,Bromley,KY,Kentucky,city,TRUE,21117,Kenton
+2109964,Brooks,Brooks,KY,Kentucky,cdp,FALSE,21029,Bullitt
+2110000,Brooksville,Brooksville,KY,Kentucky,city,TRUE,21023,Bracken
+2110162,Brownsboro Farm,Brownsboro Farm,KY,Kentucky,city,TRUE,21111,Jefferson
+2110198,Brownsboro Village,Brownsboro Village,KY,Kentucky,city,TRUE,21111,Jefferson
+2110324,Brownsville,Brownsville,KY,Kentucky,city,TRUE,21061,Edmonson
+2110612,Buckhorn,Buckhorn,KY,Kentucky,city,TRUE,21193,Perry
+2110648,Buckner,Buckner,KY,Kentucky,cdp,FALSE,21185,Oldham
+2110774,Buffalo,Buffalo,KY,Kentucky,cdp,FALSE,21123,Larue
+2111044,Burgin,Burgin,KY,Kentucky,city,TRUE,21167,Mercer
+2111098,Burkesville,Burkesville,KY,Kentucky,city,TRUE,21057,Cumberland
+2111170,Burlington,Burlington,KY,Kentucky,cdp,FALSE,21015,Boone
+2111188,Burna,Burna,KY,Kentucky,cdp,FALSE,21139,Livingston
+2111278,Burnside,Burnside,KY,Kentucky,city,TRUE,21199,Pulaski
+2111530,Butler,Butler,KY,Kentucky,city,TRUE,21191,Pendleton
+2111692,Cadiz,Cadiz,KY,Kentucky,city,TRUE,21221,Trigg
+2111854,Calhoun,Calhoun,KY,Kentucky,city,TRUE,21149,McLean
+2111872,California,California,KY,Kentucky,city,TRUE,21037,Campbell
+2112016,Calvert City,Calvert City,KY,Kentucky,city,TRUE,21157,Marshall
+2112052,Camargo,Camargo,KY,Kentucky,city,TRUE,21173,Montgomery
+2112066,Cambridge,Cambridge,KY,Kentucky,city,TRUE,21111,Jefferson
+2112142,Campbellsburg,Campbellsburg,KY,Kentucky,city,TRUE,21103,Henry
+2112160,Campbellsville,Campbellsville,KY,Kentucky,city,TRUE,21217,Taylor
+2112358,Campton,Campton,KY,Kentucky,city,TRUE,21237,Wolfe
+2112538,Caneyville,Caneyville,KY,Kentucky,city,TRUE,21085,Grayson
+2112610,Cannonsburg,Cannonsburg,KY,Kentucky,cdp,FALSE,21019,Boyd
+2112898,Carlisle,Carlisle,KY,Kentucky,city,TRUE,21181,Nicholas
+2113024,Carrollton,Carrollton,KY,Kentucky,city,TRUE,21041,Carroll
+2113060,Carrsville,Carrsville,KY,Kentucky,city,TRUE,21139,Livingston
+2113420,Catlettsburg,Catlettsburg,KY,Kentucky,city,TRUE,21019,Boyd
+2113492,Cave City,Cave City,KY,Kentucky,city,TRUE,21009,Barren
+2113582,Cawood,Cawood,KY,Kentucky,cdp,FALSE,21095,Harlan
+2113600,Cayce,Cayce,KY,Kentucky,cdp,FALSE,21075,Fulton
+2113636,Cecilia,Cecilia,KY,Kentucky,cdp,FALSE,21093,Hardin
+2113870,Centertown,Centertown,KY,Kentucky,city,TRUE,21183,Ohio
+2113978,Central City,Central City,KY,Kentucky,city,TRUE,21177,Muhlenberg
+2114068,Cerulean,Cerulean,KY,Kentucky,cdp,FALSE,21221,Trigg
+2114266,Chaplin,Chaplin,KY,Kentucky,cdp,FALSE,21179,Nelson
+2115148,Clarkson,Clarkson,KY,Kentucky,city,TRUE,21085,Grayson
+2115166,Claryville,Claryville,KY,Kentucky,cdp,FALSE,21037,Campbell
+2115202,Clay,Clay,KY,Kentucky,city,TRUE,21233,Webster
+2115238,Clay City,Clay City,KY,Kentucky,city,TRUE,21197,Powell
+2115490,Cleaton,Cleaton,KY,Kentucky,cdp,FALSE,21177,Muhlenberg
+2115742,Clinton,Clinton,KY,Kentucky,city,TRUE,21105,Hickman
+2115904,Cloverport,Cloverport,KY,Kentucky,city,TRUE,21027,Breckinridge
+2116110,Coal Run Village,Coal Run Village,KY,Kentucky,city,TRUE,21195,Pike
+2116354,Coldiron,Coldiron,KY,Kentucky,cdp,FALSE,21095,Harlan
+2116372,Cold Spring,Cold Spring,KY,Kentucky,city,TRUE,21037,Campbell
+2116395,Coldstream,Coldstream,KY,Kentucky,city,TRUE,21111,Jefferson
+2116750,Columbia,Columbia,KY,Kentucky,city,TRUE,21001,Adair
+2116768,Columbus,Columbus,KY,Kentucky,city,TRUE,21105,Hickman
+2116822,Combs,Combs,KY,Kentucky,cdp,FALSE,21193,Perry
+2116894,Concord,Concord,KY,Kentucky,city,TRUE,21135,Lewis
+2117362,Corbin,Corbin,KY,Kentucky,city,TRUE,21235,Whitley
+2117434,Corinth,Corinth,KY,Kentucky,city,TRUE,21081,Grant
+2117686,Corydon,Corydon,KY,Kentucky,city,TRUE,21101,Henderson
+2117848,Covington,Covington,KY,Kentucky,city,TRUE,21117,Kenton
+2117938,Coxton,Coxton,KY,Kentucky,cdp,FALSE,21095,Harlan
+2117956,Crab Orchard,Crab Orchard,KY,Kentucky,city,TRUE,21137,Lincoln
+2118190,Crayne,Crayne,KY,Kentucky,cdp,FALSE,21055,Crittenden
+2118270,Creekside,Creekside,KY,Kentucky,city,TRUE,21111,Jefferson
+2118352,Crescent Springs,Crescent Springs,KY,Kentucky,city,TRUE,21117,Kenton
+2118424,Crestview,Crestview,KY,Kentucky,city,TRUE,21037,Campbell
+2118442,Crestview Hills,Crestview Hills,KY,Kentucky,city,TRUE,21117,Kenton
+2118496,Crestwood,Crestwood,KY,Kentucky,city,TRUE,21185,Oldham
+2118568,Crittenden,Crittenden,KY,Kentucky,city,TRUE,21081,Grant
+2118658,Crofton,Crofton,KY,Kentucky,city,TRUE,21047,Christian
+2118766,Crossgate,Crossgate,KY,Kentucky,city,TRUE,21111,Jefferson
+2119108,Cumberland,Cumberland,KY,Kentucky,city,TRUE,21095,Harlan
+2119234,Cunningham,Cunningham,KY,Kentucky,cdp,FALSE,21039,Carlisle
+2119288,Curdsville,Curdsville,KY,Kentucky,cdp,FALSE,21059,Daviess
+2119432,Cynthiana,Cynthiana,KY,Kentucky,city,TRUE,21097,Harrison
+2119882,Danville,Danville,KY,Kentucky,city,TRUE,21021,Boyle
+2120224,Dawson Springs,Dawson Springs,KY,Kentucky,city,TRUE,21107,Hopkins
+2120350,Dayton,Dayton,KY,Kentucky,city,TRUE,21037,Campbell
+2121322,Dexter,Dexter,KY,Kentucky,cdp,FALSE,21035,Calloway
+2121358,Diablock,Diablock,KY,Kentucky,cdp,FALSE,21193,Perry
+2121682,Dixon,Dixon,KY,Kentucky,city,TRUE,21233,Webster
+2121844,Doe Valley,Doe Valley,KY,Kentucky,cdp,FALSE,21163,Meade
+2122204,Douglass Hills,Douglass Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2122222,Dover,Dover,KY,Kentucky,city,TRUE,21161,Mason
+2122348,Drakesboro,Drakesboro,KY,Kentucky,city,TRUE,21177,Muhlenberg
+2122474,Druid Hills,Druid Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2122582,Dry Ridge,Dry Ridge,KY,Kentucky,city,TRUE,21081,Grant
+2123014,Dunmor,Dunmor,KY,Kentucky,cdp,FALSE,21177,Muhlenberg
+2123104,Dwale,Dwale,KY,Kentucky,cdp,FALSE,21071,Floyd
+2123230,Earlington,Earlington,KY,Kentucky,city,TRUE,21107,Hopkins
+2123284,East Bernstadt,East Bernstadt,KY,Kentucky,cdp,FALSE,21125,Laurel
+2123824,Eddyville,Eddyville,KY,Kentucky,city,TRUE,21143,Lyon
+2123932,Edgewood,Edgewood,KY,Kentucky,city,TRUE,21117,Kenton
+2123968,Edmonton,Edmonton,KY,Kentucky,city,TRUE,21169,Metcalfe
+2124094,Ekron,Ekron,KY,Kentucky,city,TRUE,21163,Meade
+2124274,Elizabethtown,Elizabethtown,KY,Kentucky,city,TRUE,21093,Hardin
+2124292,Elizaville,Elizaville,KY,Kentucky,cdp,FALSE,21069,Fleming
+2124328,Elk Creek,Elk Creek,KY,Kentucky,cdp,FALSE,21215,Spencer
+2124382,Elkhorn City,Elkhorn City,KY,Kentucky,city,TRUE,21195,Pike
+2124400,Elkton,Elkton,KY,Kentucky,city,TRUE,21219,Todd
+2124778,Elsmere,Elsmere,KY,Kentucky,city,TRUE,21117,Kenton
+2124904,Eminence,Eminence,KY,Kentucky,city,TRUE,21103,Henry
+2124922,Emlyn,Emlyn,KY,Kentucky,cdp,FALSE,21235,Whitley
+2125300,Erlanger,Erlanger,KY,Kentucky,city,TRUE,21117,Kenton
+2125552,Eubank,Eubank,KY,Kentucky,city,TRUE,21199,Pulaski
+2125606,Evarts,Evarts,KY,Kentucky,city,TRUE,21095,Harlan
+2125786,Ewing,Ewing,KY,Kentucky,city,TRUE,21069,Fleming
+2125876,Ezel,Ezel,KY,Kentucky,cdp,FALSE,21175,Morgan
+2126020,Fairfield,Fairfield,KY,Kentucky,city,TRUE,21179,Nelson
+2126182,Fairview,Fairview,KY,Kentucky,cdp,FALSE,21047,Christian
+2126236,Fairview,Fairview,KY,Kentucky,city,TRUE,21117,Kenton
+2126434,Falmouth,Falmouth,KY,Kentucky,city,TRUE,21191,Pendleton
+2126452,Fancy Farm,Fancy Farm,KY,Kentucky,cdp,FALSE,21083,Graves
+2126528,Farley,Farley,KY,Kentucky,cdp,FALSE,21145,McCracken
+2126560,Farmers,Farmers,KY,Kentucky,cdp,FALSE,21205,Rowan
+2126614,Farmington,Farmington,KY,Kentucky,cdp,FALSE,21083,Graves
+2127010,Ferguson,Ferguson,KY,Kentucky,city,TRUE,21199,Pulaski
+2127262,Fincastle,Fincastle,KY,Kentucky,city,TRUE,21111,Jefferson
+2127730,Flat Lick,Flat Lick,KY,Kentucky,cdp,FALSE,21121,Knox
+2127802,Flatwoods,Flatwoods,KY,Kentucky,city,TRUE,21089,Greenup
+2127846,Fleming-Neon,Fleming-Neon,KY,Kentucky,city,TRUE,21133,Letcher
+2127856,Flemingsburg,Flemingsburg,KY,Kentucky,city,TRUE,21069,Fleming
+2127982,Florence,Florence,KY,Kentucky,city,TRUE,21015,Boone
+2128270,Fordsville,Fordsville,KY,Kentucky,city,TRUE,21183,Ohio
+2128342,Forest Hills,Forest Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2128486,Fort Campbell North,Fort Campbell North,KY,Kentucky,cdp,FALSE,21047,Christian
+2128540,Fort Knox,Fort Knox,KY,Kentucky,cdp,FALSE,21093,Hardin
+2128558,Fort Mitchell,Fort Mitchell,KY,Kentucky,city,TRUE,21117,Kenton
+2128594,Fort Thomas,Fort Thomas,KY,Kentucky,city,TRUE,21037,Campbell
+2128612,Fort Wright,Fort Wright,KY,Kentucky,city,TRUE,21117,Kenton
+2128666,Fountain Run,Fountain Run,KY,Kentucky,city,TRUE,21171,Monroe
+2128785,Fox Chase,Fox Chase,KY,Kentucky,city,TRUE,21029,Bullitt
+2128882,Francisville,Francisville,KY,Kentucky,cdp,FALSE,21015,Boone
+2128900,Frankfort,Frankfort,KY,Kentucky,city,TRUE,21073,Franklin
+2128918,Franklin,Franklin,KY,Kentucky,city,TRUE,21213,Simpson
+2129080,Fredonia,Fredonia,KY,Kentucky,city,TRUE,21033,Caldwell
+2129134,Freeburn,Freeburn,KY,Kentucky,cdp,FALSE,21195,Pike
+2129260,Frenchburg,Frenchburg,KY,Kentucky,city,TRUE,21165,Menifee
+2129566,Fulton,Fulton,KY,Kentucky,city,TRUE,21075,Fulton
+2129872,Gamaliel,Gamaliel,KY,Kentucky,city,TRUE,21171,Monroe
+2130232,Garrison,Garrison,KY,Kentucky,cdp,FALSE,21135,Lewis
+2130700,Georgetown,Georgetown,KY,Kentucky,city,TRUE,21209,Scott
+2130718,Germantown,Germantown,KY,Kentucky,city,TRUE,21023,Bracken
+2130808,Ghent,Ghent,KY,Kentucky,city,TRUE,21041,Carroll
+2130880,Gilbertsville,Gilbertsville,KY,Kentucky,cdp,FALSE,21157,Marshall
+2131114,Glasgow,Glasgow,KY,Kentucky,city,TRUE,21009,Barren
+2131204,Glencoe,Glencoe,KY,Kentucky,city,TRUE,21077,Gallatin
+2131348,Glenview,Glenview,KY,Kentucky,city,TRUE,21111,Jefferson
+2131402,Glenview Hills,Glenview Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2131420,Glenview Manor,Glenview Manor,KY,Kentucky,city,TRUE,21111,Jefferson
+2131870,Goose Creek,Goose Creek,KY,Kentucky,city,TRUE,21111,Jefferson
+2131960,Goshen,Goshen,KY,Kentucky,city,TRUE,21185,Oldham
+2132032,Gracey,Gracey,KY,Kentucky,cdp,FALSE,21047,Christian
+2132212,Grand Rivers,Grand Rivers,KY,Kentucky,city,TRUE,21139,Livingston
+2132428,Gratz,Gratz,KY,Kentucky,city,TRUE,21187,Owen
+2132523,Graymoor-Devondale,Graymoor-Devondale,KY,Kentucky,city,TRUE,21111,Jefferson
+2132572,Grayson,Grayson,KY,Kentucky,city,TRUE,21043,Carter
+2132968,Greensburg,Greensburg,KY,Kentucky,city,TRUE,21087,Green
+2132986,Green Spring,Green Spring,KY,Kentucky,city,TRUE,21111,Jefferson
+2133004,Greenup,Greenup,KY,Kentucky,city,TRUE,21089,Greenup
+2133022,Greenville,Greenville,KY,Kentucky,city,TRUE,21177,Muhlenberg
+2133562,Guthrie,Guthrie,KY,Kentucky,city,TRUE,21219,Todd
+2134390,Hanson,Hanson,KY,Kentucky,city,TRUE,21107,Hopkins
+2134534,Hardin,Hardin,KY,Kentucky,city,TRUE,21157,Marshall
+2134552,Hardinsburg,Hardinsburg,KY,Kentucky,city,TRUE,21027,Breckinridge
+2134660,Hardyville,Hardyville,KY,Kentucky,cdp,FALSE,21099,Hart
+2134732,Harlan,Harlan,KY,Kentucky,city,TRUE,21095,Harlan
+2134966,Harrodsburg,Harrodsburg,KY,Kentucky,city,TRUE,21167,Mercer
+2135020,Hartford,Hartford,KY,Kentucky,city,TRUE,21183,Ohio
+2135200,Hawesville,Hawesville,KY,Kentucky,city,TRUE,21091,Hancock
+2135362,Hazard,Hazard,KY,Kentucky,city,TRUE,21193,Perry
+2135380,Hazel,Hazel,KY,Kentucky,city,TRUE,21035,Calloway
+2135398,Hazel Green,Hazel Green,KY,Kentucky,cdp,FALSE,21237,Wolfe
+2135542,Hebron,Hebron,KY,Kentucky,cdp,FALSE,21015,Boone
+2135545,Hebron Estates,Hebron Estates,KY,Kentucky,city,TRUE,21029,Bullitt
+2135866,Henderson,Henderson,KY,Kentucky,city,TRUE,21101,Henderson
+2135902,Hendron,Hendron,KY,Kentucky,cdp,FALSE,21145,McCracken
+2136102,Heritage Creek,Heritage Creek,KY,Kentucky,city,TRUE,21111,Jefferson
+2136298,Hickman,Hickman,KY,Kentucky,city,TRUE,21075,Fulton
+2136316,Hickory,Hickory,KY,Kentucky,cdp,FALSE,21083,Graves
+2136374,Hickory Hill,Hickory Hill,KY,Kentucky,city,TRUE,21111,Jefferson
+2136460,High Bridge,High Bridge,KY,Kentucky,cdp,FALSE,21113,Jessamine
+2136604,Highland Heights,Highland Heights,KY,Kentucky,city,TRUE,21037,Campbell
+2136865,Hills and Dales,Hills and Dales,KY,Kentucky,city,TRUE,21111,Jefferson
+2136982,Hillview,Hillview,KY,Kentucky,city,TRUE,21029,Bullitt
+2137108,Hindman,Hindman,KY,Kentucky,city,TRUE,21119,Knott
+2137234,Hiseville,Hiseville,KY,Kentucky,cdp,FALSE,21009,Barren
+2137396,Hodgenville,Hodgenville,KY,Kentucky,city,TRUE,21123,Larue
+2137576,Hollow Creek,Hollow Creek,KY,Kentucky,city,TRUE,21111,Jefferson
+2137630,Hollyvilla,Hollyvilla,KY,Kentucky,city,TRUE,21111,Jefferson
+2137918,Hopkinsville,Hopkinsville,KY,Kentucky,city,TRUE,21047,Christian
+2138008,Horse Cave,Horse Cave,KY,Kentucky,city,TRUE,21099,Hart
+2138170,Houston Acres,Houston Acres,KY,Kentucky,city,TRUE,21111,Jefferson
+2138670,Hunters Hollow,Hunters Hollow,KY,Kentucky,city,TRUE,21029,Bullitt
+2138814,Hurstbourne,Hurstbourne,KY,Kentucky,city,TRUE,21111,Jefferson
+2138818,Hurstbourne Acres,Hurstbourne Acres,KY,Kentucky,city,TRUE,21111,Jefferson
+2138836,Hustonville,Hustonville,KY,Kentucky,city,TRUE,21137,Lincoln
+2138908,Hyden,Hyden,KY,Kentucky,city,TRUE,21131,Leslie
+2139142,Independence,Independence,KY,Kentucky,city,TRUE,21117,Kenton
+2139304,Indian Hills,Indian Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2139430,Inez,Inez,KY,Kentucky,city,TRUE,21159,Martin
+2139592,Ironville,Ironville,KY,Kentucky,cdp,FALSE,21019,Boyd
+2139646,Irvine,Irvine,KY,Kentucky,city,TRUE,21065,Estill
+2139664,Irvington,Irvington,KY,Kentucky,city,TRUE,21027,Breckinridge
+2139700,Island,Island,KY,Kentucky,city,TRUE,21149,McLean
+2139952,Jackson,Jackson,KY,Kentucky,city,TRUE,21025,Breathitt
+2140114,Jamestown,Jamestown,KY,Kentucky,city,TRUE,21207,Russell
+2140204,Jeff,Jeff,KY,Kentucky,cdp,FALSE,21193,Perry
+2140222,Jeffersontown,Jeffersontown,KY,Kentucky,city,TRUE,21111,Jefferson
+2140240,Jeffersonville,Jeffersonville,KY,Kentucky,city,TRUE,21173,Montgomery
+2140312,Jenkins,Jenkins,KY,Kentucky,city,TRUE,21133,Letcher
+2141338,Junction City,Junction City,KY,Kentucky,city,TRUE,21021,Boyle
+2141716,Keene,Keene,KY,Kentucky,city,TRUE,21113,Jessamine
+2142094,Kenton Vale,Kenton Vale,KY,Kentucky,city,TRUE,21117,Kenton
+2142112,Kenvir,Kenvir,KY,Kentucky,cdp,FALSE,21095,Harlan
+2142292,Kevil,Kevil,KY,Kentucky,city,TRUE,21007,Ballard
+2142598,Kingsley,Kingsley,KY,Kentucky,city,TRUE,21111,Jefferson
+2143030,Knottsville,Knottsville,KY,Kentucky,cdp,FALSE,21059,Daviess
+2143264,Kuttawa,Kuttawa,KY,Kentucky,city,TRUE,21143,Lyon
+2143336,La Center,La Center,KY,Kentucky,city,TRUE,21007,Ballard
+2143444,LaFayette,LaFayette,KY,Kentucky,city,TRUE,21047,Christian
+2143480,La Grange,La Grange,KY,Kentucky,city,TRUE,21185,Oldham
+2143606,Lakeside Park,Lakeside Park,KY,Kentucky,city,TRUE,21117,Kenton
+2143668,Lakeview Heights,Lakeview Heights,KY,Kentucky,city,TRUE,21205,Rowan
+2143840,Lancaster,Lancaster,KY,Kentucky,city,TRUE,21079,Garrard
+2143900,Langdon Place,Langdon Place,KY,Kentucky,city,TRUE,21111,Jefferson
+2144146,Lawrenceburg,Lawrenceburg,KY,Kentucky,city,TRUE,21005,Anderson
+2144344,Lebanon,Lebanon,KY,Kentucky,city,TRUE,21155,Marion
+2144362,Lebanon Junction,Lebanon Junction,KY,Kentucky,city,TRUE,21029,Bullitt
+2144434,Ledbetter,Ledbetter,KY,Kentucky,cdp,FALSE,21139,Livingston
+2144686,Leitchfield,Leitchfield,KY,Kentucky,city,TRUE,21085,Grayson
+2145064,Lewisburg,Lewisburg,KY,Kentucky,city,TRUE,21141,Logan
+2145136,Lewisport,Lewisport,KY,Kentucky,city,TRUE,21091,Hancock
+2146027,Lexington,Lexington,KY,Kentucky,consolidated_city,TRUE,21067,Fayette
+2146072,Liberty,Liberty,KY,Kentucky,city,TRUE,21045,Casey
+2146540,Lincolnshire,Lincolnshire,KY,Kentucky,city,TRUE,21111,Jefferson
+2147062,Livermore,Livermore,KY,Kentucky,city,TRUE,21149,McLean
+2147098,Livingston,Livingston,KY,Kentucky,city,TRUE,21203,Rockcastle
+2147476,London,London,KY,Kentucky,city,TRUE,21125,Laurel
+2147710,Loretto,Loretto,KY,Kentucky,city,TRUE,21155,Marion
+2147854,Louisa,Louisa,KY,Kentucky,city,TRUE,21127,Lawrence
+2148000,Louisville,Louisville,KY,Kentucky,city,TRUE,21111,Jefferson
+2148006,Louisville,Louisville,KY,Kentucky,balance,FALSE,21111,Jefferson
+2148072,Lovelaceville,Lovelaceville,KY,Kentucky,cdp,FALSE,21007,Ballard
+2148234,Lowes,Lowes,KY,Kentucky,cdp,FALSE,21083,Graves
+2148288,Loyall,Loyall,KY,Kentucky,city,TRUE,21095,Harlan
+2148378,Ludlow,Ludlow,KY,Kentucky,city,TRUE,21117,Kenton
+2148540,Lynch,Lynch,KY,Kentucky,city,TRUE,21095,Harlan
+2148558,Lyndon,Lyndon,KY,Kentucky,city,TRUE,21111,Jefferson
+2148648,Lynnview,Lynnview,KY,Kentucky,city,TRUE,21111,Jefferson
+2148810,McCarr,McCarr,KY,Kentucky,cdp,FALSE,21195,Pike
+2148954,McDowell,McDowell,KY,Kentucky,cdp,FALSE,21071,Floyd
+2149026,Maceo,Maceo,KY,Kentucky,cdp,FALSE,21059,Daviess
+2149098,McHenry,McHenry,KY,Kentucky,city,TRUE,21183,Ohio
+2149116,McKee,McKee,KY,Kentucky,city,TRUE,21109,Jackson
+2149134,McKinney,McKinney,KY,Kentucky,cdp,FALSE,21137,Lincoln
+2149206,Mackville,Mackville,KY,Kentucky,city,TRUE,21229,Washington
+2149278,McRoberts,McRoberts,KY,Kentucky,cdp,FALSE,21133,Letcher
+2149368,Madisonville,Madisonville,KY,Kentucky,city,TRUE,21107,Hopkins
+2149476,Magnolia,Magnolia,KY,Kentucky,cdp,FALSE,21123,Larue
+2149656,Manchester,Manchester,KY,Kentucky,city,TRUE,21051,Clay
+2149746,Manitou,Manitou,KY,Kentucky,cdp,FALSE,21107,Hopkins
+2149800,Manor Creek,Manor Creek,KY,Kentucky,city,TRUE,21111,Jefferson
+2150034,Marion,Marion,KY,Kentucky,city,TRUE,21055,Crittenden
+2150124,Marrowbone,Marrowbone,KY,Kentucky,cdp,FALSE,21057,Cumberland
+2150286,Martin,Martin,KY,Kentucky,city,TRUE,21071,Floyd
+2150412,Maryhill Estates,Maryhill Estates,KY,Kentucky,city,TRUE,21111,Jefferson
+2150520,Masonville,Masonville,KY,Kentucky,cdp,FALSE,21059,Daviess
+2150556,Massac,Massac,KY,Kentucky,cdp,FALSE,21145,McCracken
+2150898,Mayfield,Mayfield,KY,Kentucky,city,TRUE,21083,Graves
+2150952,Mayking,Mayking,KY,Kentucky,cdp,FALSE,21133,Letcher
+2151006,Mays Lick,Mays Lick,KY,Kentucky,cdp,FALSE,21161,Mason
+2151024,Maysville,Maysville,KY,Kentucky,city,TRUE,21161,Mason
+2151042,Maytown,Maytown,KY,Kentucky,cdp,FALSE,21071,Floyd
+2151193,Meadowbrook Farm,Meadowbrook Farm,KY,Kentucky,city,TRUE,21111,Jefferson
+2151258,Meadow Vale,Meadow Vale,KY,Kentucky,city,TRUE,21111,Jefferson
+2151294,Meadowview Estates,Meadowview Estates,KY,Kentucky,city,TRUE,21111,Jefferson
+2151438,Melbourne,Melbourne,KY,Kentucky,city,TRUE,21037,Campbell
+2151564,Mentor,Mentor,KY,Kentucky,city,TRUE,21037,Campbell
+2151924,Middlesborough,Middlesborough,KY,Kentucky,city,TRUE,21013,Bell
+2151978,Middletown,Middletown,KY,Kentucky,city,TRUE,21111,Jefferson
+2152140,Midway,Midway,KY,Kentucky,city,TRUE,21239,Woodford
+2152302,Millersburg,Millersburg,KY,Kentucky,city,TRUE,21017,Bourbon
+2152464,Millstone,Millstone,KY,Kentucky,cdp,FALSE,21133,Letcher
+2152590,Milton,Milton,KY,Kentucky,city,TRUE,21223,Trimble
+2152842,Mockingbird Valley,Mockingbird Valley,KY,Kentucky,city,TRUE,21111,Jefferson
+2153076,Monterey,Monterey,KY,Kentucky,city,TRUE,21187,Owen
+2153130,Monticello,Monticello,KY,Kentucky,city,TRUE,21231,Wayne
+2153328,Moorland,Moorland,KY,Kentucky,city,TRUE,21111,Jefferson
+2153418,Morehead,Morehead,KY,Kentucky,city,TRUE,21205,Rowan
+2153472,Morganfield,Morganfield,KY,Kentucky,city,TRUE,21225,Union
+2153490,Morgantown,Morgantown,KY,Kentucky,city,TRUE,21031,Butler
+2153616,Mortons Gap,Mortons Gap,KY,Kentucky,city,TRUE,21107,Hopkins
+2153670,Moseleyville,Moseleyville,KY,Kentucky,cdp,FALSE,21059,Daviess
+2153976,Mount Olivet,Mount Olivet,KY,Kentucky,city,TRUE,21201,Robertson
+2154084,Mount Sterling,Mount Sterling,KY,Kentucky,city,TRUE,21173,Montgomery
+2154174,Mount Vernon,Mount Vernon,KY,Kentucky,city,TRUE,21203,Rockcastle
+2154228,Mount Washington,Mount Washington,KY,Kentucky,city,TRUE,21029,Bullitt
+2154480,Muldraugh,Muldraugh,KY,Kentucky,city,TRUE,21163,Meade
+2154570,Munfordville,Munfordville,KY,Kentucky,city,TRUE,21099,Hart
+2154642,Murray,Murray,KY,Kentucky,city,TRUE,21035,Calloway
+2154660,Murray Hill,Murray Hill,KY,Kentucky,city,TRUE,21111,Jefferson
+2155092,Nebo,Nebo,KY,Kentucky,city,TRUE,21107,Hopkins
+2155596,New Castle,New Castle,KY,Kentucky,city,TRUE,21103,Henry
+2155758,New Haven,New Haven,KY,Kentucky,city,TRUE,21179,Nelson
+2155794,New Hope,New Hope,KY,Kentucky,cdp,FALSE,21179,Nelson
+2155884,Newport,Newport,KY,Kentucky,city,TRUE,21037,Campbell
+2156136,Nicholasville,Nicholasville,KY,Kentucky,city,TRUE,21113,Jessamine
+2156550,Norbourne Estates,Norbourne Estates,KY,Kentucky,city,TRUE,21111,Jefferson
+2156694,North Corbin,North Corbin,KY,Kentucky,cdp,FALSE,21125,Laurel
+2156730,Northfield,Northfield,KY,Kentucky,city,TRUE,21111,Jefferson
+2156820,North Middletown,North Middletown,KY,Kentucky,city,TRUE,21017,Bourbon
+2156910,Nortonville,Nortonville,KY,Kentucky,city,TRUE,21107,Hopkins
+2156928,Norwood,Norwood,KY,Kentucky,city,TRUE,21111,Jefferson
+2157030,Oakbrook,Oakbrook,KY,Kentucky,cdp,FALSE,21015,Boone
+2157090,Oak Grove,Oak Grove,KY,Kentucky,city,TRUE,21047,Christian
+2157144,Oakland,Oakland,KY,Kentucky,city,TRUE,21227,Warren
+2157658,Old Brownsboro Place,Old Brownsboro Place,KY,Kentucky,city,TRUE,21111,Jefferson
+2157918,Olive Hill,Olive Hill,KY,Kentucky,city,TRUE,21043,Carter
+2158062,Oneida,Oneida,KY,Kentucky,cdp,FALSE,21051,Clay
+2158116,Onton,Onton,KY,Kentucky,cdp,FALSE,21233,Webster
+2158200,Orchard Grass Hills,Orchard Grass Hills,KY,Kentucky,city,TRUE,21185,Oldham
+2158620,Owensboro,Owensboro,KY,Kentucky,city,TRUE,21059,Daviess
+2158692,Owenton,Owenton,KY,Kentucky,city,TRUE,21187,Owen
+2158710,Owingsville,Owingsville,KY,Kentucky,city,TRUE,21011,Bath
+2158836,Paducah,Paducah,KY,Kentucky,city,TRUE,21145,McCracken
+2158962,Paintsville,Paintsville,KY,Kentucky,city,TRUE,21115,Johnson
+2159124,Panther,Panther,KY,Kentucky,cdp,FALSE,21059,Daviess
+2159196,Paris,Paris,KY,Kentucky,city,TRUE,21017,Bourbon
+2159232,Park City,Park City,KY,Kentucky,city,TRUE,21009,Barren
+2159255,Park Hills,Park Hills,KY,Kentucky,city,TRUE,21117,Kenton
+2159322,Parkway Village,Parkway Village,KY,Kentucky,city,TRUE,21111,Jefferson
+2159466,Pathfork,Pathfork,KY,Kentucky,cdp,FALSE,21095,Harlan
+2159592,Payne Gap,Payne Gap,KY,Kentucky,cdp,FALSE,21133,Letcher
+2159934,Pembroke,Pembroke,KY,Kentucky,city,TRUE,21047,Christian
+2160258,Perryville,Perryville,KY,Kentucky,city,TRUE,21021,Boyle
+2160312,Petersburg,Petersburg,KY,Kentucky,cdp,FALSE,21015,Boone
+2160492,Pewee Valley,Pewee Valley,KY,Kentucky,city,TRUE,21185,Oldham
+2160600,Phelps,Phelps,KY,Kentucky,cdp,FALSE,21195,Pike
+2160654,Philpot,Philpot,KY,Kentucky,cdp,FALSE,21059,Daviess
+2160852,Pikeville,Pikeville,KY,Kentucky,city,TRUE,21195,Pike
+2161122,Pine Knot,Pine Knot,KY,Kentucky,cdp,FALSE,21147,McCreary
+2161248,Pineville,Pineville,KY,Kentucky,city,TRUE,21013,Bell
+2161356,Pioneer Village,Pioneer Village,KY,Kentucky,city,TRUE,21029,Bullitt
+2161374,Pippa Passes,Pippa Passes,KY,Kentucky,city,TRUE,21119,Knott
+2161536,Plano,Plano,KY,Kentucky,cdp,FALSE,21227,Warren
+2161554,Plantation,Plantation,KY,Kentucky,city,TRUE,21111,Jefferson
+2161680,Pleasant Ridge,Pleasant Ridge,KY,Kentucky,cdp,FALSE,21059,Daviess
+2161734,Pleasant View,Pleasant View,KY,Kentucky,cdp,FALSE,21235,Whitley
+2161788,Pleasureville,Pleasureville,KY,Kentucky,city,TRUE,21103,Henry
+2161860,Plum Springs,Plum Springs,KY,Kentucky,city,TRUE,21227,Warren
+2162202,Poole,Poole,KY,Kentucky,cdp,FALSE,21233,Webster
+2162370,Poplar Hills,Poplar Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2162652,Powderly,Powderly,KY,Kentucky,city,TRUE,21177,Muhlenberg
+2162940,Prestonsburg,Prestonsburg,KY,Kentucky,city,TRUE,21071,Floyd
+2162958,Prestonville,Prestonville,KY,Kentucky,city,TRUE,21041,Carroll
+2163138,Princeton,Princeton,KY,Kentucky,city,TRUE,21033,Caldwell
+2163264,Prospect,Prospect,KY,Kentucky,city,TRUE,21111,Jefferson
+2163372,Providence,Providence,KY,Kentucky,city,TRUE,21233,Webster
+2163426,Pryorsburg,Pryorsburg,KY,Kentucky,cdp,FALSE,21083,Graves
+2163804,Rabbit Hash,Rabbit Hash,KY,Kentucky,cdp,FALSE,21015,Boone
+2163858,Raceland,Raceland,KY,Kentucky,city,TRUE,21089,Greenup
+2163912,Radcliff,Radcliff,KY,Kentucky,city,TRUE,21093,Hardin
+2164092,Ravenna,Ravenna,KY,Kentucky,city,TRUE,21065,Estill
+2164146,Raywick,Raywick,KY,Kentucky,city,TRUE,21155,Marion
+2164632,Reidland,Reidland,KY,Kentucky,cdp,FALSE,21145,McCracken
+2165208,Richlawn,Richlawn,KY,Kentucky,city,TRUE,21111,Jefferson
+2165226,Richmond,Richmond,KY,Kentucky,city,TRUE,21151,Madison
+2165388,Rineyville,Rineyville,KY,Kentucky,cdp,FALSE,21093,Hardin
+2165559,River Bluff,River Bluff,KY,Kentucky,city,TRUE,21185,Oldham
+2165766,Riverwood,Riverwood,KY,Kentucky,city,TRUE,21111,Jefferson
+2165874,Robards,Robards,KY,Kentucky,city,TRUE,21101,Henderson
+2165982,Rochester,Rochester,KY,Kentucky,city,TRUE,21031,Butler
+2166162,Rockholds,Rockholds,KY,Kentucky,cdp,FALSE,21235,Whitley
+2166216,Rockport,Rockport,KY,Kentucky,city,TRUE,21183,Ohio
+2166486,Rolling Fields,Rolling Fields,KY,Kentucky,city,TRUE,21111,Jefferson
+2166504,Rolling Hills,Rolling Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2166846,Rosine,Rosine,KY,Kentucky,cdp,FALSE,21183,Ohio
+2167458,Russell,Russell,KY,Kentucky,city,TRUE,21089,Greenup
+2167494,Russell Springs,Russell Springs,KY,Kentucky,city,TRUE,21207,Russell
+2167512,Russellville,Russellville,KY,Kentucky,city,TRUE,21141,Logan
+2167602,Ryland Heights,Ryland Heights,KY,Kentucky,city,TRUE,21117,Kenton
+2167638,Sacramento,Sacramento,KY,Kentucky,city,TRUE,21149,McLean
+2167656,Sadieville,Sadieville,KY,Kentucky,city,TRUE,21209,Scott
+2167710,St. Charles,St. Charles,KY,Kentucky,city,TRUE,21107,Hopkins
+2167854,St. Joseph,St. Joseph,KY,Kentucky,cdp,FALSE,21059,Daviess
+2167890,St. Mary,St. Mary,KY,Kentucky,city,TRUE,21155,Marion
+2167944,St. Matthews,St. Matthews,KY,Kentucky,city,TRUE,21111,Jefferson
+2167998,St. Regis Park,St. Regis Park,KY,Kentucky,city,TRUE,21111,Jefferson
+2168052,Salem,Salem,KY,Kentucky,city,TRUE,21139,Livingston
+2168160,Salt Lick,Salt Lick,KY,Kentucky,city,TRUE,21011,Bath
+2168214,Salvisa,Salvisa,KY,Kentucky,cdp,FALSE,21167,Mercer
+2168232,Salyersville,Salyersville,KY,Kentucky,city,TRUE,21153,Magoffin
+2168358,Sanders,Sanders,KY,Kentucky,city,TRUE,21041,Carroll
+2168556,Sandy Hook,Sandy Hook,KY,Kentucky,city,TRUE,21063,Elliott
+2168646,Sardis,Sardis,KY,Kentucky,city,TRUE,21161,Mason
+2168952,Science Hill,Science Hill,KY,Kentucky,city,TRUE,21199,Pulaski
+2169114,Scottsville,Scottsville,KY,Kentucky,city,TRUE,21003,Allen
+2169222,Sebree,Sebree,KY,Kentucky,city,TRUE,21233,Webster
+2169258,Sedalia,Sedalia,KY,Kentucky,cdp,FALSE,21083,Graves
+2169384,Seneca Gardens,Seneca Gardens,KY,Kentucky,city,TRUE,21111,Jefferson
+2169852,Sharpsburg,Sharpsburg,KY,Kentucky,city,TRUE,21011,Bath
+2170050,Shelbyville,Shelbyville,KY,Kentucky,city,TRUE,21211,Shelby
+2170086,Shepherdsville,Shepherdsville,KY,Kentucky,city,TRUE,21029,Bullitt
+2170284,Shively,Shively,KY,Kentucky,city,TRUE,21111,Jefferson
+2170644,Silver Grove,Silver Grove,KY,Kentucky,city,TRUE,21037,Campbell
+2170752,Simpsonville,Simpsonville,KY,Kentucky,city,TRUE,21211,Shelby
+2171130,Slaughters,Slaughters,KY,Kentucky,city,TRUE,21233,Webster
+2171364,Smithfield,Smithfield,KY,Kentucky,city,TRUE,21103,Henry
+2171382,Smithland,Smithland,KY,Kentucky,city,TRUE,21139,Livingston
+2171454,Smiths Grove,Smiths Grove,KY,Kentucky,city,TRUE,21227,Warren
+2171688,Somerset,Somerset,KY,Kentucky,city,TRUE,21199,Pulaski
+2171724,Sonora,Sonora,KY,Kentucky,city,TRUE,21093,Hardin
+2171760,Sorgho,Sorgho,KY,Kentucky,cdp,FALSE,21059,Daviess
+2171814,South Carrollton,South Carrollton,KY,Kentucky,city,TRUE,21177,Muhlenberg
+2171976,Southgate,Southgate,KY,Kentucky,city,TRUE,21037,Campbell
+2172138,South Park View,South Park View,KY,Kentucky,city,TRUE,21111,Jefferson
+2172210,South Shore,South Shore,KY,Kentucky,city,TRUE,21089,Greenup
+2172255,South Wallins,South Wallins,KY,Kentucky,cdp,FALSE,21095,Harlan
+2172264,South Williamson,South Williamson,KY,Kentucky,cdp,FALSE,21195,Pike
+2172372,Sparta,Sparta,KY,Kentucky,city,TRUE,21077,Gallatin
+2172570,Spottsville,Spottsville,KY,Kentucky,cdp,FALSE,21101,Henderson
+2172660,Springfield,Springfield,KY,Kentucky,city,TRUE,21229,Washington
+2172770,Spring Mill,Spring Mill,KY,Kentucky,city,TRUE,21111,Jefferson
+2172790,Spring Valley,Spring Valley,KY,Kentucky,city,TRUE,21111,Jefferson
+2173038,Stamping Ground,Stamping Ground,KY,Kentucky,city,TRUE,21209,Scott
+2173110,Stanford,Stanford,KY,Kentucky,city,TRUE,21137,Lincoln
+2173146,Stanley,Stanley,KY,Kentucky,cdp,FALSE,21059,Daviess
+2173164,Stanton,Stanton,KY,Kentucky,city,TRUE,21197,Powell
+2173362,Stearns,Stearns,KY,Kentucky,cdp,FALSE,21147,McCreary
+2174064,Strathmoor Manor,Strathmoor Manor,KY,Kentucky,city,TRUE,21111,Jefferson
+2174082,Strathmoor Village,Strathmoor Village,KY,Kentucky,city,TRUE,21111,Jefferson
+2174316,Sturgis,Sturgis,KY,Kentucky,city,TRUE,21225,Union
+2174586,Summer Shade,Summer Shade,KY,Kentucky,cdp,FALSE,21169,Metcalfe
+2174604,Summersville,Summersville,KY,Kentucky,cdp,FALSE,21087,Green
+2175190,Sycamore,Sycamore,KY,Kentucky,city,TRUE,21111,Jefferson
+2175270,Symsonia,Symsonia,KY,Kentucky,cdp,FALSE,21083,Graves
+2175738,Taylor Mill,Taylor Mill,KY,Kentucky,city,TRUE,21117,Kenton
+2175810,Taylorsville,Taylorsville,KY,Kentucky,city,TRUE,21215,Spencer
+2175963,Ten Broeck,Ten Broeck,KY,Kentucky,city,TRUE,21111,Jefferson
+2176380,Thornhill,Thornhill,KY,Kentucky,city,TRUE,21111,Jefferson
+2176620,Thruston,Thruston,KY,Kentucky,cdp,FALSE,21059,Daviess
+2177124,Tolu,Tolu,KY,Kentucky,cdp,FALSE,21055,Crittenden
+2177160,Tompkinsville,Tompkinsville,KY,Kentucky,city,TRUE,21171,Monroe
+2177592,Trenton,Trenton,KY,Kentucky,city,TRUE,21219,Todd
+2178384,Union,Union,KY,Kentucky,city,TRUE,21015,Boone
+2178492,Uniontown,Uniontown,KY,Kentucky,city,TRUE,21225,Union
+2178672,Upton,Upton,KY,Kentucky,city,TRUE,21093,Hardin
+2178708,Utica,Utica,KY,Kentucky,cdp,FALSE,21059,Daviess
+2179068,Vanceburg,Vanceburg,KY,Kentucky,city,TRUE,21135,Lewis
+2179194,Van Lear,Van Lear,KY,Kentucky,cdp,FALSE,21115,Johnson
+2179464,Verona,Verona,KY,Kentucky,cdp,FALSE,21015,Boone
+2179482,Versailles,Versailles,KY,Kentucky,city,TRUE,21239,Woodford
+2179590,Vicco,Vicco,KY,Kentucky,city,TRUE,21193,Perry
+2179698,Villa Hills,Villa Hills,KY,Kentucky,city,TRUE,21117,Kenton
+2179734,Vine Grove,Vine Grove,KY,Kentucky,city,TRUE,21093,Hardin
+2179860,Virgie,Virgie,KY,Kentucky,cdp,FALSE,21195,Pike
+2180310,Wallins Creek,Wallins Creek,KY,Kentucky,cdp,FALSE,21095,Harlan
+2180490,Walton,Walton,KY,Kentucky,city,TRUE,21015,Boone
+2180616,Warfield,Warfield,KY,Kentucky,city,TRUE,21159,Martin
+2180706,Warsaw,Warsaw,KY,Kentucky,city,TRUE,21077,Gallatin
+2180832,Water Valley,Water Valley,KY,Kentucky,cdp,FALSE,21083,Graves
+2180913,Watterson Park,Watterson Park,KY,Kentucky,city,TRUE,21111,Jefferson
+2180958,Waverly,Waverly,KY,Kentucky,city,TRUE,21225,Union
+2181012,Wayland,Wayland,KY,Kentucky,city,TRUE,21071,Floyd
+2181372,Wellington,Wellington,KY,Kentucky,city,TRUE,21111,Jefferson
+2181624,West Buechel,West Buechel,KY,Kentucky,city,TRUE,21111,Jefferson
+2181858,West Liberty,West Liberty,KY,Kentucky,city,TRUE,21175,Morgan
+2181876,West Louisville,West Louisville,KY,Kentucky,cdp,FALSE,21059,Daviess
+2181930,West Point,West Point,KY,Kentucky,city,TRUE,21093,Hardin
+2181948,Westport,Westport,KY,Kentucky,cdp,FALSE,21185,Oldham
+2182056,West Van Lear,West Van Lear,KY,Kentucky,cdp,FALSE,21115,Johnson
+2182146,Westwood,Westwood,KY,Kentucky,cdp,FALSE,21019,Boyd
+2182164,Westwood,Westwood,KY,Kentucky,city,TRUE,21111,Jefferson
+2182200,Wheatcroft,Wheatcroft,KY,Kentucky,city,TRUE,21233,Webster
+2182272,Wheelwright,Wheelwright,KY,Kentucky,city,TRUE,21071,Floyd
+2182722,White Plains,White Plains,KY,Kentucky,city,TRUE,21107,Hopkins
+2182776,Whitesburg,Whitesburg,KY,Kentucky,city,TRUE,21133,Letcher
+2182830,Whitesville,Whitesville,KY,Kentucky,city,TRUE,21059,Daviess
+2182938,Whitley City,Whitley City,KY,Kentucky,cdp,FALSE,21147,McCreary
+2183064,Wickliffe,Wickliffe,KY,Kentucky,city,TRUE,21007,Ballard
+2183172,Wilder,Wilder,KY,Kentucky,city,TRUE,21037,Campbell
+2183208,Wildwood,Wildwood,KY,Kentucky,city,TRUE,21111,Jefferson
+2183334,Williamsburg,Williamsburg,KY,Kentucky,city,TRUE,21235,Whitley
+2183406,Williamstown,Williamstown,KY,Kentucky,city,TRUE,21081,Grant
+2183424,Willisburg,Willisburg,KY,Kentucky,city,TRUE,21229,Washington
+2183550,Wilmore,Wilmore,KY,Kentucky,city,TRUE,21113,Jessamine
+2183676,Winchester,Winchester,KY,Kentucky,city,TRUE,21049,Clark
+2183784,Windy Hills,Windy Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2183856,Wingo,Wingo,KY,Kentucky,city,TRUE,21083,Graves
+2184414,Woodburn,Woodburn,KY,Kentucky,city,TRUE,21227,Warren
+2184432,Woodbury,Woodbury,KY,Kentucky,city,TRUE,21031,Butler
+2184486,Woodland Hills,Woodland Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2184522,Woodlawn,Woodlawn,KY,Kentucky,city,TRUE,21037,Campbell
+2184576,Woodlawn Park,Woodlawn Park,KY,Kentucky,city,TRUE,21111,Jefferson
+2184864,Worthington,Worthington,KY,Kentucky,city,TRUE,21089,Greenup
+2184891,Worthington Hills,Worthington Hills,KY,Kentucky,city,TRUE,21111,Jefferson
+2184900,Worthville,Worthville,KY,Kentucky,city,TRUE,21041,Carroll
+2185008,Wurtland,Wurtland,KY,Kentucky,city,TRUE,21089,Greenup
+2185224,Yelvington,Yelvington,KY,Kentucky,cdp,FALSE,21059,Daviess

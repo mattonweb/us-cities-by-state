@@ -1,0 +1,1986 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2600380,Addison,Addison,MI,Michigan,village,TRUE,26091,Lenawee
+2600440,Adrian,Adrian,MI,Michigan,city,TRUE,26091,Lenawee
+2600480,Advance,Advance,MI,Michigan,cdp,FALSE,26029,Charlevoix
+2600620,Ahmeek,Ahmeek,MI,Michigan,village,TRUE,26083,Keweenaw
+2600700,Akron,Akron,MI,Michigan,village,TRUE,26157,Tuscola
+2600860,Alanson,Alanson,MI,Michigan,village,TRUE,26047,Emmet
+2600900,Alba,Alba,MI,Michigan,cdp,FALSE,26009,Antrim
+2600980,Albion,Albion,MI,Michigan,city,TRUE,26025,Calhoun
+2601060,Alden,Alden,MI,Michigan,cdp,FALSE,26009,Antrim
+2601180,Algonac,Algonac,MI,Michigan,city,TRUE,26147,St. Clair
+2601260,Allegan,Allegan,MI,Michigan,city,TRUE,26005,Allegan
+2601300,Allen,Allen,MI,Michigan,village,TRUE,26059,Hillsdale
+2601340,Allendale,Allendale,MI,Michigan,cdp,FALSE,26139,Ottawa
+2601380,Allen Park,Allen Park,MI,Michigan,city,TRUE,26163,Wayne
+2601540,Alma,Alma,MI,Michigan,city,TRUE,26057,Gratiot
+2601660,Almont,Almont,MI,Michigan,village,TRUE,26087,Lapeer
+2601740,Alpena,Alpena,MI,Michigan,city,TRUE,26007,Alpena
+2601800,Alpha,Alpha,MI,Michigan,village,TRUE,26071,Iron
+2601960,Amasa,Amasa,MI,Michigan,cdp,FALSE,26071,Iron
+2603000,Ann Arbor,Ann Arbor,MI,Michigan,city,TRUE,26161,Washtenaw
+2603200,Applegate,Applegate,MI,Michigan,village,TRUE,26151,Sanilac
+2603300,Arcadia,Arcadia,MI,Michigan,cdp,FALSE,26101,Manistee
+2603400,Argentine,Argentine,MI,Michigan,cdp,FALSE,26049,Genesee
+2603520,Armada,Armada,MI,Michigan,village,TRUE,26099,Macomb
+2603740,Ashley,Ashley,MI,Michigan,village,TRUE,26057,Gratiot
+2603880,Athens,Athens,MI,Michigan,village,TRUE,26025,Calhoun
+2603920,Atlanta,Atlanta,MI,Michigan,cdp,FALSE,26119,Montmorency
+2603960,Atlantic Mine,Atlantic Mine,MI,Michigan,cdp,FALSE,26061,Houghton
+2604020,Attica,Attica,MI,Michigan,cdp,FALSE,26087,Lapeer
+2604080,Auburn,Auburn,MI,Michigan,city,TRUE,26017,Bay
+2604105,Auburn Hills,Auburn Hills,MI,Michigan,city,TRUE,26125,Oakland
+2604120,Au Gres,Au Gres,MI,Michigan,city,TRUE,26011,Arenac
+2604160,Augusta,Augusta,MI,Michigan,village,TRUE,26077,Kalamazoo
+2604280,Au Sable,Au Sable,MI,Michigan,cdp,FALSE,26069,Iosco
+2604740,Bad Axe,Bad Axe,MI,Michigan,city,TRUE,26063,Huron
+2604940,Baldwin,Baldwin,MI,Michigan,village,TRUE,26085,Lake
+2605080,Bancroft,Bancroft,MI,Michigan,village,TRUE,26155,Shiawassee
+2605140,Bangor,Bangor,MI,Michigan,city,TRUE,26159,Van Buren
+2605320,Baraga,Baraga,MI,Michigan,village,TRUE,26013,Baraga
+2605466,Barnes Lake,Barnes Lake,MI,Michigan,cdp,FALSE,26087,Lapeer
+2605500,Baroda,Baroda,MI,Michigan,village,TRUE,26021,Berrien
+2605580,Barryton,Barryton,MI,Michigan,village,TRUE,26107,Mecosta
+2605660,Barton Hills,Barton Hills,MI,Michigan,village,TRUE,26161,Washtenaw
+2605880,Bath,Bath,MI,Michigan,cdp,FALSE,26037,Clinton
+2605920,Battle Creek,Battle Creek,MI,Michigan,city,TRUE,26025,Calhoun
+2606020,Bay City,Bay City,MI,Michigan,city,TRUE,26017,Bay
+2606120,Bay Port,Bay Port,MI,Michigan,cdp,FALSE,26063,Huron
+2606180,Bay Shore,Bay Shore,MI,Michigan,cdp,FALSE,26029,Charlevoix
+2606260,Bay View,Bay View,MI,Michigan,cdp,FALSE,26047,Emmet
+2606360,Beal City,Beal City,MI,Michigan,cdp,FALSE,26073,Isabella
+2606430,Bear Lake,Bear Lake,MI,Michigan,cdp,FALSE,26079,Kalkaska
+2606460,Bear Lake,Bear Lake,MI,Michigan,village,TRUE,26101,Manistee
+2606660,Beaverton,Beaverton,MI,Michigan,city,TRUE,26051,Gladwin
+2606820,Beecher,Beecher,MI,Michigan,cdp,FALSE,26049,Genesee
+2606880,Beechwood,Beechwood,MI,Michigan,cdp,FALSE,26139,Ottawa
+2606900,Belding,Belding,MI,Michigan,city,TRUE,26067,Ionia
+2606980,Bellaire,Bellaire,MI,Michigan,village,TRUE,26009,Antrim
+2607020,Belleville,Belleville,MI,Michigan,city,TRUE,26163,Wayne
+2607060,Bellevue,Bellevue,MI,Michigan,village,TRUE,26045,Eaton
+2607220,Bendon,Bendon,MI,Michigan,cdp,FALSE,26019,Benzie
+2607520,Benton Harbor,Benton Harbor,MI,Michigan,city,TRUE,26021,Berrien
+2607540,Benton Heights,Benton Heights,MI,Michigan,cdp,FALSE,26021,Berrien
+2607580,Benzonia,Benzonia,MI,Michigan,village,TRUE,26019,Benzie
+2607620,Bergland,Bergland,MI,Michigan,cdp,FALSE,26131,Ontonagon
+2607660,Berkley,Berkley,MI,Michigan,city,TRUE,26125,Oakland
+2607860,Berrien Springs,Berrien Springs,MI,Michigan,village,TRUE,26021,Berrien
+2607960,Bessemer,Bessemer,MI,Michigan,city,TRUE,26053,Gogebic
+2608100,Beulah,Beulah,MI,Michigan,village,TRUE,26019,Benzie
+2608160,Beverly Hills,Beverly Hills,MI,Michigan,village,TRUE,26125,Oakland
+2608180,Big Bay,Big Bay,MI,Michigan,cdp,FALSE,26103,Marquette
+2608300,Big Rapids,Big Rapids,MI,Michigan,city,TRUE,26107,Mecosta
+2608460,Bingham Farms,Bingham Farms,MI,Michigan,village,TRUE,26125,Oakland
+2608540,Birch Run,Birch Run,MI,Michigan,village,TRUE,26145,Saginaw
+2608640,Birmingham,Birmingham,MI,Michigan,city,TRUE,26125,Oakland
+2609000,Blissfield,Blissfield,MI,Michigan,village,TRUE,26091,Lenawee
+2609180,Bloomfield Hills,Bloomfield Hills,MI,Michigan,city,TRUE,26125,Oakland
+2609220,Bloomingdale,Bloomingdale,MI,Michigan,village,TRUE,26159,Van Buren
+2609560,Boon,Boon,MI,Michigan,cdp,FALSE,26165,Wexford
+2609820,Boyne City,Boyne City,MI,Michigan,city,TRUE,26029,Charlevoix
+2609840,Boyne Falls,Boyne Falls,MI,Michigan,village,TRUE,26029,Charlevoix
+2610160,Breckenridge,Breckenridge,MI,Michigan,village,TRUE,26057,Gratiot
+2610180,Breedsville,Breedsville,MI,Michigan,village,TRUE,26159,Van Buren
+2610300,Brethren,Brethren,MI,Michigan,cdp,FALSE,26101,Manistee
+2610440,Bridgeport,Bridgeport,MI,Michigan,cdp,FALSE,26145,Saginaw
+2610580,Bridgman,Bridgman,MI,Michigan,city,TRUE,26021,Berrien
+2610620,Brighton,Brighton,MI,Michigan,city,TRUE,26093,Livingston
+2610680,Brimley,Brimley,MI,Michigan,cdp,FALSE,26033,Chippewa
+2610760,Britton,Britton,MI,Michigan,village,TRUE,26091,Lenawee
+2610860,Bronson,Bronson,MI,Michigan,city,TRUE,26023,Branch
+2611000,Brooklyn,Brooklyn,MI,Michigan,village,TRUE,26075,Jackson
+2611180,Brown City,Brown City,MI,Michigan,city,TRUE,26151,Sanilac
+2611200,Brownlee Park,Brownlee Park,MI,Michigan,cdp,FALSE,26025,Calhoun
+2611320,Bruce Crossing,Bruce Crossing,MI,Michigan,cdp,FALSE,26131,Ontonagon
+2611380,Brutus,Brutus,MI,Michigan,cdp,FALSE,26047,Emmet
+2611400,Buchanan,Buchanan,MI,Michigan,city,TRUE,26021,Berrien
+2611480,Buckley,Buckley,MI,Michigan,village,TRUE,26165,Wexford
+2611555,Buena Vista,Buena Vista,MI,Michigan,cdp,FALSE,26145,Saginaw
+2611800,Burlington,Burlington,MI,Michigan,village,TRUE,26025,Calhoun
+2611920,Burr Oak,Burr Oak,MI,Michigan,village,TRUE,26149,St. Joseph
+2612000,Burt,Burt,MI,Michigan,cdp,FALSE,26145,Saginaw
+2612060,Burton,Burton,MI,Michigan,city,TRUE,26049,Genesee
+2612260,Byron,Byron,MI,Michigan,village,TRUE,26155,Shiawassee
+2612280,Byron Center,Byron Center,MI,Michigan,cdp,FALSE,26081,Kent
+2612290,Caberfae,Caberfae,MI,Michigan,cdp,FALSE,26165,Wexford
+2612320,Cadillac,Cadillac,MI,Michigan,city,TRUE,26165,Wexford
+2612480,Caledonia,Caledonia,MI,Michigan,village,TRUE,26081,Kent
+2612580,Calumet,Calumet,MI,Michigan,village,TRUE,26061,Houghton
+2612680,Cambria,Cambria,MI,Michigan,cdp,FALSE,26059,Hillsdale
+2612760,Camden,Camden,MI,Michigan,village,TRUE,26059,Hillsdale
+2612980,Canada Creek Ranch,Canada Creek Ranch,MI,Michigan,cdp,FALSE,26119,Montmorency
+2613010,Canadian Lakes,Canadian Lakes,MI,Michigan,cdp,FALSE,26107,Mecosta
+2613100,Cannonsburg,Cannonsburg,MI,Michigan,cdp,FALSE,26081,Kent
+2613140,Capac,Capac,MI,Michigan,village,TRUE,26147,St. Clair
+2613220,Carleton,Carleton,MI,Michigan,village,TRUE,26115,Monroe
+2613400,Carney,Carney,MI,Michigan,village,TRUE,26109,Menominee
+2613420,Caro,Caro,MI,Michigan,city,TRUE,26157,Tuscola
+2613480,Carp Lake,Carp Lake,MI,Michigan,cdp,FALSE,26047,Emmet
+2613600,Carson City,Carson City,MI,Michigan,city,TRUE,26117,Montcalm
+2613620,Carsonville,Carsonville,MI,Michigan,village,TRUE,26151,Sanilac
+2613760,Caseville,Caseville,MI,Michigan,city,TRUE,26063,Huron
+2613820,Casnovia,Casnovia,MI,Michigan,village,TRUE,26081,Kent
+2613860,Caspian,Caspian,MI,Michigan,city,TRUE,26071,Iron
+2613880,Cass City,Cass City,MI,Michigan,village,TRUE,26157,Tuscola
+2613900,Cassopolis,Cassopolis,MI,Michigan,village,TRUE,26027,Cass
+2614020,Cedar,Cedar,MI,Michigan,cdp,FALSE,26089,Leelanau
+2614200,Cedar Springs,Cedar Springs,MI,Michigan,city,TRUE,26081,Kent
+2614260,Cement City,Cement City,MI,Michigan,village,TRUE,26091,Lenawee
+2614320,Center Line,Center Line,MI,Michigan,city,TRUE,26099,Macomb
+2614400,Central Lake,Central Lake,MI,Michigan,village,TRUE,26009,Antrim
+2614460,Centreville,Centreville,MI,Michigan,village,TRUE,26149,St. Joseph
+2614780,Charlevoix,Charlevoix,MI,Michigan,city,TRUE,26029,Charlevoix
+2614820,Charlotte,Charlotte,MI,Michigan,city,TRUE,26045,Eaton
+2614900,Chassell,Chassell,MI,Michigan,cdp,FALSE,26061,Houghton
+2614940,Chatham,Chatham,MI,Michigan,village,TRUE,26003,Alger
+2615000,Cheboygan,Cheboygan,MI,Michigan,city,TRUE,26031,Cheboygan
+2615020,Chelsea,Chelsea,MI,Michigan,city,TRUE,26161,Washtenaw
+2615140,Chesaning,Chesaning,MI,Michigan,village,TRUE,26145,Saginaw
+2615715,Chums Corner,Chums Corner,MI,Michigan,cdp,FALSE,26055,Grand Traverse
+2615920,Clare,Clare,MI,Michigan,city,TRUE,26035,Clare
+2616140,Clarksville,Clarksville,MI,Michigan,village,TRUE,26067,Ionia
+2616160,Clawson,Clawson,MI,Michigan,city,TRUE,26125,Oakland
+2616280,Clayton,Clayton,MI,Michigan,village,TRUE,26091,Lenawee
+2616420,Clifford,Clifford,MI,Michigan,village,TRUE,26087,Lapeer
+2616440,Climax,Climax,MI,Michigan,village,TRUE,26077,Kalamazoo
+2616480,Clinton,Clinton,MI,Michigan,village,TRUE,26091,Lenawee
+2616620,Clio,Clio,MI,Michigan,city,TRUE,26049,Genesee
+2617020,Coldwater,Coldwater,MI,Michigan,city,TRUE,26023,Branch
+2617100,Coleman,Coleman,MI,Michigan,city,TRUE,26111,Midland
+2617320,Coloma,Coloma,MI,Michigan,city,TRUE,26021,Berrien
+2617360,Colon,Colon,MI,Michigan,village,TRUE,26149,St. Joseph
+2617460,Columbiaville,Columbiaville,MI,Michigan,village,TRUE,26087,Lapeer
+2617690,Comstock Northwest,Comstock Northwest,MI,Michigan,cdp,FALSE,26077,Kalamazoo
+2617700,Comstock Park,Comstock Park,MI,Michigan,cdp,FALSE,26081,Kent
+2617740,Concord,Concord,MI,Michigan,village,TRUE,26075,Jackson
+2617840,Constantine,Constantine,MI,Michigan,village,TRUE,26149,St. Joseph
+2617900,Conway,Conway,MI,Michigan,cdp,FALSE,26047,Emmet
+2618020,Coopersville,Coopersville,MI,Michigan,city,TRUE,26139,Ottawa
+2618040,Copemish,Copemish,MI,Michigan,village,TRUE,26101,Manistee
+2618080,Copper City,Copper City,MI,Michigan,village,TRUE,26061,Houghton
+2618100,Copper Harbor,Copper Harbor,MI,Michigan,cdp,FALSE,26083,Keweenaw
+2618300,Corunna,Corunna,MI,Michigan,city,TRUE,26155,Shiawassee
+2618580,Covington,Covington,MI,Michigan,cdp,FALSE,26013,Baraga
+2618880,Cross Village,Cross Village,MI,Michigan,cdp,FALSE,26047,Emmet
+2618920,Croswell,Croswell,MI,Michigan,city,TRUE,26151,Sanilac
+2619060,Crystal,Crystal,MI,Michigan,cdp,FALSE,26117,Montcalm
+2619135,Crystal Downs Country Club,Crystal Downs Country Club,MI,Michigan,cdp,FALSE,26019,Benzie
+2619140,Crystal Falls,Crystal Falls,MI,Michigan,city,TRUE,26071,Iron
+2619195,Crystal Mountain,Crystal Mountain,MI,Michigan,cdp,FALSE,26019,Benzie
+2619420,Custer,Custer,MI,Michigan,village,TRUE,26105,Mason
+2619500,Cutlerville,Cutlerville,MI,Michigan,cdp,FALSE,26081,Kent
+2619560,Daggett,Daggett,MI,Michigan,village,TRUE,26109,Menominee
+2619780,Dansville,Dansville,MI,Michigan,village,TRUE,26065,Ingham
+2619880,Davison,Davison,MI,Michigan,city,TRUE,26049,Genesee
+2621000,Dearborn,Dearborn,MI,Michigan,city,TRUE,26163,Wayne
+2621020,Dearborn Heights,Dearborn Heights,MI,Michigan,city,TRUE,26163,Wayne
+2621040,Decatur,Decatur,MI,Michigan,village,TRUE,26159,Van Buren
+2621100,Deckerville,Deckerville,MI,Michigan,village,TRUE,26151,Sanilac
+2621180,Deerfield,Deerfield,MI,Michigan,village,TRUE,26091,Lenawee
+2621560,Delton,Delton,MI,Michigan,cdp,FALSE,26015,Barry
+2621780,De Tour Village,De Tour Village,MI,Michigan,village,TRUE,26033,Chippewa
+2622000,Detroit,Detroit,MI,Michigan,city,TRUE,26163,Wayne
+2622040,Detroit Beach,Detroit Beach,MI,Michigan,cdp,FALSE,26115,Monroe
+2622120,DeWitt,DeWitt,MI,Michigan,city,TRUE,26037,Clinton
+2622160,Dexter,Dexter,MI,Michigan,city,TRUE,26161,Washtenaw
+2622380,Dimondale,Dimondale,MI,Michigan,village,TRUE,26045,Eaton
+2622500,Dodgeville,Dodgeville,MI,Michigan,cdp,FALSE,26061,Houghton
+2622520,Dollar Bay,Dollar Bay,MI,Michigan,cdp,FALSE,26061,Houghton
+2622660,Dorr,Dorr,MI,Michigan,cdp,FALSE,26005,Allegan
+2622740,Douglas,Douglas,MI,Michigan,city,TRUE,26005,Allegan
+2622880,Dowagiac,Dowagiac,MI,Michigan,city,TRUE,26027,Cass
+2622900,Dowling,Dowling,MI,Michigan,cdp,FALSE,26015,Barry
+2623140,Dryden,Dryden,MI,Michigan,village,TRUE,26087,Lapeer
+2623380,Dundee,Dundee,MI,Michigan,village,TRUE,26115,Monroe
+2623500,Durand,Durand,MI,Michigan,city,TRUE,26155,Shiawassee
+2623560,Eagle,Eagle,MI,Michigan,village,TRUE,26037,Clinton
+2623600,Eagle Harbor,Eagle Harbor,MI,Michigan,cdp,FALSE,26083,Keweenaw
+2623740,Eagle River,Eagle River,MI,Michigan,cdp,FALSE,26083,Keweenaw
+2623980,East Grand Rapids,East Grand Rapids,MI,Michigan,city,TRUE,26081,Kent
+2624020,East Jordan,East Jordan,MI,Michigan,city,TRUE,26029,Charlevoix
+2624060,Eastlake,Eastlake,MI,Michigan,village,TRUE,26101,Manistee
+2624120,East Lansing,East Lansing,MI,Michigan,city,TRUE,26065,Ingham
+2624290,Eastpointe,Eastpointe,MI,Michigan,city,TRUE,26099,Macomb
+2624300,Eastport,Eastport,MI,Michigan,cdp,FALSE,26009,Antrim
+2624420,East Tawas,East Tawas,MI,Michigan,city,TRUE,26069,Iosco
+2624500,Eastwood,Eastwood,MI,Michigan,cdp,FALSE,26077,Kalamazoo
+2624540,Eaton Rapids,Eaton Rapids,MI,Michigan,city,TRUE,26045,Eaton
+2624580,Eau Claire,Eau Claire,MI,Michigan,village,TRUE,26021,Berrien
+2624740,Ecorse,Ecorse,MI,Michigan,city,TRUE,26163,Wayne
+2624880,Edgemont Park,Edgemont Park,MI,Michigan,cdp,FALSE,26065,Ingham
+2625000,Edmore,Edmore,MI,Michigan,village,TRUE,26117,Montcalm
+2625040,Edwardsburg,Edwardsburg,MI,Michigan,village,TRUE,26027,Cass
+2625180,Elberta,Elberta,MI,Michigan,village,TRUE,26019,Benzie
+2625320,Elk Rapids,Elk Rapids,MI,Michigan,village,TRUE,26009,Antrim
+2625360,Elkton,Elkton,MI,Michigan,village,TRUE,26063,Huron
+2625420,Ellsworth,Ellsworth,MI,Michigan,village,TRUE,26009,Antrim
+2625580,Elm Hall,Elm Hall,MI,Michigan,cdp,FALSE,26057,Gratiot
+2625780,Elsie,Elsie,MI,Michigan,village,TRUE,26037,Clinton
+2625940,Emmett,Emmett,MI,Michigan,village,TRUE,26147,St. Clair
+2625980,Empire,Empire,MI,Michigan,village,TRUE,26089,Leelanau
+2626360,Escanaba,Escanaba,MI,Michigan,city,TRUE,26041,Delta
+2626420,Essexville,Essexville,MI,Michigan,city,TRUE,26017,Bay
+2626460,Estral Beach,Estral Beach,MI,Michigan,village,TRUE,26115,Monroe
+2626500,Eureka,Eureka,MI,Michigan,cdp,FALSE,26037,Clinton
+2626640,Evart,Evart,MI,Michigan,city,TRUE,26133,Osceola
+2626820,Ewen,Ewen,MI,Michigan,cdp,FALSE,26131,Ontonagon
+2627080,Fairgrove,Fairgrove,MI,Michigan,village,TRUE,26157,Tuscola
+2627160,Fair Plain,Fair Plain,MI,Michigan,cdp,FALSE,26021,Berrien
+2627320,Falmouth,Falmouth,MI,Michigan,cdp,FALSE,26113,Missaukee
+2627380,Farmington,Farmington,MI,Michigan,city,TRUE,26125,Oakland
+2627440,Farmington Hills,Farmington Hills,MI,Michigan,city,TRUE,26125,Oakland
+2627500,Farwell,Farwell,MI,Michigan,village,TRUE,26035,Clare
+2627740,Fennville,Fennville,MI,Michigan,city,TRUE,26005,Allegan
+2627760,Fenton,Fenton,MI,Michigan,city,TRUE,26049,Genesee
+2627880,Ferndale,Ferndale,MI,Michigan,city,TRUE,26125,Oakland
+2627960,Ferrysburg,Ferrysburg,MI,Michigan,city,TRUE,26139,Ottawa
+2628000,Fife Lake,Fife Lake,MI,Michigan,village,TRUE,26055,Grand Traverse
+2628060,Filer City,Filer City,MI,Michigan,cdp,FALSE,26101,Manistee
+2628360,Flat Rock,Flat Rock,MI,Michigan,city,TRUE,26163,Wayne
+2629000,Flint,Flint,MI,Michigan,city,TRUE,26049,Genesee
+2629200,Flushing,Flushing,MI,Michigan,city,TRUE,26049,Genesee
+2629580,Forest Hills,Forest Hills,MI,Michigan,cdp,FALSE,26081,Kent
+2629660,Forestville,Forestville,MI,Michigan,village,TRUE,26151,Sanilac
+2629920,Fostoria,Fostoria,MI,Michigan,cdp,FALSE,26157,Tuscola
+2629940,Fountain,Fountain,MI,Michigan,village,TRUE,26105,Mason
+2630040,Fowler,Fowler,MI,Michigan,village,TRUE,26037,Clinton
+2630060,Fowlerville,Fowlerville,MI,Michigan,village,TRUE,26093,Livingston
+2630200,Frankenmuth,Frankenmuth,MI,Michigan,city,TRUE,26145,Saginaw
+2630260,Frankfort,Frankfort,MI,Michigan,city,TRUE,26019,Benzie
+2630340,Franklin,Franklin,MI,Michigan,village,TRUE,26125,Oakland
+2630420,Fraser,Fraser,MI,Michigan,city,TRUE,26099,Macomb
+2630540,Freeland,Freeland,MI,Michigan,cdp,FALSE,26145,Saginaw
+2630580,Freeport,Freeport,MI,Michigan,village,TRUE,26015,Barry
+2630600,Free Soil,Free Soil,MI,Michigan,village,TRUE,26105,Mason
+2630700,Fremont,Fremont,MI,Michigan,city,TRUE,26123,Newaygo
+2631000,Fruitport,Fruitport,MI,Michigan,village,TRUE,26121,Muskegon
+2631120,Fulton,Fulton,MI,Michigan,cdp,FALSE,26083,Keweenaw
+2631160,Gaastra,Gaastra,MI,Michigan,city,TRUE,26071,Iron
+2631180,Gagetown,Gagetown,MI,Michigan,village,TRUE,26157,Tuscola
+2631200,Gaines,Gaines,MI,Michigan,village,TRUE,26049,Genesee
+2631260,Galesburg,Galesburg,MI,Michigan,city,TRUE,26077,Kalamazoo
+2631300,Galien,Galien,MI,Michigan,village,TRUE,26021,Berrien
+2631380,Garden,Garden,MI,Michigan,village,TRUE,26041,Delta
+2631420,Garden City,Garden City,MI,Michigan,city,TRUE,26163,Wayne
+2631720,Gaylord,Gaylord,MI,Michigan,city,TRUE,26137,Otsego
+2632020,Gibraltar,Gibraltar,MI,Michigan,city,TRUE,26163,Wayne
+2632300,Gladstone,Gladstone,MI,Michigan,city,TRUE,26041,Delta
+2632320,Gladwin,Gladwin,MI,Michigan,city,TRUE,26051,Gladwin
+2632360,Glen Arbor,Glen Arbor,MI,Michigan,cdp,FALSE,26089,Leelanau
+2632640,Gobles,Gobles,MI,Michigan,city,TRUE,26159,Van Buren
+2632980,Goodrich,Goodrich,MI,Michigan,village,TRUE,26049,Genesee
+2633260,Grand Beach,Grand Beach,MI,Michigan,village,TRUE,26021,Berrien
+2633280,Grand Blanc,Grand Blanc,MI,Michigan,city,TRUE,26049,Genesee
+2633340,Grand Haven,Grand Haven,MI,Michigan,city,TRUE,26139,Ottawa
+2633420,Grand Ledge,Grand Ledge,MI,Michigan,city,TRUE,26045,Eaton
+2633440,Grand Marais,Grand Marais,MI,Michigan,cdp,FALSE,26003,Alger
+2634000,Grand Rapids,Grand Rapids,MI,Michigan,city,TRUE,26081,Kent
+2634160,Grandville,Grandville,MI,Michigan,city,TRUE,26081,Kent
+2634360,Grant,Grant,MI,Michigan,city,TRUE,26123,Newaygo
+2634480,Grass Lake,Grass Lake,MI,Michigan,village,TRUE,26075,Jackson
+2634620,Grawn,Grawn,MI,Michigan,cdp,FALSE,26055,Grand Traverse
+2634640,Grayling,Grayling,MI,Michigan,city,TRUE,26039,Crawford
+2634980,Greenland,Greenland,MI,Michigan,cdp,FALSE,26131,Ontonagon
+2635100,Greenville,Greenville,MI,Michigan,city,TRUE,26117,Montcalm
+2635300,Greilickville,Greilickville,MI,Michigan,cdp,FALSE,26089,Leelanau
+2635480,Grosse Pointe,Grosse Pointe,MI,Michigan,city,TRUE,26163,Wayne
+2635520,Grosse Pointe Farms,Grosse Pointe Farms,MI,Michigan,city,TRUE,26163,Wayne
+2635540,Grosse Pointe Park,Grosse Pointe Park,MI,Michigan,city,TRUE,26163,Wayne
+2635580,Grosse Pointe Woods,Grosse Pointe Woods,MI,Michigan,city,TRUE,26163,Wayne
+2635760,Gwinn,Gwinn,MI,Michigan,cdp,FALSE,26103,Marquette
+2636280,Hamtramck,Hamtramck,MI,Michigan,city,TRUE,26163,Wayne
+2636300,Hancock,Hancock,MI,Michigan,city,TRUE,26061,Houghton
+2636380,Hanover,Hanover,MI,Michigan,village,TRUE,26075,Jackson
+2636460,Harbor Beach,Harbor Beach,MI,Michigan,city,TRUE,26063,Huron
+2636560,Harbor Springs,Harbor Springs,MI,Michigan,city,TRUE,26047,Emmet
+2636585,Hardwood Acres,Hardwood Acres,MI,Michigan,cdp,FALSE,26019,Benzie
+2636590,Haring,Haring,MI,Michigan,cdp,FALSE,26165,Wexford
+2636700,Harper Woods,Harper Woods,MI,Michigan,city,TRUE,26163,Wayne
+2636720,Harrietta,Harrietta,MI,Michigan,village,TRUE,26165,Wexford
+2636800,Harrison,Harrison,MI,Michigan,city,TRUE,26035,Clare
+2636860,Harrisville,Harrisville,MI,Michigan,city,TRUE,26001,Alcona
+2636920,Hart,Hart,MI,Michigan,city,TRUE,26127,Oceana
+2636960,Hartford,Hartford,MI,Michigan,city,TRUE,26159,Van Buren
+2637020,Hartland,Hartland,MI,Michigan,cdp,FALSE,26093,Livingston
+2637080,Harvey,Harvey,MI,Michigan,cdp,FALSE,26103,Marquette
+2637100,Haslett,Haslett,MI,Michigan,cdp,FALSE,26065,Ingham
+2637120,Hastings,Hastings,MI,Michigan,city,TRUE,26015,Barry
+2637420,Hazel Park,Hazel Park,MI,Michigan,city,TRUE,26125,Oakland
+2637600,Hemlock,Hemlock,MI,Michigan,cdp,FALSE,26145,Saginaw
+2637620,Henderson,Henderson,MI,Michigan,cdp,FALSE,26155,Shiawassee
+2637760,Hermansville,Hermansville,MI,Michigan,cdp,FALSE,26109,Menominee
+2637820,Hersey,Hersey,MI,Michigan,village,TRUE,26133,Osceola
+2637860,Hesperia,Hesperia,MI,Michigan,village,TRUE,26127,Oceana
+2637960,Hickory Corners,Hickory Corners,MI,Michigan,cdp,FALSE,26015,Barry
+2638180,Highland Park,Highland Park,MI,Michigan,city,TRUE,26163,Wayne
+2638380,Hillman,Hillman,MI,Michigan,village,TRUE,26119,Montmorency
+2638460,Hillsdale,Hillsdale,MI,Michigan,city,TRUE,26059,Hillsdale
+2638640,Holland,Holland,MI,Michigan,city,TRUE,26005,Allegan
+2638700,Holly,Holly,MI,Michigan,village,TRUE,26125,Oakland
+2638780,Holt,Holt,MI,Michigan,cdp,FALSE,26065,Ingham
+2638920,Homer,Homer,MI,Michigan,village,TRUE,26025,Calhoun
+2639080,Honor,Honor,MI,Michigan,village,TRUE,26019,Benzie
+2639180,Hopkins,Hopkins,MI,Michigan,village,TRUE,26005,Allegan
+2639340,Horton Bay,Horton Bay,MI,Michigan,cdp,FALSE,26029,Charlevoix
+2639360,Houghton,Houghton,MI,Michigan,city,TRUE,26061,Houghton
+2639400,Houghton Lake,Houghton Lake,MI,Michigan,cdp,FALSE,26143,Roscommon
+2639500,Howard City,Howard City,MI,Michigan,village,TRUE,26117,Montcalm
+2639540,Howell,Howell,MI,Michigan,city,TRUE,26093,Livingston
+2639634,Hubbard Lake,Hubbard Lake,MI,Michigan,cdp,FALSE,26001,Alcona
+2639660,Hubbardston,Hubbardston,MI,Michigan,village,TRUE,26067,Ionia
+2639680,Hubbell,Hubbell,MI,Michigan,cdp,FALSE,26061,Houghton
+2639720,Hudson,Hudson,MI,Michigan,city,TRUE,26091,Lenawee
+2639800,Hudsonville,Hudsonville,MI,Michigan,city,TRUE,26139,Ottawa
+2640000,Huntington Woods,Huntington Woods,MI,Michigan,city,TRUE,26125,Oakland
+2640160,Hurontown,Hurontown,MI,Michigan,cdp,FALSE,26061,Houghton
+2640240,Ida,Ida,MI,Michigan,cdp,FALSE,26115,Monroe
+2640320,Imlay City,Imlay City,MI,Michigan,city,TRUE,26087,Lapeer
+2640480,Indian River,Indian River,MI,Michigan,cdp,FALSE,26031,Cheboygan
+2640680,Inkster,Inkster,MI,Michigan,city,TRUE,26163,Wayne
+2640800,Interlochen,Interlochen,MI,Michigan,cdp,FALSE,26055,Grand Traverse
+2640860,Ionia,Ionia,MI,Michigan,city,TRUE,26067,Ionia
+2640960,Iron Mountain,Iron Mountain,MI,Michigan,city,TRUE,26043,Dickinson
+2640980,Iron River,Iron River,MI,Michigan,city,TRUE,26071,Iron
+2641040,Ironton,Ironton,MI,Michigan,cdp,FALSE,26029,Charlevoix
+2641060,Ironwood,Ironwood,MI,Michigan,city,TRUE,26053,Gogebic
+2641220,Ishpeming,Ishpeming,MI,Michigan,city,TRUE,26103,Marquette
+2641340,Ithaca,Ithaca,MI,Michigan,city,TRUE,26057,Gratiot
+2641420,Jackson,Jackson,MI,Michigan,city,TRUE,26075,Jackson
+2641540,Jasper,Jasper,MI,Michigan,cdp,FALSE,26091,Lenawee
+2641680,Jenison,Jenison,MI,Michigan,cdp,FALSE,26139,Ottawa
+2641720,Jennings,Jennings,MI,Michigan,cdp,FALSE,26113,Missaukee
+2641920,Jonesville,Jonesville,MI,Michigan,city,TRUE,26059,Hillsdale
+2642160,Kalamazoo,Kalamazoo,MI,Michigan,city,TRUE,26077,Kalamazoo
+2642240,Kaleva,Kaleva,MI,Michigan,village,TRUE,26101,Manistee
+2642260,Kalkaska,Kalkaska,MI,Michigan,village,TRUE,26079,Kalkaska
+2642460,Keego Harbor,Keego Harbor,MI,Michigan,city,TRUE,26125,Oakland
+2642780,Kent City,Kent City,MI,Michigan,village,TRUE,26081,Kent
+2642820,Kentwood,Kentwood,MI,Michigan,city,TRUE,26081,Kent
+2643180,Kincheloe,Kincheloe,MI,Michigan,cdp,FALSE,26033,Chippewa
+2643220,Kinde,Kinde,MI,Michigan,village,TRUE,26063,Huron
+2643300,Kingsford,Kingsford,MI,Michigan,city,TRUE,26043,Dickinson
+2643340,Kingsley,Kingsley,MI,Michigan,village,TRUE,26055,Grand Traverse
+2643380,Kingston,Kingston,MI,Michigan,village,TRUE,26157,Tuscola
+2643558,K. I. Sawyer,K. I. Sawyer,MI,Michigan,cdp,FALSE,26103,Marquette
+2644200,Laingsburg,Laingsburg,MI,Michigan,city,TRUE,26155,Shiawassee
+2644440,Lake Angelus,Lake Angelus,MI,Michigan,city,TRUE,26125,Oakland
+2644460,Lake Ann,Lake Ann,MI,Michigan,village,TRUE,26019,Benzie
+2644480,Lake City,Lake City,MI,Michigan,city,TRUE,26113,Missaukee
+2644520,Lake Fenton,Lake Fenton,MI,Michigan,cdp,FALSE,26049,Genesee
+2644620,Lake Gogebic,Lake Gogebic,MI,Michigan,cdp,FALSE,26131,Ontonagon
+2644715,Lake Isabella,Lake Isabella,MI,Michigan,village,TRUE,26073,Isabella
+2644752,Lake LeAnn,Lake LeAnn,MI,Michigan,cdp,FALSE,26059,Hillsdale
+2644760,Lake Leelanau,Lake Leelanau,MI,Michigan,cdp,FALSE,26089,Leelanau
+2644780,Lake Linden,Lake Linden,MI,Michigan,village,TRUE,26061,Houghton
+2644820,Lake Michigan Beach,Lake Michigan Beach,MI,Michigan,cdp,FALSE,26021,Berrien
+2644880,Lake Odessa,Lake Odessa,MI,Michigan,village,TRUE,26067,Ionia
+2644940,Lake Orion,Lake Orion,MI,Michigan,village,TRUE,26125,Oakland
+2645000,Lakeport,Lakeport,MI,Michigan,cdp,FALSE,26147,St. Clair
+2645144,Lakes of the North,Lakes of the North,MI,Michigan,cdp,FALSE,26009,Antrim
+2645190,Lake Victoria,Lake Victoria,MI,Michigan,cdp,FALSE,26037,Clinton
+2645240,Lakeview,Lakeview,MI,Michigan,village,TRUE,26117,Montcalm
+2645340,Lakewood Club,Lakewood Club,MI,Michigan,village,TRUE,26121,Muskegon
+2645420,Lambertville,Lambertville,MI,Michigan,cdp,FALSE,26115,Monroe
+2645440,Lamont,Lamont,MI,Michigan,cdp,FALSE,26139,Ottawa
+2645540,L'Anse,L'Anse,MI,Michigan,village,TRUE,26013,Baraga
+2646000,Lansing,Lansing,MI,Michigan,city,TRUE,26065,Ingham
+2646040,Lapeer,Lapeer,MI,Michigan,city,TRUE,26087,Lapeer
+2646320,Lathrup Village,Lathrup Village,MI,Michigan,city,TRUE,26125,Oakland
+2646360,Laurium,Laurium,MI,Michigan,village,TRUE,26061,Houghton
+2646440,Lawrence,Lawrence,MI,Michigan,village,TRUE,26159,Van Buren
+2646500,Lawton,Lawton,MI,Michigan,village,TRUE,26159,Van Buren
+2646800,Leland,Leland,MI,Michigan,cdp,FALSE,26089,Leelanau
+2646880,Lennon,Lennon,MI,Michigan,village,TRUE,26155,Shiawassee
+2646940,Leonard,Leonard,MI,Michigan,village,TRUE,26125,Oakland
+2647100,Le Roy,Le Roy,MI,Michigan,village,TRUE,26133,Osceola
+2647180,Leslie,Leslie,MI,Michigan,city,TRUE,26065,Ingham
+2647230,Level Park-Oak Park,Level Park-Oak Park,MI,Michigan,cdp,FALSE,26025,Calhoun
+2647240,Levering,Levering,MI,Michigan,cdp,FALSE,26047,Emmet
+2647260,Lewiston,Lewiston,MI,Michigan,cdp,FALSE,26119,Montmorency
+2647280,Lexington,Lexington,MI,Michigan,village,TRUE,26151,Sanilac
+2647560,Lincoln,Lincoln,MI,Michigan,village,TRUE,26001,Alcona
+2647800,Lincoln Park,Lincoln Park,MI,Michigan,city,TRUE,26163,Wayne
+2647820,Linden,Linden,MI,Michigan,city,TRUE,26049,Genesee
+2647980,Litchfield,Litchfield,MI,Michigan,city,TRUE,26059,Hillsdale
+2649000,Livonia,Livonia,MI,Michigan,city,TRUE,26163,Wayne
+2649400,Loomis,Loomis,MI,Michigan,cdp,FALSE,26073,Isabella
+2649450,Lost Lake Woods,Lost Lake Woods,MI,Michigan,cdp,FALSE,26001,Alcona
+2649540,Lowell,Lowell,MI,Michigan,city,TRUE,26081,Kent
+2649640,Ludington,Ludington,MI,Michigan,city,TRUE,26105,Mason
+2649700,Luna Pier,Luna Pier,MI,Michigan,city,TRUE,26115,Monroe
+2649720,Lupton,Lupton,MI,Michigan,cdp,FALSE,26129,Ogemaw
+2649740,Luther,Luther,MI,Michigan,village,TRUE,26085,Lake
+2649900,Lyons,Lyons,MI,Michigan,village,TRUE,26067,Ionia
+2649980,McBain,McBain,MI,Michigan,city,TRUE,26113,Missaukee
+2650000,McBride,McBride,MI,Michigan,village,TRUE,26117,Montcalm
+2650280,Mackinac Island,Mackinac Island,MI,Michigan,city,TRUE,26097,Mackinac
+2650320,Mackinaw City,Mackinaw City,MI,Michigan,village,TRUE,26047,Emmet
+2650560,Madison Heights,Madison Heights,MI,Michigan,city,TRUE,26125,Oakland
+2650620,Mancelona,Mancelona,MI,Michigan,village,TRUE,26009,Antrim
+2650660,Manchester,Manchester,MI,Michigan,village,TRUE,26161,Washtenaw
+2650720,Manistee,Manistee,MI,Michigan,city,TRUE,26101,Manistee
+2650755,Manistee Lake,Manistee Lake,MI,Michigan,cdp,FALSE,26079,Kalkaska
+2650760,Manistique,Manistique,MI,Michigan,city,TRUE,26153,Schoolcraft
+2650830,Manitou Beach-Devils Lake,Manitou Beach-Devils Lake,MI,Michigan,cdp,FALSE,26091,Lenawee
+2650880,Manton,Manton,MI,Michigan,city,TRUE,26165,Wexford
+2650920,Maple City,Maple City,MI,Michigan,cdp,FALSE,26089,Leelanau
+2650970,Maple Grove,Maple Grove,MI,Michigan,cdp,FALSE,26019,Benzie
+2651200,Maple Rapids,Maple Rapids,MI,Michigan,village,TRUE,26037,Clinton
+2651460,Marcellus,Marcellus,MI,Michigan,village,TRUE,26027,Cass
+2651540,Marenisco,Marenisco,MI,Michigan,cdp,FALSE,26053,Gogebic
+2651600,Marine City,Marine City,MI,Michigan,city,TRUE,26147,St. Clair
+2651660,Marion,Marion,MI,Michigan,village,TRUE,26133,Osceola
+2651820,Marlette,Marlette,MI,Michigan,city,TRUE,26151,Sanilac
+2651900,Marquette,Marquette,MI,Michigan,city,TRUE,26103,Marquette
+2651940,Marshall,Marshall,MI,Michigan,city,TRUE,26025,Calhoun
+2651980,Martin,Martin,MI,Michigan,village,TRUE,26005,Allegan
+2652080,Marysville,Marysville,MI,Michigan,city,TRUE,26147,St. Clair
+2652180,Mason,Mason,MI,Michigan,city,TRUE,26065,Ingham
+2652280,Mass City,Mass City,MI,Michigan,cdp,FALSE,26131,Ontonagon
+2652380,Mattawan,Mattawan,MI,Michigan,village,TRUE,26159,Van Buren
+2652440,Maybee,Maybee,MI,Michigan,village,TRUE,26115,Monroe
+2652540,Mayville,Mayville,MI,Michigan,village,TRUE,26157,Tuscola
+2652720,Mears,Mears,MI,Michigan,cdp,FALSE,26127,Oceana
+2652760,Mecosta,Mecosta,MI,Michigan,village,TRUE,26107,Mecosta
+2652920,Melvin,Melvin,MI,Michigan,village,TRUE,26151,Sanilac
+2652940,Melvindale,Melvindale,MI,Michigan,city,TRUE,26163,Wayne
+2652960,Memphis,Memphis,MI,Michigan,city,TRUE,26099,Macomb
+2652980,Mendon,Mendon,MI,Michigan,village,TRUE,26149,St. Joseph
+2653020,Menominee,Menominee,MI,Michigan,city,TRUE,26109,Menominee
+2653180,Merrill,Merrill,MI,Michigan,village,TRUE,26145,Saginaw
+2653320,Mesick,Mesick,MI,Michigan,village,TRUE,26165,Wexford
+2653340,Metamora,Metamora,MI,Michigan,village,TRUE,26087,Lapeer
+2653500,Michiana,Michiana,MI,Michigan,village,TRUE,26021,Berrien
+2653520,Michigamme,Michigamme,MI,Michigan,cdp,FALSE,26103,Marquette
+2653580,Michigan Center,Michigan Center,MI,Michigan,cdp,FALSE,26075,Jackson
+2653730,Middletown,Middletown,MI,Michigan,cdp,FALSE,26155,Shiawassee
+2653760,Middleville,Middleville,MI,Michigan,village,TRUE,26015,Barry
+2653780,Midland,Midland,MI,Michigan,city,TRUE,26111,Midland
+2653920,Milan,Milan,MI,Michigan,city,TRUE,26115,Monroe
+2653960,Milford,Milford,MI,Michigan,village,TRUE,26125,Oakland
+2654025,Millburg,Millburg,MI,Michigan,cdp,FALSE,26021,Berrien
+2654120,Millersburg,Millersburg,MI,Michigan,village,TRUE,26141,Presque Isle
+2654132,Millers Lake,Millers Lake,MI,Michigan,cdp,FALSE,26087,Lapeer
+2654220,Millington,Millington,MI,Michigan,village,TRUE,26157,Tuscola
+2654560,Minden City,Minden City,MI,Michigan,village,TRUE,26151,Sanilac
+2654660,Mio,Mio,MI,Michigan,cdp,FALSE,26135,Oscoda
+2654820,Mohawk,Mohawk,MI,Michigan,cdp,FALSE,26083,Keweenaw
+2655020,Monroe,Monroe,MI,Michigan,city,TRUE,26115,Monroe
+2655100,Montague,Montague,MI,Michigan,city,TRUE,26121,Muskegon
+2655220,Montgomery,Montgomery,MI,Michigan,village,TRUE,26059,Hillsdale
+2655280,Montrose,Montrose,MI,Michigan,city,TRUE,26049,Genesee
+2655500,Morenci,Morenci,MI,Michigan,city,TRUE,26091,Lenawee
+2655540,Morley,Morley,MI,Michigan,village,TRUE,26107,Mecosta
+2655560,Morrice,Morrice,MI,Michigan,village,TRUE,26155,Shiawassee
+2655820,Mount Clemens,Mount Clemens,MI,Michigan,city,TRUE,26099,Macomb
+2655960,Mount Morris,Mount Morris,MI,Michigan,city,TRUE,26049,Genesee
+2656020,Mount Pleasant,Mount Pleasant,MI,Michigan,city,TRUE,26073,Isabella
+2656080,Muir,Muir,MI,Michigan,village,TRUE,26067,Ionia
+2656140,Mulliken,Mulliken,MI,Michigan,village,TRUE,26045,Eaton
+2656200,Munising,Munising,MI,Michigan,city,TRUE,26003,Alger
+2656320,Muskegon,Muskegon,MI,Michigan,city,TRUE,26121,Muskegon
+2656360,Muskegon Heights,Muskegon Heights,MI,Michigan,city,TRUE,26121,Muskegon
+2656620,Napoleon,Napoleon,MI,Michigan,cdp,FALSE,26075,Jackson
+2656680,Nashville,Nashville,MI,Michigan,village,TRUE,26015,Barry
+2656760,Naubinway,Naubinway,MI,Michigan,cdp,FALSE,26097,Mackinac
+2656860,Negaunee,Negaunee,MI,Michigan,city,TRUE,26103,Marquette
+2656960,Nessen City,Nessen City,MI,Michigan,cdp,FALSE,26019,Benzie
+2657080,Newaygo,Newaygo,MI,Michigan,city,TRUE,26123,Newaygo
+2657100,New Baltimore,New Baltimore,MI,Michigan,city,TRUE,26099,Macomb
+2657140,Newberry,Newberry,MI,Michigan,village,TRUE,26095,Luce
+2657220,New Buffalo,New Buffalo,MI,Michigan,city,TRUE,26021,Berrien
+2657280,New Era,New Era,MI,Michigan,village,TRUE,26127,Oceana
+2657380,New Haven,New Haven,MI,Michigan,village,TRUE,26099,Macomb
+2657520,New Lothrop,New Lothrop,MI,Michigan,village,TRUE,26155,Shiawassee
+2657660,New Troy,New Troy,MI,Michigan,cdp,FALSE,26021,Berrien
+2657760,Niles,Niles,MI,Michigan,city,TRUE,26021,Berrien
+2657920,North Adams,North Adams,MI,Michigan,village,TRUE,26059,Hillsdale
+2658080,North Branch,North Branch,MI,Michigan,village,TRUE,26087,Lapeer
+2658640,North Muskegon,North Muskegon,MI,Michigan,city,TRUE,26121,Muskegon
+2658740,Northport,Northport,MI,Michigan,village,TRUE,26089,Leelanau
+2658945,Northview,Northview,MI,Michigan,cdp,FALSE,26081,Kent
+2658980,Northville,Northville,MI,Michigan,city,TRUE,26163,Wayne
+2659140,Norton Shores,Norton Shores,MI,Michigan,city,TRUE,26121,Muskegon
+2659220,Norway,Norway,MI,Michigan,city,TRUE,26043,Dickinson
+2659320,Norwood,Norwood,MI,Michigan,cdp,FALSE,26029,Charlevoix
+2659440,Novi,Novi,MI,Michigan,city,TRUE,26125,Oakland
+2659520,Nunica,Nunica,MI,Michigan,cdp,FALSE,26139,Ottawa
+2659740,Oak Hill,Oak Hill,MI,Michigan,cdp,FALSE,26101,Manistee
+2659860,Oakley,Oakley,MI,Michigan,village,TRUE,26145,Saginaw
+2659920,Oak Park,Oak Park,MI,Michigan,city,TRUE,26125,Oakland
+2660180,Oden,Oden,MI,Michigan,cdp,FALSE,26047,Emmet
+2660340,Okemos,Okemos,MI,Michigan,cdp,FALSE,26065,Ingham
+2660580,Olivet,Olivet,MI,Michigan,city,TRUE,26045,Eaton
+2660640,Omena,Omena,MI,Michigan,cdp,FALSE,26089,Leelanau
+2660660,Omer,Omer,MI,Michigan,city,TRUE,26011,Arenac
+2660680,Onaway,Onaway,MI,Michigan,city,TRUE,26141,Presque Isle
+2660740,Onekama,Onekama,MI,Michigan,village,TRUE,26101,Manistee
+2660840,Onsted,Onsted,MI,Michigan,village,TRUE,26091,Lenawee
+2660860,Ontonagon,Ontonagon,MI,Michigan,village,TRUE,26131,Ontonagon
+2661020,Orchard Lake Village,Orchard Lake Village,MI,Michigan,city,TRUE,26125,Oakland
+2661220,Ortonville,Ortonville,MI,Michigan,village,TRUE,26125,Oakland
+2661320,Oscoda,Oscoda,MI,Michigan,cdp,FALSE,26069,Iosco
+2661500,Ossineke,Ossineke,MI,Michigan,cdp,FALSE,26007,Alpena
+2661600,Otisville,Otisville,MI,Michigan,village,TRUE,26049,Genesee
+2661620,Otsego,Otsego,MI,Michigan,city,TRUE,26005,Allegan
+2661760,Otter Lake,Otter Lake,MI,Michigan,village,TRUE,26087,Lapeer
+2661860,Ovid,Ovid,MI,Michigan,city,TRUE,26037,Clinton
+2661920,Owendale,Owendale,MI,Michigan,village,TRUE,26063,Huron
+2661940,Owosso,Owosso,MI,Michigan,city,TRUE,26155,Shiawassee
+2662020,Oxford,Oxford,MI,Michigan,village,TRUE,26125,Oakland
+2662120,Painesdale,Painesdale,MI,Michigan,cdp,FALSE,26061,Houghton
+2662180,Palmer,Palmer,MI,Michigan,cdp,FALSE,26103,Marquette
+2662260,Palo,Palo,MI,Michigan,cdp,FALSE,26067,Ionia
+2662340,Parchment,Parchment,MI,Michigan,city,TRUE,26077,Kalamazoo
+2662400,Paris,Paris,MI,Michigan,cdp,FALSE,26107,Mecosta
+2662500,Parkdale,Parkdale,MI,Michigan,cdp,FALSE,26101,Manistee
+2662740,Parma,Parma,MI,Michigan,village,TRUE,26075,Jackson
+2662980,Paw Paw,Paw Paw,MI,Michigan,village,TRUE,26159,Van Buren
+2663020,Paw Paw Lake,Paw Paw Lake,MI,Michigan,cdp,FALSE,26021,Berrien
+2663200,Pearl Beach,Pearl Beach,MI,Michigan,cdp,FALSE,26147,St. Clair
+2663260,Peck,Peck,MI,Michigan,village,TRUE,26151,Sanilac
+2663280,Pelkie,Pelkie,MI,Michigan,cdp,FALSE,26013,Baraga
+2663300,Pellston,Pellston,MI,Michigan,village,TRUE,26047,Emmet
+2663540,Pentwater,Pentwater,MI,Michigan,village,TRUE,26127,Oceana
+2663660,Perrinton,Perrinton,MI,Michigan,village,TRUE,26057,Gratiot
+2663700,Perry,Perry,MI,Michigan,city,TRUE,26155,Shiawassee
+2663800,Petersburg,Petersburg,MI,Michigan,city,TRUE,26115,Monroe
+2663820,Petoskey,Petoskey,MI,Michigan,city,TRUE,26047,Emmet
+2663900,Pewamo,Pewamo,MI,Michigan,village,TRUE,26067,Ionia
+2664020,Pierson,Pierson,MI,Michigan,village,TRUE,26117,Montcalm
+2664060,Pigeon,Pigeon,MI,Michigan,village,TRUE,26063,Huron
+2664100,Pilgrim,Pilgrim,MI,Michigan,cdp,FALSE,26019,Benzie
+2664140,Pinckney,Pinckney,MI,Michigan,village,TRUE,26093,Livingston
+2664160,Pinconning,Pinconning,MI,Michigan,city,TRUE,26017,Bay
+2664600,Pittsford,Pittsford,MI,Michigan,cdp,FALSE,26059,Hillsdale
+2664740,Plainwell,Plainwell,MI,Michigan,city,TRUE,26005,Allegan
+2664900,Pleasant Ridge,Pleasant Ridge,MI,Michigan,city,TRUE,26125,Oakland
+2665060,Plymouth,Plymouth,MI,Michigan,city,TRUE,26163,Wayne
+2665420,Ponshewaing,Ponshewaing,MI,Michigan,cdp,FALSE,26047,Emmet
+2665440,Pontiac,Pontiac,MI,Michigan,city,TRUE,26125,Oakland
+2665560,Portage,Portage,MI,Michigan,city,TRUE,26077,Kalamazoo
+2665680,Port Austin,Port Austin,MI,Michigan,village,TRUE,26063,Huron
+2665800,Port Hope,Port Hope,MI,Michigan,village,TRUE,26063,Huron
+2665820,Port Huron,Port Huron,MI,Michigan,city,TRUE,26147,St. Clair
+2665860,Portland,Portland,MI,Michigan,city,TRUE,26067,Ionia
+2665900,Port Sanilac,Port Sanilac,MI,Michigan,village,TRUE,26151,Sanilac
+2666000,Posen,Posen,MI,Michigan,village,TRUE,26141,Presque Isle
+2666100,Potterville,Potterville,MI,Michigan,city,TRUE,26045,Eaton
+2666140,Powers,Powers,MI,Michigan,village,TRUE,26109,Menominee
+2666300,Prescott,Prescott,MI,Michigan,village,TRUE,26129,Ogemaw
+2666343,Presque Isle Harbor,Presque Isle Harbor,MI,Michigan,cdp,FALSE,26141,Presque Isle
+2666400,Prudenville,Prudenville,MI,Michigan,cdp,FALSE,26143,Roscommon
+2666640,Quincy,Quincy,MI,Michigan,village,TRUE,26023,Branch
+2666720,Quinnesec,Quinnesec,MI,Michigan,cdp,FALSE,26043,Dickinson
+2666980,Ramsay,Ramsay,MI,Michigan,cdp,FALSE,26053,Gogebic
+2667140,Rapid City,Rapid City,MI,Michigan,cdp,FALSE,26079,Kalkaska
+2667160,Rapid River,Rapid River,MI,Michigan,cdp,FALSE,26041,Delta
+2667280,Ravenna,Ravenna,MI,Michigan,village,TRUE,26121,Muskegon
+2667500,Reading,Reading,MI,Michigan,city,TRUE,26059,Hillsdale
+2667820,Reed City,Reed City,MI,Michigan,city,TRUE,26133,Osceola
+2667900,Reese,Reese,MI,Michigan,village,TRUE,26157,Tuscola
+2667980,Republic,Republic,MI,Michigan,cdp,FALSE,26103,Marquette
+2668240,Richland,Richland,MI,Michigan,village,TRUE,26077,Kalamazoo
+2668380,Richmond,Richmond,MI,Michigan,city,TRUE,26099,Macomb
+2668720,Riverdale,Riverdale,MI,Michigan,cdp,FALSE,26057,Gratiot
+2668760,River Rouge,River Rouge,MI,Michigan,city,TRUE,26163,Wayne
+2668880,Riverview,Riverview,MI,Michigan,city,TRUE,26163,Wayne
+2668990,Robin Glen-Indiantown,Robin Glen-Indiantown,MI,Michigan,cdp,FALSE,26145,Saginaw
+2669020,Rochester,Rochester,MI,Michigan,city,TRUE,26125,Oakland
+2669035,Rochester Hills,Rochester Hills,MI,Michigan,city,TRUE,26125,Oakland
+2669060,Rock,Rock,MI,Michigan,cdp,FALSE,26041,Delta
+2669080,Rockford,Rockford,MI,Michigan,city,TRUE,26081,Kent
+2669120,Rockland,Rockland,MI,Michigan,cdp,FALSE,26131,Ontonagon
+2669180,Rockwood,Rockwood,MI,Michigan,city,TRUE,26163,Wayne
+2669260,Rogers City,Rogers City,MI,Michigan,city,TRUE,26141,Presque Isle
+2669400,Romeo,Romeo,MI,Michigan,village,TRUE,26099,Macomb
+2669420,Romulus,Romulus,MI,Michigan,city,TRUE,26163,Wayne
+2669520,Roosevelt Park,Roosevelt Park,MI,Michigan,city,TRUE,26121,Muskegon
+2669540,Roscommon,Roscommon,MI,Michigan,village,TRUE,26143,Roscommon
+2669640,Rosebush,Rosebush,MI,Michigan,village,TRUE,26073,Isabella
+2669680,Rose City,Rose City,MI,Michigan,city,TRUE,26129,Ogemaw
+2669800,Roseville,Roseville,MI,Michigan,city,TRUE,26099,Macomb
+2669880,Rothbury,Rothbury,MI,Michigan,village,TRUE,26127,Oceana
+2670040,Royal Oak,Royal Oak,MI,Michigan,city,TRUE,26125,Oakland
+2670160,Ruby,Ruby,MI,Michigan,cdp,FALSE,26147,St. Clair
+2670520,Saginaw,Saginaw,MI,Michigan,city,TRUE,26145,Saginaw
+2670640,St. Charles,St. Charles,MI,Michigan,village,TRUE,26145,Saginaw
+2670680,St. Clair,St. Clair,MI,Michigan,city,TRUE,26147,St. Clair
+2670760,St. Clair Shores,St. Clair Shores,MI,Michigan,city,TRUE,26099,Macomb
+2670800,St. Helen,St. Helen,MI,Michigan,cdp,FALSE,26143,Roscommon
+2670840,St. Ignace,St. Ignace,MI,Michigan,city,TRUE,26097,Mackinac
+2670900,St. James,St. James,MI,Michigan,cdp,FALSE,26029,Charlevoix
+2670940,St. Johns,St. Johns,MI,Michigan,city,TRUE,26037,Clinton
+2670960,St. Joseph,St. Joseph,MI,Michigan,city,TRUE,26021,Berrien
+2671000,St. Louis,St. Louis,MI,Michigan,city,TRUE,26057,Gratiot
+2671140,Saline,Saline,MI,Michigan,city,TRUE,26161,Washtenaw
+2671340,Sand Lake,Sand Lake,MI,Michigan,cdp,FALSE,26069,Iosco
+2671360,Sand Lake,Sand Lake,MI,Michigan,village,TRUE,26081,Kent
+2671540,Sandusky,Sandusky,MI,Michigan,city,TRUE,26151,Sanilac
+2671560,Sanford,Sanford,MI,Michigan,village,TRUE,26111,Midland
+2671660,Saranac,Saranac,MI,Michigan,village,TRUE,26067,Ionia
+2671700,Saugatuck,Saugatuck,MI,Michigan,city,TRUE,26005,Allegan
+2671740,Sault Ste. Marie,Sault Ste. Marie,MI,Michigan,city,TRUE,26033,Chippewa
+2671860,Schoolcraft,Schoolcraft,MI,Michigan,village,TRUE,26077,Kalamazoo
+2672060,Scotts,Scotts,MI,Michigan,cdp,FALSE,26077,Kalamazoo
+2672080,Scottville,Scottville,MI,Michigan,city,TRUE,26105,Mason
+2672180,Sebewaing,Sebewaing,MI,Michigan,village,TRUE,26063,Huron
+2672700,Shaftsburg,Shaftsburg,MI,Michigan,cdp,FALSE,26155,Shiawassee
+2672840,Shelby,Shelby,MI,Michigan,village,TRUE,26127,Oceana
+2672960,Shepherd,Shepherd,MI,Michigan,village,TRUE,26073,Isabella
+2673100,Sheridan,Sheridan,MI,Michigan,village,TRUE,26117,Montcalm
+2673420,Sherwood,Sherwood,MI,Michigan,village,TRUE,26023,Branch
+2673560,Shields,Shields,MI,Michigan,cdp,FALSE,26145,Saginaw
+2673660,Shoreham,Shoreham,MI,Michigan,village,TRUE,26021,Berrien
+2673730,Shorewood-Tower Hills-Harbert,Shorewood-Tower Hills-Harbert,MI,Michigan,cdp,FALSE,26021,Berrien
+2674120,Skanee,Skanee,MI,Michigan,cdp,FALSE,26013,Baraga
+2674200,Skidway Lake,Skidway Lake,MI,Michigan,cdp,FALSE,26129,Ogemaw
+2674380,Snover,Snover,MI,Michigan,cdp,FALSE,26151,Sanilac
+2674740,South Boardman,South Boardman,MI,Michigan,cdp,FALSE,26079,Kalkaska
+2674900,Southfield,Southfield,MI,Michigan,city,TRUE,26125,Oakland
+2674960,Southgate,Southgate,MI,Michigan,city,TRUE,26163,Wayne
+2674975,South Gull Lake,South Gull Lake,MI,Michigan,cdp,FALSE,26077,Kalamazoo
+2674980,South Haven,South Haven,MI,Michigan,city,TRUE,26159,Van Buren
+2675100,South Lyon,South Lyon,MI,Michigan,city,TRUE,26125,Oakland
+2675140,South Monroe,South Monroe,MI,Michigan,cdp,FALSE,26115,Monroe
+2675220,South Range,South Range,MI,Michigan,village,TRUE,26061,Houghton
+2675280,South Rockwood,South Rockwood,MI,Michigan,village,TRUE,26115,Monroe
+2675420,Sparta,Sparta,MI,Michigan,village,TRUE,26081,Kent
+2675620,Spring Arbor,Spring Arbor,MI,Michigan,cdp,FALSE,26075,Jackson
+2675700,Springfield,Springfield,MI,Michigan,city,TRUE,26025,Calhoun
+2675820,Spring Lake,Spring Lake,MI,Michigan,village,TRUE,26139,Ottawa
+2675860,Springport,Springport,MI,Michigan,village,TRUE,26075,Jackson
+2676120,Standish,Standish,MI,Michigan,city,TRUE,26011,Arenac
+2676220,Stanton,Stanton,MI,Michigan,city,TRUE,26117,Montcalm
+2676240,Stanwood,Stanwood,MI,Michigan,village,TRUE,26107,Mecosta
+2676380,Stephenson,Stephenson,MI,Michigan,city,TRUE,26109,Menominee
+2676420,Sterling,Sterling,MI,Michigan,village,TRUE,26011,Arenac
+2676460,Sterling Heights,Sterling Heights,MI,Michigan,city,TRUE,26099,Macomb
+2676500,Stevensville,Stevensville,MI,Michigan,village,TRUE,26021,Berrien
+2676560,Stockbridge,Stockbridge,MI,Michigan,village,TRUE,26065,Ingham
+2676720,Stony Point,Stony Point,MI,Michigan,cdp,FALSE,26115,Monroe
+2676820,Stronach,Stronach,MI,Michigan,cdp,FALSE,26101,Manistee
+2676960,Sturgis,Sturgis,MI,Michigan,city,TRUE,26149,St. Joseph
+2677420,Sunfield,Sunfield,MI,Michigan,village,TRUE,26045,Eaton
+2677600,Suttons Bay,Suttons Bay,MI,Michigan,village,TRUE,26089,Leelanau
+2677700,Swartz Creek,Swartz Creek,MI,Michigan,city,TRUE,26049,Genesee
+2677860,Sylvan Lake,Sylvan Lake,MI,Michigan,city,TRUE,26125,Oakland
+2678140,Tawas City,Tawas City,MI,Michigan,city,TRUE,26069,Iosco
+2679000,Taylor,Taylor,MI,Michigan,city,TRUE,26163,Wayne
+2679120,Tecumseh,Tecumseh,MI,Michigan,city,TRUE,26091,Lenawee
+2679160,Tekonsha,Tekonsha,MI,Michigan,village,TRUE,26025,Calhoun
+2679240,Temperance,Temperance,MI,Michigan,cdp,FALSE,26115,Monroe
+2679600,Thompsonville,Thompsonville,MI,Michigan,village,TRUE,26019,Benzie
+2679680,Three Lakes,Three Lakes,MI,Michigan,cdp,FALSE,26013,Baraga
+2679720,Three Oaks,Three Oaks,MI,Michigan,village,TRUE,26021,Berrien
+2679760,Three Rivers,Three Rivers,MI,Michigan,city,TRUE,26149,St. Joseph
+2680200,Tower,Tower,MI,Michigan,cdp,FALSE,26031,Cheboygan
+2680340,Traverse City,Traverse City,MI,Michigan,city,TRUE,26055,Grand Traverse
+2680420,Trenton,Trenton,MI,Michigan,city,TRUE,26163,Wayne
+2680480,Trimountain,Trimountain,MI,Michigan,cdp,FALSE,26061,Houghton
+2680660,Trowbridge Park,Trowbridge Park,MI,Michigan,cdp,FALSE,26103,Marquette
+2680700,Troy,Troy,MI,Michigan,city,TRUE,26125,Oakland
+2680720,Trufant,Trufant,MI,Michigan,cdp,FALSE,26117,Montcalm
+2680820,Turner,Turner,MI,Michigan,village,TRUE,26011,Arenac
+2680960,Tustin,Tustin,MI,Michigan,village,TRUE,26133,Osceola
+2681020,Twining,Twining,MI,Michigan,village,TRUE,26011,Arenac
+2681040,Twin Lake,Twin Lake,MI,Michigan,cdp,FALSE,26121,Muskegon
+2681200,Ubly,Ubly,MI,Michigan,village,TRUE,26063,Huron
+2681360,Union City,Union City,MI,Michigan,village,TRUE,26023,Branch
+2681420,Unionville,Unionville,MI,Michigan,village,TRUE,26157,Tuscola
+2681540,Utica,Utica,MI,Michigan,city,TRUE,26099,Macomb
+2681680,Vandalia,Vandalia,MI,Michigan,village,TRUE,26027,Cass
+2681700,Vanderbilt,Vanderbilt,MI,Michigan,village,TRUE,26137,Otsego
+2681740,Vandercook Lake,Vandercook Lake,MI,Michigan,cdp,FALSE,26075,Jackson
+2681840,Vassar,Vassar,MI,Michigan,city,TRUE,26157,Tuscola
+2681960,Vermontville,Vermontville,MI,Michigan,village,TRUE,26045,Eaton
+2682020,Vernon,Vernon,MI,Michigan,village,TRUE,26155,Shiawassee
+2682300,Vicksburg,Vicksburg,MI,Michigan,village,TRUE,26077,Kalamazoo
+2682450,Village of Clarkston,Village of Clarkston,MI,Michigan,city,TRUE,26125,Oakland
+2682453,Village of Grosse Pointe Shores,Village of Grosse Pointe Shores,MI,Michigan,city,TRUE,26163,Wayne
+2682490,Vineyard Lake,Vineyard Lake,MI,Michigan,cdp,FALSE,26075,Jackson
+2682680,Wacousta,Wacousta,MI,Michigan,cdp,FALSE,26037,Clinton
+2682780,Wakefield,Wakefield,MI,Michigan,city,TRUE,26053,Gogebic
+2682880,Waldron,Waldron,MI,Michigan,village,TRUE,26059,Hillsdale
+2682960,Walker,Walker,MI,Michigan,city,TRUE,26081,Kent
+2683020,Walkerville,Walkerville,MI,Michigan,village,TRUE,26127,Oceana
+2683060,Walled Lake,Walled Lake,MI,Michigan,city,TRUE,26125,Oakland
+2683140,Walloon Lake,Walloon Lake,MI,Michigan,cdp,FALSE,26029,Charlevoix
+2684000,Warren,Warren,MI,Michigan,city,TRUE,26099,Macomb
+2684360,Watersmeet,Watersmeet,MI,Michigan,cdp,FALSE,26053,Gogebic
+2684500,Watervliet,Watervliet,MI,Michigan,city,TRUE,26021,Berrien
+2684800,Waverly,Waverly,MI,Michigan,cdp,FALSE,26045,Eaton
+2684880,Wayland,Wayland,MI,Michigan,city,TRUE,26005,Allegan
+2684940,Wayne,Wayne,MI,Michigan,city,TRUE,26163,Wayne
+2685080,Webberville,Webberville,MI,Michigan,village,TRUE,26065,Ingham
+2685110,Wedgewood,Wedgewood,MI,Michigan,cdp,FALSE,26165,Wexford
+2685140,Weidman,Weidman,MI,Michigan,cdp,FALSE,26073,Isabella
+2685300,Wellston,Wellston,MI,Michigan,cdp,FALSE,26101,Manistee
+2685580,West Branch,West Branch,MI,Michigan,city,TRUE,26129,Ogemaw
+2685700,West Ishpeming,West Ishpeming,MI,Michigan,cdp,FALSE,26103,Marquette
+2686000,Westland,Westland,MI,Michigan,city,TRUE,26163,Wayne
+2686050,West Monroe,West Monroe,MI,Michigan,cdp,FALSE,26115,Monroe
+2686120,Westphalia,Westphalia,MI,Michigan,village,TRUE,26037,Clinton
+2686380,Westwood,Westwood,MI,Michigan,cdp,FALSE,26077,Kalamazoo
+2686680,White Cloud,White Cloud,MI,Michigan,city,TRUE,26123,Newaygo
+2686780,Whitehall,Whitehall,MI,Michigan,city,TRUE,26121,Muskegon
+2686920,White Pigeon,White Pigeon,MI,Michigan,village,TRUE,26149,St. Joseph
+2686960,White Pine,White Pine,MI,Michigan,cdp,FALSE,26131,Ontonagon
+2687060,Whitmore Lake,Whitmore Lake,MI,Michigan,cdp,FALSE,26161,Washtenaw
+2687140,Whittemore,Whittemore,MI,Michigan,city,TRUE,26069,Iosco
+2687420,Williamston,Williamston,MI,Michigan,city,TRUE,26065,Ingham
+2687920,Winn,Winn,MI,Michigan,cdp,FALSE,26073,Isabella
+2688140,Wixom,Wixom,MI,Michigan,city,TRUE,26125,Oakland
+2688220,Wolf Lake,Wolf Lake,MI,Michigan,cdp,FALSE,26121,Muskegon
+2688240,Wolverine,Wolverine,MI,Michigan,village,TRUE,26031,Cheboygan
+2688260,Wolverine Lake,Wolverine Lake,MI,Michigan,village,TRUE,26125,Oakland
+2688380,Woodhaven,Woodhaven,MI,Michigan,city,TRUE,26163,Wayne
+2688420,Woodland,Woodland,MI,Michigan,village,TRUE,26015,Barry
+2688480,Woodland Beach,Woodland Beach,MI,Michigan,cdp,FALSE,26115,Monroe
+2688900,Wyandotte,Wyandotte,MI,Michigan,city,TRUE,26163,Wayne
+2688940,Wyoming,Wyoming,MI,Michigan,city,TRUE,26081,Kent
+2689000,Yale,Yale,MI,Michigan,city,TRUE,26147,St. Clair
+2689140,Ypsilanti,Ypsilanti,MI,Michigan,city,TRUE,26161,Washtenaw
+2689240,Zeba,Zeba,MI,Michigan,cdp,FALSE,26013,Baraga
+2689260,Zeeland,Zeeland,MI,Michigan,city,TRUE,26139,Ottawa
+2689320,Zilwaukee,Zilwaukee,MI,Michigan,city,TRUE,26145,Saginaw
+2600101040,Alcona,Alcona,MI,Michigan,township,FALSE,26001,Alcona
+2600112460,Caledonia,Caledonia,MI,Michigan,township,FALSE,26001,Alcona
+2600119320,Curtis,Curtis,MI,Michigan,township,FALSE,26001,Alcona
+2600134820,Greenbush,Greenbush,MI,Michigan,township,FALSE,26001,Alcona
+2600135740,Gustin,Gustin,MI,Michigan,township,FALSE,26001,Alcona
+2600136880,Harrisville,Harrisville,MI,Michigan,township,FALSE,26001,Alcona
+2600137220,Hawes,Hawes,MI,Michigan,township,FALSE,26001,Alcona
+2600137380,Haynes,Haynes,MI,Michigan,township,FALSE,26001,Alcona
+2600153880,Mikado,Mikado,MI,Michigan,township,FALSE,26001,Alcona
+2600154060,Millen,Millen,MI,Michigan,township,FALSE,26001,Alcona
+2600154740,Mitchell,Mitchell,MI,Michigan,township,FALSE,26001,Alcona
+2600304460,Au Train,Au Train,MI,Michigan,township,FALSE,26003,Alger
+2600311960,Burt,Burt,MI,Michigan,township,FALSE,26003,Alger
+2600333380,Grand Island,Grand Island,MI,Michigan,township,FALSE,26003,Alger
+2600347540,Limestone,Limestone,MI,Michigan,township,FALSE,26003,Alger
+2600352360,Mathias,Mathias,MI,Michigan,township,FALSE,26003,Alger
+2600356220,Munising,Munising,MI,Michigan,township,FALSE,26003,Alger
+2600360820,Onota,Onota,MI,Michigan,township,FALSE,26003,Alger
+2600369160,Rock River,Rock River,MI,Michigan,township,FALSE,26003,Alger
+2600501280,Allegan,Allegan,MI,Michigan,township,FALSE,26005,Allegan
+2600513700,Casco,Casco,MI,Michigan,township,FALSE,26005,Allegan
+2600515200,Cheshire,Cheshire,MI,Michigan,township,FALSE,26005,Allegan
+2600516720,Clyde,Clyde,MI,Michigan,township,FALSE,26005,Allegan
+2600522680,Dorr,Dorr,MI,Michigan,township,FALSE,26005,Allegan
+2600528120,Fillmore,Fillmore,MI,Michigan,township,FALSE,26005,Allegan
+2600531360,Ganges,Ganges,MI,Michigan,township,FALSE,26005,Allegan
+2600535720,Gun Plain,Gun Plain,MI,Michigan,township,FALSE,26005,Allegan
+2600537460,Heath,Heath,MI,Michigan,township,FALSE,26005,Allegan
+2600539200,Hopkins,Hopkins,MI,Michigan,township,FALSE,26005,Allegan
+2600545180,Laketown,Laketown,MI,Michigan,township,FALSE,26005,Allegan
+2600546600,Lee,Lee,MI,Michigan,township,FALSE,26005,Allegan
+2600546760,Leighton,Leighton,MI,Michigan,township,FALSE,26005,Allegan
+2600550840,Manlius,Manlius,MI,Michigan,township,FALSE,26005,Allegan
+2600552000,Martin,Martin,MI,Michigan,township,FALSE,26005,Allegan
+2600555200,Monterey,Monterey,MI,Michigan,township,FALSE,26005,Allegan
+2600561640,Otsego,Otsego,MI,Michigan,township,FALSE,26005,Allegan
+2600561820,Overisel,Overisel,MI,Michigan,township,FALSE,26005,Allegan
+2600571100,Salem,Salem,MI,Michigan,township,FALSE,26005,Allegan
+2600571720,Saugatuck,Saugatuck,MI,Michigan,township,FALSE,26005,Allegan
+2600580620,Trowbridge,Trowbridge,MI,Michigan,township,FALSE,26005,Allegan
+2600581580,Valley,Valley,MI,Michigan,township,FALSE,26005,Allegan
+2600584580,Watson,Watson,MI,Michigan,township,FALSE,26005,Allegan
+2600584900,Wayland,Wayland,MI,Michigan,township,FALSE,26005,Allegan
+2600701760,Alpena,Alpena,MI,Michigan,township,FALSE,26007,Alpena
+2600734740,Green,Green,MI,Michigan,township,FALSE,26007,Alpena
+2600749360,Long Rapids,Long Rapids,MI,Michigan,township,FALSE,26007,Alpena
+2600751220,Maple Ridge,Maple Ridge,MI,Michigan,township,FALSE,26007,Alpena
+2600761520,Ossineke,Ossineke,MI,Michigan,township,FALSE,26007,Alpena
+2600771240,Sanborn,Sanborn,MI,Michigan,township,FALSE,26007,Alpena
+2600785180,Wellington,Wellington,MI,Michigan,township,FALSE,26007,Alpena
+2600787680,Wilson,Wilson,MI,Michigan,township,FALSE,26007,Alpena
+2600905240,Banks,Banks,MI,Michigan,township,FALSE,26009,Antrim
+2600914420,Central Lake,Central Lake,MI,Michigan,township,FALSE,26009,Antrim
+2600915380,Chestonia,Chestonia,MI,Michigan,township,FALSE,26009,Antrim
+2600919400,Custer,Custer,MI,Michigan,township,FALSE,26009,Antrim
+2600924640,Echo,Echo,MI,Michigan,township,FALSE,26009,Antrim
+2600925340,Elk Rapids,Elk Rapids,MI,Michigan,township,FALSE,26009,Antrim
+2600929600,Forest Home,Forest Home,MI,Michigan,township,FALSE,26009,Antrim
+2600937500,Helena,Helena,MI,Michigan,township,FALSE,26009,Antrim
+2600941960,Jordan,Jordan,MI,Michigan,township,FALSE,26009,Antrim
+2600942400,Kearney,Kearney,MI,Michigan,township,FALSE,26009,Antrim
+2600950640,Mancelona,Mancelona,MI,Michigan,township,FALSE,26009,Antrim
+2600954440,Milton,Milton,MI,Michigan,township,FALSE,26009,Antrim
+2600976260,Star,Star,MI,Michigan,township,FALSE,26009,Antrim
+2600980100,Torch Lake,Torch Lake,MI,Michigan,township,FALSE,26009,Antrim
+2600983300,Warner,Warner,MI,Michigan,township,FALSE,26009,Antrim
+2601100280,Adams,Adams,MI,Michigan,township,FALSE,26011,Arenac
+2601103360,Arenac,Arenac,MI,Michigan,township,FALSE,26011,Arenac
+2601104140,Au Gres,Au Gres,MI,Michigan,township,FALSE,26011,Arenac
+2601116240,Clayton,Clayton,MI,Michigan,township,FALSE,26011,Arenac
+2601121120,Deep River,Deep River,MI,Michigan,township,FALSE,26011,Arenac
+2601147580,Lincoln,Lincoln,MI,Michigan,township,FALSE,26011,Arenac
+2601152120,Mason,Mason,MI,Michigan,township,FALSE,26011,Arenac
+2601154800,Moffatt,Moffatt,MI,Michigan,township,FALSE,26011,Arenac
+2601174020,Sims,Sims,MI,Michigan,township,FALSE,26011,Arenac
+2601176140,Standish,Standish,MI,Michigan,township,FALSE,26011,Arenac
+2601180840,Turner,Turner,MI,Michigan,township,FALSE,26011,Arenac
+2601187080,Whitney,Whitney,MI,Michigan,township,FALSE,26011,Arenac
+2601303660,Arvon,Arvon,MI,Michigan,township,FALSE,26013,Baraga
+2601305340,Baraga,Baraga,MI,Michigan,township,FALSE,26013,Baraga
+2601318600,Covington,Covington,MI,Michigan,township,FALSE,26013,Baraga
+2601345560,L'Anse,L'Anse,MI,Michigan,township,FALSE,26013,Baraga
+2601376000,Spurr,Spurr,MI,Michigan,township,FALSE,26013,Baraga
+2601503860,Assyria,Assyria,MI,Michigan,township,FALSE,26015,Barry
+2601505020,Baltimore,Baltimore,MI,Michigan,township,FALSE,26015,Barry
+2601505560,Barry,Barry,MI,Michigan,township,FALSE,26015,Barry
+2601513340,Carlton,Carlton,MI,Michigan,township,FALSE,26015,Barry
+2601513960,Castleton,Castleton,MI,Michigan,township,FALSE,26015,Barry
+2601537140,Hastings,Hastings,MI,Michigan,township,FALSE,26015,Barry
+2601539120,Hope,Hope,MI,Michigan,township,FALSE,26015,Barry
+2601541120,Irving,Irving,MI,Michigan,township,FALSE,26015,Barry
+2601541860,Johnstown,Johnstown,MI,Michigan,township,FALSE,26015,Barry
+2601550960,Maple Grove,Maple Grove,MI,Michigan,township,FALSE,26015,Barry
+2601560980,Orangeville,Orangeville,MI,Michigan,township,FALSE,26015,Barry
+2601566260,Prairieville,Prairieville,MI,Michigan,township,FALSE,26015,Barry
+2601570420,Rutland,Rutland,MI,Michigan,township,FALSE,26015,Barry
+2601579620,Thornapple,Thornapple,MI,Michigan,township,FALSE,26015,Barry
+2601588440,Woodland,Woodland,MI,Michigan,township,FALSE,26015,Barry
+2601589020,Yankee Springs,Yankee Springs,MI,Michigan,township,FALSE,26015,Barry
+2601705120,Bangor,Bangor,MI,Michigan,township,FALSE,26017,Bay
+2601706540,Beaver,Beaver,MI,Michigan,township,FALSE,26017,Bay
+2601730180,Frankenlust,Frankenlust,MI,Michigan,township,FALSE,26017,Bay
+2601730400,Fraser,Fraser,MI,Michigan,township,FALSE,26017,Bay
+2601731540,Garfield,Garfield,MI,Michigan,township,FALSE,26017,Bay
+2601732040,Gibson,Gibson,MI,Michigan,township,FALSE,26017,Bay
+2601736260,Hampton,Hampton,MI,Michigan,township,FALSE,26017,Bay
+2601742360,Kawkawlin,Kawkawlin,MI,Michigan,township,FALSE,26017,Bay
+2601753220,Merritt,Merritt,MI,Michigan,township,FALSE,26017,Bay
+2601754980,Monitor,Monitor,MI,Michigan,township,FALSE,26017,Bay
+2601755920,Mount Forest,Mount Forest,MI,Michigan,township,FALSE,26017,Bay
+2601764180,Pinconning,Pinconning,MI,Michigan,township,FALSE,26017,Bay
+2601765980,Portsmouth,Portsmouth,MI,Michigan,township,FALSE,26017,Bay
+2601787380,Williams,Williams,MI,Michigan,township,FALSE,26017,Bay
+2601901640,Almira,Almira,MI,Michigan,township,FALSE,26019,Benzie
+2601907600,Benzonia,Benzonia,MI,Michigan,township,FALSE,26019,Benzie
+2601908840,Blaine,Blaine,MI,Michigan,township,FALSE,26019,Benzie
+2601917120,Colfax,Colfax,MI,Michigan,township,FALSE,26019,Benzie
+2601919180,Crystal Lake,Crystal Lake,MI,Michigan,township,FALSE,26019,Benzie
+2601932180,Gilmore,Gilmore,MI,Michigan,township,FALSE,26019,Benzie
+2601939000,Homestead,Homestead,MI,Michigan,township,FALSE,26019,Benzie
+2601940700,Inland,Inland,MI,Michigan,township,FALSE,26019,Benzie
+2601942000,Joyfield,Joyfield,MI,Michigan,township,FALSE,26019,Benzie
+2601944240,Lake,Lake,MI,Michigan,township,FALSE,26019,Benzie
+2601964760,Platte,Platte,MI,Michigan,township,FALSE,26019,Benzie
+2601985160,Weldon,Weldon,MI,Michigan,township,FALSE,26019,Benzie
+2602104840,Bainbridge,Bainbridge,MI,Michigan,township,FALSE,26021,Berrien
+2602105520,Baroda,Baroda,MI,Michigan,township,FALSE,26021,Berrien
+2602107400,Benton,Benton,MI,Michigan,township,FALSE,26021,Berrien
+2602107820,Berrien,Berrien,MI,Michigan,township,FALSE,26021,Berrien
+2602107920,Bertrand,Bertrand,MI,Michigan,township,FALSE,26021,Berrien
+2602111420,Buchanan,Buchanan,MI,Michigan,township,FALSE,26021,Berrien
+2602115480,Chikaming,Chikaming,MI,Michigan,township,FALSE,26021,Berrien
+2602117340,Coloma,Coloma,MI,Michigan,township,FALSE,26021,Berrien
+2602131320,Galien,Galien,MI,Michigan,township,FALSE,26021,Berrien
+2602135860,Hagar,Hagar,MI,Michigan,township,FALSE,26021,Berrien
+2602144260,Lake,Lake,MI,Michigan,township,FALSE,26021,Berrien
+2602147600,Lincoln,Lincoln,MI,Michigan,township,FALSE,26021,Berrien
+2602157230,New Buffalo,New Buffalo,MI,Michigan,township,FALSE,26021,Berrien
+2602157780,Niles,Niles,MI,Michigan,township,FALSE,26021,Berrien
+2602161180,Oronoko,Oronoko,MI,Michigan,township,FALSE,26021,Berrien
+2602164480,Pipestone,Pipestone,MI,Michigan,township,FALSE,26021,Berrien
+2602170100,Royalton,Royalton,MI,Michigan,township,FALSE,26021,Berrien
+2602170980,St. Joseph,St. Joseph,MI,Michigan,township,FALSE,26021,Berrien
+2602174440,Sodus,Sodus,MI,Michigan,township,FALSE,26021,Berrien
+2602179740,Three Oaks,Three Oaks,MI,Michigan,township,FALSE,26021,Berrien
+2602184520,Watervliet,Watervliet,MI,Michigan,township,FALSE,26021,Berrien
+2602185120,Weesaw,Weesaw,MI,Michigan,township,FALSE,26021,Berrien
+2602301120,Algansee,Algansee,MI,Michigan,township,FALSE,26023,Branch
+2602305800,Batavia,Batavia,MI,Michigan,township,FALSE,26023,Branch
+2602308060,Bethel,Bethel,MI,Michigan,township,FALSE,26023,Branch
+2602310880,Bronson,Bronson,MI,Michigan,township,FALSE,26023,Branch
+2602312140,Butler,Butler,MI,Michigan,township,FALSE,26023,Branch
+2602312560,California,California,MI,Michigan,township,FALSE,26023,Branch
+2602317040,Coldwater,Coldwater,MI,Michigan,township,FALSE,26023,Branch
+2602332120,Gilead,Gilead,MI,Michigan,township,FALSE,26023,Branch
+2602332280,Girard,Girard,MI,Michigan,township,FALSE,26023,Branch
+2602343260,Kinderhook,Kinderhook,MI,Michigan,township,FALSE,26023,Branch
+2602352400,Matteson,Matteson,MI,Michigan,township,FALSE,26023,Branch
+2602357860,Noble,Noble,MI,Michigan,township,FALSE,26023,Branch
+2602361840,Ovid,Ovid,MI,Michigan,township,FALSE,26023,Branch
+2602366660,Quincy,Quincy,MI,Michigan,township,FALSE,26023,Branch
+2602373440,Sherwood,Sherwood,MI,Michigan,township,FALSE,26023,Branch
+2602381280,Union,Union,MI,Michigan,township,FALSE,26023,Branch
+2602501000,Albion,Albion,MI,Michigan,township,FALSE,26025,Calhoun
+2602503900,Athens,Athens,MI,Michigan,township,FALSE,26025,Calhoun
+2602506720,Bedford,Bedford,MI,Michigan,township,FALSE,26025,Calhoun
+2602511820,Burlington,Burlington,MI,Michigan,township,FALSE,26025,Calhoun
+2602515960,Clarence,Clarence,MI,Michigan,township,FALSE,26025,Calhoun
+2602516020,Clarendon,Clarendon,MI,Michigan,township,FALSE,26025,Calhoun
+2602517880,Convis,Convis,MI,Michigan,township,FALSE,26025,Calhoun
+2602524700,Eckford,Eckford,MI,Michigan,township,FALSE,26025,Calhoun
+2602525935,Emmett,Emmett,MI,Michigan,township,FALSE,26025,Calhoun
+2602530500,Fredonia,Fredonia,MI,Michigan,township,FALSE,26025,Calhoun
+2602538940,Homer,Homer,MI,Michigan,township,FALSE,26025,Calhoun
+2602546620,Lee,Lee,MI,Michigan,township,FALSE,26025,Calhoun
+2602547060,Leroy,Leroy,MI,Michigan,township,FALSE,26025,Calhoun
+2602551520,Marengo,Marengo,MI,Michigan,township,FALSE,26025,Calhoun
+2602551960,Marshall,Marshall,MI,Michigan,township,FALSE,26025,Calhoun
+2602557620,Newton,Newton,MI,Michigan,township,FALSE,26025,Calhoun
+2602563440,Pennfield,Pennfield,MI,Michigan,township,FALSE,26025,Calhoun
+2602572980,Sheridan,Sheridan,MI,Michigan,township,FALSE,26025,Calhoun
+2602579180,Tekonsha,Tekonsha,MI,Michigan,township,FALSE,26025,Calhoun
+2602712620,Calvin,Calvin,MI,Michigan,township,FALSE,26027,Cass
+2602739480,Howard,Howard,MI,Michigan,township,FALSE,26027,Cass
+2602741600,Jefferson,Jefferson,MI,Michigan,township,FALSE,26027,Cass
+2602744140,LaGrange,LaGrange,MI,Michigan,township,FALSE,26027,Cass
+2602751480,Marcellus,Marcellus,MI,Michigan,township,FALSE,26027,Cass
+2602752140,Mason,Mason,MI,Michigan,township,FALSE,26027,Cass
+2602754460,Milton,Milton,MI,Michigan,township,FALSE,26027,Cass
+2602757120,Newberg,Newberg,MI,Michigan,township,FALSE,26027,Cass
+2602760900,Ontwa,Ontwa,MI,Michigan,township,FALSE,26027,Cass
+2602763380,Penn,Penn,MI,Michigan,township,FALSE,26027,Cass
+2602765300,Pokagon,Pokagon,MI,Michigan,township,FALSE,26027,Cass
+2602765720,Porter,Porter,MI,Michigan,township,FALSE,26027,Cass
+2602773940,Silver Creek,Silver Creek,MI,Michigan,township,FALSE,26027,Cass
+2602782580,Volinia,Volinia,MI,Michigan,township,FALSE,26027,Cass
+2602784920,Wayne,Wayne,MI,Michigan,township,FALSE,26027,Cass
+2602906000,Bay,Bay,MI,Michigan,township,FALSE,26029,Charlevoix
+2602909860,Boyne Valley,Boyne Valley,MI,Michigan,township,FALSE,26029,Charlevoix
+2602914560,Chandler,Chandler,MI,Michigan,township,FALSE,26029,Charlevoix
+2602914800,Charlevoix,Charlevoix,MI,Michigan,township,FALSE,26029,Charlevoix
+2602926580,Evangeline,Evangeline,MI,Michigan,township,FALSE,26029,Charlevoix
+2602926680,Eveline,Eveline,MI,Michigan,township,FALSE,26029,Charlevoix
+2602937320,Hayes,Hayes,MI,Michigan,township,FALSE,26029,Charlevoix
+2602939700,Hudson,Hudson,MI,Michigan,township,FALSE,26029,Charlevoix
+2602951620,Marion,Marion,MI,Michigan,township,FALSE,26029,Charlevoix
+2602952880,Melrose,Melrose,MI,Michigan,township,FALSE,26029,Charlevoix
+2602959340,Norwood,Norwood,MI,Michigan,township,FALSE,26029,Charlevoix
+2602963140,Peaine,Peaine,MI,Michigan,township,FALSE,26029,Charlevoix
+2602970920,St. James,St. James,MI,Michigan,township,FALSE,26029,Charlevoix
+2602974680,South Arm,South Arm,MI,Michigan,township,FALSE,26029,Charlevoix
+2602987700,Wilson,Wilson,MI,Michigan,township,FALSE,26029,Charlevoix
+2603101720,Aloha,Aloha,MI,Michigan,township,FALSE,26031,Cheboygan
+2603106500,Beaugrand,Beaugrand,MI,Michigan,township,FALSE,26031,Cheboygan
+2603107420,Benton,Benton,MI,Michigan,township,FALSE,26031,Cheboygan
+2603111980,Burt,Burt,MI,Michigan,township,FALSE,26031,Cheboygan
+2603125400,Ellis,Ellis,MI,Michigan,township,FALSE,26031,Cheboygan
+2603129400,Forest,Forest,MI,Michigan,township,FALSE,26031,Cheboygan
+2603134200,Grant,Grant,MI,Michigan,township,FALSE,26031,Cheboygan
+2603137480,Hebron,Hebron,MI,Michigan,township,FALSE,26031,Cheboygan
+2603140820,Inverness,Inverness,MI,Michigan,township,FALSE,26031,Cheboygan
+2603143820,Koehler,Koehler,MI,Michigan,township,FALSE,26031,Cheboygan
+2603150300,Mackinaw,Mackinaw,MI,Michigan,township,FALSE,26031,Cheboygan
+2603153100,Mentor,Mentor,MI,Michigan,township,FALSE,26031,Cheboygan
+2603156100,Mullett,Mullett,MI,Michigan,township,FALSE,26031,Cheboygan
+2603156280,Munro,Munro,MI,Michigan,township,FALSE,26031,Cheboygan
+2603159500,Nunda,Nunda,MI,Michigan,township,FALSE,26031,Cheboygan
+2603180880,Tuscarora,Tuscarora,MI,Michigan,township,FALSE,26031,Cheboygan
+2603182940,Walker,Walker,MI,Michigan,township,FALSE,26031,Cheboygan
+2603184760,Waverly,Waverly,MI,Michigan,township,FALSE,26031,Cheboygan
+2603187640,Wilmot,Wilmot,MI,Michigan,township,FALSE,26031,Cheboygan
+2603306070,Bay Mills,Bay Mills,MI,Michigan,township,FALSE,26033,Chippewa
+2603311280,Bruce,Bruce,MI,Michigan,township,FALSE,26033,Chippewa
+2603315560,Chippewa,Chippewa,MI,Michigan,township,FALSE,26033,Chippewa
+2603319540,Dafter,Dafter,MI,Michigan,township,FALSE,26033,Chippewa
+2603321770,Detour,Detour,MI,Michigan,township,FALSE,26033,Chippewa
+2603323080,Drummond,Drummond,MI,Michigan,township,FALSE,26033,Chippewa
+2603339860,Hulbert,Hulbert,MI,Michigan,township,FALSE,26033,Chippewa
+2603343480,Kinross,Kinross,MI,Michigan,township,FALSE,26033,Chippewa
+2603363980,Pickford,Pickford,MI,Michigan,township,FALSE,26033,Chippewa
+2603366760,Raber,Raber,MI,Michigan,township,FALSE,26033,Chippewa
+2603370220,Rudyard,Rudyard,MI,Michigan,township,FALSE,26033,Chippewa
+2603374620,Soo,Soo,MI,Michigan,township,FALSE,26033,Chippewa
+2603377020,Sugar Island,Sugar Island,MI,Michigan,township,FALSE,26033,Chippewa
+2603377540,Superior,Superior,MI,Michigan,township,FALSE,26033,Chippewa
+2603380600,Trout Lake,Trout Lake,MI,Michigan,township,FALSE,26033,Chippewa
+2603386700,Whitefish,Whitefish,MI,Michigan,township,FALSE,26033,Chippewa
+2603503620,Arthur,Arthur,MI,Michigan,township,FALSE,26035,Clare
+2603530280,Franklin,Franklin,MI,Michigan,township,FALSE,26035,Clare
+2603530560,Freeman,Freeman,MI,Michigan,township,FALSE,26035,Clare
+2603530900,Frost,Frost,MI,Michigan,township,FALSE,26035,Clare
+2603531560,Garfield,Garfield,MI,Michigan,township,FALSE,26035,Clare
+2603534220,Grant,Grant,MI,Michigan,township,FALSE,26035,Clare
+2603535120,Greenwood,Greenwood,MI,Michigan,township,FALSE,26035,Clare
+2603536140,Hamilton,Hamilton,MI,Michigan,township,FALSE,26035,Clare
+2603537160,Hatton,Hatton,MI,Michigan,township,FALSE,26035,Clare
+2603537340,Hayes,Hayes,MI,Michigan,township,FALSE,26035,Clare
+2603547620,Lincoln,Lincoln,MI,Michigan,township,FALSE,26035,Clare
+2603567600,Redding,Redding,MI,Michigan,township,FALSE,26035,Clare
+2603573000,Sheridan,Sheridan,MI,Michigan,township,FALSE,26035,Clare
+2603577120,Summerfield,Summerfield,MI,Michigan,township,FALSE,26035,Clare
+2603577580,Surrey,Surrey,MI,Michigan,township,FALSE,26035,Clare
+2603587980,Winterfield,Winterfield,MI,Michigan,township,FALSE,26035,Clare
+2603705900,Bath,Bath,MI,Michigan,township,FALSE,26037,Clinton
+2603707240,Bengal,Bengal,MI,Michigan,township,FALSE,26037,Clinton
+2603708400,Bingham,Bingham,MI,Michigan,township,FALSE,26037,Clinton
+2603719620,Dallas,Dallas,MI,Michigan,township,FALSE,26037,Clinton
+2603722140,DeWitt,DeWitt,MI,Michigan,township,FALSE,26037,Clinton
+2603723460,Duplain,Duplain,MI,Michigan,township,FALSE,26037,Clinton
+2603723580,Eagle,Eagle,MI,Michigan,township,FALSE,26037,Clinton
+2603726400,Essex,Essex,MI,Michigan,township,FALSE,26037,Clinton
+2603734840,Greenbush,Greenbush,MI,Michigan,township,FALSE,26037,Clinton
+2603746580,Lebanon,Lebanon,MI,Michigan,township,FALSE,26037,Clinton
+2603760440,Olive,Olive,MI,Michigan,township,FALSE,26037,Clinton
+2603761880,Ovid,Ovid,MI,Michigan,township,FALSE,26037,Clinton
+2603768600,Riley,Riley,MI,Michigan,township,FALSE,26037,Clinton
+2603782320,Victor,Victor,MI,Michigan,township,FALSE,26037,Clinton
+2603784400,Watertown,Watertown,MI,Michigan,township,FALSE,26037,Clinton
+2603786140,Westphalia,Westphalia,MI,Michigan,township,FALSE,26037,Clinton
+2603906600,Beaver Creek,Beaver Creek,MI,Michigan,township,FALSE,26039,Crawford
+2603930480,Frederic,Frederic,MI,Michigan,township,FALSE,26039,Crawford
+2603934660,Grayling,Grayling,MI,Michigan,township,FALSE,26039,Crawford
+2603949520,Lovells,Lovells,MI,Michigan,township,FALSE,26039,Crawford
+2603950940,Maple Forest,Maple Forest,MI,Michigan,township,FALSE,26039,Crawford
+2603974760,South Branch,South Branch,MI,Michigan,township,FALSE,26039,Crawford
+2604104900,Baldwin,Baldwin,MI,Michigan,township,FALSE,26041,Delta
+2604105420,Bark River,Bark River,MI,Michigan,township,FALSE,26041,Delta
+2604106040,Bay de Noc,Bay de Noc,MI,Michigan,township,FALSE,26041,Delta
+2604109980,Brampton,Brampton,MI,Michigan,township,FALSE,26041,Delta
+2604118280,Cornell,Cornell,MI,Michigan,township,FALSE,26041,Delta
+2604126140,Ensign,Ensign,MI,Michigan,township,FALSE,26041,Delta
+2604126380,Escanaba,Escanaba,MI,Michigan,township,FALSE,26041,Delta
+2604126960,Fairbanks,Fairbanks,MI,Michigan,township,FALSE,26041,Delta
+2604129380,Ford River,Ford River,MI,Michigan,township,FALSE,26041,Delta
+2604131400,Garden,Garden,MI,Michigan,township,FALSE,26041,Delta
+2604151260,Maple Ridge,Maple Ridge,MI,Michigan,township,FALSE,26041,Delta
+2604152220,Masonville,Masonville,MI,Michigan,township,FALSE,26041,Delta
+2604156500,Nahma,Nahma,MI,Michigan,township,FALSE,26041,Delta
+2604185240,Wells,Wells,MI,Michigan,township,FALSE,26041,Delta
+2604310200,Breen,Breen,MI,Michigan,township,FALSE,26043,Dickinson
+2604310220,Breitung,Breitung,MI,Michigan,township,FALSE,26043,Dickinson
+2604327660,Felch,Felch,MI,Michigan,township,FALSE,26043,Dickinson
+2604359240,Norway,Norway,MI,Michigan,township,FALSE,26043,Dickinson
+2604370600,Sagola,Sagola,MI,Michigan,township,FALSE,26043,Dickinson
+2604384700,Waucedah,Waucedah,MI,Michigan,township,FALSE,26043,Dickinson
+2604385520,West Branch,West Branch,MI,Michigan,township,FALSE,26043,Dickinson
+2604507080,Bellevue,Bellevue,MI,Michigan,township,FALSE,26045,Eaton
+2604507440,Benton,Benton,MI,Michigan,township,FALSE,26045,Eaton
+2604510920,Brookfield,Brookfield,MI,Michigan,township,FALSE,26045,Eaton
+2604513380,Carmel,Carmel,MI,Michigan,township,FALSE,26045,Eaton
+2604515260,Chester,Chester,MI,Michigan,township,FALSE,26045,Eaton
+2604521520,Delta,Delta,MI,Michigan,township,FALSE,26045,Eaton
+2604524520,Eaton,Eaton,MI,Michigan,township,FALSE,26045,Eaton
+2604524560,Eaton Rapids,Eaton Rapids,MI,Michigan,township,FALSE,26045,Eaton
+2604536200,Hamlin,Hamlin,MI,Michigan,township,FALSE,26045,Eaton
+2604542220,Kalamo,Kalamo,MI,Michigan,township,FALSE,26045,Eaton
+2604560700,Oneida,Oneida,MI,Michigan,township,FALSE,26045,Eaton
+2604570020,Roxand,Roxand,MI,Michigan,township,FALSE,26045,Eaton
+2604577440,Sunfield,Sunfield,MI,Michigan,township,FALSE,26045,Eaton
+2604581980,Vermontville,Vermontville,MI,Michigan,township,FALSE,26045,Eaton
+2604583180,Walton,Walton,MI,Michigan,township,FALSE,26045,Eaton
+2604587840,Windsor,Windsor,MI,Michigan,township,FALSE,26045,Eaton
+2604706380,Bear Creek,Bear Creek,MI,Michigan,township,FALSE,26047,Emmet
+2604708980,Bliss,Bliss,MI,Michigan,township,FALSE,26047,Emmet
+2604713500,Carp Lake,Carp Lake,MI,Michigan,township,FALSE,26047,Emmet
+2604714300,Center,Center,MI,Michigan,township,FALSE,26047,Emmet
+2604718900,Cross Village,Cross Village,MI,Michigan,township,FALSE,26047,Emmet
+2604730860,Friendship,Friendship,MI,Michigan,township,FALSE,26047,Emmet
+2604748020,Littlefield,Littlefield,MI,Michigan,township,FALSE,26047,Emmet
+2604748080,Little Traverse,Little Traverse,MI,Michigan,township,FALSE,26047,Emmet
+2604750340,McKinley,McKinley,MI,Michigan,township,FALSE,26047,Emmet
+2604751280,Maple River,Maple River,MI,Michigan,township,FALSE,26047,Emmet
+2604764960,Pleasantview,Pleasantview,MI,Michigan,township,FALSE,26047,Emmet
+2604767540,Readmond,Readmond,MI,Michigan,township,FALSE,26047,Emmet
+2604768060,Resort,Resort,MI,Michigan,township,FALSE,26047,Emmet
+2604775900,Springvale,Springvale,MI,Michigan,township,FALSE,26047,Emmet
+2604784840,Wawatam,Wawatam,MI,Michigan,township,FALSE,26047,Emmet
+2604786300,West Traverse,West Traverse,MI,Michigan,township,FALSE,26047,Emmet
+2604903420,Argentine,Argentine,MI,Michigan,township,FALSE,26049,Genesee
+2604904000,Atlas,Atlas,MI,Michigan,township,FALSE,26049,Genesee
+2604916260,Clayton,Clayton,MI,Michigan,township,FALSE,26049,Genesee
+2604919900,Davison,Davison,MI,Michigan,township,FALSE,26049,Genesee
+2604927780,Fenton,Fenton,MI,Michigan,township,FALSE,26049,Genesee
+2604929020,Flint,Flint,MI,Michigan,township,FALSE,26049,Genesee
+2604929220,Flushing,Flushing,MI,Michigan,township,FALSE,26049,Genesee
+2604929420,Forest,Forest,MI,Michigan,township,FALSE,26049,Genesee
+2604931220,Gaines,Gaines,MI,Michigan,township,FALSE,26049,Genesee
+2604931800,Genesee,Genesee,MI,Michigan,township,FALSE,26049,Genesee
+2604933300,Grand Blanc,Grand Blanc,MI,Michigan,township,FALSE,26049,Genesee
+2604955300,Montrose,Montrose,MI,Michigan,township,FALSE,26049,Genesee
+2604955980,Mount Morris,Mount Morris,MI,Michigan,township,FALSE,26049,Genesee
+2604956160,Mundy,Mundy,MI,Michigan,township,FALSE,26049,Genesee
+2604968180,Richfield,Richfield,MI,Michigan,township,FALSE,26049,Genesee
+2604979460,Thetford,Thetford,MI,Michigan,township,FALSE,26049,Genesee
+2604982380,Vienna,Vienna,MI,Michigan,township,FALSE,26049,Genesee
+2605106680,Beaverton,Beaverton,MI,Michigan,township,FALSE,26051,Gladwin
+2605107360,Bentley,Bentley,MI,Michigan,township,FALSE,26051,Gladwin
+2605108360,Billings,Billings,MI,Michigan,township,FALSE,26051,Gladwin
+2605109720,Bourret,Bourret,MI,Michigan,township,FALSE,26051,Gladwin
+2605111440,Buckeye,Buckeye,MI,Michigan,township,FALSE,26051,Gladwin
+2605112180,Butman,Butman,MI,Michigan,township,FALSE,26051,Gladwin
+2605116360,Clement,Clement,MI,Michigan,township,FALSE,26051,Gladwin
+2605132340,Gladwin,Gladwin,MI,Michigan,township,FALSE,26051,Gladwin
+2605135340,Grim,Grim,MI,Michigan,township,FALSE,26051,Gladwin
+2605135620,Grout,Grout,MI,Michigan,township,FALSE,26051,Gladwin
+2605137300,Hay,Hay,MI,Michigan,township,FALSE,26051,Gladwin
+2605170500,Sage,Sage,MI,Michigan,township,FALSE,26051,Gladwin
+2605172240,Secord,Secord,MI,Michigan,township,FALSE,26051,Gladwin
+2605173140,Sherman,Sherman,MI,Michigan,township,FALSE,26051,Gladwin
+2605179860,Tobacco,Tobacco,MI,Michigan,township,FALSE,26051,Gladwin
+2605307980,Bessemer,Bessemer,MI,Michigan,township,FALSE,26053,Gogebic
+2605326340,Erwin,Erwin,MI,Michigan,township,FALSE,26053,Gogebic
+2605341080,Ironwood,Ironwood,MI,Michigan,township,FALSE,26053,Gogebic
+2605351560,Marenisco,Marenisco,MI,Michigan,township,FALSE,26053,Gogebic
+2605382800,Wakefield,Wakefield,MI,Michigan,township,FALSE,26053,Gogebic
+2605384380,Watersmeet,Watersmeet,MI,Michigan,township,FALSE,26053,Gogebic
+2605500200,Acme,Acme,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605508880,Blair,Blair,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605523800,East Bay,East Bay,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605528020,Fife Lake,Fife Lake,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605531580,Garfield,Garfield,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605534240,Grant,Grant,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605534960,Green Lake,Green Lake,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605549240,Long Lake,Long Lake,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605552480,Mayfield,Mayfield,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605562320,Paradise,Paradise,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605563340,Peninsula,Peninsula,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605581320,Union,Union,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605587040,Whitewater,Whitewater,MI,Michigan,township,FALSE,26055,Grand Traverse
+2605703260,Arcada,Arcada,MI,Michigan,township,FALSE,26057,Gratiot
+2605708020,Bethany,Bethany,MI,Michigan,township,FALSE,26057,Gratiot
+2605725120,Elba,Elba,MI,Michigan,township,FALSE,26057,Gratiot
+2605725880,Emerson,Emerson,MI,Michigan,township,FALSE,26057,Gratiot
+2605731080,Fulton,Fulton,MI,Michigan,township,FALSE,26057,Gratiot
+2605736160,Hamilton,Hamilton,MI,Michigan,township,FALSE,26057,Gratiot
+2605744080,Lafayette,Lafayette,MI,Michigan,township,FALSE,26057,Gratiot
+2605757040,Newark,Newark,MI,Michigan,township,FALSE,26057,Gratiot
+2605757360,New Haven,New Haven,MI,Michigan,township,FALSE,26057,Gratiot
+2605758800,North Shade,North Shade,MI,Michigan,township,FALSE,26057,Gratiot
+2605758880,North Star,North Star,MI,Michigan,township,FALSE,26057,Gratiot
+2605764360,Pine River,Pine River,MI,Michigan,township,FALSE,26057,Gratiot
+2605772580,Seville,Seville,MI,Michigan,township,FALSE,26057,Gratiot
+2605777300,Sumner,Sumner,MI,Michigan,township,FALSE,26057,Gratiot
+2605784080,Washington,Washington,MI,Michigan,township,FALSE,26057,Gratiot
+2605786620,Wheeler,Wheeler,MI,Michigan,township,FALSE,26057,Gratiot
+2605900300,Adams,Adams,MI,Michigan,township,FALSE,26059,Hillsdale
+2605901320,Allen,Allen,MI,Michigan,township,FALSE,26059,Hillsdale
+2605902020,Amboy,Amboy,MI,Michigan,township,FALSE,26059,Hillsdale
+2605912700,Cambria,Cambria,MI,Michigan,township,FALSE,26059,Hillsdale
+2605912780,Camden,Camden,MI,Michigan,township,FALSE,26059,Hillsdale
+2605927580,Fayette,Fayette,MI,Michigan,township,FALSE,26059,Hillsdale
+2605938480,Hillsdale,Hillsdale,MI,Michigan,township,FALSE,26059,Hillsdale
+2605941620,Jefferson,Jefferson,MI,Michigan,township,FALSE,26059,Hillsdale
+2605948000,Litchfield,Litchfield,MI,Michigan,township,FALSE,26059,Hillsdale
+2605955640,Moscow,Moscow,MI,Michigan,township,FALSE,26059,Hillsdale
+2605964620,Pittsford,Pittsford,MI,Michigan,township,FALSE,26059,Hillsdale
+2605967120,Ransom,Ransom,MI,Michigan,township,FALSE,26059,Hillsdale
+2605967520,Reading,Reading,MI,Michigan,township,FALSE,26059,Hillsdale
+2605971980,Scipio,Scipio,MI,Michigan,township,FALSE,26059,Hillsdale
+2605974560,Somerset,Somerset,MI,Michigan,township,FALSE,26059,Hillsdale
+2605986540,Wheatland,Wheatland,MI,Michigan,township,FALSE,26059,Hillsdale
+2605988300,Woodbridge,Woodbridge,MI,Michigan,township,FALSE,26059,Hillsdale
+2605988780,Wright,Wright,MI,Michigan,township,FALSE,26059,Hillsdale
+2606100320,Adams,Adams,MI,Michigan,township,FALSE,26061,Houghton
+2606112600,Calumet,Calumet,MI,Michigan,township,FALSE,26061,Houghton
+2606114920,Chassell,Chassell,MI,Michigan,township,FALSE,26061,Houghton
+2606123340,Duncan,Duncan,MI,Michigan,township,FALSE,26061,Houghton
+2606125660,Elm River,Elm River,MI,Michigan,township,FALSE,26061,Houghton
+2606130300,Franklin,Franklin,MI,Michigan,township,FALSE,26061,Houghton
+2606136320,Hancock,Hancock,MI,Michigan,township,FALSE,26061,Houghton
+2606144220,Laird,Laird,MI,Michigan,township,FALSE,26061,Houghton
+2606161260,Osceola,Osceola,MI,Michigan,township,FALSE,26061,Houghton
+2606165540,Portage,Portage,MI,Michigan,township,FALSE,26061,Houghton
+2606166680,Quincy,Quincy,MI,Michigan,township,FALSE,26061,Houghton
+2606171840,Schoolcraft,Schoolcraft,MI,Michigan,township,FALSE,26061,Houghton
+2606176200,Stanton,Stanton,MI,Michigan,township,FALSE,26061,Houghton
+2606180120,Torch Lake,Torch Lake,MI,Michigan,township,FALSE,26061,Houghton
+2606308420,Bingham,Bingham,MI,Michigan,township,FALSE,26063,Huron
+2606309060,Bloomfield,Bloomfield,MI,Michigan,township,FALSE,26063,Huron
+2606310940,Brookfield,Brookfield,MI,Michigan,township,FALSE,26063,Huron
+2606313780,Caseville,Caseville,MI,Michigan,township,FALSE,26063,Huron
+2606314600,Chandler,Chandler,MI,Michigan,township,FALSE,26063,Huron
+2606317140,Colfax,Colfax,MI,Michigan,township,FALSE,26063,Huron
+2606323540,Dwight,Dwight,MI,Michigan,township,FALSE,26063,Huron
+2606327120,Fairhaven,Fairhaven,MI,Michigan,township,FALSE,26063,Huron
+2606333080,Gore,Gore,MI,Michigan,township,FALSE,26063,Huron
+2606334260,Grant,Grant,MI,Michigan,township,FALSE,26063,Huron
+2606339960,Hume,Hume,MI,Michigan,township,FALSE,26063,Huron
+2606340020,Huron,Huron,MI,Michigan,township,FALSE,26063,Huron
+2606344300,Lake,Lake,MI,Michigan,township,FALSE,26063,Huron
+2606347640,Lincoln,Lincoln,MI,Michigan,township,FALSE,26063,Huron
+2606350360,McKinley,McKinley,MI,Michigan,township,FALSE,26063,Huron
+2606352600,Meade,Meade,MI,Michigan,township,FALSE,26063,Huron
+2606360520,Oliver,Oliver,MI,Michigan,township,FALSE,26063,Huron
+2606362360,Paris,Paris,MI,Michigan,township,FALSE,26063,Huron
+2606365180,Pointe Aux Barques,Pointe Aux Barques,MI,Michigan,township,FALSE,26063,Huron
+2606365700,Port Austin,Port Austin,MI,Michigan,township,FALSE,26063,Huron
+2606370140,Rubicon,Rubicon,MI,Michigan,township,FALSE,26063,Huron
+2606371260,Sand Beach,Sand Beach,MI,Michigan,township,FALSE,26063,Huron
+2606372200,Sebewaing,Sebewaing,MI,Michigan,township,FALSE,26063,Huron
+2606373040,Sheridan,Sheridan,MI,Michigan,township,FALSE,26063,Huron
+2606373160,Sherman,Sherman,MI,Michigan,township,FALSE,26063,Huron
+2606373880,Sigel,Sigel,MI,Michigan,township,FALSE,26063,Huron
+2606382140,Verona,Verona,MI,Michigan,township,FALSE,26063,Huron
+2606387960,Winsor,Winsor,MI,Michigan,township,FALSE,26063,Huron
+2606500800,Alaiedon,Alaiedon,MI,Michigan,township,FALSE,26065,Ingham
+2606504240,Aurelius,Aurelius,MI,Michigan,township,FALSE,26065,Ingham
+2606511640,Bunker Hill,Bunker Hill,MI,Michigan,township,FALSE,26065,Ingham
+2606521420,Delhi,Delhi,MI,Michigan,township,FALSE,26065,Ingham
+2606540640,Ingham,Ingham,MI,Michigan,township,FALSE,26065,Ingham
+2606546020,Lansing,Lansing,MI,Michigan,township,FALSE,26065,Ingham
+2606547080,Leroy,Leroy,MI,Michigan,township,FALSE,26065,Ingham
+2606547200,Leslie,Leslie,MI,Michigan,township,FALSE,26065,Ingham
+2606549040,Locke,Locke,MI,Michigan,township,FALSE,26065,Ingham
+2606553140,Meridian,Meridian,MI,Michigan,township,FALSE,26065,Ingham
+2606560800,Onondaga,Onondaga,MI,Michigan,township,FALSE,26065,Ingham
+2606576580,Stockbridge,Stockbridge,MI,Michigan,township,FALSE,26065,Ingham
+2606582220,Vevay,Vevay,MI,Michigan,township,FALSE,26065,Ingham
+2606586520,Wheatfield,Wheatfield,MI,Michigan,township,FALSE,26065,Ingham
+2606586900,White Oak,White Oak,MI,Michigan,township,FALSE,26065,Ingham
+2606587440,Williamstown,Williamstown,MI,Michigan,township,FALSE,26065,Ingham
+2606707700,Berlin,Berlin,MI,Michigan,township,FALSE,26067,Ionia
+2606709680,Boston,Boston,MI,Michigan,township,FALSE,26067,Ionia
+2606712840,Campbell,Campbell,MI,Michigan,township,FALSE,26067,Ionia
+2606719720,Danby,Danby,MI,Michigan,township,FALSE,26067,Ionia
+2606724220,Easton,Easton,MI,Michigan,township,FALSE,26067,Ionia
+2606740880,Ionia,Ionia,MI,Michigan,township,FALSE,26067,Ionia
+2606742520,Keene,Keene,MI,Michigan,township,FALSE,26067,Ionia
+2606749920,Lyons,Lyons,MI,Michigan,township,FALSE,26067,Ionia
+2606758720,North Plains,North Plains,MI,Michigan,township,FALSE,26067,Ionia
+2606760200,Odessa,Odessa,MI,Michigan,township,FALSE,26067,Ionia
+2606760920,Orange,Orange,MI,Michigan,township,FALSE,26067,Ionia
+2606761160,Orleans,Orleans,MI,Michigan,township,FALSE,26067,Ionia
+2606761580,Otisco,Otisco,MI,Michigan,township,FALSE,26067,Ionia
+2606765880,Portland,Portland,MI,Michigan,township,FALSE,26067,Ionia
+2606769440,Ronald,Ronald,MI,Michigan,township,FALSE,26067,Ionia
+2606772120,Sebewa,Sebewa,MI,Michigan,township,FALSE,26067,Ionia
+2606900760,Alabaster,Alabaster,MI,Michigan,township,FALSE,26069,Iosco
+2606904300,Au Sable,Au Sable,MI,Michigan,township,FALSE,26069,Iosco
+2606904920,Baldwin,Baldwin,MI,Michigan,township,FALSE,26069,Iosco
+2606911740,Burleigh,Burleigh,MI,Michigan,township,FALSE,26069,Iosco
+2606934280,Grant,Grant,MI,Michigan,township,FALSE,26069,Iosco
+2606961340,Oscoda,Oscoda,MI,Michigan,township,FALSE,26069,Iosco
+2606964640,Plainfield,Plainfield,MI,Michigan,township,FALSE,26069,Iosco
+2606967960,Reno,Reno,MI,Michigan,township,FALSE,26069,Iosco
+2606973180,Sherman,Sherman,MI,Michigan,township,FALSE,26069,Iosco
+2606978100,Tawas,Tawas,MI,Michigan,township,FALSE,26069,Iosco
+2606987180,Wilber,Wilber,MI,Michigan,township,FALSE,26069,Iosco
+2607105860,Bates,Bates,MI,Michigan,township,FALSE,26071,Iron
+2607119150,Crystal Falls,Crystal Falls,MI,Michigan,township,FALSE,26071,Iron
+2607137580,Hematite,Hematite,MI,Michigan,township,FALSE,26071,Iron
+2607141000,Iron River,Iron River,MI,Michigan,township,FALSE,26071,Iron
+2607150860,Mansfield,Mansfield,MI,Michigan,township,FALSE,26071,Iron
+2607152300,Mastodon,Mastodon,MI,Michigan,township,FALSE,26071,Iron
+2607176080,Stambaugh,Stambaugh,MI,Michigan,township,FALSE,26071,Iron
+2607311140,Broomfield,Broomfield,MI,Michigan,township,FALSE,26073,Isabella
+2607315580,Chippewa,Chippewa,MI,Michigan,township,FALSE,26073,Isabella
+2607316880,Coe,Coe,MI,Michigan,township,FALSE,26073,Isabella
+2607317060,Coldwater,Coldwater,MI,Michigan,township,FALSE,26073,Isabella
+2607321140,Deerfield,Deerfield,MI,Michigan,township,FALSE,26073,Isabella
+2607321680,Denver,Denver,MI,Michigan,township,FALSE,26073,Isabella
+2607330680,Fremont,Fremont,MI,Michigan,township,FALSE,26073,Isabella
+2607332200,Gilmore,Gilmore,MI,Michigan,township,FALSE,26073,Isabella
+2607341160,Isabella,Isabella,MI,Michigan,township,FALSE,26073,Isabella
+2607347660,Lincoln,Lincoln,MI,Michigan,township,FALSE,26073,Isabella
+2607359360,Nottawa,Nottawa,MI,Michigan,township,FALSE,26073,Isabella
+2607369300,Rolland,Rolland,MI,Michigan,township,FALSE,26073,Isabella
+2607373200,Sherman,Sherman,MI,Michigan,township,FALSE,26073,Isabella
+2607381340,Union,Union,MI,Michigan,township,FALSE,26073,Isabella
+2607382000,Vernon,Vernon,MI,Michigan,township,FALSE,26073,Isabella
+2607388040,Wise,Wise,MI,Michigan,township,FALSE,26073,Isabella
+2607508760,Blackman,Blackman,MI,Michigan,township,FALSE,26075,Jackson
+2607517400,Columbia,Columbia,MI,Michigan,township,FALSE,26075,Jackson
+2607517760,Concord,Concord,MI,Michigan,township,FALSE,26075,Jackson
+2607534500,Grass Lake,Grass Lake,MI,Michigan,township,FALSE,26075,Jackson
+2607536400,Hanover,Hanover,MI,Michigan,township,FALSE,26075,Jackson
+2607537700,Henrietta,Henrietta,MI,Michigan,township,FALSE,26075,Jackson
+2607546980,Leoni,Leoni,MI,Michigan,township,FALSE,26075,Jackson
+2607547360,Liberty,Liberty,MI,Michigan,township,FALSE,26075,Jackson
+2607556640,Napoleon,Napoleon,MI,Michigan,township,FALSE,26075,Jackson
+2607559180,Norvell,Norvell,MI,Michigan,township,FALSE,26075,Jackson
+2607562760,Parma,Parma,MI,Michigan,township,FALSE,26075,Jackson
+2607566440,Pulaski,Pulaski,MI,Michigan,township,FALSE,26075,Jackson
+2607568920,Rives,Rives,MI,Michigan,township,FALSE,26075,Jackson
+2607571500,Sandstone,Sandstone,MI,Michigan,township,FALSE,26075,Jackson
+2607575640,Spring Arbor,Spring Arbor,MI,Michigan,township,FALSE,26075,Jackson
+2607575880,Springport,Springport,MI,Michigan,township,FALSE,26075,Jackson
+2607577200,Summit,Summit,MI,Michigan,township,FALSE,26075,Jackson
+2607579980,Tompkins,Tompkins,MI,Michigan,township,FALSE,26075,Jackson
+2607584300,Waterloo,Waterloo,MI,Michigan,township,FALSE,26075,Jackson
+2607700840,Alamo,Alamo,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607709920,Brady,Brady,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607714720,Charleston,Charleston,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607716460,Climax,Climax,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607717680,Comstock,Comstock,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607717980,Cooper,Cooper,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607742180,Kalamazoo,Kalamazoo,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607761400,Oshtemo,Oshtemo,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607762960,Pavilion,Pavilion,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607766200,Prairie Ronde,Prairie Ronde,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607768260,Richland,Richland,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607769820,Ross,Ross,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607771880,Schoolcraft,Schoolcraft,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607779300,Texas,Texas,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607782840,Wakeshma,Wakeshma,MI,Michigan,township,FALSE,26077,Kalamazoo
+2607906440,Bear Lake,Bear Lake,MI,Michigan,township,FALSE,26079,Kalkaska
+2607909320,Blue Lake,Blue Lake,MI,Michigan,township,FALSE,26079,Kalkaska
+2607909440,Boardman,Boardman,MI,Michigan,township,FALSE,26079,Kalkaska
+2607916340,Clearwater,Clearwater,MI,Michigan,township,FALSE,26079,Kalkaska
+2607917000,Coldsprings,Coldsprings,MI,Michigan,township,FALSE,26079,Kalkaska
+2607926860,Excelsior,Excelsior,MI,Michigan,township,FALSE,26079,Kalkaska
+2607931600,Garfield,Garfield,MI,Michigan,township,FALSE,26079,Kalkaska
+2607942280,Kalkaska,Kalkaska,MI,Michigan,township,FALSE,26079,Kalkaska
+2607960540,Oliver,Oliver,MI,Michigan,township,FALSE,26079,Kalkaska
+2607960940,Orange,Orange,MI,Michigan,township,FALSE,26079,Kalkaska
+2607967180,Rapid River,Rapid River,MI,Michigan,township,FALSE,26079,Kalkaska
+2607975720,Springfield,Springfield,MI,Michigan,township,FALSE,26079,Kalkaska
+2608100240,Ada,Ada,MI,Michigan,township,FALSE,26081,Kent
+2608101160,Algoma,Algoma,MI,Michigan,township,FALSE,26081,Kent
+2608101840,Alpine,Alpine,MI,Michigan,township,FALSE,26081,Kent
+2608109780,Bowne,Bowne,MI,Michigan,township,FALSE,26081,Kent
+2608112240,Byron,Byron,MI,Michigan,township,FALSE,26081,Kent
+2608112500,Caledonia,Caledonia,MI,Michigan,township,FALSE,26081,Kent
+2608113080,Cannon,Cannon,MI,Michigan,township,FALSE,26081,Kent
+2608113660,Cascade,Cascade,MI,Michigan,township,FALSE,26081,Kent
+2608118500,Courtland,Courtland,MI,Michigan,township,FALSE,26081,Kent
+2608131240,Gaines,Gaines,MI,Michigan,township,FALSE,26081,Kent
+2608134020,Grand Rapids,Grand Rapids,MI,Michigan,township,FALSE,26081,Kent
+2608134560,Grattan,Grattan,MI,Michigan,township,FALSE,26081,Kent
+2608149560,Lowell,Lowell,MI,Michigan,township,FALSE,26081,Kent
+2608156920,Nelson,Nelson,MI,Michigan,township,FALSE,26081,Kent
+2608159580,Oakfield,Oakfield,MI,Michigan,township,FALSE,26081,Kent
+2608164660,Plainfield,Plainfield,MI,Michigan,township,FALSE,26081,Kent
+2608174460,Solon,Solon,MI,Michigan,township,FALSE,26081,Kent
+2608175440,Sparta,Sparta,MI,Michigan,township,FALSE,26081,Kent
+2608175560,Spencer,Spencer,MI,Michigan,township,FALSE,26081,Kent
+2608181140,Tyrone,Tyrone,MI,Michigan,township,FALSE,26081,Kent
+2608181920,Vergennes,Vergennes,MI,Michigan,township,FALSE,26081,Kent
+2608301520,Allouez,Allouez,MI,Michigan,township,FALSE,26083,Keweenaw
+2608323620,Eagle Harbor,Eagle Harbor,MI,Michigan,township,FALSE,26083,Keweenaw
+2608334300,Grant,Grant,MI,Michigan,township,FALSE,26083,Keweenaw
+2608339380,Houghton,Houghton,MI,Michigan,township,FALSE,26083,Keweenaw
+2608373220,Sherman,Sherman,MI,Michigan,township,FALSE,26083,Keweenaw
+2608514880,Chase,Chase,MI,Michigan,township,FALSE,26085,Lake
+2608515100,Cherry Valley,Cherry Valley,MI,Michigan,township,FALSE,26085,Lake
+2608522800,Dover,Dover,MI,Michigan,township,FALSE,26085,Lake
+2608524800,Eden,Eden,MI,Michigan,township,FALSE,26085,Lake
+2608525260,Elk,Elk,MI,Michigan,township,FALSE,26085,Lake
+2608525440,Ellsworth,Ellsworth,MI,Michigan,township,FALSE,26085,Lake
+2608544320,Lake,Lake,MI,Michigan,township,FALSE,26085,Lake
+2608557480,Newkirk,Newkirk,MI,Michigan,township,FALSE,26085,Lake
+2608563120,Peacock,Peacock,MI,Michigan,township,FALSE,26085,Lake
+2608564440,Pinora,Pinora,MI,Michigan,township,FALSE,26085,Lake
+2608564880,Pleasant Plains,Pleasant Plains,MI,Michigan,township,FALSE,26085,Lake
+2608571680,Sauble,Sauble,MI,Michigan,township,FALSE,26085,Lake
+2608577740,Sweetwater,Sweetwater,MI,Michigan,township,FALSE,26085,Lake
+2608585060,Webber,Webber,MI,Michigan,township,FALSE,26085,Lake
+2608589040,Yates,Yates,MI,Michigan,township,FALSE,26085,Lake
+2608701680,Almont,Almont,MI,Michigan,township,FALSE,26087,Lapeer
+2608703280,Arcadia,Arcadia,MI,Michigan,township,FALSE,26087,Lapeer
+2608704040,Attica,Attica,MI,Michigan,township,FALSE,26087,Lapeer
+2608711840,Burlington,Burlington,MI,Michigan,township,FALSE,26087,Lapeer
+2608711900,Burnside,Burnside,MI,Michigan,township,FALSE,26087,Lapeer
+2608721160,Deerfield,Deerfield,MI,Michigan,township,FALSE,26087,Lapeer
+2608723160,Dryden,Dryden,MI,Michigan,township,FALSE,26087,Lapeer
+2608725160,Elba,Elba,MI,Michigan,township,FALSE,26087,Lapeer
+2608732960,Goodland,Goodland,MI,Michigan,township,FALSE,26087,Lapeer
+2608735840,Hadley,Hadley,MI,Michigan,township,FALSE,26087,Lapeer
+2608740300,Imlay,Imlay,MI,Michigan,township,FALSE,26087,Lapeer
+2608746060,Lapeer,Lapeer,MI,Michigan,township,FALSE,26087,Lapeer
+2608751420,Marathon,Marathon,MI,Michigan,township,FALSE,26087,Lapeer
+2608752500,Mayfield,Mayfield,MI,Michigan,township,FALSE,26087,Lapeer
+2608753360,Metamora,Metamora,MI,Michigan,township,FALSE,26087,Lapeer
+2608758090,North Branch,North Branch,MI,Michigan,township,FALSE,26087,Lapeer
+2608761060,Oregon,Oregon,MI,Michigan,township,FALSE,26087,Lapeer
+2608768160,Rich,Rich,MI,Michigan,township,FALSE,26087,Lapeer
+2608908440,Bingham,Bingham,MI,Michigan,township,FALSE,26089,Leelanau
+2608914340,Centerville,Centerville,MI,Michigan,township,FALSE,26089,Leelanau
+2608916400,Cleveland,Cleveland,MI,Michigan,township,FALSE,26089,Leelanau
+2608925700,Elmwood,Elmwood,MI,Michigan,township,FALSE,26089,Leelanau
+2608926000,Empire,Empire,MI,Michigan,township,FALSE,26089,Leelanau
+2608932380,Glen Arbor,Glen Arbor,MI,Michigan,township,FALSE,26089,Leelanau
+2608942320,Kasson,Kasson,MI,Michigan,township,FALSE,26089,Leelanau
+2608946700,Leelanau,Leelanau,MI,Michigan,township,FALSE,26089,Leelanau
+2608946820,Leland,Leland,MI,Michigan,township,FALSE,26089,Leelanau
+2608974500,Solon,Solon,MI,Michigan,township,FALSE,26089,Leelanau
+2608977620,Suttons Bay,Suttons Bay,MI,Michigan,township,FALSE,26089,Leelanau
+2609100460,Adrian,Adrian,MI,Michigan,township,FALSE,26091,Lenawee
+2609109020,Blissfield,Blissfield,MI,Michigan,township,FALSE,26091,Lenawee
+2609112720,Cambridge,Cambridge,MI,Michigan,township,FALSE,26091,Lenawee
+2609116500,Clinton,Clinton,MI,Michigan,township,FALSE,26091,Lenawee
+2609121200,Deerfield,Deerfield,MI,Michigan,township,FALSE,26091,Lenawee
+2609122820,Dover,Dover,MI,Michigan,township,FALSE,26091,Lenawee
+2609127020,Fairfield,Fairfield,MI,Michigan,township,FALSE,26091,Lenawee
+2609130320,Franklin,Franklin,MI,Michigan,township,FALSE,26091,Lenawee
+2609139740,Hudson,Hudson,MI,Michigan,township,FALSE,26091,Lenawee
+2609150520,Macon,Macon,MI,Michigan,township,FALSE,26091,Lenawee
+2609150540,Madison,Madison,MI,Michigan,township,FALSE,26091,Lenawee
+2609152820,Medina,Medina,MI,Michigan,township,FALSE,26091,Lenawee
+2609160260,Ogden,Ogden,MI,Michigan,township,FALSE,26091,Lenawee
+2609162240,Palmyra,Palmyra,MI,Michigan,township,FALSE,26091,Lenawee
+2609166840,Raisin,Raisin,MI,Michigan,township,FALSE,26091,Lenawee
+2609168540,Ridgeway,Ridgeway,MI,Michigan,township,FALSE,26091,Lenawee
+2609168580,Riga,Riga,MI,Michigan,township,FALSE,26091,Lenawee
+2609169340,Rollin,Rollin,MI,Michigan,township,FALSE,26091,Lenawee
+2609169360,Rome,Rome,MI,Michigan,township,FALSE,26091,Lenawee
+2609172440,Seneca,Seneca,MI,Michigan,township,FALSE,26091,Lenawee
+2609179140,Tecumseh,Tecumseh,MI,Michigan,township,FALSE,26091,Lenawee
+2609188640,Woodstock,Woodstock,MI,Michigan,township,FALSE,26091,Lenawee
+2609310640,Brighton,Brighton,MI,Michigan,township,FALSE,26093,Livingston
+2609316920,Cohoctah,Cohoctah,MI,Michigan,township,FALSE,26093,Livingston
+2609317920,Conway,Conway,MI,Michigan,township,FALSE,26093,Livingston
+2609321220,Deerfield,Deerfield,MI,Michigan,township,FALSE,26093,Livingston
+2609331860,Genoa,Genoa,MI,Michigan,township,FALSE,26093,Livingston
+2609335060,Green Oak,Green Oak,MI,Michigan,township,FALSE,26093,Livingston
+2609336100,Hamburg,Hamburg,MI,Michigan,township,FALSE,26093,Livingston
+2609336340,Handy,Handy,MI,Michigan,township,FALSE,26093,Livingston
+2609337040,Hartland,Hartland,MI,Michigan,township,FALSE,26093,Livingston
+2609339560,Howell,Howell,MI,Michigan,township,FALSE,26093,Livingston
+2609340900,Iosco,Iosco,MI,Michigan,township,FALSE,26093,Livingston
+2609351640,Marion,Marion,MI,Michigan,township,FALSE,26093,Livingston
+2609360120,Oceola,Oceola,MI,Michigan,township,FALSE,26093,Livingston
+2609366540,Putnam,Putnam,MI,Michigan,township,FALSE,26093,Livingston
+2609381160,Tyrone,Tyrone,MI,Michigan,township,FALSE,26093,Livingston
+2609381240,Unadilla,Unadilla,MI,Michigan,township,FALSE,26093,Livingston
+2609517480,Columbus,Columbus,MI,Michigan,township,FALSE,26095,Luce
+2609544540,Lakefield,Lakefield,MI,Michigan,township,FALSE,26095,Luce
+2609550440,McMillan,McMillan,MI,Michigan,township,FALSE,26095,Luce
+2609563500,Pentland,Pentland,MI,Michigan,township,FALSE,26095,Luce
+2609709500,Bois Blanc,Bois Blanc,MI,Michigan,township,FALSE,26097,Mackinac
+2609710360,Brevort,Brevort,MI,Michigan,township,FALSE,26097,Mackinac
+2609716060,Clark,Clark,MI,Michigan,township,FALSE,26097,Mackinac
+2609731620,Garfield,Garfield,MI,Michigan,township,FALSE,26097,Mackinac
+2609737660,Hendricks,Hendricks,MI,Michigan,township,FALSE,26097,Mackinac
+2609739760,Hudson,Hudson,MI,Michigan,township,FALSE,26097,Mackinac
+2609751880,Marquette,Marquette,MI,Michigan,township,FALSE,26097,Mackinac
+2609755480,Moran,Moran,MI,Michigan,township,FALSE,26097,Mackinac
+2609757640,Newton,Newton,MI,Michigan,township,FALSE,26097,Mackinac
+2609765600,Portage,Portage,MI,Michigan,township,FALSE,26097,Mackinac
+2609770860,St. Ignace,St. Ignace,MI,Michigan,township,FALSE,26097,Mackinac
+2609903540,Armada,Armada,MI,Michigan,township,FALSE,26099,Macomb
+2609911300,Bruce,Bruce,MI,Michigan,township,FALSE,26099,Macomb
+2609915340,Chesterfield,Chesterfield,MI,Michigan,township,FALSE,26099,Macomb
+2609916520,Clinton,Clinton,MI,Michigan,township,FALSE,26099,Macomb
+2609936820,Harrison,Harrison,MI,Michigan,township,FALSE,26099,Macomb
+2609946900,Lenox,Lenox,MI,Michigan,township,FALSE,26099,Macomb
+2609950480,Macomb,Macomb,MI,Michigan,township,FALSE,26099,Macomb
+2609967420,Ray,Ray,MI,Michigan,township,FALSE,26099,Macomb
+2609968400,Richmond,Richmond,MI,Michigan,township,FALSE,26099,Macomb
+2609972820,Shelby,Shelby,MI,Michigan,township,FALSE,26099,Macomb
+2609984120,Washington,Washington,MI,Michigan,township,FALSE,26099,Macomb
+2610103320,Arcadia,Arcadia,MI,Michigan,township,FALSE,26101,Manistee
+2610106480,Bear Lake,Bear Lake,MI,Michigan,township,FALSE,26101,Manistee
+2610111160,Brown,Brown,MI,Michigan,township,FALSE,26101,Manistee
+2610116380,Cleon,Cleon,MI,Michigan,township,FALSE,26101,Manistee
+2610122320,Dickson,Dickson,MI,Michigan,township,FALSE,26101,Manistee
+2610128040,Filer,Filer,MI,Michigan,township,FALSE,26101,Manistee
+2610150740,Manistee,Manistee,MI,Michigan,township,FALSE,26101,Manistee
+2610151000,Maple Grove,Maple Grove,MI,Michigan,township,FALSE,26101,Manistee
+2610151580,Marilla,Marilla,MI,Michigan,township,FALSE,26101,Manistee
+2610157900,Norman,Norman,MI,Michigan,township,FALSE,26101,Manistee
+2610160760,Onekama,Onekama,MI,Michigan,township,FALSE,26101,Manistee
+2610164860,Pleasanton,Pleasanton,MI,Michigan,township,FALSE,26101,Manistee
+2610175680,Springdale,Springdale,MI,Michigan,township,FALSE,26101,Manistee
+2610176840,Stronach,Stronach,MI,Michigan,township,FALSE,26101,Manistee
+2610314540,Champion,Champion,MI,Michigan,township,FALSE,26103,Marquette
+2610315660,Chocolay,Chocolay,MI,Michigan,township,FALSE,26103,Marquette
+2610325820,Ely,Ely,MI,Michigan,township,FALSE,26103,Marquette
+2610326840,Ewing,Ewing,MI,Michigan,township,FALSE,26103,Marquette
+2610329720,Forsyth,Forsyth,MI,Michigan,township,FALSE,26103,Marquette
+2610339940,Humboldt,Humboldt,MI,Michigan,township,FALSE,26103,Marquette
+2610341240,Ishpeming,Ishpeming,MI,Michigan,township,FALSE,26103,Marquette
+2610351920,Marquette,Marquette,MI,Michigan,township,FALSE,26103,Marquette
+2610353540,Michigamme,Michigamme,MI,Michigan,township,FALSE,26103,Marquette
+2610356880,Negaunee,Negaunee,MI,Michigan,township,FALSE,26103,Marquette
+2610366120,Powell,Powell,MI,Michigan,township,FALSE,26103,Marquette
+2610368000,Republic,Republic,MI,Michigan,township,FALSE,26103,Marquette
+2610368420,Richmond,Richmond,MI,Michigan,township,FALSE,26103,Marquette
+2610371460,Sands,Sands,MI,Michigan,township,FALSE,26103,Marquette
+2610374110,Skandia,Skandia,MI,Michigan,township,FALSE,26103,Marquette
+2610379780,Tilden,Tilden,MI,Michigan,township,FALSE,26103,Marquette
+2610380780,Turin,Turin,MI,Michigan,township,FALSE,26103,Marquette
+2610385260,Wells,Wells,MI,Michigan,township,FALSE,26103,Marquette
+2610385540,West Branch,West Branch,MI,Michigan,township,FALSE,26103,Marquette
+2610501980,Amber,Amber,MI,Michigan,township,FALSE,26105,Mason
+2610510020,Branch,Branch,MI,Michigan,township,FALSE,26105,Mason
+2610519440,Custer,Custer,MI,Michigan,township,FALSE,26105,Mason
+2610524820,Eden,Eden,MI,Michigan,township,FALSE,26105,Mason
+2610530620,Free Soil,Free Soil,MI,Michigan,township,FALSE,26105,Mason
+2610534320,Grant,Grant,MI,Michigan,township,FALSE,26105,Mason
+2610536220,Hamlin,Hamlin,MI,Michigan,township,FALSE,26105,Mason
+2610549140,Logan,Logan,MI,Michigan,township,FALSE,26105,Mason
+2610552640,Meade,Meade,MI,Michigan,township,FALSE,26105,Mason
+2610563600,Pere Marquette,Pere Marquette,MI,Michigan,township,FALSE,26105,Mason
+2610568860,Riverton,Riverton,MI,Michigan,township,FALSE,26105,Mason
+2610573060,Sheridan,Sheridan,MI,Michigan,township,FALSE,26105,Mason
+2610573240,Sherman,Sherman,MI,Michigan,township,FALSE,26105,Mason
+2610577220,Summit,Summit,MI,Michigan,township,FALSE,26105,Mason
+2610582360,Victory,Victory,MI,Michigan,township,FALSE,26105,Mason
+2610700500,Aetna,Aetna,MI,Michigan,township,FALSE,26107,Mecosta
+2610704380,Austin,Austin,MI,Michigan,township,FALSE,26107,Mecosta
+2610708320,Big Rapids,Big Rapids,MI,Michigan,township,FALSE,26107,Mecosta
+2610715600,Chippewa,Chippewa,MI,Michigan,township,FALSE,26107,Mecosta
+2610717160,Colfax,Colfax,MI,Michigan,township,FALSE,26107,Mecosta
+2610721240,Deerfield,Deerfield,MI,Michigan,township,FALSE,26107,Mecosta
+2610729680,Fork,Fork,MI,Michigan,township,FALSE,26107,Mecosta
+2610734340,Grant,Grant,MI,Michigan,township,FALSE,26107,Mecosta
+2610734760,Green,Green,MI,Michigan,township,FALSE,26107,Mecosta
+2610738540,Hinton,Hinton,MI,Michigan,township,FALSE,26107,Mecosta
+2610752060,Martiny,Martiny,MI,Michigan,township,FALSE,26107,Mecosta
+2610752780,Mecosta,Mecosta,MI,Michigan,township,FALSE,26107,Mecosta
+2610754020,Millbrook,Millbrook,MI,Michigan,township,FALSE,26107,Mecosta
+2610755600,Morton,Morton,MI,Michigan,township,FALSE,26107,Mecosta
+2610773080,Sheridan,Sheridan,MI,Michigan,township,FALSE,26107,Mecosta
+2610786560,Wheatland,Wheatland,MI,Michigan,township,FALSE,26107,Mecosta
+2610914240,Cedarville,Cedarville,MI,Michigan,township,FALSE,26109,Menominee
+2610919580,Daggett,Daggett,MI,Michigan,township,FALSE,26109,Menominee
+2610927300,Faithorn,Faithorn,MI,Michigan,township,FALSE,26109,Menominee
+2610933160,Gourley,Gourley,MI,Michigan,township,FALSE,26109,Menominee
+2610936760,Harris,Harris,MI,Michigan,township,FALSE,26109,Menominee
+2610938760,Holmes,Holmes,MI,Michigan,township,FALSE,26109,Menominee
+2610940600,Ingallston,Ingallston,MI,Michigan,township,FALSE,26109,Menominee
+2610944360,Lake,Lake,MI,Michigan,township,FALSE,26109,Menominee
+2610952860,Mellen,Mellen,MI,Michigan,township,FALSE,26109,Menominee
+2610953040,Menominee,Menominee,MI,Michigan,township,FALSE,26109,Menominee
+2610953460,Meyer,Meyer,MI,Michigan,township,FALSE,26109,Menominee
+2610956440,Nadeau,Nadeau,MI,Michigan,township,FALSE,26109,Menominee
+2610975350,Spalding,Spalding,MI,Michigan,township,FALSE,26109,Menominee
+2610976400,Stephenson,Stephenson,MI,Michigan,township,FALSE,26109,Menominee
+2611124830,Edenville,Edenville,MI,Michigan,township,FALSE,26111,Midland
+2611131820,Geneva,Geneva,MI,Michigan,township,FALSE,26111,Midland
+2611134860,Greendale,Greendale,MI,Michigan,township,FALSE,26111,Midland
+2611138980,Homer,Homer,MI,Michigan,township,FALSE,26111,Midland
+2611139160,Hope,Hope,MI,Michigan,township,FALSE,26111,Midland
+2611140620,Ingersoll,Ingersoll,MI,Michigan,township,FALSE,26111,Midland
+2611141560,Jasper,Jasper,MI,Michigan,township,FALSE,26111,Midland
+2611141760,Jerome,Jerome,MI,Michigan,township,FALSE,26111,Midland
+2611146160,Larkin,Larkin,MI,Michigan,township,FALSE,26111,Midland
+2611146640,Lee,Lee,MI,Michigan,township,FALSE,26111,Midland
+2611147680,Lincoln,Lincoln,MI,Michigan,township,FALSE,26111,Midland
+2611153800,Midland,Midland,MI,Michigan,township,FALSE,26111,Midland
+2611154320,Mills,Mills,MI,Michigan,township,FALSE,26111,Midland
+2611155940,Mount Haley,Mount Haley,MI,Michigan,township,FALSE,26111,Midland
+2611165740,Porter,Porter,MI,Michigan,township,FALSE,26111,Midland
+2611184020,Warren,Warren,MI,Michigan,township,FALSE,26111,Midland
+2611300520,Aetna,Aetna,MI,Michigan,township,FALSE,26113,Missaukee
+2611309080,Bloomfield,Bloomfield,MI,Michigan,township,FALSE,26113,Missaukee
+2611312200,Butterfield,Butterfield,MI,Michigan,township,FALSE,26113,Missaukee
+2611312440,Caldwell,Caldwell,MI,Michigan,township,FALSE,26113,Missaukee
+2611315900,Clam Union,Clam Union,MI,Michigan,township,FALSE,26113,Missaukee
+2611326200,Enterprise,Enterprise,MI,Michigan,township,FALSE,26113,Missaukee
+2611329440,Forest,Forest,MI,Michigan,township,FALSE,26113,Missaukee
+2611338620,Holland,Holland,MI,Michigan,township,FALSE,26113,Missaukee
+2611344380,Lake,Lake,MI,Michigan,township,FALSE,26113,Missaukee
+2611359280,Norwich,Norwich,MI,Michigan,township,FALSE,26113,Missaukee
+2611364460,Pioneer,Pioneer,MI,Michigan,township,FALSE,26113,Missaukee
+2611367840,Reeder,Reeder,MI,Michigan,township,FALSE,26113,Missaukee
+2611368280,Richland,Richland,MI,Michigan,township,FALSE,26113,Missaukee
+2611368820,Riverside,Riverside,MI,Michigan,township,FALSE,26113,Missaukee
+2611385560,West Branch,West Branch,MI,Michigan,township,FALSE,26113,Missaukee
+2611503680,Ash,Ash,MI,Michigan,township,FALSE,26115,Monroe
+2611506740,Bedford,Bedford,MI,Michigan,township,FALSE,26115,Monroe
+2611507720,Berlin,Berlin,MI,Michigan,township,FALSE,26115,Monroe
+2611523400,Dundee,Dundee,MI,Michigan,township,FALSE,26115,Monroe
+2611526320,Erie,Erie,MI,Michigan,township,FALSE,26115,Monroe
+2611526880,Exeter,Exeter,MI,Michigan,township,FALSE,26115,Monroe
+2611530820,Frenchtown,Frenchtown,MI,Michigan,township,FALSE,26115,Monroe
+2611540260,Ida,Ida,MI,Michigan,township,FALSE,26115,Monroe
+2611546260,La Salle,La Salle,MI,Michigan,township,FALSE,26115,Monroe
+2611549180,London,London,MI,Michigan,township,FALSE,26115,Monroe
+2611553900,Milan,Milan,MI,Michigan,township,FALSE,26115,Monroe
+2611555040,Monroe,Monroe,MI,Michigan,township,FALSE,26115,Monroe
+2611566900,Raisinville,Raisinville,MI,Michigan,township,FALSE,26115,Monroe
+2611577140,Summerfield,Summerfield,MI,Michigan,township,FALSE,26115,Monroe
+2611586740,Whiteford,Whiteford,MI,Michigan,township,FALSE,26115,Monroe
+2611707200,Belvidere,Belvidere,MI,Michigan,township,FALSE,26117,Montcalm
+2611709040,Bloomer,Bloomer,MI,Michigan,township,FALSE,26117,Montcalm
+2611712120,Bushnell,Bushnell,MI,Michigan,township,FALSE,26117,Montcalm
+2611714000,Cato,Cato,MI,Michigan,township,FALSE,26117,Montcalm
+2611719080,Crystal,Crystal,MI,Michigan,township,FALSE,26117,Montcalm
+2611719920,Day,Day,MI,Michigan,township,FALSE,26117,Montcalm
+2611722760,Douglass,Douglass,MI,Michigan,township,FALSE,26117,Montcalm
+2611726520,Eureka,Eureka,MI,Michigan,township,FALSE,26117,Montcalm
+2611726720,Evergreen,Evergreen,MI,Michigan,township,FALSE,26117,Montcalm
+2611727180,Fairplain,Fairplain,MI,Michigan,township,FALSE,26117,Montcalm
+2611727900,Ferris,Ferris,MI,Michigan,township,FALSE,26117,Montcalm
+2611738840,Home,Home,MI,Michigan,township,FALSE,26117,Montcalm
+2611751340,Maple Valley,Maple Valley,MI,Michigan,township,FALSE,26117,Montcalm
+2611755140,Montcalm,Montcalm,MI,Michigan,township,FALSE,26117,Montcalm
+2611764040,Pierson,Pierson,MI,Michigan,township,FALSE,26117,Montcalm
+2611764200,Pine,Pine,MI,Michigan,township,FALSE,26117,Montcalm
+2611768120,Reynolds,Reynolds,MI,Michigan,township,FALSE,26117,Montcalm
+2611768300,Richland,Richland,MI,Michigan,township,FALSE,26117,Montcalm
+2611773840,Sidney,Sidney,MI,Michigan,township,FALSE,26117,Montcalm
+2611787880,Winfield,Winfield,MI,Michigan,township,FALSE,26117,Montcalm
+2611900940,Albert,Albert,MI,Michigan,township,FALSE,26119,Montmorency
+2611904580,Avery,Avery,MI,Michigan,township,FALSE,26119,Montmorency
+2611910660,Briley,Briley,MI,Michigan,township,FALSE,26119,Montmorency
+2611938400,Hillman,Hillman,MI,Michigan,township,FALSE,26119,Montmorency
+2611949480,Loud,Loud,MI,Michigan,township,FALSE,26119,Montmorency
+2611955240,Montmorency,Montmorency,MI,Michigan,township,FALSE,26119,Montmorency
+2611970380,Rust,Rust,MI,Michigan,township,FALSE,26119,Montmorency
+2611982420,Vienna,Vienna,MI,Michigan,township,FALSE,26119,Montmorency
+2612109340,Blue Lake,Blue Lake,MI,Michigan,township,FALSE,26121,Muskegon
+2612113840,Casnovia,Casnovia,MI,Michigan,township,FALSE,26121,Muskegon
+2612114100,Cedar Creek,Cedar Creek,MI,Michigan,township,FALSE,26121,Muskegon
+2612119660,Dalton,Dalton,MI,Michigan,township,FALSE,26121,Muskegon
+2612125080,Egelston,Egelston,MI,Michigan,township,FALSE,26121,Muskegon
+2612130980,Fruitland,Fruitland,MI,Michigan,township,FALSE,26121,Muskegon
+2612131020,Fruitport,Fruitport,MI,Michigan,township,FALSE,26121,Muskegon
+2612138820,Holton,Holton,MI,Michigan,township,FALSE,26121,Muskegon
+2612145160,Laketon,Laketon,MI,Michigan,township,FALSE,26121,Muskegon
+2612155120,Montague,Montague,MI,Michigan,township,FALSE,26121,Muskegon
+2612155440,Moorland,Moorland,MI,Michigan,township,FALSE,26121,Muskegon
+2612156340,Muskegon,Muskegon,MI,Michigan,township,FALSE,26121,Muskegon
+2612167300,Ravenna,Ravenna,MI,Michigan,township,FALSE,26121,Muskegon
+2612177100,Sullivan,Sullivan,MI,Michigan,township,FALSE,26121,Muskegon
+2612186800,Whitehall,Whitehall,MI,Michigan,township,FALSE,26121,Muskegon
+2612186980,White River,White River,MI,Michigan,township,FALSE,26121,Muskegon
+2612303700,Ashland,Ashland,MI,Michigan,township,FALSE,26123,Newaygo
+2612305620,Barton,Barton,MI,Michigan,township,FALSE,26123,Newaygo
+2612306580,Beaver,Beaver,MI,Michigan,township,FALSE,26123,Newaygo
+2612308280,Big Prairie,Big Prairie,MI,Michigan,township,FALSE,26123,Newaygo
+2612310500,Bridgeton,Bridgeton,MI,Michigan,township,FALSE,26123,Newaygo
+2612311060,Brooks,Brooks,MI,Michigan,township,FALSE,26123,Newaygo
+2612318980,Croton,Croton,MI,Michigan,township,FALSE,26123,Newaygo
+2612319960,Dayton,Dayton,MI,Michigan,township,FALSE,26123,Newaygo
+2612321700,Denver,Denver,MI,Michigan,township,FALSE,26123,Newaygo
+2612326160,Ensley,Ensley,MI,Michigan,township,FALSE,26123,Newaygo
+2612326700,Everett,Everett,MI,Michigan,township,FALSE,26123,Newaygo
+2612331640,Garfield,Garfield,MI,Michigan,township,FALSE,26123,Newaygo
+2612333000,Goodwell,Goodwell,MI,Michigan,township,FALSE,26123,Newaygo
+2612334380,Grant,Grant,MI,Michigan,township,FALSE,26123,Newaygo
+2612338860,Home,Home,MI,Michigan,township,FALSE,26123,Newaygo
+2612347440,Lilley,Lilley,MI,Michigan,township,FALSE,26123,Newaygo
+2612347700,Lincoln,Lincoln,MI,Michigan,township,FALSE,26123,Newaygo
+2612353160,Merrill,Merrill,MI,Michigan,township,FALSE,26123,Newaygo
+2612355060,Monroe,Monroe,MI,Michigan,township,FALSE,26123,Newaygo
+2612359300,Norwich,Norwich,MI,Michigan,township,FALSE,26123,Newaygo
+2612373120,Sheridan,Sheridan,MI,Michigan,township,FALSE,26123,Newaygo
+2612373260,Sherman,Sherman,MI,Michigan,township,FALSE,26123,Newaygo
+2612380680,Troy,Troy,MI,Michigan,township,FALSE,26123,Newaygo
+2612387200,Wilcox,Wilcox,MI,Michigan,township,FALSE,26123,Newaygo
+2612500400,Addison,Addison,MI,Michigan,township,FALSE,26125,Oakland
+2612509110,Bloomfield,Bloomfield,MI,Michigan,township,FALSE,26125,Oakland
+2612510040,Brandon,Brandon,MI,Michigan,township,FALSE,26125,Oakland
+2612517640,Commerce,Commerce,MI,Michigan,township,FALSE,26125,Oakland
+2612535640,Groveland,Groveland,MI,Michigan,township,FALSE,26125,Oakland
+2612538080,Highland,Highland,MI,Michigan,township,FALSE,26125,Oakland
+2612538720,Holly,Holly,MI,Michigan,township,FALSE,26125,Oakland
+2612540400,Independence,Independence,MI,Michigan,township,FALSE,26125,Oakland
+2612549820,Lyon,Lyon,MI,Michigan,township,FALSE,26125,Oakland
+2612553980,Milford,Milford,MI,Michigan,township,FALSE,26125,Oakland
+2612559460,Novi,Novi,MI,Michigan,township,FALSE,26125,Oakland
+2612559820,Oakland,Oakland,MI,Michigan,township,FALSE,26125,Oakland
+2612561100,Orion,Orion,MI,Michigan,township,FALSE,26125,Oakland
+2612562040,Oxford,Oxford,MI,Michigan,township,FALSE,26125,Oakland
+2612569580,Rose,Rose,MI,Michigan,township,FALSE,26125,Oakland
+2612570060,Royal Oak,Royal Oak,MI,Michigan,township,FALSE,26125,Oakland
+2612574920,Southfield,Southfield,MI,Michigan,township,FALSE,26125,Oakland
+2612575760,Springfield,Springfield,MI,Michigan,township,FALSE,26125,Oakland
+2612584240,Waterford,Waterford,MI,Michigan,township,FALSE,26125,Oakland
+2612585480,West Bloomfield,West Bloomfield,MI,Michigan,township,FALSE,26125,Oakland
+2612586860,White Lake,White Lake,MI,Michigan,township,FALSE,26125,Oakland
+2612707300,Benona,Benona,MI,Michigan,township,FALSE,26127,Oceana
+2612716200,Claybanks,Claybanks,MI,Michigan,township,FALSE,26127,Oceana
+2612717180,Colfax,Colfax,MI,Michigan,township,FALSE,26127,Oceana
+2612719100,Crystal,Crystal,MI,Michigan,township,FALSE,26127,Oceana
+2612725200,Elbridge,Elbridge,MI,Michigan,township,FALSE,26127,Oceana
+2612727940,Ferry,Ferry,MI,Michigan,township,FALSE,26127,Oceana
+2612732780,Golden,Golden,MI,Michigan,township,FALSE,26127,Oceana
+2612734400,Grant,Grant,MI,Michigan,township,FALSE,26127,Oceana
+2612735160,Greenwood,Greenwood,MI,Michigan,township,FALSE,26127,Oceana
+2612736940,Hart,Hart,MI,Michigan,township,FALSE,26127,Oceana
+2612746560,Leavitt,Leavitt,MI,Michigan,township,FALSE,26127,Oceana
+2612757300,Newfield,Newfield,MI,Michigan,township,FALSE,26127,Oceana
+2612761780,Otto,Otto,MI,Michigan,township,FALSE,26127,Oceana
+2612763560,Pentwater,Pentwater,MI,Michigan,township,FALSE,26127,Oceana
+2612772860,Shelby,Shelby,MI,Michigan,township,FALSE,26127,Oceana
+2612785040,Weare,Weare,MI,Michigan,township,FALSE,26127,Oceana
+2612915740,Churchill,Churchill,MI,Michigan,township,FALSE,26129,Ogemaw
+2612919260,Cumming,Cumming,MI,Michigan,township,FALSE,26129,Ogemaw
+2612925020,Edwards,Edwards,MI,Michigan,township,FALSE,26129,Ogemaw
+2612929860,Foster,Foster,MI,Michigan,township,FALSE,26129,Ogemaw
+2612932860,Goodar,Goodar,MI,Michigan,township,FALSE,26129,Ogemaw
+2612938300,Hill,Hill,MI,Michigan,township,FALSE,26129,Ogemaw
+2612939320,Horton,Horton,MI,Michigan,township,FALSE,26129,Ogemaw
+2612943640,Klacking,Klacking,MI,Michigan,township,FALSE,26129,Ogemaw
+2612949160,Logan,Logan,MI,Michigan,township,FALSE,26129,Ogemaw
+2612954340,Mills,Mills,MI,Michigan,township,FALSE,26129,Ogemaw
+2612960300,Ogemaw,Ogemaw,MI,Michigan,township,FALSE,26129,Ogemaw
+2612968320,Richland,Richland,MI,Michigan,township,FALSE,26129,Ogemaw
+2612969600,Rose,Rose,MI,Michigan,township,FALSE,26129,Ogemaw
+2612985600,West Branch,West Branch,MI,Michigan,township,FALSE,26129,Ogemaw
+2613107640,Bergland,Bergland,MI,Michigan,township,FALSE,26131,Ontonagon
+2613109460,Bohemia,Bohemia,MI,Michigan,township,FALSE,26131,Ontonagon
+2613113520,Carp Lake,Carp Lake,MI,Michigan,township,FALSE,26131,Ontonagon
+2613135000,Greenland,Greenland,MI,Michigan,township,FALSE,26131,Ontonagon
+2613135960,Haight,Haight,MI,Michigan,township,FALSE,26131,Ontonagon
+2613140760,Interior,Interior,MI,Michigan,township,FALSE,26131,Ontonagon
+2613150460,McMillan,McMillan,MI,Michigan,township,FALSE,26131,Ontonagon
+2613152320,Matchwood,Matchwood,MI,Michigan,township,FALSE,26131,Ontonagon
+2613160880,Ontonagon,Ontonagon,MI,Michigan,township,FALSE,26131,Ontonagon
+2613169140,Rockland,Rockland,MI,Michigan,township,FALSE,26131,Ontonagon
+2613176180,Stannard,Stannard,MI,Michigan,township,FALSE,26131,Ontonagon
+2613311680,Burdell,Burdell,MI,Michigan,township,FALSE,26133,Osceola
+2613314040,Cedar,Cedar,MI,Michigan,township,FALSE,26133,Osceola
+2613326660,Evart,Evart,MI,Michigan,township,FALSE,26133,Osceola
+2613337060,Hartwick,Hartwick,MI,Michigan,township,FALSE,26133,Osceola
+2613337840,Hersey,Hersey,MI,Michigan,township,FALSE,26133,Osceola
+2613338100,Highland,Highland,MI,Michigan,township,FALSE,26133,Osceola
+2613347120,Le Roy,Le Roy,MI,Michigan,township,FALSE,26133,Osceola
+2613347720,Lincoln,Lincoln,MI,Michigan,township,FALSE,26133,Osceola
+2613351680,Marion,Marion,MI,Michigan,township,FALSE,26133,Osceola
+2613353660,Middle Branch,Middle Branch,MI,Michigan,township,FALSE,26133,Osceola
+2613361080,Orient,Orient,MI,Michigan,township,FALSE,26133,Osceola
+2613361280,Osceola,Osceola,MI,Michigan,township,FALSE,26133,Osceola
+2613368440,Richmond,Richmond,MI,Michigan,township,FALSE,26133,Osceola
+2613369760,Rose Lake,Rose Lake,MI,Michigan,township,FALSE,26133,Osceola
+2613373280,Sherman,Sherman,MI,Michigan,township,FALSE,26133,Osceola
+2613377760,Sylvan,Sylvan,MI,Michigan,township,FALSE,26133,Osceola
+2613508220,Big Creek,Big Creek,MI,Michigan,township,FALSE,26135,Oscoda
+2613516540,Clinton,Clinton,MI,Michigan,township,FALSE,26135,Oscoda
+2613517600,Comins,Comins,MI,Michigan,township,FALSE,26135,Oscoda
+2613525500,Elmer,Elmer,MI,Michigan,township,FALSE,26135,Oscoda
+2613535200,Greenwood,Greenwood,MI,Michigan,township,FALSE,26135,Oscoda
+2613553120,Mentor,Mentor,MI,Michigan,township,FALSE,26135,Oscoda
+2613704780,Bagley,Bagley,MI,Michigan,township,FALSE,26137,Otsego
+2613714840,Charlton,Charlton,MI,Michigan,township,FALSE,26137,Otsego
+2613715280,Chester,Chester,MI,Michigan,township,FALSE,26137,Otsego
+2613718320,Corwith,Corwith,MI,Michigan,township,FALSE,26137,Otsego
+2613722840,Dover,Dover,MI,Michigan,township,FALSE,26137,Otsego
+2613725620,Elmira,Elmira,MI,Michigan,township,FALSE,26137,Otsego
+2613737360,Hayes,Hayes,MI,Michigan,township,FALSE,26137,Otsego
+2613748140,Livingston,Livingston,MI,Michigan,township,FALSE,26137,Otsego
+2613761680,Otsego Lake,Otsego Lake,MI,Michigan,township,FALSE,26137,Otsego
+2613901360,Allendale,Allendale,MI,Michigan,township,FALSE,26139,Ottawa
+2613908940,Blendon,Blendon,MI,Michigan,township,FALSE,26139,Ottawa
+2613915300,Chester,Chester,MI,Michigan,township,FALSE,26139,Ottawa
+2613918800,Crockery,Crockery,MI,Michigan,township,FALSE,26139,Ottawa
+2613931880,Georgetown,Georgetown,MI,Michigan,township,FALSE,26139,Ottawa
+2613933360,Grand Haven,Grand Haven,MI,Michigan,township,FALSE,26139,Ottawa
+2613938660,Holland,Holland,MI,Michigan,township,FALSE,26139,Ottawa
+2613941520,Jamestown,Jamestown,MI,Michigan,township,FALSE,26139,Ottawa
+2613960460,Olive,Olive,MI,Michigan,township,FALSE,26139,Ottawa
+2613962460,Park,Park,MI,Michigan,township,FALSE,26139,Ottawa
+2613965320,Polkton,Polkton,MI,Michigan,township,FALSE,26139,Ottawa
+2613965940,Port Sheldon,Port Sheldon,MI,Michigan,township,FALSE,26139,Ottawa
+2613969000,Robinson,Robinson,MI,Michigan,township,FALSE,26139,Ottawa
+2613975840,Spring Lake,Spring Lake,MI,Michigan,township,FALSE,26139,Ottawa
+2613977980,Tallmadge,Tallmadge,MI,Michigan,township,FALSE,26139,Ottawa
+2613988820,Wright,Wright,MI,Michigan,township,FALSE,26139,Ottawa
+2613989280,Zeeland,Zeeland,MI,Michigan,township,FALSE,26139,Ottawa
+2614101480,Allis,Allis,MI,Michigan,township,FALSE,26141,Presque Isle
+2614106400,Bearinger,Bearinger,MI,Michigan,township,FALSE,26141,Presque Isle
+2614106920,Belknap,Belknap,MI,Michigan,township,FALSE,26141,Presque Isle
+2614108700,Bismarck,Bismarck,MI,Michigan,township,FALSE,26141,Presque Isle
+2614113740,Case,Case,MI,Michigan,township,FALSE,26141,Presque Isle
+2614143900,Krakow,Krakow,MI,Michigan,township,FALSE,26141,Presque Isle
+2614153440,Metz,Metz,MI,Michigan,township,FALSE,26141,Presque Isle
+2614154860,Moltke,Moltke,MI,Michigan,township,FALSE,26141,Presque Isle
+2614157940,North Allis,North Allis,MI,Michigan,township,FALSE,26141,Presque Isle
+2614160160,Ocqueoc,Ocqueoc,MI,Michigan,township,FALSE,26141,Presque Isle
+2614166020,Posen,Posen,MI,Michigan,township,FALSE,26141,Presque Isle
+2614166340,Presque Isle,Presque Isle,MI,Michigan,township,FALSE,26141,Presque Isle
+2614166460,Pulawski,Pulawski,MI,Michigan,township,FALSE,26141,Presque Isle
+2614169240,Rogers,Rogers,MI,Michigan,township,FALSE,26141,Presque Isle
+2614304320,Au Sable,Au Sable,MI,Michigan,township,FALSE,26143,Roscommon
+2614304720,Backus,Backus,MI,Michigan,township,FALSE,26143,Roscommon
+2614321640,Denton,Denton,MI,Michigan,township,FALSE,26143,Roscommon
+2614331960,Gerrish,Gerrish,MI,Michigan,township,FALSE,26143,Roscommon
+2614338020,Higgins,Higgins,MI,Michigan,township,FALSE,26143,Roscommon
+2614344400,Lake,Lake,MI,Michigan,township,FALSE,26143,Roscommon
+2614349840,Lyon,Lyon,MI,Michigan,township,FALSE,26143,Roscommon
+2614351780,Markey,Markey,MI,Michigan,township,FALSE,26143,Roscommon
+2614356980,Nester,Nester,MI,Michigan,township,FALSE,26143,Roscommon
+2614368200,Richfield,Richfield,MI,Michigan,township,FALSE,26143,Roscommon
+2614369560,Roscommon,Roscommon,MI,Michigan,township,FALSE,26143,Roscommon
+2614500920,Albee,Albee,MI,Michigan,township,FALSE,26145,Saginaw
+2614508560,Birch Run,Birch Run,MI,Michigan,township,FALSE,26145,Saginaw
+2614509400,Blumfield,Blumfield,MI,Michigan,township,FALSE,26145,Saginaw
+2614509940,Brady,Brady,MI,Michigan,township,FALSE,26145,Saginaw
+2614510100,Brant,Brant,MI,Michigan,township,FALSE,26145,Saginaw
+2614510460,Bridgeport,Bridgeport,MI,Michigan,township,FALSE,26145,Saginaw
+2614511560,Buena Vista,Buena Vista,MI,Michigan,township,FALSE,26145,Saginaw
+2614513540,Carrollton,Carrollton,MI,Michigan,township,FALSE,26145,Saginaw
+2614514660,Chapin,Chapin,MI,Michigan,township,FALSE,26145,Saginaw
+2614515160,Chesaning,Chesaning,MI,Michigan,township,FALSE,26145,Saginaw
+2614530220,Frankenmuth,Frankenmuth,MI,Michigan,township,FALSE,26145,Saginaw
+2614530720,Fremont,Fremont,MI,Michigan,township,FALSE,26145,Saginaw
+2614541480,James,James,MI,Michigan,township,FALSE,26145,Saginaw
+2614541900,Jonesfield,Jonesfield,MI,Michigan,township,FALSE,26145,Saginaw
+2614543800,Kochville,Kochville,MI,Michigan,township,FALSE,26145,Saginaw
+2614544560,Lakefield,Lakefield,MI,Michigan,township,FALSE,26145,Saginaw
+2614551060,Maple Grove,Maple Grove,MI,Michigan,township,FALSE,26145,Saginaw
+2614551700,Marion,Marion,MI,Michigan,township,FALSE,26145,Saginaw
+2614568340,Richland,Richland,MI,Michigan,township,FALSE,26145,Saginaw
+2614570540,Saginaw,Saginaw,MI,Michigan,township,FALSE,26145,Saginaw
+2614570660,St. Charles,St. Charles,MI,Michigan,township,FALSE,26145,Saginaw
+2614575480,Spaulding,Spaulding,MI,Michigan,township,FALSE,26145,Saginaw
+2614577660,Swan Creek,Swan Creek,MI,Michigan,township,FALSE,26145,Saginaw
+2614579100,Taymouth,Taymouth,MI,Michigan,township,FALSE,26145,Saginaw
+2614579520,Thomas,Thomas,MI,Michigan,township,FALSE,26145,Saginaw
+2614579840,Tittabawassee,Tittabawassee,MI,Michigan,township,FALSE,26145,Saginaw
+2614589340,Zilwaukee,Zilwaukee,MI,Michigan,township,FALSE,26145,Saginaw
+2614707760,Berlin,Berlin,MI,Michigan,township,FALSE,26147,St. Clair
+2614710820,Brockway,Brockway,MI,Michigan,township,FALSE,26147,St. Clair
+2614712020,Burtchville,Burtchville,MI,Michigan,township,FALSE,26147,St. Clair
+2614713720,Casco,Casco,MI,Michigan,township,FALSE,26147,St. Clair
+2614715540,China,China,MI,Michigan,township,FALSE,26147,St. Clair
+2614716180,Clay,Clay,MI,Michigan,township,FALSE,26147,St. Clair
+2614716760,Clyde,Clyde,MI,Michigan,township,FALSE,26147,St. Clair
+2614717520,Columbus,Columbus,MI,Michigan,township,FALSE,26147,St. Clair
+2614718400,Cottrellville,Cottrellville,MI,Michigan,township,FALSE,26147,St. Clair
+2614723820,East China,East China,MI,Michigan,township,FALSE,26147,St. Clair
+2614725960,Emmett,Emmett,MI,Michigan,township,FALSE,26147,St. Clair
+2614729760,Fort Gratiot,Fort Gratiot,MI,Michigan,township,FALSE,26147,St. Clair
+2614734420,Grant,Grant,MI,Michigan,township,FALSE,26147,St. Clair
+2614735220,Greenwood,Greenwood,MI,Michigan,township,FALSE,26147,St. Clair
+2614740920,Ira,Ira,MI,Michigan,township,FALSE,26147,St. Clair
+2614742740,Kenockee,Kenockee,MI,Michigan,township,FALSE,26147,St. Clair
+2614743160,Kimball,Kimball,MI,Michigan,township,FALSE,26147,St. Clair
+2614749800,Lynn,Lynn,MI,Michigan,township,FALSE,26147,St. Clair
+2614756380,Mussey,Mussey,MI,Michigan,township,FALSE,26147,St. Clair
+2614765840,Port Huron,Port Huron,MI,Michigan,township,FALSE,26147,St. Clair
+2614768620,Riley,Riley,MI,Michigan,township,FALSE,26147,St. Clair
+2614770700,St. Clair,St. Clair,MI,Michigan,township,FALSE,26147,St. Clair
+2614782900,Wales,Wales,MI,Michigan,township,FALSE,26147,St. Clair
+2614911940,Burr Oak,Burr Oak,MI,Michigan,township,FALSE,26149,St. Joseph
+2614917370,Colon,Colon,MI,Michigan,township,FALSE,26149,St. Joseph
+2614917860,Constantine,Constantine,MI,Michigan,township,FALSE,26149,St. Joseph
+2614926920,Fabius,Fabius,MI,Michigan,township,FALSE,26149,St. Joseph
+2614927540,Fawn River,Fawn River,MI,Michigan,township,FALSE,26149,St. Joseph
+2614929060,Florence,Florence,MI,Michigan,township,FALSE,26149,St. Joseph
+2614929140,Flowerfield,Flowerfield,MI,Michigan,township,FALSE,26149,St. Joseph
+2614947020,Leonidas,Leonidas,MI,Michigan,township,FALSE,26149,St. Joseph
+2614949060,Lockport,Lockport,MI,Michigan,township,FALSE,26149,St. Joseph
+2614953000,Mendon,Mendon,MI,Michigan,township,FALSE,26149,St. Joseph
+2614955780,Mottville,Mottville,MI,Michigan,township,FALSE,26149,St. Joseph
+2614959400,Nottawa,Nottawa,MI,Michigan,township,FALSE,26149,St. Joseph
+2614962480,Park,Park,MI,Michigan,township,FALSE,26149,St. Joseph
+2614973300,Sherman,Sherman,MI,Michigan,township,FALSE,26149,St. Joseph
+2614976980,Sturgis,Sturgis,MI,Michigan,township,FALSE,26149,St. Joseph
+2614986940,White Pigeon,White Pigeon,MI,Michigan,township,FALSE,26149,St. Joseph
+2615103460,Argyle,Argyle,MI,Michigan,township,FALSE,26151,Sanilac
+2615104400,Austin,Austin,MI,Michigan,township,FALSE,26151,Sanilac
+2615110420,Bridgehampton,Bridgehampton,MI,Michigan,township,FALSE,26151,Sanilac
+2615111540,Buel,Buel,MI,Michigan,township,FALSE,26151,Sanilac
+2615119460,Custer,Custer,MI,Michigan,township,FALSE,26151,Sanilac
+2615121380,Delaware,Delaware,MI,Michigan,township,FALSE,26151,Sanilac
+2615125280,Elk,Elk,MI,Michigan,township,FALSE,26151,Sanilac
+2615125540,Elmer,Elmer,MI,Michigan,township,FALSE,26151,Sanilac
+2615126740,Evergreen,Evergreen,MI,Michigan,township,FALSE,26151,Sanilac
+2615129240,Flynn,Flynn,MI,Michigan,township,FALSE,26151,Sanilac
+2615129500,Forester,Forester,MI,Michigan,township,FALSE,26151,Sanilac
+2615130740,Fremont,Fremont,MI,Michigan,township,FALSE,26151,Sanilac
+2615135020,Greenleaf,Greenleaf,MI,Michigan,township,FALSE,26151,Sanilac
+2615145460,Lamotte,Lamotte,MI,Michigan,township,FALSE,26151,Sanilac
+2615147300,Lexington,Lexington,MI,Michigan,township,FALSE,26151,Sanilac
+2615151380,Maple Valley,Maple Valley,MI,Michigan,township,FALSE,26151,Sanilac
+2615151720,Marion,Marion,MI,Michigan,township,FALSE,26151,Sanilac
+2615151840,Marlette,Marlette,MI,Michigan,township,FALSE,26151,Sanilac
+2615154540,Minden,Minden,MI,Michigan,township,FALSE,26151,Sanilac
+2615155320,Moore,Moore,MI,Michigan,township,FALSE,26151,Sanilac
+2615171580,Sanilac,Sanilac,MI,Michigan,township,FALSE,26151,Sanilac
+2615175500,Speaker,Speaker,MI,Michigan,township,FALSE,26151,Sanilac
+2615184140,Washington,Washington,MI,Michigan,township,FALSE,26151,Sanilac
+2615184440,Watertown,Watertown,MI,Michigan,township,FALSE,26151,Sanilac
+2615186580,Wheatland,Wheatland,MI,Michigan,township,FALSE,26151,Sanilac
+2615188760,Worth,Worth,MI,Michigan,township,FALSE,26151,Sanilac
+2615322960,Doyle,Doyle,MI,Michigan,township,FALSE,26153,Schoolcraft
+2615331940,Germfask,Germfask,MI,Michigan,township,FALSE,26153,Schoolcraft
+2615337940,Hiawatha,Hiawatha,MI,Michigan,township,FALSE,26153,Schoolcraft
+2615340840,Inwood,Inwood,MI,Michigan,township,FALSE,26153,Schoolcraft
+2615350780,Manistique,Manistique,MI,Michigan,township,FALSE,26153,Schoolcraft
+2615356060,Mueller,Mueller,MI,Michigan,township,FALSE,26153,Schoolcraft
+2615372500,Seney,Seney,MI,Michigan,township,FALSE,26153,Schoolcraft
+2615379580,Thompson,Thompson,MI,Michigan,township,FALSE,26153,Schoolcraft
+2615503120,Antrim,Antrim,MI,Michigan,township,FALSE,26155,Shiawassee
+2615507280,Bennington,Bennington,MI,Michigan,township,FALSE,26155,Shiawassee
+2615511880,Burns,Burns,MI,Michigan,township,FALSE,26155,Shiawassee
+2615512520,Caledonia,Caledonia,MI,Michigan,township,FALSE,26155,Shiawassee
+2615527040,Fairfield,Fairfield,MI,Michigan,township,FALSE,26155,Shiawassee
+2615537440,Hazelton,Hazelton,MI,Michigan,township,FALSE,26155,Shiawassee
+2615553680,Middlebury,Middlebury,MI,Michigan,township,FALSE,26155,Shiawassee
+2615557400,New Haven,New Haven,MI,Michigan,township,FALSE,26155,Shiawassee
+2615561960,Owosso,Owosso,MI,Michigan,township,FALSE,26155,Shiawassee
+2615563720,Perry,Perry,MI,Michigan,township,FALSE,26155,Shiawassee
+2615570260,Rush,Rush,MI,Michigan,township,FALSE,26155,Shiawassee
+2615571960,Sciota,Sciota,MI,Michigan,township,FALSE,26155,Shiawassee
+2615573520,Shiawassee,Shiawassee,MI,Michigan,township,FALSE,26155,Shiawassee
+2615581880,Venice,Venice,MI,Michigan,township,FALSE,26155,Shiawassee
+2615582040,Vernon,Vernon,MI,Michigan,township,FALSE,26155,Shiawassee
+2615588400,Woodhull,Woodhull,MI,Michigan,township,FALSE,26155,Shiawassee
+2615700720,Akron,Akron,MI,Michigan,township,FALSE,26157,Tuscola
+2615701620,Almer,Almer,MI,Michigan,township,FALSE,26157,Tuscola
+2615703220,Arbela,Arbela,MI,Michigan,township,FALSE,26157,Tuscola
+2615717420,Columbia,Columbia,MI,Michigan,township,FALSE,26157,Tuscola
+2615719980,Dayton,Dayton,MI,Michigan,township,FALSE,26157,Tuscola
+2615721600,Denmark,Denmark,MI,Michigan,township,FALSE,26157,Tuscola
+2615725300,Elkland,Elkland,MI,Michigan,township,FALSE,26157,Tuscola
+2615725380,Ellington,Ellington,MI,Michigan,township,FALSE,26157,Tuscola
+2615725720,Elmwood,Elmwood,MI,Michigan,township,FALSE,26157,Tuscola
+2615727100,Fairgrove,Fairgrove,MI,Michigan,township,FALSE,26157,Tuscola
+2615730760,Fremont,Fremont,MI,Michigan,township,FALSE,26157,Tuscola
+2615732160,Gilford,Gilford,MI,Michigan,township,FALSE,26157,Tuscola
+2615740440,Indianfields,Indianfields,MI,Michigan,township,FALSE,26157,Tuscola
+2615742140,Juniata,Juniata,MI,Michigan,township,FALSE,26157,Tuscola
+2615743400,Kingston,Kingston,MI,Michigan,township,FALSE,26157,Tuscola
+2615743880,Koylton,Koylton,MI,Michigan,township,FALSE,26157,Tuscola
+2615754240,Millington,Millington,MI,Michigan,township,FALSE,26157,Tuscola
+2615759420,Novesta,Novesta,MI,Michigan,township,FALSE,26157,Tuscola
+2615780940,Tuscola,Tuscola,MI,Michigan,township,FALSE,26157,Tuscola
+2615781860,Vassar,Vassar,MI,Michigan,township,FALSE,26157,Tuscola
+2615784460,Watertown,Watertown,MI,Michigan,township,FALSE,26157,Tuscola
+2615785280,Wells,Wells,MI,Michigan,township,FALSE,26157,Tuscola
+2615788080,Wisner,Wisner,MI,Michigan,township,FALSE,26157,Tuscola
+2615901600,Almena,Almena,MI,Michigan,township,FALSE,26159,Van Buren
+2615903140,Antwerp,Antwerp,MI,Michigan,township,FALSE,26159,Van Buren
+2615903500,Arlington,Arlington,MI,Michigan,township,FALSE,26159,Van Buren
+2615905160,Bangor,Bangor,MI,Michigan,township,FALSE,26159,Van Buren
+2615909240,Bloomingdale,Bloomingdale,MI,Michigan,township,FALSE,26159,Van Buren
+2615917440,Columbia,Columbia,MI,Michigan,township,FALSE,26159,Van Buren
+2615918560,Covert,Covert,MI,Michigan,township,FALSE,26159,Van Buren
+2615921060,Decatur,Decatur,MI,Michigan,township,FALSE,26159,Van Buren
+2615931840,Geneva,Geneva,MI,Michigan,township,FALSE,26159,Van Buren
+2615936180,Hamilton,Hamilton,MI,Michigan,township,FALSE,26159,Van Buren
+2615936980,Hartford,Hartford,MI,Michigan,township,FALSE,26159,Van Buren
+2615942500,Keeler,Keeler,MI,Michigan,township,FALSE,26159,Van Buren
+2615946460,Lawrence,Lawrence,MI,Michigan,township,FALSE,26159,Van Buren
+2615963000,Paw Paw,Paw Paw,MI,Michigan,township,FALSE,26159,Van Buren
+2615964280,Pine Grove,Pine Grove,MI,Michigan,township,FALSE,26159,Van Buren
+2615965760,Porter,Porter,MI,Michigan,township,FALSE,26159,Van Buren
+2615975000,South Haven,South Haven,MI,Michigan,township,FALSE,26159,Van Buren
+2615984820,Waverly,Waverly,MI,Michigan,township,FALSE,26159,Van Buren
+2616103020,Ann Arbor,Ann Arbor,MI,Michigan,township,FALSE,26161,Washtenaw
+2616104180,Augusta,Augusta,MI,Michigan,township,FALSE,26161,Washtenaw
+2616110560,Bridgewater,Bridgewater,MI,Michigan,township,FALSE,26161,Washtenaw
+2616122180,Dexter,Dexter,MI,Michigan,township,FALSE,26161,Washtenaw
+2616130520,Freedom,Freedom,MI,Michigan,township,FALSE,26161,Washtenaw
+2616147460,Lima,Lima,MI,Michigan,township,FALSE,26161,Washtenaw
+2616149120,Lodi,Lodi,MI,Michigan,township,FALSE,26161,Washtenaw
+2616149780,Lyndon,Lyndon,MI,Michigan,township,FALSE,26161,Washtenaw
+2616150680,Manchester,Manchester,MI,Michigan,township,FALSE,26161,Washtenaw
+2616158280,Northfield,Northfield,MI,Michigan,township,FALSE,26161,Washtenaw
+2616164560,Pittsfield,Pittsfield,MI,Michigan,township,FALSE,26161,Washtenaw
+2616171130,Salem,Salem,MI,Michigan,township,FALSE,26161,Washtenaw
+2616171160,Saline,Saline,MI,Michigan,township,FALSE,26161,Washtenaw
+2616171940,Scio,Scio,MI,Michigan,township,FALSE,26161,Washtenaw
+2616172760,Sharon,Sharon,MI,Michigan,township,FALSE,26161,Washtenaw
+2616177560,Superior,Superior,MI,Michigan,township,FALSE,26161,Washtenaw
+2616177800,Sylvan,Sylvan,MI,Michigan,township,FALSE,26161,Washtenaw
+2616185100,Webster,Webster,MI,Michigan,township,FALSE,26161,Washtenaw
+2616189100,York,York,MI,Michigan,township,FALSE,26161,Washtenaw
+2616189160,Ypsilanti,Ypsilanti,MI,Michigan,township,FALSE,26161,Washtenaw
+2616311220,Brownstown,Brownstown,MI,Michigan,township,FALSE,26163,Wayne
+2616313120,Canton,Canton,MI,Michigan,township,FALSE,26163,Wayne
+2616335420,Grosse Ile,Grosse Ile,MI,Michigan,township,FALSE,26163,Wayne
+2616340040,Huron,Huron,MI,Michigan,township,FALSE,26163,Wayne
+2616359000,Northville,Northville,MI,Michigan,township,FALSE,26163,Wayne
+2616365080,Plymouth,Plymouth,MI,Michigan,township,FALSE,26163,Wayne
+2616367625,Redford,Redford,MI,Michigan,township,FALSE,26163,Wayne
+2616377360,Sumpter,Sumpter,MI,Michigan,township,FALSE,26163,Wayne
+2616381660,Van Buren,Van Buren,MI,Michigan,township,FALSE,26163,Wayne
+2616503060,Antioch,Antioch,MI,Michigan,township,FALSE,26165,Wexford
+2616509580,Boon,Boon,MI,Michigan,township,FALSE,26165,Wexford
+2616514120,Cedar Creek,Cedar Creek,MI,Michigan,township,FALSE,26165,Wexford
+2616515060,Cherry Grove,Cherry Grove,MI,Michigan,township,FALSE,26165,Wexford
+2616515860,Clam Lake,Clam Lake,MI,Michigan,township,FALSE,26165,Wexford
+2616517200,Colfax,Colfax,MI,Michigan,township,FALSE,26165,Wexford
+2616535240,Greenwood,Greenwood,MI,Michigan,township,FALSE,26165,Wexford
+2616536420,Hanover,Hanover,MI,Michigan,township,FALSE,26165,Wexford
+2616536600,Haring,Haring,MI,Michigan,township,FALSE,26165,Wexford
+2616537640,Henderson,Henderson,MI,Michigan,township,FALSE,26165,Wexford
+2616547380,Liberty,Liberty,MI,Michigan,township,FALSE,26165,Wexford
+2616572380,Selma,Selma,MI,Michigan,township,FALSE,26165,Wexford
+2616574220,Slagle,Slagle,MI,Michigan,township,FALSE,26165,Wexford
+2616574820,South Branch,South Branch,MI,Michigan,township,FALSE,26165,Wexford
+2616575940,Springville,Springville,MI,Michigan,township,FALSE,26165,Wexford
+2616586500,Wexford,Wexford,MI,Michigan,township,FALSE,26165,Wexford

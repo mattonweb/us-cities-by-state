@@ -1,0 +1,537 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2400125,Aberdeen,Aberdeen,MD,Maryland,city,TRUE,24025,Harford
+2400175,Aberdeen Proving Ground,Aberdeen Proving Ground,MD,Maryland,cdp,FALSE,24025,Harford
+2400200,Abingdon,Abingdon,MD,Maryland,cdp,FALSE,24025,Harford
+2400225,Accident,Accident,MD,Maryland,town,TRUE,24023,Garrett
+2400250,Accokeek,Accokeek,MD,Maryland,cdp,FALSE,24033,Prince George's
+2400350,Adamstown,Adamstown,MD,Maryland,cdp,FALSE,24021,Frederick
+2400400,Adelphi,Adelphi,MD,Maryland,cdp,FALSE,24033,Prince George's
+2400712,Algonquin,Algonquin,MD,Maryland,cdp,FALSE,24019,Dorchester
+2400800,Allen,Allen,MD,Maryland,cdp,FALSE,24045,Wicomico
+2401450,Andrews AFB,Andrews AFB,MD,Maryland,cdp,FALSE,24033,Prince George's
+2401600,Annapolis,Annapolis,MD,Maryland,city,TRUE,24003,Anne Arundel
+2401635,Annapolis Neck,Annapolis Neck,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2401750,Antietam,Antietam,MD,Maryland,cdp,FALSE,24043,Washington
+2401925,Aquasco,Aquasco,MD,Maryland,cdp,FALSE,24033,Prince George's
+2401975,Arbutus,Arbutus,MD,Maryland,cdp,FALSE,24005,Baltimore
+2402025,Arden on the Severn,Arden on the Severn,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2402275,Arnold,Arnold,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2402762,Ashton-Sandy Spring,Ashton-Sandy Spring,MD,Maryland,cdp,FALSE,24031,Montgomery
+2402825,Aspen Hill,Aspen Hill,MD,Maryland,cdp,FALSE,24031,Montgomery
+2403500,Baden,Baden,MD,Maryland,cdp,FALSE,24033,Prince George's
+2403514,Bagtown,Bagtown,MD,Maryland,cdp,FALSE,24043,Washington
+2403575,Bakersville,Bakersville,MD,Maryland,cdp,FALSE,24043,Washington
+2403800,Ballenger Creek,Ballenger Creek,MD,Maryland,cdp,FALSE,24021,Frederick
+2404000,Baltimore,Baltimore,MD,Maryland,city,TRUE,24510,Baltimore
+2404050,Baltimore Highlands,Baltimore Highlands,MD,Maryland,cdp,FALSE,24005,Baltimore
+2404250,Barclay,Barclay,MD,Maryland,town,TRUE,24035,Queen Anne's
+2404475,Barnesville,Barnesville,MD,Maryland,town,TRUE,24031,Montgomery
+2404525,Barrelville,Barrelville,MD,Maryland,cdp,FALSE,24001,Allegany
+2404625,Barton,Barton,MD,Maryland,town,TRUE,24001,Allegany
+2404650,Bartonsville,Bartonsville,MD,Maryland,cdp,FALSE,24021,Frederick
+2405250,Beaver Creek,Beaver Creek,MD,Maryland,cdp,FALSE,24043,Washington
+2405525,Bel Air,Bel Air,MD,Maryland,cdp,FALSE,24001,Allegany
+2405550,Bel Air,Bel Air,MD,Maryland,town,TRUE,24025,Harford
+2405825,Bel Air North,Bel Air North,MD,Maryland,cdp,FALSE,24025,Harford
+2405950,Bel Air South,Bel Air South,MD,Maryland,cdp,FALSE,24025,Harford
+2406400,Beltsville,Beltsville,MD,Maryland,cdp,FALSE,24033,Prince George's
+2406550,Benedict,Benedict,MD,Maryland,cdp,FALSE,24017,Charles
+2406662,Bensville,Bensville,MD,Maryland,cdp,FALSE,24017,Charles
+2406800,Berlin,Berlin,MD,Maryland,town,TRUE,24047,Worcester
+2406925,Berwyn Heights,Berwyn Heights,MD,Maryland,town,TRUE,24033,Prince George's
+2407125,Bethesda,Bethesda,MD,Maryland,cdp,FALSE,24031,Montgomery
+2407200,Betterton,Betterton,MD,Maryland,town,TRUE,24029,Kent
+2407285,Bier,Bier,MD,Maryland,cdp,FALSE,24001,Allegany
+2407375,Big Pool,Big Pool,MD,Maryland,cdp,FALSE,24043,Washington
+2407400,Big Spring,Big Spring,MD,Maryland,cdp,FALSE,24043,Washington
+2407625,Bishopville,Bishopville,MD,Maryland,cdp,FALSE,24047,Worcester
+2407675,Bivalve,Bivalve,MD,Maryland,cdp,FALSE,24045,Wicomico
+2407850,Bladensburg,Bladensburg,MD,Maryland,town,TRUE,24033,Prince George's
+2408050,Bloomington,Bloomington,MD,Maryland,cdp,FALSE,24023,Garrett
+2408625,Boonsboro,Boonsboro,MD,Maryland,town,TRUE,24043,Washington
+2408775,Bowie,Bowie,MD,Maryland,city,TRUE,24033,Prince George's
+2408800,Bowleys Quarters,Bowleys Quarters,MD,Maryland,cdp,FALSE,24005,Baltimore
+2408850,Bowling Green,Bowling Green,MD,Maryland,cdp,FALSE,24001,Allegany
+2408862,Bowmans Addition,Bowmans Addition,MD,Maryland,cdp,FALSE,24001,Allegany
+2409100,Braddock Heights,Braddock Heights,MD,Maryland,cdp,FALSE,24021,Frederick
+2409325,Brandywine,Brandywine,MD,Maryland,cdp,FALSE,24033,Prince George's
+2409400,Breathedsville,Breathedsville,MD,Maryland,cdp,FALSE,24043,Washington
+2409500,Brentwood,Brentwood,MD,Maryland,town,TRUE,24033,Prince George's
+2410150,Brock Hall,Brock Hall,MD,Maryland,cdp,FALSE,24033,Prince George's
+2410225,Brookeville,Brookeville,MD,Maryland,town,TRUE,24031,Montgomery
+2410475,Brooklyn Park,Brooklyn Park,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2410500,Brookmont,Brookmont,MD,Maryland,cdp,FALSE,24031,Montgomery
+2410575,Brookview,Brookview,MD,Maryland,town,TRUE,24019,Dorchester
+2410650,Broomes Island,Broomes Island,MD,Maryland,cdp,FALSE,24009,Calvert
+2410737,Brown Station,Brown Station,MD,Maryland,cdp,FALSE,24033,Prince George's
+2410800,Brownsville,Brownsville,MD,Maryland,cdp,FALSE,24043,Washington
+2410900,Brunswick,Brunswick,MD,Maryland,city,TRUE,24021,Frederick
+2410925,Bryans Road,Bryans Road,MD,Maryland,cdp,FALSE,24017,Charles
+2410950,Bryantown,Bryantown,MD,Maryland,cdp,FALSE,24017,Charles
+2411050,Buckeystown,Buckeystown,MD,Maryland,cdp,FALSE,24021,Frederick
+2411400,Burkittsville,Burkittsville,MD,Maryland,town,TRUE,24021,Frederick
+2411550,Burnt Mills,Burnt Mills,MD,Maryland,cdp,FALSE,24031,Montgomery
+2411750,Burtonsville,Burtonsville,MD,Maryland,cdp,FALSE,24031,Montgomery
+2411900,Butlertown,Butlertown,MD,Maryland,cdp,FALSE,24029,Kent
+2412075,Cabin John,Cabin John,MD,Maryland,cdp,FALSE,24031,Montgomery
+2412150,California,California,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2412175,Callaway,Callaway,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2412300,Calvert Beach,Calvert Beach,MD,Maryland,cdp,FALSE,24009,Calvert
+2412350,Calverton,Calverton,MD,Maryland,cdp,FALSE,24031,Montgomery
+2412400,Cambridge,Cambridge,MD,Maryland,city,TRUE,24019,Dorchester
+2412600,Camp Springs,Camp Springs,MD,Maryland,cdp,FALSE,24033,Prince George's
+2412912,Cape St. Claire,Cape St. Claire,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2413000,Capitol Heights,Capitol Heights,MD,Maryland,town,TRUE,24033,Prince George's
+2413225,Carlos,Carlos,MD,Maryland,cdp,FALSE,24001,Allegany
+2413325,Carney,Carney,MD,Maryland,cdp,FALSE,24005,Baltimore
+2414125,Catonsville,Catonsville,MD,Maryland,cdp,FALSE,24005,Baltimore
+2414225,Cavetown,Cavetown,MD,Maryland,cdp,FALSE,24043,Washington
+2414300,Cearfoss,Cearfoss,MD,Maryland,cdp,FALSE,24043,Washington
+2414325,Cecilton,Cecilton,MD,Maryland,town,TRUE,24015,Cecil
+2414550,Cedar Heights,Cedar Heights,MD,Maryland,cdp,FALSE,24033,Prince George's
+2414800,Cedarville,Cedarville,MD,Maryland,cdp,FALSE,24033,Prince George's
+2414950,Centreville,Centreville,MD,Maryland,town,TRUE,24035,Queen Anne's
+2415075,Chance,Chance,MD,Maryland,cdp,FALSE,24039,Somerset
+2415400,Charlestown,Charlestown,MD,Maryland,town,TRUE,24015,Cecil
+2415475,Charlotte Hall,Charlotte Hall,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2415500,Charlton,Charlton,MD,Maryland,cdp,FALSE,24043,Washington
+2415925,Chesapeake Beach,Chesapeake Beach,MD,Maryland,town,TRUE,24009,Calvert
+2415950,Chesapeake City,Chesapeake City,MD,Maryland,town,TRUE,24015,Cecil
+2416025,Chesapeake Landing,Chesapeake Landing,MD,Maryland,cdp,FALSE,24029,Kent
+2416050,Chesapeake Ranch Estates,Chesapeake Ranch Estates,MD,Maryland,cdp,FALSE,24009,Calvert
+2416125,Chester,Chester,MD,Maryland,cdp,FALSE,24035,Queen Anne's
+2416225,Chestertown,Chestertown,MD,Maryland,town,TRUE,24029,Kent
+2416550,Cheverly,Cheverly,MD,Maryland,town,TRUE,24033,Prince George's
+2416620,Chevy Chase,Chevy Chase,MD,Maryland,town,TRUE,24031,Montgomery
+2416625,Chevy Chase,Chevy Chase,MD,Maryland,cdp,FALSE,24031,Montgomery
+2416720,Chevy Chase Section Five,Chevy Chase Section Five,MD,Maryland,village,TRUE,24031,Montgomery
+2416730,Chevy Chase Section Three,Chevy Chase Section Three,MD,Maryland,village,TRUE,24031,Montgomery
+2416775,Chevy Chase View,Chevy Chase View,MD,Maryland,town,TRUE,24031,Montgomery
+2416787,Chevy Chase Village,Chevy Chase Village,MD,Maryland,town,TRUE,24031,Montgomery
+2416800,Chewsville,Chewsville,MD,Maryland,cdp,FALSE,24043,Washington
+2416875,Chillum,Chillum,MD,Maryland,cdp,FALSE,24033,Prince George's
+2417000,Choptank,Choptank,MD,Maryland,cdp,FALSE,24011,Caroline
+2417050,Church Creek,Church Creek,MD,Maryland,town,TRUE,24019,Dorchester
+2417100,Church Hill,Church Hill,MD,Maryland,town,TRUE,24035,Queen Anne's
+2417350,Clarksburg,Clarksburg,MD,Maryland,cdp,FALSE,24031,Montgomery
+2417475,Clarysville,Clarysville,MD,Maryland,cdp,FALSE,24001,Allegany
+2417600,Clear Spring,Clear Spring,MD,Maryland,town,TRUE,24043,Washington
+2417900,Clinton,Clinton,MD,Maryland,cdp,FALSE,24033,Prince George's
+2418150,Cloverly,Cloverly,MD,Maryland,cdp,FALSE,24031,Montgomery
+2418200,Cobb Island,Cobb Island,MD,Maryland,cdp,FALSE,24017,Charles
+2418250,Cockeysville,Cockeysville,MD,Maryland,cdp,FALSE,24005,Baltimore
+2418475,Colesville,Colesville,MD,Maryland,cdp,FALSE,24031,Montgomery
+2418750,College Park,College Park,MD,Maryland,city,TRUE,24033,Prince George's
+2418850,Colmar Manor,Colmar Manor,MD,Maryland,town,TRUE,24033,Prince George's
+2419125,Columbia,Columbia,MD,Maryland,cdp,FALSE,24027,Howard
+2419825,Coral Hills,Coral Hills,MD,Maryland,cdp,FALSE,24033,Prince George's
+2419900,Cordova,Cordova,MD,Maryland,cdp,FALSE,24041,Talbot
+2419975,Corriganville,Corriganville,MD,Maryland,cdp,FALSE,24001,Allegany
+2420050,Cottage City,Cottage City,MD,Maryland,town,TRUE,24033,Prince George's
+2420500,Crellin,Crellin,MD,Maryland,cdp,FALSE,24023,Garrett
+2420525,Cresaptown,Cresaptown,MD,Maryland,cdp,FALSE,24001,Allegany
+2420775,Crisfield,Crisfield,MD,Maryland,city,TRUE,24039,Somerset
+2420875,Crofton,Crofton,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2420925,Croom,Croom,MD,Maryland,cdp,FALSE,24033,Prince George's
+2421075,Crownsville,Crownsville,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2421150,Crumpton,Crumpton,MD,Maryland,cdp,FALSE,24035,Queen Anne's
+2421325,Cumberland,Cumberland,MD,Maryland,city,TRUE,24001,Allegany
+2421475,Damascus,Damascus,MD,Maryland,cdp,FALSE,24031,Montgomery
+2421550,Dames Quarter,Dames Quarter,MD,Maryland,cdp,FALSE,24039,Somerset
+2421675,Danville,Danville,MD,Maryland,cdp,FALSE,24001,Allegany
+2421750,Dargan,Dargan,MD,Maryland,cdp,FALSE,24043,Washington
+2421800,Darlington,Darlington,MD,Maryland,cdp,FALSE,24025,Harford
+2421825,Darnestown,Darnestown,MD,Maryland,cdp,FALSE,24031,Montgomery
+2421925,Dawson,Dawson,MD,Maryland,cdp,FALSE,24001,Allegany
+2422050,Deale,Deale,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2422100,Deal Island,Deal Island,MD,Maryland,cdp,FALSE,24039,Somerset
+2422275,Deer Park,Deer Park,MD,Maryland,town,TRUE,24023,Garrett
+2422600,Delmar,Delmar,MD,Maryland,town,TRUE,24045,Wicomico
+2422725,Denton,Denton,MD,Maryland,town,TRUE,24011,Caroline
+2422775,Derwood,Derwood,MD,Maryland,cdp,FALSE,24031,Montgomery
+2422825,Detmold,Detmold,MD,Maryland,cdp,FALSE,24001,Allegany
+2423025,District Heights,District Heights,MD,Maryland,city,TRUE,24033,Prince George's
+2423500,Downsville,Downsville,MD,Maryland,cdp,FALSE,24043,Washington
+2423700,Drum Point,Drum Point,MD,Maryland,cdp,FALSE,24009,Calvert
+2423975,Dundalk,Dundalk,MD,Maryland,cdp,FALSE,24005,Baltimore
+2424050,Dunkirk,Dunkirk,MD,Maryland,cdp,FALSE,24009,Calvert
+2424200,Eagle Harbor,Eagle Harbor,MD,Maryland,town,TRUE,24033,Prince George's
+2424250,Eakles Mill,Eakles Mill,MD,Maryland,cdp,FALSE,24043,Washington
+2424450,East New Market,East New Market,MD,Maryland,town,TRUE,24019,Dorchester
+2424475,Easton,Easton,MD,Maryland,town,TRUE,24041,Talbot
+2424650,East Riverdale,East Riverdale,MD,Maryland,cdp,FALSE,24033,Prince George's
+2424825,Eckhart Mines,Eckhart Mines,MD,Maryland,cdp,FALSE,24001,Allegany
+2424850,Eden,Eden,MD,Maryland,cdp,FALSE,24039,Somerset
+2424925,Edesville,Edesville,MD,Maryland,cdp,FALSE,24029,Kent
+2424950,Edgemere,Edgemere,MD,Maryland,cdp,FALSE,24005,Baltimore
+2425000,Edgemont,Edgemont,MD,Maryland,cdp,FALSE,24043,Washington
+2425050,Edgewater,Edgewater,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2425150,Edgewood,Edgewood,MD,Maryland,cdp,FALSE,24025,Harford
+2425425,Edmonston,Edmonston,MD,Maryland,town,TRUE,24033,Prince George's
+2425575,Eldersburg,Eldersburg,MD,Maryland,cdp,FALSE,24013,Carroll
+2425600,Eldorado,Eldorado,MD,Maryland,town,TRUE,24019,Dorchester
+2425750,Elkridge,Elkridge,MD,Maryland,cdp,FALSE,24027,Howard
+2425800,Elkton,Elkton,MD,Maryland,town,TRUE,24015,Cecil
+2425925,Ellerslie,Ellerslie,MD,Maryland,cdp,FALSE,24001,Allegany
+2426000,Ellicott City,Ellicott City,MD,Maryland,cdp,FALSE,24027,Howard
+2426025,Elliott,Elliott,MD,Maryland,cdp,FALSE,24019,Dorchester
+2426200,Emmitsburg,Emmitsburg,MD,Maryland,town,TRUE,24021,Frederick
+2426550,Ernstville,Ernstville,MD,Maryland,cdp,FALSE,24043,Washington
+2426600,Essex,Essex,MD,Maryland,cdp,FALSE,24005,Baltimore
+2427250,Fairland,Fairland,MD,Maryland,cdp,FALSE,24031,Montgomery
+2427325,Fairlee,Fairlee,MD,Maryland,cdp,FALSE,24029,Kent
+2427375,Fairmount,Fairmount,MD,Maryland,cdp,FALSE,24039,Somerset
+2427400,Fairmount Heights,Fairmount Heights,MD,Maryland,town,TRUE,24033,Prince George's
+2427425,Fairplay,Fairplay,MD,Maryland,cdp,FALSE,24043,Washington
+2427500,Fairview,Fairview,MD,Maryland,cdp,FALSE,24043,Washington
+2427580,Fairwood,Fairwood,MD,Maryland,cdp,FALSE,24033,Prince George's
+2427700,Fallston,Fallston,MD,Maryland,cdp,FALSE,24025,Harford
+2427900,Federalsburg,Federalsburg,MD,Maryland,town,TRUE,24011,Caroline
+2428075,Ferndale,Ferndale,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2428275,Finzel,Finzel,MD,Maryland,cdp,FALSE,24023,Garrett
+2428300,Fishing Creek,Fishing Creek,MD,Maryland,cdp,FALSE,24019,Dorchester
+2428425,Flintstone,Flintstone,MD,Maryland,cdp,FALSE,24001,Allegany
+2428512,Flower Hill,Flower Hill,MD,Maryland,cdp,FALSE,24031,Montgomery
+2428640,Forest Glen,Forest Glen,MD,Maryland,cdp,FALSE,24031,Montgomery
+2428725,Forest Heights,Forest Heights,MD,Maryland,town,TRUE,24033,Prince George's
+2429000,Forestville,Forestville,MD,Maryland,cdp,FALSE,24033,Prince George's
+2429400,Fort Meade,Fort Meade,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2429450,Fort Ritchie,Fort Ritchie,MD,Maryland,cdp,FALSE,24043,Washington
+2429525,Fort Washington,Fort Washington,MD,Maryland,cdp,FALSE,24033,Prince George's
+2429712,Fountainhead-Orchard Hills,Fountainhead-Orchard Hills,MD,Maryland,cdp,FALSE,24043,Washington
+2429790,Four Corners,Four Corners,MD,Maryland,cdp,FALSE,24031,Montgomery
+2430100,Franklin,Franklin,MD,Maryland,cdp,FALSE,24001,Allegany
+2430325,Frederick,Frederick,MD,Maryland,city,TRUE,24021,Frederick
+2430567,Frenchtown-Rumbly,Frenchtown-Rumbly,MD,Maryland,cdp,FALSE,24039,Somerset
+2430575,Friendly,Friendly,MD,Maryland,cdp,FALSE,24033,Prince George's
+2430650,Friendship,Friendship,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2430800,Friendship Heights Village,Friendship Heights Village,MD,Maryland,cdp,FALSE,24031,Montgomery
+2430850,Friendsville,Friendsville,MD,Maryland,town,TRUE,24023,Garrett
+2430900,Frostburg,Frostburg,MD,Maryland,city,TRUE,24001,Allegany
+2430950,Fruitland,Fruitland,MD,Maryland,city,TRUE,24045,Wicomico
+2431025,Fulton,Fulton,MD,Maryland,cdp,FALSE,24027,Howard
+2431100,Funkstown,Funkstown,MD,Maryland,town,TRUE,24043,Washington
+2431175,Gaithersburg,Gaithersburg,MD,Maryland,city,TRUE,24031,Montgomery
+2431225,Galena,Galena,MD,Maryland,town,TRUE,24029,Kent
+2431250,Galestown,Galestown,MD,Maryland,town,TRUE,24019,Dorchester
+2431275,Galesville,Galesville,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2431350,Gambrills,Gambrills,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2431400,Gapland,Gapland,MD,Maryland,cdp,FALSE,24043,Washington
+2431525,Garrett Park,Garrett Park,MD,Maryland,town,TRUE,24031,Montgomery
+2431575,Garretts Mill,Garretts Mill,MD,Maryland,cdp,FALSE,24043,Washington
+2431625,Garrison,Garrison,MD,Maryland,cdp,FALSE,24005,Baltimore
+2431875,Georgetown,Georgetown,MD,Maryland,cdp,FALSE,24029,Kent
+2432025,Germantown,Germantown,MD,Maryland,cdp,FALSE,24031,Montgomery
+2432175,Gilmore,Gilmore,MD,Maryland,cdp,FALSE,24001,Allegany
+2432250,Girdletree,Girdletree,MD,Maryland,cdp,FALSE,24047,Worcester
+2432350,Glassmanor,Glassmanor,MD,Maryland,cdp,FALSE,24033,Prince George's
+2432500,Glenarden,Glenarden,MD,Maryland,city,TRUE,24033,Prince George's
+2432650,Glen Burnie,Glen Burnie,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2432900,Glen Echo,Glen Echo,MD,Maryland,town,TRUE,24031,Montgomery
+2433250,Glenmont,Glenmont,MD,Maryland,cdp,FALSE,24031,Montgomery
+2433400,Glenn Dale,Glenn Dale,MD,Maryland,cdp,FALSE,24033,Prince George's
+2433850,Golden Beach,Golden Beach,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2433950,Goldsboro,Goldsboro,MD,Maryland,town,TRUE,24011,Caroline
+2434150,Gorman,Gorman,MD,Maryland,cdp,FALSE,24023,Garrett
+2434350,Graceham,Graceham,MD,Maryland,cdp,FALSE,24021,Frederick
+2434425,Grahamtown,Grahamtown,MD,Maryland,cdp,FALSE,24001,Allegany
+2434525,Grantsville,Grantsville,MD,Maryland,town,TRUE,24023,Garrett
+2434550,Grasonville,Grasonville,MD,Maryland,cdp,FALSE,24035,Queen Anne's
+2434775,Greenbelt,Greenbelt,MD,Maryland,city,TRUE,24033,Prince George's
+2435200,Greensboro,Greensboro,MD,Maryland,town,TRUE,24011,Caroline
+2435225,Greensburg,Greensburg,MD,Maryland,cdp,FALSE,24043,Washington
+2435412,Green Valley,Green Valley,MD,Maryland,cdp,FALSE,24021,Frederick
+2436075,Hagerstown,Hagerstown,MD,Maryland,city,TRUE,24043,Washington
+2436125,Halfway,Halfway,MD,Maryland,cdp,FALSE,24043,Washington
+2436500,Hampstead,Hampstead,MD,Maryland,town,TRUE,24013,Carroll
+2436512,Hampton,Hampton,MD,Maryland,cdp,FALSE,24005,Baltimore
+2436600,Hancock,Hancock,MD,Maryland,town,TRUE,24043,Washington
+2437600,Havre de Grace,Havre de Grace,MD,Maryland,city,TRUE,24025,Harford
+2437875,Hebron,Hebron,MD,Maryland,town,TRUE,24045,Wicomico
+2437925,Henderson,Henderson,MD,Maryland,town,TRUE,24011,Caroline
+2438025,Herald Harbor,Herald Harbor,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2438437,Highfield-Cascade,Highfield-Cascade,MD,Maryland,cdp,FALSE,24043,Washington
+2438475,Highland,Highland,MD,Maryland,cdp,FALSE,24027,Howard
+2438500,Highland Beach,Highland Beach,MD,Maryland,town,TRUE,24003,Anne Arundel
+2438850,Hillandale,Hillandale,MD,Maryland,cdp,FALSE,24031,Montgomery
+2438975,Hillcrest Heights,Hillcrest Heights,MD,Maryland,cdp,FALSE,24033,Prince George's
+2439175,Hillsboro,Hillsboro,MD,Maryland,town,TRUE,24011,Caroline
+2440200,Honeygo,Honeygo,MD,Maryland,cdp,FALSE,24005,Baltimore
+2440700,Hughesville,Hughesville,MD,Maryland,cdp,FALSE,24017,Charles
+2441025,Huntingtown,Huntingtown,MD,Maryland,cdp,FALSE,24009,Calvert
+2441125,Hurlock,Hurlock,MD,Maryland,town,TRUE,24019,Dorchester
+2441175,Hutton,Hutton,MD,Maryland,cdp,FALSE,24023,Garrett
+2441250,Hyattsville,Hyattsville,MD,Maryland,city,TRUE,24033,Prince George's
+2441475,Ilchester,Ilchester,MD,Maryland,cdp,FALSE,24027,Howard
+2441500,Indian Head,Indian Head,MD,Maryland,town,TRUE,24017,Charles
+2441700,Indian Springs,Indian Springs,MD,Maryland,cdp,FALSE,24043,Washington
+2442325,Jarrettsville,Jarrettsville,MD,Maryland,cdp,FALSE,24025,Harford
+2442350,Jefferson,Jefferson,MD,Maryland,cdp,FALSE,24021,Frederick
+2442450,Jennings,Jennings,MD,Maryland,cdp,FALSE,24023,Garrett
+2442550,Jessup,Jessup,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2442575,Jesterville,Jesterville,MD,Maryland,cdp,FALSE,24045,Wicomico
+2442875,Joppatowne,Joppatowne,MD,Maryland,cdp,FALSE,24025,Harford
+2442950,Jugtown,Jugtown,MD,Maryland,cdp,FALSE,24043,Washington
+2443100,Keedysville,Keedysville,MD,Maryland,town,TRUE,24043,Washington
+2443200,Kemp Mill,Kemp Mill,MD,Maryland,cdp,FALSE,24031,Montgomery
+2443280,Kemps Mill,Kemps Mill,MD,Maryland,cdp,FALSE,24043,Washington
+2443475,Kennedyville,Kennedyville,MD,Maryland,cdp,FALSE,24029,Kent
+2443500,Kensington,Kensington,MD,Maryland,town,TRUE,24031,Montgomery
+2443725,Kent Narrows,Kent Narrows,MD,Maryland,cdp,FALSE,24035,Queen Anne's
+2443900,Kettering,Kettering,MD,Maryland,cdp,FALSE,24033,Prince George's
+2444325,Kingstown,Kingstown,MD,Maryland,cdp,FALSE,24035,Queen Anne's
+2444350,Kingsville,Kingsville,MD,Maryland,cdp,FALSE,24005,Baltimore
+2444450,Kitzmiller,Kitzmiller,MD,Maryland,town,TRUE,24023,Garrett
+2444525,Klondike,Klondike,MD,Maryland,cdp,FALSE,24001,Allegany
+2444715,Konterra,Konterra,MD,Maryland,cdp,FALSE,24033,Prince George's
+2444817,Lake Arbor,Lake Arbor,MD,Maryland,cdp,FALSE,24033,Prince George's
+2444975,Lake Shore,Lake Shore,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2445325,Landover,Landover,MD,Maryland,cdp,FALSE,24033,Prince George's
+2445400,Landover Hills,Landover Hills,MD,Maryland,town,TRUE,24033,Prince George's
+2445525,Langley Park,Langley Park,MD,Maryland,cdp,FALSE,24033,Prince George's
+2445550,Lanham,Lanham,MD,Maryland,cdp,FALSE,24033,Prince George's
+2445650,Lansdowne,Lansdowne,MD,Maryland,cdp,FALSE,24005,Baltimore
+2445750,La Plata,La Plata,MD,Maryland,town,TRUE,24017,Charles
+2445825,Largo,Largo,MD,Maryland,cdp,FALSE,24033,Prince George's
+2445900,Laurel,Laurel,MD,Maryland,city,TRUE,24033,Prince George's
+2446075,La Vale,La Vale,MD,Maryland,cdp,FALSE,24001,Allegany
+2446150,Layhill,Layhill,MD,Maryland,cdp,FALSE,24031,Montgomery
+2446250,Laytonsville,Laytonsville,MD,Maryland,town,TRUE,24031,Montgomery
+2446375,Leisure World,Leisure World,MD,Maryland,cdp,FALSE,24031,Montgomery
+2446400,Leitersburg,Leitersburg,MD,Maryland,cdp,FALSE,24043,Washington
+2446475,Leonardtown,Leonardtown,MD,Maryland,town,TRUE,24037,St. Mary's
+2446650,Lewistown,Lewistown,MD,Maryland,cdp,FALSE,24021,Frederick
+2446725,Lexington Park,Lexington Park,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2446800,Libertytown,Libertytown,MD,Maryland,cdp,FALSE,24021,Frederick
+2447040,Linganore,Linganore,MD,Maryland,cdp,FALSE,24021,Frederick
+2447125,Linthicum,Linthicum,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2447250,Lisbon,Lisbon,MD,Maryland,cdp,FALSE,24027,Howard
+2447275,Little Orleans,Little Orleans,MD,Maryland,cdp,FALSE,24001,Allegany
+2447450,Lochearn,Lochearn,MD,Maryland,cdp,FALSE,24005,Baltimore
+2447525,Loch Lynn Heights,Loch Lynn Heights,MD,Maryland,town,TRUE,24023,Garrett
+2447875,Lonaconing,Lonaconing,MD,Maryland,town,TRUE,24001,Allegany
+2448025,Long Beach,Long Beach,MD,Maryland,cdp,FALSE,24009,Calvert
+2448775,Luke,Luke,MD,Maryland,town,TRUE,24001,Allegany
+2448800,Lusby,Lusby,MD,Maryland,cdp,FALSE,24009,Calvert
+2448875,Lutherville,Lutherville,MD,Maryland,cdp,FALSE,24005,Baltimore
+2449325,McCoole,McCoole,MD,Maryland,cdp,FALSE,24001,Allegany
+2449700,Madison,Madison,MD,Maryland,cdp,FALSE,24019,Dorchester
+2449950,Manchester,Manchester,MD,Maryland,town,TRUE,24013,Carroll
+2450375,Mapleville,Mapleville,MD,Maryland,cdp,FALSE,24043,Washington
+2450525,Mardela Springs,Mardela Springs,MD,Maryland,town,TRUE,24045,Wicomico
+2450680,Marlboro Meadows,Marlboro Meadows,MD,Maryland,cdp,FALSE,24033,Prince George's
+2450685,Marlboro Village,Marlboro Village,MD,Maryland,cdp,FALSE,24033,Prince George's
+2450750,Marlow Heights,Marlow Heights,MD,Maryland,cdp,FALSE,24033,Prince George's
+2450775,Marlton,Marlton,MD,Maryland,cdp,FALSE,24033,Prince George's
+2450965,Martin's Additions,Martin's Additions,MD,Maryland,village,TRUE,24031,Montgomery
+2451025,Marydel,Marydel,MD,Maryland,town,TRUE,24011,Caroline
+2451075,Maryland City,Maryland City,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2451125,Maryland Park,Maryland Park,MD,Maryland,cdp,FALSE,24033,Prince George's
+2451425,Maugansville,Maugansville,MD,Maryland,cdp,FALSE,24043,Washington
+2451575,Mayo,Mayo,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2451587,Mays Chapel,Mays Chapel,MD,Maryland,cdp,FALSE,24005,Baltimore
+2451800,Mechanicsville,Mechanicsville,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2451940,Melwood,Melwood,MD,Maryland,cdp,FALSE,24033,Prince George's
+2451945,Mercersville,Mercersville,MD,Maryland,cdp,FALSE,24043,Washington
+2452225,Middleburg,Middleburg,MD,Maryland,cdp,FALSE,24043,Washington
+2452300,Middle River,Middle River,MD,Maryland,cdp,FALSE,24005,Baltimore
+2452425,Middletown,Middletown,MD,Maryland,town,TRUE,24021,Frederick
+2452475,Midland,Midland,MD,Maryland,town,TRUE,24001,Allegany
+2452525,Midlothian,Midlothian,MD,Maryland,cdp,FALSE,24001,Allegany
+2452562,Milford Mill,Milford Mill,MD,Maryland,cdp,FALSE,24005,Baltimore
+2452825,Millington,Millington,MD,Maryland,town,TRUE,24029,Kent
+2452975,Mitchellville,Mitchellville,MD,Maryland,cdp,FALSE,24033,Prince George's
+2453100,Monrovia,Monrovia,MD,Maryland,cdp,FALSE,24021,Frederick
+2453325,Montgomery Village,Montgomery Village,MD,Maryland,cdp,FALSE,24031,Montgomery
+2453625,Morningside,Morningside,MD,Maryland,town,TRUE,24033,Prince George's
+2453700,Moscow,Moscow,MD,Maryland,cdp,FALSE,24001,Allegany
+2453750,Mount Aetna,Mount Aetna,MD,Maryland,cdp,FALSE,24043,Washington
+2453800,Mountain Lake Park,Mountain Lake Park,MD,Maryland,town,TRUE,24023,Garrett
+2453875,Mount Airy,Mount Airy,MD,Maryland,town,TRUE,24013,Carroll
+2453925,Mount Briar,Mount Briar,MD,Maryland,cdp,FALSE,24043,Washington
+2454125,Mount Lena,Mount Lena,MD,Maryland,cdp,FALSE,24043,Washington
+2454275,Mount Rainier,Mount Rainier,MD,Maryland,city,TRUE,24033,Prince George's
+2454325,Mount Savage,Mount Savage,MD,Maryland,cdp,FALSE,24001,Allegany
+2454375,Mount Vernon,Mount Vernon,MD,Maryland,cdp,FALSE,24039,Somerset
+2454875,Myersville,Myersville,MD,Maryland,town,TRUE,24021,Frederick
+2454925,Nanticoke,Nanticoke,MD,Maryland,cdp,FALSE,24045,Wicomico
+2454930,Nanticoke Acres,Nanticoke Acres,MD,Maryland,cdp,FALSE,24045,Wicomico
+2455000,National,National,MD,Maryland,cdp,FALSE,24001,Allegany
+2455018,National Harbor,National Harbor,MD,Maryland,cdp,FALSE,24033,Prince George's
+2455050,Naval Academy,Naval Academy,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2455325,Newark,Newark,MD,Maryland,cdp,FALSE,24047,Worcester
+2455400,New Carrollton,New Carrollton,MD,Maryland,city,TRUE,24033,Prince George's
+2455650,New Market,New Market,MD,Maryland,town,TRUE,24021,Frederick
+2455925,New Windsor,New Windsor,MD,Maryland,town,TRUE,24013,Carroll
+2455950,Nikep,Nikep,MD,Maryland,cdp,FALSE,24001,Allegany
+2456300,North Beach,North Beach,MD,Maryland,town,TRUE,24009,Calvert
+2456337,North Bethesda,North Bethesda,MD,Maryland,cdp,FALSE,24031,Montgomery
+2456375,North Brentwood,North Brentwood,MD,Maryland,town,TRUE,24033,Prince George's
+2456400,North Chevy Chase,North Chevy Chase,MD,Maryland,village,TRUE,24031,Montgomery
+2456450,North East,North East,MD,Maryland,town,TRUE,24015,Cecil
+2456712,North Kensington,North Kensington,MD,Maryland,cdp,FALSE,24031,Montgomery
+2456725,North Laurel,North Laurel,MD,Maryland,cdp,FALSE,24027,Howard
+2456875,North Potomac,North Potomac,MD,Maryland,cdp,FALSE,24031,Montgomery
+2457650,Oakland,Oakland,MD,Maryland,town,TRUE,24023,Garrett
+2458215,Ocean,Ocean,MD,Maryland,cdp,FALSE,24001,Allegany
+2458225,Ocean City,Ocean City,MD,Maryland,town,TRUE,24047,Worcester
+2458275,Ocean Pines,Ocean Pines,MD,Maryland,cdp,FALSE,24047,Worcester
+2458300,Odenton,Odenton,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2458775,Oldtown,Oldtown,MD,Maryland,cdp,FALSE,24001,Allegany
+2458900,Olney,Olney,MD,Maryland,cdp,FALSE,24031,Montgomery
+2459325,Overlea,Overlea,MD,Maryland,cdp,FALSE,24005,Baltimore
+2459375,Owings,Owings,MD,Maryland,cdp,FALSE,24009,Calvert
+2459425,Owings Mills,Owings Mills,MD,Maryland,cdp,FALSE,24005,Baltimore
+2459450,Oxford,Oxford,MD,Maryland,town,TRUE,24041,Talbot
+2459500,Oxon Hill,Oxon Hill,MD,Maryland,cdp,FALSE,24033,Prince George's
+2459787,Paramount-Long Meadow,Paramount-Long Meadow,MD,Maryland,cdp,FALSE,24043,Washington
+2460275,Parkville,Parkville,MD,Maryland,cdp,FALSE,24005,Baltimore
+2460325,Parole,Parole,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2460425,Parsonsburg,Parsonsburg,MD,Maryland,cdp,FALSE,24045,Wicomico
+2460475,Pasadena,Pasadena,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2460770,Pecktonville,Pecktonville,MD,Maryland,cdp,FALSE,24043,Washington
+2460950,Peppermill Village,Peppermill Village,MD,Maryland,cdp,FALSE,24033,Prince George's
+2460975,Perry Hall,Perry Hall,MD,Maryland,cdp,FALSE,24005,Baltimore
+2461075,Perryman,Perryman,MD,Maryland,cdp,FALSE,24025,Harford
+2461150,Perryville,Perryville,MD,Maryland,town,TRUE,24015,Cecil
+2461400,Pikesville,Pikesville,MD,Maryland,cdp,FALSE,24005,Baltimore
+2461700,Pinesburg,Pinesburg,MD,Maryland,cdp,FALSE,24043,Washington
+2461875,Piney Point,Piney Point,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2462025,Pittsville,Pittsville,MD,Maryland,town,TRUE,24045,Wicomico
+2462100,Pleasant Grove,Pleasant Grove,MD,Maryland,cdp,FALSE,24001,Allegany
+2462175,Pleasant Hills,Pleasant Hills,MD,Maryland,cdp,FALSE,24025,Harford
+2462475,Pocomoke City,Pocomoke City,MD,Maryland,city,TRUE,24047,Worcester
+2462575,Point of Rocks,Point of Rocks,MD,Maryland,cdp,FALSE,24021,Frederick
+2462675,Pomfret,Pomfret,MD,Maryland,cdp,FALSE,24017,Charles
+2462775,Pondsville,Pondsville,MD,Maryland,cdp,FALSE,24043,Washington
+2462850,Poolesville,Poolesville,MD,Maryland,town,TRUE,24031,Montgomery
+2463075,Port Deposit,Port Deposit,MD,Maryland,town,TRUE,24015,Cecil
+2463225,Port Tobacco Village,Port Tobacco Village,MD,Maryland,town,TRUE,24017,Charles
+2463300,Potomac,Potomac,MD,Maryland,cdp,FALSE,24031,Montgomery
+2463375,Potomac Heights,Potomac Heights,MD,Maryland,cdp,FALSE,24017,Charles
+2463425,Potomac Park,Potomac Park,MD,Maryland,cdp,FALSE,24001,Allegany
+2463725,Powellville,Powellville,MD,Maryland,cdp,FALSE,24045,Wicomico
+2463825,Preston,Preston,MD,Maryland,town,TRUE,24011,Caroline
+2463950,Prince Frederick,Prince Frederick,MD,Maryland,cdp,FALSE,24009,Calvert
+2464000,Princess Anne,Princess Anne,MD,Maryland,town,TRUE,24039,Somerset
+2464375,Pylesville,Pylesville,MD,Maryland,cdp,FALSE,24025,Harford
+2464475,Quantico,Quantico,MD,Maryland,cdp,FALSE,24045,Wicomico
+2464495,Queen Anne,Queen Anne,MD,Maryland,cdp,FALSE,24033,Prince George's
+2464500,Queen Anne,Queen Anne,MD,Maryland,town,TRUE,24035,Queen Anne's
+2464568,Queensland,Queensland,MD,Maryland,cdp,FALSE,24033,Prince George's
+2464600,Queenstown,Queenstown,MD,Maryland,town,TRUE,24035,Queen Anne's
+2464950,Randallstown,Randallstown,MD,Maryland,cdp,FALSE,24005,Baltimore
+2465150,Rawlings,Rawlings,MD,Maryland,cdp,FALSE,24001,Allegany
+2465312,Redland,Redland,MD,Maryland,cdp,FALSE,24031,Montgomery
+2465550,Reid,Reid,MD,Maryland,cdp,FALSE,24043,Washington
+2465600,Reisterstown,Reisterstown,MD,Maryland,cdp,FALSE,24005,Baltimore
+2466000,Ridgely,Ridgely,MD,Maryland,town,TRUE,24011,Caroline
+2466150,Ringgold,Ringgold,MD,Maryland,cdp,FALSE,24043,Washington
+2466275,Rising Sun,Rising Sun,MD,Maryland,town,TRUE,24015,Cecil
+2466400,Riva,Riva,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2466635,Riverdale Park,Riverdale Park,MD,Maryland,town,TRUE,24033,Prince George's
+2466762,Riverside,Riverside,MD,Maryland,cdp,FALSE,24025,Harford
+2466850,Riviera Beach,Riviera Beach,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2467000,Robinwood,Robinwood,MD,Maryland,cdp,FALSE,24043,Washington
+2467400,Rock Hall,Rock Hall,MD,Maryland,town,TRUE,24029,Kent
+2467500,Rock Point,Rock Point,MD,Maryland,cdp,FALSE,24017,Charles
+2467675,Rockville,Rockville,MD,Maryland,city,TRUE,24031,Montgomery
+2467950,Rohrersville,Rohrersville,MD,Maryland,cdp,FALSE,24043,Washington
+2468265,Romancoke,Romancoke,MD,Maryland,cdp,FALSE,24035,Queen Anne's
+2468300,Rosaryville,Rosaryville,MD,Maryland,cdp,FALSE,24033,Prince George's
+2468400,Rosedale,Rosedale,MD,Maryland,cdp,FALSE,24005,Baltimore
+2468600,Rosemont,Rosemont,MD,Maryland,village,TRUE,24021,Frederick
+2468700,Rossville,Rossville,MD,Maryland,cdp,FALSE,24005,Baltimore
+2469200,Sabillasville,Sabillasville,MD,Maryland,cdp,FALSE,24021,Frederick
+2469425,St. George Island,St. George Island,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2469550,St. James,St. James,MD,Maryland,cdp,FALSE,24043,Washington
+2469675,St. Leonard,St. Leonard,MD,Maryland,cdp,FALSE,24009,Calvert
+2469825,St. Michaels,St. Michaels,MD,Maryland,town,TRUE,24041,Talbot
+2469925,Salisbury,Salisbury,MD,Maryland,city,TRUE,24045,Wicomico
+2470175,Sandy Hook,Sandy Hook,MD,Maryland,cdp,FALSE,24043,Washington
+2470300,San Mar,San Mar,MD,Maryland,cdp,FALSE,24043,Washington
+2470475,Savage,Savage,MD,Maryland,cdp,FALSE,24027,Howard
+2470525,Scaggsville,Scaggsville,MD,Maryland,cdp,FALSE,24027,Howard
+2470775,Seabrook,Seabrook,MD,Maryland,cdp,FALSE,24033,Prince George's
+2470850,Seat Pleasant,Seat Pleasant,MD,Maryland,city,TRUE,24033,Prince George's
+2470900,Secretary,Secretary,MD,Maryland,town,TRUE,24019,Dorchester
+2471150,Severn,Severn,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2471200,Severna Park,Severna Park,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2471450,Shady Side,Shady Side,MD,Maryland,cdp,FALSE,24003,Anne Arundel
+2471460,Shaft,Shaft,MD,Maryland,cdp,FALSE,24001,Allegany
+2471600,Sharpsburg,Sharpsburg,MD,Maryland,town,TRUE,24043,Washington
+2471650,Sharptown,Sharptown,MD,Maryland,town,TRUE,24045,Wicomico
+2472350,Silver Hill,Silver Hill,MD,Maryland,cdp,FALSE,24033,Prince George's
+2472450,Silver Spring,Silver Spring,MD,Maryland,cdp,FALSE,24031,Montgomery
+2472887,Smith Island,Smith Island,MD,Maryland,cdp,FALSE,24039,Somerset
+2472900,Smithsburg,Smithsburg,MD,Maryland,town,TRUE,24043,Washington
+2473075,Snow Hill,Snow Hill,MD,Maryland,town,TRUE,24047,Worcester
+2473325,Solomons,Solomons,MD,Maryland,cdp,FALSE,24009,Calvert
+2473350,Somerset,Somerset,MD,Maryland,town,TRUE,24031,Montgomery
+2473600,South Kensington,South Kensington,MD,Maryland,cdp,FALSE,24031,Montgomery
+2473650,South Laurel,South Laurel,MD,Maryland,cdp,FALSE,24033,Prince George's
+2474050,Spencerville,Spencerville,MD,Maryland,cdp,FALSE,24031,Montgomery
+2474282,Springdale,Springdale,MD,Maryland,cdp,FALSE,24033,Prince George's
+2474350,Spring Gap,Spring Gap,MD,Maryland,cdp,FALSE,24001,Allegany
+2474560,Spring Ridge,Spring Ridge,MD,Maryland,cdp,FALSE,24021,Frederick
+2475025,Stevensville,Stevensville,MD,Maryland,cdp,FALSE,24035,Queen Anne's
+2475150,Still Pond,Still Pond,MD,Maryland,cdp,FALSE,24029,Kent
+2475200,Stockton,Stockton,MD,Maryland,cdp,FALSE,24047,Worcester
+2475650,Sudlersville,Sudlersville,MD,Maryland,town,TRUE,24035,Queen Anne's
+2475725,Suitland,Suitland,MD,Maryland,cdp,FALSE,24033,Prince George's
+2475810,Summerfield,Summerfield,MD,Maryland,cdp,FALSE,24033,Prince George's
+2476450,Swanton,Swanton,MD,Maryland,cdp,FALSE,24023,Garrett
+2476550,Sykesville,Sykesville,MD,Maryland,town,TRUE,24013,Carroll
+2476650,Takoma Park,Takoma Park,MD,Maryland,city,TRUE,24031,Montgomery
+2476675,Tall Timbers,Tall Timbers,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2476725,Taneytown,Taneytown,MD,Maryland,city,TRUE,24013,Carroll
+2476925,Taylors Island,Taylors Island,MD,Maryland,cdp,FALSE,24019,Dorchester
+2477100,Temple Hills,Temple Hills,MD,Maryland,cdp,FALSE,24033,Prince George's
+2477200,Templeville,Templeville,MD,Maryland,town,TRUE,24011,Caroline
+2477262,Ten Mile Creek,Ten Mile Creek,MD,Maryland,cdp,FALSE,24031,Montgomery
+2477825,Thurmont,Thurmont,MD,Maryland,town,TRUE,24021,Frederick
+2477912,Tilghman Island,Tilghman Island,MD,Maryland,cdp,FALSE,24041,Talbot
+2477925,Tilghmanton,Tilghmanton,MD,Maryland,cdp,FALSE,24043,Washington
+2478050,Timonium,Timonium,MD,Maryland,cdp,FALSE,24005,Baltimore
+2478120,Tolchester,Tolchester,MD,Maryland,cdp,FALSE,24029,Kent
+2478425,Towson,Towson,MD,Maryland,cdp,FALSE,24005,Baltimore
+2478575,Trappe,Trappe,MD,Maryland,town,TRUE,24041,Talbot
+2478650,Travilah,Travilah,MD,Maryland,cdp,FALSE,24031,Montgomery
+2478705,Trego-Rohrersville Station,Trego-Rohrersville Station,MD,Maryland,cdp,FALSE,24043,Washington
+2479225,Tyaskin,Tyaskin,MD,Maryland,cdp,FALSE,24045,Wicomico
+2479350,Union Bridge,Union Bridge,MD,Maryland,town,TRUE,24013,Carroll
+2479675,University Park,University Park,MD,Maryland,town,TRUE,24033,Prince George's
+2479875,Upper Marlboro,Upper Marlboro,MD,Maryland,town,TRUE,24033,Prince George's
+2479900,Urbana,Urbana,MD,Maryland,cdp,FALSE,24021,Frederick
+2480075,Vale Summit,Vale Summit,MD,Maryland,cdp,FALSE,24001,Allegany
+2480600,Vienna,Vienna,MD,Maryland,town,TRUE,24019,Dorchester
+2481175,Waldorf,Waldorf,MD,Maryland,cdp,FALSE,24017,Charles
+2481250,Walker Mill,Walker Mill,MD,Maryland,cdp,FALSE,24033,Prince George's
+2481275,Walkersville,Walkersville,MD,Maryland,town,TRUE,24021,Frederick
+2481675,Washington Grove,Washington Grove,MD,Maryland,town,TRUE,24031,Montgomery
+2481925,Waterview,Waterview,MD,Maryland,cdp,FALSE,24045,Wicomico
+2482625,West Denton,West Denton,MD,Maryland,cdp,FALSE,24011,Caroline
+2482750,Westernport,Westernport,MD,Maryland,town,TRUE,24001,Allegany
+2483025,West Laurel,West Laurel,MD,Maryland,cdp,FALSE,24033,Prince George's
+2483100,Westminster,Westminster,MD,Maryland,city,TRUE,24013,Carroll
+2483225,West Ocean City,West Ocean City,MD,Maryland,cdp,FALSE,24047,Worcester
+2483290,Westphalia,Westphalia,MD,Maryland,cdp,FALSE,24033,Prince George's
+2483337,West Pocomoke,West Pocomoke,MD,Maryland,cdp,FALSE,24039,Somerset
+2483746,Whaleyville,Whaleyville,MD,Maryland,cdp,FALSE,24047,Worcester
+2483775,Wheaton,Wheaton,MD,Maryland,cdp,FALSE,24031,Montgomery
+2484225,Whitehaven,Whitehaven,MD,Maryland,cdp,FALSE,24045,Wicomico
+2484350,White Marsh,White Marsh,MD,Maryland,cdp,FALSE,24005,Baltimore
+2484375,White Oak,White Oak,MD,Maryland,cdp,FALSE,24031,Montgomery
+2484784,Wildewood,Wildewood,MD,Maryland,cdp,FALSE,24037,St. Mary's
+2484950,Willards,Willards,MD,Maryland,town,TRUE,24045,Wicomico
+2485100,Williamsport,Williamsport,MD,Maryland,town,TRUE,24043,Washington
+2485175,Williston,Williston,MD,Maryland,cdp,FALSE,24011,Caroline
+2485395,Wilson-Conococheague,Wilson-Conococheague,MD,Maryland,cdp,FALSE,24043,Washington
+2486275,Woodland,Woodland,MD,Maryland,cdp,FALSE,24001,Allegany
+2486475,Woodlawn,Woodlawn,MD,Maryland,cdp,FALSE,24005,Baltimore
+2486525,Woodlawn,Woodlawn,MD,Maryland,cdp,FALSE,24033,Prince George's
+2486710,Woodmore,Woodmore,MD,Maryland,cdp,FALSE,24033,Prince George's
+2486750,Woodsboro,Woodsboro,MD,Maryland,town,TRUE,24021,Frederick
+2487000,Worton,Worton,MD,Maryland,cdp,FALSE,24029,Kent
+2487150,Yarrowsburg,Yarrowsburg,MD,Maryland,cdp,FALSE,24043,Washington
+2487275,Zihlman,Zihlman,MD,Maryland,cdp,FALSE,24001,Allegany

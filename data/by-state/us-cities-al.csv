@@ -1,0 +1,595 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+0100100,Abanda,Abanda,AL,Alabama,cdp,FALSE,01017,Chambers
+0100124,Abbeville,Abbeville,AL,Alabama,city,TRUE,01067,Henry
+0100460,Adamsville,Adamsville,AL,Alabama,city,TRUE,01073,Jefferson
+0100484,Addison,Addison,AL,Alabama,town,TRUE,01133,Winston
+0100676,Akron,Akron,AL,Alabama,town,TRUE,01065,Hale
+0100820,Alabaster,Alabaster,AL,Alabama,city,TRUE,01117,Shelby
+0100988,Albertville,Albertville,AL,Alabama,city,TRUE,01095,Marshall
+0101132,Alexander City,Alexander City,AL,Alabama,city,TRUE,01123,Tallapoosa
+0101180,Alexandria,Alexandria,AL,Alabama,cdp,FALSE,01015,Calhoun
+0101228,Aliceville,Aliceville,AL,Alabama,city,TRUE,01107,Pickens
+0101396,Allgood,Allgood,AL,Alabama,town,TRUE,01009,Blount
+0101660,Altoona,Altoona,AL,Alabama,town,TRUE,01055,Etowah
+0101708,Andalusia,Andalusia,AL,Alabama,city,TRUE,01039,Covington
+0101756,Anderson,Anderson,AL,Alabama,town,TRUE,01077,Lauderdale
+0101852,Anniston,Anniston,AL,Alabama,city,TRUE,01015,Calhoun
+0102116,Arab,Arab,AL,Alabama,city,TRUE,01095,Marshall
+0102260,Ardmore,Ardmore,AL,Alabama,town,TRUE,01083,Limestone
+0102320,Argo,Argo,AL,Alabama,city,TRUE,01115,St. Clair
+0102428,Ariton,Ariton,AL,Alabama,town,TRUE,01045,Dale
+0102500,Arley,Arley,AL,Alabama,town,TRUE,01133,Winston
+0102836,Ashford,Ashford,AL,Alabama,city,TRUE,01069,Houston
+0102860,Ashland,Ashland,AL,Alabama,town,TRUE,01027,Clay
+0102908,Ashville,Ashville,AL,Alabama,city,TRUE,01115,St. Clair
+0102956,Athens,Athens,AL,Alabama,city,TRUE,01083,Limestone
+0103004,Atmore,Atmore,AL,Alabama,city,TRUE,01053,Escambia
+0103028,Attalla,Attalla,AL,Alabama,city,TRUE,01055,Etowah
+0103076,Auburn,Auburn,AL,Alabama,city,TRUE,01081,Lee
+0103220,Autaugaville,Autaugaville,AL,Alabama,town,TRUE,01001,Autauga
+0103364,Avon,Avon,AL,Alabama,town,TRUE,01069,Houston
+0103508,Axis,Axis,AL,Alabama,cdp,FALSE,01097,Mobile
+0103556,Babbie,Babbie,AL,Alabama,town,TRUE,01039,Covington
+0103676,Baileyton,Baileyton,AL,Alabama,town,TRUE,01043,Cullman
+0103724,Bakerhill,Bakerhill,AL,Alabama,town,TRUE,01005,Barbour
+0103820,Ballplay,Ballplay,AL,Alabama,cdp,FALSE,01055,Etowah
+0103940,Banks,Banks,AL,Alabama,town,TRUE,01109,Pike
+0104660,Bay Minette,Bay Minette,AL,Alabama,city,TRUE,01003,Baldwin
+0104684,Bayou La Batre,Bayou La Batre,AL,Alabama,city,TRUE,01097,Mobile
+0104852,Bear Creek,Bear Creek,AL,Alabama,town,TRUE,01093,Marion
+0104900,Beatrice,Beatrice,AL,Alabama,town,TRUE,01099,Monroe
+0104948,Beaverton,Beaverton,AL,Alabama,town,TRUE,01075,Lamar
+0105140,Belgreen,Belgreen,AL,Alabama,cdp,FALSE,01059,Franklin
+0105164,Belk,Belk,AL,Alabama,town,TRUE,01057,Fayette
+0105188,Bellamy,Bellamy,AL,Alabama,cdp,FALSE,01119,Sumter
+0105212,Belle Fontaine,Belle Fontaine,AL,Alabama,cdp,FALSE,01097,Mobile
+0105692,Benton,Benton,AL,Alabama,town,TRUE,01085,Lowndes
+0105812,Berlin,Berlin,AL,Alabama,town,TRUE,01043,Cullman
+0105932,Berry,Berry,AL,Alabama,town,TRUE,01057,Fayette
+0105980,Bessemer,Bessemer,AL,Alabama,city,TRUE,01073,Jefferson
+0106460,Billingsley,Billingsley,AL,Alabama,town,TRUE,01001,Autauga
+0107000,Birmingham,Birmingham,AL,Alabama,city,TRUE,01073,Jefferson
+0107120,Black,Black,AL,Alabama,town,TRUE,01061,Geneva
+0107456,Blountsville,Blountsville,AL,Alabama,town,TRUE,01009,Blount
+0107588,Blue Ridge,Blue Ridge,AL,Alabama,cdp,FALSE,01051,Elmore
+0107672,Blue Springs,Blue Springs,AL,Alabama,town,TRUE,01005,Barbour
+0107912,Boaz,Boaz,AL,Alabama,city,TRUE,01095,Marshall
+0108104,Boligee,Boligee,AL,Alabama,town,TRUE,01063,Greene
+0108248,Bon Air,Bon Air,AL,Alabama,town,TRUE,01121,Talladega
+0108272,Bon Secour,Bon Secour,AL,Alabama,cdp,FALSE,01003,Baldwin
+0108680,Boykin,Boykin,AL,Alabama,cdp,FALSE,01131,Wilcox
+0109016,Brantley,Brantley,AL,Alabama,town,TRUE,01041,Crenshaw
+0109064,Brantleyville,Brantleyville,AL,Alabama,cdp,FALSE,01117,Shelby
+0109136,Brent,Brent,AL,Alabama,city,TRUE,01007,Bibb
+0109208,Brewton,Brewton,AL,Alabama,city,TRUE,01053,Escambia
+0109328,Bridgeport,Bridgeport,AL,Alabama,city,TRUE,01071,Jackson
+0109400,Brighton,Brighton,AL,Alabama,city,TRUE,01073,Jefferson
+0109424,Brilliant,Brilliant,AL,Alabama,town,TRUE,01093,Marion
+0109457,Bristow Cove,Bristow Cove,AL,Alabama,cdp,FALSE,01055,Etowah
+0109500,Brook Highland,Brook Highland,AL,Alabama,cdp,FALSE,01117,Shelby
+0109736,Brookside,Brookside,AL,Alabama,town,TRUE,01073,Jefferson
+0109808,Brookwood,Brookwood,AL,Alabama,town,TRUE,01125,Tuscaloosa
+0109880,Broomtown,Broomtown,AL,Alabama,cdp,FALSE,01019,Cherokee
+0110240,Brundidge,Brundidge,AL,Alabama,city,TRUE,01109,Pike
+0110456,Bucks,Bucks,AL,Alabama,cdp,FALSE,01097,Mobile
+0111032,Butler,Butler,AL,Alabama,town,TRUE,01023,Choctaw
+0111416,Calera,Calera,AL,Alabama,city,TRUE,01117,Shelby
+0111488,Calvert,Calvert,AL,Alabama,cdp,FALSE,01129,Washington
+0111512,Camden,Camden,AL,Alabama,city,TRUE,01131,Wilcox
+0111680,Camp Hill,Camp Hill,AL,Alabama,town,TRUE,01123,Tallapoosa
+0112016,Carbon Hill,Carbon Hill,AL,Alabama,city,TRUE,01127,Walker
+0112040,Cardiff,Cardiff,AL,Alabama,town,TRUE,01073,Jefferson
+0112070,Carlisle-Rockledge,Carlisle-Rockledge,AL,Alabama,cdp,FALSE,01055,Etowah
+0112112,Carlton,Carlton,AL,Alabama,cdp,FALSE,01025,Clarke
+0112160,Carolina,Carolina,AL,Alabama,town,TRUE,01039,Covington
+0112304,Carrollton,Carrollton,AL,Alabama,town,TRUE,01107,Pickens
+0112496,Castleberry,Castleberry,AL,Alabama,town,TRUE,01035,Conecuh
+0112544,Catherine,Catherine,AL,Alabama,cdp,FALSE,01131,Wilcox
+0112760,Cedar Bluff,Cedar Bluff,AL,Alabama,town,TRUE,01019,Cherokee
+0113264,Center Point,Center Point,AL,Alabama,city,TRUE,01073,Jefferson
+0113648,Centre,Centre,AL,Alabama,city,TRUE,01019,Cherokee
+0113672,Centreville,Centreville,AL,Alabama,city,TRUE,01007,Bibb
+0114008,Chatom,Chatom,AL,Alabama,town,TRUE,01129,Washington
+0114104,Chelsea,Chelsea,AL,Alabama,city,TRUE,01117,Shelby
+0114152,Cherokee,Cherokee,AL,Alabama,town,TRUE,01033,Colbert
+0114202,Cherokee Ridge,Cherokee Ridge,AL,Alabama,town,TRUE,01095,Marshall
+0114392,Chickasaw,Chickasaw,AL,Alabama,city,TRUE,01097,Mobile
+0114464,Childersburg,Childersburg,AL,Alabama,city,TRUE,01121,Talladega
+0114728,Choccolocco,Choccolocco,AL,Alabama,cdp,FALSE,01015,Calhoun
+0114968,Chunchula,Chunchula,AL,Alabama,cdp,FALSE,01097,Mobile
+0115064,Citronelle,Citronelle,AL,Alabama,city,TRUE,01097,Mobile
+0115136,Clanton,Clanton,AL,Alabama,city,TRUE,01021,Chilton
+0115256,Clay,Clay,AL,Alabama,city,TRUE,01073,Jefferson
+0115304,Clayhatchee,Clayhatchee,AL,Alabama,town,TRUE,01045,Dale
+0115376,Clayton,Clayton,AL,Alabama,city,TRUE,01005,Barbour
+0115472,Cleveland,Cleveland,AL,Alabama,town,TRUE,01009,Blount
+0115640,Clio,Clio,AL,Alabama,city,TRUE,01005,Barbour
+0116000,Coaling,Coaling,AL,Alabama,city,TRUE,01125,Tuscaloosa
+0116080,Coats Bend,Coats Bend,AL,Alabama,cdp,FALSE,01055,Etowah
+0116240,Coffee Springs,Coffee Springs,AL,Alabama,town,TRUE,01061,Geneva
+0116264,Coffeeville,Coffeeville,AL,Alabama,town,TRUE,01025,Clarke
+0116312,Coker,Coker,AL,Alabama,town,TRUE,01125,Tuscaloosa
+0116600,Collinsville,Collinsville,AL,Alabama,city,TRUE,01049,DeKalb
+0116684,Colony,Colony,AL,Alabama,town,TRUE,01043,Cullman
+0116744,Columbia,Columbia,AL,Alabama,town,TRUE,01069,Houston
+0116768,Columbiana,Columbiana,AL,Alabama,city,TRUE,01117,Shelby
+0116936,Concord,Concord,AL,Alabama,cdp,FALSE,01073,Jefferson
+0117176,Coosada,Coosada,AL,Alabama,town,TRUE,01051,Elmore
+0117368,Cordova,Cordova,AL,Alabama,town,TRUE,01127,Walker
+0117704,Cottondale,Cottondale,AL,Alabama,cdp,FALSE,01125,Tuscaloosa
+0117824,Cottonwood,Cottonwood,AL,Alabama,town,TRUE,01069,Houston
+0117968,County Line,County Line,AL,Alabama,town,TRUE,01009,Blount
+0118040,Courtland,Courtland,AL,Alabama,town,TRUE,01079,Lawrence
+0118088,Cowarts,Cowarts,AL,Alabama,town,TRUE,01069,Houston
+0118304,Creola,Creola,AL,Alabama,town,TRUE,01097,Mobile
+0118856,Crossville,Crossville,AL,Alabama,town,TRUE,01049,DeKalb
+0118952,Cuba,Cuba,AL,Alabama,town,TRUE,01119,Sumter
+0118976,Cullman,Cullman,AL,Alabama,city,TRUE,01043,Cullman
+0119024,Cullomburg,Cullomburg,AL,Alabama,cdp,FALSE,01023,Choctaw
+0119216,Cusseta,Cusseta,AL,Alabama,town,TRUE,01017,Chambers
+0119336,Dadeville,Dadeville,AL,Alabama,city,TRUE,01123,Tallapoosa
+0119360,Daleville,Daleville,AL,Alabama,city,TRUE,01045,Dale
+0119648,Daphne,Daphne,AL,Alabama,city,TRUE,01003,Baldwin
+0119744,Dauphin Island,Dauphin Island,AL,Alabama,town,TRUE,01097,Mobile
+0119816,Daviston,Daviston,AL,Alabama,town,TRUE,01123,Tallapoosa
+0119912,Dayton,Dayton,AL,Alabama,town,TRUE,01091,Marengo
+0120008,Deatsville,Deatsville,AL,Alabama,town,TRUE,01051,Elmore
+0120104,Decatur,Decatur,AL,Alabama,city,TRUE,01103,Morgan
+0120152,Deer Park,Deer Park,AL,Alabama,cdp,FALSE,01129,Washington
+0120272,Delta,Delta,AL,Alabama,cdp,FALSE,01027,Clay
+0120296,Demopolis,Demopolis,AL,Alabama,city,TRUE,01091,Marengo
+0120392,Detroit,Detroit,AL,Alabama,town,TRUE,01075,Lamar
+0120955,Dodge City,Dodge City,AL,Alabama,town,TRUE,01043,Cullman
+0121136,Dora,Dora,AL,Alabama,city,TRUE,01127,Walker
+0121184,Dothan,Dothan,AL,Alabama,city,TRUE,01069,Houston
+0121280,Double Springs,Double Springs,AL,Alabama,town,TRUE,01133,Winston
+0121328,Douglas,Douglas,AL,Alabama,town,TRUE,01095,Marshall
+0121448,Dozier,Dozier,AL,Alabama,town,TRUE,01041,Crenshaw
+0121890,Dunnavant,Dunnavant,AL,Alabama,cdp,FALSE,01117,Shelby
+0121952,Dutton,Dutton,AL,Alabama,town,TRUE,01071,Jackson
+0122088,Eagle Point,Eagle Point,AL,Alabama,cdp,FALSE,01117,Shelby
+0122216,East Brewton,East Brewton,AL,Alabama,city,TRUE,01053,Escambia
+0122504,East Point,East Point,AL,Alabama,cdp,FALSE,01043,Cullman
+0122816,Eclectic,Eclectic,AL,Alabama,town,TRUE,01051,Elmore
+0123032,Edgewater,Edgewater,AL,Alabama,cdp,FALSE,01073,Jefferson
+0123176,Edwardsville,Edwardsville,AL,Alabama,town,TRUE,01029,Cleburne
+0123224,Egypt,Egypt,AL,Alabama,cdp,FALSE,01055,Etowah
+0123296,Elba,Elba,AL,Alabama,city,TRUE,01031,Coffee
+0123320,Elberta,Elberta,AL,Alabama,town,TRUE,01003,Baldwin
+0123344,Eldridge,Eldridge,AL,Alabama,town,TRUE,01127,Walker
+0123488,Elkmont,Elkmont,AL,Alabama,town,TRUE,01083,Limestone
+0123656,Elmore,Elmore,AL,Alabama,town,TRUE,01051,Elmore
+0123872,Emelle,Emelle,AL,Alabama,town,TRUE,01119,Sumter
+0123880,Emerald Mountain,Emerald Mountain,AL,Alabama,cdp,FALSE,01051,Elmore
+0124184,Enterprise,Enterprise,AL,Alabama,city,TRUE,01031,Coffee
+0124256,Epes,Epes,AL,Alabama,town,TRUE,01119,Sumter
+0124280,Equality,Equality,AL,Alabama,cdp,FALSE,01037,Coosa
+0124472,Ethelsville,Ethelsville,AL,Alabama,town,TRUE,01107,Pickens
+0124568,Eufaula,Eufaula,AL,Alabama,city,TRUE,01005,Barbour
+0124616,Eunola,Eunola,AL,Alabama,cdp,FALSE,01061,Geneva
+0124664,Eutaw,Eutaw,AL,Alabama,city,TRUE,01063,Greene
+0124688,Eva,Eva,AL,Alabama,town,TRUE,01103,Morgan
+0124808,Evergreen,Evergreen,AL,Alabama,city,TRUE,01035,Conecuh
+0124880,Excel,Excel,AL,Alabama,town,TRUE,01099,Monroe
+0125120,Fairfield,Fairfield,AL,Alabama,city,TRUE,01073,Jefferson
+0125216,Fairford,Fairford,AL,Alabama,cdp,FALSE,01129,Washington
+0125240,Fairhope,Fairhope,AL,Alabama,city,TRUE,01003,Baldwin
+0125384,Fairview,Fairview,AL,Alabama,town,TRUE,01043,Cullman
+0125648,Falkville,Falkville,AL,Alabama,town,TRUE,01103,Morgan
+0125816,Faunsdale,Faunsdale,AL,Alabama,town,TRUE,01091,Marengo
+0125840,Fayette,Fayette,AL,Alabama,city,TRUE,01057,Fayette
+0125864,Fayetteville,Fayetteville,AL,Alabama,cdp,FALSE,01121,Talladega
+0126152,Fitzpatrick,Fitzpatrick,AL,Alabama,cdp,FALSE,01011,Bullock
+0126200,Five Points,Five Points,AL,Alabama,town,TRUE,01017,Chambers
+0126824,Flomaton,Flomaton,AL,Alabama,town,TRUE,01053,Escambia
+0126848,Florala,Florala,AL,Alabama,town,TRUE,01039,Covington
+0126896,Florence,Florence,AL,Alabama,city,TRUE,01077,Lauderdale
+0126992,Foley,Foley,AL,Alabama,city,TRUE,01003,Baldwin
+0127088,Forestdale,Forestdale,AL,Alabama,cdp,FALSE,01073,Jefferson
+0127376,Forkland,Forkland,AL,Alabama,town,TRUE,01063,Greene
+0127520,Fort Deposit,Fort Deposit,AL,Alabama,town,TRUE,01085,Lowndes
+0127616,Fort Payne,Fort Payne,AL,Alabama,city,TRUE,01049,DeKalb
+0127640,Fort Rucker,Fort Rucker,AL,Alabama,cdp,FALSE,01045,Dale
+0128024,Franklin,Franklin,AL,Alabama,town,TRUE,01087,Macon
+0128120,Fredonia,Fredonia,AL,Alabama,cdp,FALSE,01017,Chambers
+0128312,Frisco City,Frisco City,AL,Alabama,town,TRUE,01099,Monroe
+0128408,Fruitdale,Fruitdale,AL,Alabama,cdp,FALSE,01129,Washington
+0128432,Fruithurst,Fruithurst,AL,Alabama,town,TRUE,01029,Cleburne
+0128504,Fulton,Fulton,AL,Alabama,town,TRUE,01025,Clarke
+0128552,Fultondale,Fultondale,AL,Alabama,city,TRUE,01073,Jefferson
+0128672,Fyffe,Fyffe,AL,Alabama,town,TRUE,01049,DeKalb
+0128696,Gadsden,Gadsden,AL,Alabama,city,TRUE,01055,Etowah
+0128768,Gainesville,Gainesville,AL,Alabama,town,TRUE,01119,Sumter
+0128816,Gallant,Gallant,AL,Alabama,cdp,FALSE,01055,Etowah
+0128936,Gantt,Gantt,AL,Alabama,town,TRUE,01039,Covington
+0129032,Garden City,Garden City,AL,Alabama,town,TRUE,01043,Cullman
+0129056,Gardendale,Gardendale,AL,Alabama,city,TRUE,01073,Jefferson
+0129296,Gaylesville,Gaylesville,AL,Alabama,town,TRUE,01019,Cherokee
+0129392,Geiger,Geiger,AL,Alabama,town,TRUE,01119,Sumter
+0129464,Geneva,Geneva,AL,Alabama,city,TRUE,01061,Geneva
+0129560,Georgiana,Georgiana,AL,Alabama,town,TRUE,01013,Butler
+0129608,Geraldine,Geraldine,AL,Alabama,town,TRUE,01049,DeKalb
+0129704,Gilbertown,Gilbertown,AL,Alabama,town,TRUE,01023,Choctaw
+0129944,Glen Allen,Glen Allen,AL,Alabama,town,TRUE,01057,Fayette
+0129992,Glencoe,Glencoe,AL,Alabama,city,TRUE,01055,Etowah
+0130160,Glenwood,Glenwood,AL,Alabama,town,TRUE,01041,Crenshaw
+0130448,Goldville,Goldville,AL,Alabama,town,TRUE,01123,Tallapoosa
+0130496,Good Hope,Good Hope,AL,Alabama,city,TRUE,01043,Cullman
+0130640,Goodwater,Goodwater,AL,Alabama,town,TRUE,01037,Coosa
+0130736,Gordo,Gordo,AL,Alabama,town,TRUE,01107,Pickens
+0130760,Gordon,Gordon,AL,Alabama,town,TRUE,01069,Houston
+0130808,Gordonville,Gordonville,AL,Alabama,town,TRUE,01085,Lowndes
+0130880,Goshen,Goshen,AL,Alabama,town,TRUE,01109,Pike
+0131000,Graham,Graham,AL,Alabama,cdp,FALSE,01111,Randolph
+0131024,Grand Bay,Grand Bay,AL,Alabama,cdp,FALSE,01097,Mobile
+0131096,Grant,Grant,AL,Alabama,town,TRUE,01095,Marshall
+0131348,Grayson Valley,Grayson Valley,AL,Alabama,cdp,FALSE,01073,Jefferson
+0131384,Graysville,Graysville,AL,Alabama,city,TRUE,01073,Jefferson
+0131720,Greensboro,Greensboro,AL,Alabama,city,TRUE,01065,Hale
+0131912,Greenville,Greenville,AL,Alabama,city,TRUE,01013,Butler
+0132056,Grimes,Grimes,AL,Alabama,town,TRUE,01045,Dale
+0132080,Grove Hill,Grove Hill,AL,Alabama,town,TRUE,01025,Clarke
+0132224,Guin,Guin,AL,Alabama,city,TRUE,01093,Marion
+0132248,Gulfcrest,Gulfcrest,AL,Alabama,cdp,FALSE,01097,Mobile
+0132272,Gulf Shores,Gulf Shores,AL,Alabama,city,TRUE,01003,Baldwin
+0132416,Guntersville,Guntersville,AL,Alabama,city,TRUE,01095,Marshall
+0132440,Gurley,Gurley,AL,Alabama,town,TRUE,01089,Madison
+0132536,Gu-Win,Gu-Win,AL,Alabama,town,TRUE,01093,Marion
+0132560,Hackleburg,Hackleburg,AL,Alabama,town,TRUE,01093,Marion
+0132584,Hackneyville,Hackneyville,AL,Alabama,cdp,FALSE,01123,Tallapoosa
+0132656,Haleburg,Haleburg,AL,Alabama,town,TRUE,01067,Henry
+0132704,Haleyville,Haleyville,AL,Alabama,city,TRUE,01133,Winston
+0132848,Hamilton,Hamilton,AL,Alabama,city,TRUE,01093,Marion
+0132896,Hammondville,Hammondville,AL,Alabama,town,TRUE,01049,DeKalb
+0132968,Hanceville,Hanceville,AL,Alabama,city,TRUE,01043,Cullman
+0133064,Hanover,Hanover,AL,Alabama,cdp,FALSE,01037,Coosa
+0133256,Harpersville,Harpersville,AL,Alabama,town,TRUE,01117,Shelby
+0133424,Hartford,Hartford,AL,Alabama,city,TRUE,01061,Geneva
+0133448,Hartselle,Hartselle,AL,Alabama,city,TRUE,01103,Morgan
+0133472,Harvest,Harvest,AL,Alabama,cdp,FALSE,01089,Madison
+0133544,Hatton,Hatton,AL,Alabama,cdp,FALSE,01079,Lawrence
+0133640,Hayden,Hayden,AL,Alabama,town,TRUE,01009,Blount
+0133712,Hayneville,Hayneville,AL,Alabama,town,TRUE,01085,Lowndes
+0133808,Hazel Green,Hazel Green,AL,Alabama,cdp,FALSE,01089,Madison
+0133856,Headland,Headland,AL,Alabama,city,TRUE,01067,Henry
+0133904,Heath,Heath,AL,Alabama,town,TRUE,01039,Covington
+0133976,Heflin,Heflin,AL,Alabama,city,TRUE,01029,Cleburne
+0134024,Helena,Helena,AL,Alabama,city,TRUE,01117,Shelby
+0134096,Henagar,Henagar,AL,Alabama,city,TRUE,01049,DeKalb
+0134480,Highland Lake,Highland Lake,AL,Alabama,town,TRUE,01009,Blount
+0134490,Highland Lakes,Highland Lakes,AL,Alabama,cdp,FALSE,01117,Shelby
+0134816,Hillsboro,Hillsboro,AL,Alabama,town,TRUE,01079,Lawrence
+0134984,Hissop,Hissop,AL,Alabama,cdp,FALSE,01037,Coosa
+0135130,Hobson,Hobson,AL,Alabama,cdp,FALSE,01129,Washington
+0135152,Hobson City,Hobson City,AL,Alabama,town,TRUE,01015,Calhoun
+0135200,Hodges,Hodges,AL,Alabama,town,TRUE,01059,Franklin
+0135392,Hokes Bluff,Hokes Bluff,AL,Alabama,city,TRUE,01055,Etowah
+0135512,Hollins,Hollins,AL,Alabama,cdp,FALSE,01027,Clay
+0135536,Hollis Crossroads,Hollis Crossroads,AL,Alabama,cdp,FALSE,01029,Cleburne
+0135560,Holly Pond,Holly Pond,AL,Alabama,town,TRUE,01043,Cullman
+0135632,Hollywood,Hollywood,AL,Alabama,town,TRUE,01071,Jackson
+0135704,Holt,Holt,AL,Alabama,cdp,FALSE,01125,Tuscaloosa
+0135752,Holtville,Holtville,AL,Alabama,cdp,FALSE,01051,Elmore
+0135800,Homewood,Homewood,AL,Alabama,city,TRUE,01073,Jefferson
+0135896,Hoover,Hoover,AL,Alabama,city,TRUE,01073,Jefferson
+0136088,Horn Hill,Horn Hill,AL,Alabama,town,TRUE,01039,Covington
+0136448,Hueytown,Hueytown,AL,Alabama,city,TRUE,01073,Jefferson
+0136592,Huguley,Huguley,AL,Alabama,cdp,FALSE,01017,Chambers
+0137000,Huntsville,Huntsville,AL,Alabama,city,TRUE,01083,Limestone
+0137096,Hurtsboro,Hurtsboro,AL,Alabama,town,TRUE,01113,Russell
+0137264,Hytop,Hytop,AL,Alabama,town,TRUE,01071,Jackson
+0137312,Ider,Ider,AL,Alabama,town,TRUE,01049,DeKalb
+0137465,Indian Springs Village,Indian Springs Village,AL,Alabama,city,TRUE,01117,Shelby
+0137864,Irondale,Irondale,AL,Alabama,city,TRUE,01073,Jefferson
+0138032,Ivalee,Ivalee,AL,Alabama,cdp,FALSE,01055,Etowah
+0138152,Jackson,Jackson,AL,Alabama,city,TRUE,01025,Clarke
+0138248,Jacksons' Gap,Jacksons' Gap,AL,Alabama,town,TRUE,01123,Tallapoosa
+0138272,Jacksonville,Jacksonville,AL,Alabama,city,TRUE,01015,Calhoun
+0138416,Jasper,Jasper,AL,Alabama,city,TRUE,01127,Walker
+0138608,Jemison,Jemison,AL,Alabama,city,TRUE,01021,Chilton
+0139064,Joppa,Joppa,AL,Alabama,cdp,FALSE,01043,Cullman
+0139280,Kansas,Kansas,AL,Alabama,town,TRUE,01127,Walker
+0139472,Kellyton,Kellyton,AL,Alabama,town,TRUE,01037,Coosa
+0139520,Kennedy,Kennedy,AL,Alabama,town,TRUE,01075,Lamar
+0139784,Killen,Killen,AL,Alabama,town,TRUE,01077,Lauderdale
+0139856,Kimberly,Kimberly,AL,Alabama,city,TRUE,01073,Jefferson
+0140072,Kinsey,Kinsey,AL,Alabama,city,TRUE,01069,Houston
+0140096,Kinston,Kinston,AL,Alabama,town,TRUE,01031,Coffee
+0140648,Ladonia,Ladonia,AL,Alabama,cdp,FALSE,01113,Russell
+0140672,La Fayette,La Fayette,AL,Alabama,city,TRUE,01017,Chambers
+0140888,Lakeview,Lakeview,AL,Alabama,town,TRUE,01049,DeKalb
+0140928,Lake View,Lake View,AL,Alabama,city,TRUE,01125,Tuscaloosa
+0141296,Lanett,Lanett,AL,Alabama,city,TRUE,01017,Chambers
+0141368,Langston,Langston,AL,Alabama,town,TRUE,01071,Jackson
+0141968,Leeds,Leeds,AL,Alabama,city,TRUE,01073,Jefferson
+0142016,Leesburg,Leesburg,AL,Alabama,town,TRUE,01019,Cherokee
+0142160,Leighton,Leighton,AL,Alabama,town,TRUE,01033,Colbert
+0142304,Leroy,Leroy,AL,Alabama,cdp,FALSE,01129,Washington
+0142352,Lester,Lester,AL,Alabama,town,TRUE,01083,Limestone
+0142472,Level Plains,Level Plains,AL,Alabama,town,TRUE,01045,Dale
+0142640,Lexington,Lexington,AL,Alabama,town,TRUE,01077,Lauderdale
+0142808,Libertyville,Libertyville,AL,Alabama,town,TRUE,01039,Covington
+0142928,Lillian,Lillian,AL,Alabama,cdp,FALSE,01003,Baldwin
+0143120,Lincoln,Lincoln,AL,Alabama,city,TRUE,01121,Talladega
+0143240,Linden,Linden,AL,Alabama,town,TRUE,01091,Marengo
+0143264,Lineville,Lineville,AL,Alabama,city,TRUE,01027,Clay
+0143336,Lipscomb,Lipscomb,AL,Alabama,city,TRUE,01073,Jefferson
+0143384,Lisman,Lisman,AL,Alabama,town,TRUE,01023,Choctaw
+0143648,Littleville,Littleville,AL,Alabama,town,TRUE,01033,Colbert
+0143720,Livingston,Livingston,AL,Alabama,city,TRUE,01119,Sumter
+0143744,Loachapoka,Loachapoka,AL,Alabama,town,TRUE,01081,Lee
+0143816,Lockhart,Lockhart,AL,Alabama,town,TRUE,01039,Covington
+0143888,Locust Fork,Locust Fork,AL,Alabama,town,TRUE,01009,Blount
+0144160,Lookout Mountain,Lookout Mountain,AL,Alabama,cdp,FALSE,01055,Etowah
+0144344,Louisville,Louisville,AL,Alabama,town,TRUE,01005,Barbour
+0144536,Lowndesboro,Lowndesboro,AL,Alabama,town,TRUE,01085,Lowndes
+0144608,Loxley,Loxley,AL,Alabama,city,TRUE,01003,Baldwin
+0144728,Luverne,Luverne,AL,Alabama,city,TRUE,01041,Crenshaw
+0144800,Lynn,Lynn,AL,Alabama,town,TRUE,01133,Winston
+0145040,McCalla,McCalla,AL,Alabama,cdp,FALSE,01073,Jefferson
+0145208,McDonald Chapel,McDonald Chapel,AL,Alabama,cdp,FALSE,01073,Jefferson
+0145316,Macedonia,Macedonia,AL,Alabama,cdp,FALSE,01107,Pickens
+0145472,McIntosh,McIntosh,AL,Alabama,town,TRUE,01129,Washington
+0145496,McKenzie,McKenzie,AL,Alabama,town,TRUE,01013,Butler
+0145640,McMullen,McMullen,AL,Alabama,town,TRUE,01107,Pickens
+0145784,Madison,Madison,AL,Alabama,city,TRUE,01089,Madison
+0145904,Madrid,Madrid,AL,Alabama,town,TRUE,01069,Houston
+0146072,Magnolia Springs,Magnolia Springs,AL,Alabama,town,TRUE,01003,Baldwin
+0146192,Malcolm,Malcolm,AL,Alabama,cdp,FALSE,01129,Washington
+0146264,Malvern,Malvern,AL,Alabama,town,TRUE,01061,Geneva
+0146504,Maplesville,Maplesville,AL,Alabama,town,TRUE,01021,Chilton
+0146600,Marbury,Marbury,AL,Alabama,cdp,FALSE,01001,Autauga
+0146696,Margaret,Margaret,AL,Alabama,city,TRUE,01115,St. Clair
+0146768,Marion,Marion,AL,Alabama,city,TRUE,01105,Perry
+0147728,Maytown,Maytown,AL,Alabama,town,TRUE,01073,Jefferson
+0147740,Meadowbrook,Meadowbrook,AL,Alabama,cdp,FALSE,01117,Shelby
+0147848,Megargel,Megargel,AL,Alabama,cdp,FALSE,01099,Monroe
+0148052,Memphis,Memphis,AL,Alabama,town,TRUE,01107,Pickens
+0148064,Mentone,Mentone,AL,Alabama,town,TRUE,01049,DeKalb
+0148112,Meridianville,Meridianville,AL,Alabama,cdp,FALSE,01089,Madison
+0148376,Midfield,Midfield,AL,Alabama,city,TRUE,01073,Jefferson
+0148400,Midland City,Midland City,AL,Alabama,city,TRUE,01045,Dale
+0148424,Midway,Midway,AL,Alabama,town,TRUE,01011,Bullock
+0148616,Mignon,Mignon,AL,Alabama,cdp,FALSE,01121,Talladega
+0148712,Millbrook,Millbrook,AL,Alabama,city,TRUE,01051,Elmore
+0148784,Millerville,Millerville,AL,Alabama,cdp,FALSE,01027,Clay
+0148808,Millport,Millport,AL,Alabama,town,TRUE,01075,Lamar
+0148832,Millry,Millry,AL,Alabama,town,TRUE,01129,Washington
+0149072,Minor,Minor,AL,Alabama,cdp,FALSE,01073,Jefferson
+0150000,Mobile,Mobile,AL,Alabama,city,TRUE,01097,Mobile
+0150192,Monroeville,Monroeville,AL,Alabama,city,TRUE,01099,Monroe
+0150312,Montevallo,Montevallo,AL,Alabama,city,TRUE,01117,Shelby
+0151000,Montgomery,Montgomery,AL,Alabama,city,TRUE,01101,Montgomery
+0151096,Moody,Moody,AL,Alabama,city,TRUE,01115,St. Clair
+0151216,Moores Mill,Moores Mill,AL,Alabama,cdp,FALSE,01089,Madison
+0151264,Mooresville,Mooresville,AL,Alabama,town,TRUE,01083,Limestone
+0151456,Morris,Morris,AL,Alabama,city,TRUE,01073,Jefferson
+0151469,Morrison Crossroads,Morrison Crossroads,AL,Alabama,cdp,FALSE,01111,Randolph
+0151520,Mosses,Mosses,AL,Alabama,town,TRUE,01085,Lowndes
+0151600,Moulton,Moulton,AL,Alabama,city,TRUE,01079,Lawrence
+0151648,Moundville,Moundville,AL,Alabama,town,TRUE,01065,Hale
+0151696,Mountain Brook,Mountain Brook,AL,Alabama,city,TRUE,01073,Jefferson
+0152320,Mount Olive,Mount Olive,AL,Alabama,cdp,FALSE,01037,Coosa
+0152344,Mount Olive,Mount Olive,AL,Alabama,cdp,FALSE,01073,Jefferson
+0152608,Mount Vernon,Mount Vernon,AL,Alabama,town,TRUE,01097,Mobile
+0152680,Movico,Movico,AL,Alabama,cdp,FALSE,01097,Mobile
+0152776,Mulga,Mulga,AL,Alabama,town,TRUE,01073,Jefferson
+0152848,Munford,Munford,AL,Alabama,town,TRUE,01121,Talladega
+0153016,Muscle Shoals,Muscle Shoals,AL,Alabama,city,TRUE,01033,Colbert
+0153112,Myrtlewood,Myrtlewood,AL,Alabama,town,TRUE,01091,Marengo
+0153208,Nanafalia,Nanafalia,AL,Alabama,cdp,FALSE,01091,Marengo
+0153232,Nances Creek,Nances Creek,AL,Alabama,cdp,FALSE,01015,Calhoun
+0153256,Napier Field,Napier Field,AL,Alabama,town,TRUE,01045,Dale
+0153376,Natural Bridge,Natural Bridge,AL,Alabama,town,TRUE,01133,Winston
+0153400,Nauvoo,Nauvoo,AL,Alabama,town,TRUE,01127,Walker
+0153448,Nectar,Nectar,AL,Alabama,town,TRUE,01009,Blount
+0153472,Needham,Needham,AL,Alabama,town,TRUE,01023,Choctaw
+0153784,Newbern,Newbern,AL,Alabama,town,TRUE,01065,Hale
+0153856,New Brockton,New Brockton,AL,Alabama,town,TRUE,01031,Coffee
+0154168,New Hope,New Hope,AL,Alabama,city,TRUE,01089,Madison
+0154312,New Market,New Market,AL,Alabama,cdp,FALSE,01089,Madison
+0154432,New Site,New Site,AL,Alabama,town,TRUE,01123,Tallapoosa
+0154480,Newton,Newton,AL,Alabama,town,TRUE,01045,Dale
+0154582,New Union,New Union,AL,Alabama,cdp,FALSE,01055,Etowah
+0154600,Newville,Newville,AL,Alabama,town,TRUE,01067,Henry
+0154696,Nixburg,Nixburg,AL,Alabama,cdp,FALSE,01037,Coosa
+0155044,North Courtland,North Courtland,AL,Alabama,town,TRUE,01079,Lawrence
+0155152,North Johns,North Johns,AL,Alabama,town,TRUE,01073,Jefferson
+0155200,Northport,Northport,AL,Alabama,city,TRUE,01125,Tuscaloosa
+0155440,Notasulga,Notasulga,AL,Alabama,town,TRUE,01087,Macon
+0155752,Oak Grove,Oak Grove,AL,Alabama,town,TRUE,01121,Talladega
+0155848,Oak Hill,Oak Hill,AL,Alabama,town,TRUE,01131,Wilcox
+0155992,Oakman,Oakman,AL,Alabama,town,TRUE,01127,Walker
+0156400,Odenville,Odenville,AL,Alabama,city,TRUE,01115,St. Clair
+0156472,Ohatchee,Ohatchee,AL,Alabama,town,TRUE,01015,Calhoun
+0157000,Oneonta,Oneonta,AL,Alabama,city,TRUE,01009,Blount
+0157024,Onycha,Onycha,AL,Alabama,town,TRUE,01039,Covington
+0157048,Opelika,Opelika,AL,Alabama,city,TRUE,01081,Lee
+0157120,Opp,Opp,AL,Alabama,city,TRUE,01039,Covington
+0157144,Orange Beach,Orange Beach,AL,Alabama,city,TRUE,01003,Baldwin
+0157240,Orrville,Orrville,AL,Alabama,town,TRUE,01047,Dallas
+0157384,Our Town,Our Town,AL,Alabama,cdp,FALSE,01123,Tallapoosa
+0157504,Owens Cross Roads,Owens Cross Roads,AL,Alabama,city,TRUE,01089,Madison
+0157576,Oxford,Oxford,AL,Alabama,city,TRUE,01015,Calhoun
+0157648,Ozark,Ozark,AL,Alabama,city,TRUE,01045,Dale
+0157696,Paint Rock,Paint Rock,AL,Alabama,town,TRUE,01071,Jackson
+0157912,Panola,Panola,AL,Alabama,cdp,FALSE,01119,Sumter
+0158272,Parrish,Parrish,AL,Alabama,town,TRUE,01127,Walker
+0158680,Pea Ridge,Pea Ridge,AL,Alabama,cdp,FALSE,01117,Shelby
+0158848,Pelham,Pelham,AL,Alabama,city,TRUE,01117,Shelby
+0158896,Pell City,Pell City,AL,Alabama,city,TRUE,01115,St. Clair
+0158968,Pennington,Pennington,AL,Alabama,town,TRUE,01023,Choctaw
+0159016,Penton,Penton,AL,Alabama,cdp,FALSE,01017,Chambers
+0159064,Perdido,Perdido,AL,Alabama,cdp,FALSE,01003,Baldwin
+0159088,Perdido Beach,Perdido Beach,AL,Alabama,town,TRUE,01003,Baldwin
+0159232,Peterman,Peterman,AL,Alabama,cdp,FALSE,01099,Monroe
+0159328,Petrey,Petrey,AL,Alabama,town,TRUE,01041,Crenshaw
+0159472,Phenix City,Phenix City,AL,Alabama,city,TRUE,01113,Russell
+0159496,Phil Campbell,Phil Campbell,AL,Alabama,town,TRUE,01059,Franklin
+0159592,Pickensville,Pickensville,AL,Alabama,town,TRUE,01107,Pickens
+0159640,Piedmont,Piedmont,AL,Alabama,city,TRUE,01015,Calhoun
+0159760,Pike Road,Pike Road,AL,Alabama,city,TRUE,01101,Montgomery
+0159832,Pinckard,Pinckard,AL,Alabama,town,TRUE,01045,Dale
+0159880,Pine Apple,Pine Apple,AL,Alabama,town,TRUE,01131,Wilcox
+0160240,Pine Hill,Pine Hill,AL,Alabama,town,TRUE,01131,Wilcox
+0160264,Pine Level,Pine Level,AL,Alabama,cdp,FALSE,01001,Autauga
+0160372,Pine Ridge,Pine Ridge,AL,Alabama,town,TRUE,01049,DeKalb
+0160648,Pinson,Pinson,AL,Alabama,city,TRUE,01073,Jefferson
+0160720,Pisgah,Pisgah,AL,Alabama,town,TRUE,01071,Jackson
+0161008,Pleasant Grove,Pleasant Grove,AL,Alabama,city,TRUE,01073,Jefferson
+0161038,Pleasant Groves,Pleasant Groves,AL,Alabama,town,TRUE,01071,Jackson
+0161488,Point Clear,Point Clear,AL,Alabama,cdp,FALSE,01003,Baldwin
+0161536,Pollard,Pollard,AL,Alabama,town,TRUE,01053,Escambia
+0162075,Powell,Powell,AL,Alabama,town,TRUE,01049,DeKalb
+0162328,Prattville,Prattville,AL,Alabama,city,TRUE,01001,Autauga
+0162472,Priceville,Priceville,AL,Alabama,city,TRUE,01103,Morgan
+0162496,Prichard,Prichard,AL,Alabama,city,TRUE,01097,Mobile
+0162688,Providence,Providence,AL,Alabama,town,TRUE,01091,Marengo
+0162952,Putnam,Putnam,AL,Alabama,cdp,FALSE,01091,Marengo
+0163216,Ragland,Ragland,AL,Alabama,town,TRUE,01115,St. Clair
+0163288,Rainbow City,Rainbow City,AL,Alabama,city,TRUE,01055,Etowah
+0163336,Rainsville,Rainsville,AL,Alabama,city,TRUE,01049,DeKalb
+0163408,Ranburne,Ranburne,AL,Alabama,town,TRUE,01029,Cleburne
+0163495,Ray,Ray,AL,Alabama,cdp,FALSE,01037,Coosa
+0163576,Red Bay,Red Bay,AL,Alabama,city,TRUE,01059,Franklin
+0163730,Redland,Redland,AL,Alabama,cdp,FALSE,01051,Elmore
+0163768,Red Level,Red Level,AL,Alabama,town,TRUE,01039,Covington
+0163912,Redstone Arsenal,Redstone Arsenal,AL,Alabama,cdp,FALSE,01089,Madison
+0163984,Reece City,Reece City,AL,Alabama,town,TRUE,01055,Etowah
+0164040,Reeltown,Reeltown,AL,Alabama,cdp,FALSE,01123,Tallapoosa
+0164104,Reform,Reform,AL,Alabama,town,TRUE,01107,Pickens
+0164152,Rehobeth,Rehobeth,AL,Alabama,town,TRUE,01069,Houston
+0164248,Remlap,Remlap,AL,Alabama,cdp,FALSE,01009,Blount
+0164368,Repton,Repton,AL,Alabama,town,TRUE,01035,Conecuh
+0164656,Ridgeville,Ridgeville,AL,Alabama,town,TRUE,01055,Etowah
+0164776,River Falls,River Falls,AL,Alabama,town,TRUE,01039,Covington
+0164920,Riverside,Riverside,AL,Alabama,city,TRUE,01115,St. Clair
+0165016,Riverview,Riverview,AL,Alabama,town,TRUE,01053,Escambia
+0165040,Roanoke,Roanoke,AL,Alabama,city,TRUE,01111,Randolph
+0165208,Robertsdale,Robertsdale,AL,Alabama,city,TRUE,01003,Baldwin
+0165412,Rock Creek,Rock Creek,AL,Alabama,cdp,FALSE,01073,Jefferson
+0165472,Rockford,Rockford,AL,Alabama,town,TRUE,01037,Coosa
+0165592,Rock Mills,Rock Mills,AL,Alabama,cdp,FALSE,01111,Randolph
+0165784,Rockville,Rockville,AL,Alabama,cdp,FALSE,01025,Clarke
+0166216,Rogersville,Rogersville,AL,Alabama,town,TRUE,01077,Lauderdale
+0166408,Rosa,Rosa,AL,Alabama,town,TRUE,01009,Blount
+0167056,Russellville,Russellville,AL,Alabama,city,TRUE,01059,Franklin
+0167176,Rutledge,Rutledge,AL,Alabama,town,TRUE,01041,Crenshaw
+0167536,St. Florian,St. Florian,AL,Alabama,town,TRUE,01077,Lauderdale
+0167584,St. Stephens,St. Stephens,AL,Alabama,cdp,FALSE,01129,Washington
+0167608,Saks,Saks,AL,Alabama,cdp,FALSE,01015,Calhoun
+0167800,Samson,Samson,AL,Alabama,town,TRUE,01061,Geneva
+0167920,Sand Rock,Sand Rock,AL,Alabama,town,TRUE,01019,Cherokee
+0168016,Sanford,Sanford,AL,Alabama,town,TRUE,01039,Covington
+0168160,Saraland,Saraland,AL,Alabama,city,TRUE,01097,Mobile
+0168280,Sardis City,Sardis City,AL,Alabama,town,TRUE,01055,Etowah
+0168352,Satsuma,Satsuma,AL,Alabama,city,TRUE,01097,Mobile
+0168736,Scottsboro,Scottsboro,AL,Alabama,city,TRUE,01071,Jackson
+0169000,Section,Section,AL,Alabama,town,TRUE,01071,Jackson
+0169120,Selma,Selma,AL,Alabama,city,TRUE,01047,Dallas
+0169180,Selmont-West Selmont,Selmont-West Selmont,AL,Alabama,cdp,FALSE,01047,Dallas
+0169240,Semmes,Semmes,AL,Alabama,city,TRUE,01097,Mobile
+0169648,Sheffield,Sheffield,AL,Alabama,city,TRUE,01033,Colbert
+0169672,Shelby,Shelby,AL,Alabama,cdp,FALSE,01117,Shelby
+0169840,Shiloh,Shiloh,AL,Alabama,town,TRUE,01049,DeKalb
+0169978,Shoal Creek,Shoal Creek,AL,Alabama,cdp,FALSE,01117,Shelby
+0170128,Shorter,Shorter,AL,Alabama,town,TRUE,01087,Macon
+0170416,Silas,Silas,AL,Alabama,town,TRUE,01023,Choctaw
+0170536,Silverhill,Silverhill,AL,Alabama,town,TRUE,01003,Baldwin
+0170632,Sims Chapel,Sims Chapel,AL,Alabama,cdp,FALSE,01129,Washington
+0170704,Sipsey,Sipsey,AL,Alabama,town,TRUE,01127,Walker
+0170896,Skyline,Skyline,AL,Alabama,town,TRUE,01071,Jackson
+0171040,Slocomb,Slocomb,AL,Alabama,city,TRUE,01061,Geneva
+0171190,Smiths Station,Smiths Station,AL,Alabama,city,TRUE,01081,Lee
+0171201,Smoke Rise,Smoke Rise,AL,Alabama,cdp,FALSE,01009,Blount
+0171280,Snead,Snead,AL,Alabama,town,TRUE,01009,Blount
+0171496,Somerville,Somerville,AL,Alabama,town,TRUE,01103,Morgan
+0171832,Southside,Southside,AL,Alabama,city,TRUE,01055,Etowah
+0171900,South Vinemont,South Vinemont,AL,Alabama,town,TRUE,01043,Cullman
+0171976,Spanish Fort,Spanish Fort,AL,Alabama,city,TRUE,01003,Baldwin
+0172408,Spring Garden,Spring Garden,AL,Alabama,cdp,FALSE,01019,Cherokee
+0172600,Springville,Springville,AL,Alabama,city,TRUE,01115,St. Clair
+0172672,Spruce Pine,Spruce Pine,AL,Alabama,cdp,FALSE,01059,Franklin
+0172720,Standing Rock,Standing Rock,AL,Alabama,cdp,FALSE,01017,Chambers
+0172816,Stapleton,Stapleton,AL,Alabama,cdp,FALSE,01003,Baldwin
+0172888,Steele,Steele,AL,Alabama,town,TRUE,01115,St. Clair
+0173056,Sterrett,Sterrett,AL,Alabama,cdp,FALSE,01117,Shelby
+0173080,Stevenson,Stevenson,AL,Alabama,town,TRUE,01071,Jackson
+0173152,Stewartville,Stewartville,AL,Alabama,cdp,FALSE,01037,Coosa
+0173272,Stockton,Stockton,AL,Alabama,cdp,FALSE,01003,Baldwin
+0173728,Sulligent,Sulligent,AL,Alabama,town,TRUE,01075,Lamar
+0173848,Sumiton,Sumiton,AL,Alabama,city,TRUE,01127,Walker
+0173872,Summerdale,Summerdale,AL,Alabama,town,TRUE,01003,Baldwin
+0174160,Susan Moore,Susan Moore,AL,Alabama,town,TRUE,01009,Blount
+0174304,Sweet Water,Sweet Water,AL,Alabama,town,TRUE,01091,Marengo
+0174352,Sylacauga,Sylacauga,AL,Alabama,city,TRUE,01121,Talladega
+0174400,Sylvania,Sylvania,AL,Alabama,town,TRUE,01049,DeKalb
+0174424,Sylvan Springs,Sylvan Springs,AL,Alabama,town,TRUE,01073,Jefferson
+0174592,Talladega,Talladega,AL,Alabama,city,TRUE,01121,Talladega
+0174616,Talladega Springs,Talladega Springs,AL,Alabama,town,TRUE,01121,Talladega
+0174688,Tallassee,Tallassee,AL,Alabama,city,TRUE,01051,Elmore
+0174976,Tarrant,Tarrant,AL,Alabama,city,TRUE,01073,Jefferson
+0175096,Taylor,Taylor,AL,Alabama,city,TRUE,01069,Houston
+0175768,Theodore,Theodore,AL,Alabama,cdp,FALSE,01097,Mobile
+0175936,Thomaston,Thomaston,AL,Alabama,town,TRUE,01091,Marengo
+0175960,Thomasville,Thomasville,AL,Alabama,city,TRUE,01025,Clarke
+0176080,Thorsby,Thorsby,AL,Alabama,city,TRUE,01021,Chilton
+0176200,Tibbie,Tibbie,AL,Alabama,cdp,FALSE,01129,Washington
+0176208,Tidmore Bend,Tidmore Bend,AL,Alabama,cdp,FALSE,01055,Etowah
+0176320,Tillmans Corner,Tillmans Corner,AL,Alabama,cdp,FALSE,01097,Mobile
+0176584,Town Creek,Town Creek,AL,Alabama,town,TRUE,01079,Lawrence
+0176632,Toxey,Toxey,AL,Alabama,town,TRUE,01023,Choctaw
+0176680,Trafford,Trafford,AL,Alabama,town,TRUE,01073,Jefferson
+0176824,Triana,Triana,AL,Alabama,city,TRUE,01089,Madison
+0176872,Trinity,Trinity,AL,Alabama,city,TRUE,01103,Morgan
+0176920,Troy,Troy,AL,Alabama,city,TRUE,01109,Pike
+0176944,Trussville,Trussville,AL,Alabama,city,TRUE,01073,Jefferson
+0177256,Tuscaloosa,Tuscaloosa,AL,Alabama,city,TRUE,01125,Tuscaloosa
+0177280,Tuscumbia,Tuscumbia,AL,Alabama,city,TRUE,01033,Colbert
+0177304,Tuskegee,Tuskegee,AL,Alabama,city,TRUE,01087,Macon
+0177352,Twin,Twin,AL,Alabama,town,TRUE,01093,Marion
+0177580,Underwood-Petersville,Underwood-Petersville,AL,Alabama,cdp,FALSE,01077,Lauderdale
+0177616,Union,Union,AL,Alabama,town,TRUE,01063,Greene
+0177784,Union Grove,Union Grove,AL,Alabama,town,TRUE,01095,Marshall
+0177880,Union Springs,Union Springs,AL,Alabama,city,TRUE,01011,Bullock
+0177904,Uniontown,Uniontown,AL,Alabama,city,TRUE,01105,Perry
+0178120,Uriah,Uriah,AL,Alabama,cdp,FALSE,01099,Monroe
+0178204,Valley,Valley,AL,Alabama,city,TRUE,01017,Chambers
+0178232,Valley Grande,Valley Grande,AL,Alabama,city,TRUE,01047,Dallas
+0178240,Valley Head,Valley Head,AL,Alabama,town,TRUE,01049,DeKalb
+0178264,Vance,Vance,AL,Alabama,city,TRUE,01125,Tuscaloosa
+0178312,Vandiver,Vandiver,AL,Alabama,cdp,FALSE,01117,Shelby
+0178480,Vernon,Vernon,AL,Alabama,town,TRUE,01075,Lamar
+0178552,Vestavia Hills,Vestavia Hills,AL,Alabama,city,TRUE,01073,Jefferson
+0178984,Vina,Vina,AL,Alabama,town,TRUE,01059,Franklin
+0179008,Vincent,Vincent,AL,Alabama,town,TRUE,01117,Shelby
+0179032,Vinegar Bend,Vinegar Bend,AL,Alabama,cdp,FALSE,01129,Washington
+0179272,Vredenburgh,Vredenburgh,AL,Alabama,town,TRUE,01099,Monroe
+0179344,Wadley,Wadley,AL,Alabama,town,TRUE,01111,Randolph
+0179488,Waldo,Waldo,AL,Alabama,town,TRUE,01121,Talladega
+0179728,Walnut Grove,Walnut Grove,AL,Alabama,town,TRUE,01055,Etowah
+0179944,Warrior,Warrior,AL,Alabama,city,TRUE,01073,Jefferson
+0180064,Waterloo,Waterloo,AL,Alabama,town,TRUE,01077,Lauderdale
+0180256,Waverly,Waverly,AL,Alabama,town,TRUE,01081,Lee
+0180352,Weaver,Weaver,AL,Alabama,city,TRUE,01015,Calhoun
+0180376,Webb,Webb,AL,Alabama,town,TRUE,01069,Houston
+0180496,Wedowee,Wedowee,AL,Alabama,town,TRUE,01111,Randolph
+0180736,Weogufka,Weogufka,AL,Alabama,cdp,FALSE,01037,Coosa
+0180928,West Blocton,West Blocton,AL,Alabama,town,TRUE,01007,Bibb
+0181084,West End-Cobb Town,West End-Cobb Town,AL,Alabama,cdp,FALSE,01015,Calhoun
+0181336,West Jefferson,West Jefferson,AL,Alabama,town,TRUE,01073,Jefferson
+0181504,Westover,Westover,AL,Alabama,town,TRUE,01117,Shelby
+0181528,West Point,West Point,AL,Alabama,town,TRUE,01043,Cullman
+0181720,Wetumpka,Wetumpka,AL,Alabama,city,TRUE,01051,Elmore
+0181744,Whatley,Whatley,AL,Alabama,cdp,FALSE,01025,Clarke
+0181912,White Hall,White Hall,AL,Alabama,town,TRUE,01085,Lowndes
+0182104,White Plains,White Plains,AL,Alabama,cdp,FALSE,01015,Calhoun
+0182176,Whitesboro,Whitesboro,AL,Alabama,cdp,FALSE,01055,Etowah
+0182848,Wilsonville,Wilsonville,AL,Alabama,town,TRUE,01117,Shelby
+0182872,Wilton,Wilton,AL,Alabama,town,TRUE,01117,Shelby
+0182992,Winfield,Winfield,AL,Alabama,city,TRUE,01093,Marion
+0183400,Woodland,Woodland,AL,Alabama,town,TRUE,01111,Randolph
+0183640,Woodstock,Woodstock,AL,Alabama,town,TRUE,01007,Bibb
+0183664,Woodville,Woodville,AL,Alabama,town,TRUE,01071,Jackson
+0183976,Yellow Bluff,Yellow Bluff,AL,Alabama,town,TRUE,01131,Wilcox
+0184096,York,York,AL,Alabama,city,TRUE,01119,Sumter

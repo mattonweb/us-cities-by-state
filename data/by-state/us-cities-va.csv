@@ -1,0 +1,689 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+5100110,Abbs Valley,Abbs Valley,VA,Virginia,cdp,FALSE,51185,Tazewell
+5100148,Abingdon,Abingdon,VA,Virginia,town,TRUE,51191,Washington
+5100180,Accomac,Accomac,VA,Virginia,town,TRUE,51001,Accomack
+5100468,Adwolf,Adwolf,VA,Virginia,cdp,FALSE,51173,Smyth
+5100484,Afton,Afton,VA,Virginia,cdp,FALSE,51125,Nelson
+5100724,Alberta,Alberta,VA,Virginia,town,TRUE,51025,Brunswick
+5100772,Aldie,Aldie,VA,Virginia,cdp,FALSE,51107,Loudoun
+5101000,Alexandria,Alexandria,VA,Virginia,city,TRUE,51510,Alexandria
+5101240,Allison Gap,Allison Gap,VA,Virginia,cdp,FALSE,51173,Smyth
+5101256,Allisonia,Allisonia,VA,Virginia,cdp,FALSE,51155,Pulaski
+5101416,Alonzaville,Alonzaville,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5101528,Altavista,Altavista,VA,Virginia,town,TRUE,51031,Campbell
+5101640,Amelia Court House,Amelia Court House,VA,Virginia,cdp,FALSE,51007,Amelia
+5101672,Amherst,Amherst,VA,Virginia,town,TRUE,51009,Amherst
+5101752,Amonate,Amonate,VA,Virginia,cdp,FALSE,51185,Tazewell
+5101912,Annandale,Annandale,VA,Virginia,cdp,FALSE,51059,Fairfax
+5102040,Appalachia,Appalachia,VA,Virginia,town,TRUE,51195,Wise
+5102064,Apple Mountain Lake,Apple Mountain Lake,VA,Virginia,cdp,FALSE,51187,Warren
+5102072,Appomattox,Appomattox,VA,Virginia,town,TRUE,51011,Appomattox
+5102112,Aquia Harbour,Aquia Harbour,VA,Virginia,cdp,FALSE,51179,Stafford
+5102248,Arcola,Arcola,VA,Virginia,cdp,FALSE,51107,Loudoun
+5103000,Arlington,Arlington,VA,Virginia,cdp,FALSE,51013,Arlington
+5103208,Arrington,Arrington,VA,Virginia,cdp,FALSE,51125,Nelson
+5103320,Ashburn,Ashburn,VA,Virginia,cdp,FALSE,51107,Loudoun
+5103368,Ashland,Ashland,VA,Virginia,town,TRUE,51085,Hanover
+5103512,Atkins,Atkins,VA,Virginia,cdp,FALSE,51173,Smyth
+5103528,Atlantic,Atlantic,VA,Virginia,cdp,FALSE,51001,Accomack
+5103608,Augusta Springs,Augusta Springs,VA,Virginia,cdp,FALSE,51015,Augusta
+5103656,Austinville,Austinville,VA,Virginia,cdp,FALSE,51197,Wythe
+5104088,Bailey's Crossroads,Bailey's Crossroads,VA,Virginia,cdp,FALSE,51059,Fairfax
+5104392,Barboursville,Barboursville,VA,Virginia,cdp,FALSE,51137,Orange
+5104856,Baskerville,Baskerville,VA,Virginia,cdp,FALSE,51117,Mecklenburg
+5104872,Bassett,Bassett,VA,Virginia,cdp,FALSE,51089,Henry
+5104904,Bastian,Bastian,VA,Virginia,cdp,FALSE,51021,Bland
+5104920,Basye,Basye,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5105200,Bayside,Bayside,VA,Virginia,cdp,FALSE,51001,Accomack
+5105256,Baywood,Baywood,VA,Virginia,cdp,FALSE,51077,Grayson
+5105336,Bealeton,Bealeton,VA,Virginia,cdp,FALSE,51061,Fauquier
+5105544,Bedford,Bedford,VA,Virginia,town,TRUE,51019,Bedford
+5105912,Belle Haven,Belle Haven,VA,Virginia,town,TRUE,51001,Accomack
+5105928,Belle Haven,Belle Haven,VA,Virginia,cdp,FALSE,51059,Fairfax
+5106216,Bellwood,Bellwood,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5106275,Belmont,Belmont,VA,Virginia,cdp,FALSE,51107,Loudoun
+5106336,Belmont Estates,Belmont Estates,VA,Virginia,cdp,FALSE,51165,Rockingham
+5106424,Belspring,Belspring,VA,Virginia,cdp,FALSE,51155,Pulaski
+5106512,Belview,Belview,VA,Virginia,cdp,FALSE,51121,Montgomery
+5106712,Benns Church,Benns Church,VA,Virginia,cdp,FALSE,51093,Isle of Wight
+5106728,Bensley,Bensley,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5106968,Berryville,Berryville,VA,Virginia,town,TRUE,51043,Clarke
+5107160,Bethel Manor,Bethel Manor,VA,Virginia,cdp,FALSE,51199,York
+5107400,Big Island,Big Island,VA,Virginia,cdp,FALSE,51019,Bedford
+5107448,Big Rock,Big Rock,VA,Virginia,cdp,FALSE,51027,Buchanan
+5107480,Big Stone Gap,Big Stone Gap,VA,Virginia,town,TRUE,51195,Wise
+5107484,Big Stone Gap East,Big Stone Gap East,VA,Virginia,cdp,FALSE,51195,Wise
+5107784,Blacksburg,Blacksburg,VA,Virginia,town,TRUE,51121,Montgomery
+5107832,Blackstone,Blackstone,VA,Virginia,town,TRUE,51135,Nottoway
+5107944,Blairs,Blairs,VA,Virginia,cdp,FALSE,51143,Pittsylvania
+5107976,Bland,Bland,VA,Virginia,cdp,FALSE,51021,Bland
+5108120,Bloxom,Bloxom,VA,Virginia,town,TRUE,51001,Accomack
+5108152,Bluefield,Bluefield,VA,Virginia,town,TRUE,51185,Tazewell
+5108200,Blue Ridge,Blue Ridge,VA,Virginia,cdp,FALSE,51023,Botetourt
+5108264,Blue Ridge Shores,Blue Ridge Shores,VA,Virginia,cdp,FALSE,51109,Louisa
+5108320,Bobtown,Bobtown,VA,Virginia,cdp,FALSE,51001,Accomack
+5108376,Boissevain,Boissevain,VA,Virginia,cdp,FALSE,51185,Tazewell
+5108472,Bon Air,Bon Air,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5108584,Boones Mill,Boones Mill,VA,Virginia,town,TRUE,51067,Franklin
+5108675,Boston,Boston,VA,Virginia,cdp,FALSE,51001,Accomack
+5108708,Boswell's Corner,Boswell's Corner,VA,Virginia,cdp,FALSE,51179,Stafford
+5108888,Bowling Green,Bowling Green,VA,Virginia,town,TRUE,51033,Caroline
+5108925,Bowmans Crossing,Bowmans Crossing,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5108984,Boyce,Boyce,VA,Virginia,town,TRUE,51043,Clarke
+5109016,Boydton,Boydton,VA,Virginia,town,TRUE,51117,Mecklenburg
+5109032,Boykins,Boykins,VA,Virginia,town,TRUE,51175,Southampton
+5109064,Bracey,Bracey,VA,Virginia,cdp,FALSE,51117,Mecklenburg
+5109072,Braddock,Braddock,VA,Virginia,cdp,FALSE,51059,Fairfax
+5109188,Brambleton,Brambleton,VA,Virginia,cdp,FALSE,51107,Loudoun
+5109208,Branchville,Branchville,VA,Virginia,town,TRUE,51175,Southampton
+5109248,Brandermill,Brandermill,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5109352,Brandy Station,Brandy Station,VA,Virginia,cdp,FALSE,51047,Culpeper
+5109400,Breaks,Breaks,VA,Virginia,cdp,FALSE,51027,Buchanan
+5109656,Bridgewater,Bridgewater,VA,Virginia,town,TRUE,51165,Rockingham
+5109752,Brightwood,Brightwood,VA,Virginia,cdp,FALSE,51113,Madison
+5109816,Bristol,Bristol,VA,Virginia,city,TRUE,51520,Bristol
+5109952,Broadlands,Broadlands,VA,Virginia,cdp,FALSE,51107,Loudoun
+5110040,Broadway,Broadway,VA,Virginia,town,TRUE,51165,Rockingham
+5110072,Brodnax,Brodnax,VA,Virginia,town,TRUE,51025,Brunswick
+5110296,Brookneal,Brookneal,VA,Virginia,town,TRUE,51031,Campbell
+5110568,Brucetown,Brucetown,VA,Virginia,cdp,FALSE,51069,Frederick
+5110744,Buchanan,Buchanan,VA,Virginia,town,TRUE,51023,Botetourt
+5110776,Buckhall,Buckhall,VA,Virginia,cdp,FALSE,51153,Prince William
+5110856,Buckingham Courthouse,Buckingham Courthouse,VA,Virginia,cdp,FALSE,51029,Buckingham
+5111032,Buena Vista,Buena Vista,VA,Virginia,city,TRUE,51530,Buena Vista
+5111224,Bull Run,Bull Run,VA,Virginia,cdp,FALSE,51059,Fairfax
+5111230,Bull Run,Bull Run,VA,Virginia,cdp,FALSE,51153,Prince William
+5111245,Bull Run Mountain Estates,Bull Run Mountain Estates,VA,Virginia,cdp,FALSE,51153,Prince William
+5111464,Burke,Burke,VA,Virginia,cdp,FALSE,51059,Fairfax
+5111470,Burke Centre,Burke Centre,VA,Virginia,cdp,FALSE,51059,Fairfax
+5111560,Burkeville,Burkeville,VA,Virginia,town,TRUE,51135,Nottoway
+5112136,Callaghan,Callaghan,VA,Virginia,cdp,FALSE,51005,Alleghany
+5112264,Calverton,Calverton,VA,Virginia,cdp,FALSE,51061,Fauquier
+5112472,Camp Barrett,Camp Barrett,VA,Virginia,cdp,FALSE,51179,Stafford
+5112590,Camptown,Camptown,VA,Virginia,cdp,FALSE,51093,Isle of Wight
+5112600,Cana,Cana,VA,Virginia,cdp,FALSE,51035,Carroll
+5112808,Cape Charles,Cape Charles,VA,Virginia,town,TRUE,51131,Northampton
+5112904,Capron,Capron,VA,Virginia,town,TRUE,51175,Southampton
+5112915,Captains Cove,Captains Cove,VA,Virginia,cdp,FALSE,51001,Accomack
+5113160,Carrollton,Carrollton,VA,Virginia,cdp,FALSE,51093,Isle of Wight
+5113192,Carrsville,Carrsville,VA,Virginia,cdp,FALSE,51093,Isle of Wight
+5113403,Cascades,Cascades,VA,Virginia,cdp,FALSE,51107,Loudoun
+5113512,Castlewood,Castlewood,VA,Virginia,cdp,FALSE,51167,Russell
+5113624,Catlett,Catlett,VA,Virginia,cdp,FALSE,51061,Fauquier
+5113635,Cats Bridge,Cats Bridge,VA,Virginia,cdp,FALSE,51001,Accomack
+5113720,Cave Spring,Cave Spring,VA,Virginia,cdp,FALSE,51161,Roanoke
+5113784,Cedar Bluff,Cedar Bluff,VA,Virginia,town,TRUE,51185,Tazewell
+5114312,Central Garage,Central Garage,VA,Virginia,cdp,FALSE,51101,King William
+5114440,Centreville,Centreville,VA,Virginia,cdp,FALSE,51059,Fairfax
+5114544,Chamberlayne,Chamberlayne,VA,Virginia,cdp,FALSE,51087,Henrico
+5114744,Chantilly,Chantilly,VA,Virginia,cdp,FALSE,51059,Fairfax
+5114904,Charles City,Charles City,VA,Virginia,cdp,FALSE,51036,Charles City
+5114952,Charlotte Court House,Charlotte Court House,VA,Virginia,town,TRUE,51037,Charlotte
+5114968,Charlottesville,Charlottesville,VA,Virginia,city,TRUE,51540,Charlottesville
+5114984,Chase City,Chase City,VA,Virginia,town,TRUE,51117,Mecklenburg
+5114995,Chase Crossing,Chase Crossing,VA,Virginia,cdp,FALSE,51001,Accomack
+5115000,Chatham,Chatham,VA,Virginia,town,TRUE,51143,Pittsylvania
+5115048,Chatmoss,Chatmoss,VA,Virginia,cdp,FALSE,51089,Henry
+5115112,Cheriton,Cheriton,VA,Virginia,town,TRUE,51131,Northampton
+5115176,Cherry Hill,Cherry Hill,VA,Virginia,cdp,FALSE,51153,Prince William
+5116000,Chesapeake,Chesapeake,VA,Virginia,city,TRUE,51550,Chesapeake
+5116096,Chester,Chester,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5116240,Chester Gap,Chester Gap,VA,Virginia,cdp,FALSE,51157,Rappahannock
+5116480,Chilhowie,Chilhowie,VA,Virginia,town,TRUE,51173,Smyth
+5116512,Chincoteague,Chincoteague,VA,Virginia,town,TRUE,51001,Accomack
+5116608,Christiansburg,Christiansburg,VA,Virginia,town,TRUE,51121,Montgomery
+5116736,Churchville,Churchville,VA,Virginia,cdp,FALSE,51015,Augusta
+5116880,Claremont,Claremont,VA,Virginia,town,TRUE,51181,Surry
+5116992,Clarksville,Clarksville,VA,Virginia,town,TRUE,51117,Mecklenburg
+5117040,Clary,Clary,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5117120,Claypool Hill,Claypool Hill,VA,Virginia,cdp,FALSE,51185,Tazewell
+5117296,Cleveland,Cleveland,VA,Virginia,town,TRUE,51167,Russell
+5117376,Clifton,Clifton,VA,Virginia,town,TRUE,51059,Fairfax
+5117424,Cliftondale Park,Cliftondale Park,VA,Virginia,cdp,FALSE,51005,Alleghany
+5117440,Clifton Forge,Clifton Forge,VA,Virginia,town,TRUE,51005,Alleghany
+5117504,Clinchco,Clinchco,VA,Virginia,town,TRUE,51051,Dickenson
+5117536,Clinchport,Clinchport,VA,Virginia,town,TRUE,51169,Scott
+5117552,Clintwood,Clintwood,VA,Virginia,town,TRUE,51051,Dickenson
+5117632,Clover,Clover,VA,Virginia,cdp,FALSE,51083,Halifax
+5117680,Cloverdale,Cloverdale,VA,Virginia,cdp,FALSE,51023,Botetourt
+5117776,Cluster Springs,Cluster Springs,VA,Virginia,cdp,FALSE,51083,Halifax
+5117952,Coeburn,Coeburn,VA,Virginia,town,TRUE,51195,Wise
+5118352,Collinsville,Collinsville,VA,Virginia,cdp,FALSE,51089,Henry
+5118400,Colonial Beach,Colonial Beach,VA,Virginia,town,TRUE,51193,Westmoreland
+5118448,Colonial Heights,Colonial Heights,VA,Virginia,city,TRUE,51570,Colonial Heights
+5118624,Columbia,Columbia,VA,Virginia,cdp,FALSE,51065,Fluvanna
+5118656,Columbia Furnace,Columbia Furnace,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5118880,Concord,Concord,VA,Virginia,cdp,FALSE,51031,Campbell
+5118944,Conicville,Conicville,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5119560,Countryside,Countryside,VA,Virginia,cdp,FALSE,51107,Loudoun
+5119571,County Center,County Center,VA,Virginia,cdp,FALSE,51153,Prince William
+5119600,Courtland,Courtland,VA,Virginia,town,TRUE,51175,Southampton
+5119728,Covington,Covington,VA,Virginia,city,TRUE,51580,Covington
+5119904,Craigsville,Craigsville,VA,Virginia,town,TRUE,51015,Augusta
+5120160,Crewe,Crewe,VA,Virginia,town,TRUE,51135,Nottoway
+5120240,Crimora,Crimora,VA,Virginia,cdp,FALSE,51015,Augusta
+5120436,Crosspointe,Crosspointe,VA,Virginia,cdp,FALSE,51059,Fairfax
+5120560,Crozet,Crozet,VA,Virginia,cdp,FALSE,51003,Albemarle
+5120752,Culpeper,Culpeper,VA,Virginia,town,TRUE,51047,Culpeper
+5120768,Cumberland,Cumberland,VA,Virginia,cdp,FALSE,51049,Cumberland
+5121008,Dahlgren,Dahlgren,VA,Virginia,cdp,FALSE,51099,King George
+5121016,Dahlgren Center,Dahlgren Center,VA,Virginia,cdp,FALSE,51099,King George
+5121088,Dale City,Dale City,VA,Virginia,cdp,FALSE,51153,Prince William
+5121152,Daleville,Daleville,VA,Virginia,cdp,FALSE,51023,Botetourt
+5121184,Damascus,Damascus,VA,Virginia,town,TRUE,51191,Washington
+5121312,Dante,Dante,VA,Virginia,cdp,FALSE,51167,Russell
+5121344,Danville,Danville,VA,Virginia,city,TRUE,51590,Danville
+5121648,Dayton,Dayton,VA,Virginia,town,TRUE,51165,Rockingham
+5121776,Deep Creek,Deep Creek,VA,Virginia,cdp,FALSE,51001,Accomack
+5121872,Deerfield,Deerfield,VA,Virginia,cdp,FALSE,51015,Augusta
+5122064,Deltaville,Deltaville,VA,Virginia,cdp,FALSE,51119,Middlesex
+5122160,Dendron,Dendron,VA,Virginia,town,TRUE,51181,Surry
+5122472,Difficult Run,Difficult Run,VA,Virginia,cdp,FALSE,51059,Fairfax
+5122560,Dillwyn,Dillwyn,VA,Virginia,town,TRUE,51029,Buckingham
+5122576,Dinwiddie,Dinwiddie,VA,Virginia,cdp,FALSE,51053,Dinwiddie
+5122640,Disputanta,Disputanta,VA,Virginia,cdp,FALSE,51149,Prince George
+5122976,Dooms,Dooms,VA,Virginia,cdp,FALSE,51015,Augusta
+5123008,Doran,Doran,VA,Virginia,cdp,FALSE,51185,Tazewell
+5123376,Drakes Branch,Drakes Branch,VA,Virginia,town,TRUE,51037,Charlotte
+5123392,Dranesville,Dranesville,VA,Virginia,cdp,FALSE,51059,Fairfax
+5123408,Draper,Draper,VA,Virginia,cdp,FALSE,51155,Pulaski
+5123584,Dryden,Dryden,VA,Virginia,cdp,FALSE,51105,Lee
+5123648,Dublin,Dublin,VA,Virginia,town,TRUE,51155,Pulaski
+5123680,Duffield,Duffield,VA,Virginia,town,TRUE,51169,Scott
+5123732,Dulles Town Center,Dulles Town Center,VA,Virginia,cdp,FALSE,51107,Loudoun
+5123744,Dumbarton,Dumbarton,VA,Virginia,cdp,FALSE,51087,Henrico
+5123760,Dumfries,Dumfries,VA,Virginia,town,TRUE,51153,Prince William
+5123776,Dunbar,Dunbar,VA,Virginia,cdp,FALSE,51195,Wise
+5123952,Dungannon,Dungannon,VA,Virginia,town,TRUE,51169,Scott
+5123984,Dunn Loring,Dunn Loring,VA,Virginia,cdp,FALSE,51059,Fairfax
+5124208,Eagle Rock,Eagle Rock,VA,Virginia,cdp,FALSE,51023,Botetourt
+5124272,Earlysville,Earlysville,VA,Virginia,cdp,FALSE,51003,Albemarle
+5124496,East Highland Park,East Highland Park,VA,Virginia,cdp,FALSE,51087,Henrico
+5124544,East Lexington,East Lexington,VA,Virginia,cdp,FALSE,51163,Rockbridge
+5124720,East Stone Gap,East Stone Gap,VA,Virginia,cdp,FALSE,51195,Wise
+5124752,Eastville,Eastville,VA,Virginia,town,TRUE,51131,Northampton
+5124816,Ebony,Ebony,VA,Virginia,cdp,FALSE,51025,Brunswick
+5125008,Edinburg,Edinburg,VA,Virginia,town,TRUE,51171,Shenandoah
+5125136,Eggleston,Eggleston,VA,Virginia,cdp,FALSE,51071,Giles
+5125408,Elkton,Elkton,VA,Virginia,town,TRUE,51165,Rockingham
+5125488,Elliston,Elliston,VA,Virginia,cdp,FALSE,51121,Montgomery
+5125792,Emory,Emory,VA,Virginia,cdp,FALSE,51191,Washington
+5125808,Emporia,Emporia,VA,Virginia,city,TRUE,51595,Emporia
+5125877,Enon,Enon,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5125968,Esmont,Esmont,VA,Virginia,cdp,FALSE,51003,Albemarle
+5126128,Ettrick,Ettrick,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5126384,Ewing,Ewing,VA,Virginia,cdp,FALSE,51105,Lee
+5126416,Exmore,Exmore,VA,Virginia,town,TRUE,51131,Northampton
+5126496,Fairfax,Fairfax,VA,Virginia,city,TRUE,51600,Fairfax
+5126592,Fairfax Station,Fairfax Station,VA,Virginia,cdp,FALSE,51059,Fairfax
+5126656,Fairfield,Fairfield,VA,Virginia,cdp,FALSE,51163,Rockbridge
+5126701,Fair Lakes,Fair Lakes,VA,Virginia,cdp,FALSE,51059,Fairfax
+5126736,Fairlawn,Fairlawn,VA,Virginia,cdp,FALSE,51155,Pulaski
+5126875,Fair Oaks,Fair Oaks,VA,Virginia,cdp,FALSE,51059,Fairfax
+5126944,Fairview,Fairview,VA,Virginia,cdp,FALSE,51117,Mecklenburg
+5127040,Fairview Beach,Fairview Beach,VA,Virginia,cdp,FALSE,51099,King George
+5127200,Falls Church,Falls Church,VA,Virginia,city,TRUE,51610,Falls Church
+5127232,Falls Mills,Falls Mills,VA,Virginia,cdp,FALSE,51185,Tazewell
+5127264,Falmouth,Falmouth,VA,Virginia,cdp,FALSE,51179,Stafford
+5127296,Fancy Gap,Fancy Gap,VA,Virginia,cdp,FALSE,51035,Carroll
+5127440,Farmville,Farmville,VA,Virginia,town,TRUE,51147,Prince Edward
+5127712,Ferrum,Ferrum,VA,Virginia,cdp,FALSE,51067,Franklin
+5127744,Fieldale,Fieldale,VA,Virginia,cdp,FALSE,51089,Henry
+5127824,Fincastle,Fincastle,VA,Virginia,town,TRUE,51023,Botetourt
+5127952,Fishers Hill,Fishers Hill,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5127968,Fishersville,Fishersville,VA,Virginia,cdp,FALSE,51015,Augusta
+5128496,Flint Hill,Flint Hill,VA,Virginia,cdp,FALSE,51157,Rappahannock
+5128528,Floris,Floris,VA,Virginia,cdp,FALSE,51059,Fairfax
+5128544,Floyd,Floyd,VA,Virginia,town,TRUE,51063,Floyd
+5128688,Forest,Forest,VA,Virginia,cdp,FALSE,51019,Bedford
+5128848,Forestville,Forestville,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5129008,Fort Belvoir,Fort Belvoir,VA,Virginia,cdp,FALSE,51059,Fairfax
+5129040,Fort Chiswell,Fort Chiswell,VA,Virginia,cdp,FALSE,51197,Wythe
+5129136,Fort Hunt,Fort Hunt,VA,Virginia,cdp,FALSE,51059,Fairfax
+5129152,Fort Lee,Fort Lee,VA,Virginia,cdp,FALSE,51149,Prince George
+5129552,Franconia,Franconia,VA,Virginia,cdp,FALSE,51059,Fairfax
+5129600,Franklin,Franklin,VA,Virginia,city,TRUE,51620,Franklin
+5129628,Franklin Farm,Franklin Farm,VA,Virginia,cdp,FALSE,51059,Fairfax
+5129712,Franktown,Franktown,VA,Virginia,cdp,FALSE,51131,Northampton
+5129744,Fredericksburg,Fredericksburg,VA,Virginia,city,TRUE,51630,Fredericksburg
+5129840,Free Union,Free Union,VA,Virginia,cdp,FALSE,51003,Albemarle
+5129920,Fries,Fries,VA,Virginia,town,TRUE,51077,Grayson
+5129968,Front Royal,Front Royal,VA,Virginia,town,TRUE,51187,Warren
+5130176,Gainesville,Gainesville,VA,Virginia,cdp,FALSE,51153,Prince William
+5130208,Galax,Galax,VA,Virginia,city,TRUE,51640,Galax
+5130384,Gargatha,Gargatha,VA,Virginia,cdp,FALSE,51001,Accomack
+5130480,Gasburg,Gasburg,VA,Virginia,cdp,FALSE,51025,Brunswick
+5130496,Gate City,Gate City,VA,Virginia,town,TRUE,51169,Scott
+5130618,George Mason,George Mason,VA,Virginia,cdp,FALSE,51059,Fairfax
+5131056,Glade Spring,Glade Spring,VA,Virginia,town,TRUE,51191,Washington
+5131136,Glasgow,Glasgow,VA,Virginia,town,TRUE,51163,Rockbridge
+5131200,Glen Allen,Glen Allen,VA,Virginia,cdp,FALSE,51087,Henrico
+5131376,Glen Lyn,Glen Lyn,VA,Virginia,town,TRUE,51071,Giles
+5131488,Glenvar,Glenvar,VA,Virginia,cdp,FALSE,51161,Roanoke
+5131504,Glen Wilton,Glen Wilton,VA,Virginia,cdp,FALSE,51023,Botetourt
+5131608,Gloucester Courthouse,Gloucester Courthouse,VA,Virginia,cdp,FALSE,51073,Gloucester
+5131616,Gloucester Point,Gloucester Point,VA,Virginia,cdp,FALSE,51073,Gloucester
+5131808,Goochland,Goochland,VA,Virginia,cdp,FALSE,51075,Goochland
+5131912,Goose Creek Village,Goose Creek Village,VA,Virginia,cdp,FALSE,51107,Loudoun
+5131936,Gordonsville,Gordonsville,VA,Virginia,town,TRUE,51137,Orange
+5131952,Gore,Gore,VA,Virginia,cdp,FALSE,51069,Frederick
+5131968,Goshen,Goshen,VA,Virginia,town,TRUE,51163,Rockbridge
+5132320,Gratton,Gratton,VA,Virginia,cdp,FALSE,51185,Tazewell
+5132496,Great Falls,Great Falls,VA,Virginia,cdp,FALSE,51059,Fairfax
+5132498,Great Falls Crossing,Great Falls Crossing,VA,Virginia,cdp,FALSE,51059,Fairfax
+5132560,Greenbackville,Greenbackville,VA,Virginia,cdp,FALSE,51001,Accomack
+5132592,Greenbriar,Greenbriar,VA,Virginia,cdp,FALSE,51059,Fairfax
+5132624,Greenbush,Greenbush,VA,Virginia,cdp,FALSE,51001,Accomack
+5132944,Greenville,Greenville,VA,Virginia,cdp,FALSE,51015,Augusta
+5133232,Gretna,Gretna,VA,Virginia,town,TRUE,51143,Pittsylvania
+5133488,Grottoes,Grottoes,VA,Virginia,town,TRUE,51165,Rockingham
+5133584,Groveton,Groveton,VA,Virginia,cdp,FALSE,51059,Fairfax
+5133648,Grundy,Grundy,VA,Virginia,town,TRUE,51027,Buchanan
+5133824,Gwynn,Gwynn,VA,Virginia,cdp,FALSE,51115,Mathews
+5134064,Halifax,Halifax,VA,Virginia,town,TRUE,51083,Halifax
+5134176,Hallwood,Hallwood,VA,Virginia,town,TRUE,51001,Accomack
+5134240,Hamilton,Hamilton,VA,Virginia,town,TRUE,51107,Loudoun
+5134304,Hampden-Sydney,Hampden-Sydney,VA,Virginia,cdp,FALSE,51147,Prince Edward
+5135000,Hampton,Hampton,VA,Virginia,city,TRUE,51650,Hampton
+5135160,Hanover,Hanover,VA,Virginia,cdp,FALSE,51085,Hanover
+5135240,Harborton,Harborton,VA,Virginia,cdp,FALSE,51001,Accomack
+5135624,Harrisonburg,Harrisonburg,VA,Virginia,city,TRUE,51660,Harrisonburg
+5135640,Harriston,Harriston,VA,Virginia,cdp,FALSE,51015,Augusta
+5135912,Hayfield,Hayfield,VA,Virginia,cdp,FALSE,51059,Fairfax
+5135976,Haymarket,Haymarket,VA,Virginia,town,TRUE,51153,Prince William
+5136008,Haysi,Haysi,VA,Virginia,town,TRUE,51051,Dickenson
+5136216,Heathsville,Heathsville,VA,Virginia,cdp,FALSE,51133,Northumberland
+5136445,Henry Fork,Henry Fork,VA,Virginia,cdp,FALSE,51067,Franklin
+5136648,Herndon,Herndon,VA,Virginia,town,TRUE,51059,Fairfax
+5137032,Highland Springs,Highland Springs,VA,Virginia,cdp,FALSE,51087,Henrico
+5137288,Hillsboro,Hillsboro,VA,Virginia,town,TRUE,51107,Loudoun
+5137336,Hillsville,Hillsville,VA,Virginia,town,TRUE,51035,Carroll
+5137380,Hilltown,Hilltown,VA,Virginia,cdp,FALSE,51077,Grayson
+5137432,Hiltons,Hiltons,VA,Virginia,cdp,FALSE,51169,Scott
+5137544,Hiwassee,Hiwassee,VA,Virginia,cdp,FALSE,51155,Pulaski
+5137880,Hollins,Hollins,VA,Virginia,cdp,FALSE,51161,Roanoke
+5138032,Hollymead,Hollymead,VA,Virginia,cdp,FALSE,51003,Albemarle
+5138280,Honaker,Honaker,VA,Virginia,town,TRUE,51167,Russell
+5138424,Hopewell,Hopewell,VA,Virginia,city,TRUE,51670,Hopewell
+5138504,Horntown,Horntown,VA,Virginia,cdp,FALSE,51001,Accomack
+5138552,Horse Pasture,Horse Pasture,VA,Virginia,cdp,FALSE,51089,Henry
+5138632,Hot Springs,Hot Springs,VA,Virginia,cdp,FALSE,51017,Bath
+5138785,Hudson Crossroads,Hudson Crossroads,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5139064,Huntington,Huntington,VA,Virginia,cdp,FALSE,51059,Fairfax
+5139224,Hurt,Hurt,VA,Virginia,town,TRUE,51143,Pittsylvania
+5139259,Hutchison,Hutchison,VA,Virginia,cdp,FALSE,51059,Fairfax
+5139304,Hybla Valley,Hybla Valley,VA,Virginia,cdp,FALSE,51059,Fairfax
+5139448,Idylwood,Idylwood,VA,Virginia,cdp,FALSE,51059,Fairfax
+5139528,Independence,Independence,VA,Virginia,town,TRUE,51077,Grayson
+5139544,Independent Hill,Independent Hill,VA,Virginia,cdp,FALSE,51153,Prince William
+5139916,Innovation,Innovation,VA,Virginia,cdp,FALSE,51153,Prince William
+5139920,Innsbrook,Innsbrook,VA,Virginia,cdp,FALSE,51087,Henrico
+5140024,Iron Gate,Iron Gate,VA,Virginia,town,TRUE,51005,Alleghany
+5140088,Irvington,Irvington,VA,Virginia,town,TRUE,51103,Lancaster
+5140216,Ivanhoe,Ivanhoe,VA,Virginia,cdp,FALSE,51197,Wythe
+5140232,Ivor,Ivor,VA,Virginia,town,TRUE,51175,Southampton
+5140248,Ivy,Ivy,VA,Virginia,cdp,FALSE,51003,Albemarle
+5140536,Jarratt,Jarratt,VA,Virginia,town,TRUE,51081,Greensville
+5141016,Jewell Ridge,Jewell Ridge,VA,Virginia,cdp,FALSE,51185,Tazewell
+5141144,Jolivue,Jolivue,VA,Virginia,cdp,FALSE,51015,Augusta
+5141272,Jonesville,Jonesville,VA,Virginia,town,TRUE,51105,Lee
+5141624,Keezletown,Keezletown,VA,Virginia,cdp,FALSE,51165,Rockingham
+5141656,Keller,Keller,VA,Virginia,town,TRUE,51001,Accomack
+5141832,Kenbridge,Kenbridge,VA,Virginia,town,TRUE,51111,Lunenburg
+5142104,Keokee,Keokee,VA,Virginia,cdp,FALSE,51105,Lee
+5142216,Keswick,Keswick,VA,Virginia,cdp,FALSE,51003,Albemarle
+5142264,Keysville,Keysville,VA,Virginia,town,TRUE,51037,Charlotte
+5142424,Kilmarnock,Kilmarnock,VA,Virginia,town,TRUE,51103,Lancaster
+5142501,Kincora,Kincora,VA,Virginia,cdp,FALSE,51107,Loudoun
+5142536,King and Queen Court House,King and Queen Court House,VA,Virginia,cdp,FALSE,51097,King and Queen
+5142568,King George,King George,VA,Virginia,cdp,FALSE,51099,King George
+5142664,Kings Park,Kings Park,VA,Virginia,cdp,FALSE,51059,Fairfax
+5142680,Kings Park West,Kings Park West,VA,Virginia,cdp,FALSE,51059,Fairfax
+5142746,Kingstowne,Kingstowne,VA,Virginia,cdp,FALSE,51059,Fairfax
+5142792,King William,King William,VA,Virginia,cdp,FALSE,51101,King William
+5143176,La Crosse,La Crosse,VA,Virginia,town,TRUE,51117,Mecklenburg
+5143224,Lafayette,Lafayette,VA,Virginia,cdp,FALSE,51121,Montgomery
+5143352,Lake Barcroft,Lake Barcroft,VA,Virginia,cdp,FALSE,51059,Fairfax
+5143359,Lake Caroline,Lake Caroline,VA,Virginia,cdp,FALSE,51033,Caroline
+5143392,Lake Holiday,Lake Holiday,VA,Virginia,cdp,FALSE,51069,Frederick
+5143420,Lake Land'Or,Lake Land'Or,VA,Virginia,cdp,FALSE,51033,Caroline
+5143424,Lake Monticello,Lake Monticello,VA,Virginia,cdp,FALSE,51065,Fluvanna
+5143430,Lake of the Woods,Lake of the Woods,VA,Virginia,cdp,FALSE,51137,Orange
+5143432,Lake Ridge,Lake Ridge,VA,Virginia,cdp,FALSE,51153,Prince William
+5143464,Lakeside,Lakeside,VA,Virginia,cdp,FALSE,51087,Henrico
+5143600,Lake Wilderness,Lake Wilderness,VA,Virginia,cdp,FALSE,51177,Spotsylvania
+5143704,Lancaster,Lancaster,VA,Virginia,cdp,FALSE,51103,Lancaster
+5144048,Lansdowne,Lansdowne,VA,Virginia,cdp,FALSE,51107,Loudoun
+5144280,Laurel,Laurel,VA,Virginia,cdp,FALSE,51087,Henrico
+5144430,Laurel Hill,Laurel Hill,VA,Virginia,cdp,FALSE,51059,Fairfax
+5144476,Laurel Park,Laurel Park,VA,Virginia,cdp,FALSE,51089,Henry
+5144520,Lawrenceville,Lawrenceville,VA,Virginia,town,TRUE,51025,Brunswick
+5144620,Laymantown,Laymantown,VA,Virginia,cdp,FALSE,51023,Botetourt
+5144696,Lebanon,Lebanon,VA,Virginia,town,TRUE,51167,Russell
+5144712,Lebanon Church,Lebanon Church,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5144952,Lee Mont,Lee Mont,VA,Virginia,cdp,FALSE,51001,Accomack
+5144984,Leesburg,Leesburg,VA,Virginia,town,TRUE,51107,Loudoun
+5145008,Leesylvania,Leesylvania,VA,Virginia,cdp,FALSE,51153,Prince William
+5145512,Lexington,Lexington,VA,Virginia,city,TRUE,51678,Lexington
+5145784,Lincolnia,Lincolnia,VA,Virginia,cdp,FALSE,51059,Fairfax
+5145957,Linton Hall,Linton Hall,VA,Virginia,cdp,FALSE,51153,Prince William
+5145960,Linville,Linville,VA,Virginia,cdp,FALSE,51165,Rockingham
+5146328,Loch Lomond,Loch Lomond,VA,Virginia,cdp,FALSE,51153,Prince William
+5146410,Locust Grove,Locust Grove,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5146456,Locust Mount,Locust Mount,VA,Virginia,cdp,FALSE,51001,Accomack
+5146760,Long Branch,Long Branch,VA,Virginia,cdp,FALSE,51059,Fairfax
+5147064,Lorton,Lorton,VA,Virginia,cdp,FALSE,51059,Fairfax
+5147136,Loudoun Valley Estates,Loudoun Valley Estates,VA,Virginia,cdp,FALSE,51107,Loudoun
+5147144,Louisa,Louisa,VA,Virginia,town,TRUE,51109,Louisa
+5147208,Lovettsville,Lovettsville,VA,Virginia,town,TRUE,51107,Loudoun
+5147224,Lovingston,Lovingston,VA,Virginia,cdp,FALSE,51125,Nelson
+5147296,Lowes Island,Lowes Island,VA,Virginia,cdp,FALSE,51107,Loudoun
+5147352,Low Moor,Low Moor,VA,Virginia,cdp,FALSE,51005,Alleghany
+5147496,Lunenburg,Lunenburg,VA,Virginia,cdp,FALSE,51111,Lunenburg
+5147528,Luray,Luray,VA,Virginia,town,TRUE,51139,Page
+5147672,Lynchburg,Lynchburg,VA,Virginia,city,TRUE,51680,Lynchburg
+5147720,Lyndhurst,Lyndhurst,VA,Virginia,cdp,FALSE,51015,Augusta
+5148184,McDowell,McDowell,VA,Virginia,cdp,FALSE,51091,Highland
+5148232,McGaheysville,McGaheysville,VA,Virginia,cdp,FALSE,51165,Rockingham
+5148344,McKenney,McKenney,VA,Virginia,town,TRUE,51053,Dinwiddie
+5148376,McLean,McLean,VA,Virginia,cdp,FALSE,51059,Fairfax
+5148445,McMullin,McMullin,VA,Virginia,cdp,FALSE,51173,Smyth
+5148450,McNair,McNair,VA,Virginia,cdp,FALSE,51059,Fairfax
+5148488,Madison,Madison,VA,Virginia,town,TRUE,51113,Madison
+5148520,Madison Heights,Madison Heights,VA,Virginia,cdp,FALSE,51009,Amherst
+5148776,Makemie Park,Makemie Park,VA,Virginia,cdp,FALSE,51001,Accomack
+5148856,Mallow,Mallow,VA,Virginia,cdp,FALSE,51005,Alleghany
+5148952,Manassas,Manassas,VA,Virginia,city,TRUE,51683,Manassas
+5148968,Manassas Park,Manassas Park,VA,Virginia,city,TRUE,51685,Manassas Park
+5148996,Manchester,Manchester,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5149144,Mantua,Mantua,VA,Virginia,cdp,FALSE,51059,Fairfax
+5149320,Mappsburg,Mappsburg,VA,Virginia,cdp,FALSE,51001,Accomack
+5149336,Mappsville,Mappsville,VA,Virginia,cdp,FALSE,51001,Accomack
+5149464,Marion,Marion,VA,Virginia,town,TRUE,51173,Smyth
+5149656,Marshall,Marshall,VA,Virginia,cdp,FALSE,51061,Fauquier
+5149784,Martinsville,Martinsville,VA,Virginia,city,TRUE,51690,Martinsville
+5149998,Mason Neck,Mason Neck,VA,Virginia,cdp,FALSE,51059,Fairfax
+5150020,Massanetta Springs,Massanetta Springs,VA,Virginia,cdp,FALSE,51165,Rockingham
+5150030,Massanutten,Massanutten,VA,Virginia,cdp,FALSE,51165,Rockingham
+5150104,Mathews,Mathews,VA,Virginia,cdp,FALSE,51115,Mathews
+5150136,Matoaca,Matoaca,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5150200,Maurertown,Maurertown,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5150312,Max Meadows,Max Meadows,VA,Virginia,cdp,FALSE,51197,Wythe
+5150568,Meadowbrook,Meadowbrook,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5150696,Meadows of Dan,Meadows of Dan,VA,Virginia,cdp,FALSE,51141,Patrick
+5150760,Meadowview,Meadowview,VA,Virginia,cdp,FALSE,51191,Washington
+5150840,Mechanicsburg,Mechanicsburg,VA,Virginia,cdp,FALSE,51021,Bland
+5150856,Mechanicsville,Mechanicsville,VA,Virginia,cdp,FALSE,51085,Hanover
+5150984,Melfa,Melfa,VA,Virginia,town,TRUE,51001,Accomack
+5151096,Mendota,Mendota,VA,Virginia,cdp,FALSE,51191,Washington
+5151192,Merrifield,Merrifield,VA,Virginia,cdp,FALSE,51059,Fairfax
+5151208,Merrimac,Merrimac,VA,Virginia,cdp,FALSE,51121,Montgomery
+5151362,Metompkin,Metompkin,VA,Virginia,cdp,FALSE,51001,Accomack
+5151432,Middlebrook,Middlebrook,VA,Virginia,cdp,FALSE,51015,Augusta
+5151448,Middleburg,Middleburg,VA,Virginia,town,TRUE,51107,Loudoun
+5151512,Middletown,Middletown,VA,Virginia,town,TRUE,51069,Frederick
+5151544,Midland,Midland,VA,Virginia,cdp,FALSE,51061,Fauquier
+5151560,Midlothian,Midlothian,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5151848,Millboro,Millboro,VA,Virginia,cdp,FALSE,51017,Bath
+5152120,Mineral,Mineral,VA,Virginia,town,TRUE,51109,Louisa
+5152408,Modest Town,Modest Town,VA,Virginia,cdp,FALSE,51001,Accomack
+5152536,Moneta,Moneta,VA,Virginia,cdp,FALSE,51019,Bedford
+5152658,Montclair,Montclair,VA,Virginia,cdp,FALSE,51153,Prince William
+5152680,Monterey,Monterey,VA,Virginia,town,TRUE,51091,Highland
+5152904,Montrose,Montrose,VA,Virginia,cdp,FALSE,51087,Henrico
+5152952,Montross,Montross,VA,Virginia,town,TRUE,51193,Westmoreland
+5152968,Montvale,Montvale,VA,Virginia,cdp,FALSE,51019,Bedford
+5153030,Moorefield,Moorefield,VA,Virginia,cdp,FALSE,51107,Loudoun
+5153480,Motley,Motley,VA,Virginia,cdp,FALSE,51143,Pittsylvania
+5153584,Mountain Road,Mountain Road,VA,Virginia,cdp,FALSE,51083,Halifax
+5153832,Mount Clifton,Mount Clifton,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5153864,Mount Crawford,Mount Crawford,VA,Virginia,town,TRUE,51165,Rockingham
+5153944,Mount Hermon,Mount Hermon,VA,Virginia,cdp,FALSE,51143,Pittsylvania
+5153992,Mount Jackson,Mount Jackson,VA,Virginia,town,TRUE,51171,Shenandoah
+5154056,Mount Olive,Mount Olive,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5154120,Mount Sidney,Mount Sidney,VA,Virginia,cdp,FALSE,51015,Augusta
+5154144,Mount Vernon,Mount Vernon,VA,Virginia,cdp,FALSE,51059,Fairfax
+5154904,Narrows,Narrows,VA,Virginia,town,TRUE,51071,Giles
+5154984,Nassawadox,Nassawadox,VA,Virginia,town,TRUE,51131,Northampton
+5155000,Nathalie,Nathalie,VA,Virginia,cdp,FALSE,51083,Halifax
+5155208,Navy,Navy,VA,Virginia,cdp,FALSE,51059,Fairfax
+5155400,Nellysford,Nellysford,VA,Virginia,cdp,FALSE,51125,Nelson
+5155448,Nelsonia,Nelsonia,VA,Virginia,cdp,FALSE,51001,Accomack
+5155528,New Baltimore,New Baltimore,VA,Virginia,cdp,FALSE,51061,Fauquier
+5155592,New Castle,New Castle,VA,Virginia,town,TRUE,51045,Craig
+5155608,New Church,New Church,VA,Virginia,cdp,FALSE,51001,Accomack
+5155720,New Hope,New Hope,VA,Virginia,cdp,FALSE,51015,Augusta
+5155752,Newington,Newington,VA,Virginia,cdp,FALSE,51059,Fairfax
+5155758,Newington Forest,Newington Forest,VA,Virginia,cdp,FALSE,51059,Fairfax
+5155800,New Kent,New Kent,VA,Virginia,cdp,FALSE,51127,New Kent
+5155848,New Market,New Market,VA,Virginia,town,TRUE,51171,Shenandoah
+5156000,Newport News,Newport News,VA,Virginia,city,TRUE,51700,Newport News
+5156048,New River,New River,VA,Virginia,cdp,FALSE,51155,Pulaski
+5156096,Newsoms,Newsoms,VA,Virginia,town,TRUE,51175,Southampton
+5156304,Nickelsville,Nickelsville,VA,Virginia,town,TRUE,51169,Scott
+5156464,Nokesville,Nokesville,VA,Virginia,cdp,FALSE,51153,Prince William
+5157000,Norfolk,Norfolk,VA,Virginia,city,TRUE,51710,Norfolk
+5157368,North Garden,North Garden,VA,Virginia,cdp,FALSE,51003,Albemarle
+5157531,North Shore,North Shore,VA,Virginia,cdp,FALSE,51067,Franklin
+5157560,North Springfield,North Springfield,VA,Virginia,cdp,FALSE,51059,Fairfax
+5157688,Norton,Norton,VA,Virginia,city,TRUE,51720,Norton
+5157870,Nottoway Court House,Nottoway Court House,VA,Virginia,cdp,FALSE,51135,Nottoway
+5158104,Oak Grove,Oak Grove,VA,Virginia,cdp,FALSE,51107,Loudoun
+5158184,Oak Hall,Oak Hall,VA,Virginia,cdp,FALSE,51001,Accomack
+5158312,Oak Level,Oak Level,VA,Virginia,cdp,FALSE,51089,Henry
+5158472,Oakton,Oakton,VA,Virginia,cdp,FALSE,51059,Fairfax
+5158696,Occoquan,Occoquan,VA,Virginia,town,TRUE,51153,Prince William
+5159336,Onancock,Onancock,VA,Virginia,town,TRUE,51001,Accomack
+5159364,One Loudoun,One Loudoun,VA,Virginia,cdp,FALSE,51107,Loudoun
+5159384,Onley,Onley,VA,Virginia,town,TRUE,51001,Accomack
+5159416,Opal,Opal,VA,Virginia,cdp,FALSE,51061,Fauquier
+5159496,Orange,Orange,VA,Virginia,town,TRUE,51137,Orange
+5159672,Orkney Springs,Orkney Springs,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5159752,Osaka,Osaka,VA,Virginia,cdp,FALSE,51195,Wise
+5160296,Painter,Painter,VA,Virginia,town,TRUE,51001,Accomack
+5160392,Palmyra,Palmyra,VA,Virginia,cdp,FALSE,51065,Fluvanna
+5160488,Pamplin City,Pamplin City,VA,Virginia,town,TRUE,51011,Appomattox
+5160512,Pantops,Pantops,VA,Virginia,cdp,FALSE,51003,Albemarle
+5160536,Paris,Paris,VA,Virginia,cdp,FALSE,51061,Fauquier
+5160680,Parksley,Parksley,VA,Virginia,town,TRUE,51001,Accomack
+5160840,Parrott,Parrott,VA,Virginia,cdp,FALSE,51155,Pulaski
+5160888,Passapatanzy,Passapatanzy,VA,Virginia,cdp,FALSE,51099,King George
+5160920,Pastoria,Pastoria,VA,Virginia,cdp,FALSE,51001,Accomack
+5160984,Patrick Springs,Patrick Springs,VA,Virginia,cdp,FALSE,51141,Patrick
+5161208,Pearisburg,Pearisburg,VA,Virginia,town,TRUE,51071,Giles
+5161336,Pembroke,Pembroke,VA,Virginia,town,TRUE,51071,Giles
+5161464,Penhook,Penhook,VA,Virginia,cdp,FALSE,51067,Franklin
+5161560,Pennington Gap,Pennington Gap,VA,Virginia,town,TRUE,51105,Lee
+5161832,Petersburg,Petersburg,VA,Virginia,city,TRUE,51730,Petersburg
+5161896,Phenix,Phenix,VA,Virginia,town,TRUE,51037,Charlotte
+5162264,Pimmit Hills,Pimmit Hills,VA,Virginia,cdp,FALSE,51059,Fairfax
+5162738,Piney Mountain,Piney Mountain,VA,Virginia,cdp,FALSE,51003,Albemarle
+5163190,Plum Creek,Plum Creek,VA,Virginia,cdp,FALSE,51121,Montgomery
+5163288,Pocahontas,Pocahontas,VA,Virginia,town,TRUE,51185,Tazewell
+5163768,Poquoson,Poquoson,VA,Virginia,city,TRUE,51735,Poquoson
+5163896,Port Republic,Port Republic,VA,Virginia,cdp,FALSE,51165,Rockingham
+5163928,Port Royal,Port Royal,VA,Virginia,town,TRUE,51033,Caroline
+5164000,Portsmouth,Portsmouth,VA,Virginia,city,TRUE,51740,Portsmouth
+5164152,Potomac Mills,Potomac Mills,VA,Virginia,cdp,FALSE,51153,Prince William
+5164272,Pound,Pound,VA,Virginia,town,TRUE,51195,Wise
+5164288,Pounding Mill,Pounding Mill,VA,Virginia,cdp,FALSE,51185,Tazewell
+5164384,Powhatan,Powhatan,VA,Virginia,cdp,FALSE,51145,Powhatan
+5164512,Prices Fork,Prices Fork,VA,Virginia,cdp,FALSE,51121,Montgomery
+5164560,Prince George,Prince George,VA,Virginia,cdp,FALSE,51149,Prince George
+5164880,Pulaski,Pulaski,VA,Virginia,town,TRUE,51155,Pulaski
+5164976,Pungoteague,Pungoteague,VA,Virginia,cdp,FALSE,51001,Accomack
+5165008,Purcellville,Purcellville,VA,Virginia,town,TRUE,51107,Loudoun
+5165120,Quantico,Quantico,VA,Virginia,town,TRUE,51153,Prince William
+5165128,Quantico Base,Quantico Base,VA,Virginia,cdp,FALSE,51153,Prince William
+5165248,Quicksburg,Quicksburg,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5165280,Quinby,Quinby,VA,Virginia,cdp,FALSE,51001,Accomack
+5165392,Radford,Radford,VA,Virginia,city,TRUE,51750,Radford
+5165744,Raven,Raven,VA,Virginia,cdp,FALSE,51185,Tazewell
+5165776,Ravensworth,Ravensworth,VA,Virginia,cdp,FALSE,51059,Fairfax
+5166032,Rectortown,Rectortown,VA,Virginia,cdp,FALSE,51061,Fauquier
+5166512,Remington,Remington,VA,Virginia,town,TRUE,51061,Fauquier
+5166672,Reston,Reston,VA,Virginia,cdp,FALSE,51059,Fairfax
+5166800,Rhoadesville,Rhoadesville,VA,Virginia,cdp,FALSE,51137,Orange
+5166896,Rich Creek,Rich Creek,VA,Virginia,town,TRUE,51071,Giles
+5166928,Richlands,Richlands,VA,Virginia,town,TRUE,51185,Tazewell
+5167000,Richmond,Richmond,VA,Virginia,city,TRUE,51760,Richmond
+5167208,Ridgeway,Ridgeway,VA,Virginia,town,TRUE,51089,Henry
+5167256,Riner,Riner,VA,Virginia,cdp,FALSE,51121,Montgomery
+5167288,Rio,Rio,VA,Virginia,cdp,FALSE,51003,Albemarle
+5167304,Ripplemead,Ripplemead,VA,Virginia,cdp,FALSE,51071,Giles
+5167331,Rivanna,Rivanna,VA,Virginia,cdp,FALSE,51003,Albemarle
+5167352,Riverdale,Riverdale,VA,Virginia,cdp,FALSE,51083,Halifax
+5167704,Riverview,Riverview,VA,Virginia,cdp,FALSE,51195,Wise
+5168000,Roanoke,Roanoke,VA,Virginia,city,TRUE,51770,Roanoke
+5168470,Rockwood,Rockwood,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5168480,Rocky Gap,Rocky Gap,VA,Virginia,cdp,FALSE,51021,Bland
+5168496,Rocky Mount,Rocky Mount,VA,Virginia,town,TRUE,51067,Franklin
+5168880,Rose Hill,Rose Hill,VA,Virginia,cdp,FALSE,51059,Fairfax
+5168885,Rose Hill,Rose Hill,VA,Virginia,cdp,FALSE,51105,Lee
+5169168,Round Hill,Round Hill,VA,Virginia,town,TRUE,51107,Loudoun
+5169360,Ruckersville,Ruckersville,VA,Virginia,cdp,FALSE,51079,Greene
+5169456,Rural Retreat,Rural Retreat,VA,Virginia,town,TRUE,51197,Wythe
+5169472,Rushmere,Rushmere,VA,Virginia,cdp,FALSE,51093,Isle of Wight
+5169536,Rustburg,Rustburg,VA,Virginia,cdp,FALSE,51031,Campbell
+5169792,St. Charles,St. Charles,VA,Virginia,cdp,FALSE,51105,Lee
+5169936,St. Paul,St. Paul,VA,Virginia,town,TRUE,51167,Russell
+5170000,Salem,Salem,VA,Virginia,city,TRUE,51775,Salem
+5170096,Saltville,Saltville,VA,Virginia,town,TRUE,51173,Smyth
+5170112,Saluda,Saluda,VA,Virginia,cdp,FALSE,51119,Middlesex
+5170256,Sandston,Sandston,VA,Virginia,cdp,FALSE,51087,Henrico
+5170296,Sandy Level,Sandy Level,VA,Virginia,cdp,FALSE,51089,Henry
+5170352,Sanford,Sanford,VA,Virginia,cdp,FALSE,51001,Accomack
+5170480,Saumsville,Saumsville,VA,Virginia,cdp,FALSE,51171,Shenandoah
+5170520,Savage Town,Savage Town,VA,Virginia,cdp,FALSE,51001,Accomack
+5170528,Savageville,Savageville,VA,Virginia,cdp,FALSE,51001,Accomack
+5170576,Saxis,Saxis,VA,Virginia,town,TRUE,51001,Accomack
+5170680,Schooner Bay,Schooner Bay,VA,Virginia,cdp,FALSE,51001,Accomack
+5170704,Schuyler,Schuyler,VA,Virginia,cdp,FALSE,51125,Nelson
+5170715,Scotland,Scotland,VA,Virginia,cdp,FALSE,51181,Surry
+5170752,Scottsburg,Scottsburg,VA,Virginia,town,TRUE,51083,Halifax
+5170800,Scottsville,Scottsville,VA,Virginia,town,TRUE,51003,Albemarle
+5171040,Sedley,Sedley,VA,Virginia,cdp,FALSE,51175,Southampton
+5171072,Selma,Selma,VA,Virginia,cdp,FALSE,51005,Alleghany
+5171216,Seven Corners,Seven Corners,VA,Virginia,cdp,FALSE,51059,Fairfax
+5171264,Seven Mile Ford,Seven Mile Ford,VA,Virginia,cdp,FALSE,51173,Smyth
+5171625,Shawneeland,Shawneeland,VA,Virginia,cdp,FALSE,51069,Frederick
+5171632,Shawsville,Shawsville,VA,Virginia,cdp,FALSE,51121,Montgomery
+5171776,Shenandoah,Shenandoah,VA,Virginia,town,TRUE,51139,Page
+5171810,Shenandoah Farms,Shenandoah Farms,VA,Virginia,cdp,FALSE,51187,Warren
+5171825,Shenandoah Retreat,Shenandoah Retreat,VA,Virginia,cdp,FALSE,51043,Clarke
+5171826,Shenandoah Shores,Shenandoah Shores,VA,Virginia,cdp,FALSE,51187,Warren
+5171904,Sherando,Sherando,VA,Virginia,cdp,FALSE,51015,Augusta
+5172080,Shipman,Shipman,VA,Virginia,cdp,FALSE,51125,Nelson
+5172272,Short Pump,Short Pump,VA,Virginia,cdp,FALSE,51087,Henrico
+5172736,Singers Glen,Singers Glen,VA,Virginia,cdp,FALSE,51165,Rockingham
+5172935,Skyland Estates,Skyland Estates,VA,Virginia,cdp,FALSE,51187,Warren
+5173200,Smithfield,Smithfield,VA,Virginia,town,TRUE,51093,Isle of Wight
+5173376,Snowville,Snowville,VA,Virginia,cdp,FALSE,51155,Pulaski
+5173624,Southampton Meadows,Southampton Meadows,VA,Virginia,cdp,FALSE,51175,Southampton
+5173712,South Boston,South Boston,VA,Virginia,town,TRUE,51083,Halifax
+5173760,Southern Gateway,Southern Gateway,VA,Virginia,cdp,FALSE,51179,Stafford
+5173904,South Hill,South Hill,VA,Virginia,town,TRUE,51117,Mecklenburg
+5174100,South Riding,South Riding,VA,Virginia,cdp,FALSE,51107,Loudoun
+5174120,South Run,South Run,VA,Virginia,cdp,FALSE,51059,Fairfax
+5174160,Southside Chesconessex,Southside Chesconessex,VA,Virginia,cdp,FALSE,51001,Accomack
+5174384,Sperryville,Sperryville,VA,Virginia,cdp,FALSE,51157,Rappahannock
+5174470,Spotsylvania Courthouse,Spotsylvania Courthouse,VA,Virginia,cdp,FALSE,51177,Spotsylvania
+5174592,Springfield,Springfield,VA,Virginia,cdp,FALSE,51059,Fairfax
+5174848,Springville,Springville,VA,Virginia,cdp,FALSE,51185,Tazewell
+5174916,Stafford Courthouse,Stafford Courthouse,VA,Virginia,cdp,FALSE,51179,Stafford
+5175008,Stanardsville,Stanardsville,VA,Virginia,town,TRUE,51079,Greene
+5175024,Stanley,Stanley,VA,Virginia,town,TRUE,51139,Page
+5175040,Stanleytown,Stanleytown,VA,Virginia,cdp,FALSE,51089,Henry
+5175216,Staunton,Staunton,VA,Virginia,city,TRUE,51790,Staunton
+5175344,Stephens City,Stephens City,VA,Virginia,town,TRUE,51069,Frederick
+5175376,Sterling,Sterling,VA,Virginia,cdp,FALSE,51107,Loudoun
+5175440,Stevens Creek,Stevens Creek,VA,Virginia,cdp,FALSE,51077,Grayson
+5175504,Stewartsville,Stewartsville,VA,Virginia,cdp,FALSE,51019,Bedford
+5175536,Stickleyville,Stickleyville,VA,Virginia,cdp,FALSE,51105,Lee
+5175680,Stonega,Stonega,VA,Virginia,cdp,FALSE,51195,Wise
+5175702,Stone Ridge,Stone Ridge,VA,Virginia,cdp,FALSE,51107,Loudoun
+5175840,Stony Creek,Stony Creek,VA,Virginia,town,TRUE,51183,Sussex
+5176000,Strasburg,Strasburg,VA,Virginia,town,TRUE,51171,Shenandoah
+5176256,Stuart,Stuart,VA,Virginia,town,TRUE,51141,Patrick
+5176272,Stuarts Draft,Stuarts Draft,VA,Virginia,cdp,FALSE,51015,Augusta
+5176416,Sudley,Sudley,VA,Virginia,cdp,FALSE,51153,Prince William
+5176432,Suffolk,Suffolk,VA,Virginia,city,TRUE,51800,Suffolk
+5176448,Sugar Grove,Sugar Grove,VA,Virginia,cdp,FALSE,51173,Smyth
+5176464,Sugarland Run,Sugarland Run,VA,Virginia,cdp,FALSE,51107,Loudoun
+5176516,Sully Square,Sully Square,VA,Virginia,cdp,FALSE,51059,Fairfax
+5176880,Surry,Surry,VA,Virginia,town,TRUE,51181,Surry
+5176912,Sussex,Sussex,VA,Virginia,cdp,FALSE,51183,Sussex
+5177408,Tacoma,Tacoma,VA,Virginia,cdp,FALSE,51195,Wise
+5177520,Tangier,Tangier,VA,Virginia,town,TRUE,51001,Accomack
+5177568,Tappahannock,Tappahannock,VA,Virginia,town,TRUE,51057,Essex
+5177648,Tasley,Tasley,VA,Virginia,cdp,FALSE,51001,Accomack
+5177792,Tazewell,Tazewell,VA,Virginia,town,TRUE,51185,Tazewell
+5177856,Temperanceville,Temperanceville,VA,Virginia,cdp,FALSE,51001,Accomack
+5177925,Templeton,Templeton,VA,Virginia,cdp,FALSE,51149,Prince George
+5178192,The Plains,The Plains,VA,Virginia,town,TRUE,51061,Fauquier
+5178264,The University of Virginia's College at Wise,The University of Virginia's College at Wise,VA,Virginia,cdp,FALSE,51195,Wise
+5178532,Thynedale,Thynedale,VA,Virginia,cdp,FALSE,51117,Mecklenburg
+5178688,Timberlake,Timberlake,VA,Virginia,cdp,FALSE,51031,Campbell
+5178736,Timberville,Timberville,VA,Virginia,town,TRUE,51165,Rockingham
+5179024,Toms Brook,Toms Brook,VA,Virginia,town,TRUE,51171,Shenandoah
+5179360,Triangle,Triangle,VA,Virginia,cdp,FALSE,51153,Prince William
+5179456,Troutdale,Troutdale,VA,Virginia,town,TRUE,51077,Grayson
+5179472,Troutville,Troutville,VA,Virginia,town,TRUE,51023,Botetourt
+5179560,Tuckahoe,Tuckahoe,VA,Virginia,cdp,FALSE,51087,Henrico
+5179768,Twin Lakes,Twin Lakes,VA,Virginia,cdp,FALSE,51079,Greene
+5179950,Tysons,Tysons,VA,Virginia,cdp,FALSE,51059,Fairfax
+5180000,Union Hall,Union Hall,VA,Virginia,cdp,FALSE,51067,Franklin
+5180016,Union Level,Union Level,VA,Virginia,cdp,FALSE,51117,Mecklenburg
+5180029,Union Mill,Union Mill,VA,Virginia,cdp,FALSE,51059,Fairfax
+5180048,Unionville,Unionville,VA,Virginia,cdp,FALSE,51137,Orange
+5180120,University Center,University Center,VA,Virginia,cdp,FALSE,51107,Loudoun
+5180165,University of Virginia,University of Virginia,VA,Virginia,cdp,FALSE,51003,Albemarle
+5180224,Upperville,Upperville,VA,Virginia,cdp,FALSE,51061,Fauquier
+5180272,Urbanna,Urbanna,VA,Virginia,town,TRUE,51119,Middlesex
+5180608,Vansant,Vansant,VA,Virginia,cdp,FALSE,51027,Buchanan
+5180864,Verona,Verona,VA,Virginia,cdp,FALSE,51015,Augusta
+5181024,Victoria,Victoria,VA,Virginia,town,TRUE,51111,Lunenburg
+5181072,Vienna,Vienna,VA,Virginia,town,TRUE,51059,Fairfax
+5181152,Villa Heights,Villa Heights,VA,Virginia,cdp,FALSE,51089,Henry
+5181280,Vinton,Vinton,VA,Virginia,town,TRUE,51161,Roanoke
+5181312,Virgilina,Virgilina,VA,Virginia,town,TRUE,51083,Halifax
+5182000,Virginia Beach,Virginia Beach,VA,Virginia,city,TRUE,51810,Virginia Beach
+5182320,Wachapreague,Wachapreague,VA,Virginia,town,TRUE,51001,Accomack
+5182371,Wakefield,Wakefield,VA,Virginia,cdp,FALSE,51059,Fairfax
+5182384,Wakefield,Wakefield,VA,Virginia,town,TRUE,51183,Sussex
+5183056,Warfield,Warfield,VA,Virginia,cdp,FALSE,51025,Brunswick
+5183088,Warm Springs,Warm Springs,VA,Virginia,cdp,FALSE,51017,Bath
+5183136,Warrenton,Warrenton,VA,Virginia,town,TRUE,51061,Fauquier
+5183168,Warsaw,Warsaw,VA,Virginia,town,TRUE,51159,Richmond
+5183248,Washington,Washington,VA,Virginia,town,TRUE,51157,Rappahannock
+5183440,Waterford,Waterford,VA,Virginia,cdp,FALSE,51107,Loudoun
+5183568,Wattsville,Wattsville,VA,Virginia,cdp,FALSE,51001,Accomack
+5183600,Waverly,Waverly,VA,Virginia,town,TRUE,51183,Sussex
+5183680,Waynesboro,Waynesboro,VA,Virginia,city,TRUE,51820,Waynesboro
+5183808,Weber City,Weber City,VA,Virginia,town,TRUE,51169,Scott
+5183888,Weems,Weems,VA,Virginia,cdp,FALSE,51103,Lancaster
+5184368,West Falls Church,West Falls Church,VA,Virginia,cdp,FALSE,51059,Fairfax
+5184632,Westlake Corner,Westlake Corner,VA,Virginia,cdp,FALSE,51067,Franklin
+5184960,West Point,West Point,VA,Virginia,town,TRUE,51101,King William
+5184976,West Springfield,West Springfield,VA,Virginia,cdp,FALSE,51059,Fairfax
+5185184,Weyers Cave,Weyers Cave,VA,Virginia,cdp,FALSE,51015,Augusta
+5185600,White Stone,White Stone,VA,Virginia,town,TRUE,51103,Lancaster
+5185608,Whitesville,Whitesville,VA,Virginia,cdp,FALSE,51001,Accomack
+5186160,Williamsburg,Williamsburg,VA,Virginia,city,TRUE,51830,Williamsburg
+5186336,Willis Wharf,Willis Wharf,VA,Virginia,cdp,FALSE,51131,Northampton
+5186720,Winchester,Winchester,VA,Virginia,city,TRUE,51840,Winchester
+5186784,Windsor,Windsor,VA,Virginia,town,TRUE,51093,Isle of Wight
+5187008,Wintergreen,Wintergreen,VA,Virginia,cdp,FALSE,51125,Nelson
+5187072,Wise,Wise,VA,Virginia,town,TRUE,51195,Wise
+5187240,Wolf Trap,Wolf Trap,VA,Virginia,cdp,FALSE,51059,Fairfax
+5187312,Woodbridge,Woodbridge,VA,Virginia,cdp,FALSE,51153,Prince William
+5187333,Woodburn,Woodburn,VA,Virginia,cdp,FALSE,51059,Fairfax
+5187380,Woodlake,Woodlake,VA,Virginia,cdp,FALSE,51041,Chesterfield
+5187408,Woodlawn,Woodlawn,VA,Virginia,cdp,FALSE,51035,Carroll
+5187410,Woodlawn,Woodlawn,VA,Virginia,cdp,FALSE,51059,Fairfax
+5187712,Woodstock,Woodstock,VA,Virginia,town,TRUE,51171,Shenandoah
+5187960,Wyndham,Wyndham,VA,Virginia,cdp,FALSE,51087,Henrico
+5188000,Wytheville,Wytheville,VA,Virginia,town,TRUE,51197,Wythe
+5188145,Yogaville,Yogaville,VA,Virginia,cdp,FALSE,51029,Buckingham
+5188176,Yorkshire,Yorkshire,VA,Virginia,cdp,FALSE,51153,Prince William
+5188240,Yorktown,Yorktown,VA,Virginia,cdp,FALSE,51199,York

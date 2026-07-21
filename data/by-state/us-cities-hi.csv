@@ -1,0 +1,164 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+1500400,Ahuimanu,Ahuimanu,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1500550,Aiea,Aiea,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1501085,Ainaloa,Ainaloa,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1502200,Anahola,Anahola,HI,Hawaii,cdp,FALSE,15007,Kauai
+1502832,Black Sands,Black Sands,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1503850,Captain Cook,Captain Cook,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1505900,Discovery Harbour,Discovery Harbour,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1506290,East Honolulu,East Honolulu,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1506300,East Kapolei,East Kapolei,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1506325,Eden Roc,Eden Roc,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1507000,Eleele,Eleele,HI,Hawaii,cdp,FALSE,15007,Kauai
+1507450,Ewa Beach,Ewa Beach,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1507470,Ewa Gentry,Ewa Gentry,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1507485,Ewa Villages,Ewa Villages,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1507542,Fern Acres,Fern Acres,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1507675,Fern Forest,Fern Forest,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1508950,Haena,Haena,HI,Hawaii,cdp,FALSE,15007,Kauai
+1509260,Haiku-Pauwela,Haiku-Pauwela,HI,Hawaii,cdp,FALSE,15009,Maui
+1509700,Halaula,Halaula,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1510000,Halawa,Halawa,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1510750,Haleiwa,Haleiwa,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1510900,Haliimaile,Haliimaile,HI,Hawaii,cdp,FALSE,15009,Maui
+1511350,Hana,Hana,HI,Hawaii,cdp,FALSE,15009,Maui
+1511500,Hanalei,Hanalei,HI,Hawaii,cdp,FALSE,15007,Kauai
+1511650,Hanamaulu,Hanamaulu,HI,Hawaii,cdp,FALSE,15007,Kauai
+1511800,Hanapepe,Hanapepe,HI,Hawaii,cdp,FALSE,15007,Kauai
+1512400,Hauula,Hauula,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1512450,Hawaiian Acres,Hawaiian Acres,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1512500,Hawaiian Beaches,Hawaiian Beaches,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1512530,Hawaiian Ocean View,Hawaiian Ocean View,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1512600,Hawaiian Paradise Park,Hawaiian Paradise Park,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1513600,Hawi,Hawi,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1513900,Heeia,Heeia,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1513970,Helemano,Helemano,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1514200,Hickam Housing,Hickam Housing,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1514650,Hilo,Hilo,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1515700,Holualoa,Holualoa,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1516000,Honalo,Honalo,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1516160,Honaunau-Napoopoo,Honaunau-Napoopoo,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1516450,Honokaa,Honokaa,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1517450,Honomu,Honomu,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1519100,Iroquois Point,Iroquois Point,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1519550,Kaaawa,Kaaawa,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1520000,Kaanapali,Kaanapali,HI,Hawaii,cdp,FALSE,15009,Maui
+1521200,Kahaluu,Kahaluu,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1521230,Kahaluu-Keauhou,Kahaluu-Keauhou,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1522250,Kahuku,Kahuku,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1522700,Kahului,Kahului,HI,Hawaii,cdp,FALSE,15009,Maui
+1523000,Kailua,Kailua,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1523150,Kailua,Kailua,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1523675,Kaiminani,Kaiminani,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1524850,Kalaeloa,Kalaeloa,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1524950,Kalaheo,Kalaheo,HI,Hawaii,cdp,FALSE,15007,Kauai
+1525700,Kalapana,Kalapana,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1526750,Kalihiwai,Kalihiwai,HI,Hawaii,cdp,FALSE,15007,Kauai
+1526867,Kaloko,Kaloko,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1527350,Kamaili,Kamaili,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1528250,Kaneohe,Kaneohe,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1528287,Kaneohe Base,Kaneohe Base,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1528850,Kapaa,Kapaa,HI,Hawaii,cdp,FALSE,15007,Kauai
+1529000,Kapaau,Kapaau,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1529725,Kapalua,Kapalua,HI,Hawaii,cdp,FALSE,15009,Maui
+1530300,Kapolei,Kapolei,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1530650,Kaumakani,Kaumakani,HI,Hawaii,cdp,FALSE,15007,Kauai
+1531100,Kaunakakai,Kaunakakai,HI,Hawaii,cdp,FALSE,15009,Maui
+1532700,Kawela Bay,Kawela Bay,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1532900,Keaau,Keaau,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1533950,Kealakekua,Kealakekua,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1535600,Kekaha,Kekaha,HI,Hawaii,cdp,FALSE,15007,Kauai
+1536050,Keokea,Keokea,HI,Hawaii,cdp,FALSE,15009,Maui
+1536500,Kihei,Kihei,HI,Hawaii,cdp,FALSE,15009,Maui
+1536650,Kilauea,Kilauea,HI,Hawaii,cdp,FALSE,15007,Kauai
+1539200,Koloa,Koloa,HI,Hawaii,cdp,FALSE,15007,Kauai
+1539400,Ko Olina,Ko Olina,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1539500,Kualapuu,Kualapuu,HI,Hawaii,cdp,FALSE,15009,Maui
+1541000,Kukuihaele,Kukuihaele,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1541600,Kula,Kula,HI,Hawaii,cdp,FALSE,15009,Maui
+1542800,Kurtistown,Kurtistown,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1542950,Lahaina,Lahaina,HI,Hawaii,cdp,FALSE,15009,Maui
+1543250,Laie,Laie,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1543700,Lanai City,Lanai City,HI,Hawaii,cdp,FALSE,15009,Maui
+1544075,Launiupoko,Launiupoko,HI,Hawaii,cdp,FALSE,15009,Maui
+1544150,Laupahoehoe,Laupahoehoe,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1544450,Lawai,Lawai,HI,Hawaii,cdp,FALSE,15007,Kauai
+1544562,Leilani Estates,Leilani Estates,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1545200,Lihue,Lihue,HI,Hawaii,cdp,FALSE,15007,Kauai
+1546400,Maalaea,Maalaea,HI,Hawaii,cdp,FALSE,15009,Maui
+1547050,Mahinahina,Mahinahina,HI,Hawaii,cdp,FALSE,15009,Maui
+1547300,Maili,Maili,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1547450,Makaha,Makaha,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1547560,Makaha Valley,Makaha Valley,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1547600,Makakilo,Makakilo,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1548050,Makawao,Makawao,HI,Hawaii,cdp,FALSE,15009,Maui
+1548350,Makena,Makena,HI,Hawaii,cdp,FALSE,15009,Maui
+1549425,Manele,Manele,HI,Hawaii,cdp,FALSE,15009,Maui
+1550150,Maunaloa,Maunaloa,HI,Hawaii,cdp,FALSE,15009,Maui
+1550375,Mauna Loa Estates,Mauna Loa Estates,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1550750,Maunawili,Maunawili,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1551000,Mililani Mauka,Mililani Mauka,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1551050,Mililani Town,Mililani Town,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1552550,Mokuleia,Mokuleia,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1553300,Mountain View,Mountain View,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1553600,Naalehu,Naalehu,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1553900,Nanakuli,Nanakuli,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1553975,Nanawale Estates,Nanawale Estates,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1554100,Napili-Honokowai,Napili-Honokowai,HI,Hawaii,cdp,FALSE,15009,Maui
+1556685,Ocean Pointe,Ocean Pointe,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1557350,Olinda,Olinda,HI,Hawaii,cdp,FALSE,15009,Maui
+1557650,Olowalu,Olowalu,HI,Hawaii,cdp,FALSE,15009,Maui
+1557800,Omao,Omao,HI,Hawaii,cdp,FALSE,15007,Kauai
+1558775,Orchidlands Estates,Orchidlands Estates,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1559300,Paauilo,Paauilo,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1559750,Pahala,Pahala,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1559900,Pahoa,Pahoa,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1560200,Paia,Paia,HI,Hawaii,cdp,FALSE,15009,Maui
+1560350,Pakala Village,Pakala Village,HI,Hawaii,cdp,FALSE,15007,Kauai
+1561550,Papaikou,Papaikou,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1561700,Paukaa,Paukaa,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1562600,Pearl City,Pearl City,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1563650,Pepeekeo,Pepeekeo,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1564550,Poipu,Poipu,HI,Hawaii,cdp,FALSE,15007,Kauai
+1565075,Princeville,Princeville,HI,Hawaii,cdp,FALSE,15007,Kauai
+1565150,Puako,Puako,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1565750,Puhi,Puhi,HI,Hawaii,cdp,FALSE,15007,Kauai
+1565900,Pukalani,Pukalani,HI,Hawaii,cdp,FALSE,15009,Maui
+1566500,Punaluu,Punaluu,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1566800,Pupukea,Pupukea,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1568807,Royal Hawaiian Estates,Royal Hawaiian Estates,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1568815,Royal Kunia,Royal Kunia,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1569050,Schofield Barracks,Schofield Barracks,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1569238,Seaview,Seaview,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1570280,Tiki Gardens,Tiki Gardens,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1570700,Ualapue,Ualapue,HI,Hawaii,cdp,FALSE,15009,Maui
+1571550,Urban Honolulu,Urban Honolulu,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1572350,Volcano,Volcano,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1572468,Volcano Golf Course,Volcano Golf Course,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1572650,Wahiawa,Wahiawa,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1572957,Waiahole-Waikane,Waiahole-Waikane,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1574000,Waialua,Waialua,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1574450,Waianae,Waianae,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1575510,Waihee-Waiehu,Waihee-Waiehu,HI,Hawaii,cdp,FALSE,15009,Maui
+1575950,Waikapu,Waikapu,HI,Hawaii,cdp,FALSE,15009,Maui
+1576250,Waikele,Waikele,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1576584,Waikoloa Beach Resort,Waikoloa Beach Resort,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1576600,Waikoloa Village,Waikoloa Village,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1576925,Wailea,Wailea,HI,Hawaii,cdp,FALSE,15009,Maui
+1577000,Wailua,Wailua,HI,Hawaii,cdp,FALSE,15007,Kauai
+1577225,Wailua Homesteads,Wailua Homesteads,HI,Hawaii,cdp,FALSE,15007,Kauai
+1577450,Wailuku,Wailuku,HI,Hawaii,cdp,FALSE,15009,Maui
+1577750,Waimalu,Waimalu,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1578050,Waimanalo,Waimanalo,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1578200,Waimanalo Beach,Waimanalo Beach,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1578500,Waimea,Waimea,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1578800,Waimea,Waimea,HI,Hawaii,cdp,FALSE,15007,Kauai
+1578950,Wainaku,Wainaku,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1579250,Wainiha,Wainiha,HI,Hawaii,cdp,FALSE,15007,Kauai
+1579550,Waiohinu,Waiohinu,HI,Hawaii,cdp,FALSE,15001,Hawaii
+1579700,Waipahu,Waipahu,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1579860,Waipio,Waipio,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1580000,Waipio Acres,Waipio Acres,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1580470,West Loch Estate,West Loch Estate,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1580600,Wheeler AFB,Wheeler AFB,HI,Hawaii,cdp,FALSE,15003,Honolulu
+1580900,Whitmore Village,Whitmore Village,HI,Hawaii,cdp,FALSE,15003,Honolulu

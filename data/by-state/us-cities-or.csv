@@ -1,0 +1,427 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+4100275,Adair Village,Adair Village,OR,Oregon,city,TRUE,41003,Benton
+4100350,Adams,Adams,OR,Oregon,city,TRUE,41059,Umatilla
+4100500,Adrian,Adrian,OR,Oregon,city,TRUE,41045,Malheur
+4101000,Albany,Albany,OR,Oregon,city,TRUE,41043,Linn
+4101650,Aloha,Aloha,OR,Oregon,cdp,FALSE,41067,Washington
+4101700,Alpine,Alpine,OR,Oregon,cdp,FALSE,41003,Benton
+4101800,Alsea,Alsea,OR,Oregon,cdp,FALSE,41003,Benton
+4101850,Altamont,Altamont,OR,Oregon,cdp,FALSE,41035,Klamath
+4102000,Amity,Amity,OR,Oregon,city,TRUE,41071,Yamhill
+4102200,Annex,Annex,OR,Oregon,cdp,FALSE,41045,Malheur
+4102250,Antelope,Antelope,OR,Oregon,city,TRUE,41065,Wasco
+4102800,Arlington,Arlington,OR,Oregon,city,TRUE,41021,Gilliam
+4103050,Ashland,Ashland,OR,Oregon,city,TRUE,41029,Jackson
+4103150,Astoria,Astoria,OR,Oregon,city,TRUE,41007,Clatsop
+4103200,Athena,Athena,OR,Oregon,city,TRUE,41059,Umatilla
+4103250,Aumsville,Aumsville,OR,Oregon,city,TRUE,41047,Marion
+4103300,Aurora,Aurora,OR,Oregon,city,TRUE,41047,Marion
+4103650,Baker City,Baker City,OR,Oregon,city,TRUE,41001,Baker
+4103800,Bandon,Bandon,OR,Oregon,city,TRUE,41011,Coos
+4103850,Banks,Banks,OR,Oregon,city,TRUE,41067,Washington
+4104000,Barlow,Barlow,OR,Oregon,city,TRUE,41005,Clackamas
+4104125,Barnesdale,Barnesdale,OR,Oregon,cdp,FALSE,41057,Tillamook
+4104400,Barview,Barview,OR,Oregon,cdp,FALSE,41011,Coos
+4104800,Bay City,Bay City,OR,Oregon,city,TRUE,41057,Tillamook
+4104850,Bayshore,Bayshore,OR,Oregon,cdp,FALSE,41041,Lincoln
+4104925,Bayside Gardens,Bayside Gardens,OR,Oregon,cdp,FALSE,41057,Tillamook
+4105150,Beatty,Beatty,OR,Oregon,cdp,FALSE,41035,Klamath
+4105200,Beaver,Beaver,OR,Oregon,cdp,FALSE,41057,Tillamook
+4105250,Beavercreek,Beavercreek,OR,Oregon,cdp,FALSE,41005,Clackamas
+4105300,Beaver Marsh,Beaver Marsh,OR,Oregon,cdp,FALSE,41035,Klamath
+4105350,Beaverton,Beaverton,OR,Oregon,city,TRUE,41067,Washington
+4105700,Bellfountain,Bellfountain,OR,Oregon,cdp,FALSE,41003,Benton
+4105800,Bend,Bend,OR,Oregon,city,TRUE,41017,Deschutes
+4105950,Bethany,Bethany,OR,Oregon,cdp,FALSE,41067,Washington
+4106400,Biggs Junction,Biggs Junction,OR,Oregon,cdp,FALSE,41055,Sherman
+4106650,Black Butte Ranch,Black Butte Ranch,OR,Oregon,cdp,FALSE,41017,Deschutes
+4106950,Blodgett,Blodgett,OR,Oregon,cdp,FALSE,41003,Benton
+4107150,Bly,Bly,OR,Oregon,cdp,FALSE,41035,Klamath
+4107200,Boardman,Boardman,OR,Oregon,city,TRUE,41049,Morrow
+4107300,Bonanza,Bonanza,OR,Oregon,town,TRUE,41035,Klamath
+4107550,Boring,Boring,OR,Oregon,cdp,FALSE,41005,Clackamas
+4108600,Brogan,Brogan,OR,Oregon,cdp,FALSE,41045,Malheur
+4108650,Brookings,Brookings,OR,Oregon,city,TRUE,41015,Curry
+4108750,Brooks,Brooks,OR,Oregon,cdp,FALSE,41047,Marion
+4109050,Brownsville,Brownsville,OR,Oregon,city,TRUE,41043,Linn
+4109535,Bull Mountain,Bull Mountain,OR,Oregon,cdp,FALSE,41067,Washington
+4109600,Bunker Hill,Bunker Hill,OR,Oregon,cdp,FALSE,41011,Coos
+4109800,Burns,Burns,OR,Oregon,city,TRUE,41025,Harney
+4110050,Butte Falls,Butte Falls,OR,Oregon,town,TRUE,41029,Jackson
+4110100,Butteville,Butteville,OR,Oregon,cdp,FALSE,41047,Marion
+4110550,Camp Sherman,Camp Sherman,OR,Oregon,cdp,FALSE,41031,Jefferson
+4110750,Canby,Canby,OR,Oregon,city,TRUE,41005,Clackamas
+4110850,Cannon Beach,Cannon Beach,OR,Oregon,city,TRUE,41007,Clatsop
+4110950,Canyon City,Canyon City,OR,Oregon,town,TRUE,41023,Grant
+4111000,Canyonville,Canyonville,OR,Oregon,city,TRUE,41019,Douglas
+4111050,Cape Meares,Cape Meares,OR,Oregon,cdp,FALSE,41057,Tillamook
+4111150,Carlton,Carlton,OR,Oregon,city,TRUE,41071,Yamhill
+4111600,Cascade Locks,Cascade Locks,OR,Oregon,city,TRUE,41027,Hood River
+4111700,Cascadia,Cascadia,OR,Oregon,cdp,FALSE,41043,Linn
+4111850,Cave Junction,Cave Junction,OR,Oregon,city,TRUE,41033,Josephine
+4111900,Cayuse,Cayuse,OR,Oregon,cdp,FALSE,41059,Umatilla
+4112050,Cedar Hills,Cedar Hills,OR,Oregon,cdp,FALSE,41067,Washington
+4112150,Cedar Mill,Cedar Mill,OR,Oregon,cdp,FALSE,41067,Washington
+4112400,Central Point,Central Point,OR,Oregon,city,TRUE,41029,Jackson
+4112750,Chemult,Chemult,OR,Oregon,cdp,FALSE,41035,Klamath
+4112800,Chenoweth,Chenoweth,OR,Oregon,cdp,FALSE,41065,Wasco
+4112850,Cherry Grove,Cherry Grove,OR,Oregon,cdp,FALSE,41067,Washington
+4113000,Cheshire,Cheshire,OR,Oregon,cdp,FALSE,41039,Lane
+4113050,Chiloquin,Chiloquin,OR,Oregon,city,TRUE,41035,Klamath
+4113750,Clatskanie,Clatskanie,OR,Oregon,city,TRUE,41009,Columbia
+4114200,Cloverdale,Cloverdale,OR,Oregon,cdp,FALSE,41057,Tillamook
+4114400,Coburg,Coburg,OR,Oregon,city,TRUE,41039,Lane
+4114750,Columbia City,Columbia City,OR,Oregon,city,TRUE,41009,Columbia
+4115000,Condon,Condon,OR,Oregon,city,TRUE,41021,Gilliam
+4115250,Coos Bay,Coos Bay,OR,Oregon,city,TRUE,41011,Coos
+4115350,Coquille,Coquille,OR,Oregon,city,TRUE,41011,Coos
+4115550,Cornelius,Cornelius,OR,Oregon,city,TRUE,41067,Washington
+4115800,Corvallis,Corvallis,OR,Oregon,city,TRUE,41003,Benton
+4115950,Cottage Grove,Cottage Grove,OR,Oregon,city,TRUE,41039,Lane
+4116250,Cove,Cove,OR,Oregon,city,TRUE,41061,Union
+4116350,Crabtree,Crabtree,OR,Oregon,cdp,FALSE,41043,Linn
+4116450,Crane,Crane,OR,Oregon,cdp,FALSE,41025,Harney
+4116650,Crawfordsville,Crawfordsville,OR,Oregon,cdp,FALSE,41043,Linn
+4116750,Crescent,Crescent,OR,Oregon,cdp,FALSE,41035,Klamath
+4116800,Crescent Lake,Crescent Lake,OR,Oregon,cdp,FALSE,41035,Klamath
+4116950,Creswell,Creswell,OR,Oregon,city,TRUE,41039,Lane
+4116975,Crooked River Ranch,Crooked River Ranch,OR,Oregon,cdp,FALSE,41031,Jefferson
+4117300,Culver,Culver,OR,Oregon,city,TRUE,41031,Jefferson
+4117700,Dallas,Dallas,OR,Oregon,city,TRUE,41053,Polk
+4117800,Damascus,Damascus,OR,Oregon,cdp,FALSE,41005,Clackamas
+4118150,Days Creek,Days Creek,OR,Oregon,cdp,FALSE,41019,Douglas
+4118250,Dayton,Dayton,OR,Oregon,city,TRUE,41071,Yamhill
+4118300,Dayville,Dayville,OR,Oregon,town,TRUE,41023,Grant
+4118450,Deer Island,Deer Island,OR,Oregon,cdp,FALSE,41009,Columbia
+4118850,Depoe Bay,Depoe Bay,OR,Oregon,city,TRUE,41041,Lincoln
+4119020,Deschutes River Woods,Deschutes River Woods,OR,Oregon,cdp,FALSE,41017,Deschutes
+4119100,Detroit,Detroit,OR,Oregon,city,TRUE,41047,Marion
+4119250,Dexter,Dexter,OR,Oregon,cdp,FALSE,41039,Lane
+4119600,Dillard,Dillard,OR,Oregon,cdp,FALSE,41019,Douglas
+4119650,Dilley,Dilley,OR,Oregon,cdp,FALSE,41067,Washington
+4120100,Donald,Donald,OR,Oregon,city,TRUE,41047,Marion
+4120500,Drain,Drain,OR,Oregon,city,TRUE,41019,Douglas
+4120900,Dufur,Dufur,OR,Oregon,city,TRUE,41065,Wasco
+4121050,Dundee,Dundee,OR,Oregon,city,TRUE,41071,Yamhill
+4121150,Dunes City,Dunes City,OR,Oregon,city,TRUE,41039,Lane
+4121215,Dunthorpe,Dunthorpe,OR,Oregon,cdp,FALSE,41051,Multnomah
+4121250,Durham,Durham,OR,Oregon,city,TRUE,41067,Washington
+4121450,Eagle Crest,Eagle Crest,OR,Oregon,cdp,FALSE,41017,Deschutes
+4121550,Eagle Point,Eagle Point,OR,Oregon,city,TRUE,41029,Jackson
+4122200,Echo,Echo,OR,Oregon,city,TRUE,41059,Umatilla
+4122550,Elgin,Elgin,OR,Oregon,city,TRUE,41061,Union
+4122800,Elkton,Elkton,OR,Oregon,city,TRUE,41019,Douglas
+4123000,Elmira,Elmira,OR,Oregon,cdp,FALSE,41039,Lane
+4123500,Enterprise,Enterprise,OR,Oregon,city,TRUE,41063,Wallowa
+4123550,Eola,Eola,OR,Oregon,cdp,FALSE,41053,Polk
+4123800,Estacada,Estacada,OR,Oregon,city,TRUE,41005,Clackamas
+4123850,Eugene,Eugene,OR,Oregon,city,TRUE,41039,Lane
+4124100,Fair Oaks,Fair Oaks,OR,Oregon,cdp,FALSE,41019,Douglas
+4124250,Fairview,Fairview,OR,Oregon,city,TRUE,41051,Multnomah
+4124300,Fairview,Fairview,OR,Oregon,cdp,FALSE,41057,Tillamook
+4124350,Falcon Heights,Falcon Heights,OR,Oregon,cdp,FALSE,41035,Klamath
+4124550,Falls City,Falls City,OR,Oregon,city,TRUE,41053,Polk
+4126050,Florence,Florence,OR,Oregon,city,TRUE,41039,Lane
+4126165,Foots Creek,Foots Creek,OR,Oregon,cdp,FALSE,41029,Jackson
+4126200,Forest Grove,Forest Grove,OR,Oregon,city,TRUE,41067,Washington
+4126400,Fort Hill,Fort Hill,OR,Oregon,cdp,FALSE,41053,Polk
+4126450,Fort Klamath,Fort Klamath,OR,Oregon,cdp,FALSE,41035,Klamath
+4126650,Fossil,Fossil,OR,Oregon,city,TRUE,41069,Wheeler
+4126750,Four Corners,Four Corners,OR,Oregon,cdp,FALSE,41047,Marion
+4127825,Garden Home-Whitford,Garden Home-Whitford,OR,Oregon,cdp,FALSE,41067,Washington
+4127850,Gardiner,Gardiner,OR,Oregon,cdp,FALSE,41019,Douglas
+4128000,Garibaldi,Garibaldi,OR,Oregon,city,TRUE,41057,Tillamook
+4128100,Gaston,Gaston,OR,Oregon,city,TRUE,41067,Washington
+4128200,Gates,Gates,OR,Oregon,city,TRUE,41047,Marion
+4128450,Gearhart,Gearhart,OR,Oregon,city,TRUE,41007,Clatsop
+4128650,Gervais,Gervais,OR,Oregon,city,TRUE,41047,Marion
+4128800,Gilchrist,Gilchrist,OR,Oregon,cdp,FALSE,41035,Klamath
+4129000,Gladstone,Gladstone,OR,Oregon,city,TRUE,41005,Clackamas
+4129100,Glasgow,Glasgow,OR,Oregon,cdp,FALSE,41011,Coos
+4129350,Glendale,Glendale,OR,Oregon,city,TRUE,41019,Douglas
+4129750,Glide,Glide,OR,Oregon,cdp,FALSE,41019,Douglas
+4129900,Gold Beach,Gold Beach,OR,Oregon,city,TRUE,41015,Curry
+4129950,Gold Hill,Gold Hill,OR,Oregon,city,TRUE,41029,Jackson
+4130165,Gopher Flats,Gopher Flats,OR,Oregon,cdp,FALSE,41059,Umatilla
+4130250,Government Camp,Government Camp,OR,Oregon,cdp,FALSE,41005,Clackamas
+4130300,Grand Ronde,Grand Ronde,OR,Oregon,cdp,FALSE,41053,Polk
+4130500,Granite,Granite,OR,Oregon,city,TRUE,41023,Grant
+4130550,Grants Pass,Grants Pass,OR,Oregon,city,TRUE,41033,Josephine
+4130650,Grass Valley,Grass Valley,OR,Oregon,city,TRUE,41055,Sherman
+4130750,Green,Green,OR,Oregon,cdp,FALSE,41019,Douglas
+4131050,Greenhorn,Greenhorn,OR,Oregon,city,TRUE,41001,Baker
+4131115,Green Meadows,Green Meadows,OR,Oregon,cdp,FALSE,41059,Umatilla
+4131250,Gresham,Gresham,OR,Oregon,city,TRUE,41051,Multnomah
+4131600,Haines,Haines,OR,Oregon,city,TRUE,41001,Baker
+4131650,Halfway,Halfway,OR,Oregon,city,TRUE,41001,Baker
+4131750,Halsey,Halsey,OR,Oregon,city,TRUE,41043,Linn
+4132050,Happy Valley,Happy Valley,OR,Oregon,city,TRUE,41005,Clackamas
+4132100,Harbor,Harbor,OR,Oregon,cdp,FALSE,41015,Curry
+4132400,Harper,Harper,OR,Oregon,cdp,FALSE,41045,Malheur
+4132550,Harrisburg,Harrisburg,OR,Oregon,city,TRUE,41043,Linn
+4132850,Hayesville,Hayesville,OR,Oregon,cdp,FALSE,41047,Marion
+4133100,Hebo,Hebo,OR,Oregon,cdp,FALSE,41057,Tillamook
+4133150,Heceta Beach,Heceta Beach,OR,Oregon,cdp,FALSE,41039,Lane
+4133250,Helix,Helix,OR,Oregon,city,TRUE,41059,Umatilla
+4133550,Heppner,Heppner,OR,Oregon,city,TRUE,41049,Morrow
+4133700,Hermiston,Hermiston,OR,Oregon,city,TRUE,41059,Umatilla
+4134100,Hillsboro,Hillsboro,OR,Oregon,city,TRUE,41067,Washington
+4134250,Hines,Hines,OR,Oregon,city,TRUE,41025,Harney
+4134650,Holley,Holley,OR,Oregon,cdp,FALSE,41043,Linn
+4134900,Hood River,Hood River,OR,Oregon,city,TRUE,41027,Hood River
+4135450,Hubbard,Hubbard,OR,Oregon,city,TRUE,41047,Marion
+4135700,Huntington,Huntington,OR,Oregon,city,TRUE,41001,Baker
+4135800,Idanha,Idanha,OR,Oregon,city,TRUE,41047,Marion
+4135850,Idaville,Idaville,OR,Oregon,cdp,FALSE,41057,Tillamook
+4136050,Imbler,Imbler,OR,Oregon,city,TRUE,41061,Union
+4136150,Independence,Independence,OR,Oregon,city,TRUE,41053,Polk
+4136400,Ione,Ione,OR,Oregon,city,TRUE,41049,Morrow
+4136500,Irrigon,Irrigon,OR,Oregon,city,TRUE,41049,Morrow
+4136750,Island City,Island City,OR,Oregon,city,TRUE,41061,Union
+4137000,Jacksonville,Jacksonville,OR,Oregon,city,TRUE,41029,Jackson
+4137150,Jasper,Jasper,OR,Oregon,cdp,FALSE,41039,Lane
+4137202,Jeffers Gardens,Jeffers Gardens,OR,Oregon,cdp,FALSE,41007,Clatsop
+4137250,Jefferson,Jefferson,OR,Oregon,city,TRUE,41047,Marion
+4137400,Jennings Lodge,Jennings Lodge,OR,Oregon,cdp,FALSE,41005,Clackamas
+4137550,John Day,John Day,OR,Oregon,city,TRUE,41023,Grant
+4137650,Johnson City,Johnson City,OR,Oregon,city,TRUE,41005,Clackamas
+4137850,Jordan Valley,Jordan Valley,OR,Oregon,city,TRUE,41045,Malheur
+4137900,Joseph,Joseph,OR,Oregon,city,TRUE,41063,Wallowa
+4138000,Junction City,Junction City,OR,Oregon,city,TRUE,41039,Lane
+4138075,Juniper Canyon,Juniper Canyon,OR,Oregon,cdp,FALSE,41013,Crook
+4138150,Juntura,Juntura,OR,Oregon,cdp,FALSE,41045,Malheur
+4138500,Keizer,Keizer,OR,Oregon,city,TRUE,41047,Marion
+4138750,Keno,Keno,OR,Oregon,cdp,FALSE,41035,Klamath
+4138900,Kerby,Kerby,OR,Oregon,cdp,FALSE,41033,Josephine
+4139150,King City,King City,OR,Oregon,city,TRUE,41067,Washington
+4139350,Kings Valley,Kings Valley,OR,Oregon,cdp,FALSE,41003,Benton
+4139566,Kirkpatrick,Kirkpatrick,OR,Oregon,cdp,FALSE,41059,Umatilla
+4139700,Klamath Falls,Klamath Falls,OR,Oregon,city,TRUE,41035,Klamath
+4139850,Knappa,Knappa,OR,Oregon,cdp,FALSE,41007,Clatsop
+4140050,Labish Village,Labish Village,OR,Oregon,cdp,FALSE,41047,Marion
+4140150,Lacomb,Lacomb,OR,Oregon,cdp,FALSE,41043,Linn
+4140300,Lafayette,Lafayette,OR,Oregon,city,TRUE,41071,Yamhill
+4140350,La Grande,La Grande,OR,Oregon,city,TRUE,41061,Union
+4140550,Lake Oswego,Lake Oswego,OR,Oregon,city,TRUE,41005,Clackamas
+4140650,Lakeside,Lakeside,OR,Oregon,city,TRUE,41011,Coos
+4140700,Lakeview,Lakeview,OR,Oregon,town,TRUE,41037,Lake
+4140950,Langlois,Langlois,OR,Oregon,cdp,FALSE,41015,Curry
+4141050,La Pine,La Pine,OR,Oregon,city,TRUE,41017,Deschutes
+4141650,Lebanon,Lebanon,OR,Oregon,city,TRUE,41043,Linn
+4142200,Lexington,Lexington,OR,Oregon,town,TRUE,41049,Morrow
+4142550,Lincoln Beach,Lincoln Beach,OR,Oregon,cdp,FALSE,41041,Lincoln
+4142600,Lincoln City,Lincoln City,OR,Oregon,city,TRUE,41041,Lincoln
+4143400,Lonerock,Lonerock,OR,Oregon,city,TRUE,41021,Gilliam
+4143550,Long Creek,Long Creek,OR,Oregon,city,TRUE,41023,Grant
+4143650,Lookingglass,Lookingglass,OR,Oregon,cdp,FALSE,41019,Douglas
+4143900,Lostine,Lostine,OR,Oregon,city,TRUE,41063,Wallowa
+4144050,Lowell,Lowell,OR,Oregon,city,TRUE,41039,Lane
+4144300,Lyons,Lyons,OR,Oregon,city,TRUE,41043,Linn
+4144625,McKay,McKay,OR,Oregon,cdp,FALSE,41059,Umatilla
+4145000,McMinnville,McMinnville,OR,Oregon,city,TRUE,41071,Yamhill
+4145250,Madras,Madras,OR,Oregon,city,TRUE,41031,Jefferson
+4145400,Malin,Malin,OR,Oregon,city,TRUE,41035,Klamath
+4145700,Manzanita,Manzanita,OR,Oregon,city,TRUE,41057,Tillamook
+4145750,Mapleton,Mapleton,OR,Oregon,cdp,FALSE,41039,Lane
+4145850,Marcola,Marcola,OR,Oregon,cdp,FALSE,41039,Lane
+4145900,Marion,Marion,OR,Oregon,cdp,FALSE,41047,Marion
+4146100,Marlene Village,Marlene Village,OR,Oregon,cdp,FALSE,41067,Washington
+4146500,Maupin,Maupin,OR,Oregon,city,TRUE,41065,Wasco
+4146730,Maywood Park,Maywood Park,OR,Oregon,city,TRUE,41051,Multnomah
+4146800,Meacham,Meacham,OR,Oregon,cdp,FALSE,41059,Umatilla
+4147000,Medford,Medford,OR,Oregon,city,TRUE,41029,Jackson
+4147300,Mehama,Mehama,OR,Oregon,cdp,FALSE,41047,Marion
+4147350,Melrose,Melrose,OR,Oregon,cdp,FALSE,41019,Douglas
+4147650,Merlin,Merlin,OR,Oregon,cdp,FALSE,41033,Josephine
+4147700,Merrill,Merrill,OR,Oregon,city,TRUE,41035,Klamath
+4147750,Metolius,Metolius,OR,Oregon,city,TRUE,41031,Jefferson
+4147800,Metzger,Metzger,OR,Oregon,cdp,FALSE,41067,Washington
+4148150,Mill City,Mill City,OR,Oregon,city,TRUE,41043,Linn
+4148300,Millersburg,Millersburg,OR,Oregon,city,TRUE,41043,Linn
+4148600,Milton-Freewater,Milton-Freewater,OR,Oregon,city,TRUE,41059,Umatilla
+4148650,Milwaukie,Milwaukie,OR,Oregon,city,TRUE,41005,Clackamas
+4149000,Mission,Mission,OR,Oregon,cdp,FALSE,41059,Umatilla
+4149150,Mitchell,Mitchell,OR,Oregon,city,TRUE,41069,Wheeler
+4149450,Molalla,Molalla,OR,Oregon,city,TRUE,41005,Clackamas
+4149550,Monmouth,Monmouth,OR,Oregon,city,TRUE,41053,Polk
+4149600,Monroe,Monroe,OR,Oregon,city,TRUE,41003,Benton
+4149750,Monument,Monument,OR,Oregon,city,TRUE,41023,Grant
+4150000,Moro,Moro,OR,Oregon,city,TRUE,41055,Sherman
+4150050,Mosier,Mosier,OR,Oregon,city,TRUE,41065,Wasco
+4150150,Mount Angel,Mount Angel,OR,Oregon,city,TRUE,41047,Marion
+4150200,Mount Hood,Mount Hood,OR,Oregon,cdp,FALSE,41027,Hood River
+4150236,Mount Hood Villages,Mount Hood Villages,OR,Oregon,cdp,FALSE,41005,Clackamas
+4150250,Mount Vernon,Mount Vernon,OR,Oregon,city,TRUE,41023,Grant
+4150450,Mulino,Mulino,OR,Oregon,cdp,FALSE,41005,Clackamas
+4150950,Myrtle Creek,Myrtle Creek,OR,Oregon,city,TRUE,41019,Douglas
+4151050,Myrtle Point,Myrtle Point,OR,Oregon,city,TRUE,41011,Coos
+4151450,Neahkahnie,Neahkahnie,OR,Oregon,cdp,FALSE,41057,Tillamook
+4151700,Nehalem,Nehalem,OR,Oregon,city,TRUE,41057,Tillamook
+4151900,Neotsu,Neotsu,OR,Oregon,cdp,FALSE,41041,Lincoln
+4151950,Nesika Beach,Nesika Beach,OR,Oregon,cdp,FALSE,41015,Curry
+4152000,Neskowin,Neskowin,OR,Oregon,cdp,FALSE,41057,Tillamook
+4152050,Netarts,Netarts,OR,Oregon,cdp,FALSE,41057,Tillamook
+4152100,Newberg,Newberg,OR,Oregon,city,TRUE,41071,Yamhill
+4152275,New Hope,New Hope,OR,Oregon,cdp,FALSE,41033,Josephine
+4152400,New Pine Creek,New Pine Creek,OR,Oregon,cdp,FALSE,41037,Lake
+4152450,Newport,Newport,OR,Oregon,city,TRUE,41041,Lincoln
+4153000,North Bend,North Bend,OR,Oregon,city,TRUE,41011,Coos
+4153150,North Plains,North Plains,OR,Oregon,city,TRUE,41067,Washington
+4153300,North Powder,North Powder,OR,Oregon,city,TRUE,41061,Union
+4153750,Nyssa,Nyssa,OR,Oregon,city,TRUE,41045,Malheur
+4153900,Oak Grove,Oak Grove,OR,Oregon,cdp,FALSE,41005,Clackamas
+4153988,Oak Hills,Oak Hills,OR,Oregon,cdp,FALSE,41067,Washington
+4154000,Oakland,Oakland,OR,Oregon,city,TRUE,41019,Douglas
+4154100,Oakridge,Oakridge,OR,Oregon,city,TRUE,41039,Lane
+4154325,Oatfield,Oatfield,OR,Oregon,cdp,FALSE,41005,Clackamas
+4154350,O'Brien,O'Brien,OR,Oregon,cdp,FALSE,41033,Josephine
+4154450,Oceanside,Oceanside,OR,Oregon,cdp,FALSE,41057,Tillamook
+4154527,Ochoco West,Ochoco West,OR,Oregon,cdp,FALSE,41013,Crook
+4154550,Odell,Odell,OR,Oregon,cdp,FALSE,41027,Hood River
+4154900,Ontario,Ontario,OR,Oregon,city,TRUE,41045,Malheur
+4155200,Oregon City,Oregon City,OR,Oregon,city,TRUE,41005,Clackamas
+4155268,Oregon Shores,Oregon Shores,OR,Oregon,cdp,FALSE,41035,Klamath
+4155500,Orient,Orient,OR,Oregon,cdp,FALSE,41051,Multnomah
+4156150,Pacific City,Pacific City,OR,Oregon,cdp,FALSE,41057,Tillamook
+4156250,Paisley,Paisley,OR,Oregon,city,TRUE,41037,Lake
+4156500,Parkdale,Parkdale,OR,Oregon,cdp,FALSE,41027,Hood River
+4157150,Pendleton,Pendleton,OR,Oregon,city,TRUE,41059,Umatilla
+4157300,Peoria,Peoria,OR,Oregon,cdp,FALSE,41043,Linn
+4157450,Philomath,Philomath,OR,Oregon,city,TRUE,41003,Benton
+4157500,Phoenix,Phoenix,OR,Oregon,city,TRUE,41029,Jackson
+4157650,Pilot Rock,Pilot Rock,OR,Oregon,city,TRUE,41059,Umatilla
+4157850,Pine Grove,Pine Grove,OR,Oregon,cdp,FALSE,41065,Wasco
+4157875,Pine Hollow,Pine Hollow,OR,Oregon,cdp,FALSE,41065,Wasco
+4158050,Pistol River,Pistol River,OR,Oregon,cdp,FALSE,41015,Curry
+4158500,Pleasant Valley,Pleasant Valley,OR,Oregon,cdp,FALSE,41057,Tillamook
+4158550,Plush,Plush,OR,Oregon,cdp,FALSE,41037,Lake
+4159000,Portland,Portland,OR,Oregon,city,TRUE,41051,Multnomah
+4159250,Port Orford,Port Orford,OR,Oregon,city,TRUE,41015,Curry
+4159600,Powers,Powers,OR,Oregon,city,TRUE,41011,Coos
+4159650,Prairie City,Prairie City,OR,Oregon,city,TRUE,41023,Grant
+4159750,Prescott,Prescott,OR,Oregon,city,TRUE,41009,Columbia
+4159850,Prineville,Prineville,OR,Oregon,city,TRUE,41013,Crook
+4159916,Prineville Lake Acres,Prineville Lake Acres,OR,Oregon,cdp,FALSE,41013,Crook
+4160070,Pronghorn,Pronghorn,OR,Oregon,cdp,FALSE,41017,Deschutes
+4160100,Prospect,Prospect,OR,Oregon,cdp,FALSE,41029,Jackson
+4160850,Rainier,Rainier,OR,Oregon,city,TRUE,41009,Columbia
+4160900,Raleigh Hills,Raleigh Hills,OR,Oregon,cdp,FALSE,41067,Washington
+4161200,Redmond,Redmond,OR,Oregon,city,TRUE,41017,Deschutes
+4161250,Redwood,Redwood,OR,Oregon,cdp,FALSE,41033,Josephine
+4161300,Reedsport,Reedsport,OR,Oregon,city,TRUE,41019,Douglas
+4161550,Rhododendron,Rhododendron,OR,Oregon,cdp,FALSE,41005,Clackamas
+4161700,Richland,Richland,OR,Oregon,city,TRUE,41001,Baker
+4161800,Rickreall,Rickreall,OR,Oregon,cdp,FALSE,41053,Polk
+4161850,Riddle,Riddle,OR,Oregon,city,TRUE,41019,Douglas
+4162250,Rivergrove,Rivergrove,OR,Oregon,city,TRUE,41005,Clackamas
+4162292,River Point,River Point,OR,Oregon,cdp,FALSE,41007,Clatsop
+4162300,River Road,River Road,OR,Oregon,cdp,FALSE,41039,Lane
+4162412,Riverside,Riverside,OR,Oregon,cdp,FALSE,41059,Umatilla
+4162900,Rockaway Beach,Rockaway Beach,OR,Oregon,city,TRUE,41057,Tillamook
+4163010,Rockcreek,Rockcreek,OR,Oregon,cdp,FALSE,41067,Washington
+4163250,Rocky Point,Rocky Point,OR,Oregon,cdp,FALSE,41035,Klamath
+4163450,Rogue River,Rogue River,OR,Oregon,city,TRUE,41029,Jackson
+4163650,Roseburg,Roseburg,OR,Oregon,city,TRUE,41019,Douglas
+4163660,Roseburg North,Roseburg North,OR,Oregon,cdp,FALSE,41019,Douglas
+4163800,Rose Lodge,Rose Lodge,OR,Oregon,cdp,FALSE,41041,Lincoln
+4163950,Rowena,Rowena,OR,Oregon,cdp,FALSE,41065,Wasco
+4164150,Ruch,Ruch,OR,Oregon,cdp,FALSE,41029,Jackson
+4164200,Rufus,Rufus,OR,Oregon,city,TRUE,41055,Sherman
+4164282,Running Y Ranch,Running Y Ranch,OR,Oregon,cdp,FALSE,41035,Klamath
+4164600,St. Helens,St. Helens,OR,Oregon,city,TRUE,41009,Columbia
+4164850,St. Paul,St. Paul,OR,Oregon,city,TRUE,41047,Marion
+4164900,Salem,Salem,OR,Oregon,city,TRUE,41047,Marion
+4165250,Sandy,Sandy,OR,Oregon,city,TRUE,41005,Clackamas
+4165300,San Marine,San Marine,OR,Oregon,cdp,FALSE,41041,Lincoln
+4165400,Santa Clara,Santa Clara,OR,Oregon,cdp,FALSE,41039,Lane
+4165450,Saunders Lake,Saunders Lake,OR,Oregon,cdp,FALSE,41011,Coos
+4165500,Scappoose,Scappoose,OR,Oregon,city,TRUE,41009,Columbia
+4165650,Scio,Scio,OR,Oregon,city,TRUE,41043,Linn
+4165800,Scotts Mills,Scotts Mills,OR,Oregon,city,TRUE,41047,Marion
+4165950,Seaside,Seaside,OR,Oregon,city,TRUE,41007,Clatsop
+4166150,Selma,Selma,OR,Oregon,cdp,FALSE,41033,Josephine
+4166200,Seneca,Seneca,OR,Oregon,city,TRUE,41023,Grant
+4166385,Seventh Mountain,Seventh Mountain,OR,Oregon,cdp,FALSE,41017,Deschutes
+4166550,Shady Cove,Shady Cove,OR,Oregon,city,TRUE,41029,Jackson
+4166700,Shaniko,Shaniko,OR,Oregon,city,TRUE,41065,Wasco
+4166900,Shedd,Shedd,OR,Oregon,cdp,FALSE,41043,Linn
+4167050,Sheridan,Sheridan,OR,Oregon,city,TRUE,41071,Yamhill
+4167100,Sherwood,Sherwood,OR,Oregon,city,TRUE,41067,Washington
+4167500,Siletz,Siletz,OR,Oregon,city,TRUE,41041,Lincoln
+4167600,Silver Lake,Silver Lake,OR,Oregon,cdp,FALSE,41037,Lake
+4167650,Silverton,Silverton,OR,Oregon,city,TRUE,41047,Marion
+4167950,Sisters,Sisters,OR,Oregon,city,TRUE,41017,Deschutes
+4168550,Sodaville,Sodaville,OR,Oregon,city,TRUE,41043,Linn
+4168875,South Lebanon,South Lebanon,OR,Oregon,cdp,FALSE,41043,Linn
+4169387,Sportsmans Park,Sportsmans Park,OR,Oregon,cdp,FALSE,41065,Wasco
+4169400,Sprague River,Sprague River,OR,Oregon,cdp,FALSE,41035,Klamath
+4169450,Spray,Spray,OR,Oregon,town,TRUE,41069,Wheeler
+4169600,Springfield,Springfield,OR,Oregon,city,TRUE,41039,Lane
+4169800,Stafford,Stafford,OR,Oregon,cdp,FALSE,41005,Clackamas
+4169900,Stanfield,Stanfield,OR,Oregon,city,TRUE,41059,Umatilla
+4170200,Stayton,Stayton,OR,Oregon,city,TRUE,41047,Marion
+4170700,Sublimity,Sublimity,OR,Oregon,city,TRUE,41047,Marion
+4170850,Summerville,Summerville,OR,Oregon,town,TRUE,41061,Union
+4170870,Summit,Summit,OR,Oregon,cdp,FALSE,41003,Benton
+4171000,Sumpter,Sumpter,OR,Oregon,city,TRUE,41001,Baker
+4171250,Sunriver,Sunriver,OR,Oregon,cdp,FALSE,41017,Deschutes
+4171650,Sutherlin,Sutherlin,OR,Oregon,city,TRUE,41019,Douglas
+4171800,Svensen,Svensen,OR,Oregon,cdp,FALSE,41007,Clatsop
+4171950,Sweet Home,Sweet Home,OR,Oregon,city,TRUE,41043,Linn
+4172400,Takilma,Takilma,OR,Oregon,cdp,FALSE,41033,Josephine
+4172500,Talent,Talent,OR,Oregon,city,TRUE,41029,Jackson
+4172600,Tangent,Tangent,OR,Oregon,city,TRUE,41043,Linn
+4172800,Terrebonne,Terrebonne,OR,Oregon,cdp,FALSE,41017,Deschutes
+4172820,Tetherow,Tetherow,OR,Oregon,cdp,FALSE,41017,Deschutes
+4172950,The Dalles,The Dalles,OR,Oregon,city,TRUE,41065,Wasco
+4173225,Three Rivers,Three Rivers,OR,Oregon,cdp,FALSE,41017,Deschutes
+4173650,Tigard,Tigard,OR,Oregon,city,TRUE,41067,Washington
+4173700,Tillamook,Tillamook,OR,Oregon,city,TRUE,41057,Tillamook
+4174000,Toledo,Toledo,OR,Oregon,city,TRUE,41041,Lincoln
+4174400,Trail,Trail,OR,Oregon,cdp,FALSE,41029,Jackson
+4174550,Trent,Trent,OR,Oregon,cdp,FALSE,41039,Lane
+4174650,Tri-City,Tri-City,OR,Oregon,cdp,FALSE,41019,Douglas
+4174850,Troutdale,Troutdale,OR,Oregon,city,TRUE,41051,Multnomah
+4174950,Tualatin,Tualatin,OR,Oregon,city,TRUE,41067,Washington
+4175050,Tumalo,Tumalo,OR,Oregon,cdp,FALSE,41017,Deschutes
+4175150,Turner,Turner,OR,Oregon,city,TRUE,41047,Marion
+4175185,Tutuilla,Tutuilla,OR,Oregon,cdp,FALSE,41059,Umatilla
+4175500,Tygh Valley,Tygh Valley,OR,Oregon,cdp,FALSE,41065,Wasco
+4175550,Ukiah,Ukiah,OR,Oregon,city,TRUE,41059,Umatilla
+4175600,Umapine,Umapine,OR,Oregon,cdp,FALSE,41059,Umatilla
+4175650,Umatilla,Umatilla,OR,Oregon,city,TRUE,41059,Umatilla
+4175850,Union,Union,OR,Oregon,city,TRUE,41061,Union
+4176250,Unity,Unity,OR,Oregon,city,TRUE,41001,Baker
+4176600,Vale,Vale,OR,Oregon,city,TRUE,41045,Malheur
+4177050,Veneta,Veneta,OR,Oregon,city,TRUE,41039,Lane
+4177250,Vernonia,Vernonia,OR,Oregon,city,TRUE,41009,Columbia
+4178000,Waldport,Waldport,OR,Oregon,city,TRUE,41041,Lincoln
+4178150,Wallowa,Wallowa,OR,Oregon,city,TRUE,41063,Wallowa
+4178160,Wallowa Lake,Wallowa Lake,OR,Oregon,cdp,FALSE,41063,Wallowa
+4178300,Wamic,Wamic,OR,Oregon,cdp,FALSE,41065,Wasco
+4178600,Warm Springs,Warm Springs,OR,Oregon,cdp,FALSE,41031,Jefferson
+4178800,Warren,Warren,OR,Oregon,cdp,FALSE,41009,Columbia
+4178900,Warrenton,Warrenton,OR,Oregon,city,TRUE,41007,Clatsop
+4178950,Wasco,Wasco,OR,Oregon,city,TRUE,41055,Sherman
+4179050,Waterloo,Waterloo,OR,Oregon,town,TRUE,41043,Linn
+4179500,Wedderburn,Wedderburn,OR,Oregon,cdp,FALSE,41015,Curry
+4179950,Westfir,Westfir,OR,Oregon,city,TRUE,41039,Lane
+4180025,West Haven-Sylvan,West Haven-Sylvan,OR,Oregon,cdp,FALSE,41067,Washington
+4180150,West Linn,West Linn,OR,Oregon,city,TRUE,41005,Clackamas
+4180350,Weston,Weston,OR,Oregon,city,TRUE,41059,Umatilla
+4180400,Westport,Westport,OR,Oregon,cdp,FALSE,41007,Clatsop
+4180750,West Scio,West Scio,OR,Oregon,cdp,FALSE,41043,Linn
+4180900,West Slope,West Slope,OR,Oregon,cdp,FALSE,41067,Washington
+4181300,Wheeler,Wheeler,OR,Oregon,city,TRUE,41057,Tillamook
+4181450,White City,White City,OR,Oregon,cdp,FALSE,41029,Jackson
+4182350,Willamina,Willamina,OR,Oregon,city,TRUE,41071,Yamhill
+4182450,Williams,Williams,OR,Oregon,cdp,FALSE,41033,Josephine
+4182800,Wilsonville,Wilsonville,OR,Oregon,city,TRUE,41005,Clackamas
+4182850,Wimer,Wimer,OR,Oregon,cdp,FALSE,41029,Jackson
+4183050,Winchester Bay,Winchester Bay,OR,Oregon,cdp,FALSE,41019,Douglas
+4183400,Winston,Winston,OR,Oregon,city,TRUE,41019,Douglas
+4183750,Woodburn,Woodburn,OR,Oregon,city,TRUE,41047,Marion
+4183950,Wood Village,Wood Village,OR,Oregon,city,TRUE,41051,Multnomah
+4184200,Yachats,Yachats,OR,Oregon,city,TRUE,41041,Lincoln
+4184250,Yamhill,Yamhill,OR,Oregon,city,TRUE,41071,Yamhill
+4184600,Yoncalla,Yoncalla,OR,Oregon,city,TRUE,41019,Douglas

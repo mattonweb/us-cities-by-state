@@ -1,0 +1,529 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3500240,Abeytas,Abeytas,NM,New Mexico,cdp,FALSE,35053,Socorro
+3500310,Abiquiu,Abiquiu,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3500765,Acomita Lake,Acomita Lake,NM,New Mexico,cdp,FALSE,35006,Cibola
+3500940,Adelino,Adelino,NM,New Mexico,cdp,FALSE,35061,Valencia
+3501220,Agua Fria,Agua Fria,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3501640,Alamillo,Alamillo,NM,New Mexico,cdp,FALSE,35053,Socorro
+3501710,Alamo,Alamo,NM,New Mexico,cdp,FALSE,35053,Socorro
+3501780,Alamogordo,Alamogordo,NM,New Mexico,city,TRUE,35035,Otero
+3502000,Albuquerque,Albuquerque,NM,New Mexico,city,TRUE,35001,Bernalillo
+3502070,Alcalde,Alcalde,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3502210,Algodones,Algodones,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3502560,Alma,Alma,NM,New Mexico,cdp,FALSE,35003,Catron
+3503400,Angel Fire,Angel Fire,NM,New Mexico,village,TRUE,35007,Colfax
+3503680,Angustura,Angustura,NM,New Mexico,cdp,FALSE,35045,San Juan
+3503750,Animas,Animas,NM,New Mexico,cdp,FALSE,35023,Hidalgo
+3503820,Anthony,Anthony,NM,New Mexico,city,TRUE,35013,Doña Ana
+3503890,Anton Chico,Anton Chico,NM,New Mexico,cdp,FALSE,35019,Guadalupe
+3503970,Anzac Village,Anzac Village,NM,New Mexico,cdp,FALSE,35006,Cibola
+3504030,Apache Creek,Apache Creek,NM,New Mexico,cdp,FALSE,35003,Catron
+3504450,Aragon,Aragon,NM,New Mexico,cdp,FALSE,35003,Catron
+3504660,Arenas Valley,Arenas Valley,NM,New Mexico,cdp,FALSE,35017,Grant
+3504870,Arrey,Arrey,NM,New Mexico,cdp,FALSE,35051,Sierra
+3505002,Arroyo Hondo,Arroyo Hondo,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3505010,Arroyo Hondo,Arroyo Hondo,NM,New Mexico,cdp,FALSE,35055,Taos
+3505150,Arroyo Seco,Arroyo Seco,NM,New Mexico,cdp,FALSE,35055,Taos
+3505220,Artesia,Artesia,NM,New Mexico,city,TRUE,35015,Eddy
+3505430,Atoka,Atoka,NM,New Mexico,cdp,FALSE,35015,Eddy
+3505780,Aztec,Aztec,NM,New Mexico,city,TRUE,35045,San Juan
+3506220,Barton,Barton,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3506270,Bayard,Bayard,NM,New Mexico,city,TRUE,35017,Grant
+3506340,Becenti,Becenti,NM,New Mexico,cdp,FALSE,35031,McKinley
+3506425,Beclabito,Beclabito,NM,New Mexico,cdp,FALSE,35045,San Juan
+3506480,Belen,Belen,NM,New Mexico,city,TRUE,35061,Valencia
+3506760,Bent,Bent,NM,New Mexico,cdp,FALSE,35035,Otero
+3506830,Berino,Berino,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3506970,Bernalillo,Bernalillo,NM,New Mexico,town,TRUE,35043,Sandoval
+3507145,Bibo,Bibo,NM,New Mexico,cdp,FALSE,35006,Cibola
+3507492,Black Hat,Black Hat,NM,New Mexico,cdp,FALSE,35031,McKinley
+3507670,Black Rock,Black Rock,NM,New Mexico,cdp,FALSE,35031,McKinley
+3507810,Blanco,Blanco,NM,New Mexico,cdp,FALSE,35045,San Juan
+3507880,Bloomfield,Bloomfield,NM,New Mexico,city,TRUE,35045,San Juan
+3508180,Bluewater,Bluewater,NM,New Mexico,cdp,FALSE,35031,McKinley
+3508190,Bluewater Village,Bluewater Village,NM,New Mexico,cdp,FALSE,35006,Cibola
+3508440,Boles Acres,Boles Acres,NM,New Mexico,cdp,FALSE,35035,Otero
+3508493,Borrego Pass,Borrego Pass,NM,New Mexico,cdp,FALSE,35031,McKinley
+3508580,Bosque Farms,Bosque Farms,NM,New Mexico,village,TRUE,35061,Valencia
+3508860,Brazos,Brazos,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3509035,Brimhall Nizhoni,Brimhall Nizhoni,NM,New Mexico,cdp,FALSE,35031,McKinley
+3509202,Broadview,Broadview,NM,New Mexico,cdp,FALSE,35006,Cibola
+3509630,Buckhorn,Buckhorn,NM,New Mexico,cdp,FALSE,35017,Grant
+3509980,Butterfield Park,Butterfield Park,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3510050,Caballo,Caballo,NM,New Mexico,cdp,FALSE,35051,Sierra
+3510470,Cañada de los Alamos,Canada de los Alamos,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3510592,Candy Kitchen,Candy Kitchen,NM,New Mexico,cdp,FALSE,35006,Cibola
+3510610,Canjilon,Canjilon,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3510750,Cannon AFB,Cannon AFB,NM,New Mexico,cdp,FALSE,35009,Curry
+3510770,Cañon,Canon,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3511256,Cañoncito,Canoncito,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3511310,Cañones,Canones,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3511520,Canova,Canova,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3511800,Capitan,Capitan,NM,New Mexico,village,TRUE,35027,Lincoln
+3512010,Capulin,Capulin,NM,New Mexico,cdp,FALSE,35059,Union
+3512150,Carlsbad,Carlsbad,NM,New Mexico,city,TRUE,35015,Eddy
+3512430,Carnuel,Carnuel,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3512500,Carrizozo,Carrizozo,NM,New Mexico,town,TRUE,35027,Lincoln
+3512786,Casa Colorada,Casa Colorada,NM,New Mexico,cdp,FALSE,35061,Valencia
+3512833,Casas Adobes,Casas Adobes,NM,New Mexico,cdp,FALSE,35017,Grant
+3512844,Catalpa Canyon,Catalpa Canyon,NM,New Mexico,cdp,FALSE,35031,McKinley
+3512850,Causey,Causey,NM,New Mexico,village,TRUE,35041,Roosevelt
+3513200,Cedar Crest,Cedar Crest,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3513270,Cedar Grove,Cedar Grove,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3513340,Cedar Hill,Cedar Hill,NM,New Mexico,cdp,FALSE,35045,San Juan
+3513450,Cedro,Cedro,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3513540,Center Point,Center Point,NM,New Mexico,cdp,FALSE,35045,San Juan
+3513970,Chama,Chama,NM,New Mexico,village,TRUE,35039,Rio Arriba
+3514040,Chamberino,Chamberino,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3514110,Chamisal,Chamisal,NM,New Mexico,cdp,FALSE,35055,Taos
+3514180,Chamita,Chamita,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3514200,Chamizal,Chamizal,NM,New Mexico,cdp,FALSE,35053,Socorro
+3514250,Chaparral,Chaparral,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3514670,Chical,Chical,NM,New Mexico,cdp,FALSE,35061,Valencia
+3514810,Chili,Chili,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3514880,Chilili,Chilili,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3514950,Chimayo,Chimayo,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3515300,Chupadero,Chupadero,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3515370,Church Rock,Church Rock,NM,New Mexico,cdp,FALSE,35031,McKinley
+3515440,Cimarron,Cimarron,NM,New Mexico,village,TRUE,35007,Colfax
+3515560,City of the Sun,City of the Sun,NM,New Mexico,cdp,FALSE,35029,Luna
+3515720,Clayton,Clayton,NM,New Mexico,town,TRUE,35059,Union
+3515860,Cliff,Cliff,NM,New Mexico,cdp,FALSE,35017,Grant
+3516280,Cloudcroft,Cloudcroft,NM,New Mexico,village,TRUE,35035,Otero
+3516420,Clovis,Clovis,NM,New Mexico,city,TRUE,35009,Curry
+3516490,Cobre,Cobre,NM,New Mexico,cdp,FALSE,35017,Grant
+3516560,Cochiti,Cochiti,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3516585,Cochiti Lake,Cochiti Lake,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3517050,Columbus,Columbus,NM,New Mexico,village,TRUE,35029,Luna
+3517260,Conchas Dam,Conchas Dam,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3517295,Conejo,Conejo,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3517330,Continental Divide,Continental Divide,NM,New Mexico,cdp,FALSE,35031,McKinley
+3517610,Cordova,Cordova,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3517680,Corona,Corona,NM,New Mexico,village,TRUE,35027,Lincoln
+3517960,Corrales,Corrales,NM,New Mexico,village,TRUE,35043,Sandoval
+3518240,Costilla,Costilla,NM,New Mexico,cdp,FALSE,35055,Taos
+3518310,Cotton City,Cotton City,NM,New Mexico,cdp,FALSE,35023,Hidalgo
+3518660,Coyote,Coyote,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3518770,Crestview,Crestview,NM,New Mexico,cdp,FALSE,35031,McKinley
+3518905,Crouch Mesa,Crouch Mesa,NM,New Mexico,cdp,FALSE,35045,San Juan
+3518940,Crownpoint,Crownpoint,NM,New Mexico,cdp,FALSE,35031,McKinley
+3519010,Cruzville,Cruzville,NM,New Mexico,cdp,FALSE,35003,Catron
+3519080,Crystal,Crystal,NM,New Mexico,cdp,FALSE,35045,San Juan
+3519110,Cuartelez,Cuartelez,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3519150,Cuba,Cuba,NM,New Mexico,village,TRUE,35043,Sandoval
+3519220,Cubero,Cubero,NM,New Mexico,cdp,FALSE,35006,Cibola
+3519500,Cundiyo,Cundiyo,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3519640,Cuyamungue,Cuyamungue,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3519645,Cuyamungue Grant,Cuyamungue Grant,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3519920,Datil,Datil,NM,New Mexico,cdp,FALSE,35003,Catron
+3520015,Deer Canyon,Deer Canyon,NM,New Mexico,cdp,FALSE,35057,Torrance
+3520270,Deming,Deming,NM,New Mexico,city,TRUE,35029,Luna
+3520480,Des Moines,Des Moines,NM,New Mexico,village,TRUE,35059,Union
+3520620,Dexter,Dexter,NM,New Mexico,town,TRUE,35005,Chaves
+3520830,Dixon,Dixon,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3521110,Doña Ana,Dona Ana,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3521180,Dora,Dora,NM,New Mexico,village,TRUE,35041,Roosevelt
+3521390,Dulce,Dulce,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3521810,Duran,Duran,NM,New Mexico,cdp,FALSE,35057,Torrance
+3522020,Eagle Nest,Eagle Nest,NM,New Mexico,village,TRUE,35007,Colfax
+3522230,East Pecos,East Pecos,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3522380,Edgewood,Edgewood,NM,New Mexico,town,TRUE,35049,Santa Fe
+3522389,Edith Enclave,Edith Enclave,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3522580,El Cerro,El Cerro,NM,New Mexico,cdp,FALSE,35061,Valencia
+3522582,El Cerro Mission,El Cerro Mission,NM,New Mexico,cdp,FALSE,35061,Valencia
+3522625,Eldorado at Santa Fe,Eldorado at Santa Fe,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3522650,El Duende,El Duende,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3522720,Elephant Butte,Elephant Butte,NM,New Mexico,city,TRUE,35051,Sierra
+3523000,Elida,Elida,NM,New Mexico,town,TRUE,35041,Roosevelt
+3523497,El Morro Valley,El Morro Valley,NM,New Mexico,cdp,FALSE,35006,Cibola
+3523840,El Rancho,El Rancho,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3524120,El Rito,El Rito,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3524347,El Valle de Arroyo Seco,El Valle de Arroyo Seco,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3524453,Encantado,Encantado,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3524540,Encinal,Encinal,NM,New Mexico,cdp,FALSE,35006,Cibola
+3524610,Encino,Encino,NM,New Mexico,village,TRUE,35057,Torrance
+3524960,Ensenada,Ensenada,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3525100,Escondida,Escondida,NM,New Mexico,cdp,FALSE,35053,Socorro
+3525135,Escudilla Bonita,Escudilla Bonita,NM,New Mexico,cdp,FALSE,35003,Catron
+3525170,Española,Espanola,NM,New Mexico,city,TRUE,35039,Rio Arriba
+3525380,Estancia,Estancia,NM,New Mexico,town,TRUE,35057,Torrance
+3525450,Eunice,Eunice,NM,New Mexico,city,TRUE,35025,Lea
+3525590,Fairacres,Fairacres,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3525800,Farmington,Farmington,NM,New Mexico,city,TRUE,35045,San Juan
+3525870,Faywood,Faywood,NM,New Mexico,cdp,FALSE,35017,Grant
+3526010,Fence Lake,Fence Lake,NM,New Mexico,cdp,FALSE,35006,Cibola
+3526360,Flora Vista,Flora Vista,NM,New Mexico,cdp,FALSE,35045,San Juan
+3526570,Floyd,Floyd,NM,New Mexico,village,TRUE,35041,Roosevelt
+3526780,Folsom,Folsom,NM,New Mexico,village,TRUE,35059,Union
+3527340,Fort Sumner,Fort Sumner,NM,New Mexico,village,TRUE,35011,De Baca
+3527410,Fort Wingate,Fort Wingate,NM,New Mexico,cdp,FALSE,35031,McKinley
+3527760,Fruitland,Fruitland,NM,New Mexico,cdp,FALSE,35045,San Juan
+3527970,Galisteo,Galisteo,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3528180,Gallina,Gallina,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3528460,Gallup,Gallup,NM,New Mexico,city,TRUE,35031,McKinley
+3528530,Gamerco,Gamerco,NM,New Mexico,cdp,FALSE,35031,McKinley
+3528670,Garfield,Garfield,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3529160,Gila,Gila,NM,New Mexico,cdp,FALSE,35017,Grant
+3529230,Gila Hot Springs,Gila Hot Springs,NM,New Mexico,cdp,FALSE,35017,Grant
+3529540,Glen Acres,Glen Acres,NM,New Mexico,cdp,FALSE,35023,Hidalgo
+3529790,Glenwood,Glenwood,NM,New Mexico,cdp,FALSE,35003,Catron
+3529860,Glorieta,Glorieta,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3530000,Golden,Golden,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3530035,Golden Acres,Golden Acres,NM,New Mexico,cdp,FALSE,35006,Cibola
+3530210,Grady,Grady,NM,New Mexico,village,TRUE,35009,Curry
+3530490,Grants,Grants,NM,New Mexico,city,TRUE,35006,Cibola
+3530770,Grenville,Grenville,NM,New Mexico,village,TRUE,35059,Union
+3531190,Hachita,Hachita,NM,New Mexico,cdp,FALSE,35017,Grant
+3531330,Hagerman,Hagerman,NM,New Mexico,town,TRUE,35005,Chaves
+3531540,Hanover,Hanover,NM,New Mexico,cdp,FALSE,35017,Grant
+3531680,Happy Valley,Happy Valley,NM,New Mexico,cdp,FALSE,35015,Eddy
+3531820,Hatch,Hatch,NM,New Mexico,village,TRUE,35013,Doña Ana
+3531925,Haystack,Haystack,NM,New Mexico,cdp,FALSE,35031,McKinley
+3532100,Hernandez,Hernandez,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3532148,Highland Meadows,Highland Meadows,NM,New Mexico,cdp,FALSE,35061,Valencia
+3532160,High Rolls,High Rolls,NM,New Mexico,cdp,FALSE,35035,Otero
+3532380,Hillsboro,Hillsboro,NM,New Mexico,cdp,FALSE,35051,Sierra
+3532520,Hobbs,Hobbs,NM,New Mexico,city,TRUE,35025,Lea
+3532940,Holloman AFB,Holloman AFB,NM,New Mexico,cdp,FALSE,35035,Otero
+3533122,Homer C Jones,Homer C Jones,NM,New Mexico,cdp,FALSE,35031,McKinley
+3533130,Homestead,Homestead,NM,New Mexico,cdp,FALSE,35003,Catron
+3533290,Hope,Hope,NM,New Mexico,village,TRUE,35015,Eddy
+3533640,Hot Springs Landing,Hot Springs Landing,NM,New Mexico,cdp,FALSE,35051,Sierra
+3533710,House,House,NM,New Mexico,village,TRUE,35037,Quay
+3533850,Hurley,Hurley,NM,New Mexico,town,TRUE,35017,Grant
+3533920,Hyde Park,Hyde Park,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3534430,Indian Hills,Indian Hills,NM,New Mexico,cdp,FALSE,35057,Torrance
+3534620,Isleta,Isleta,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3534830,Iyanbito,Iyanbito,NM,New Mexico,cdp,FALSE,35031,McKinley
+3534900,Jacona,Jacona,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3534925,Jaconita,Jaconita,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3535040,Jal,Jal,NM,New Mexico,city,TRUE,35025,Lea
+3535070,Jamestown,Jamestown,NM,New Mexico,cdp,FALSE,35031,McKinley
+3535110,Jarales,Jarales,NM,New Mexico,cdp,FALSE,35061,Valencia
+3535250,Jemez Pueblo,Jemez Pueblo,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3535320,Jemez Springs,Jemez Springs,NM,New Mexico,village,TRUE,35043,Sandoval
+3535595,Keeler Farm,Keeler Farm,NM,New Mexico,cdp,FALSE,35029,Luna
+3536090,Kingston,Kingston,NM,New Mexico,cdp,FALSE,35051,Sierra
+3536230,Kirtland,Kirtland,NM,New Mexico,town,TRUE,35045,San Juan
+3536300,Kirtland AFB,Kirtland AFB,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3536555,La Bajada,La Bajada,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3536567,La Boca,La Boca,NM,New Mexico,cdp,FALSE,35045,San Juan
+3536720,La Cienega,La Cienega,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3536880,La Cueva,La Cueva,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3536930,La Cueva,La Cueva,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3537070,Laguna,Laguna,NM,New Mexico,cdp,FALSE,35006,Cibola
+3537407,La Hacienda,La Hacienda,NM,New Mexico,cdp,FALSE,35029,Luna
+3537420,La Huerta,La Huerta,NM,New Mexico,cdp,FALSE,35015,Eddy
+3537490,La Jara,La Jara,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3537700,La Joya,La Joya,NM,New Mexico,cdp,FALSE,35053,Socorro
+3537840,Lake Arthur,Lake Arthur,NM,New Mexico,town,TRUE,35005,Chaves
+3537860,Lake Roberts,Lake Roberts,NM,New Mexico,cdp,FALSE,35017,Grant
+3537862,Lake Roberts Heights,Lake Roberts Heights,NM,New Mexico,cdp,FALSE,35017,Grant
+3537875,Lake Sumner,Lake Sumner,NM,New Mexico,cdp,FALSE,35011,De Baca
+3537910,Lake Valley,Lake Valley,NM,New Mexico,cdp,FALSE,35045,San Juan
+3538330,La Luz,La Luz,NM,New Mexico,cdp,FALSE,35035,Otero
+3538470,La Madera,La Madera,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3538540,La Madera,La Madera,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3538680,La Mesa,La Mesa,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3538820,La Mesilla,La Mesilla,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3538890,Lamy,Lamy,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3539030,La Plata,La Plata,NM,New Mexico,cdp,FALSE,35045,San Juan
+3539170,La Puebla,La Puebla,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3539332,Las Campanas,Las Campanas,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3539380,Las Cruces,Las Cruces,NM,New Mexico,city,TRUE,35013,Doña Ana
+3539430,Las Maravillas,Las Maravillas,NM,New Mexico,cdp,FALSE,35061,Valencia
+3539450,Las Nutrias,Las Nutrias,NM,New Mexico,cdp,FALSE,35053,Socorro
+3539520,Las Palomas,Las Palomas,NM,New Mexico,cdp,FALSE,35051,Sierra
+3539792,Las Tusas,Las Tusas,NM,New Mexico,cdp,FALSE,35006,Cibola
+3539940,Las Vegas,Las Vegas,NM,New Mexico,city,TRUE,35047,San Miguel
+3540074,La Tierra,La Tierra,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3540220,La Union,La Union,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3540360,La Villita,La Villita,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3540525,Lee Acres,Lee Acres,NM,New Mexico,cdp,FALSE,35045,San Juan
+3540570,Lemitar,Lemitar,NM,New Mexico,cdp,FALSE,35053,Socorro
+3541130,Lindrith,Lindrith,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3541340,Little Walnut Village,Little Walnut Village,NM,New Mexico,cdp,FALSE,35017,Grant
+3541420,Livingston Wheeler,Livingston Wheeler,NM,New Mexico,cdp,FALSE,35015,Eddy
+3541620,Llano del Medio,Llano del Medio,NM,New Mexico,cdp,FALSE,35019,Guadalupe
+3541953,Lobo Canyon,Lobo Canyon,NM,New Mexico,cdp,FALSE,35006,Cibola
+3541970,Loco Hills,Loco Hills,NM,New Mexico,cdp,FALSE,35015,Eddy
+3542040,Logan,Logan,NM,New Mexico,village,TRUE,35037,Quay
+3542180,Lordsburg,Lordsburg,NM,New Mexico,city,TRUE,35023,Hidalgo
+3542320,Los Alamos,Los Alamos,NM,New Mexico,cdp,FALSE,35028,Los Alamos
+3542600,Los Cerrillos,Los Cerrillos,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3542740,Los Chaves,Los Chaves,NM,New Mexico,cdp,FALSE,35061,Valencia
+3543300,Los Luceros,Los Luceros,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3543370,Los Lunas,Los Lunas,NM,New Mexico,village,TRUE,35061,Valencia
+3543510,Los Ojos,Los Ojos,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3543930,Los Ranchos de Albuquerque,Los Ranchos de Albuquerque,NM,New Mexico,village,TRUE,35001,Bernalillo
+3544420,Loving,Loving,NM,New Mexico,village,TRUE,35015,Eddy
+3544490,Lovington,Lovington,NM,New Mexico,city,TRUE,35025,Lea
+3544595,Lower Frisco,Lower Frisco,NM,New Mexico,cdp,FALSE,35003,Catron
+3545190,Luis Lopez,Luis Lopez,NM,New Mexico,cdp,FALSE,35053,Socorro
+3545260,Lumberton,Lumberton,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3545330,Luna,Luna,NM,New Mexico,cdp,FALSE,35003,Catron
+3545365,Lybrook,Lybrook,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3545400,Lyden,Lyden,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3545690,McCartys Village,McCartys Village,NM,New Mexico,cdp,FALSE,35006,Cibola
+3545890,McGaffey,McGaffey,NM,New Mexico,cdp,FALSE,35031,McKinley
+3546030,McIntosh,McIntosh,NM,New Mexico,cdp,FALSE,35057,Torrance
+3546100,Madrid,Madrid,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3546170,Madrone,Madrone,NM,New Mexico,cdp,FALSE,35061,Valencia
+3546310,Magdalena,Magdalena,NM,New Mexico,village,TRUE,35053,Socorro
+3546380,Malaga,Malaga,NM,New Mexico,cdp,FALSE,35015,Eddy
+3546660,Manuelito,Manuelito,NM,New Mexico,cdp,FALSE,35031,McKinley
+3546730,Manzano,Manzano,NM,New Mexico,cdp,FALSE,35057,Torrance
+3546770,Manzano Springs,Manzano Springs,NM,New Mexico,cdp,FALSE,35057,Torrance
+3547080,Maxwell,Maxwell,NM,New Mexico,village,TRUE,35007,Colfax
+3547150,Mayhill,Mayhill,NM,New Mexico,cdp,FALSE,35035,Otero
+3547220,Meadow Lake,Meadow Lake,NM,New Mexico,cdp,FALSE,35061,Valencia
+3547360,Medanales,Medanales,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3547570,Melrose,Melrose,NM,New Mexico,village,TRUE,35009,Curry
+3547920,Mescalero,Mescalero,NM,New Mexico,cdp,FALSE,35035,Otero
+3548060,Mesilla,Mesilla,NM,New Mexico,town,TRUE,35013,Doña Ana
+3548200,Mesita,Mesita,NM,New Mexico,cdp,FALSE,35006,Cibola
+3548270,Mesquite,Mesquite,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3548425,Middle Frisco,Middle Frisco,NM,New Mexico,cdp,FALSE,35003,Catron
+3548435,Middle Mesa,Middle Mesa,NM,New Mexico,cdp,FALSE,35045,San Juan
+3548480,Midway,Midway,NM,New Mexico,cdp,FALSE,35005,Chaves
+3548620,Milan,Milan,NM,New Mexico,village,TRUE,35006,Cibola
+3548830,Mimbres,Mimbres,NM,New Mexico,cdp,FALSE,35017,Grant
+3549180,Mogollon,Mogollon,NM,New Mexico,cdp,FALSE,35003,Catron
+3549515,Monterey Park,Monterey Park,NM,New Mexico,cdp,FALSE,35061,Valencia
+3549950,Monument,Monument,NM,New Mexico,cdp,FALSE,35025,Lea
+3550020,Moquino,Moquino,NM,New Mexico,cdp,FALSE,35006,Cibola
+3550090,Mora,Mora,NM,New Mexico,cdp,FALSE,35033,Mora
+3550160,Moriarty,Moriarty,NM,New Mexico,city,TRUE,35057,Torrance
+3550195,Morningside,Morningside,NM,New Mexico,cdp,FALSE,35015,Eddy
+3550300,Mosquero,Mosquero,NM,New Mexico,village,TRUE,35021,Harding
+3550370,Mountainair,Mountainair,NM,New Mexico,town,TRUE,35057,Torrance
+3550512,Mountain View,Mountain View,NM,New Mexico,cdp,FALSE,35006,Cibola
+3550515,Mountain View,Mountain View,NM,New Mexico,cdp,FALSE,35029,Luna
+3550615,Mount Taylor,Mount Taylor,NM,New Mexico,cdp,FALSE,35006,Cibola
+3550720,Nadine,Nadine,NM,New Mexico,cdp,FALSE,35025,Lea
+3550790,Nageezi,Nageezi,NM,New Mexico,cdp,FALSE,35045,San Juan
+3550860,Nakaibito,Nakaibito,NM,New Mexico,cdp,FALSE,35031,McKinley
+3550930,Nambe,Nambe,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3551035,Napi Headquarters,Napi Headquarters,NM,New Mexico,cdp,FALSE,35045,San Juan
+3551140,Nara Visa,Nara Visa,NM,New Mexico,cdp,FALSE,35037,Quay
+3551280,Naschitti,Naschitti,NM,New Mexico,cdp,FALSE,35045,San Juan
+3551420,Navajo,Navajo,NM,New Mexico,cdp,FALSE,35031,McKinley
+3551490,Navajo Dam,Navajo Dam,NM,New Mexico,cdp,FALSE,35045,San Juan
+3551715,Nenahnezad,Nenahnezad,NM,New Mexico,cdp,FALSE,35045,San Juan
+3551770,Newcomb,Newcomb,NM,New Mexico,cdp,FALSE,35045,San Juan
+3551840,Newkirk,Newkirk,NM,New Mexico,cdp,FALSE,35019,Guadalupe
+3552190,Nogal,Nogal,NM,New Mexico,cdp,FALSE,35027,Lincoln
+3552300,North Acomita Village,North Acomita Village,NM,New Mexico,cdp,FALSE,35006,Cibola
+3552500,North Hobbs,North Hobbs,NM,New Mexico,cdp,FALSE,35025,Lea
+3552540,North Hurley,North Hurley,NM,New Mexico,cdp,FALSE,35017,Grant
+3552560,North Light Plant,North Light Plant,NM,New Mexico,cdp,FALSE,35045,San Juan
+3552680,North San Ysidro,North San Ysidro,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3552750,North Valley,North Valley,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3553010,Oasis,Oasis,NM,New Mexico,cdp,FALSE,35051,Sierra
+3553150,Ohkay Owingeh,Ohkay Owingeh,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3553485,Ojo Amarillo,Ojo Amarillo,NM,New Mexico,cdp,FALSE,35045,San Juan
+3553590,Ojo Caliente,Ojo Caliente,NM,New Mexico,cdp,FALSE,35055,Taos
+3553620,Ojo Encino,Ojo Encino,NM,New Mexico,cdp,FALSE,35031,McKinley
+3553730,Ojo Sarco,Ojo Sarco,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3554097,Old Town,Old Town,NM,New Mexico,cdp,FALSE,35029,Luna
+3554430,Organ,Organ,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3554500,Orogrande,Orogrande,NM,New Mexico,cdp,FALSE,35035,Otero
+3554675,Paa-Ko,Paa-Ko,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3554710,Paguate,Paguate,NM,New Mexico,cdp,FALSE,35006,Cibola
+3554940,Pajarito Mesa,Pajarito Mesa,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3555270,Paradise Hills,Paradise Hills,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3555340,Paraje,Paraje,NM,New Mexico,cdp,FALSE,35006,Cibola
+3555550,Pastura,Pastura,NM,New Mexico,cdp,FALSE,35019,Guadalupe
+3555595,Peak Place,Peak Place,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3555605,Pecan Park,Pecan Park,NM,New Mexico,cdp,FALSE,35029,Luna
+3555620,Pecos,Pecos,NM,New Mexico,village,TRUE,35047,San Miguel
+3555830,Peña Blanca,Pena Blanca,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3555900,Peñasco,Penasco,NM,New Mexico,cdp,FALSE,35055,Taos
+3556180,Peralta,Peralta,NM,New Mexico,town,TRUE,35061,Valencia
+3556748,Picacho Hills,Picacho Hills,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3556810,Picuris Pueblo,Picuris Pueblo,NM,New Mexico,cdp,FALSE,35055,Taos
+3556950,Pie Town,Pie Town,NM,New Mexico,cdp,FALSE,35003,Catron
+3557160,Pinedale,Pinedale,NM,New Mexico,cdp,FALSE,35031,McKinley
+3557175,Pinehaven,Pinehaven,NM,New Mexico,cdp,FALSE,35031,McKinley
+3557190,Pinehill,Pinehill,NM,New Mexico,cdp,FALSE,35006,Cibola
+3557440,Pinon,Pinon,NM,New Mexico,cdp,FALSE,35035,Otero
+3557510,Pinos Altos,Pinos Altos,NM,New Mexico,cdp,FALSE,35017,Grant
+3557990,Placitas,Placitas,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3558070,Placitas,Placitas,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3558210,Playas,Playas,NM,New Mexico,cdp,FALSE,35023,Hidalgo
+3558420,Pleasanton,Pleasanton,NM,New Mexico,cdp,FALSE,35003,Catron
+3558630,Pojoaque,Pojoaque,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3558910,Polvadera,Polvadera,NM,New Mexico,cdp,FALSE,35053,Socorro
+3558980,Ponderosa,Ponderosa,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3559120,Ponderosa Pine,Ponderosa Pine,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3559260,Portales,Portales,NM,New Mexico,city,TRUE,35041,Roosevelt
+3559540,Prewitt,Prewitt,NM,New Mexico,cdp,FALSE,35031,McKinley
+3559750,Pueblito,Pueblito,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3559820,Pueblitos,Pueblitos,NM,New Mexico,cdp,FALSE,35061,Valencia
+3559840,Pueblo,Pueblo,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3559950,Pueblo of Sandia Village,Pueblo of Sandia Village,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3560000,Pueblo Pintado,Pueblo Pintado,NM,New Mexico,cdp,FALSE,35031,McKinley
+3560170,Puerto de Luna,Puerto de Luna,NM,New Mexico,cdp,FALSE,35019,Guadalupe
+3560205,Pulpotio Bareas,Pulpotio Bareas,NM,New Mexico,cdp,FALSE,35029,Luna
+3560310,Punta de Agua,Punta de Agua,NM,New Mexico,cdp,FALSE,35057,Torrance
+3560327,Purty Rock,Purty Rock,NM,New Mexico,cdp,FALSE,35031,McKinley
+3560730,Quemado,Quemado,NM,New Mexico,cdp,FALSE,35003,Catron
+3560870,Questa,Questa,NM,New Mexico,village,TRUE,35055,Taos
+3561010,Radium Springs,Radium Springs,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3561220,Ramah,Ramah,NM,New Mexico,cdp,FALSE,35031,McKinley
+3561675,Rancho Grande,Rancho Grande,NM,New Mexico,cdp,FALSE,35003,Catron
+3561710,Ranchos de Taos,Ranchos de Taos,NM,New Mexico,cdp,FALSE,35055,Taos
+3562060,Raton,Raton,NM,New Mexico,city,TRUE,35007,Colfax
+3562200,Red River,Red River,NM,New Mexico,town,TRUE,35055,Taos
+3562270,Redrock,Redrock,NM,New Mexico,cdp,FALSE,35017,Grant
+3562295,Red Rock Ranch,Red Rock Ranch,NM,New Mexico,cdp,FALSE,35031,McKinley
+3562340,Regina,Regina,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3562620,Reserve,Reserve,NM,New Mexico,village,TRUE,35003,Catron
+3562760,Ribera,Ribera,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3562900,Rincon,Rincon,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3563110,Rio Chiquito,Rio Chiquito,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3563145,Rio Communities,Rio Communities,NM,New Mexico,city,TRUE,35061,Valencia
+3563168,Rio en Medio,Rio en Medio,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3563250,Rio Lucio,Rio Lucio,NM,New Mexico,cdp,FALSE,35055,Taos
+3563460,Rio Rancho,Rio Rancho,NM,New Mexico,city,TRUE,35043,Sandoval
+3563530,Rio Rancho Estates,Rio Rancho Estates,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3563660,Rivers,Rivers,NM,New Mexico,cdp,FALSE,35003,Catron
+3564230,Rock Springs,Rock Springs,NM,New Mexico,cdp,FALSE,35031,McKinley
+3564370,Rodeo,Rodeo,NM,New Mexico,cdp,FALSE,35023,Hidalgo
+3564440,Rodey,Rodey,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3564900,Rosedale,Rosedale,NM,New Mexico,cdp,FALSE,35017,Grant
+3564930,Roswell,Roswell,NM,New Mexico,city,TRUE,35005,Chaves
+3565000,Rowe,Rowe,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3565070,Roy,Roy,NM,New Mexico,village,TRUE,35021,Harding
+3565210,Ruidoso,Ruidoso,NM,New Mexico,village,TRUE,35027,Lincoln
+3565280,Ruidoso Downs,Ruidoso Downs,NM,New Mexico,city,TRUE,35027,Lincoln
+3565560,Sacramento,Sacramento,NM,New Mexico,cdp,FALSE,35035,Otero
+3565595,Sagar,Sagar,NM,New Mexico,cdp,FALSE,35031,McKinley
+3565840,Salem,Salem,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3565910,San Acacia,San Acacia,NM,New Mexico,cdp,FALSE,35053,Socorro
+3566120,San Antonio,San Antonio,NM,New Mexico,cdp,FALSE,35053,Socorro
+3566330,San Antonito,San Antonito,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3566400,San Antonito,San Antonito,NM,New Mexico,cdp,FALSE,35053,Socorro
+3566540,San Cristobal,San Cristobal,NM,New Mexico,cdp,FALSE,35055,Taos
+3566765,Sandia Heights,Sandia Heights,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3566890,Sandia Knolls,Sandia Knolls,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3566960,Sandia Park,Sandia Park,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3567450,San Felipe Pueblo,San Felipe Pueblo,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3567520,San Fidel,San Fidel,NM,New Mexico,cdp,FALSE,35006,Cibola
+3568010,San Ildefonso Pueblo,San Ildefonso Pueblo,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3568150,San Jon,San Jon,NM,New Mexico,village,TRUE,35037,Quay
+3568430,San Jose,San Jose,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3568500,San Jose,San Jose,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3568920,San Lorenzo,San Lorenzo,NM,New Mexico,cdp,FALSE,35017,Grant
+3569060,San Luis,San Luis,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3569270,San Mateo,San Mateo,NM,New Mexico,cdp,FALSE,35006,Cibola
+3569410,San Miguel,San Miguel,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3569620,Sanostee,Sanostee,NM,New Mexico,cdp,FALSE,35045,San Juan
+3569645,San Pablo,San Pablo,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3569825,San Pedro,San Pedro,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3569875,San Rafael,San Rafael,NM,New Mexico,cdp,FALSE,35006,Cibola
+3570250,Santa Ana Pueblo,Santa Ana Pueblo,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3570270,Santa Clara,Santa Clara,NM,New Mexico,village,TRUE,35017,Grant
+3570390,Santa Clara Pueblo,Santa Clara Pueblo,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3570460,Santa Cruz,Santa Cruz,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3570500,Santa Fe,Santa Fe,NM,New Mexico,city,TRUE,35049,Santa Fe
+3570505,Santa Fe Foothills,Santa Fe Foothills,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3570670,Santa Rosa,Santa Rosa,NM,New Mexico,city,TRUE,35019,Guadalupe
+3570700,Santa Teresa,Santa Teresa,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3570810,Santo Domingo Pueblo,Santo Domingo Pueblo,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3571015,San Ysidro,San Ysidro,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3571020,San Ysidro,San Ysidro,NM,New Mexico,village,TRUE,35043,Sandoval
+3571145,Sausal,Sausal,NM,New Mexico,cdp,FALSE,35061,Valencia
+3571440,Seama,Seama,NM,New Mexico,cdp,FALSE,35006,Cibola
+3571510,Seboyeta,Seboyeta,NM,New Mexico,cdp,FALSE,35006,Cibola
+3571700,Sedillo,Sedillo,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3571790,Sena,Sena,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3572140,Seton Village,Seton Village,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3572600,Sheep Springs,Sheep Springs,NM,New Mexico,cdp,FALSE,35045,San Juan
+3572770,Shiprock,Shiprock,NM,New Mexico,cdp,FALSE,35045,San Juan
+3573260,Silver City,Silver City,NM,New Mexico,town,TRUE,35017,Grant
+3573440,Skyline-Ganipa,Skyline-Ganipa,NM,New Mexico,cdp,FALSE,35006,Cibola
+3573540,Socorro,Socorro,NM,New Mexico,city,TRUE,35053,Socorro
+3573680,Soham,Soham,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3573890,Sombrillo,Sombrillo,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3573925,South Acomita Village,South Acomita Village,NM,New Mexico,cdp,FALSE,35006,Cibola
+3574275,South River,South River,NM,New Mexico,cdp,FALSE,35045,San Juan
+3574520,South Valley,South Valley,NM,New Mexico,cdp,FALSE,35001,Bernalillo
+3574660,Spencerville,Spencerville,NM,New Mexico,cdp,FALSE,35045,San Juan
+3574800,Springer,Springer,NM,New Mexico,town,TRUE,35007,Colfax
+3575010,Stanley,Stanley,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3575465,Stoneridge,Stoneridge,NM,New Mexico,cdp,FALSE,35006,Cibola
+3575545,Sullivan,Sullivan,NM,New Mexico,cdp,FALSE,35045,San Juan
+3575605,Sundance,Sundance,NM,New Mexico,cdp,FALSE,35031,McKinley
+3575640,Sunland Park,Sunland Park,NM,New Mexico,city,TRUE,35013,Doña Ana
+3575650,Sunlit Hills,Sunlit Hills,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3575710,Sunshine,Sunshine,NM,New Mexico,cdp,FALSE,35029,Luna
+3576060,Tajique,Tajique,NM,New Mexico,cdp,FALSE,35057,Torrance
+3576130,Talpa,Talpa,NM,New Mexico,cdp,FALSE,35055,Taos
+3576165,Tano Road,Tano Road,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3576200,Taos,Taos,NM,New Mexico,town,TRUE,35055,Taos
+3576410,Taos Pueblo,Taos Pueblo,NM,New Mexico,cdp,FALSE,35055,Taos
+3576480,Taos Ski Valley,Taos Ski Valley,NM,New Mexico,village,TRUE,35055,Taos
+3576620,Tatum,Tatum,NM,New Mexico,town,TRUE,35025,Lea
+3576760,Tecolote,Tecolote,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3576830,Tecolotito,Tecolotito,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3577040,Tesuque,Tesuque,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3577100,Tesuque Pueblo,Tesuque Pueblo,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3577250,Texico,Texico,NM,New Mexico,city,TRUE,35009,Curry
+3577530,Thoreau,Thoreau,NM,New Mexico,cdp,FALSE,35031,McKinley
+3577635,Thunder Mountain,Thunder Mountain,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3577670,Tierra Amarilla,Tierra Amarilla,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3577880,Tijeras,Tijeras,NM,New Mexico,village,TRUE,35001,Bernalillo
+3577930,Timberlake,Timberlake,NM,New Mexico,cdp,FALSE,35031,McKinley
+3577950,Timberon,Timberon,NM,New Mexico,cdp,FALSE,35035,Otero
+3578440,Tohatchi,Tohatchi,NM,New Mexico,cdp,FALSE,35031,McKinley
+3578650,Tome,Tome,NM,New Mexico,cdp,FALSE,35061,Valencia
+3579070,Torreon,Torreon,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3579140,Torreon,Torreon,NM,New Mexico,cdp,FALSE,35057,Torrance
+3579210,Tortugas,Tortugas,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3579264,Totah Vista,Totah Vista,NM,New Mexico,cdp,FALSE,35045,San Juan
+3579500,Tres Arroyos,Tres Arroyos,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3579680,Trout Valley,Trout Valley,NM,New Mexico,cdp,FALSE,35017,Grant
+3579700,Truchas,Truchas,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3579840,Truth or Consequences,Truth or Consequences,NM,New Mexico,city,TRUE,35051,Sierra
+3579885,Tse Bonito,Tse Bonito,NM,New Mexico,cdp,FALSE,35031,McKinley
+3579910,Tucumcari,Tucumcari,NM,New Mexico,city,TRUE,35037,Quay
+3579980,Tularosa,Tularosa,NM,New Mexico,village,TRUE,35035,Otero
+3580120,Turley,Turley,NM,New Mexico,cdp,FALSE,35045,San Juan
+3580470,Twin Forks,Twin Forks,NM,New Mexico,cdp,FALSE,35035,Otero
+3580540,Twin Lakes,Twin Lakes,NM,New Mexico,cdp,FALSE,35031,McKinley
+3580820,Tyrone,Tyrone,NM,New Mexico,cdp,FALSE,35017,Grant
+3581030,University Park,University Park,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3581177,Upper Fruitland,Upper Fruitland,NM,New Mexico,cdp,FALSE,35045,San Juan
+3581450,Ute Park,Ute Park,NM,New Mexico,cdp,FALSE,35007,Colfax
+3581520,Vadito,Vadito,NM,New Mexico,cdp,FALSE,35055,Taos
+3581590,Vado,Vado,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3581775,Valencia,Valencia,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3581800,Valencia,Valencia,NM,New Mexico,cdp,FALSE,35061,Valencia
+3582332,Valle Vista,Valle Vista,NM,New Mexico,cdp,FALSE,35049,Santa Fe
+3582430,Vanderwagen,Vanderwagen,NM,New Mexico,cdp,FALSE,35031,McKinley
+3582570,Vaughn,Vaughn,NM,New Mexico,town,TRUE,35019,Guadalupe
+3582640,Veguita,Veguita,NM,New Mexico,cdp,FALSE,35053,Socorro
+3582710,Velarde,Velarde,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3582800,Ventura,Ventura,NM,New Mexico,cdp,FALSE,35029,Luna
+3583130,Villanueva,Villanueva,NM,New Mexico,cdp,FALSE,35047,San Miguel
+3583200,Virden,Virden,NM,New Mexico,village,TRUE,35023,Hidalgo
+3583340,Wagon Mound,Wagon Mound,NM,New Mexico,village,TRUE,35033,Mora
+3583760,Waterflow,Waterflow,NM,New Mexico,cdp,FALSE,35045,San Juan
+3583830,Watrous,Watrous,NM,New Mexico,cdp,FALSE,35033,Mora
+3583970,Weed,Weed,NM,New Mexico,cdp,FALSE,35035,Otero
+3584200,West Hammond,West Hammond,NM,New Mexico,cdp,FALSE,35045,San Juan
+3584505,White Cliffs,White Cliffs,NM,New Mexico,cdp,FALSE,35031,McKinley
+3584740,White Rock,White Rock,NM,New Mexico,cdp,FALSE,35028,Los Alamos
+3584845,White Sands,White Sands,NM,New Mexico,cdp,FALSE,35013,Doña Ana
+3584950,Whites City,Whites City,NM,New Mexico,cdp,FALSE,35015,Eddy
+3584975,White Signal,White Signal,NM,New Mexico,cdp,FALSE,35017,Grant
+3585160,Willard,Willard,NM,New Mexico,village,TRUE,35057,Torrance
+3585230,Williams Acres,Williams Acres,NM,New Mexico,cdp,FALSE,35031,McKinley
+3585300,Williamsburg,Williamsburg,NM,New Mexico,village,TRUE,35051,Sierra
+3585485,Windmill,Windmill,NM,New Mexico,cdp,FALSE,35023,Hidalgo
+3585720,Winston,Winston,NM,New Mexico,cdp,FALSE,35051,Sierra
+3585860,Yah-ta-hey,Yah-ta-hey,NM,New Mexico,cdp,FALSE,35031,McKinley
+3586210,Youngsville,Youngsville,NM,New Mexico,cdp,FALSE,35039,Rio Arriba
+3586420,Zia Pueblo,Zia Pueblo,NM,New Mexico,cdp,FALSE,35043,Sandoval
+3586595,Zuni Pueblo,Zuni Pueblo,NM,New Mexico,cdp,FALSE,35031,McKinley

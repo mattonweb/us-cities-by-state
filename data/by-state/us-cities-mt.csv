@@ -1,0 +1,498 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3000175,Absarokee,Absarokee,MT,Montana,cdp,FALSE,30095,Stillwater
+3000400,Acton,Acton,MT,Montana,cdp,FALSE,30111,Yellowstone
+3000700,Alberton,Alberton,MT,Montana,town,TRUE,30061,Mineral
+3000850,Alder,Alder,MT,Montana,cdp,FALSE,30057,Madison
+3001300,Alzada,Alzada,MT,Montana,cdp,FALSE,30011,Carter
+3001525,Amsterdam,Amsterdam,MT,Montana,cdp,FALSE,30031,Gallatin
+3001675,Anaconda-Deer Lodge County,Anaconda-Deer Lodge County,MT,Montana,balance,FALSE,30023,Deer Lodge
+3002050,Antelope,Antelope,MT,Montana,cdp,FALSE,30091,Sheridan
+3002350,Argenta,Argenta,MT,Montana,cdp,FALSE,30001,Beaverhead
+3002425,Arlee,Arlee,MT,Montana,cdp,FALSE,30047,Lake
+3002800,Ashland,Ashland,MT,Montana,cdp,FALSE,30087,Rosebud
+3003025,Augusta,Augusta,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3003175,Avon,Avon,MT,Montana,cdp,FALSE,30077,Powell
+3003196,Ayers Ranch Colony,Ayers Ranch Colony,MT,Montana,cdp,FALSE,30027,Fergus
+3003212,Azure,Azure,MT,Montana,cdp,FALSE,30041,Hill
+3003250,Babb,Babb,MT,Montana,cdp,FALSE,30035,Glacier
+3003400,Bainville,Bainville,MT,Montana,town,TRUE,30085,Roosevelt
+3003475,Baker,Baker,MT,Montana,city,TRUE,30025,Fallon
+3003625,Ballantine,Ballantine,MT,Montana,cdp,FALSE,30111,Yellowstone
+3004150,Basin,Basin,MT,Montana,cdp,FALSE,30043,Jefferson
+3004230,Batavia,Batavia,MT,Montana,cdp,FALSE,30029,Flathead
+3004300,Bearcreek,Bearcreek,MT,Montana,town,TRUE,30009,Carbon
+3004410,Bear Dance,Bear Dance,MT,Montana,cdp,FALSE,30047,Lake
+3004575,Beaver Creek,Beaver Creek,MT,Montana,cdp,FALSE,30041,Hill
+3004900,Belfry,Belfry,MT,Montana,cdp,FALSE,30009,Carbon
+3004975,Belgrade,Belgrade,MT,Montana,city,TRUE,30031,Gallatin
+3005050,Belknap,Belknap,MT,Montana,cdp,FALSE,30089,Sanders
+3005275,Belt,Belt,MT,Montana,town,TRUE,30013,Cascade
+3005650,Biddle,Biddle,MT,Montana,cdp,FALSE,30075,Powder River
+3005800,Big Arm,Big Arm,MT,Montana,cdp,FALSE,30047,Lake
+3005875,Bigfork,Bigfork,MT,Montana,cdp,FALSE,30029,Flathead
+3006250,Big Sandy,Big Sandy,MT,Montana,town,TRUE,30015,Chouteau
+3006325,Big Sky,Big Sky,MT,Montana,cdp,FALSE,30031,Gallatin
+3006410,Big Sky Colony,Big Sky Colony,MT,Montana,cdp,FALSE,30035,Glacier
+3006440,Big Stone Colony,Big Stone Colony,MT,Montana,cdp,FALSE,30013,Cascade
+3006475,Big Timber,Big Timber,MT,Montana,city,TRUE,30097,Sweet Grass
+3006550,Billings,Billings,MT,Montana,city,TRUE,30111,Yellowstone
+3006815,Birch Creek Colony,Birch Creek Colony,MT,Montana,cdp,FALSE,30073,Pondera
+3006925,Birney,Birney,MT,Montana,cdp,FALSE,30087,Rosebud
+3007150,Black Eagle,Black Eagle,MT,Montana,cdp,FALSE,30013,Cascade
+3007300,Blackfoot,Blackfoot,MT,Montana,cdp,FALSE,30035,Glacier
+3007675,Bloomfield,Bloomfield,MT,Montana,cdp,FALSE,30021,Dawson
+3008162,Boneau,Boneau,MT,Montana,cdp,FALSE,30015,Chouteau
+3008462,Bonner-West Riverside,Bonner-West Riverside,MT,Montana,cdp,FALSE,30063,Missoula
+3008575,Boulder,Boulder,MT,Montana,city,TRUE,30043,Jefferson
+3008725,Box Elder,Box Elder,MT,Montana,cdp,FALSE,30041,Hill
+3008800,Boyd,Boyd,MT,Montana,cdp,FALSE,30009,Carbon
+3008950,Bozeman,Bozeman,MT,Montana,city,TRUE,30031,Gallatin
+3009250,Brady,Brady,MT,Montana,cdp,FALSE,30073,Pondera
+3009400,Brandon,Brandon,MT,Montana,cdp,FALSE,30057,Madison
+3009475,Bridger,Bridger,MT,Montana,town,TRUE,30009,Carbon
+3009500,Bridger,Bridger,MT,Montana,cdp,FALSE,30031,Gallatin
+3009700,Broadus,Broadus,MT,Montana,town,TRUE,30075,Powder River
+3009775,Broadview,Broadview,MT,Montana,town,TRUE,30111,Yellowstone
+3010000,Brockton,Brockton,MT,Montana,cdp,FALSE,30085,Roosevelt
+3010075,Brockway,Brockway,MT,Montana,cdp,FALSE,30055,McCone
+3010150,Brooks,Brooks,MT,Montana,cdp,FALSE,30027,Fergus
+3010375,Browning,Browning,MT,Montana,cdp,FALSE,30035,Glacier
+3010935,Bull Lake,Bull Lake,MT,Montana,cdp,FALSE,30053,Lincoln
+3011200,Busby,Busby,MT,Montana,cdp,FALSE,30003,Big Horn
+3011397,Butte-Silver Bow,Butte-Silver Bow,MT,Montana,balance,FALSE,30093,Silver Bow
+3011500,Bynum,Bynum,MT,Montana,cdp,FALSE,30099,Teton
+3011800,Camas,Camas,MT,Montana,cdp,FALSE,30089,Sanders
+3011995,Camp Three,Camp Three,MT,Montana,cdp,FALSE,30065,Musselshell
+3011999,Camrose Colony,Camrose Colony,MT,Montana,cdp,FALSE,30101,Toole
+3012025,Canyon Creek,Canyon Creek,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3012400,Cardwell,Cardwell,MT,Montana,cdp,FALSE,30043,Jefferson
+3012435,Carlton,Carlton,MT,Montana,cdp,FALSE,30063,Missoula
+3012625,Carter,Carter,MT,Montana,cdp,FALSE,30015,Chouteau
+3012775,Cascade,Cascade,MT,Montana,town,TRUE,30013,Cascade
+3012783,Cascade Colony,Cascade Colony,MT,Montana,cdp,FALSE,30013,Cascade
+3013375,Centerville,Centerville,MT,Montana,cdp,FALSE,30013,Cascade
+3013900,Charlo,Charlo,MT,Montana,cdp,FALSE,30047,Lake
+3013975,Charlos Heights,Charlos Heights,MT,Montana,cdp,FALSE,30081,Ravalli
+3014200,Chester,Chester,MT,Montana,town,TRUE,30051,Liberty
+3014575,Chinook,Chinook,MT,Montana,city,TRUE,30005,Blaine
+3014650,Choteau,Choteau,MT,Montana,city,TRUE,30099,Teton
+3014875,Churchill,Churchill,MT,Montana,cdp,FALSE,30031,Gallatin
+3014950,Circle,Circle,MT,Montana,town,TRUE,30055,McCone
+3015100,Clancy,Clancy,MT,Montana,cdp,FALSE,30043,Jefferson
+3015475,Clinton,Clinton,MT,Montana,cdp,FALSE,30063,Missoula
+3015550,Clyde Park,Clyde Park,MT,Montana,town,TRUE,30067,Park
+3016000,Coffee Creek,Coffee Creek,MT,Montana,cdp,FALSE,30027,Fergus
+3016525,Colstrip,Colstrip,MT,Montana,city,TRUE,30087,Rosebud
+3016600,Columbia Falls,Columbia Falls,MT,Montana,city,TRUE,30029,Flathead
+3016825,Columbus,Columbus,MT,Montana,town,TRUE,30095,Stillwater
+3017050,Condon,Condon,MT,Montana,cdp,FALSE,30063,Missoula
+3017200,Conner,Conner,MT,Montana,cdp,FALSE,30081,Ravalli
+3017275,Conrad,Conrad,MT,Montana,city,TRUE,30073,Pondera
+3017350,Cooke City,Cooke City,MT,Montana,cdp,FALSE,30067,Park
+3017500,Coram,Coram,MT,Montana,cdp,FALSE,30029,Flathead
+3017725,Corvallis,Corvallis,MT,Montana,cdp,FALSE,30081,Ravalli
+3017800,Corwin Springs,Corwin Springs,MT,Montana,cdp,FALSE,30067,Park
+3018025,Craig,Craig,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3018100,Crane,Crane,MT,Montana,cdp,FALSE,30083,Richland
+3018250,Crow Agency,Crow Agency,MT,Montana,cdp,FALSE,30003,Big Horn
+3018475,Culbertson,Culbertson,MT,Montana,town,TRUE,30085,Roosevelt
+3018700,Custer,Custer,MT,Montana,cdp,FALSE,30111,Yellowstone
+3018775,Cut Bank,Cut Bank,MT,Montana,city,TRUE,30035,Glacier
+3018850,Cyr,Cyr,MT,Montana,cdp,FALSE,30061,Mineral
+3019225,Danvers,Danvers,MT,Montana,cdp,FALSE,30027,Fergus
+3019300,Darby,Darby,MT,Montana,town,TRUE,30081,Ravalli
+3019525,Dayton,Dayton,MT,Montana,cdp,FALSE,30047,Lake
+3019675,De Borgia,De Borgia,MT,Montana,cdp,FALSE,30061,Mineral
+3019800,Deerfield Colony,Deerfield Colony,MT,Montana,cdp,FALSE,30027,Fergus
+3019825,Deer Lodge,Deer Lodge,MT,Montana,city,TRUE,30077,Powell
+3020050,Dell,Dell,MT,Montana,cdp,FALSE,30001,Beaverhead
+3020425,Denton,Denton,MT,Montana,town,TRUE,30027,Fergus
+3020725,Dewey,Dewey,MT,Montana,cdp,FALSE,30001,Beaverhead
+3020800,Dillon,Dillon,MT,Montana,city,TRUE,30001,Beaverhead
+3020950,Dixon,Dixon,MT,Montana,cdp,FALSE,30089,Sanders
+3021025,Dodson,Dodson,MT,Montana,town,TRUE,30071,Phillips
+3021850,Drummond,Drummond,MT,Montana,town,TRUE,30039,Granite
+3022130,Duncan Ranch Colony,Duncan Ranch Colony,MT,Montana,cdp,FALSE,30107,Wheatland
+3022450,Dupuyer,Dupuyer,MT,Montana,cdp,FALSE,30073,Pondera
+3022600,Dutton,Dutton,MT,Montana,town,TRUE,30099,Teton
+3022655,Eagle Creek Colony,Eagle Creek Colony,MT,Montana,cdp,FALSE,30051,Liberty
+3022943,East End Colony,East End Colony,MT,Montana,cdp,FALSE,30041,Hill
+3022985,East Glacier Park Village,East Glacier Park Village,MT,Montana,cdp,FALSE,30035,Glacier
+3023125,East Helena,East Helena,MT,Montana,city,TRUE,30049,Lewis and Clark
+3023168,East Malta Colony,East Malta Colony,MT,Montana,cdp,FALSE,30071,Phillips
+3023200,East Missoula,East Missoula,MT,Montana,cdp,FALSE,30063,Missoula
+3023500,Edgar,Edgar,MT,Montana,cdp,FALSE,30009,Carbon
+3023650,Ekalaka,Ekalaka,MT,Montana,town,TRUE,30011,Carter
+3023865,Elkhorn,Elkhorn,MT,Montana,cdp,FALSE,30043,Jefferson
+3023950,Elliston,Elliston,MT,Montana,cdp,FALSE,30077,Powell
+3024100,Elmo,Elmo,MT,Montana,cdp,FALSE,30047,Lake
+3024325,Emigrant,Emigrant,MT,Montana,cdp,FALSE,30067,Park
+3024475,Ennis,Ennis,MT,Montana,town,TRUE,30057,Madison
+3024700,Essex,Essex,MT,Montana,cdp,FALSE,30029,Flathead
+3024850,Eureka,Eureka,MT,Montana,town,TRUE,30053,Lincoln
+3025000,Evaro,Evaro,MT,Montana,cdp,FALSE,30063,Missoula
+3025075,Evergreen,Evergreen,MT,Montana,cdp,FALSE,30029,Flathead
+3025225,Fairfield,Fairfield,MT,Montana,town,TRUE,30099,Teton
+3025245,Fair Haven Colony,Fair Haven Colony,MT,Montana,cdp,FALSE,30013,Cascade
+3025300,Fairview,Fairview,MT,Montana,town,TRUE,30083,Richland
+3025375,Fallon,Fallon,MT,Montana,cdp,FALSE,30079,Prairie
+3026226,Finley Point,Finley Point,MT,Montana,cdp,FALSE,30047,Lake
+3026575,Fishtail,Fishtail,MT,Montana,cdp,FALSE,30095,Stillwater
+3026733,Flat Willow Colony,Flat Willow Colony,MT,Montana,cdp,FALSE,30065,Musselshell
+3026800,Flaxville,Flaxville,MT,Montana,town,TRUE,30019,Daniels
+3026950,Florence,Florence,MT,Montana,cdp,FALSE,30081,Ravalli
+3027025,Floweree,Floweree,MT,Montana,cdp,FALSE,30015,Chouteau
+3027360,Fords Creek Colony,Fords Creek Colony,MT,Montana,cdp,FALSE,30027,Fergus
+3027595,Forest Hill Village,Forest Hill Village,MT,Montana,cdp,FALSE,30029,Flathead
+3027700,Forsyth,Forsyth,MT,Montana,city,TRUE,30087,Rosebud
+3027850,Fort Belknap Agency,Fort Belknap Agency,MT,Montana,cdp,FALSE,30005,Blaine
+3028000,Fort Benton,Fort Benton,MT,Montana,city,TRUE,30015,Chouteau
+3028150,Fortine,Fortine,MT,Montana,cdp,FALSE,30053,Lincoln
+3028450,Fort Peck,Fort Peck,MT,Montana,town,TRUE,30105,Valley
+3028600,Fort Shaw,Fort Shaw,MT,Montana,cdp,FALSE,30013,Cascade
+3028650,Fort Smith,Fort Smith,MT,Montana,cdp,FALSE,30003,Big Horn
+3028725,Forty Mile Colony,Forty Mile Colony,MT,Montana,cdp,FALSE,30003,Big Horn
+3028862,Four Corners,Four Corners,MT,Montana,cdp,FALSE,30031,Gallatin
+3029050,Fox,Fox,MT,Montana,cdp,FALSE,30009,Carbon
+3029087,Fox Lake,Fox Lake,MT,Montana,cdp,FALSE,30083,Richland
+3029275,Frazer,Frazer,MT,Montana,cdp,FALSE,30105,Valley
+3029350,Frenchtown,Frenchtown,MT,Montana,cdp,FALSE,30063,Missoula
+3029500,Froid,Froid,MT,Montana,town,TRUE,30085,Roosevelt
+3029575,Fromberg,Fromberg,MT,Montana,town,TRUE,30009,Carbon
+3029875,Gallatin Gateway,Gallatin Gateway,MT,Montana,cdp,FALSE,30031,Gallatin
+3029885,Gallatin River Ranch,Gallatin River Ranch,MT,Montana,cdp,FALSE,30031,Gallatin
+3029950,Gardiner,Gardiner,MT,Montana,cdp,FALSE,30067,Park
+3030175,Garrison,Garrison,MT,Montana,cdp,FALSE,30077,Powell
+3030400,Geraldine,Geraldine,MT,Montana,town,TRUE,30015,Chouteau
+3030550,Geyser,Geyser,MT,Montana,cdp,FALSE,30045,Judith Basin
+3030625,Gibson Flats,Gibson Flats,MT,Montana,cdp,FALSE,30013,Cascade
+3030700,Gildford,Gildford,MT,Montana,cdp,FALSE,30041,Hill
+3030704,Gildford Colony,Gildford Colony,MT,Montana,cdp,FALSE,30041,Hill
+3030750,Gilman,Gilman,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3030925,Glacier Colony,Glacier Colony,MT,Montana,cdp,FALSE,30035,Glacier
+3031075,Glasgow,Glasgow,MT,Montana,city,TRUE,30105,Valley
+3031375,Glen,Glen,MT,Montana,cdp,FALSE,30001,Beaverhead
+3031418,Glendale Colony,Glendale Colony,MT,Montana,cdp,FALSE,30035,Glacier
+3031450,Glendive,Glendive,MT,Montana,city,TRUE,30021,Dawson
+3031825,Goldcreek,Goldcreek,MT,Montana,cdp,FALSE,30077,Powell
+3031991,Golden Valley Colony,Golden Valley Colony,MT,Montana,cdp,FALSE,30037,Golden Valley
+3032350,Grant,Grant,MT,Montana,cdp,FALSE,30001,Beaverhead
+3032575,Grass Range,Grass Range,MT,Montana,town,TRUE,30027,Fergus
+3032800,Great Falls,Great Falls,MT,Montana,city,TRUE,30013,Cascade
+3033250,Greycliff,Greycliff,MT,Montana,cdp,FALSE,30097,Sweet Grass
+3033625,Hall,Hall,MT,Montana,cdp,FALSE,30039,Granite
+3033775,Hamilton,Hamilton,MT,Montana,city,TRUE,30081,Ravalli
+3034110,Happys Inn,Happys Inn,MT,Montana,cdp,FALSE,30053,Lincoln
+3034225,Hardin,Hardin,MT,Montana,city,TRUE,30003,Big Horn
+3034300,Hardy,Hardy,MT,Montana,cdp,FALSE,30013,Cascade
+3034375,Harlem,Harlem,MT,Montana,city,TRUE,30005,Blaine
+3034450,Harlowton,Harlowton,MT,Montana,city,TRUE,30107,Wheatland
+3034525,Harrison,Harrison,MT,Montana,cdp,FALSE,30057,Madison
+3034584,Hartland Colony,Hartland Colony,MT,Montana,cdp,FALSE,30005,Blaine
+3034825,Haugan,Haugan,MT,Montana,cdp,FALSE,30061,Mineral
+3035050,Havre,Havre,MT,Montana,city,TRUE,30041,Hill
+3035125,Havre North,Havre North,MT,Montana,cdp,FALSE,30041,Hill
+3035275,Hays,Hays,MT,Montana,cdp,FALSE,30005,Blaine
+3035350,Heart Butte,Heart Butte,MT,Montana,cdp,FALSE,30073,Pondera
+3035435,Hebgen Lake Estates,Hebgen Lake Estates,MT,Montana,cdp,FALSE,30031,Gallatin
+3035600,Helena,Helena,MT,Montana,city,TRUE,30049,Lewis and Clark
+3035622,Helena Flats,Helena Flats,MT,Montana,cdp,FALSE,30029,Flathead
+3035628,Helena Valley Northeast,Helena Valley Northeast,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3035631,Helena Valley Northwest,Helena Valley Northwest,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3035634,Helena Valley Southeast,Helena Valley Southeast,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3035637,Helena Valley West Central,Helena Valley West Central,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3035640,Helena West Side,Helena West Side,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3035725,Helmville,Helmville,MT,Montana,cdp,FALSE,30077,Powell
+3035875,Heron,Heron,MT,Montana,cdp,FALSE,30089,Sanders
+3035912,Herron,Herron,MT,Montana,cdp,FALSE,30041,Hill
+3036055,Hidden Lake Colony,Hidden Lake Colony,MT,Montana,cdp,FALSE,30035,Glacier
+3036250,Highwood,Highwood,MT,Montana,cdp,FALSE,30015,Chouteau
+3036325,Hilger,Hilger,MT,Montana,cdp,FALSE,30027,Fergus
+3036333,Hilldale Colony,Hilldale Colony,MT,Montana,cdp,FALSE,30041,Hill
+3036385,Hillside Colony,Hillside Colony,MT,Montana,cdp,FALSE,30101,Toole
+3036400,Hingham,Hingham,MT,Montana,town,TRUE,30041,Hill
+3036475,Hinsdale,Hinsdale,MT,Montana,cdp,FALSE,30105,Valley
+3036700,Hobson,Hobson,MT,Montana,city,TRUE,30045,Judith Basin
+3036925,Hogeland,Hogeland,MT,Montana,cdp,FALSE,30005,Blaine
+3037450,Homestead,Homestead,MT,Montana,cdp,FALSE,30091,Sheridan
+3037710,Horizon Colony,Horizon Colony,MT,Montana,cdp,FALSE,30035,Glacier
+3037825,Hot Springs,Hot Springs,MT,Montana,town,TRUE,30089,Sanders
+3038125,Hungry Horse,Hungry Horse,MT,Montana,cdp,FALSE,30029,Flathead
+3038200,Huntley,Huntley,MT,Montana,cdp,FALSE,30111,Yellowstone
+3038275,Huson,Huson,MT,Montana,cdp,FALSE,30063,Missoula
+3038350,Hysham,Hysham,MT,Montana,town,TRUE,30103,Treasure
+3038480,Indian Springs,Indian Springs,MT,Montana,cdp,FALSE,30053,Lincoln
+3038725,Inverness,Inverness,MT,Montana,cdp,FALSE,30041,Hill
+3038950,Ismay,Ismay,MT,Montana,town,TRUE,30017,Custer
+3039025,Jackson,Jackson,MT,Montana,cdp,FALSE,30001,Beaverhead
+3039175,Jardine,Jardine,MT,Montana,cdp,FALSE,30067,Park
+3039325,Jeffers,Jeffers,MT,Montana,cdp,FALSE,30057,Madison
+3039400,Jefferson City,Jefferson City,MT,Montana,cdp,FALSE,30043,Jefferson
+3039627,Jette,Jette,MT,Montana,cdp,FALSE,30047,Lake
+3039700,Joliet,Joliet,MT,Montana,town,TRUE,30009,Carbon
+3039775,Joplin,Joplin,MT,Montana,cdp,FALSE,30051,Liberty
+3039925,Jordan,Jordan,MT,Montana,town,TRUE,30033,Garfield
+3040000,Judith Gap,Judith Gap,MT,Montana,city,TRUE,30107,Wheatland
+3040075,Kalispell,Kalispell,MT,Montana,city,TRUE,30029,Flathead
+3040355,Kerr,Kerr,MT,Montana,cdp,FALSE,30047,Lake
+3040525,Kevin,Kevin,MT,Montana,town,TRUE,30101,Toole
+3040580,Kicking Horse,Kicking Horse,MT,Montana,cdp,FALSE,30047,Lake
+3040675,Kila,Kila,MT,Montana,cdp,FALSE,30029,Flathead
+3040680,Kilby Butte Colony,Kilby Butte Colony,MT,Montana,cdp,FALSE,30065,Musselshell
+3040685,King Arthur Park,King Arthur Park,MT,Montana,cdp,FALSE,30031,Gallatin
+3040718,King Ranch Colony,King Ranch Colony,MT,Montana,cdp,FALSE,30027,Fergus
+3040720,Kingsbury Colony,Kingsbury Colony,MT,Montana,cdp,FALSE,30073,Pondera
+3040725,Kings Point,Kings Point,MT,Montana,cdp,FALSE,30047,Lake
+3041050,Klein,Klein,MT,Montana,cdp,FALSE,30065,Musselshell
+3041725,Kremlin,Kremlin,MT,Montana,cdp,FALSE,30041,Hill
+3041910,Lake Mary Ronan,Lake Mary Ronan,MT,Montana,cdp,FALSE,30047,Lake
+3041950,Lakeside,Lakeside,MT,Montana,cdp,FALSE,30029,Flathead
+3042100,Lakeview,Lakeview,MT,Montana,cdp,FALSE,30001,Beaverhead
+3042250,Lame Deer,Lame Deer,MT,Montana,cdp,FALSE,30087,Rosebud
+3042325,Landusky,Landusky,MT,Montana,cdp,FALSE,30071,Phillips
+3042475,Laredo,Laredo,MT,Montana,cdp,FALSE,30041,Hill
+3042700,Laurel,Laurel,MT,Montana,city,TRUE,30111,Yellowstone
+3042850,Lavina,Lavina,MT,Montana,town,TRUE,30037,Golden Valley
+3043375,Lewistown,Lewistown,MT,Montana,city,TRUE,30027,Fergus
+3043400,Lewistown Heights,Lewistown Heights,MT,Montana,cdp,FALSE,30027,Fergus
+3043450,Libby,Libby,MT,Montana,city,TRUE,30053,Lincoln
+3043525,Lima,Lima,MT,Montana,town,TRUE,30001,Beaverhead
+3043675,Lincoln,Lincoln,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3043710,Lindisfarne,Lindisfarne,MT,Montana,cdp,FALSE,30047,Lake
+3043750,Lindsay,Lindsay,MT,Montana,cdp,FALSE,30021,Dawson
+3043830,Little Bitterroot Lake,Little Bitterroot Lake,MT,Montana,cdp,FALSE,30029,Flathead
+3043835,Little Browning,Little Browning,MT,Montana,cdp,FALSE,30035,Glacier
+3043975,Livingston,Livingston,MT,Montana,city,TRUE,30067,Park
+3044200,Lockwood,Lockwood,MT,Montana,cdp,FALSE,30111,Yellowstone
+3044275,Lodge Grass,Lodge Grass,MT,Montana,town,TRUE,30003,Big Horn
+3044350,Lodge Pole,Lodge Pole,MT,Montana,cdp,FALSE,30005,Blaine
+3044500,Logan,Logan,MT,Montana,cdp,FALSE,30031,Gallatin
+3044650,Lolo,Lolo,MT,Montana,cdp,FALSE,30063,Missoula
+3044800,Loma,Loma,MT,Montana,cdp,FALSE,30015,Chouteau
+3044950,Lonepine,Lonepine,MT,Montana,cdp,FALSE,30089,Sanders
+3045179,Loring Colony,Loring Colony,MT,Montana,cdp,FALSE,30071,Phillips
+3046150,Luther,Luther,MT,Montana,cdp,FALSE,30009,Carbon
+3046225,McAllister,McAllister,MT,Montana,cdp,FALSE,30057,Madison
+3047275,Malmstrom AFB,Malmstrom AFB,MT,Montana,cdp,FALSE,30013,Cascade
+3047425,Malta,Malta,MT,Montana,city,TRUE,30071,Phillips
+3047460,Mammoth,Mammoth,MT,Montana,cdp,FALSE,30057,Madison
+3047575,Manhattan,Manhattan,MT,Montana,town,TRUE,30031,Gallatin
+3047875,Marion,Marion,MT,Montana,cdp,FALSE,30029,Flathead
+3048100,Martin City,Martin City,MT,Montana,cdp,FALSE,30029,Flathead
+3048175,Martinsdale,Martinsdale,MT,Montana,cdp,FALSE,30059,Meagher
+3048190,Martinsdale Colony,Martinsdale Colony,MT,Montana,cdp,FALSE,30107,Wheatland
+3048250,Marysville,Marysville,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3048585,Maverick Mountain,Maverick Mountain,MT,Montana,cdp,FALSE,30001,Beaverhead
+3048625,Maxville,Maxville,MT,Montana,cdp,FALSE,30039,Granite
+3048775,Medicine Lake,Medicine Lake,MT,Montana,town,TRUE,30091,Sheridan
+3049000,Melstone,Melstone,MT,Montana,town,TRUE,30065,Musselshell
+3049418,Midway Colony,Midway Colony,MT,Montana,cdp,FALSE,30073,Pondera
+3049525,Miles City,Miles City,MT,Montana,city,TRUE,30017,Custer
+3049600,Milford Colony,Milford Colony,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3049750,Miller Colony,Miller Colony,MT,Montana,cdp,FALSE,30099,Teton
+3050200,Missoula,Missoula,MT,Montana,city,TRUE,30063,Missoula
+3050575,Moccasin,Moccasin,MT,Montana,cdp,FALSE,30045,Judith Basin
+3050950,Monarch,Monarch,MT,Montana,cdp,FALSE,30013,Cascade
+3051175,Montana City,Montana City,MT,Montana,cdp,FALSE,30043,Jefferson
+3051475,Montaqua,Montaqua,MT,Montana,cdp,FALSE,30009,Carbon
+3051550,Moore,Moore,MT,Montana,town,TRUE,30027,Fergus
+3052185,Mountain View Colony,Mountain View Colony,MT,Montana,cdp,FALSE,30111,Yellowstone
+3052315,Muddy,Muddy,MT,Montana,cdp,FALSE,30003,Big Horn
+3052600,Musselshell,Musselshell,MT,Montana,cdp,FALSE,30065,Musselshell
+3052900,Nashua,Nashua,MT,Montana,town,TRUE,30105,Valley
+3053200,Neihart,Neihart,MT,Montana,town,TRUE,30013,Cascade
+3053476,New Miami Colony,New Miami Colony,MT,Montana,cdp,FALSE,30073,Pondera
+3053500,New Rockport Colony,New Rockport Colony,MT,Montana,cdp,FALSE,30099,Teton
+3053725,Niarada,Niarada,MT,Montana,cdp,FALSE,30029,Flathead
+3053800,Nibbe,Nibbe,MT,Montana,cdp,FALSE,30111,Yellowstone
+3054475,Norris,Norris,MT,Montana,cdp,FALSE,30057,Madison
+3054510,North Browning,North Browning,MT,Montana,cdp,FALSE,30035,Glacier
+3054684,North Harlem Colony,North Harlem Colony,MT,Montana,cdp,FALSE,30005,Blaine
+3054925,Noxon,Noxon,MT,Montana,cdp,FALSE,30089,Sanders
+3055075,Nye,Nye,MT,Montana,cdp,FALSE,30095,Stillwater
+3055260,Old Agency,Old Agency,MT,Montana,cdp,FALSE,30089,Sanders
+3055450,Olney,Olney,MT,Montana,cdp,FALSE,30029,Flathead
+3055525,Opheim,Opheim,MT,Montana,town,TRUE,30105,Valley
+3055675,Orchard Homes,Orchard Homes,MT,Montana,cdp,FALSE,30063,Missoula
+3056050,Outlook,Outlook,MT,Montana,town,TRUE,30091,Sheridan
+3056125,Ovando,Ovando,MT,Montana,cdp,FALSE,30077,Powell
+3056350,Pablo,Pablo,MT,Montana,cdp,FALSE,30047,Lake
+3056425,Paradise,Paradise,MT,Montana,cdp,FALSE,30089,Sanders
+3056575,Park City,Park City,MT,Montana,cdp,FALSE,30095,Stillwater
+3056650,Parker School,Parker School,MT,Montana,cdp,FALSE,30041,Hill
+3056800,Peerless,Peerless,MT,Montana,cdp,FALSE,30019,Daniels
+3056875,Pendroy,Pendroy,MT,Montana,cdp,FALSE,30099,Teton
+3057175,Philipsburg,Philipsburg,MT,Montana,town,TRUE,30039,Granite
+3057475,Piltzville,Piltzville,MT,Montana,cdp,FALSE,30063,Missoula
+3057550,Pine Creek,Pine Creek,MT,Montana,cdp,FALSE,30067,Park
+3057700,Pinesdale,Pinesdale,MT,Montana,town,TRUE,30081,Ravalli
+3057775,Pinnacle,Pinnacle,MT,Montana,cdp,FALSE,30029,Flathead
+3057950,Pioneer Junction,Pioneer Junction,MT,Montana,cdp,FALSE,30053,Lincoln
+3058150,Plains,Plains,MT,Montana,town,TRUE,30089,Sanders
+3058310,Pleasant Valley Colony,Pleasant Valley Colony,MT,Montana,cdp,FALSE,30013,Cascade
+3058375,Plentywood,Plentywood,MT,Montana,city,TRUE,30091,Sheridan
+3058450,Plevna,Plevna,MT,Montana,town,TRUE,30025,Fallon
+3058675,Polebridge,Polebridge,MT,Montana,cdp,FALSE,30029,Flathead
+3058750,Polson,Polson,MT,Montana,city,TRUE,30047,Lake
+3058825,Pompeys Pillar,Pompeys Pillar,MT,Montana,cdp,FALSE,30111,Yellowstone
+3058834,Pondera Colony,Pondera Colony,MT,Montana,cdp,FALSE,30073,Pondera
+3058840,Ponderosa Pines,Ponderosa Pines,MT,Montana,cdp,FALSE,30031,Gallatin
+3058900,Pony,Pony,MT,Montana,cdp,FALSE,30057,Madison
+3058975,Poplar,Poplar,MT,Montana,city,TRUE,30085,Roosevelt
+3059350,Potomac,Potomac,MT,Montana,cdp,FALSE,30063,Missoula
+3059500,Power,Power,MT,Montana,cdp,FALSE,30099,Teton
+3059650,Prairie Elk Colony,Prairie Elk Colony,MT,Montana,cdp,FALSE,30055,McCone
+3059725,Pray,Pray,MT,Montana,cdp,FALSE,30067,Park
+3059950,Pryor,Pryor,MT,Montana,cdp,FALSE,30003,Big Horn
+3060400,Racetrack,Racetrack,MT,Montana,cdp,FALSE,30077,Powell
+3060450,Rader Creek,Rader Creek,MT,Montana,cdp,FALSE,30043,Jefferson
+3060475,Radersburg,Radersburg,MT,Montana,cdp,FALSE,30007,Broadwater
+3060850,Rapelje,Rapelje,MT,Montana,cdp,FALSE,30095,Stillwater
+3061075,Ravalli,Ravalli,MT,Montana,cdp,FALSE,30047,Lake
+3061300,Raynesford,Raynesford,MT,Montana,cdp,FALSE,30045,Judith Basin
+3061525,Red Lodge,Red Lodge,MT,Montana,city,TRUE,30009,Carbon
+3061675,Redstone,Redstone,MT,Montana,cdp,FALSE,30091,Sheridan
+3061900,Reed Point,Reed Point,MT,Montana,cdp,FALSE,30095,Stillwater
+3062125,Reserve,Reserve,MT,Montana,cdp,FALSE,30091,Sheridan
+3062200,Rexford,Rexford,MT,Montana,town,TRUE,30053,Lincoln
+3062230,Rhodes,Rhodes,MT,Montana,cdp,FALSE,30029,Flathead
+3062245,Riceville,Riceville,MT,Montana,cdp,FALSE,30013,Cascade
+3062275,Richey,Richey,MT,Montana,town,TRUE,30021,Dawson
+3062650,Rimini,Rimini,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3062825,Rimrock Colony,Rimrock Colony,MT,Montana,cdp,FALSE,30101,Toole
+3063042,Riverbend,Riverbend,MT,Montana,cdp,FALSE,30061,Mineral
+3063266,Riverview Colony,Riverview Colony,MT,Montana,cdp,FALSE,30051,Liberty
+3063400,Roberts,Roberts,MT,Montana,cdp,FALSE,30009,Carbon
+3063590,Rockport Colony,Rockport Colony,MT,Montana,cdp,FALSE,30099,Teton
+3063700,Rockvale,Rockvale,MT,Montana,cdp,FALSE,30009,Carbon
+3063900,Rocky Boy's Agency,Rocky Boy's Agency,MT,Montana,cdp,FALSE,30041,Hill
+3063928,Rocky Boy West,Rocky Boy West,MT,Montana,cdp,FALSE,30015,Chouteau
+3063940,Rocky Point,Rocky Point,MT,Montana,cdp,FALSE,30047,Lake
+3064075,Rollins,Rollins,MT,Montana,cdp,FALSE,30047,Lake
+3064150,Ronan,Ronan,MT,Montana,city,TRUE,30047,Lake
+3064300,Roscoe,Roscoe,MT,Montana,cdp,FALSE,30009,Carbon
+3064375,Rosebud,Rosebud,MT,Montana,cdp,FALSE,30087,Rosebud
+3064525,Roundup,Roundup,MT,Montana,city,TRUE,30065,Musselshell
+3064675,Roy,Roy,MT,Montana,cdp,FALSE,30027,Fergus
+3064900,Rudyard,Rudyard,MT,Montana,cdp,FALSE,30041,Hill
+3064975,Ryegate,Ryegate,MT,Montana,town,TRUE,30037,Golden Valley
+3065050,Saco,Saco,MT,Montana,town,TRUE,30071,Phillips
+3065065,Saddle Butte,Saddle Butte,MT,Montana,cdp,FALSE,30041,Hill
+3065160,Sage Creek Colony,Sage Creek Colony,MT,Montana,cdp,FALSE,30051,Liberty
+3065275,St. Ignatius,St. Ignatius,MT,Montana,town,TRUE,30047,Lake
+3065400,St. Marie,St. Marie,MT,Montana,cdp,FALSE,30105,Valley
+3065425,St. Mary,St. Mary,MT,Montana,cdp,FALSE,30035,Glacier
+3065537,St. Pierre,St. Pierre,MT,Montana,cdp,FALSE,30041,Hill
+3065575,St. Regis,St. Regis,MT,Montana,cdp,FALSE,30061,Mineral
+3065650,St. Xavier,St. Xavier,MT,Montana,cdp,FALSE,30003,Big Horn
+3065875,Saltese,Saltese,MT,Montana,cdp,FALSE,30061,Mineral
+3065950,Sand Coulee,Sand Coulee,MT,Montana,cdp,FALSE,30013,Cascade
+3066212,Sangrey,Sangrey,MT,Montana,cdp,FALSE,30041,Hill
+3066250,Santa Rita,Santa Rita,MT,Montana,cdp,FALSE,30035,Glacier
+3066317,Sapphire Ridge,Sapphire Ridge,MT,Montana,cdp,FALSE,30045,Judith Basin
+3066550,Savage,Savage,MT,Montana,cdp,FALSE,30083,Richland
+3066925,Scobey,Scobey,MT,Montana,city,TRUE,30019,Daniels
+3067075,Sedan,Sedan,MT,Montana,cdp,FALSE,30031,Gallatin
+3067150,Seeley Lake,Seeley Lake,MT,Montana,cdp,FALSE,30063,Missoula
+3067192,Seville Colony,Seville Colony,MT,Montana,cdp,FALSE,30035,Glacier
+3067225,Shawmut,Shawmut,MT,Montana,cdp,FALSE,30107,Wheatland
+3067450,Shelby,Shelby,MT,Montana,city,TRUE,30101,Toole
+3067525,Shepherd,Shepherd,MT,Montana,cdp,FALSE,30111,Yellowstone
+3067600,Sheridan,Sheridan,MT,Montana,town,TRUE,30057,Madison
+3067900,Sidney,Sidney,MT,Montana,city,TRUE,30083,Richland
+3068050,Silesia,Silesia,MT,Montana,cdp,FALSE,30009,Carbon
+3068425,Silver Gate,Silver Gate,MT,Montana,cdp,FALSE,30067,Park
+3068500,Silver Star,Silver Star,MT,Montana,cdp,FALSE,30057,Madison
+3068575,Simms,Simms,MT,Montana,cdp,FALSE,30013,Cascade
+3068985,Sleeping Buffalo,Sleeping Buffalo,MT,Montana,cdp,FALSE,30071,Phillips
+3069345,Snowslip,Snowslip,MT,Montana,cdp,FALSE,30029,Flathead
+3069475,Somers,Somers,MT,Montana,cdp,FALSE,30029,Flathead
+3069680,South Browning,South Browning,MT,Montana,cdp,FALSE,30035,Glacier
+3069713,South Glastonbury,South Glastonbury,MT,Montana,cdp,FALSE,30067,Park
+3069725,South Hills,South Hills,MT,Montana,cdp,FALSE,30043,Jefferson
+3069900,Spokane Creek,Spokane Creek,MT,Montana,cdp,FALSE,30007,Broadwater
+3070000,Spring Creek Colony,Spring Creek Colony,MT,Montana,cdp,FALSE,30027,Fergus
+3070150,Springdale,Springdale,MT,Montana,cdp,FALSE,30067,Park
+3070225,Springdale Colony,Springdale Colony,MT,Montana,cdp,FALSE,30059,Meagher
+3070375,Springhill,Springhill,MT,Montana,cdp,FALSE,30031,Gallatin
+3070434,Springwater Colony,Springwater Colony,MT,Montana,cdp,FALSE,30107,Wheatland
+3070600,Square Butte,Square Butte,MT,Montana,cdp,FALSE,30015,Chouteau
+3070675,Stanford,Stanford,MT,Montana,town,TRUE,30045,Judith Basin
+3070825,Starr School,Starr School,MT,Montana,cdp,FALSE,30035,Glacier
+3071200,Stevensville,Stevensville,MT,Montana,town,TRUE,30081,Ravalli
+3071350,Stockett,Stockett,MT,Montana,cdp,FALSE,30013,Cascade
+3071575,Stryker,Stryker,MT,Montana,cdp,FALSE,30053,Lincoln
+3071800,Sula,Sula,MT,Montana,cdp,FALSE,30081,Ravalli
+3072175,Sunburst,Sunburst,MT,Montana,town,TRUE,30101,Toole
+3072305,Sunnybrook Colony,Sunnybrook Colony,MT,Montana,cdp,FALSE,30015,Chouteau
+3072380,Sun Prairie,Sun Prairie,MT,Montana,cdp,FALSE,30013,Cascade
+3072475,Sun River,Sun River,MT,Montana,cdp,FALSE,30013,Cascade
+3072625,Superior,Superior,MT,Montana,town,TRUE,30061,Mineral
+3072660,Surprise Creek Colony,Surprise Creek Colony,MT,Montana,cdp,FALSE,30045,Judith Basin
+3072850,Swan Lake,Swan Lake,MT,Montana,cdp,FALSE,30047,Lake
+3073075,Sweet Grass,Sweet Grass,MT,Montana,cdp,FALSE,30101,Toole
+3073165,Sylvanite,Sylvanite,MT,Montana,cdp,FALSE,30053,Lincoln
+3073675,Terry,Terry,MT,Montana,town,TRUE,30079,Prairie
+3073760,The Silos,The Silos,MT,Montana,cdp,FALSE,30007,Broadwater
+3073825,Thompson Falls,Thompson Falls,MT,Montana,city,TRUE,30089,Sanders
+3073975,Three Forks,Three Forks,MT,Montana,city,TRUE,30031,Gallatin
+3074500,Toston,Toston,MT,Montana,cdp,FALSE,30007,Broadwater
+3074575,Townsend,Townsend,MT,Montana,city,TRUE,30007,Broadwater
+3074650,Tracy,Tracy,MT,Montana,cdp,FALSE,30013,Cascade
+3074725,Trego,Trego,MT,Montana,cdp,FALSE,30053,Lincoln
+3074950,Trout Creek,Trout Creek,MT,Montana,cdp,FALSE,30089,Sanders
+3075025,Troy,Troy,MT,Montana,city,TRUE,30053,Lincoln
+3075175,Turah,Turah,MT,Montana,cdp,FALSE,30063,Missoula
+3075250,Turner,Turner,MT,Montana,cdp,FALSE,30005,Blaine
+3075258,Turner Colony,Turner Colony,MT,Montana,cdp,FALSE,30005,Blaine
+3075287,Turtle Lake,Turtle Lake,MT,Montana,cdp,FALSE,30047,Lake
+3075475,Twin Bridges,Twin Bridges,MT,Montana,town,TRUE,30057,Madison
+3075550,Twin Creeks,Twin Creeks,MT,Montana,cdp,FALSE,30063,Missoula
+3075590,Twin Hills Colony,Twin Hills Colony,MT,Montana,cdp,FALSE,30015,Chouteau
+3075700,Twodot,Twodot,MT,Montana,cdp,FALSE,30107,Wheatland
+3075775,Ulm,Ulm,MT,Montana,cdp,FALSE,30013,Cascade
+3075905,Unionville,Unionville,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3076075,Utica,Utica,MT,Montana,cdp,FALSE,30045,Judith Basin
+3076225,Valier,Valier,MT,Montana,town,TRUE,30073,Pondera
+3076675,Vaughn,Vaughn,MT,Montana,cdp,FALSE,30013,Cascade
+3076900,Victor,Victor,MT,Montana,cdp,FALSE,30081,Ravalli
+3076975,Vida,Vida,MT,Montana,cdp,FALSE,30055,McCone
+3077125,Virginia City,Virginia City,MT,Montana,town,TRUE,30057,Madison
+3077650,Walkerville,Walkerville,MT,Montana,town,TRUE,30093,Silver Bow
+3078143,Warm Spring Creek,Warm Spring Creek,MT,Montana,cdp,FALSE,30027,Fergus
+3078775,Weeksville,Weeksville,MT,Montana,cdp,FALSE,30089,Sanders
+3078925,Westby,Westby,MT,Montana,town,TRUE,30091,Sheridan
+3079075,West Glacier,West Glacier,MT,Montana,cdp,FALSE,30029,Flathead
+3079086,West Glendive,West Glendive,MT,Montana,cdp,FALSE,30021,Dawson
+3079098,West Havre,West Havre,MT,Montana,cdp,FALSE,30041,Hill
+3079105,West Kootenai,West Kootenai,MT,Montana,cdp,FALSE,30053,Lincoln
+3079525,West Yellowstone,West Yellowstone,MT,Montana,town,TRUE,30031,Gallatin
+3079695,Wheatland,Wheatland,MT,Montana,cdp,FALSE,30007,Broadwater
+3079825,Whitefish,Whitefish,MT,Montana,city,TRUE,30029,Flathead
+3079900,Whitehall,Whitehall,MT,Montana,town,TRUE,30043,Jefferson
+3079935,White Haven,White Haven,MT,Montana,cdp,FALSE,30053,Lincoln
+3080050,White Sulphur Springs,White Sulphur Springs,MT,Montana,city,TRUE,30059,Meagher
+3080125,Whitetail,Whitetail,MT,Montana,cdp,FALSE,30019,Daniels
+3080200,Whitewater,Whitewater,MT,Montana,cdp,FALSE,30071,Phillips
+3080275,Whitlash,Whitlash,MT,Montana,cdp,FALSE,30051,Liberty
+3080350,Wibaux,Wibaux,MT,Montana,town,TRUE,30109,Wibaux
+3080800,Willow Creek,Willow Creek,MT,Montana,cdp,FALSE,30031,Gallatin
+3080875,Wilsall,Wilsall,MT,Montana,cdp,FALSE,30067,Park
+3080950,Windham,Windham,MT,Montana,cdp,FALSE,30045,Judith Basin
+3080975,Wineglass,Wineglass,MT,Montana,cdp,FALSE,30067,Park
+3081025,Winifred,Winifred,MT,Montana,town,TRUE,30027,Fergus
+3081100,Winnett,Winnett,MT,Montana,town,TRUE,30069,Petroleum
+3081175,Winston,Winston,MT,Montana,cdp,FALSE,30007,Broadwater
+3081250,Wisdom,Wisdom,MT,Montana,cdp,FALSE,30001,Beaverhead
+3081325,Wise River,Wise River,MT,Montana,cdp,FALSE,30001,Beaverhead
+3081400,Wolf Creek,Wolf Creek,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3081475,Wolf Point,Wolf Point,MT,Montana,city,TRUE,30085,Roosevelt
+3081700,Woods Bay,Woods Bay,MT,Montana,cdp,FALSE,30047,Lake
+3081925,Worden,Worden,MT,Montana,cdp,FALSE,30111,Yellowstone
+3081980,Wye,Wye,MT,Montana,cdp,FALSE,30063,Missoula
+3082075,Wyola,Wyola,MT,Montana,cdp,FALSE,30003,Big Horn
+3082130,Yaak,Yaak,MT,Montana,cdp,FALSE,30053,Lincoln
+3082525,York,York,MT,Montana,cdp,FALSE,30049,Lewis and Clark
+3082635,Zenith Colony,Zenith Colony,MT,Montana,cdp,FALSE,30035,Glacier
+3082675,Zortman,Zortman,MT,Montana,cdp,FALSE,30071,Phillips
+3082750,Zurich,Zurich,MT,Montana,cdp,FALSE,30005,Blaine

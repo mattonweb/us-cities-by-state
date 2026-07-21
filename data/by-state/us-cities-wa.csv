@@ -1,0 +1,640 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+5300100,Aberdeen,Aberdeen,WA,Washington,city,TRUE,53027,Grays Harbor
+5300135,Aberdeen Gardens,Aberdeen Gardens,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5300275,Acme,Acme,WA,Washington,cdp,FALSE,53073,Whatcom
+5300380,Addy,Addy,WA,Washington,cdp,FALSE,53065,Stevens
+5300800,Ahtanum,Ahtanum,WA,Washington,cdp,FALSE,53077,Yakima
+5300905,Airway Heights,Airway Heights,WA,Washington,city,TRUE,53063,Spokane
+5301010,Albion,Albion,WA,Washington,town,TRUE,53075,Whitman
+5301045,Alder,Alder,WA,Washington,cdp,FALSE,53053,Pierce
+5301150,Alderton,Alderton,WA,Washington,cdp,FALSE,53053,Pierce
+5301185,Alderwood Manor,Alderwood Manor,WA,Washington,cdp,FALSE,53061,Snohomish
+5301255,Alger,Alger,WA,Washington,cdp,FALSE,53057,Skagit
+5301290,Algona,Algona,WA,Washington,city,TRUE,53033,King
+5301430,Allyn,Allyn,WA,Washington,cdp,FALSE,53045,Mason
+5301500,Almira,Almira,WA,Washington,town,TRUE,53043,Lincoln
+5301745,Altoona,Altoona,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5301780,Amanda Park,Amanda Park,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5301850,Amboy,Amboy,WA,Washington,cdp,FALSE,53011,Clark
+5301920,Ames Lake,Ames Lake,WA,Washington,cdp,FALSE,53033,King
+5301990,Anacortes,Anacortes,WA,Washington,city,TRUE,53057,Skagit
+5302025,Anatone,Anatone,WA,Washington,cdp,FALSE,53003,Asotin
+5302060,Anderson Island,Anderson Island,WA,Washington,cdp,FALSE,53053,Pierce
+5302585,Arlington,Arlington,WA,Washington,city,TRUE,53061,Snohomish
+5302620,Arlington Heights,Arlington Heights,WA,Washington,cdp,FALSE,53061,Snohomish
+5302910,Artondale,Artondale,WA,Washington,cdp,FALSE,53053,Pierce
+5303005,Ashford,Ashford,WA,Washington,cdp,FALSE,53053,Pierce
+5303075,Asotin,Asotin,WA,Washington,city,TRUE,53003,Asotin
+5303180,Auburn,Auburn,WA,Washington,city,TRUE,53033,King
+5303736,Bainbridge Island,Bainbridge Island,WA,Washington,city,TRUE,53035,Kitsap
+5304100,Bangor Base,Bangor Base,WA,Washington,cdp,FALSE,53035,Kitsap
+5304125,Banks Lake South,Banks Lake South,WA,Washington,cdp,FALSE,53025,Grant
+5304195,Barberton,Barberton,WA,Washington,cdp,FALSE,53011,Clark
+5304300,Baring,Baring,WA,Washington,cdp,FALSE,53033,King
+5304347,Barney's Junction,Barney's Junction,WA,Washington,cdp,FALSE,53019,Ferry
+5304370,Barstow,Barstow,WA,Washington,cdp,FALSE,53019,Ferry
+5304405,Basin City,Basin City,WA,Washington,cdp,FALSE,53021,Franklin
+5304475,Battle Ground,Battle Ground,WA,Washington,city,TRUE,53011,Clark
+5304615,Bay Center,Bay Center,WA,Washington,cdp,FALSE,53049,Pacific
+5304790,Bay View,Bay View,WA,Washington,cdp,FALSE,53057,Skagit
+5304825,Beacon Hill,Beacon Hill,WA,Washington,cdp,FALSE,53015,Cowlitz
+5304895,Beaux Arts Village,Beaux Arts Village,WA,Washington,town,TRUE,53033,King
+5305140,Belfair,Belfair,WA,Washington,cdp,FALSE,53045,Mason
+5305210,Bellevue,Bellevue,WA,Washington,city,TRUE,53033,King
+5305245,Bell Hill,Bell Hill,WA,Washington,cdp,FALSE,53009,Clallam
+5305280,Bellingham,Bellingham,WA,Washington,city,TRUE,53073,Whatcom
+5305560,Benton City,Benton City,WA,Washington,city,TRUE,53005,Benton
+5305735,Bethel,Bethel,WA,Washington,cdp,FALSE,53035,Kitsap
+5305770,Beverly,Beverly,WA,Washington,cdp,FALSE,53025,Grant
+5305980,Bickleton,Bickleton,WA,Washington,cdp,FALSE,53039,Klickitat
+5306050,Big Lake,Big Lake,WA,Washington,cdp,FALSE,53057,Skagit
+5306085,Bingen,Bingen,WA,Washington,city,TRUE,53039,Klickitat
+5306190,Birch Bay,Birch Bay,WA,Washington,cdp,FALSE,53073,Whatcom
+5306330,Black Diamond,Black Diamond,WA,Washington,city,TRUE,53033,King
+5306505,Blaine,Blaine,WA,Washington,city,TRUE,53073,Whatcom
+5306855,Blyn,Blyn,WA,Washington,cdp,FALSE,53009,Clallam
+5307170,Bonney Lake,Bonney Lake,WA,Washington,city,TRUE,53053,Pierce
+5307380,Bothell,Bothell,WA,Washington,city,TRUE,53033,King
+5307390,Bothell East,Bothell East,WA,Washington,cdp,FALSE,53061,Snohomish
+5307395,Bothell West,Bothell West,WA,Washington,cdp,FALSE,53061,Snohomish
+5307397,Boulevard Park,Boulevard Park,WA,Washington,cdp,FALSE,53033,King
+5307450,Bow,Bow,WA,Washington,cdp,FALSE,53057,Skagit
+5307485,Boyds,Boyds,WA,Washington,cdp,FALSE,53019,Ferry
+5307590,Brady,Brady,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5307695,Bremerton,Bremerton,WA,Washington,city,TRUE,53035,Kitsap
+5307835,Brewster,Brewster,WA,Washington,city,TRUE,53047,Okanogan
+5307870,Bridgeport,Bridgeport,WA,Washington,city,TRUE,53017,Douglas
+5307940,Brier,Brier,WA,Washington,city,TRUE,53061,Snohomish
+5308080,Brinnon,Brinnon,WA,Washington,cdp,FALSE,53031,Jefferson
+5308325,Browns Point,Browns Point,WA,Washington,cdp,FALSE,53053,Pierce
+5308465,Brush Prairie,Brush Prairie,WA,Washington,cdp,FALSE,53011,Clark
+5308500,Bryant,Bryant,WA,Washington,cdp,FALSE,53061,Snohomish
+5308552,Bryn Mawr-Skyway,Bryn Mawr-Skyway,WA,Washington,cdp,FALSE,53033,King
+5308570,Buckley,Buckley,WA,Washington,city,TRUE,53053,Pierce
+5308605,Bucoda,Bucoda,WA,Washington,town,TRUE,53067,Thurston
+5308640,Buena,Buena,WA,Washington,cdp,FALSE,53077,Yakima
+5308770,Bunk Foss,Bunk Foss,WA,Washington,cdp,FALSE,53061,Snohomish
+5308780,Burbank,Burbank,WA,Washington,cdp,FALSE,53071,Walla Walla
+5308850,Burien,Burien,WA,Washington,city,TRUE,53033,King
+5308885,Burley,Burley,WA,Washington,cdp,FALSE,53035,Kitsap
+5308920,Burlington,Burlington,WA,Washington,city,TRUE,53057,Skagit
+5309365,Camano,Camano,WA,Washington,cdp,FALSE,53029,Island
+5309480,Camas,Camas,WA,Washington,city,TRUE,53011,Clark
+5309810,Canterwood,Canterwood,WA,Washington,cdp,FALSE,53053,Pierce
+5309820,Canyon Creek,Canyon Creek,WA,Washington,cdp,FALSE,53061,Snohomish
+5309970,Carbonado,Carbonado,WA,Washington,town,TRUE,53053,Pierce
+5310075,Carlsborg,Carlsborg,WA,Washington,cdp,FALSE,53009,Clallam
+5310215,Carnation,Carnation,WA,Washington,city,TRUE,53033,King
+5310320,Carson,Carson,WA,Washington,cdp,FALSE,53059,Skamania
+5310455,Cascade Valley,Cascade Valley,WA,Washington,cdp,FALSE,53025,Grant
+5310495,Cashmere,Cashmere,WA,Washington,city,TRUE,53007,Chelan
+5310565,Castle Rock,Castle Rock,WA,Washington,city,TRUE,53015,Cowlitz
+5310600,Cathcart,Cathcart,WA,Washington,cdp,FALSE,53061,Snohomish
+5310635,Cathlamet,Cathlamet,WA,Washington,town,TRUE,53069,Wahkiakum
+5310645,Cavalero,Cavalero,WA,Washington,cdp,FALSE,53061,Snohomish
+5311090,Centerville,Centerville,WA,Washington,cdp,FALSE,53039,Klickitat
+5311160,Centralia,Centralia,WA,Washington,city,TRUE,53041,Lewis
+5311195,Central Park,Central Park,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5311325,Chain Lake,Chain Lake,WA,Washington,cdp,FALSE,53061,Snohomish
+5311475,Chehalis,Chehalis,WA,Washington,city,TRUE,53041,Lewis
+5311615,Chelan,Chelan,WA,Washington,city,TRUE,53007,Chelan
+5311685,Chelan Falls,Chelan Falls,WA,Washington,cdp,FALSE,53007,Chelan
+5311825,Cheney,Cheney,WA,Washington,city,TRUE,53063,Spokane
+5312015,Cherry Grove,Cherry Grove,WA,Washington,cdp,FALSE,53011,Clark
+5312140,Chewelah,Chewelah,WA,Washington,city,TRUE,53065,Stevens
+5312175,Chico,Chico,WA,Washington,cdp,FALSE,53035,Kitsap
+5312315,Chinook,Chinook,WA,Washington,cdp,FALSE,53049,Pacific
+5312525,Clallam Bay,Clallam Bay,WA,Washington,cdp,FALSE,53009,Clallam
+5312630,Clarkston,Clarkston,WA,Washington,city,TRUE,53003,Asotin
+5312680,Clarkston Heights-Vineland,Clarkston Heights-Vineland,WA,Washington,cdp,FALSE,53003,Asotin
+5312735,Clayton,Clayton,WA,Washington,cdp,FALSE,53065,Stevens
+5312820,Clear Lake,Clear Lake,WA,Washington,cdp,FALSE,53053,Pierce
+5312840,Clear Lake,Clear Lake,WA,Washington,cdp,FALSE,53057,Skagit
+5312875,Clearview,Clearview,WA,Washington,cdp,FALSE,53061,Snohomish
+5312945,Cle Elum,Cle Elum,WA,Washington,city,TRUE,53037,Kittitas
+5313015,Cliffdell,Cliffdell,WA,Washington,cdp,FALSE,53077,Yakima
+5313155,Clinton,Clinton,WA,Washington,cdp,FALSE,53029,Island
+5313215,Clover Creek,Clover Creek,WA,Washington,cdp,FALSE,53053,Pierce
+5313365,Clyde Hill,Clyde Hill,WA,Washington,city,TRUE,53033,King
+5313595,Cohassett Beach,Cohassett Beach,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5313785,Colfax,Colfax,WA,Washington,city,TRUE,53075,Whitman
+5313855,College Place,College Place,WA,Washington,city,TRUE,53071,Walla Walla
+5313890,Colton,Colton,WA,Washington,town,TRUE,53075,Whitman
+5314170,Colville,Colville,WA,Washington,city,TRUE,53065,Stevens
+5314310,Conconully,Conconully,WA,Washington,town,TRUE,53047,Okanogan
+5314380,Concrete,Concrete,WA,Washington,town,TRUE,53057,Skagit
+5314485,Connell,Connell,WA,Washington,city,TRUE,53021,Franklin
+5314520,Conway,Conway,WA,Washington,cdp,FALSE,53057,Skagit
+5314660,Copalis Beach,Copalis Beach,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5314870,Cosmopolis,Cosmopolis,WA,Washington,city,TRUE,53027,Grays Harbor
+5314940,Cottage Lake,Cottage Lake,WA,Washington,cdp,FALSE,53033,King
+5315010,Cougar,Cougar,WA,Washington,cdp,FALSE,53015,Cowlitz
+5315080,Coulee City,Coulee City,WA,Washington,town,TRUE,53025,Grant
+5315115,Coulee Dam,Coulee Dam,WA,Washington,town,TRUE,53047,Okanogan
+5315150,Country Homes,Country Homes,WA,Washington,cdp,FALSE,53063,Spokane
+5315185,Coupeville,Coupeville,WA,Washington,town,TRUE,53029,Island
+5315290,Covington,Covington,WA,Washington,city,TRUE,53033,King
+5315325,Cowiche,Cowiche,WA,Washington,cdp,FALSE,53077,Yakima
+5315603,Crescent Bar,Crescent Bar,WA,Washington,cdp,FALSE,53025,Grant
+5315710,Creston,Creston,WA,Washington,town,TRUE,53043,Lincoln
+5315780,Crocker,Crocker,WA,Washington,cdp,FALSE,53053,Pierce
+5316165,Curlew,Curlew,WA,Washington,cdp,FALSE,53019,Ferry
+5316170,Curlew Lake,Curlew Lake,WA,Washington,cdp,FALSE,53019,Ferry
+5316340,Cusick,Cusick,WA,Washington,town,TRUE,53051,Pend Oreille
+5316375,Custer,Custer,WA,Washington,cdp,FALSE,53073,Whatcom
+5316550,Dallesport,Dallesport,WA,Washington,cdp,FALSE,53039,Klickitat
+5316585,Danville,Danville,WA,Washington,cdp,FALSE,53019,Ferry
+5316690,Darrington,Darrington,WA,Washington,town,TRUE,53061,Snohomish
+5316760,Dash Point,Dash Point,WA,Washington,cdp,FALSE,53053,Pierce
+5316795,Davenport,Davenport,WA,Washington,city,TRUE,53043,Lincoln
+5316970,Dayton,Dayton,WA,Washington,city,TRUE,53013,Columbia
+5317215,Deep River,Deep River,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5317320,Deer Park,Deer Park,WA,Washington,city,TRUE,53063,Spokane
+5317495,Deming,Deming,WA,Washington,cdp,FALSE,53073,Whatcom
+5317617,Desert Aire,Desert Aire,WA,Washington,cdp,FALSE,53025,Grant
+5317635,Des Moines,Des Moines,WA,Washington,city,TRUE,53033,King
+5317880,Disautel,Disautel,WA,Washington,cdp,FALSE,53047,Okanogan
+5318055,Dixie,Dixie,WA,Washington,cdp,FALSE,53071,Walla Walla
+5318198,Dollars Corner,Dollars Corner,WA,Washington,cdp,FALSE,53011,Clark
+5318265,Donald,Donald,WA,Washington,cdp,FALSE,53077,Yakima
+5318775,Duluth,Duluth,WA,Washington,cdp,FALSE,53011,Clark
+5318965,DuPont,DuPont,WA,Washington,city,TRUE,53053,Pierce
+5319035,Duvall,Duvall,WA,Washington,city,TRUE,53033,King
+5319290,East Cathlamet,East Cathlamet,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5319630,Eastmont,Eastmont,WA,Washington,cdp,FALSE,53061,Snohomish
+5319700,Easton,Easton,WA,Washington,cdp,FALSE,53037,Kittitas
+5319770,East Port Orchard,East Port Orchard,WA,Washington,cdp,FALSE,53035,Kitsap
+5319857,East Renton Highlands,East Renton Highlands,WA,Washington,cdp,FALSE,53033,King
+5320155,East Wenatchee,East Wenatchee,WA,Washington,city,TRUE,53017,Douglas
+5320260,Eatonville,Eatonville,WA,Washington,town,TRUE,53053,Pierce
+5320645,Edgewood,Edgewood,WA,Washington,city,TRUE,53053,Pierce
+5320680,Edison,Edison,WA,Washington,cdp,FALSE,53057,Skagit
+5320750,Edmonds,Edmonds,WA,Washington,city,TRUE,53061,Snohomish
+5320890,Elbe,Elbe,WA,Washington,cdp,FALSE,53053,Pierce
+5321030,Electric City,Electric City,WA,Washington,city,TRUE,53025,Grant
+5321205,Elk Plain,Elk Plain,WA,Washington,cdp,FALSE,53053,Pierce
+5321240,Ellensburg,Ellensburg,WA,Washington,city,TRUE,53037,Kittitas
+5321450,Elma,Elma,WA,Washington,city,TRUE,53027,Grays Harbor
+5321485,Elmer City,Elmer City,WA,Washington,town,TRUE,53047,Okanogan
+5321730,Endicott,Endicott,WA,Washington,town,TRUE,53075,Whitman
+5321800,Enetai,Enetai,WA,Washington,cdp,FALSE,53035,Kitsap
+5322010,Entiat,Entiat,WA,Washington,city,TRUE,53007,Chelan
+5322045,Enumclaw,Enumclaw,WA,Washington,city,TRUE,53033,King
+5322080,Ephrata,Ephrata,WA,Washington,city,TRUE,53025,Grant
+5322115,Erlands Point,Erlands Point,WA,Washington,cdp,FALSE,53035,Kitsap
+5322150,Eschbach,Eschbach,WA,Washington,cdp,FALSE,53077,Yakima
+5322255,Esperance,Esperance,WA,Washington,cdp,FALSE,53061,Snohomish
+5322640,Everett,Everett,WA,Washington,city,TRUE,53061,Snohomish
+5322745,Everson,Everson,WA,Washington,city,TRUE,53073,Whatcom
+5322955,Fairchild AFB,Fairchild AFB,WA,Washington,cdp,FALSE,53063,Spokane
+5322990,Fairfield,Fairfield,WA,Washington,town,TRUE,53063,Spokane
+5323160,Fairwood,Fairwood,WA,Washington,cdp,FALSE,53033,King
+5323165,Fairwood,Fairwood,WA,Washington,cdp,FALSE,53063,Spokane
+5323200,Fall City,Fall City,WA,Washington,cdp,FALSE,53033,King
+5323340,Farmington,Farmington,WA,Washington,town,TRUE,53075,Whitman
+5323515,Federal Way,Federal Way,WA,Washington,city,TRUE,53033,King
+5323550,Felida,Felida,WA,Washington,cdp,FALSE,53011,Clark
+5323620,Ferndale,Ferndale,WA,Washington,city,TRUE,53073,Whatcom
+5323690,Fern Prairie,Fern Prairie,WA,Washington,cdp,FALSE,53011,Clark
+5323795,Fife,Fife,WA,Washington,city,TRUE,53053,Pierce
+5323830,Fife Heights,Fife Heights,WA,Washington,cdp,FALSE,53053,Pierce
+5323865,Finley,Finley,WA,Washington,cdp,FALSE,53005,Benton
+5323970,Fircrest,Fircrest,WA,Washington,city,TRUE,53053,Pierce
+5324188,Five Corners,Five Corners,WA,Washington,cdp,FALSE,53011,Clark
+5324425,Fobes Hill,Fobes Hill,WA,Washington,cdp,FALSE,53061,Snohomish
+5324565,Fords Prairie,Fords Prairie,WA,Washington,cdp,FALSE,53041,Lewis
+5324810,Forks,Forks,WA,Washington,city,TRUE,53009,Clallam
+5324915,Fort Lewis,Fort Lewis,WA,Washington,cdp,FALSE,53053,Pierce
+5325300,Four Lakes,Four Lakes,WA,Washington,cdp,FALSE,53063,Spokane
+5325370,Fox Island,Fox Island,WA,Washington,cdp,FALSE,53053,Pierce
+5325475,Frederickson,Frederickson,WA,Washington,cdp,FALSE,53053,Pierce
+5325510,Freeland,Freeland,WA,Washington,cdp,FALSE,53029,Island
+5325615,Friday Harbor,Friday Harbor,WA,Washington,town,TRUE,53055,San Juan
+5326140,Garfield,Garfield,WA,Washington,town,TRUE,53075,Whitman
+5326245,Garrett,Garrett,WA,Washington,cdp,FALSE,53071,Walla Walla
+5326420,Geneva,Geneva,WA,Washington,cdp,FALSE,53073,Whatcom
+5326455,George,George,WA,Washington,city,TRUE,53025,Grant
+5326735,Gig Harbor,Gig Harbor,WA,Washington,city,TRUE,53053,Pierce
+5326875,Glacier,Glacier,WA,Washington,cdp,FALSE,53073,Whatcom
+5326945,Gleed,Gleed,WA,Washington,cdp,FALSE,53077,Yakima
+5327225,Glenwood,Glenwood,WA,Washington,cdp,FALSE,53039,Klickitat
+5327365,Gold Bar,Gold Bar,WA,Washington,city,TRUE,53061,Snohomish
+5327435,Goldendale,Goldendale,WA,Washington,city,TRUE,53039,Klickitat
+5327680,Gorst,Gorst,WA,Washington,cdp,FALSE,53035,Kitsap
+5327785,Graham,Graham,WA,Washington,cdp,FALSE,53053,Pierce
+5327855,Grand Coulee,Grand Coulee,WA,Washington,city,TRUE,53025,Grant
+5327890,Grand Mound,Grand Mound,WA,Washington,cdp,FALSE,53067,Thurston
+5327925,Grandview,Grandview,WA,Washington,city,TRUE,53077,Yakima
+5327960,Granger,Granger,WA,Washington,city,TRUE,53077,Yakima
+5327995,Granite Falls,Granite Falls,WA,Washington,city,TRUE,53061,Snohomish
+5328135,Grapeview,Grapeview,WA,Washington,cdp,FALSE,53045,Mason
+5328345,Grayland,Grayland,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5328450,Grays River,Grays River,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5328590,Green Bluff,Green Bluff,WA,Washington,cdp,FALSE,53063,Spokane
+5328695,Greenwater,Greenwater,WA,Washington,cdp,FALSE,53053,Pierce
+5329255,Hamilton,Hamilton,WA,Washington,town,TRUE,53057,Skagit
+5329430,Hansville,Hansville,WA,Washington,cdp,FALSE,53035,Kitsap
+5329710,Harrah,Harrah,WA,Washington,town,TRUE,53077,Yakima
+5329745,Harrington,Harrington,WA,Washington,city,TRUE,53043,Lincoln
+5329920,Hartline,Hartline,WA,Washington,town,TRUE,53025,Grant
+5330030,Hat Island,Hat Island,WA,Washington,cdp,FALSE,53061,Snohomish
+5330060,Hatton,Hatton,WA,Washington,town,TRUE,53001,Adams
+5330305,Hazel Dell,Hazel Dell,WA,Washington,cdp,FALSE,53011,Clark
+5330690,Herron Island,Herron Island,WA,Washington,cdp,FALSE,53053,Pierce
+5330750,High Bridge,High Bridge,WA,Washington,cdp,FALSE,53061,Snohomish
+5331495,Hobart,Hobart,WA,Washington,cdp,FALSE,53033,King
+5331530,Hockinson,Hockinson,WA,Washington,cdp,FALSE,53011,Clark
+5331540,Hogans Corner,Hogans Corner,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5331985,Home,Home,WA,Washington,cdp,FALSE,53053,Pierce
+5332125,Hoodsport,Hoodsport,WA,Washington,cdp,FALSE,53045,Mason
+5332300,Hoquiam,Hoquiam,WA,Washington,city,TRUE,53027,Grays Harbor
+5332650,Humptulips,Humptulips,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5332755,Hunts Point,Hunts Point,WA,Washington,town,TRUE,53033,King
+5333000,Ilwaco,Ilwaco,WA,Washington,city,TRUE,53049,Pacific
+5333105,Inchelium,Inchelium,WA,Washington,cdp,FALSE,53019,Ferry
+5333175,Index,Index,WA,Washington,town,TRUE,53061,Snohomish
+5333280,Indianola,Indianola,WA,Washington,cdp,FALSE,53035,Kitsap
+5333560,Ione,Ione,WA,Washington,town,TRUE,53051,Pend Oreille
+5333805,Issaquah,Issaquah,WA,Washington,city,TRUE,53033,King
+5333890,Jamestown,Jamestown,WA,Washington,cdp,FALSE,53009,Clallam
+5334575,Kahlotus,Kahlotus,WA,Washington,city,TRUE,53021,Franklin
+5334645,Kalama,Kalama,WA,Washington,city,TRUE,53015,Cowlitz
+5334890,Kapowsin,Kapowsin,WA,Washington,cdp,FALSE,53053,Pierce
+5334915,Kayak Point,Kayak Point,WA,Washington,cdp,FALSE,53061,Snohomish
+5334960,Keller,Keller,WA,Washington,cdp,FALSE,53019,Ferry
+5335065,Kelso,Kelso,WA,Washington,city,TRUE,53015,Cowlitz
+5335135,Kendall,Kendall,WA,Washington,cdp,FALSE,53073,Whatcom
+5335170,Kenmore,Kenmore,WA,Washington,city,TRUE,53033,King
+5335275,Kennewick,Kennewick,WA,Washington,city,TRUE,53005,Benton
+5335415,Kent,Kent,WA,Washington,city,TRUE,53033,King
+5335450,Ketron Island,Ketron Island,WA,Washington,cdp,FALSE,53053,Pierce
+5335485,Kettle Falls,Kettle Falls,WA,Washington,city,TRUE,53065,Stevens
+5335555,Key Center,Key Center,WA,Washington,cdp,FALSE,53053,Pierce
+5335625,Keyport,Keyport,WA,Washington,cdp,FALSE,53035,Kitsap
+5335870,Kingston,Kingston,WA,Washington,cdp,FALSE,53035,Kitsap
+5335940,Kirkland,Kirkland,WA,Washington,city,TRUE,53033,King
+5336010,Kitsap Lake,Kitsap Lake,WA,Washington,cdp,FALSE,53035,Kitsap
+5336045,Kittitas,Kittitas,WA,Washington,city,TRUE,53037,Kittitas
+5336115,Klickitat,Klickitat,WA,Washington,cdp,FALSE,53039,Klickitat
+5336395,Krupp,Krupp,WA,Washington,town,TRUE,53025,Grant
+5336710,La Center,La Center,WA,Washington,city,TRUE,53011,Clark
+5336745,Lacey,Lacey,WA,Washington,city,TRUE,53067,Thurston
+5336780,La Conner,La Conner,WA,Washington,town,TRUE,53057,Skagit
+5336850,LaCrosse,LaCrosse,WA,Washington,town,TRUE,53075,Whitman
+5336920,La Grande,La Grande,WA,Washington,cdp,FALSE,53053,Pierce
+5337077,Lake Bosworth,Lake Bosworth,WA,Washington,cdp,FALSE,53061,Snohomish
+5337100,Lake Cassidy,Lake Cassidy,WA,Washington,cdp,FALSE,53061,Snohomish
+5337105,Lake Cavanaugh,Lake Cavanaugh,WA,Washington,cdp,FALSE,53057,Skagit
+5337270,Lake Forest Park,Lake Forest Park,WA,Washington,city,TRUE,53033,King
+5337287,Lake Goodwin,Lake Goodwin,WA,Washington,cdp,FALSE,53061,Snohomish
+5337345,Lake Holm,Lake Holm,WA,Washington,cdp,FALSE,53033,King
+5337415,Lake Ketchum,Lake Ketchum,WA,Washington,cdp,FALSE,53061,Snohomish
+5337420,Lakeland North,Lakeland North,WA,Washington,cdp,FALSE,53033,King
+5337430,Lakeland South,Lakeland South,WA,Washington,cdp,FALSE,53033,King
+5337526,Lake McMurray,Lake McMurray,WA,Washington,cdp,FALSE,53057,Skagit
+5337538,Lake Marcel-Stillwater,Lake Marcel-Stillwater,WA,Washington,cdp,FALSE,53033,King
+5337567,Lake Morton-Berrydale,Lake Morton-Berrydale,WA,Washington,cdp,FALSE,53033,King
+5337672,Lake Roesiger,Lake Roesiger,WA,Washington,cdp,FALSE,53061,Snohomish
+5337830,Lake Shore,Lake Shore,WA,Washington,cdp,FALSE,53011,Clark
+5337900,Lake Stevens,Lake Stevens,WA,Washington,city,TRUE,53061,Snohomish
+5337917,Lake Stickney,Lake Stickney,WA,Washington,cdp,FALSE,53061,Snohomish
+5337920,Lake Tapps,Lake Tapps,WA,Washington,cdp,FALSE,53053,Pierce
+5337926,Lakeview,Lakeview,WA,Washington,cdp,FALSE,53025,Grant
+5338038,Lakewood,Lakewood,WA,Washington,city,TRUE,53053,Pierce
+5338215,Lamont,Lamont,WA,Washington,town,TRUE,53075,Whitman
+5338355,Langley,Langley,WA,Washington,city,TRUE,53029,Island
+5338420,Larch Way,Larch Way,WA,Washington,cdp,FALSE,53061,Snohomish
+5338495,Latah,Latah,WA,Washington,town,TRUE,53063,Spokane
+5338705,Laurier,Laurier,WA,Washington,cdp,FALSE,53019,Ferry
+5338845,Leavenworth,Leavenworth,WA,Washington,city,TRUE,53007,Chelan
+5338880,Lebam,Lebam,WA,Washington,cdp,FALSE,53049,Pacific
+5339212,Lewisville,Lewisville,WA,Washington,cdp,FALSE,53011,Clark
+5339230,Lexington,Lexington,WA,Washington,cdp,FALSE,53015,Cowlitz
+5339335,Liberty Lake,Liberty Lake,WA,Washington,city,TRUE,53063,Spokane
+5339510,Lind,Lind,WA,Washington,town,TRUE,53001,Adams
+5339860,Lochsloy,Lochsloy,WA,Washington,cdp,FALSE,53061,Snohomish
+5339930,Lofall,Lofall,WA,Washington,cdp,FALSE,53035,Kitsap
+5340070,Long Beach,Long Beach,WA,Washington,city,TRUE,53049,Pacific
+5340105,Longbranch,Longbranch,WA,Washington,cdp,FALSE,53053,Pierce
+5340245,Longview,Longview,WA,Washington,city,TRUE,53015,Cowlitz
+5340270,Longview Heights,Longview Heights,WA,Washington,cdp,FALSE,53015,Cowlitz
+5340350,Loomis,Loomis,WA,Washington,cdp,FALSE,53047,Okanogan
+5340385,Loon Lake,Loon Lake,WA,Washington,cdp,FALSE,53065,Stevens
+5340570,Lower Elochoman,Lower Elochoman,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5340735,Lyle,Lyle,WA,Washington,cdp,FALSE,53039,Klickitat
+5340770,Lyman,Lyman,WA,Washington,town,TRUE,53057,Skagit
+5340805,Lynden,Lynden,WA,Washington,city,TRUE,53073,Whatcom
+5340840,Lynnwood,Lynnwood,WA,Washington,city,TRUE,53061,Snohomish
+5340980,Mabton,Mabton,WA,Washington,city,TRUE,53077,Yakima
+5341155,McChord AFB,McChord AFB,WA,Washington,cdp,FALSE,53053,Pierce
+5341225,McCleary,McCleary,WA,Washington,city,TRUE,53027,Grays Harbor
+5341470,Machias,Machias,WA,Washington,cdp,FALSE,53061,Snohomish
+5341645,McKenna,McKenna,WA,Washington,cdp,FALSE,53053,Pierce
+5341785,McMillin,McMillin,WA,Washington,cdp,FALSE,53053,Pierce
+5342275,Malden,Malden,WA,Washington,town,TRUE,53075,Whitman
+5342310,Malo,Malo,WA,Washington,cdp,FALSE,53019,Ferry
+5342345,Malone,Malone,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5342380,Malott,Malott,WA,Washington,cdp,FALSE,53047,Okanogan
+5342415,Maltby,Maltby,WA,Washington,cdp,FALSE,53061,Snohomish
+5342450,Manchester,Manchester,WA,Washington,cdp,FALSE,53035,Kitsap
+5342800,Mansfield,Mansfield,WA,Washington,town,TRUE,53017,Douglas
+5342835,Manson,Manson,WA,Washington,cdp,FALSE,53007,Chelan
+5343010,Maple Falls,Maple Falls,WA,Washington,cdp,FALSE,53073,Whatcom
+5343062,Maple Heights-Lake Desire,Maple Heights-Lake Desire,WA,Washington,cdp,FALSE,53033,King
+5343150,Maple Valley,Maple Valley,WA,Washington,city,TRUE,53033,King
+5343255,Maplewood,Maplewood,WA,Washington,cdp,FALSE,53053,Pierce
+5343325,Marblemount,Marblemount,WA,Washington,cdp,FALSE,53057,Skagit
+5343395,Marcus,Marcus,WA,Washington,town,TRUE,53065,Stevens
+5343491,Marietta-Alderwood,Marietta-Alderwood,WA,Washington,cdp,FALSE,53073,Whatcom
+5343552,Marine View,Marine View,WA,Washington,cdp,FALSE,53025,Grant
+5343640,Markham,Markham,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5343762,Marrowstone,Marrowstone,WA,Washington,cdp,FALSE,53031,Jefferson
+5343815,Martha Lake,Martha Lake,WA,Washington,cdp,FALSE,53061,Snohomish
+5343885,Maryhill,Maryhill,WA,Washington,cdp,FALSE,53039,Klickitat
+5343955,Marysville,Marysville,WA,Washington,city,TRUE,53061,Snohomish
+5344165,Mattawa,Mattawa,WA,Washington,city,TRUE,53025,Grant
+5344260,May Creek,May Creek,WA,Washington,cdp,FALSE,53061,Snohomish
+5344480,Mead,Mead,WA,Washington,cdp,FALSE,53063,Spokane
+5344585,Meadowdale,Meadowdale,WA,Washington,cdp,FALSE,53061,Snohomish
+5344620,Meadow Glade,Meadow Glade,WA,Washington,cdp,FALSE,53011,Clark
+5344690,Medical Lake,Medical Lake,WA,Washington,city,TRUE,53063,Spokane
+5344725,Medina,Medina,WA,Washington,city,TRUE,53033,King
+5345005,Mercer Island,Mercer Island,WA,Washington,city,TRUE,53033,King
+5345180,Mesa,Mesa,WA,Washington,city,TRUE,53021,Franklin
+5345285,Metaline,Metaline,WA,Washington,town,TRUE,53051,Pend Oreille
+5345320,Metaline Falls,Metaline Falls,WA,Washington,town,TRUE,53051,Pend Oreille
+5345355,Methow,Methow,WA,Washington,cdp,FALSE,53047,Okanogan
+5345495,Midland,Midland,WA,Washington,cdp,FALSE,53053,Pierce
+5345865,Mill Creek,Mill Creek,WA,Washington,city,TRUE,53061,Snohomish
+5345870,Mill Creek East,Mill Creek East,WA,Washington,cdp,FALSE,53061,Snohomish
+5345985,Millwood,Millwood,WA,Washington,city,TRUE,53063,Spokane
+5346020,Milton,Milton,WA,Washington,city,TRUE,53053,Pierce
+5346090,Mineral,Mineral,WA,Washington,cdp,FALSE,53041,Lewis
+5346125,Minnehaha,Minnehaha,WA,Washington,cdp,FALSE,53011,Clark
+5346215,Mirrormont,Mirrormont,WA,Washington,cdp,FALSE,53033,King
+5346405,Moclips,Moclips,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5346685,Monroe,Monroe,WA,Washington,city,TRUE,53061,Snohomish
+5346725,Monroe North,Monroe North,WA,Washington,cdp,FALSE,53061,Snohomish
+5346895,Montesano,Montesano,WA,Washington,city,TRUE,53027,Grays Harbor
+5347175,Morton,Morton,WA,Washington,city,TRUE,53041,Lewis
+5347245,Moses Lake,Moses Lake,WA,Washington,city,TRUE,53025,Grant
+5347280,Moses Lake North,Moses Lake North,WA,Washington,cdp,FALSE,53025,Grant
+5347315,Mossyrock,Mossyrock,WA,Washington,city,TRUE,53041,Lewis
+5347490,Mountlake Terrace,Mountlake Terrace,WA,Washington,city,TRUE,53061,Snohomish
+5347560,Mount Vernon,Mount Vernon,WA,Washington,city,TRUE,53057,Skagit
+5347630,Mount Vista,Mount Vista,WA,Washington,cdp,FALSE,53011,Clark
+5347665,Moxee,Moxee,WA,Washington,city,TRUE,53077,Yakima
+5347735,Mukilteo,Mukilteo,WA,Washington,city,TRUE,53061,Snohomish
+5347805,Naches,Naches,WA,Washington,town,TRUE,53077,Yakima
+5347980,Napavine,Napavine,WA,Washington,city,TRUE,53041,Lewis
+5348015,Naselle,Naselle,WA,Washington,cdp,FALSE,53049,Pacific
+5348225,Navy Yard City,Navy Yard City,WA,Washington,cdp,FALSE,53035,Kitsap
+5348295,Neah Bay,Neah Bay,WA,Washington,cdp,FALSE,53009,Clallam
+5348330,Neilton,Neilton,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5348540,Nespelem,Nespelem,WA,Washington,town,TRUE,53047,Okanogan
+5348550,Nespelem Community,Nespelem Community,WA,Washington,cdp,FALSE,53047,Okanogan
+5348645,Newcastle,Newcastle,WA,Washington,city,TRUE,53033,King
+5348820,Newport,Newport,WA,Washington,city,TRUE,53051,Pend Oreille
+5349030,Nile,Nile,WA,Washington,cdp,FALSE,53077,Yakima
+5349193,Nisqually Indian Community,Nisqually Indian Community,WA,Washington,cdp,FALSE,53067,Thurston
+5349275,Nooksack,Nooksack,WA,Washington,city,TRUE,53073,Whatcom
+5349415,Normandy Park,Normandy Park,WA,Washington,city,TRUE,53033,King
+5349485,North Bend,North Bend,WA,Washington,city,TRUE,53033,King
+5349555,North Bonneville,North Bonneville,WA,Washington,city,TRUE,53059,Skamania
+5349765,North Fort Lewis,North Fort Lewis,WA,Washington,cdp,FALSE,53053,Pierce
+5349940,North Lynnwood,North Lynnwood,WA,Washington,cdp,FALSE,53061,Snohomish
+5350007,North Omak,North Omak,WA,Washington,cdp,FALSE,53047,Okanogan
+5350045,Northport,Northport,WA,Washington,town,TRUE,53065,Stevens
+5350115,North Puyallup,North Puyallup,WA,Washington,cdp,FALSE,53053,Pierce
+5350183,North Sultan,North Sultan,WA,Washington,cdp,FALSE,53061,Snohomish
+5350195,Northwest Stanwood,Northwest Stanwood,WA,Washington,cdp,FALSE,53061,Snohomish
+5350210,North Yelm,North Yelm,WA,Washington,cdp,FALSE,53067,Thurston
+5350325,Oakesdale,Oakesdale,WA,Washington,town,TRUE,53075,Whitman
+5350360,Oak Harbor,Oak Harbor,WA,Washington,city,TRUE,53029,Island
+5350430,Oakville,Oakville,WA,Washington,city,TRUE,53027,Grays Harbor
+5350500,Ocean City,Ocean City,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5350535,Ocean Park,Ocean Park,WA,Washington,cdp,FALSE,53049,Pacific
+5350570,Ocean Shores,Ocean Shores,WA,Washington,city,TRUE,53027,Grays Harbor
+5350675,Ocosta,Ocosta,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5350745,Odessa,Odessa,WA,Washington,town,TRUE,53043,Lincoln
+5350920,Okanogan,Okanogan,WA,Washington,city,TRUE,53047,Okanogan
+5351300,Olympia,Olympia,WA,Washington,city,TRUE,53067,Thurston
+5351340,Omak,Omak,WA,Washington,city,TRUE,53047,Okanogan
+5351410,Onalaska,Onalaska,WA,Washington,cdp,FALSE,53041,Lewis
+5351795,Orchards,Orchards,WA,Washington,cdp,FALSE,53011,Clark
+5351830,Orient,Orient,WA,Washington,cdp,FALSE,53019,Ferry
+5351970,Oroville,Oroville,WA,Washington,city,TRUE,53047,Okanogan
+5352005,Orting,Orting,WA,Washington,city,TRUE,53053,Pierce
+5352110,Oso,Oso,WA,Washington,cdp,FALSE,53061,Snohomish
+5352215,Othello,Othello,WA,Washington,city,TRUE,53001,Adams
+5352267,Otis Orchards-East Farms,Otis Orchards-East Farms,WA,Washington,cdp,FALSE,53063,Spokane
+5352285,Outlook,Outlook,WA,Washington,cdp,FALSE,53077,Yakima
+5352378,Oyehut,Oyehut,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5352495,Pacific,Pacific,WA,Washington,city,TRUE,53033,King
+5352530,Pacific Beach,Pacific Beach,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5352600,Packwood,Packwood,WA,Washington,cdp,FALSE,53041,Lewis
+5352950,Palouse,Palouse,WA,Washington,city,TRUE,53075,Whitman
+5353265,Parker,Parker,WA,Washington,cdp,FALSE,53077,Yakima
+5353335,Parkland,Parkland,WA,Washington,cdp,FALSE,53053,Pierce
+5353440,Parkwood,Parkwood,WA,Washington,cdp,FALSE,53035,Kitsap
+5353545,Pasco,Pasco,WA,Washington,city,TRUE,53021,Franklin
+5353660,Pataha,Pataha,WA,Washington,cdp,FALSE,53023,Garfield
+5353720,Pateros,Pateros,WA,Washington,city,TRUE,53047,Okanogan
+5353800,Peaceful Valley,Peaceful Valley,WA,Washington,cdp,FALSE,53073,Whatcom
+5353930,Pe Ell,Pe Ell,WA,Washington,town,TRUE,53041,Lewis
+5354213,Picnic Point,Picnic Point,WA,Washington,cdp,FALSE,53061,Snohomish
+5354405,Pine Grove,Pine Grove,WA,Washington,cdp,FALSE,53019,Ferry
+5355015,Point Roberts,Point Roberts,WA,Washington,cdp,FALSE,53073,Whatcom
+5355120,Pomeroy,Pomeroy,WA,Washington,city,TRUE,53023,Garfield
+5355365,Port Angeles,Port Angeles,WA,Washington,city,TRUE,53009,Clallam
+5355400,Port Angeles East,Port Angeles East,WA,Washington,cdp,FALSE,53009,Clallam
+5355540,Porter,Porter,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5355612,Port Gamble Tribal Community,Port Gamble Tribal Community,WA,Washington,cdp,FALSE,53035,Kitsap
+5355620,Port Hadlock-Irondale,Port Hadlock-Irondale,WA,Washington,cdp,FALSE,53031,Jefferson
+5355645,Port Ludlow,Port Ludlow,WA,Washington,cdp,FALSE,53031,Jefferson
+5355785,Port Orchard,Port Orchard,WA,Washington,city,TRUE,53035,Kitsap
+5355855,Port Townsend,Port Townsend,WA,Washington,city,TRUE,53031,Jefferson
+5355995,Poulsbo,Poulsbo,WA,Washington,city,TRUE,53035,Kitsap
+5356150,Prairie Heights,Prairie Heights,WA,Washington,cdp,FALSE,53053,Pierce
+5356170,Prairie Ridge,Prairie Ridge,WA,Washington,cdp,FALSE,53053,Pierce
+5356240,Prescott,Prescott,WA,Washington,city,TRUE,53071,Walla Walla
+5356450,Prosser,Prosser,WA,Washington,city,TRUE,53005,Benton
+5356555,Puget Island,Puget Island,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5356625,Pullman,Pullman,WA,Washington,city,TRUE,53075,Whitman
+5356660,Purdy,Purdy,WA,Washington,cdp,FALSE,53053,Pierce
+5356695,Puyallup,Puyallup,WA,Washington,city,TRUE,53053,Pierce
+5356905,Queets,Queets,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5356975,Quilcene,Quilcene,WA,Washington,cdp,FALSE,53031,Jefferson
+5357030,Qui-nai-elt Village,Qui-nai-elt Village,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5357115,Quincy,Quincy,WA,Washington,city,TRUE,53025,Grant
+5357140,Raft Island,Raft Island,WA,Washington,cdp,FALSE,53053,Pierce
+5357220,Rainier,Rainier,WA,Washington,city,TRUE,53067,Thurston
+5357395,Ravensdale,Ravensdale,WA,Washington,cdp,FALSE,53033,King
+5357430,Raymond,Raymond,WA,Washington,city,TRUE,53049,Pacific
+5357465,Reardan,Reardan,WA,Washington,town,TRUE,53043,Lincoln
+5357535,Redmond,Redmond,WA,Washington,city,TRUE,53033,King
+5357745,Renton,Renton,WA,Washington,city,TRUE,53033,King
+5357850,Republic,Republic,WA,Washington,city,TRUE,53019,Ferry
+5358235,Richland,Richland,WA,Washington,city,TRUE,53005,Benton
+5358410,Ridgefield,Ridgefield,WA,Washington,city,TRUE,53011,Clark
+5358725,Ritzville,Ritzville,WA,Washington,city,TRUE,53001,Adams
+5358742,Riverbend,Riverbend,WA,Washington,cdp,FALSE,53033,King
+5358768,Riverpoint,Riverpoint,WA,Washington,cdp,FALSE,53033,King
+5358777,River Road,River Road,WA,Washington,cdp,FALSE,53009,Clallam
+5358795,Riverside,Riverside,WA,Washington,town,TRUE,53047,Okanogan
+5359075,Roche Harbor,Roche Harbor,WA,Washington,cdp,FALSE,53055,San Juan
+5359110,Rochester,Rochester,WA,Washington,cdp,FALSE,53067,Thurston
+5359145,Rockford,Rockford,WA,Washington,town,TRUE,53063,Spokane
+5359180,Rock Island,Rock Island,WA,Washington,city,TRUE,53017,Douglas
+5359250,Rockport,Rockport,WA,Washington,cdp,FALSE,53057,Skagit
+5359390,Rocky Point,Rocky Point,WA,Washington,cdp,FALSE,53035,Kitsap
+5359635,Ronald,Ronald,WA,Washington,cdp,FALSE,53037,Kittitas
+5359705,Roosevelt,Roosevelt,WA,Washington,cdp,FALSE,53039,Klickitat
+5359775,Rosalia,Rosalia,WA,Washington,town,TRUE,53075,Whitman
+5359845,Rosburg,Rosburg,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5359880,Rosedale,Rosedale,WA,Washington,cdp,FALSE,53053,Pierce
+5360055,Roslyn,Roslyn,WA,Washington,city,TRUE,53037,Kittitas
+5360160,Roy,Roy,WA,Washington,city,TRUE,53053,Pierce
+5360230,Royal City,Royal City,WA,Washington,city,TRUE,53025,Grant
+5360510,Ruston,Ruston,WA,Washington,city,TRUE,53053,Pierce
+5360580,Ryderwood,Ryderwood,WA,Washington,cdp,FALSE,53015,Cowlitz
+5360860,St. John,St. John,WA,Washington,town,TRUE,53075,Whitman
+5361000,Salmon Creek,Salmon Creek,WA,Washington,cdp,FALSE,53011,Clark
+5361115,Sammamish,Sammamish,WA,Washington,city,TRUE,53033,King
+5361235,Santiago,Santiago,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5361350,Satsop,Satsop,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5361925,Schwana,Schwana,WA,Washington,cdp,FALSE,53025,Grant
+5362120,Seabeck,Seabeck,WA,Washington,cdp,FALSE,53035,Kitsap
+5362288,SeaTac,SeaTac,WA,Washington,city,TRUE,53033,King
+5363000,Seattle,Seattle,WA,Washington,city,TRUE,53033,King
+5363210,Sedro-Woolley,Sedro-Woolley,WA,Washington,city,TRUE,53057,Skagit
+5363245,Sekiu,Sekiu,WA,Washington,cdp,FALSE,53009,Clallam
+5363280,Selah,Selah,WA,Washington,city,TRUE,53077,Yakima
+5363385,Sequim,Sequim,WA,Washington,city,TRUE,53009,Clallam
+5363545,Shadow Lake,Shadow Lake,WA,Washington,cdp,FALSE,53033,King
+5363735,Shelton,Shelton,WA,Washington,city,TRUE,53045,Mason
+5363960,Shoreline,Shoreline,WA,Washington,city,TRUE,53033,King
+5364190,Silvana,Silvana,WA,Washington,cdp,FALSE,53061,Snohomish
+5364365,Silverdale,Silverdale,WA,Washington,cdp,FALSE,53035,Kitsap
+5364380,Silver Firs,Silver Firs,WA,Washington,cdp,FALSE,53061,Snohomish
+5364610,Sisco Heights,Sisco Heights,WA,Washington,cdp,FALSE,53061,Snohomish
+5364755,Skamokawa Valley,Skamokawa Valley,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5364775,Skokomish,Skokomish,WA,Washington,cdp,FALSE,53045,Mason
+5364855,Skykomish,Skykomish,WA,Washington,town,TRUE,53033,King
+5365170,Snohomish,Snohomish,WA,Washington,city,TRUE,53061,Snohomish
+5365205,Snoqualmie,Snoqualmie,WA,Washington,city,TRUE,53033,King
+5365275,Snoqualmie Pass,Snoqualmie Pass,WA,Washington,cdp,FALSE,53037,Kittitas
+5365345,Soap Lake,Soap Lake,WA,Washington,city,TRUE,53025,Grant
+5365625,South Bend,South Bend,WA,Washington,city,TRUE,53049,Pacific
+5365765,South Cle Elum,South Cle Elum,WA,Washington,town,TRUE,53037,Kittitas
+5365810,South Creek,South Creek,WA,Washington,cdp,FALSE,53053,Pierce
+5365922,South Hill,South Hill,WA,Washington,cdp,FALSE,53053,Pierce
+5366045,South Prairie,South Prairie,WA,Washington,town,TRUE,53053,Pierce
+5366185,South Wenatchee,South Wenatchee,WA,Washington,cdp,FALSE,53007,Chelan
+5366220,Southworth,Southworth,WA,Washington,cdp,FALSE,53035,Kitsap
+5366255,Spanaway,Spanaway,WA,Washington,cdp,FALSE,53053,Pierce
+5366290,Spangle,Spangle,WA,Washington,city,TRUE,53063,Spokane
+5367000,Spokane,Spokane,WA,Washington,city,TRUE,53063,Spokane
+5367167,Spokane Valley,Spokane Valley,WA,Washington,city,TRUE,53063,Spokane
+5367175,Sprague,Sprague,WA,Washington,city,TRUE,53043,Lincoln
+5367210,Springdale,Springdale,WA,Washington,town,TRUE,53065,Stevens
+5367435,Stansberry Lake,Stansberry Lake,WA,Washington,cdp,FALSE,53053,Pierce
+5367455,Stanwood,Stanwood,WA,Washington,city,TRUE,53061,Snohomish
+5367490,Starbuck,Starbuck,WA,Washington,town,TRUE,53013,Columbia
+5367595,Startup,Startup,WA,Washington,cdp,FALSE,53061,Snohomish
+5367770,Steilacoom,Steilacoom,WA,Washington,town,TRUE,53053,Pierce
+5367805,Steptoe,Steptoe,WA,Washington,cdp,FALSE,53075,Whitman
+5367875,Stevenson,Stevenson,WA,Washington,city,TRUE,53059,Skamania
+5368200,Sudden Valley,Sudden Valley,WA,Washington,cdp,FALSE,53073,Whatcom
+5368260,Sultan,Sultan,WA,Washington,city,TRUE,53061,Snohomish
+5368330,Sumas,Sumas,WA,Washington,city,TRUE,53073,Whatcom
+5368365,Summit,Summit,WA,Washington,cdp,FALSE,53053,Pierce
+5368410,Summit View,Summit View,WA,Washington,cdp,FALSE,53053,Pierce
+5368417,Summitview,Summitview,WA,Washington,cdp,FALSE,53077,Yakima
+5368435,Sumner,Sumner,WA,Washington,city,TRUE,53053,Pierce
+5368460,Suncrest,Suncrest,WA,Washington,cdp,FALSE,53065,Stevens
+5368480,Sunday Lake,Sunday Lake,WA,Washington,cdp,FALSE,53061,Snohomish
+5368557,Sunland Estates,Sunland Estates,WA,Washington,cdp,FALSE,53025,Grant
+5368750,Sunnyside,Sunnyside,WA,Washington,city,TRUE,53077,Yakima
+5368785,Sunnyslope,Sunnyslope,WA,Washington,cdp,FALSE,53007,Chelan
+5369170,Suquamish,Suquamish,WA,Washington,cdp,FALSE,53035,Kitsap
+5369280,Swede Heaven,Swede Heaven,WA,Washington,cdp,FALSE,53061,Snohomish
+5370000,Tacoma,Tacoma,WA,Washington,city,TRUE,53053,Pierce
+5370175,Taholah,Taholah,WA,Washington,cdp,FALSE,53027,Grays Harbor
+5370245,Tampico,Tampico,WA,Washington,cdp,FALSE,53077,Yakima
+5370280,Tanglewilde,Tanglewilde,WA,Washington,cdp,FALSE,53067,Thurston
+5370543,Tehaleh,Tehaleh,WA,Washington,cdp,FALSE,53053,Pierce
+5370560,Tekoa,Tekoa,WA,Washington,city,TRUE,53075,Whitman
+5370630,Tenino,Tenino,WA,Washington,city,TRUE,53067,Thurston
+5370805,Terrace Heights,Terrace Heights,WA,Washington,cdp,FALSE,53077,Yakima
+5371225,Thorp,Thorp,WA,Washington,cdp,FALSE,53037,Kittitas
+5371330,Three Lakes,Three Lakes,WA,Washington,cdp,FALSE,53061,Snohomish
+5371400,Tieton,Tieton,WA,Washington,city,TRUE,53077,Yakima
+5371680,Tokeland,Tokeland,WA,Washington,cdp,FALSE,53049,Pacific
+5371785,Toledo,Toledo,WA,Washington,city,TRUE,53041,Lewis
+5371890,Tonasket,Tonasket,WA,Washington,city,TRUE,53047,Okanogan
+5371960,Toppenish,Toppenish,WA,Washington,city,TRUE,53077,Yakima
+5371995,Torboy,Torboy,WA,Washington,cdp,FALSE,53019,Ferry
+5372030,Touchet,Touchet,WA,Washington,cdp,FALSE,53071,Walla Walla
+5372170,Town and Country,Town and Country,WA,Washington,cdp,FALSE,53063,Spokane
+5372205,Tracyton,Tracyton,WA,Washington,cdp,FALSE,53035,Kitsap
+5372450,Trout Lake,Trout Lake,WA,Washington,cdp,FALSE,53039,Klickitat
+5372625,Tukwila,Tukwila,WA,Washington,city,TRUE,53033,King
+5372905,Tumwater,Tumwater,WA,Washington,city,TRUE,53067,Thurston
+5373065,Twin Lakes,Twin Lakes,WA,Washington,cdp,FALSE,53019,Ferry
+5373080,Twisp,Twisp,WA,Washington,town,TRUE,53047,Okanogan
+5373255,Union,Union,WA,Washington,cdp,FALSE,53045,Mason
+5373290,Union Gap,Union Gap,WA,Washington,city,TRUE,53077,Yakima
+5373307,Union Hill-Novelty Hill,Union Hill-Novelty Hill,WA,Washington,cdp,FALSE,53033,King
+5373360,Uniontown,Uniontown,WA,Washington,town,TRUE,53075,Whitman
+5373465,University Place,University Place,WA,Washington,city,TRUE,53053,Pierce
+5373580,Upper Elochoman,Upper Elochoman,WA,Washington,cdp,FALSE,53069,Wahkiakum
+5373780,Vader,Vader,WA,Washington,city,TRUE,53041,Lewis
+5373885,Valley,Valley,WA,Washington,cdp,FALSE,53065,Stevens
+5374060,Vancouver,Vancouver,WA,Washington,city,TRUE,53011,Clark
+5374200,Vantage,Vantage,WA,Washington,cdp,FALSE,53037,Kittitas
+5374305,Vashon,Vashon,WA,Washington,cdp,FALSE,53033,King
+5374445,Vaughn,Vaughn,WA,Washington,cdp,FALSE,53053,Pierce
+5374585,Venersborg,Venersborg,WA,Washington,cdp,FALSE,53011,Clark
+5374760,Verlot,Verlot,WA,Washington,cdp,FALSE,53061,Snohomish
+5375565,Waitsburg,Waitsburg,WA,Washington,city,TRUE,53071,Walla Walla
+5375775,Walla Walla,Walla Walla,WA,Washington,city,TRUE,53071,Walla Walla
+5375810,Walla Walla East,Walla Walla East,WA,Washington,cdp,FALSE,53071,Walla Walla
+5375905,Waller,Waller,WA,Washington,cdp,FALSE,53053,Pierce
+5375985,Wallula,Wallula,WA,Washington,cdp,FALSE,53071,Walla Walla
+5376125,Wapato,Wapato,WA,Washington,city,TRUE,53077,Yakima
+5376160,Warden,Warden,WA,Washington,city,TRUE,53025,Grant
+5376195,Warm Beach,Warm Beach,WA,Washington,cdp,FALSE,53061,Snohomish
+5376405,Washougal,Washougal,WA,Washington,city,TRUE,53011,Clark
+5376440,Washtucna,Washtucna,WA,Washington,town,TRUE,53001,Adams
+5376510,Waterville,Waterville,WA,Washington,town,TRUE,53017,Douglas
+5376615,Wauna,Wauna,WA,Washington,cdp,FALSE,53053,Pierce
+5376720,Waverly,Waverly,WA,Washington,town,TRUE,53063,Spokane
+5377105,Wenatchee,Wenatchee,WA,Washington,city,TRUE,53007,Chelan
+5377297,West Clarkston-Highland,West Clarkston-Highland,WA,Washington,cdp,FALSE,53003,Asotin
+5377612,West Pasco,West Pasco,WA,Washington,cdp,FALSE,53021,Franklin
+5377630,Westport,Westport,WA,Washington,city,TRUE,53027,Grays Harbor
+5377665,West Richland,West Richland,WA,Washington,city,TRUE,53005,Benton
+5378050,Wheeler,Wheeler,WA,Washington,cdp,FALSE,53025,Grant
+5378155,Whidbey Island Station,Whidbey Island Station,WA,Washington,cdp,FALSE,53029,Island
+5378225,White Center,White Center,WA,Washington,cdp,FALSE,53033,King
+5378330,White Salmon,White Salmon,WA,Washington,city,TRUE,53039,Klickitat
+5378365,White Swan,White Swan,WA,Washington,cdp,FALSE,53077,Yakima
+5378680,Wilbur,Wilbur,WA,Washington,town,TRUE,53043,Lincoln
+5378780,Wilderness Rim,Wilderness Rim,WA,Washington,cdp,FALSE,53033,King
+5378925,Wilkeson,Wilkeson,WA,Washington,town,TRUE,53053,Pierce
+5378995,Willapa,Willapa,WA,Washington,cdp,FALSE,53049,Pacific
+5379135,Wilson Creek,Wilson Creek,WA,Washington,town,TRUE,53025,Grant
+5379275,Winlock,Winlock,WA,Washington,city,TRUE,53041,Lewis
+5379380,Winthrop,Winthrop,WA,Washington,town,TRUE,53047,Okanogan
+5379485,Wishram,Wishram,WA,Washington,cdp,FALSE,53039,Klickitat
+5379555,Wollochet,Wollochet,WA,Washington,cdp,FALSE,53053,Pierce
+5379590,Woodinville,Woodinville,WA,Washington,city,TRUE,53033,King
+5379625,Woodland,Woodland,WA,Washington,city,TRUE,53015,Cowlitz
+5379825,Woods Creek,Woods Creek,WA,Washington,cdp,FALSE,53061,Snohomish
+5379835,Woodway,Woodway,WA,Washington,city,TRUE,53061,Snohomish
+5379975,Yacolt,Yacolt,WA,Washington,town,TRUE,53011,Clark
+5380010,Yakima,Yakima,WA,Washington,city,TRUE,53077,Yakima
+5380150,Yarrow Point,Yarrow Point,WA,Washington,town,TRUE,53033,King
+5380220,Yelm,Yelm,WA,Washington,city,TRUE,53067,Thurston
+5380500,Zillah,Zillah,WA,Washington,city,TRUE,53077,Yakima

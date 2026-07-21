@@ -1,0 +1,914 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3100205,Abie,Abie,NE,Nebraska,village,TRUE,31023,Butler
+3100240,Adams,Adams,NE,Nebraska,village,TRUE,31067,Gage
+3100380,Agnew,Agnew,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3100415,Ainsworth,Ainsworth,NE,Nebraska,city,TRUE,31017,Brown
+3100555,Albion,Albion,NE,Nebraska,city,TRUE,31011,Boone
+3100625,Alda,Alda,NE,Nebraska,village,TRUE,31079,Hall
+3100730,Alexandria,Alexandria,NE,Nebraska,village,TRUE,31169,Thayer
+3100870,Allen,Allen,NE,Nebraska,village,TRUE,31051,Dixon
+3100905,Alliance,Alliance,NE,Nebraska,city,TRUE,31013,Box Butte
+3100975,Alma,Alma,NE,Nebraska,city,TRUE,31083,Harlan
+3101150,Alvo,Alvo,NE,Nebraska,village,TRUE,31025,Cass
+3101220,Ames,Ames,NE,Nebraska,cdp,FALSE,31053,Dodge
+3101290,Amherst,Amherst,NE,Nebraska,village,TRUE,31019,Buffalo
+3101465,Anoka,Anoka,NE,Nebraska,village,TRUE,31015,Boyd
+3101500,Anselmo,Anselmo,NE,Nebraska,village,TRUE,31041,Custer
+3101535,Ansley,Ansley,NE,Nebraska,village,TRUE,31041,Custer
+3101780,Arapahoe,Arapahoe,NE,Nebraska,city,TRUE,31065,Furnas
+3101850,Arcadia,Arcadia,NE,Nebraska,village,TRUE,31175,Valley
+3101920,Archer,Archer,NE,Nebraska,cdp,FALSE,31121,Merrick
+3101990,Arlington,Arlington,NE,Nebraska,village,TRUE,31177,Washington
+3102095,Arnold,Arnold,NE,Nebraska,village,TRUE,31041,Custer
+3102200,Arthur,Arthur,NE,Nebraska,village,TRUE,31005,Arthur
+3102305,Ashland,Ashland,NE,Nebraska,city,TRUE,31155,Saunders
+3102375,Ashton,Ashton,NE,Nebraska,village,TRUE,31163,Sherman
+3102480,Aten,Aten,NE,Nebraska,cdp,FALSE,31027,Cedar
+3102550,Atkinson,Atkinson,NE,Nebraska,city,TRUE,31089,Holt
+3102620,Atlanta,Atlanta,NE,Nebraska,village,TRUE,31137,Phelps
+3102655,Auburn,Auburn,NE,Nebraska,city,TRUE,31127,Nemaha
+3102690,Aurora,Aurora,NE,Nebraska,city,TRUE,31081,Hamilton
+3102795,Avoca,Avoca,NE,Nebraska,village,TRUE,31025,Cass
+3102830,Axtell,Axtell,NE,Nebraska,village,TRUE,31099,Kearney
+3102865,Ayr,Ayr,NE,Nebraska,village,TRUE,31001,Adams
+3103005,Bancroft,Bancroft,NE,Nebraska,village,TRUE,31039,Cuming
+3103040,Barada,Barada,NE,Nebraska,village,TRUE,31147,Richardson
+3103075,Barneston,Barneston,NE,Nebraska,village,TRUE,31067,Gage
+3103145,Bartlett,Bartlett,NE,Nebraska,village,TRUE,31183,Wheeler
+3103180,Bartley,Bartley,NE,Nebraska,village,TRUE,31145,Red Willow
+3103215,Bassett,Bassett,NE,Nebraska,city,TRUE,31149,Rock
+3103250,Battle Creek,Battle Creek,NE,Nebraska,city,TRUE,31119,Madison
+3103285,Bayard,Bayard,NE,Nebraska,city,TRUE,31123,Morrill
+3103355,Bazile Mills,Bazile Mills,NE,Nebraska,village,TRUE,31107,Knox
+3103377,Beacon View,Beacon View,NE,Nebraska,cdp,FALSE,31153,Sarpy
+3103390,Beatrice,Beatrice,NE,Nebraska,city,TRUE,31067,Gage
+3103495,Beaver City,Beaver City,NE,Nebraska,city,TRUE,31065,Furnas
+3103530,Beaver Crossing,Beaver Crossing,NE,Nebraska,village,TRUE,31159,Seward
+3103546,Beaver Lake,Beaver Lake,NE,Nebraska,cdp,FALSE,31025,Cass
+3103600,Bee,Bee,NE,Nebraska,village,TRUE,31159,Seward
+3103635,Beemer,Beemer,NE,Nebraska,village,TRUE,31039,Cuming
+3103775,Belden,Belden,NE,Nebraska,village,TRUE,31027,Cedar
+3103810,Belgrade,Belgrade,NE,Nebraska,village,TRUE,31125,Nance
+3103950,Bellevue,Bellevue,NE,Nebraska,city,TRUE,31153,Sarpy
+3104020,Bellwood,Bellwood,NE,Nebraska,village,TRUE,31023,Butler
+3104055,Belmar,Belmar,NE,Nebraska,cdp,FALSE,31101,Keith
+3104160,Belvidere,Belvidere,NE,Nebraska,village,TRUE,31169,Thayer
+3104195,Benedict,Benedict,NE,Nebraska,village,TRUE,31185,York
+3104230,Benkelman,Benkelman,NE,Nebraska,city,TRUE,31057,Dundy
+3104300,Bennet,Bennet,NE,Nebraska,village,TRUE,31109,Lancaster
+3104405,Bennington,Bennington,NE,Nebraska,city,TRUE,31055,Douglas
+3104545,Berea,Berea,NE,Nebraska,cdp,FALSE,31013,Box Butte
+3104615,Bertrand,Bertrand,NE,Nebraska,village,TRUE,31137,Phelps
+3104650,Berwyn,Berwyn,NE,Nebraska,village,TRUE,31041,Custer
+3104895,Big Springs,Big Springs,NE,Nebraska,village,TRUE,31049,Deuel
+3105140,Bladen,Bladen,NE,Nebraska,village,TRUE,31181,Webster
+3105350,Blair,Blair,NE,Nebraska,city,TRUE,31177,Washington
+3105455,Bloomfield,Bloomfield,NE,Nebraska,city,TRUE,31107,Knox
+3105490,Bloomington,Bloomington,NE,Nebraska,village,TRUE,31061,Franklin
+3105560,Blue Hill,Blue Hill,NE,Nebraska,city,TRUE,31181,Webster
+3105630,Blue Springs,Blue Springs,NE,Nebraska,city,TRUE,31067,Gage
+3105980,Bow Valley,Bow Valley,NE,Nebraska,cdp,FALSE,31027,Cedar
+3106015,Boys Town,Boys Town,NE,Nebraska,village,TRUE,31055,Douglas
+3106050,Bradshaw,Bradshaw,NE,Nebraska,village,TRUE,31185,York
+3106085,Brady,Brady,NE,Nebraska,village,TRUE,31111,Lincoln
+3106120,Brainard,Brainard,NE,Nebraska,village,TRUE,31023,Butler
+3106260,Brewster,Brewster,NE,Nebraska,village,TRUE,31009,Blaine
+3106295,Bridgeport,Bridgeport,NE,Nebraska,city,TRUE,31123,Morrill
+3106400,Bristow,Bristow,NE,Nebraska,village,TRUE,31015,Boyd
+3106470,Broadwater,Broadwater,NE,Nebraska,village,TRUE,31123,Morrill
+3106505,Brock,Brock,NE,Nebraska,village,TRUE,31127,Nemaha
+3106610,Broken Bow,Broken Bow,NE,Nebraska,city,TRUE,31041,Custer
+3106680,Brownlee,Brownlee,NE,Nebraska,cdp,FALSE,31031,Cherry
+3106750,Brownville,Brownville,NE,Nebraska,village,TRUE,31127,Nemaha
+3106785,Brule,Brule,NE,Nebraska,village,TRUE,31101,Keith
+3106820,Bruning,Bruning,NE,Nebraska,village,TRUE,31169,Thayer
+3106855,Bruno,Bruno,NE,Nebraska,village,TRUE,31023,Butler
+3106890,Brunswick,Brunswick,NE,Nebraska,village,TRUE,31003,Antelope
+3106945,Buccaneer Bay,Buccaneer Bay,NE,Nebraska,cdp,FALSE,31025,Cass
+3107065,Burchard,Burchard,NE,Nebraska,village,TRUE,31133,Pawnee
+3107205,Burr,Burr,NE,Nebraska,village,TRUE,31131,Otoe
+3107310,Burton,Burton,NE,Nebraska,village,TRUE,31103,Keya Paha
+3107345,Burwell,Burwell,NE,Nebraska,city,TRUE,31071,Garfield
+3107415,Bushnell,Bushnell,NE,Nebraska,village,TRUE,31105,Kimball
+3107485,Butte,Butte,NE,Nebraska,village,TRUE,31015,Boyd
+3107555,Byron,Byron,NE,Nebraska,village,TRUE,31169,Thayer
+3107625,Cairo,Cairo,NE,Nebraska,village,TRUE,31079,Hall
+3107660,Callaway,Callaway,NE,Nebraska,village,TRUE,31041,Custer
+3107730,Cambridge,Cambridge,NE,Nebraska,city,TRUE,31065,Furnas
+3107870,Campbell,Campbell,NE,Nebraska,village,TRUE,31061,Franklin
+3107975,Carleton,Carleton,NE,Nebraska,village,TRUE,31169,Thayer
+3108010,Carroll,Carroll,NE,Nebraska,village,TRUE,31179,Wayne
+3108150,Cedar Bluffs,Cedar Bluffs,NE,Nebraska,village,TRUE,31155,Saunders
+3108185,Cedar Creek,Cedar Creek,NE,Nebraska,village,TRUE,31025,Cass
+3108220,Cedar Rapids,Cedar Rapids,NE,Nebraska,village,TRUE,31011,Boone
+3108360,Center,Center,NE,Nebraska,village,TRUE,31107,Knox
+3108535,Central City,Central City,NE,Nebraska,city,TRUE,31121,Merrick
+3108570,Ceresco,Ceresco,NE,Nebraska,village,TRUE,31155,Saunders
+3108605,Chadron,Chadron,NE,Nebraska,city,TRUE,31045,Dawes
+3108640,Chalco,Chalco,NE,Nebraska,cdp,FALSE,31153,Sarpy
+3108675,Chambers,Chambers,NE,Nebraska,village,TRUE,31089,Holt
+3108745,Champion,Champion,NE,Nebraska,cdp,FALSE,31029,Chase
+3108780,Chapman,Chapman,NE,Nebraska,village,TRUE,31121,Merrick
+3108885,Chappell,Chappell,NE,Nebraska,city,TRUE,31049,Deuel
+3108990,Cheney,Cheney,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3109095,Chester,Chester,NE,Nebraska,village,TRUE,31169,Thayer
+3109165,Clarks,Clarks,NE,Nebraska,village,TRUE,31121,Merrick
+3109200,Clarkson,Clarkson,NE,Nebraska,city,TRUE,31037,Colfax
+3109270,Clatonia,Clatonia,NE,Nebraska,village,TRUE,31067,Gage
+3109375,Clay Center,Clay Center,NE,Nebraska,city,TRUE,31035,Clay
+3109445,Clearwater,Clearwater,NE,Nebraska,village,TRUE,31003,Antelope
+3109655,Clinton,Clinton,NE,Nebraska,village,TRUE,31161,Sheridan
+3109760,Cody,Cody,NE,Nebraska,village,TRUE,31031,Cherry
+3109865,Coleridge,Coleridge,NE,Nebraska,village,TRUE,31027,Cedar
+3110005,Colon,Colon,NE,Nebraska,village,TRUE,31155,Saunders
+3110110,Columbus,Columbus,NE,Nebraska,city,TRUE,31141,Platte
+3110180,Comstock,Comstock,NE,Nebraska,village,TRUE,31041,Custer
+3110250,Concord,Concord,NE,Nebraska,village,TRUE,31051,Dixon
+3110390,Cook,Cook,NE,Nebraska,village,TRUE,31097,Johnson
+3110495,Cordova,Cordova,NE,Nebraska,village,TRUE,31159,Seward
+3110600,Cornlea,Cornlea,NE,Nebraska,village,TRUE,31141,Platte
+3110635,Cortland,Cortland,NE,Nebraska,village,TRUE,31067,Gage
+3110740,Cotesfield,Cotesfield,NE,Nebraska,village,TRUE,31093,Howard
+3110985,Cowles,Cowles,NE,Nebraska,village,TRUE,31181,Webster
+3111020,Cozad,Cozad,NE,Nebraska,city,TRUE,31047,Dawson
+3111055,Crab Orchard,Crab Orchard,NE,Nebraska,village,TRUE,31097,Johnson
+3111090,Craig,Craig,NE,Nebraska,village,TRUE,31021,Burt
+3111195,Crawford,Crawford,NE,Nebraska,city,TRUE,31045,Dawes
+3111230,Creighton,Creighton,NE,Nebraska,city,TRUE,31107,Knox
+3111300,Creston,Creston,NE,Nebraska,village,TRUE,31141,Platte
+3111370,Crete,Crete,NE,Nebraska,city,TRUE,31151,Saline
+3111440,Crofton,Crofton,NE,Nebraska,city,TRUE,31107,Knox
+3111475,Crookston,Crookston,NE,Nebraska,village,TRUE,31031,Cherry
+3111615,Culbertson,Culbertson,NE,Nebraska,village,TRUE,31087,Hitchcock
+3111825,Curtis,Curtis,NE,Nebraska,city,TRUE,31063,Frontier
+3111860,Cushing,Cushing,NE,Nebraska,village,TRUE,31093,Howard
+3112000,Dakota City,Dakota City,NE,Nebraska,city,TRUE,31043,Dakota
+3112070,Dalton,Dalton,NE,Nebraska,village,TRUE,31033,Cheyenne
+3112105,Danbury,Danbury,NE,Nebraska,village,TRUE,31145,Red Willow
+3112140,Dannebrog,Dannebrog,NE,Nebraska,village,TRUE,31093,Howard
+3112245,Davenport,Davenport,NE,Nebraska,village,TRUE,31169,Thayer
+3112280,Davey,Davey,NE,Nebraska,village,TRUE,31109,Lancaster
+3112315,David City,David City,NE,Nebraska,city,TRUE,31023,Butler
+3112420,Dawson,Dawson,NE,Nebraska,village,TRUE,31147,Richardson
+3112455,Daykin,Daykin,NE,Nebraska,village,TRUE,31095,Jefferson
+3112525,Decatur,Decatur,NE,Nebraska,village,TRUE,31021,Burt
+3112770,Denton,Denton,NE,Nebraska,village,TRUE,31109,Lancaster
+3112840,Deshler,Deshler,NE,Nebraska,city,TRUE,31169,Thayer
+3112945,Deweese,Deweese,NE,Nebraska,village,TRUE,31035,Clay
+3113015,De Witt,De Witt,NE,Nebraska,village,TRUE,31151,Saline
+3113085,Diller,Diller,NE,Nebraska,village,TRUE,31095,Jefferson
+3113190,Dix,Dix,NE,Nebraska,village,TRUE,31105,Kimball
+3113225,Dixon,Dixon,NE,Nebraska,village,TRUE,31051,Dixon
+3113295,Dodge,Dodge,NE,Nebraska,village,TRUE,31053,Dodge
+3113365,Doniphan,Doniphan,NE,Nebraska,village,TRUE,31079,Hall
+3113435,Dorchester,Dorchester,NE,Nebraska,village,TRUE,31151,Saline
+3113505,Douglas,Douglas,NE,Nebraska,village,TRUE,31131,Otoe
+3113750,Du Bois,Du Bois,NE,Nebraska,village,TRUE,31133,Pawnee
+3113855,Dunbar,Dunbar,NE,Nebraska,village,TRUE,31131,Otoe
+3113890,Duncan,Duncan,NE,Nebraska,village,TRUE,31141,Platte
+3113960,Dunning,Dunning,NE,Nebraska,village,TRUE,31009,Blaine
+3114065,Dwight,Dwight,NE,Nebraska,village,TRUE,31023,Butler
+3114100,Eagle,Eagle,NE,Nebraska,village,TRUE,31025,Cass
+3114380,Eddyville,Eddyville,NE,Nebraska,village,TRUE,31047,Dawson
+3114450,Edgar,Edgar,NE,Nebraska,city,TRUE,31035,Clay
+3114520,Edison,Edison,NE,Nebraska,village,TRUE,31065,Furnas
+3114555,Elba,Elba,NE,Nebraska,village,TRUE,31093,Howard
+3114730,Elgin,Elgin,NE,Nebraska,city,TRUE,31003,Antelope
+3114975,Elk Creek,Elk Creek,NE,Nebraska,village,TRUE,31097,Johnson
+3115360,Elm Creek,Elm Creek,NE,Nebraska,village,TRUE,31019,Buffalo
+3115430,Elmwood,Elmwood,NE,Nebraska,village,TRUE,31025,Cass
+3115500,Elsie,Elsie,NE,Nebraska,village,TRUE,31135,Perkins
+3115570,Elwood,Elwood,NE,Nebraska,village,TRUE,31073,Gosper
+3115605,Elyria,Elyria,NE,Nebraska,village,TRUE,31175,Valley
+3115675,Emerald,Emerald,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3115710,Emerson,Emerson,NE,Nebraska,village,TRUE,31043,Dakota
+3115815,Emmet,Emmet,NE,Nebraska,village,TRUE,31089,Holt
+3115885,Enders,Enders,NE,Nebraska,cdp,FALSE,31029,Chase
+3115920,Endicott,Endicott,NE,Nebraska,village,TRUE,31095,Jefferson
+3116025,Ericson,Ericson,NE,Nebraska,village,TRUE,31183,Wheeler
+3116165,Eustis,Eustis,NE,Nebraska,village,TRUE,31063,Frontier
+3116270,Ewing,Ewing,NE,Nebraska,village,TRUE,31089,Holt
+3116340,Exeter,Exeter,NE,Nebraska,village,TRUE,31059,Fillmore
+3116410,Fairbury,Fairbury,NE,Nebraska,city,TRUE,31095,Jefferson
+3116445,Fairfield,Fairfield,NE,Nebraska,city,TRUE,31035,Clay
+3116550,Fairmont,Fairmont,NE,Nebraska,village,TRUE,31059,Fillmore
+3116655,Falls City,Falls City,NE,Nebraska,city,TRUE,31147,Richardson
+3116725,Farnam,Farnam,NE,Nebraska,village,TRUE,31047,Dawson
+3116760,Farwell,Farwell,NE,Nebraska,village,TRUE,31093,Howard
+3116830,Filley,Filley,NE,Nebraska,village,TRUE,31067,Gage
+3116935,Firth,Firth,NE,Nebraska,village,TRUE,31109,Lancaster
+3117040,Fontanelle,Fontanelle,NE,Nebraska,cdp,FALSE,31177,Washington
+3117110,Fordyce,Fordyce,NE,Nebraska,village,TRUE,31027,Cedar
+3117145,Fort Calhoun,Fort Calhoun,NE,Nebraska,city,TRUE,31177,Washington
+3117320,Foster,Foster,NE,Nebraska,village,TRUE,31139,Pierce
+3117530,Franklin,Franklin,NE,Nebraska,city,TRUE,31061,Franklin
+3117670,Fremont,Fremont,NE,Nebraska,city,TRUE,31053,Dodge
+3117775,Friend,Friend,NE,Nebraska,city,TRUE,31151,Saline
+3117810,Fullerton,Fullerton,NE,Nebraska,city,TRUE,31125,Nance
+3117880,Funk,Funk,NE,Nebraska,village,TRUE,31137,Phelps
+3117950,Gandy,Gandy,NE,Nebraska,village,TRUE,31113,Logan
+3118230,Garland,Garland,NE,Nebraska,village,TRUE,31159,Seward
+3118300,Garrison,Garrison,NE,Nebraska,village,TRUE,31023,Butler
+3118405,Geneva,Geneva,NE,Nebraska,city,TRUE,31059,Fillmore
+3118475,Genoa,Genoa,NE,Nebraska,city,TRUE,31125,Nance
+3118580,Gering,Gering,NE,Nebraska,city,TRUE,31157,Scotts Bluff
+3118615,Gibbon,Gibbon,NE,Nebraska,city,TRUE,31019,Buffalo
+3118720,Gilead,Gilead,NE,Nebraska,village,TRUE,31169,Thayer
+3118825,Giltner,Giltner,NE,Nebraska,village,TRUE,31081,Hamilton
+3119070,Glenvil,Glenvil,NE,Nebraska,village,TRUE,31035,Clay
+3119160,Glenwood,Glenwood,NE,Nebraska,cdp,FALSE,31019,Buffalo
+3119245,Goehner,Goehner,NE,Nebraska,village,TRUE,31159,Seward
+3119350,Gordon,Gordon,NE,Nebraska,city,TRUE,31161,Sheridan
+3119385,Gothenburg,Gothenburg,NE,Nebraska,city,TRUE,31047,Dawson
+3119455,Grafton,Grafton,NE,Nebraska,village,TRUE,31059,Fillmore
+3119595,Grand Island,Grand Island,NE,Nebraska,city,TRUE,31079,Hall
+3119910,Grant,Grant,NE,Nebraska,city,TRUE,31135,Perkins
+3120050,Greeley Center,Greeley Center,NE,Nebraska,village,TRUE,31077,Greeley
+3120190,Greenwood,Greenwood,NE,Nebraska,village,TRUE,31025,Cass
+3120225,Gresham,Gresham,NE,Nebraska,village,TRUE,31185,York
+3120260,Gretna,Gretna,NE,Nebraska,city,TRUE,31153,Sarpy
+3120295,Gross,Gross,NE,Nebraska,village,TRUE,31015,Boyd
+3120365,Guide Rock,Guide Rock,NE,Nebraska,village,TRUE,31181,Webster
+3120435,Gurley,Gurley,NE,Nebraska,village,TRUE,31033,Cheyenne
+3120470,Hadar,Hadar,NE,Nebraska,village,TRUE,31139,Pierce
+3120540,Haigler,Haigler,NE,Nebraska,village,TRUE,31057,Dundy
+3120610,Hallam,Hallam,NE,Nebraska,village,TRUE,31109,Lancaster
+3120680,Halsey,Halsey,NE,Nebraska,village,TRUE,31171,Thomas
+3120750,Hamlet,Hamlet,NE,Nebraska,village,TRUE,31085,Hayes
+3120785,Hampton,Hampton,NE,Nebraska,village,TRUE,31081,Hamilton
+3120960,Harbine,Harbine,NE,Nebraska,village,TRUE,31095,Jefferson
+3120995,Hardy,Hardy,NE,Nebraska,village,TRUE,31129,Nuckolls
+3121030,Harrisburg,Harrisburg,NE,Nebraska,cdp,FALSE,31007,Banner
+3121240,Harrison,Harrison,NE,Nebraska,village,TRUE,31165,Sioux
+3121275,Hartington,Hartington,NE,Nebraska,city,TRUE,31027,Cedar
+3121345,Harvard,Harvard,NE,Nebraska,city,TRUE,31035,Clay
+3121415,Hastings,Hastings,NE,Nebraska,city,TRUE,31001,Adams
+3121660,Hayes Center,Hayes Center,NE,Nebraska,village,TRUE,31085,Hayes
+3121730,Hay Springs,Hay Springs,NE,Nebraska,village,TRUE,31161,Sheridan
+3121765,Hazard,Hazard,NE,Nebraska,village,TRUE,31163,Sherman
+3121835,Heartwell,Heartwell,NE,Nebraska,village,TRUE,31099,Kearney
+3121905,Hebron,Hebron,NE,Nebraska,city,TRUE,31169,Thayer
+3122045,Hemingford,Hemingford,NE,Nebraska,village,TRUE,31013,Box Butte
+3122080,Henderson,Henderson,NE,Nebraska,city,TRUE,31185,York
+3122115,Hendley,Hendley,NE,Nebraska,village,TRUE,31065,Furnas
+3122150,Henry,Henry,NE,Nebraska,village,TRUE,31157,Scotts Bluff
+3122185,Herman,Herman,NE,Nebraska,village,TRUE,31177,Washington
+3122290,Hershey,Hershey,NE,Nebraska,village,TRUE,31111,Lincoln
+3122325,Hickman,Hickman,NE,Nebraska,city,TRUE,31109,Lancaster
+3122430,Hildreth,Hildreth,NE,Nebraska,village,TRUE,31061,Franklin
+3122605,Holbrook,Holbrook,NE,Nebraska,village,TRUE,31065,Furnas
+3122640,Holdrege,Holdrege,NE,Nebraska,city,TRUE,31137,Phelps
+3122780,Holmesville,Holmesville,NE,Nebraska,cdp,FALSE,31067,Gage
+3122815,Holstein,Holstein,NE,Nebraska,village,TRUE,31001,Adams
+3122920,Homer,Homer,NE,Nebraska,village,TRUE,31043,Dakota
+3123025,Hooper,Hooper,NE,Nebraska,city,TRUE,31053,Dodge
+3123200,Hordville,Hordville,NE,Nebraska,village,TRUE,31081,Hamilton
+3123235,Hoskins,Hoskins,NE,Nebraska,village,TRUE,31179,Wayne
+3123270,Howard City (Boelus),Howard City (Boelus),NE,Nebraska,village,TRUE,31093,Howard
+3123340,Howells,Howells,NE,Nebraska,village,TRUE,31037,Colfax
+3123375,Hubbard,Hubbard,NE,Nebraska,village,TRUE,31043,Dakota
+3123410,Hubbell,Hubbell,NE,Nebraska,village,TRUE,31169,Thayer
+3123445,Humboldt,Humboldt,NE,Nebraska,city,TRUE,31147,Richardson
+3123480,Humphrey,Humphrey,NE,Nebraska,city,TRUE,31141,Platte
+3123550,Huntley,Huntley,NE,Nebraska,village,TRUE,31083,Harlan
+3123655,Hyannis,Hyannis,NE,Nebraska,village,TRUE,31075,Grant
+3123690,Imperial,Imperial,NE,Nebraska,city,TRUE,31029,Chase
+3123725,Inavale,Inavale,NE,Nebraska,cdp,FALSE,31181,Webster
+3123830,Indianola,Indianola,NE,Nebraska,city,TRUE,31145,Red Willow
+3123970,Inglewood,Inglewood,NE,Nebraska,village,TRUE,31053,Dodge
+3124005,Inland,Inland,NE,Nebraska,cdp,FALSE,31035,Clay
+3124075,Inman,Inman,NE,Nebraska,village,TRUE,31089,Holt
+3124285,Ithaca,Ithaca,NE,Nebraska,village,TRUE,31155,Saunders
+3124355,Jackson,Jackson,NE,Nebraska,village,TRUE,31043,Dakota
+3124530,Jansen,Jansen,NE,Nebraska,village,TRUE,31095,Jefferson
+3124670,Johnson,Johnson,NE,Nebraska,village,TRUE,31127,Nemaha
+3124740,Johnstown,Johnstown,NE,Nebraska,village,TRUE,31017,Brown
+3124915,Julian,Julian,NE,Nebraska,village,TRUE,31127,Nemaha
+3124950,Juniata,Juniata,NE,Nebraska,village,TRUE,31001,Adams
+3125055,Kearney,Kearney,NE,Nebraska,city,TRUE,31019,Buffalo
+3125160,Kenesaw,Kenesaw,NE,Nebraska,village,TRUE,31001,Adams
+3125230,Kennard,Kennard,NE,Nebraska,village,TRUE,31177,Washington
+3125335,Keystone,Keystone,NE,Nebraska,cdp,FALSE,31101,Keith
+3125405,Kilgore,Kilgore,NE,Nebraska,village,TRUE,31031,Cherry
+3125475,Kimball,Kimball,NE,Nebraska,city,TRUE,31105,Kimball
+3125510,King Lake,King Lake,NE,Nebraska,cdp,FALSE,31055,Douglas
+3125720,Kramer,Kramer,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3126150,Lakeview,Lakeview,NE,Nebraska,cdp,FALSE,31141,Platte
+3126156,Lake Waconda,Lake Waconda,NE,Nebraska,cdp,FALSE,31025,Cass
+3126175,Lamar,Lamar,NE,Nebraska,village,TRUE,31029,Chase
+3126315,La Platte,La Platte,NE,Nebraska,cdp,FALSE,31153,Sarpy
+3126350,Laurel,Laurel,NE,Nebraska,city,TRUE,31027,Cedar
+3126385,La Vista,La Vista,NE,Nebraska,city,TRUE,31153,Sarpy
+3126420,Lawrence,Lawrence,NE,Nebraska,village,TRUE,31129,Nuckolls
+3126455,Lebanon,Lebanon,NE,Nebraska,village,TRUE,31145,Red Willow
+3126560,Leigh,Leigh,NE,Nebraska,village,TRUE,31037,Colfax
+3126595,Lemoyne,Lemoyne,NE,Nebraska,cdp,FALSE,31101,Keith
+3126630,Leshara,Leshara,NE,Nebraska,village,TRUE,31155,Saunders
+3126805,Lewellen,Lewellen,NE,Nebraska,village,TRUE,31069,Garden
+3126875,Lewiston,Lewiston,NE,Nebraska,village,TRUE,31133,Pawnee
+3126910,Lexington,Lexington,NE,Nebraska,city,TRUE,31047,Dawson
+3126980,Liberty,Liberty,NE,Nebraska,village,TRUE,31067,Gage
+3128000,Lincoln,Lincoln,NE,Nebraska,city,TRUE,31109,Lancaster
+3128105,Lindsay,Lindsay,NE,Nebraska,village,TRUE,31141,Platte
+3128140,Lindy,Lindy,NE,Nebraska,cdp,FALSE,31107,Knox
+3128165,Linoma Beach,Linoma Beach,NE,Nebraska,cdp,FALSE,31153,Sarpy
+3128245,Linwood,Linwood,NE,Nebraska,village,TRUE,31023,Butler
+3128315,Lisco,Lisco,NE,Nebraska,cdp,FALSE,31069,Garden
+3128350,Litchfield,Litchfield,NE,Nebraska,village,TRUE,31163,Sherman
+3128420,Lodgepole,Lodgepole,NE,Nebraska,village,TRUE,31033,Cheyenne
+3129050,Long Pine,Long Pine,NE,Nebraska,city,TRUE,31017,Brown
+3129085,Loomis,Loomis,NE,Nebraska,village,TRUE,31137,Phelps
+3129120,Lorenzo,Lorenzo,NE,Nebraska,cdp,FALSE,31033,Cheyenne
+3129155,Loretto,Loretto,NE,Nebraska,cdp,FALSE,31011,Boone
+3129175,Lorton,Lorton,NE,Nebraska,village,TRUE,31131,Otoe
+3129260,Louisville,Louisville,NE,Nebraska,city,TRUE,31025,Cass
+3129470,Loup City,Loup City,NE,Nebraska,city,TRUE,31163,Sherman
+3129645,Lushton,Lushton,NE,Nebraska,village,TRUE,31185,York
+3129715,Lyman,Lyman,NE,Nebraska,village,TRUE,31157,Scotts Bluff
+3129750,Lynch,Lynch,NE,Nebraska,village,TRUE,31015,Boyd
+3129855,Lyons,Lyons,NE,Nebraska,city,TRUE,31021,Burt
+3129925,McCook,McCook,NE,Nebraska,city,TRUE,31145,Red Willow
+3129960,McCool Junction,McCool Junction,NE,Nebraska,village,TRUE,31185,York
+3130030,McGrew,McGrew,NE,Nebraska,village,TRUE,31157,Scotts Bluff
+3130065,McLean,McLean,NE,Nebraska,village,TRUE,31139,Pierce
+3130170,Macy,Macy,NE,Nebraska,cdp,FALSE,31173,Thurston
+3130240,Madison,Madison,NE,Nebraska,city,TRUE,31119,Madison
+3130275,Madrid,Madrid,NE,Nebraska,village,TRUE,31135,Perkins
+3130310,Magnet,Magnet,NE,Nebraska,village,TRUE,31027,Cedar
+3130345,Malcolm,Malcolm,NE,Nebraska,village,TRUE,31109,Lancaster
+3130380,Malmo,Malmo,NE,Nebraska,village,TRUE,31155,Saunders
+3130415,Manley,Manley,NE,Nebraska,village,TRUE,31025,Cass
+3130730,Marquette,Marquette,NE,Nebraska,village,TRUE,31081,Hamilton
+3130835,Martell,Martell,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3130905,Martin,Martin,NE,Nebraska,cdp,FALSE,31101,Keith
+3130940,Martinsburg,Martinsburg,NE,Nebraska,village,TRUE,31051,Dixon
+3131045,Maskell,Maskell,NE,Nebraska,village,TRUE,31051,Dixon
+3131115,Mason City,Mason City,NE,Nebraska,village,TRUE,31041,Custer
+3131150,Max,Max,NE,Nebraska,cdp,FALSE,31057,Dundy
+3131220,Maxwell,Maxwell,NE,Nebraska,village,TRUE,31111,Lincoln
+3131325,Maywood,Maywood,NE,Nebraska,village,TRUE,31063,Frontier
+3131395,Mead,Mead,NE,Nebraska,village,TRUE,31155,Saunders
+3131465,Meadow Grove,Meadow Grove,NE,Nebraska,village,TRUE,31119,Madison
+3131570,Melbeta,Melbeta,NE,Nebraska,village,TRUE,31157,Scotts Bluff
+3131605,Melia,Melia,NE,Nebraska,cdp,FALSE,31153,Sarpy
+3131640,Memphis,Memphis,NE,Nebraska,village,TRUE,31155,Saunders
+3131780,Merna,Merna,NE,Nebraska,village,TRUE,31041,Custer
+3131815,Merriman,Merriman,NE,Nebraska,village,TRUE,31031,Cherry
+3132060,Milford,Milford,NE,Nebraska,city,TRUE,31159,Seward
+3132130,Miller,Miller,NE,Nebraska,village,TRUE,31019,Buffalo
+3132200,Milligan,Milligan,NE,Nebraska,village,TRUE,31059,Fillmore
+3132305,Minatare,Minatare,NE,Nebraska,city,TRUE,31157,Scotts Bluff
+3132340,Minden,Minden,NE,Nebraska,city,TRUE,31099,Kearney
+3132410,Mitchell,Mitchell,NE,Nebraska,city,TRUE,31157,Scotts Bluff
+3132550,Monowi,Monowi,NE,Nebraska,village,TRUE,31015,Boyd
+3132585,Monroe,Monroe,NE,Nebraska,village,TRUE,31141,Platte
+3132760,Moorefield,Moorefield,NE,Nebraska,village,TRUE,31063,Frontier
+3132830,Morrill,Morrill,NE,Nebraska,village,TRUE,31157,Scotts Bluff
+3132865,Morse Bluff,Morse Bluff,NE,Nebraska,village,TRUE,31155,Saunders
+3133250,Mullen,Mullen,NE,Nebraska,village,TRUE,31091,Hooker
+3133320,Murdock,Murdock,NE,Nebraska,village,TRUE,31025,Cass
+3133425,Murray,Murray,NE,Nebraska,village,TRUE,31025,Cass
+3133530,Naper,Naper,NE,Nebraska,village,TRUE,31015,Boyd
+3133565,Naponee,Naponee,NE,Nebraska,village,TRUE,31061,Franklin
+3133705,Nebraska City,Nebraska City,NE,Nebraska,city,TRUE,31131,Otoe
+3133740,Nehawka,Nehawka,NE,Nebraska,village,TRUE,31025,Cass
+3133775,Neligh,Neligh,NE,Nebraska,city,TRUE,31003,Antelope
+3133880,Nelson,Nelson,NE,Nebraska,city,TRUE,31129,Nuckolls
+3133950,Nemaha,Nemaha,NE,Nebraska,village,TRUE,31127,Nemaha
+3133985,Nenzel,Nenzel,NE,Nebraska,village,TRUE,31031,Cherry
+3134090,Newcastle,Newcastle,NE,Nebraska,village,TRUE,31051,Dixon
+3134230,Newman Grove,Newman Grove,NE,Nebraska,city,TRUE,31119,Madison
+3134265,Newport,Newport,NE,Nebraska,village,TRUE,31149,Rock
+3134300,Nickerson,Nickerson,NE,Nebraska,village,TRUE,31053,Dodge
+3134370,Niobrara,Niobrara,NE,Nebraska,village,TRUE,31107,Knox
+3134545,Nora,Nora,NE,Nebraska,village,TRUE,31129,Nuckolls
+3134615,Norfolk,Norfolk,NE,Nebraska,city,TRUE,31119,Madison
+3134650,Norman,Norman,NE,Nebraska,village,TRUE,31099,Kearney
+3134720,North Bend,North Bend,NE,Nebraska,city,TRUE,31053,Dodge
+3134825,North Loup,North Loup,NE,Nebraska,village,TRUE,31175,Valley
+3135000,North Platte,North Platte,NE,Nebraska,city,TRUE,31111,Lincoln
+3135245,Oak,Oak,NE,Nebraska,village,TRUE,31129,Nuckolls
+3135385,Oakdale,Oakdale,NE,Nebraska,village,TRUE,31003,Antelope
+3135490,Oakland,Oakland,NE,Nebraska,city,TRUE,31021,Burt
+3135560,Obert,Obert,NE,Nebraska,village,TRUE,31027,Cedar
+3135665,Oconto,Oconto,NE,Nebraska,village,TRUE,31041,Custer
+3135700,Octavia,Octavia,NE,Nebraska,village,TRUE,31023,Butler
+3135735,Odell,Odell,NE,Nebraska,village,TRUE,31067,Gage
+3135770,Odessa,Odessa,NE,Nebraska,cdp,FALSE,31019,Buffalo
+3135875,Offutt AFB,Offutt AFB,NE,Nebraska,cdp,FALSE,31153,Sarpy
+3135980,Ogallala,Ogallala,NE,Nebraska,city,TRUE,31101,Keith
+3136015,Ohiowa,Ohiowa,NE,Nebraska,village,TRUE,31059,Fillmore
+3137000,Omaha,Omaha,NE,Nebraska,city,TRUE,31055,Douglas
+3137105,O'Neill,O'Neill,NE,Nebraska,city,TRUE,31089,Holt
+3137140,Ong,Ong,NE,Nebraska,village,TRUE,31035,Clay
+3137210,Orchard,Orchard,NE,Nebraska,village,TRUE,31003,Antelope
+3137280,Ord,Ord,NE,Nebraska,city,TRUE,31175,Valley
+3137420,Orleans,Orleans,NE,Nebraska,village,TRUE,31083,Harlan
+3137525,Osceola,Osceola,NE,Nebraska,city,TRUE,31143,Polk
+3137560,Oshkosh,Oshkosh,NE,Nebraska,city,TRUE,31069,Garden
+3137595,Osmond,Osmond,NE,Nebraska,city,TRUE,31139,Pierce
+3137630,Otoe,Otoe,NE,Nebraska,village,TRUE,31131,Otoe
+3137735,Overland,Overland,NE,Nebraska,cdp,FALSE,31081,Hamilton
+3137770,Overton,Overton,NE,Nebraska,village,TRUE,31047,Dawson
+3137910,Oxford,Oxford,NE,Nebraska,village,TRUE,31065,Furnas
+3138085,Page,Page,NE,Nebraska,village,TRUE,31089,Holt
+3138130,Palisade,Palisade,NE,Nebraska,village,TRUE,31087,Hitchcock
+3138160,Palmer,Palmer,NE,Nebraska,village,TRUE,31121,Merrick
+3138190,Palmyra,Palmyra,NE,Nebraska,village,TRUE,31131,Otoe
+3138225,Panama,Panama,NE,Nebraska,village,TRUE,31109,Lancaster
+3138295,Papillion,Papillion,NE,Nebraska,city,TRUE,31153,Sarpy
+3138365,Parks,Parks,NE,Nebraska,cdp,FALSE,31057,Dundy
+3138575,Pawnee City,Pawnee City,NE,Nebraska,city,TRUE,31133,Pawnee
+3138610,Paxton,Paxton,NE,Nebraska,village,TRUE,31101,Keith
+3138750,Pender,Pender,NE,Nebraska,village,TRUE,31173,Thurston
+3138960,Peru,Peru,NE,Nebraska,city,TRUE,31127,Nemaha
+3138995,Petersburg,Petersburg,NE,Nebraska,village,TRUE,31011,Boone
+3139030,Phillips,Phillips,NE,Nebraska,village,TRUE,31081,Hamilton
+3139065,Pickrell,Pickrell,NE,Nebraska,village,TRUE,31067,Gage
+3139100,Pierce,Pierce,NE,Nebraska,city,TRUE,31139,Pierce
+3139135,Pilger,Pilger,NE,Nebraska,village,TRUE,31167,Stanton
+3139170,Plainview,Plainview,NE,Nebraska,city,TRUE,31139,Pierce
+3139310,Platte Center,Platte Center,NE,Nebraska,village,TRUE,31141,Platte
+3139345,Plattsmouth,Plattsmouth,NE,Nebraska,city,TRUE,31025,Cass
+3139380,Pleasant Dale,Pleasant Dale,NE,Nebraska,village,TRUE,31159,Seward
+3139450,Pleasanton,Pleasanton,NE,Nebraska,village,TRUE,31019,Buffalo
+3139590,Plymouth,Plymouth,NE,Nebraska,village,TRUE,31095,Jefferson
+3139660,Polk,Polk,NE,Nebraska,village,TRUE,31143,Polk
+3139695,Ponca,Ponca,NE,Nebraska,city,TRUE,31051,Dixon
+3139835,Poole,Poole,NE,Nebraska,cdp,FALSE,31019,Buffalo
+3139870,Potter,Potter,NE,Nebraska,village,TRUE,31033,Cheyenne
+3139975,Prague,Prague,NE,Nebraska,village,TRUE,31155,Saunders
+3140255,Prairie Home,Prairie Home,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3140325,Preston,Preston,NE,Nebraska,cdp,FALSE,31147,Richardson
+3140360,Primrose,Primrose,NE,Nebraska,village,TRUE,31011,Boone
+3140395,Princeton,Princeton,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3140430,Prosser,Prosser,NE,Nebraska,village,TRUE,31001,Adams
+3140535,Raeville,Raeville,NE,Nebraska,cdp,FALSE,31011,Boone
+3140570,Ragan,Ragan,NE,Nebraska,village,TRUE,31083,Harlan
+3140605,Ralston,Ralston,NE,Nebraska,city,TRUE,31055,Douglas
+3140675,Randolph,Randolph,NE,Nebraska,city,TRUE,31027,Cedar
+3140710,Ravenna,Ravenna,NE,Nebraska,city,TRUE,31019,Buffalo
+3140780,Raymond,Raymond,NE,Nebraska,village,TRUE,31109,Lancaster
+3140920,Red Cloud,Red Cloud,NE,Nebraska,city,TRUE,31181,Webster
+3141130,Republican City,Republican City,NE,Nebraska,village,TRUE,31083,Harlan
+3141235,Reynolds,Reynolds,NE,Nebraska,village,TRUE,31095,Jefferson
+3141340,Richfield,Richfield,NE,Nebraska,cdp,FALSE,31153,Sarpy
+3141375,Richland,Richland,NE,Nebraska,village,TRUE,31037,Colfax
+3141480,Rising City,Rising City,NE,Nebraska,village,TRUE,31023,Butler
+3141515,Riverdale,Riverdale,NE,Nebraska,village,TRUE,31019,Buffalo
+3141760,Riverton,Riverton,NE,Nebraska,village,TRUE,31061,Franklin
+3141830,Roca,Roca,NE,Nebraska,village,TRUE,31109,Lancaster
+3142075,Rockville,Rockville,NE,Nebraska,village,TRUE,31163,Sherman
+3142145,Rogers,Rogers,NE,Nebraska,village,TRUE,31037,Colfax
+3142250,Rosalie,Rosalie,NE,Nebraska,village,TRUE,31173,Thurston
+3142285,Roscoe,Roscoe,NE,Nebraska,cdp,FALSE,31101,Keith
+3142355,Roseland,Roseland,NE,Nebraska,village,TRUE,31001,Adams
+3142495,Royal,Royal,NE,Nebraska,village,TRUE,31003,Antelope
+3142670,Rulo,Rulo,NE,Nebraska,village,TRUE,31147,Richardson
+3142775,Rushville,Rushville,NE,Nebraska,city,TRUE,31161,Sheridan
+3142810,Ruskin,Ruskin,NE,Nebraska,village,TRUE,31129,Nuckolls
+3143055,St. Edward,St. Edward,NE,Nebraska,city,TRUE,31011,Boone
+3143090,St. Helena,St. Helena,NE,Nebraska,village,TRUE,31027,Cedar
+3143160,St. Libory,St. Libory,NE,Nebraska,cdp,FALSE,31093,Howard
+3143265,St. Paul,St. Paul,NE,Nebraska,city,TRUE,31093,Howard
+3143370,Salem,Salem,NE,Nebraska,village,TRUE,31147,Richardson
+3143475,Santee,Santee,NE,Nebraska,village,TRUE,31107,Knox
+3143650,Sarben,Sarben,NE,Nebraska,cdp,FALSE,31101,Keith
+3143685,Sargent,Sargent,NE,Nebraska,city,TRUE,31041,Custer
+3143755,Saronville,Saronville,NE,Nebraska,village,TRUE,31035,Clay
+3144035,Schuyler,Schuyler,NE,Nebraska,city,TRUE,31037,Colfax
+3144070,Scotia,Scotia,NE,Nebraska,village,TRUE,31077,Greeley
+3144245,Scottsbluff,Scottsbluff,NE,Nebraska,city,TRUE,31157,Scotts Bluff
+3144280,Scribner,Scribner,NE,Nebraska,city,TRUE,31053,Dodge
+3144385,Seneca,Seneca,NE,Nebraska,cdp,FALSE,31171,Thomas
+3144420,Seward,Seward,NE,Nebraska,city,TRUE,31159,Seward
+3144595,Shelby,Shelby,NE,Nebraska,village,TRUE,31143,Polk
+3144700,Shelton,Shelton,NE,Nebraska,village,TRUE,31019,Buffalo
+3145085,Shickley,Shickley,NE,Nebraska,village,TRUE,31059,Fillmore
+3145190,Sholes,Sholes,NE,Nebraska,village,TRUE,31179,Wayne
+3145225,Shubert,Shubert,NE,Nebraska,village,TRUE,31147,Richardson
+3145295,Sidney,Sidney,NE,Nebraska,city,TRUE,31033,Cheyenne
+3145400,Silver Creek,Silver Creek,NE,Nebraska,village,TRUE,31121,Merrick
+3145575,Smithfield,Smithfield,NE,Nebraska,village,TRUE,31073,Gosper
+3145610,Snyder,Snyder,NE,Nebraska,village,TRUE,31053,Dodge
+3145680,South Bend,South Bend,NE,Nebraska,village,TRUE,31025,Cass
+3146030,South Sioux City,South Sioux City,NE,Nebraska,city,TRUE,31043,Dakota
+3146135,Spalding,Spalding,NE,Nebraska,village,TRUE,31077,Greeley
+3146275,Spencer,Spencer,NE,Nebraska,village,TRUE,31015,Boyd
+3146380,Sprague,Sprague,NE,Nebraska,village,TRUE,31109,Lancaster
+3146520,Springfield,Springfield,NE,Nebraska,city,TRUE,31153,Sarpy
+3146625,Springview,Springview,NE,Nebraska,village,TRUE,31103,Keya Paha
+3146695,Stamford,Stamford,NE,Nebraska,village,TRUE,31083,Harlan
+3146800,Stanton,Stanton,NE,Nebraska,city,TRUE,31167,Stanton
+3146835,Staplehurst,Staplehurst,NE,Nebraska,village,TRUE,31159,Seward
+3146870,Stapleton,Stapleton,NE,Nebraska,village,TRUE,31113,Logan
+3147010,Steele City,Steele City,NE,Nebraska,village,TRUE,31095,Jefferson
+3147080,Steinauer,Steinauer,NE,Nebraska,village,TRUE,31133,Pawnee
+3147115,Stella,Stella,NE,Nebraska,village,TRUE,31147,Richardson
+3147150,Sterling,Sterling,NE,Nebraska,village,TRUE,31097,Johnson
+3147220,Stockham,Stockham,NE,Nebraska,village,TRUE,31081,Hamilton
+3147290,Stockville,Stockville,NE,Nebraska,village,TRUE,31063,Frontier
+3147360,Strang,Strang,NE,Nebraska,village,TRUE,31059,Fillmore
+3147395,Stratton,Stratton,NE,Nebraska,village,TRUE,31087,Hitchcock
+3147465,Stromsburg,Stromsburg,NE,Nebraska,city,TRUE,31143,Polk
+3147500,Stuart,Stuart,NE,Nebraska,village,TRUE,31089,Holt
+3147675,Sumner,Sumner,NE,Nebraska,village,TRUE,31047,Dawson
+3147745,Sunol,Sunol,NE,Nebraska,cdp,FALSE,31033,Cheyenne
+3147815,Superior,Superior,NE,Nebraska,city,TRUE,31129,Nuckolls
+3147850,Surprise,Surprise,NE,Nebraska,village,TRUE,31023,Butler
+3147920,Sutherland,Sutherland,NE,Nebraska,village,TRUE,31111,Lincoln
+3147955,Sutton,Sutton,NE,Nebraska,city,TRUE,31035,Clay
+3148060,Swanton,Swanton,NE,Nebraska,village,TRUE,31151,Saline
+3148235,Syracuse,Syracuse,NE,Nebraska,city,TRUE,31131,Otoe
+3148270,Table Rock,Table Rock,NE,Nebraska,village,TRUE,31133,Pawnee
+3148305,Talmage,Talmage,NE,Nebraska,village,TRUE,31131,Otoe
+3148340,Tamora,Tamora,NE,Nebraska,cdp,FALSE,31159,Seward
+3148410,Tarnov,Tarnov,NE,Nebraska,village,TRUE,31141,Platte
+3148445,Taylor,Taylor,NE,Nebraska,village,TRUE,31115,Loup
+3148480,Tecumseh,Tecumseh,NE,Nebraska,city,TRUE,31097,Johnson
+3148515,Tekamah,Tekamah,NE,Nebraska,city,TRUE,31021,Burt
+3148585,Terrytown,Terrytown,NE,Nebraska,city,TRUE,31157,Scotts Bluff
+3148690,Thayer,Thayer,NE,Nebraska,village,TRUE,31185,York
+3148760,Thedford,Thedford,NE,Nebraska,village,TRUE,31171,Thomas
+3148900,Thurston,Thurston,NE,Nebraska,village,TRUE,31173,Thurston
+3148935,Tilden,Tilden,NE,Nebraska,city,TRUE,31119,Madison
+3149005,Tobias,Tobias,NE,Nebraska,village,TRUE,31151,Saline
+3149145,Trenton,Trenton,NE,Nebraska,village,TRUE,31087,Hitchcock
+3149285,Trumbull,Trumbull,NE,Nebraska,village,TRUE,31035,Clay
+3149320,Tryon,Tryon,NE,Nebraska,cdp,FALSE,31117,McPherson
+3149425,Uehling,Uehling,NE,Nebraska,village,TRUE,31053,Dodge
+3149460,Ulysses,Ulysses,NE,Nebraska,village,TRUE,31023,Butler
+3149530,Unadilla,Unadilla,NE,Nebraska,village,TRUE,31131,Otoe
+3149635,Union,Union,NE,Nebraska,village,TRUE,31025,Cass
+3149880,Upland,Upland,NE,Nebraska,village,TRUE,31061,Franklin
+3149915,Utica,Utica,NE,Nebraska,village,TRUE,31159,Seward
+3149950,Valentine,Valentine,NE,Nebraska,city,TRUE,31031,Cherry
+3150020,Valley,Valley,NE,Nebraska,city,TRUE,31055,Douglas
+3150125,Valparaiso,Valparaiso,NE,Nebraska,village,TRUE,31155,Saunders
+3150230,Venango,Venango,NE,Nebraska,village,TRUE,31135,Perkins
+3150265,Venice,Venice,NE,Nebraska,cdp,FALSE,31055,Douglas
+3150335,Verdel,Verdel,NE,Nebraska,village,TRUE,31107,Knox
+3150370,Verdigre,Verdigre,NE,Nebraska,village,TRUE,31107,Knox
+3150510,Verdon,Verdon,NE,Nebraska,village,TRUE,31147,Richardson
+3150790,Virginia,Virginia,NE,Nebraska,village,TRUE,31067,Gage
+3150895,Waco,Waco,NE,Nebraska,village,TRUE,31185,York
+3150965,Wahoo,Wahoo,NE,Nebraska,city,TRUE,31155,Saunders
+3151070,Wakefield,Wakefield,NE,Nebraska,city,TRUE,31051,Dixon
+3151175,Wallace,Wallace,NE,Nebraska,village,TRUE,31111,Lincoln
+3151245,Walthill,Walthill,NE,Nebraska,village,TRUE,31173,Thurston
+3151280,Walton,Walton,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3151350,Wann,Wann,NE,Nebraska,cdp,FALSE,31155,Saunders
+3151595,Washington,Washington,NE,Nebraska,village,TRUE,31177,Washington
+3151630,Waterbury,Waterbury,NE,Nebraska,village,TRUE,31051,Dixon
+3151665,Waterloo,Waterloo,NE,Nebraska,village,TRUE,31055,Douglas
+3151700,Wauneta,Wauneta,NE,Nebraska,village,TRUE,31029,Chase
+3151735,Wausa,Wausa,NE,Nebraska,village,TRUE,31107,Knox
+3151770,Waverly,Waverly,NE,Nebraska,city,TRUE,31109,Lancaster
+3151840,Wayne,Wayne,NE,Nebraska,city,TRUE,31179,Wayne
+3152015,Weeping Water,Weeping Water,NE,Nebraska,city,TRUE,31025,Cass
+3152085,Wellfleet,Wellfleet,NE,Nebraska,village,TRUE,31111,Lincoln
+3152295,Western,Western,NE,Nebraska,village,TRUE,31151,Saline
+3152330,Westerville,Westerville,NE,Nebraska,cdp,FALSE,31041,Custer
+3152540,Weston,Weston,NE,Nebraska,village,TRUE,31155,Saunders
+3152575,West Point,West Point,NE,Nebraska,city,TRUE,31039,Cuming
+3152855,White Clay,White Clay,NE,Nebraska,cdp,FALSE,31161,Sheridan
+3152925,Whitney,Whitney,NE,Nebraska,village,TRUE,31045,Dawes
+3152960,Wilber,Wilber,NE,Nebraska,city,TRUE,31151,Saline
+3152995,Wilcox,Wilcox,NE,Nebraska,village,TRUE,31099,Kearney
+3153205,Willow Island,Willow Island,NE,Nebraska,cdp,FALSE,31047,Dawson
+3153240,Wilsonville,Wilsonville,NE,Nebraska,village,TRUE,31065,Furnas
+3153275,Winnebago,Winnebago,NE,Nebraska,village,TRUE,31173,Thurston
+3153345,Winnetoon,Winnetoon,NE,Nebraska,village,TRUE,31107,Knox
+3153380,Winside,Winside,NE,Nebraska,village,TRUE,31179,Wayne
+3153415,Winslow,Winslow,NE,Nebraska,village,TRUE,31053,Dodge
+3153450,Wisner,Wisner,NE,Nebraska,city,TRUE,31039,Cuming
+3153520,Wolbach,Wolbach,NE,Nebraska,village,TRUE,31077,Greeley
+3153555,Wood Lake,Wood Lake,NE,Nebraska,village,TRUE,31031,Cherry
+3153575,Woodland Hills,Woodland Hills,NE,Nebraska,cdp,FALSE,31131,Otoe
+3153580,Woodland Park,Woodland Park,NE,Nebraska,cdp,FALSE,31167,Stanton
+3153660,Wood River,Wood River,NE,Nebraska,city,TRUE,31079,Hall
+3153835,Wymore,Wymore,NE,Nebraska,city,TRUE,31067,Gage
+3153905,Wynot,Wynot,NE,Nebraska,village,TRUE,31027,Cedar
+3154020,Yankee Hill,Yankee Hill,NE,Nebraska,cdp,FALSE,31109,Lancaster
+3154045,York,York,NE,Nebraska,city,TRUE,31185,York
+3154115,Yutan,Yutan,NE,Nebraska,city,TRUE,31155,Saunders
+3101503197,Basin,Basin,NE,Nebraska,township,FALSE,31015,Boyd
+3101506435,Bristow,Bristow,NE,Nebraska,township,FALSE,31015,Boyd
+3101507380,Bush,Bush,NE,Nebraska,township,FALSE,31015,Boyd
+3101507520,Butte,Butte,NE,Nebraska,township,FALSE,31015,Boyd
+3101529785,Lynch,Lynch,NE,Nebraska,township,FALSE,31015,Boyd
+3101529995,McCulley,McCulley,NE,Nebraska,township,FALSE,31015,Boyd
+3101532935,Morton,Morton,NE,Nebraska,township,FALSE,31015,Boyd
+3101533215,Mullen,Mullen,NE,Nebraska,township,FALSE,31015,Boyd
+3101546310,Spencer,Spencer,NE,Nebraska,township,FALSE,31015,Boyd
+3102103845,Bell Creek,Bell Creek,NE,Nebraska,township,FALSE,31021,Burt
+3102116200,Everett,Everett,NE,Nebraska,township,FALSE,31021,Burt
+3102128595,Logan,Logan,NE,Nebraska,township,FALSE,31021,Burt
+3102135525,Oakland,Oakland,NE,Nebraska,township,FALSE,31021,Burt
+3102140500,Quinnebaugh,Quinnebaugh,NE,Nebraska,township,FALSE,31021,Burt
+3102145330,Silver Creek,Silver Creek,NE,Nebraska,township,FALSE,31021,Burt
+3102147570,Summit,Summit,NE,Nebraska,township,FALSE,31021,Burt
+3102300765,Alexis,Alexis,NE,Nebraska,township,FALSE,31023,Butler
+3102305805,Bone Creek,Bone Creek,NE,Nebraska,township,FALSE,31023,Butler
+3102308290,Center,Center,NE,Nebraska,township,FALSE,31023,Butler
+3102317460,Franklin,Franklin,NE,Nebraska,township,FALSE,31023,Butler
+3102328280,Linwood,Linwood,NE,Nebraska,township,FALSE,31023,Butler
+3102335280,Oak Creek,Oak Creek,NE,Nebraska,township,FALSE,31023,Butler
+3102336120,Olive,Olive,NE,Nebraska,township,FALSE,31023,Butler
+3102339240,Platte,Platte,NE,Nebraska,township,FALSE,31023,Butler
+3102339555,Plum Creek,Plum Creek,NE,Nebraska,township,FALSE,31023,Butler
+3102340815,Read,Read,NE,Nebraska,township,FALSE,31023,Butler
+3102340850,Reading,Reading,NE,Nebraska,township,FALSE,31023,Butler
+3102341250,Richardson,Richardson,NE,Nebraska,township,FALSE,31023,Butler
+3102343860,Savannah,Savannah,NE,Nebraska,township,FALSE,31023,Butler
+3102345540,Skull Creek,Skull Creek,NE,Nebraska,township,FALSE,31023,Butler
+3102347605,Summit,Summit,NE,Nebraska,township,FALSE,31023,Butler
+3102349495,Ulysses,Ulysses,NE,Nebraska,township,FALSE,31023,Butler
+3102349600,Union,Union,NE,Nebraska,township,FALSE,31023,Butler
+3103514485,Edgar,Edgar,NE,Nebraska,township,FALSE,31035,Clay
+3103514660,Eldorado,Eldorado,NE,Nebraska,township,FALSE,31035,Clay
+3103516480,Fairfield,Fairfield,NE,Nebraska,township,FALSE,31035,Clay
+3103519105,Glenvil,Glenvil,NE,Nebraska,township,FALSE,31035,Clay
+3103521380,Harvard,Harvard,NE,Nebraska,township,FALSE,31035,Clay
+3103524040,Inland,Inland,NE,Nebraska,township,FALSE,31035,Clay
+3103526525,Leicester,Leicester,NE,Nebraska,township,FALSE,31035,Clay
+3103526840,Lewis,Lewis,NE,Nebraska,township,FALSE,31035,Clay
+3103528630,Logan,Logan,NE,Nebraska,township,FALSE,31035,Clay
+3103528980,Lone Tree,Lone Tree,NE,Nebraska,township,FALSE,31035,Clay
+3103529820,Lynn,Lynn,NE,Nebraska,township,FALSE,31035,Clay
+3103530765,Marshall,Marshall,NE,Nebraska,township,FALSE,31035,Clay
+3103544000,School Creek,School Creek,NE,Nebraska,township,FALSE,31035,Clay
+3103544770,Sheridan,Sheridan,NE,Nebraska,township,FALSE,31035,Clay
+3103546590,Spring Ranch,Spring Ranch,NE,Nebraska,township,FALSE,31035,Clay
+3103547990,Sutton,Sutton,NE,Nebraska,township,FALSE,31035,Clay
+3103903022,Bancroft,Bancroft,NE,Nebraska,township,FALSE,31039,Cuming
+3103903670,Beemer,Beemer,NE,Nebraska,township,FALSE,31039,Cuming
+3103905063,Bismark,Bismark,NE,Nebraska,township,FALSE,31039,Cuming
+3103905280,Blaine,Blaine,NE,Nebraska,township,FALSE,31039,Cuming
+3103909515,Cleveland,Cleveland,NE,Nebraska,township,FALSE,31039,Cuming
+3103911685,Cuming,Cuming,NE,Nebraska,township,FALSE,31039,Cuming
+3103915010,Elkhorn,Elkhorn,NE,Nebraska,township,FALSE,31039,Cuming
+3103918125,Garfield,Garfield,NE,Nebraska,township,FALSE,31039,Cuming
+3103919735,Grant,Grant,NE,Nebraska,township,FALSE,31039,Cuming
+3103927190,Lincoln,Lincoln,NE,Nebraska,township,FALSE,31039,Cuming
+3103928665,Logan,Logan,NE,Nebraska,township,FALSE,31039,Cuming
+3103932690,Monterey,Monterey,NE,Nebraska,township,FALSE,31039,Cuming
+3103933845,Neligh,Neligh,NE,Nebraska,township,FALSE,31039,Cuming
+3103942985,St. Charles,St. Charles,NE,Nebraska,township,FALSE,31039,Cuming
+3103944910,Sherman,Sherman,NE,Nebraska,township,FALSE,31039,Cuming
+3103953485,Wisner,Wisner,NE,Nebraska,township,FALSE,31039,Cuming
+3104100835,Algernon,Algernon,NE,Nebraska,township,FALSE,31041,Custer
+3104101570,Ansley,Ansley,NE,Nebraska,township,FALSE,31041,Custer
+3104102130,Arnold,Arnold,NE,Nebraska,township,FALSE,31041,Custer
+3104104685,Berwyn,Berwyn,NE,Nebraska,township,FALSE,31041,Custer
+3104106645,Broken Bow,Broken Bow,NE,Nebraska,township,FALSE,31041,Custer
+3104109620,Cliff,Cliff,NE,Nebraska,township,FALSE,31041,Custer
+3104110215,Comstock,Comstock,NE,Nebraska,township,FALSE,31041,Custer
+3104110530,Corner,Corner,NE,Nebraska,township,FALSE,31041,Custer
+3104111930,Custer,Custer,NE,Nebraska,township,FALSE,31041,Custer
+3104112630,Delight,Delight,NE,Nebraska,township,FALSE,31041,Custer
+3104113575,Douglas Grove,Douglas Grove,NE,Nebraska,township,FALSE,31041,Custer
+3104114170,East Custer,East Custer,NE,Nebraska,township,FALSE,31041,Custer
+3104114835,Elim,Elim,NE,Nebraska,township,FALSE,31041,Custer
+3104114940,Elk Creek,Elk Creek,NE,Nebraska,township,FALSE,31041,Custer
+3104118160,Garfield,Garfield,NE,Nebraska,township,FALSE,31041,Custer
+3104119770,Grant,Grant,NE,Nebraska,township,FALSE,31041,Custer
+3104121590,Hayes,Hayes,NE,Nebraska,township,FALSE,31041,Custer
+3104125370,Kilfoil,Kilfoil,NE,Nebraska,township,FALSE,31041,Custer
+3104127120,Lillian,Lillian,NE,Nebraska,township,FALSE,31041,Custer
+3104129365,Loup,Loup,NE,Nebraska,township,FALSE,31041,Custer
+3104132025,Milburn,Milburn,NE,Nebraska,township,FALSE,31041,Custer
+3104133495,Myrtle,Myrtle,NE,Nebraska,township,FALSE,31041,Custer
+3104142880,Ryno,Ryno,NE,Nebraska,township,FALSE,31041,Custer
+3104143720,Sargent,Sargent,NE,Nebraska,township,FALSE,31041,Custer
+3104146450,Spring Creek,Spring Creek,NE,Nebraska,township,FALSE,31041,Custer
+3104149180,Triumph,Triumph,NE,Nebraska,township,FALSE,31041,Custer
+3104150685,Victoria,Victoria,NE,Nebraska,township,FALSE,31041,Custer
+3104151805,Wayne,Wayne,NE,Nebraska,township,FALSE,31041,Custer
+3104152365,Westerville,Westerville,NE,Nebraska,township,FALSE,31041,Custer
+3104152715,West Union,West Union,NE,Nebraska,township,FALSE,31041,Custer
+3104153625,Wood River,Wood River,NE,Nebraska,township,FALSE,31041,Custer
+3105109130,Clark,Clark,NE,Nebraska,township,FALSE,31051,Dixon
+3105110285,Concord,Concord,NE,Nebraska,township,FALSE,31051,Dixon
+3105111965,Daily,Daily,NE,Nebraska,township,FALSE,31051,Dixon
+3105115745,Emerson,Emerson,NE,Nebraska,township,FALSE,31051,Dixon
+3105117915,Galena,Galena,NE,Nebraska,township,FALSE,31051,Dixon
+3105122955,Hooker,Hooker,NE,Nebraska,township,FALSE,31051,Dixon
+3105128700,Logan,Logan,NE,Nebraska,township,FALSE,31051,Dixon
+3105134125,Newcastle,Newcastle,NE,Nebraska,township,FALSE,31051,Dixon
+3105137665,Ottercreek,Ottercreek,NE,Nebraska,township,FALSE,31051,Dixon
+3105139730,Ponca,Ponca,NE,Nebraska,township,FALSE,31051,Dixon
+3105145365,Silvercreek,Silvercreek,NE,Nebraska,township,FALSE,31051,Dixon
+3105146415,Springbank,Springbank,NE,Nebraska,township,FALSE,31051,Dixon
+3105151105,Wakefield,Wakefield,NE,Nebraska,township,FALSE,31051,Dixon
+3105310775,Cotterell,Cotterell,NE,Nebraska,township,FALSE,31053,Dodge
+3105311720,Cuming,Cuming,NE,Nebraska,township,FALSE,31053,Dodge
+3105315045,Elkhorn,Elkhorn,NE,Nebraska,township,FALSE,31053,Dodge
+3105316235,Everett,Everett,NE,Nebraska,township,FALSE,31053,Dodge
+3105323060,Hooper,Hooper,NE,Nebraska,township,FALSE,31053,Dodge
+3105328735,Logan,Logan,NE,Nebraska,township,FALSE,31053,Dodge
+3105330450,Maple,Maple,NE,Nebraska,township,FALSE,31053,Dodge
+3105334335,Nickerson,Nickerson,NE,Nebraska,township,FALSE,31053,Dodge
+3105338645,Pebble,Pebble,NE,Nebraska,township,FALSE,31053,Dodge
+3105339275,Platte,Platte,NE,Nebraska,township,FALSE,31053,Dodge
+3105339485,Pleasant Valley,Pleasant Valley,NE,Nebraska,township,FALSE,31053,Dodge
+3105341410,Ridgeley,Ridgeley,NE,Nebraska,township,FALSE,31053,Dodge
+3105349670,Union,Union,NE,Nebraska,township,FALSE,31053,Dodge
+3105351910,Webster,Webster,NE,Nebraska,township,FALSE,31053,Dodge
+3105903915,Belle Prairie,Belle Prairie,NE,Nebraska,township,FALSE,31059,Fillmore
+3105904335,Bennett,Bennett,NE,Nebraska,township,FALSE,31059,Fillmore
+3105908955,Chelsea,Chelsea,NE,Nebraska,township,FALSE,31059,Fillmore
+3105916395,Exeter-Fairmont Consolidated,Exeter-Fairmont Consolidated,NE,Nebraska,township,FALSE,31059,Fillmore
+3105917495,Franklin,Franklin,NE,Nebraska,township,FALSE,31059,Fillmore
+3105918965,Glengary,Glengary,NE,Nebraska,township,FALSE,31059,Fillmore
+3105919490,Grafton,Grafton,NE,Nebraska,township,FALSE,31059,Fillmore
+3105920715,Hamilton,Hamilton,NE,Nebraska,township,FALSE,31059,Fillmore
+3105926945,Liberty,Liberty,NE,Nebraska,township,FALSE,31059,Fillmore
+3105930205,Madison,Madison,NE,Nebraska,township,FALSE,31059,Fillmore
+3105932515,Momence,Momence,NE,Nebraska,township,FALSE,31059,Fillmore
+3105946765,Stanton,Stanton,NE,Nebraska,township,FALSE,31059,Fillmore
+3105952190,West Blue,West Blue,NE,Nebraska,township,FALSE,31059,Fillmore
+3106101605,Antelope,Antelope,NE,Nebraska,township,FALSE,31061,Franklin
+3106102270,Ash Grove,Ash Grove,NE,Nebraska,township,FALSE,31061,Franklin
+3106114145,East Bloomington,East Bloomington,NE,Nebraska,township,FALSE,31061,Franklin
+3106119805,Grant,Grant,NE,Nebraska,township,FALSE,31061,Franklin
+3106127225,Lincoln,Lincoln,NE,Nebraska,township,FALSE,31061,Franklin
+3106130135,Macon,Macon,NE,Nebraska,township,FALSE,31061,Franklin
+3106130625,Marion,Marion,NE,Nebraska,township,FALSE,31061,Franklin
+3106134790,North Franklin,North Franklin,NE,Nebraska,township,FALSE,31061,Franklin
+3106143335,Salem,Salem,NE,Nebraska,township,FALSE,31061,Franklin
+3106149355,Turkey Creek,Turkey Creek,NE,Nebraska,township,FALSE,31061,Franklin
+3106151420,Washington,Washington,NE,Nebraska,township,FALSE,31061,Franklin
+3106700275,Adams,Adams,NE,Nebraska,township,FALSE,31067,Gage
+3106703110,Barneston,Barneston,NE,Nebraska,township,FALSE,31067,Gage
+3106705420,Blakely,Blakely,NE,Nebraska,township,FALSE,31067,Gage
+3106705682,Blue Springs-Wymore,Blue Springs-Wymore,NE,Nebraska,township,FALSE,31067,Gage
+3106709305,Clatonia,Clatonia,NE,Nebraska,township,FALSE,31067,Gage
+3106715290,Elm,Elm,NE,Nebraska,township,FALSE,31067,Gage
+3106716865,Filley,Filley,NE,Nebraska,township,FALSE,31067,Gage
+3106719175,Glenwood,Glenwood,NE,Nebraska,township,FALSE,31067,Gage
+3106719840,Grant,Grant,NE,Nebraska,township,FALSE,31067,Gage
+3106720890,Hanover,Hanover,NE,Nebraska,township,FALSE,31067,Gage
+3106722395,Highland,Highland,NE,Nebraska,township,FALSE,31067,Gage
+3106722850,Holt,Holt,NE,Nebraska,township,FALSE,31067,Gage
+3106722990,Hooker,Hooker,NE,Nebraska,township,FALSE,31067,Gage
+3106724250,Island Grove,Island Grove,NE,Nebraska,township,FALSE,31067,Gage
+3106727015,Liberty,Liberty,NE,Nebraska,township,FALSE,31067,Gage
+3106727260,Lincoln,Lincoln,NE,Nebraska,township,FALSE,31067,Gage
+3106728805,Logan,Logan,NE,Nebraska,township,FALSE,31067,Gage
+3106731920,Midland,Midland,NE,Nebraska,township,FALSE,31067,Gage
+3106733915,Nemaha,Nemaha,NE,Nebraska,township,FALSE,31067,Gage
+3106737980,Paddock,Paddock,NE,Nebraska,township,FALSE,31067,Gage
+3106741620,Riverside,Riverside,NE,Nebraska,township,FALSE,31067,Gage
+3106742040,Rockford,Rockford,NE,Nebraska,township,FALSE,31067,Gage
+3106744945,Sherman,Sherman,NE,Nebraska,township,FALSE,31067,Gage
+3106745260,Sicily,Sicily,NE,Nebraska,township,FALSE,31067,Gage
+3108901675,Antelope,Antelope,NE,Nebraska,township,FALSE,31089,Holt
+3108902585,Atkinson,Atkinson,NE,Nebraska,township,FALSE,31089,Holt
+3108903880,Belle,Belle,NE,Nebraska,township,FALSE,31089,Holt
+3108908710,Chambers,Chambers,NE,Nebraska,township,FALSE,31089,Holt
+3108909550,Cleveland,Cleveland,NE,Nebraska,township,FALSE,31089,Holt
+3108909830,Coleman,Coleman,NE,Nebraska,township,FALSE,31089,Holt
+3108910320,Conley,Conley,NE,Nebraska,township,FALSE,31089,Holt
+3108912700,Deloit,Deloit,NE,Nebraska,township,FALSE,31089,Holt
+3108914030,Dustin,Dustin,NE,Nebraska,township,FALSE,31089,Holt
+3108915850,Emmet,Emmet,NE,Nebraska,township,FALSE,31089,Holt
+3108916305,Ewing,Ewing,NE,Nebraska,township,FALSE,31089,Holt
+3108916620,Fairview,Fairview,NE,Nebraska,township,FALSE,31089,Holt
+3108917390,Francis,Francis,NE,Nebraska,township,FALSE,31089,Holt
+3108919280,Golden,Golden,NE,Nebraska,township,FALSE,31089,Holt
+3108919980,Grattan,Grattan,NE,Nebraska,township,FALSE,31089,Holt
+3108920155,Green Valley,Green Valley,NE,Nebraska,township,FALSE,31089,Holt
+3108922885,Holt Creek,Holt Creek,NE,Nebraska,township,FALSE,31089,Holt
+3108924110,Inman,Inman,NE,Nebraska,township,FALSE,31089,Holt
+3108924145,Iowa,Iowa,NE,Nebraska,township,FALSE,31089,Holt
+3108924810,Josie,Josie,NE,Nebraska,township,FALSE,31089,Holt
+3108925965,Lake,Lake,NE,Nebraska,township,FALSE,31089,Holt
+3108929890,McClure,McClure,NE,Nebraska,township,FALSE,31089,Holt
+3108938015,Paddock,Paddock,NE,Nebraska,township,FALSE,31089,Holt
+3108939520,Pleasant View,Pleasant View,NE,Nebraska,township,FALSE,31089,Holt
+3108941935,Rock Falls,Rock Falls,NE,Nebraska,township,FALSE,31089,Holt
+3108943440,Sand Creek,Sand Creek,NE,Nebraska,township,FALSE,31089,Holt
+3108943615,Saratoga,Saratoga,NE,Nebraska,township,FALSE,31089,Holt
+3108944175,Scott,Scott,NE,Nebraska,township,FALSE,31089,Holt
+3108944525,Shamrock,Shamrock,NE,Nebraska,township,FALSE,31089,Holt
+3108944805,Sheridan,Sheridan,NE,Nebraska,township,FALSE,31089,Holt
+3108945120,Shields,Shields,NE,Nebraska,township,FALSE,31089,Holt
+3108946975,Steel Creek,Steel Creek,NE,Nebraska,township,FALSE,31089,Holt
+3108947535,Stuart,Stuart,NE,Nebraska,township,FALSE,31089,Holt
+3108948025,Swan,Swan,NE,Nebraska,township,FALSE,31089,Holt
+3108950475,Verdigris,Verdigris,NE,Nebraska,township,FALSE,31089,Holt
+3108953170,Willowdale,Willowdale,NE,Nebraska,township,FALSE,31089,Holt
+3108953940,Wyoming,Wyoming,NE,Nebraska,township,FALSE,31089,Holt
+3110700310,Addison,Addison,NE,Nebraska,township,FALSE,31107,Knox
+3110705735,Bohemia,Bohemia,NE,Nebraska,township,FALSE,31107,Knox
+3110708465,Central,Central,NE,Nebraska,township,FALSE,31107,Knox
+3110709585,Cleveland,Cleveland,NE,Nebraska,township,FALSE,31107,Knox
+3110710075,Columbia,Columbia,NE,Nebraska,township,FALSE,31107,Knox
+3110711265,Creighton,Creighton,NE,Nebraska,township,FALSE,31107,Knox
+3110713330,Dolphin,Dolphin,NE,Nebraska,township,FALSE,31107,Knox
+3110713645,Dowling,Dowling,NE,Nebraska,township,FALSE,31107,Knox
+3110714205,Eastern,Eastern,NE,Nebraska,township,FALSE,31107,Knox
+3110717425,Frankfort,Frankfort,NE,Nebraska,township,FALSE,31107,Knox
+3110721170,Harrison,Harrison,NE,Nebraska,township,FALSE,31107,Knox
+3110722255,Herrick,Herrick,NE,Nebraska,township,FALSE,31107,Knox
+3110722465,Hill,Hill,NE,Nebraska,township,FALSE,31107,Knox
+3110724600,Jefferson,Jefferson,NE,Nebraska,township,FALSE,31107,Knox
+3110727330,Lincoln,Lincoln,NE,Nebraska,township,FALSE,31107,Knox
+3110728875,Logan,Logan,NE,Nebraska,township,FALSE,31107,Knox
+3110732165,Miller,Miller,NE,Nebraska,township,FALSE,31107,Knox
+3110732970,Morton,Morton,NE,Nebraska,township,FALSE,31107,Knox
+3110734405,Niobrara,Niobrara,NE,Nebraska,township,FALSE,31107,Knox
+3110734765,North Frankfort,North Frankfort,NE,Nebraska,township,FALSE,31107,Knox
+3110738855,Peoria,Peoria,NE,Nebraska,township,FALSE,31107,Knox
+3110740745,Raymond,Raymond,NE,Nebraska,township,FALSE,31107,Knox
+3110746100,Spade,Spade,NE,Nebraska,township,FALSE,31107,Knox
+3110746240,Sparta,Sparta,NE,Nebraska,township,FALSE,31107,Knox
+3110749740,Union,Union,NE,Nebraska,township,FALSE,31107,Knox
+3110750055,Valley,Valley,NE,Nebraska,township,FALSE,31107,Knox
+3110750405,Verdigre,Verdigre,NE,Nebraska,township,FALSE,31107,Knox
+3110751210,Walnut Grove,Walnut Grove,NE,Nebraska,township,FALSE,31107,Knox
+3110751525,Washington,Washington,NE,Nebraska,township,FALSE,31107,Knox
+3110752260,Western,Western,NE,Nebraska,township,FALSE,31107,Knox
+3112108500,Central,Central,NE,Nebraska,township,FALSE,31121,Merrick
+3112108815,Chapman,Chapman,NE,Nebraska,township,FALSE,31121,Merrick
+3112109235,Clarksville,Clarksville,NE,Nebraska,township,FALSE,31121,Merrick
+3112129015,Lone Tree,Lone Tree,NE,Nebraska,township,FALSE,31121,Merrick
+3112129400,Loup,Loup,NE,Nebraska,township,FALSE,31121,Merrick
+3112131360,Mead,Mead,NE,Nebraska,township,FALSE,31121,Merrick
+3112131955,Midland,Midland,NE,Nebraska,township,FALSE,31121,Merrick
+3112140150,Prairie Creek,Prairie Creek,NE,Nebraska,township,FALSE,31121,Merrick
+3112140272,Prairie Island,Prairie Island,NE,Nebraska,township,FALSE,31121,Merrick
+3112145435,Silver Creek,Silver Creek,NE,Nebraska,township,FALSE,31121,Merrick
+3112150720,Vieregg,Vieregg,NE,Nebraska,township,FALSE,31121,Merrick
+3112503460,Beaver,Beaver,NE,Nebraska,township,FALSE,31125,Nance
+3112508115,Cedar,Cedar,NE,Nebraska,township,FALSE,31125,Nance
+3112510845,Cottonwood,Cottonwood,NE,Nebraska,township,FALSE,31125,Nance
+3112510915,Council Creek,Council Creek,NE,Nebraska,township,FALSE,31125,Nance
+3112514240,East Newman,East Newman,NE,Nebraska,township,FALSE,31125,Nance
+3112517845,Fullerton,Fullerton,NE,Nebraska,township,FALSE,31125,Nance
+3112518510,Genoa,Genoa,NE,Nebraska,township,FALSE,31125,Nance
+3112529540,Loup Ferry,Loup Ferry,NE,Nebraska,township,FALSE,31125,Nance
+3112540185,Prairie Creek,Prairie Creek,NE,Nebraska,township,FALSE,31125,Nance
+3112545715,South Branch,South Branch,NE,Nebraska,township,FALSE,31125,Nance
+3112548970,Timber Creek,Timber Creek,NE,Nebraska,township,FALSE,31125,Nance
+3112552470,West Newman,West Newman,NE,Nebraska,township,FALSE,31125,Nance
+3114105070,Bismark,Bismark,NE,Nebraska,township,FALSE,31141,Platte
+3114107275,Burrows,Burrows,NE,Nebraska,township,FALSE,31141,Platte
+3114107450,Butler,Butler,NE,Nebraska,township,FALSE,31141,Platte
+3114110145,Columbus,Columbus,NE,Nebraska,township,FALSE,31141,Platte
+3114111335,Creston,Creston,NE,Nebraska,township,FALSE,31141,Platte
+3114119630,Grand Prairie,Grand Prairie,NE,Nebraska,township,FALSE,31141,Platte
+3114119945,Granville,Granville,NE,Nebraska,township,FALSE,31141,Platte
+3114123515,Humphrey,Humphrey,NE,Nebraska,township,FALSE,31141,Platte
+3114124775,Joliet,Joliet,NE,Nebraska,township,FALSE,31141,Platte
+3114129225,Lost Creek,Lost Creek,NE,Nebraska,township,FALSE,31141,Platte
+3114132620,Monroe,Monroe,NE,Nebraska,township,FALSE,31141,Platte
+3114135630,Oconee,Oconee,NE,Nebraska,township,FALSE,31141,Platte
+3114142950,St. Bernard,St. Bernard,NE,Nebraska,township,FALSE,31141,Platte
+3114144665,Shell Creek,Shell Creek,NE,Nebraska,township,FALSE,31141,Platte
+3114145015,Sherman,Sherman,NE,Nebraska,township,FALSE,31141,Platte
+3114151140,Walker,Walker,NE,Nebraska,township,FALSE,31141,Platte
+3114153730,Woodville,Woodville,NE,Nebraska,township,FALSE,31141,Platte
+3115502340,Ashland,Ashland,NE,Nebraska,township,FALSE,31155,Saunders
+3115505770,Bohemia,Bohemia,NE,Nebraska,township,FALSE,31155,Saunders
+3115508430,Center,Center,NE,Nebraska,township,FALSE,31155,Saunders
+3115508850,Chapman,Chapman,NE,Nebraska,township,FALSE,31155,Saunders
+3115509060,Chester,Chester,NE,Nebraska,township,FALSE,31155,Saunders
+3115509410,Clear Creek,Clear Creek,NE,Nebraska,township,FALSE,31155,Saunders
+3115513540,Douglas,Douglas,NE,Nebraska,township,FALSE,31155,Saunders
+3115514870,Elk,Elk,NE,Nebraska,township,FALSE,31155,Saunders
+3115520085,Green,Green,NE,Nebraska,township,FALSE,31155,Saunders
+3115526665,Leshara,Leshara,NE,Nebraska,township,FALSE,31155,Saunders
+3115530555,Marble,Marble,NE,Nebraska,township,FALSE,31155,Saunders
+3115530590,Marietta,Marietta,NE,Nebraska,township,FALSE,31155,Saunders
+3115530695,Mariposa,Mariposa,NE,Nebraska,township,FALSE,31155,Saunders
+3115532900,Morse Bluff,Morse Bluff,NE,Nebraska,township,FALSE,31155,Saunders
+3115534195,Newman,Newman,NE,Nebraska,township,FALSE,31155,Saunders
+3115534755,North Cedar,North Cedar,NE,Nebraska,township,FALSE,31155,Saunders
+3115535315,Oak Creek,Oak Creek,NE,Nebraska,township,FALSE,31155,Saunders
+3115539625,Pohocco,Pohocco,NE,Nebraska,township,FALSE,31155,Saunders
+3115541392,Richland,Richland,NE,Nebraska,township,FALSE,31155,Saunders
+3115545750,South Cedar,South Cedar,NE,Nebraska,township,FALSE,31155,Saunders
+3115547255,Stocking,Stocking,NE,Nebraska,township,FALSE,31155,Saunders
+3115549810,Union,Union,NE,Nebraska,township,FALSE,31155,Saunders
+3115551000,Wahoo,Wahoo,NE,Nebraska,township,FALSE,31155,Saunders
+3117301377,Anderson,Anderson,NE,Nebraska,township,FALSE,31173,Thurston
+3117305122,Blackbird,Blackbird,NE,Nebraska,township,FALSE,31173,Thurston
+3117306907,Bryan,Bryan,NE,Nebraska,township,FALSE,31173,Thurston
+3117312402,Dawes,Dawes,NE,Nebraska,township,FALSE,31173,Thurston
+3117317022,Flournoy,Flournoy,NE,Nebraska,township,FALSE,31173,Thurston
+3117331832,Merry,Merry,NE,Nebraska,township,FALSE,31173,Thurston
+3117337017,Omaha,Omaha,NE,Nebraska,township,FALSE,31173,Thurston
+3117338767,Pender,Pender,NE,Nebraska,township,FALSE,31173,Thurston
+3117338907,Perry,Perry,NE,Nebraska,township,FALSE,31173,Thurston
+3117348672,Thayer,Thayer,NE,Nebraska,township,FALSE,31173,Thurston
+3117353295,Winnebago,Winnebago,NE,Nebraska,township,FALSE,31173,Thurston
+3117501885,Arcadia,Arcadia,NE,Nebraska,township,FALSE,31175,Valley
+3117534860,North Loup,North Loup,NE,Nebraska,township,FALSE,31175,Valley
+3117537315,Ord,Ord,NE,Nebraska,township,FALSE,31175,Valley
+3117749125,Township 1,Township 1,NE,Nebraska,township,FALSE,31177,Washington
+3117749126,Township 2,Township 2,NE,Nebraska,township,FALSE,31177,Washington
+3117749129,Township 5,Township 5,NE,Nebraska,township,FALSE,31177,Washington
+3117749130,Township 6,Township 6,NE,Nebraska,township,FALSE,31177,Washington
+3117749131,Township 7,Township 7,NE,Nebraska,township,FALSE,31177,Washington

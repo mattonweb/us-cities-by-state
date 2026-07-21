@@ -1,0 +1,293 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+7200186,Aceitunas,Aceitunas,PR,Puerto Rico,comunidad,FALSE,72099,Moca
+7200358,Adjuntas,Adjuntas,PR,Puerto Rico,zona_urbana,FALSE,72001,Adjuntas
+7200616,Aguada,Aguada,PR,Puerto Rico,zona_urbana,FALSE,72003,Aguada
+7200745,Aguadilla,Aguadilla,PR,Puerto Rico,zona_urbana,FALSE,72005,Aguadilla
+7200874,Aguas Buenas,Aguas Buenas,PR,Puerto Rico,zona_urbana,FALSE,72007,Aguas Buenas
+7201003,Aguas Claras,Aguas Claras,PR,Puerto Rico,comunidad,FALSE,72037,Ceiba
+7201089,Aguilita,Aguilita,PR,Puerto Rico,comunidad,FALSE,72075,Juana Díaz
+7201218,Aibonito,Aibonito,PR,Puerto Rico,zona_urbana,FALSE,72009,Aibonito
+7201863,Alianza,Alianza,PR,Puerto Rico,comunidad,FALSE,72027,Camuy
+7202680,Añasco,Anasco,PR,Puerto Rico,zona_urbana,FALSE,72011,Añasco
+7203024,Animas,Animas,PR,Puerto Rico,comunidad,FALSE,72013,Arecibo
+7203174,Anon Raices,Anon Raices,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7203196,Antón Ruíz,Anton Ruiz,PR,Puerto Rico,comunidad,FALSE,72069,Humacao
+7203368,Arecibo,Arecibo,PR,Puerto Rico,zona_urbana,FALSE,72013,Arecibo
+7203927,Arroyo,Arroyo,PR,Puerto Rico,zona_urbana,FALSE,72015,Arroyo
+7204620,Bairoa La Veinticinco,Bairoa La Veinticinco,PR,Puerto Rico,comunidad,FALSE,72025,Caguas
+7204658,Bajadero,Bajadero,PR,Puerto Rico,comunidad,FALSE,72013,Arecibo
+7204701,Bajandas,Bajandas,PR,Puerto Rico,comunidad,FALSE,72069,Humacao
+7205217,Barahona,Barahona,PR,Puerto Rico,comunidad,FALSE,72101,Morovis
+7205346,Barceloneta,Barceloneta,PR,Puerto Rico,zona_urbana,FALSE,72017,Barceloneta
+7205690,Barranquitas,Barranquitas,PR,Puerto Rico,zona_urbana,FALSE,72019,Barranquitas
+7206421,Bartolo,Bartolo,PR,Puerto Rico,comunidad,FALSE,72119,Río Grande
+7206593,Bayamón,Bayamon,PR,Puerto Rico,zona_urbana,FALSE,72021,Bayamón
+7206679,Bayamón,Bayamon,PR,Puerto Rico,comunidad,FALSE,72041,Cidra
+7207496,Benítez,Benitez,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7207668,Betances,Betances,PR,Puerto Rico,comunidad,FALSE,72023,Cabo Rojo
+7207969,Boquerón,Boqueron,PR,Puerto Rico,comunidad,FALSE,72023,Cabo Rojo
+7208099,Boquerón,Boqueron,PR,Puerto Rico,comunidad,FALSE,72085,Las Piedras
+7208700,Breñas,Brenas,PR,Puerto Rico,comunidad,FALSE,72143,Vega Alta
+7208722,Brisas del Campanero,Brisas del Campanero,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7209087,Buena Vista,Buena Vista,PR,Puerto Rico,comunidad,FALSE,72015,Arroyo
+7209250,Buena Vista,Buena Vista,PR,Puerto Rico,comunidad,FALSE,72069,Humacao
+7209603,Búfalo,Bufalo,PR,Puerto Rico,comunidad,FALSE,72017,Barceloneta
+7209689,Cabán,Caban,PR,Puerto Rico,comunidad,FALSE,72005,Aguadilla
+7209861,Cabo Rojo,Cabo Rojo,PR,Puerto Rico,zona_urbana,FALSE,72023,Cabo Rojo
+7210048,Cacao,Cacao,PR,Puerto Rico,comunidad,FALSE,72115,Quebradillas
+7210334,Caguas,Caguas,PR,Puerto Rico,zona_urbana,FALSE,72025,Caguas
+7211151,Calzada,Calzada,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7211345,Cambalache,Cambalache,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7211581,Campanilla,Campanilla,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7211597,Campanillas,Campanillas,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7211710,Campo Rico,Campo Rico,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7211925,Camuy,Camuy,PR,Puerto Rico,zona_urbana,FALSE,72027,Camuy
+7212441,Candelaria,Candelaria,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7212560,Candelaria Arenas,Candelaria Arenas,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7212568,Candelero Abajo,Candelero Abajo,PR,Puerto Rico,comunidad,FALSE,72069,Humacao
+7212613,Candelero Arriba,Candelero Arriba,PR,Puerto Rico,comunidad,FALSE,72069,Humacao
+7212806,Caño Martin Peña,Cano Martin Pena,PR,Puerto Rico,comunidad,FALSE,72127,San Juan
+7212828,Canóvanas,Canovanas,PR,Puerto Rico,zona_urbana,FALSE,72029,Canóvanas
+7213065,Canovanillas,Canovanillas,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7213925,Capitanejo,Capitanejo,PR,Puerto Rico,comunidad,FALSE,72075,Juana Díaz
+7214290,Carolina,Carolina,PR,Puerto Rico,zona_urbana,FALSE,72031,Carolina
+7214634,Carrizales,Carrizales,PR,Puerto Rico,comunidad,FALSE,72065,Hatillo
+7215193,Cataño,Catano,PR,Puerto Rico,zona_urbana,FALSE,72033,Cataño
+7215494,Cayey,Cayey,PR,Puerto Rico,zona_urbana,FALSE,72035,Cayey
+7215623,Cayuco,Cayuco,PR,Puerto Rico,comunidad,FALSE,72141,Utuado
+7215924,Ceiba,Ceiba,PR,Puerto Rico,zona_urbana,FALSE,72037,Ceiba
+7216139,Ceiba,Ceiba,PR,Puerto Rico,comunidad,FALSE,72143,Vega Alta
+7216440,Celada,Celada,PR,Puerto Rico,comunidad,FALSE,72063,Gurabo
+7216526,Central Aguirre,Central Aguirre,PR,Puerto Rico,comunidad,FALSE,72123,Salinas
+7217050,Cerrillos Hoyos,Cerrillos Hoyos,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7217773,Ciales,Ciales,PR,Puerto Rico,zona_urbana,FALSE,72039,Ciales
+7218074,Cidra,Cidra,PR,Puerto Rico,zona_urbana,FALSE,72041,Cidra
+7218719,Coamo,Coamo,PR,Puerto Rico,zona_urbana,FALSE,72043,Coamo
+7218891,Coco,Coco,PR,Puerto Rico,comunidad,FALSE,72123,Salinas
+7219665,Comerío,Comerio,PR,Puerto Rico,zona_urbana,FALSE,72045,Comerío
+7219837,Comunas,Comunas,PR,Puerto Rico,comunidad,FALSE,72151,Yabucoa
+7220310,Coquí,Coqui,PR,Puerto Rico,comunidad,FALSE,72123,Salinas
+7220353,Corazón,Corazon,PR,Puerto Rico,comunidad,FALSE,72057,Guayama
+7220482,Corcovado,Corcovado,PR,Puerto Rico,comunidad,FALSE,72065,Hatillo
+7220783,Corozal,Corozal,PR,Puerto Rico,zona_urbana,FALSE,72047,Corozal
+7220998,Corral Viejo,Corral Viejo,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7221213,Coto Laurel,Coto Laurel,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7221385,Coto Norte,Coto Norte,PR,Puerto Rico,comunidad,FALSE,72091,Manatí
+7222589,Culebra,Culebra,PR,Puerto Rico,zona_urbana,FALSE,72049,Culebra
+7223062,Daguao,Daguao,PR,Puerto Rico,comunidad,FALSE,72103,Naguabo
+7223341,Del Carmen,Del Carmen,PR,Puerto Rico,comunidad,FALSE,72027,Camuy
+7224008,Dorado,Dorado,PR,Puerto Rico,zona_urbana,FALSE,72051,Dorado
+7224395,Duque,Duque,PR,Puerto Rico,comunidad,FALSE,72103,Naguabo
+7224954,El Combate,El Combate,PR,Puerto Rico,comunidad,FALSE,72023,Cabo Rojo
+7225556,El Mangó,El Mango,PR,Puerto Rico,comunidad,FALSE,72077,Juncos
+7225685,El Negro,El Negro,PR,Puerto Rico,comunidad,FALSE,72151,Yabucoa
+7225771,El Ojo,El Ojo,PR,Puerto Rico,comunidad,FALSE,72133,Santa Isabel
+7225835,El Paraiso,El Paraiso,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7226287,El Tumbao,El Tumbao,PR,Puerto Rico,comunidad,FALSE,72055,Guánica
+7226362,El Veintiséis,El Veintiseis,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7226502,Emajagua,Emajagua,PR,Puerto Rico,comunidad,FALSE,72095,Maunabo
+7227190,Esperanza,Esperanza,PR,Puerto Rico,comunidad,FALSE,72147,Vieques
+7227263,Espino,Espino,PR,Puerto Rico,comunidad,FALSE,72011,Añasco
+7227964,Fajardo,Fajardo,PR,Puerto Rico,zona_urbana,FALSE,72053,Fajardo
+7228367,Ferrer,Ferrer,PR,Puerto Rico,comunidad,FALSE,72099,Moca
+7228824,Florida,Florida,PR,Puerto Rico,zona_urbana,FALSE,72054,Florida
+7229555,Fránquez,Franquez,PR,Puerto Rico,comunidad,FALSE,72101,Morovis
+7229682,Frontón,Fronton,PR,Puerto Rico,comunidad,FALSE,72039,Ciales
+7229727,Fuig,Fuig,PR,Puerto Rico,comunidad,FALSE,72055,Guánica
+7229813,Galateo,Galateo,PR,Puerto Rico,comunidad,FALSE,72135,Toa Alta
+7230372,Garrochales,Garrochales,PR,Puerto Rico,comunidad,FALSE,72017,Barceloneta
+7230544,G. L. García,G. L. Garcia,PR,Puerto Rico,comunidad,FALSE,72035,Cayey
+7231189,Guánica,Guanica,PR,Puerto Rico,zona_urbana,FALSE,72055,Guánica
+7231877,Guayabal,Guayabal,PR,Puerto Rico,comunidad,FALSE,72075,Juana Díaz
+7232221,Guayama,Guayama,PR,Puerto Rico,zona_urbana,FALSE,72057,Guayama
+7232307,Guayanilla,Guayanilla,PR,Puerto Rico,zona_urbana,FALSE,72059,Guayanilla
+7232522,Guaynabo,Guaynabo,PR,Puerto Rico,zona_urbana,FALSE,72061,Guaynabo
+7232823,Gurabo,Gurabo,PR,Puerto Rico,zona_urbana,FALSE,72063,Gurabo
+7233184,Hacienda San José,Hacienda San Jose,PR,Puerto Rico,comunidad,FALSE,72025,Caguas
+7233296,Hatillo,Hatillo,PR,Puerto Rico,zona_urbana,FALSE,72065,Hatillo
+7233597,Hato Arriba,Hato Arriba,PR,Puerto Rico,comunidad,FALSE,72131,San Sebastián
+7233683,Hato Candal,Hato Candal,PR,Puerto Rico,comunidad,FALSE,72119,Río Grande
+7234242,Hato Viejo,Hato Viejo,PR,Puerto Rico,comunidad,FALSE,72039,Ciales
+7234914,Honduras,Honduras,PR,Puerto Rico,comunidad,FALSE,72041,Cidra
+7235059,Hormigueros,Hormigueros,PR,Puerto Rico,zona_urbana,FALSE,72067,Hormigueros
+7235403,H. Rivera Colón,H. Rivera Colon,PR,Puerto Rico,comunidad,FALSE,72135,Toa Alta
+7235532,Humacao,Humacao,PR,Puerto Rico,zona_urbana,FALSE,72069,Humacao
+7235962,Imbéry,Imbery,PR,Puerto Rico,comunidad,FALSE,72017,Barceloneta
+7236177,Indios,Indios,PR,Puerto Rico,comunidad,FALSE,72059,Guayanilla
+7236263,Ingenio,Ingenio,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7236478,Isabela,Isabela,PR,Puerto Rico,zona_urbana,FALSE,72071,Isabela
+7236779,Isleta,Isleta,PR,Puerto Rico,comunidad,FALSE,72099,Moca
+7237166,Jagual,Jagual,PR,Puerto Rico,comunidad,FALSE,72129,San Lorenzo
+7237336,Jaguas,Jaguas,PR,Puerto Rico,comunidad,FALSE,72039,Ciales
+7238241,Jauca,Jauca,PR,Puerto Rico,comunidad,FALSE,72133,Santa Isabel
+7238370,Jayuya,Jayuya,PR,Puerto Rico,zona_urbana,FALSE,72073,Jayuya
+7238671,Jobos,Jobos,PR,Puerto Rico,comunidad,FALSE,72057,Guayama
+7238972,Juana Díaz,Juana Diaz,PR,Puerto Rico,zona_urbana,FALSE,72075,Juana Díaz
+7239470,Juncal,Juncal,PR,Puerto Rico,comunidad,FALSE,72131,San Sebastián
+7239574,Juncos,Juncos,PR,Puerto Rico,zona_urbana,FALSE,72077,Juncos
+7239875,La Alianza,La Alianza,PR,Puerto Rico,comunidad,FALSE,72013,Arecibo
+7240348,La Dolores,La Dolores,PR,Puerto Rico,comunidad,FALSE,72119,Río Grande
+7240563,La Fermina,La Fermina,PR,Puerto Rico,comunidad,FALSE,72069,Humacao
+7240950,Lajas,Lajas,PR,Puerto Rico,zona_urbana,FALSE,72079,Lajas
+7241274,La Liga,La Liga,PR,Puerto Rico,comunidad,FALSE,72025,Caguas
+7241294,La Luisa,La Luisa,PR,Puerto Rico,comunidad,FALSE,72091,Manatí
+7241466,Lamboglia,Lamboglia,PR,Puerto Rico,comunidad,FALSE,72109,Patillas
+7241767,La Parguera,La Parguera,PR,Puerto Rico,comunidad,FALSE,72079,Lajas
+7241810,La Pica,La Pica,PR,Puerto Rico,comunidad,FALSE,72027,Camuy
+7242068,La Playa,La Playa,PR,Puerto Rico,comunidad,FALSE,72011,Añasco
+7242197,La Plena,La Plena,PR,Puerto Rico,comunidad,FALSE,72123,Salinas
+7242498,Lares,Lares,PR,Puerto Rico,zona_urbana,FALSE,72081,Lares
+7242842,Las Carolinas,Las Carolinas,PR,Puerto Rico,comunidad,FALSE,72025,Caguas
+7243057,Las Croabas,Las Croabas,PR,Puerto Rico,comunidad,FALSE,72053,Fajardo
+7243294,Las Gaviotas,Las Gaviotas,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7243702,Las Marías,Las Marias,PR,Puerto Rico,comunidad,FALSE,72011,Añasco
+7243788,Las Marías,Las Marias,PR,Puerto Rico,zona_urbana,FALSE,72083,Las Marías
+7244003,Las Ochenta,Las Ochenta,PR,Puerto Rico,comunidad,FALSE,72123,Salinas
+7244089,Las Ollas,Las Ollas,PR,Puerto Rico,comunidad,FALSE,72133,Santa Isabel
+7244390,Las Piedras,Las Piedras,PR,Puerto Rico,zona_urbana,FALSE,72085,Las Piedras
+7244507,Lassalle,Lassalle,PR,Puerto Rico,comunidad,FALSE,72099,Moca
+7245170,La Yuca,La Yuca,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7245379,Liborio Negrón Torres,Liborio Negron Torres,PR,Puerto Rico,comunidad,FALSE,72121,Sabana Grande
+7246282,Lluveras,Lluveras,PR,Puerto Rico,comunidad,FALSE,72121,Sabana Grande
+7246368,Loíza,Loiza,PR,Puerto Rico,zona_urbana,FALSE,72087,Loíza
+7246626,Lomas,Lomas,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7246800,Lomas Verdes,Lomas Verdes,PR,Puerto Rico,comunidad,FALSE,72099,Moca
+7246960,Los Héroes,Los Heroes,PR,Puerto Rico,comunidad,FALSE,72099,Moca
+7247013,Los Llanos,Los Llanos,PR,Puerto Rico,comunidad,FALSE,72043,Coamo
+7247336,Los Panes,Los Panes,PR,Puerto Rico,comunidad,FALSE,72025,Caguas
+7247422,Los Prados,Los Prados,PR,Puerto Rico,comunidad,FALSE,72025,Caguas
+7247615,Luis Lloréns Torres,Luis Llorens Torres,PR,Puerto Rico,comunidad,FALSE,72075,Juana Díaz
+7247701,Luis M. Cintrón,Luis M. Cintron,PR,Puerto Rico,comunidad,FALSE,72053,Fajardo
+7247787,Luquillo,Luquillo,PR,Puerto Rico,zona_urbana,FALSE,72089,Luquillo
+7247873,Luyando,Luyando,PR,Puerto Rico,comunidad,FALSE,72003,Aguada
+7248604,Magas Arriba,Magas Arriba,PR,Puerto Rico,comunidad,FALSE,72059,Guayanilla
+7248862,Maguayo,Maguayo,PR,Puerto Rico,comunidad,FALSE,72079,Lajas
+7250152,Manatí,Manati,PR,Puerto Rico,zona_urbana,FALSE,72091,Manatí
+7250260,Mansión del Mar,Mansion del Mar,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7250270,Mansión del Sol,Mansion del Sol,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7250754,María Antonia,Maria Antonia,PR,Puerto Rico,comunidad,FALSE,72055,Guánica
+7251055,Mariano Colón,Mariano Colon,PR,Puerto Rico,comunidad,FALSE,72043,Coamo
+7251270,Maricao,Maricao,PR,Puerto Rico,zona_urbana,FALSE,72093,Maricao
+7251657,Martorell,Martorell,PR,Puerto Rico,comunidad,FALSE,72151,Yabucoa
+7251700,Marueño,Marueno,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7252345,Maunabo,Maunabo,PR,Puerto Rico,zona_urbana,FALSE,72095,Maunabo
+7252431,Mayagüez,Mayaguez,PR,Puerto Rico,zona_urbana,FALSE,72097,Mayagüez
+7253678,Miranda,Miranda,PR,Puerto Rico,comunidad,FALSE,72145,Vega Baja
+7253807,Moca,Moca,PR,Puerto Rico,zona_urbana,FALSE,72099,Moca
+7253979,Monserrate,Monserrate,PR,Puerto Rico,comunidad,FALSE,72145,Vega Baja
+7254366,Monte Grande,Monte Grande,PR,Puerto Rico,comunidad,FALSE,72023,Cabo Rojo
+7254688,Monte Verde,Monte Verde,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7254882,Mora,Mora,PR,Puerto Rico,comunidad,FALSE,72071,Isabela
+7255097,Morovis,Morovis,PR,Puerto Rico,zona_urbana,FALSE,72101,Morovis
+7255355,Mucarabones,Mucarabones,PR,Puerto Rico,comunidad,FALSE,72135,Toa Alta
+7255828,Naguabo,Naguabo,PR,Puerto Rico,zona_urbana,FALSE,72103,Naguabo
+7256129,Naranjito,Naranjito,PR,Puerto Rico,zona_urbana,FALSE,72105,Naranjito
+7257075,Olimpo,Olimpo,PR,Puerto Rico,comunidad,FALSE,72057,Guayama
+7257290,Orocovis,Orocovis,PR,Puerto Rico,zona_urbana,FALSE,72107,Orocovis
+7257612,Pabellones,Pabellones,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7257806,Pájaros,Pajaros,PR,Puerto Rico,comunidad,FALSE,72135,Toa Alta
+7257862,Pajonal,Pajonal,PR,Puerto Rico,comunidad,FALSE,72054,Florida
+7257978,Palmarejo,Palmarejo,PR,Puerto Rico,comunidad,FALSE,72043,Coamo
+7258064,Palmarejo,Palmarejo,PR,Puerto Rico,comunidad,FALSE,72047,Corozal
+7258150,Palmarejo,Palmarejo,PR,Puerto Rico,comunidad,FALSE,72079,Lajas
+7258365,Palmas,Palmas,PR,Puerto Rico,comunidad,FALSE,72015,Arroyo
+7258602,Palmas del Mar,Palmas del Mar,PR,Puerto Rico,comunidad,FALSE,72069,Humacao
+7258613,Palma Sola,Palma Sola,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7258666,Palmer,Palmer,PR,Puerto Rico,comunidad,FALSE,72119,Río Grande
+7258967,Palomas,Palomas,PR,Puerto Rico,comunidad,FALSE,72045,Comerío
+7259053,Palomas,Palomas,PR,Puerto Rico,comunidad,FALSE,72153,Yauco
+7259139,Palo Seco,Palo Seco,PR,Puerto Rico,comunidad,FALSE,72095,Maunabo
+7259386,Parcelas de Navarro,Parcelas de Navarro,PR,Puerto Rico,comunidad,FALSE,72063,Gurabo
+7259420,Parcelas La Milagrosa,Parcelas La Milagrosa,PR,Puerto Rico,comunidad,FALSE,72041,Cidra
+7259422,Parcelas Mandry,Parcelas Mandry,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7259425,Parcelas Nuevas,Parcelas Nuevas,PR,Puerto Rico,comunidad,FALSE,72041,Cidra
+7259440,Parcelas Peñuelas,Parcelas Penuelas,PR,Puerto Rico,comunidad,FALSE,72133,Santa Isabel
+7259450,Parcelas Viejas Borinquen,Parcelas Viejas Borinquen,PR,Puerto Rico,comunidad,FALSE,72025,Caguas
+7260257,Pastos,Pastos,PR,Puerto Rico,comunidad,FALSE,72009,Aibonito
+7260472,Patillas,Patillas,PR,Puerto Rico,zona_urbana,FALSE,72109,Patillas
+7260945,Peña Pobre,Pena Pobre,PR,Puerto Rico,comunidad,FALSE,72103,Naguabo
+7261074,Peñuelas,Penuelas,PR,Puerto Rico,zona_urbana,FALSE,72111,Peñuelas
+7261545,Piedra Aguza,Piedra Aguza,PR,Puerto Rico,comunidad,FALSE,72075,Juana Díaz
+7261590,Piedra Gorda,Piedra Gorda,PR,Puerto Rico,comunidad,FALSE,72027,Camuy
+7261977,Piñas,Pinas,PR,Puerto Rico,comunidad,FALSE,72045,Comerío
+7263310,Playa Fortuna,Playa Fortuna,PR,Puerto Rico,comunidad,FALSE,72089,Luquillo
+7263503,Playita,Playita,PR,Puerto Rico,comunidad,FALSE,72123,Salinas
+7263525,Playita,Playita,PR,Puerto Rico,comunidad,FALSE,72151,Yabucoa
+7263568,Playita Cortada,Playita Cortada,PR,Puerto Rico,comunidad,FALSE,72133,Santa Isabel
+7263697,Pole Ojea,Pole Ojea,PR,Puerto Rico,comunidad,FALSE,72023,Cabo Rojo
+7263820,Ponce,Ponce,PR,Puerto Rico,zona_urbana,FALSE,72113,Ponce
+7264127,Potala Pastillo,Potala Pastillo,PR,Puerto Rico,comunidad,FALSE,72075,Juana Díaz
+7264400,Pueblito del Carmen,Pueblito del Carmen,PR,Puerto Rico,comunidad,FALSE,72057,Guayama
+7264500,Pueblito del Río,Pueblito del Rio,PR,Puerto Rico,comunidad,FALSE,72085,Las Piedras
+7265589,Puerto Real,Puerto Real,PR,Puerto Rico,comunidad,FALSE,72023,Cabo Rojo
+7266492,Punta Santiago,Punta Santiago,PR,Puerto Rico,comunidad,FALSE,72069,Humacao
+7266660,Quebrada,Quebrada,PR,Puerto Rico,comunidad,FALSE,72027,Camuy
+7267200,Quebrada del Agua,Quebrada del Agua,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7267675,Quebrada Prieta,Quebrada Prieta,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7268040,Quebradillas,Quebradillas,PR,Puerto Rico,zona_urbana,FALSE,72115,Quebradillas
+7268513,Rafael Capó,Rafael Capo,PR,Puerto Rico,comunidad,FALSE,72065,Hatillo
+7268556,Rafael González,Rafael Gonzalez,PR,Puerto Rico,comunidad,FALSE,72065,Hatillo
+7268599,Rafael Hernández,Rafael Hernandez,PR,Puerto Rico,comunidad,FALSE,72005,Aguadilla
+7268771,Ramos,Ramos,PR,Puerto Rico,comunidad,FALSE,72089,Luquillo
+7269488,Rincón,Rincon,PR,Puerto Rico,comunidad,FALSE,72041,Cidra
+7269588,Rincón,Rincon,PR,Puerto Rico,zona_urbana,FALSE,72117,Rincón
+7270448,Río Blanco,Rio Blanco,PR,Puerto Rico,comunidad,FALSE,72103,Naguabo
+7270706,Río Cañas Abajo,Rio Canas Abajo,PR,Puerto Rico,comunidad,FALSE,72075,Juana Díaz
+7271136,Río Grande,Rio Grande,PR,Puerto Rico,zona_urbana,FALSE,72119,Río Grande
+7271437,Río Lajas,Rio Lajas,PR,Puerto Rico,comunidad,FALSE,72051,Dorado
+7271996,Rodríguez Hevia,Rodriguez Hevia,PR,Puerto Rico,comunidad,FALSE,72041,Cidra
+7272555,Rosa Sánchez,Rosa Sanchez,PR,Puerto Rico,comunidad,FALSE,72151,Yabucoa
+7273200,Sabana,Sabana,PR,Puerto Rico,comunidad,FALSE,72145,Vega Baja
+7273372,Sabana Eneas,Sabana Eneas,PR,Puerto Rico,comunidad,FALSE,72125,San Germán
+7273544,Sabana Grande,Sabana Grande,PR,Puerto Rico,zona_urbana,FALSE,72121,Sabana Grande
+7273716,Sabana Hoyos,Sabana Hoyos,PR,Puerto Rico,comunidad,FALSE,72013,Arecibo
+7274189,Sabana Seca,Sabana Seca,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7274877,Salinas,Salinas,PR,Puerto Rico,zona_urbana,FALSE,72123,Salinas
+7275608,San Antonio,San Antonio,PR,Puerto Rico,comunidad,FALSE,72005,Aguadilla
+7275694,San Antonio,San Antonio,PR,Puerto Rico,comunidad,FALSE,72051,Dorado
+7275780,San Antonio,San Antonio,PR,Puerto Rico,comunidad,FALSE,72115,Quebradillas
+7276167,San Germán,San German,PR,Puerto Rico,zona_urbana,FALSE,72125,San Germán
+7276339,San Isidro,San Isidro,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7276683,San José,San Jose,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7276770,San Juan,San Juan,PR,Puerto Rico,zona_urbana,FALSE,72127,San Juan
+7277027,San Lorenzo,San Lorenzo,PR,Puerto Rico,zona_urbana,FALSE,72129,San Lorenzo
+7277500,San Sebastián,San Sebastian,PR,Puerto Rico,zona_urbana,FALSE,72131,San Sebastián
+7277672,Santa Bárbara,Santa Barbara,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7277826,Santa Clara,Santa Clara,PR,Puerto Rico,comunidad,FALSE,72007,Aguas Buenas
+7278145,Santa Isabel,Santa Isabel,PR,Puerto Rico,zona_urbana,FALSE,72133,Santa Isabel
+7278317,Santa María,Santa Maria,PR,Puerto Rico,comunidad,FALSE,72037,Ceiba
+7279564,Santo Domingo,Santo Domingo,PR,Puerto Rico,comunidad,FALSE,72111,Peñuelas
+7280596,Stella,Stella,PR,Puerto Rico,comunidad,FALSE,72117,Rincón
+7280639,Suárez,Suarez,PR,Puerto Rico,comunidad,FALSE,72087,Loíza
+7281413,Tallaboa,Tallaboa,PR,Puerto Rico,comunidad,FALSE,72111,Peñuelas
+7281456,Tallaboa Alta,Tallaboa Alta,PR,Puerto Rico,comunidad,FALSE,72111,Peñuelas
+7282055,Tibes,Tibes,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7282125,Tiburones,Tiburones,PR,Puerto Rico,comunidad,FALSE,72017,Barceloneta
+7282187,Tierras Nuevas Poniente,Tierras Nuevas Poniente,PR,Puerto Rico,comunidad,FALSE,72091,Manatí
+7282488,Toa Alta,Toa Alta,PR,Puerto Rico,zona_urbana,FALSE,72135,Toa Alta
+7282617,Toa Baja,Toa Baja,PR,Puerto Rico,zona_urbana,FALSE,72137,Toa Baja
+7282692,Toaville,Toaville,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7282875,Tomás de Castro,Tomas de Castro,PR,Puerto Rico,comunidad,FALSE,72025,Caguas
+7283606,Trujillo Alto,Trujillo Alto,PR,Puerto Rico,zona_urbana,FALSE,72139,Trujillo Alto
+7284509,Utuado,Utuado,PR,Puerto Rico,zona_urbana,FALSE,72141,Utuado
+7284917,Valle Hill,Valle Hill,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7285025,Vayas,Vayas,PR,Puerto Rico,comunidad,FALSE,72113,Ponce
+7285111,Vázquez,Vazquez,PR,Puerto Rico,comunidad,FALSE,72123,Salinas
+7285197,Vega Alta,Vega Alta,PR,Puerto Rico,zona_urbana,FALSE,72143,Vega Alta
+7285326,Vega Baja,Vega Baja,PR,Puerto Rico,zona_urbana,FALSE,72145,Vega Baja
+7285971,Vieques,Vieques,PR,Puerto Rico,comunidad,FALSE,72087,Loíza
+7286014,Vieques,Vieques,PR,Puerto Rico,zona_urbana,FALSE,72147,Vieques
+7286250,Villa Calma,Villa Calma,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7286509,Villa de Sabana,Villa de Sabana,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7286584,Villa Esperanza,Villa Esperanza,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7286788,Villa Hugo I,Villa Hugo I,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7286796,Villa Hugo II,Villa Hugo II,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7286831,Villalba,Villalba,PR,Puerto Rico,zona_urbana,FALSE,72149,Villalba
+7287240,Villa Quintero,Villa Quintero,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7287272,Villas del Sol,Villas del Sol,PR,Puerto Rico,comunidad,FALSE,72137,Toa Baja
+7287282,Villa Sin Miedo,Villa Sin Miedo,PR,Puerto Rico,comunidad,FALSE,72029,Canóvanas
+7287638,Voladoras,Voladoras,PR,Puerto Rico,comunidad,FALSE,72099,Moca
+7287863,Yabucoa,Yabucoa,PR,Puerto Rico,zona_urbana,FALSE,72151,Yabucoa
+7288035,Yauco,Yauco,PR,Puerto Rico,zona_urbana,FALSE,72153,Yauco
+7288121,Yaurel,Yaurel,PR,Puerto Rico,comunidad,FALSE,72015,Arroyo
+7288293,Yeguada,Yeguada,PR,Puerto Rico,comunidad,FALSE,72027,Camuy

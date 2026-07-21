@@ -1,0 +1,2003 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2000100,Abbyville,Abbyville,KS,Kansas,city,TRUE,20155,Reno
+2000125,Abilene,Abilene,KS,Kansas,city,TRUE,20041,Dickinson
+2000225,Ada,Ada,KS,Kansas,cdp,FALSE,20143,Ottawa
+2000325,Admire,Admire,KS,Kansas,city,TRUE,20111,Lyon
+2000475,Agenda,Agenda,KS,Kansas,city,TRUE,20157,Republic
+2000550,Agra,Agra,KS,Kansas,city,TRUE,20147,Phillips
+2000825,Albert,Albert,KS,Kansas,city,TRUE,20009,Barton
+2000950,Alden,Alden,KS,Kansas,city,TRUE,20159,Rice
+2001050,Alexander,Alexander,KS,Kansas,city,TRUE,20165,Rush
+2001275,Allen,Allen,KS,Kansas,city,TRUE,20111,Lyon
+2001350,Alma,Alma,KS,Kansas,city,TRUE,20197,Wabaunsee
+2001425,Almena,Almena,KS,Kansas,city,TRUE,20137,Norton
+2001550,Altamont,Altamont,KS,Kansas,city,TRUE,20099,Labette
+2001575,Alta Vista,Alta Vista,KS,Kansas,city,TRUE,20197,Wabaunsee
+2001600,Alton,Alton,KS,Kansas,city,TRUE,20141,Osborne
+2001625,Altoona,Altoona,KS,Kansas,city,TRUE,20205,Wilson
+2001675,Americus,Americus,KS,Kansas,city,TRUE,20111,Lyon
+2001725,Ames,Ames,KS,Kansas,cdp,FALSE,20029,Cloud
+2001775,Andale,Andale,KS,Kansas,city,TRUE,20173,Sedgwick
+2001800,Andover,Andover,KS,Kansas,city,TRUE,20015,Butler
+2001975,Anthony,Anthony,KS,Kansas,city,TRUE,20077,Harper
+2002175,Arcadia,Arcadia,KS,Kansas,city,TRUE,20037,Crawford
+2002250,Argonia,Argonia,KS,Kansas,city,TRUE,20191,Sumner
+2002300,Arkansas City,Arkansas City,KS,Kansas,city,TRUE,20035,Cowley
+2002325,Arlington,Arlington,KS,Kansas,city,TRUE,20155,Reno
+2002375,Arma,Arma,KS,Kansas,city,TRUE,20037,Crawford
+2002600,Asherville,Asherville,KS,Kansas,cdp,FALSE,20123,Mitchell
+2002675,Ashland,Ashland,KS,Kansas,city,TRUE,20025,Clark
+2002850,Assaria,Assaria,KS,Kansas,city,TRUE,20169,Saline
+2002900,Atchison,Atchison,KS,Kansas,city,TRUE,20005,Atchison
+2003025,Athol,Athol,KS,Kansas,city,TRUE,20183,Smith
+2003050,Atlanta,Atlanta,KS,Kansas,city,TRUE,20035,Cowley
+2003100,Attica,Attica,KS,Kansas,city,TRUE,20077,Harper
+2003150,Atwood,Atwood,KS,Kansas,city,TRUE,20153,Rawlins
+2003250,Auburn,Auburn,KS,Kansas,city,TRUE,20177,Shawnee
+2003300,Augusta,Augusta,KS,Kansas,city,TRUE,20015,Butler
+2003425,Aurora,Aurora,KS,Kansas,city,TRUE,20029,Cloud
+2003600,Axtell,Axtell,KS,Kansas,city,TRUE,20117,Marshall
+2003675,Baileyville,Baileyville,KS,Kansas,cdp,FALSE,20131,Nemaha
+2003800,Bala,Bala,KS,Kansas,cdp,FALSE,20161,Riley
+2003900,Baldwin City,Baldwin City,KS,Kansas,city,TRUE,20045,Douglas
+2004225,Barnard,Barnard,KS,Kansas,city,TRUE,20105,Lincoln
+2004250,Barnes,Barnes,KS,Kansas,city,TRUE,20201,Washington
+2004350,Bartlett,Bartlett,KS,Kansas,city,TRUE,20099,Labette
+2004400,Basehor,Basehor,KS,Kansas,city,TRUE,20103,Leavenworth
+2004450,Bassett,Bassett,KS,Kansas,city,TRUE,20001,Allen
+2004575,Bavaria,Bavaria,KS,Kansas,cdp,FALSE,20169,Saline
+2004625,Baxter Springs,Baxter Springs,KS,Kansas,city,TRUE,20021,Cherokee
+2004775,Bazine,Bazine,KS,Kansas,city,TRUE,20135,Ness
+2004900,Beattie,Beattie,KS,Kansas,city,TRUE,20117,Marshall
+2004925,Beaumont,Beaumont,KS,Kansas,cdp,FALSE,20015,Butler
+2004950,Beaver,Beaver,KS,Kansas,cdp,FALSE,20009,Barton
+2005337,Bel Aire,Bel Aire,KS,Kansas,city,TRUE,20173,Sedgwick
+2005500,Belle Plaine,Belle Plaine,KS,Kansas,city,TRUE,20191,Sumner
+2005600,Belleville,Belleville,KS,Kansas,city,TRUE,20157,Republic
+2005775,Beloit,Beloit,KS,Kansas,city,TRUE,20123,Mitchell
+2005825,Belpre,Belpre,KS,Kansas,city,TRUE,20047,Edwards
+2005925,Belvue,Belvue,KS,Kansas,city,TRUE,20149,Pottawatomie
+2005975,Bendena,Bendena,KS,Kansas,cdp,FALSE,20043,Doniphan
+2006000,Benedict,Benedict,KS,Kansas,city,TRUE,20205,Wilson
+2006075,Bennington,Bennington,KS,Kansas,city,TRUE,20143,Ottawa
+2006125,Bentley,Bentley,KS,Kansas,city,TRUE,20173,Sedgwick
+2006175,Benton,Benton,KS,Kansas,city,TRUE,20015,Butler
+2006275,Bern,Bern,KS,Kansas,city,TRUE,20131,Nemaha
+2006500,Beverly,Beverly,KS,Kansas,city,TRUE,20105,Lincoln
+2006575,Big Bow,Big Bow,KS,Kansas,cdp,FALSE,20187,Stanton
+2006825,Bird City,Bird City,KS,Kansas,city,TRUE,20023,Cheyenne
+2006950,Bison,Bison,KS,Kansas,city,TRUE,20165,Rush
+2007600,Blue Mound,Blue Mound,KS,Kansas,city,TRUE,20107,Linn
+2007650,Blue Rapids,Blue Rapids,KS,Kansas,city,TRUE,20117,Marshall
+2007775,Bluff City,Bluff City,KS,Kansas,city,TRUE,20077,Harper
+2007825,Bogue,Bogue,KS,Kansas,city,TRUE,20065,Graham
+2007975,Bonner Springs,Bonner Springs,KS,Kansas,city,TRUE,20209,Wyandotte
+2008300,Bremen,Bremen,KS,Kansas,cdp,FALSE,20117,Marshall
+2008425,Brewster,Brewster,KS,Kansas,city,TRUE,20193,Thomas
+2008450,Bridgeport,Bridgeport,KS,Kansas,cdp,FALSE,20169,Saline
+2008475,Bronson,Bronson,KS,Kansas,city,TRUE,20011,Bourbon
+2008575,Brookville,Brookville,KS,Kansas,city,TRUE,20169,Saline
+2008675,Brownell,Brownell,KS,Kansas,city,TRUE,20135,Ness
+2009000,Bucklin,Bucklin,KS,Kansas,city,TRUE,20057,Ford
+2009050,Bucyrus,Bucyrus,KS,Kansas,cdp,FALSE,20121,Miami
+2009150,Buffalo,Buffalo,KS,Kansas,city,TRUE,20205,Wilson
+2009200,Buhler,Buhler,KS,Kansas,city,TRUE,20155,Reno
+2009225,Bunker Hill,Bunker Hill,KS,Kansas,city,TRUE,20167,Russell
+2009250,Burden,Burden,KS,Kansas,city,TRUE,20035,Cowley
+2009275,Burdett,Burdett,KS,Kansas,city,TRUE,20145,Pawnee
+2009300,Burdick,Burdick,KS,Kansas,cdp,FALSE,20127,Morris
+2009350,Burlingame,Burlingame,KS,Kansas,city,TRUE,20139,Osage
+2009400,Burlington,Burlington,KS,Kansas,city,TRUE,20031,Coffey
+2009450,Burns,Burns,KS,Kansas,city,TRUE,20115,Marion
+2009525,Burr Oak,Burr Oak,KS,Kansas,city,TRUE,20089,Jewell
+2009575,Burrton,Burrton,KS,Kansas,city,TRUE,20079,Harvey
+2009675,Bushong,Bushong,KS,Kansas,city,TRUE,20111,Lyon
+2009700,Bushton,Bushton,KS,Kansas,city,TRUE,20159,Rice
+2009800,Byers,Byers,KS,Kansas,city,TRUE,20151,Pratt
+2009900,Caldwell,Caldwell,KS,Kansas,city,TRUE,20191,Sumner
+2010125,Cambridge,Cambridge,KS,Kansas,city,TRUE,20035,Cowley
+2010375,Caney,Caney,KS,Kansas,city,TRUE,20125,Montgomery
+2010475,Canton,Canton,KS,Kansas,city,TRUE,20113,McPherson
+2010600,Carbondale,Carbondale,KS,Kansas,city,TRUE,20139,Osage
+2010675,Carlton,Carlton,KS,Kansas,city,TRUE,20041,Dickinson
+2010925,Cassoday,Cassoday,KS,Kansas,city,TRUE,20015,Butler
+2011025,Catharine,Catharine,KS,Kansas,cdp,FALSE,20051,Ellis
+2011175,Cawker City,Cawker City,KS,Kansas,city,TRUE,20123,Mitchell
+2011325,Cedar,Cedar,KS,Kansas,city,TRUE,20183,Smith
+2011425,Cedar Point,Cedar Point,KS,Kansas,city,TRUE,20017,Chase
+2011450,Cedar Vale,Cedar Vale,KS,Kansas,city,TRUE,20019,Chautauqua
+2012325,Centerville,Centerville,KS,Kansas,cdp,FALSE,20107,Linn
+2012425,Centralia,Centralia,KS,Kansas,city,TRUE,20131,Nemaha
+2012450,Centropolis,Centropolis,KS,Kansas,cdp,FALSE,20059,Franklin
+2012500,Chanute,Chanute,KS,Kansas,city,TRUE,20133,Neosho
+2012550,Chapman,Chapman,KS,Kansas,city,TRUE,20041,Dickinson
+2012650,Chase,Chase,KS,Kansas,city,TRUE,20159,Rice
+2012675,Chautauqua,Chautauqua,KS,Kansas,city,TRUE,20019,Chautauqua
+2012775,Cheney,Cheney,KS,Kansas,city,TRUE,20173,Sedgwick
+2012825,Cherokee,Cherokee,KS,Kansas,city,TRUE,20037,Crawford
+2012925,Cherryvale,Cherryvale,KS,Kansas,city,TRUE,20125,Montgomery
+2012950,Chetopa,Chetopa,KS,Kansas,city,TRUE,20099,Labette
+2013100,Chicopee,Chicopee,KS,Kansas,cdp,FALSE,20037,Crawford
+2013275,Cimarron,Cimarron,KS,Kansas,city,TRUE,20069,Gray
+2013375,Circleville,Circleville,KS,Kansas,city,TRUE,20085,Jackson
+2013425,Claflin,Claflin,KS,Kansas,city,TRUE,20009,Barton
+2013625,Clay Center,Clay Center,KS,Kansas,city,TRUE,20027,Clay
+2013675,Clayton,Clayton,KS,Kansas,city,TRUE,20137,Norton
+2013925,Clearwater,Clearwater,KS,Kansas,city,TRUE,20173,Sedgwick
+2014200,Clifton,Clifton,KS,Kansas,city,TRUE,20201,Washington
+2014275,Climax,Climax,KS,Kansas,city,TRUE,20073,Greenwood
+2014475,Clyde,Clyde,KS,Kansas,city,TRUE,20029,Cloud
+2014525,Coats,Coats,KS,Kansas,city,TRUE,20151,Pratt
+2014575,Codell,Codell,KS,Kansas,cdp,FALSE,20163,Rooks
+2014600,Coffeyville,Coffeyville,KS,Kansas,city,TRUE,20125,Montgomery
+2014650,Colby,Colby,KS,Kansas,city,TRUE,20193,Thomas
+2014700,Coldwater,Coldwater,KS,Kansas,city,TRUE,20033,Comanche
+2014900,Collyer,Collyer,KS,Kansas,city,TRUE,20195,Trego
+2014950,Colony,Colony,KS,Kansas,city,TRUE,20003,Anderson
+2015075,Columbus,Columbus,KS,Kansas,city,TRUE,20021,Cherokee
+2015100,Colwich,Colwich,KS,Kansas,city,TRUE,20173,Sedgwick
+2015200,Concordia,Concordia,KS,Kansas,city,TRUE,20029,Cloud
+2015325,Conway Springs,Conway Springs,KS,Kansas,city,TRUE,20191,Sumner
+2015400,Coolidge,Coolidge,KS,Kansas,city,TRUE,20075,Hamilton
+2015475,Copeland,Copeland,KS,Kansas,city,TRUE,20069,Gray
+2015725,Corning,Corning,KS,Kansas,city,TRUE,20131,Nemaha
+2015900,Cottonwood Falls,Cottonwood Falls,KS,Kansas,city,TRUE,20017,Chase
+2015925,Council Grove,Council Grove,KS,Kansas,city,TRUE,20127,Morris
+2016025,Courtland,Courtland,KS,Kansas,city,TRUE,20157,Republic
+2016150,Coyville,Coyville,KS,Kansas,city,TRUE,20205,Wilson
+2016325,Crestline,Crestline,KS,Kansas,cdp,FALSE,20021,Cherokee
+2016475,Croweburg,Croweburg,KS,Kansas,cdp,FALSE,20037,Crawford
+2016625,Cuba,Cuba,KS,Kansas,city,TRUE,20157,Republic
+2016675,Cullison,Cullison,KS,Kansas,city,TRUE,20151,Pratt
+2016700,Culver,Culver,KS,Kansas,city,TRUE,20143,Ottawa
+2016775,Cunningham,Cunningham,KS,Kansas,city,TRUE,20095,Kingman
+2016975,Damar,Damar,KS,Kansas,city,TRUE,20163,Rooks
+2017000,Danville,Danville,KS,Kansas,city,TRUE,20077,Harper
+2017150,Dearing,Dearing,KS,Kansas,city,TRUE,20125,Montgomery
+2017225,Deerfield,Deerfield,KS,Kansas,city,TRUE,20093,Kearny
+2017525,Delia,Delia,KS,Kansas,city,TRUE,20085,Jackson
+2017600,Delphos,Delphos,KS,Kansas,city,TRUE,20143,Ottawa
+2017625,Denison,Denison,KS,Kansas,city,TRUE,20085,Jackson
+2017675,Dennis,Dennis,KS,Kansas,cdp,FALSE,20099,Labette
+2017750,Denton,Denton,KS,Kansas,city,TRUE,20043,Doniphan
+2017800,Derby,Derby,KS,Kansas,city,TRUE,20173,Sedgwick
+2017850,De Soto,De Soto,KS,Kansas,city,TRUE,20091,Johnson
+2017875,Detroit,Detroit,KS,Kansas,cdp,FALSE,20041,Dickinson
+2017900,Devon,Devon,KS,Kansas,cdp,FALSE,20011,Bourbon
+2017925,Dexter,Dexter,KS,Kansas,city,TRUE,20035,Cowley
+2018050,Dighton,Dighton,KS,Kansas,city,TRUE,20101,Lane
+2018250,Dodge City,Dodge City,KS,Kansas,city,TRUE,20057,Ford
+2018325,Dorrance,Dorrance,KS,Kansas,city,TRUE,20167,Russell
+2018400,Douglass,Douglass,KS,Kansas,city,TRUE,20015,Butler
+2018500,Downs,Downs,KS,Kansas,city,TRUE,20141,Osborne
+2018600,Dresden,Dresden,KS,Kansas,city,TRUE,20039,Decatur
+2018950,Dunlap,Dunlap,KS,Kansas,city,TRUE,20127,Morris
+2019050,Durham,Durham,KS,Kansas,city,TRUE,20115,Marion
+2019125,Dwight,Dwight,KS,Kansas,city,TRUE,20127,Morris
+2019275,Earlton,Earlton,KS,Kansas,city,TRUE,20133,Neosho
+2019300,Eastborough,Eastborough,KS,Kansas,city,TRUE,20173,Sedgwick
+2019600,Easton,Easton,KS,Kansas,city,TRUE,20103,Leavenworth
+2019700,Eastshore,Eastshore,KS,Kansas,cdp,FALSE,20115,Marion
+2019825,Edgerton,Edgerton,KS,Kansas,city,TRUE,20091,Johnson
+2019875,Edmond,Edmond,KS,Kansas,city,TRUE,20137,Norton
+2019900,Edna,Edna,KS,Kansas,city,TRUE,20099,Labette
+2019925,Edson,Edson,KS,Kansas,cdp,FALSE,20181,Sherman
+2020000,Edwardsville,Edwardsville,KS,Kansas,city,TRUE,20209,Wyandotte
+2020025,Effingham,Effingham,KS,Kansas,city,TRUE,20005,Atchison
+2020050,Elbing,Elbing,KS,Kansas,city,TRUE,20015,Butler
+2020075,El Dorado,El Dorado,KS,Kansas,city,TRUE,20015,Butler
+2020125,Elgin,Elgin,KS,Kansas,city,TRUE,20019,Chautauqua
+2020250,Elk City,Elk City,KS,Kansas,city,TRUE,20125,Montgomery
+2020300,Elk Falls,Elk Falls,KS,Kansas,city,TRUE,20049,Elk
+2020350,Elkhart,Elkhart,KS,Kansas,city,TRUE,20129,Morton
+2020425,Ellinwood,Ellinwood,KS,Kansas,city,TRUE,20009,Barton
+2020450,Ellis,Ellis,KS,Kansas,city,TRUE,20051,Ellis
+2020500,Ellsworth,Ellsworth,KS,Kansas,city,TRUE,20053,Ellsworth
+2020675,Elmdale,Elmdale,KS,Kansas,city,TRUE,20017,Chase
+2020875,Elsmore,Elsmore,KS,Kansas,city,TRUE,20001,Allen
+2020950,Elwood,Elwood,KS,Kansas,city,TRUE,20043,Doniphan
+2020975,Elyria,Elyria,KS,Kansas,cdp,FALSE,20113,McPherson
+2021100,Emmett,Emmett,KS,Kansas,city,TRUE,20149,Pottawatomie
+2021275,Emporia,Emporia,KS,Kansas,city,TRUE,20111,Lyon
+2021350,Englewood,Englewood,KS,Kansas,city,TRUE,20025,Clark
+2021400,Ensign,Ensign,KS,Kansas,city,TRUE,20069,Gray
+2021425,Enterprise,Enterprise,KS,Kansas,city,TRUE,20041,Dickinson
+2021500,Erie,Erie,KS,Kansas,city,TRUE,20133,Neosho
+2021600,Esbon,Esbon,KS,Kansas,city,TRUE,20089,Jewell
+2021650,Eskridge,Eskridge,KS,Kansas,city,TRUE,20197,Wabaunsee
+2021675,Eudora,Eudora,KS,Kansas,city,TRUE,20045,Douglas
+2021800,Eureka,Eureka,KS,Kansas,city,TRUE,20073,Greenwood
+2022025,Everest,Everest,KS,Kansas,city,TRUE,20013,Brown
+2022425,Fairview,Fairview,KS,Kansas,city,TRUE,20013,Brown
+2022700,Fairway,Fairway,KS,Kansas,city,TRUE,20091,Johnson
+2022775,Fall River,Fall River,KS,Kansas,city,TRUE,20073,Greenwood
+2022900,Falun,Falun,KS,Kansas,cdp,FALSE,20169,Saline
+2023050,Farlington,Farlington,KS,Kansas,cdp,FALSE,20037,Crawford
+2023600,Florence,Florence,KS,Kansas,city,TRUE,20115,Marion
+2023650,Fontana,Fontana,KS,Kansas,city,TRUE,20121,Miami
+2023725,Ford,Ford,KS,Kansas,city,TRUE,20057,Ford
+2023825,Formoso,Formoso,KS,Kansas,city,TRUE,20089,Jewell
+2023890,Fort Dodge,Fort Dodge,KS,Kansas,cdp,FALSE,20057,Ford
+2023975,Fort Riley,Fort Riley,KS,Kansas,cdp,FALSE,20161,Riley
+2024000,Fort Scott,Fort Scott,KS,Kansas,city,TRUE,20011,Bourbon
+2024175,Fowler,Fowler,KS,Kansas,city,TRUE,20119,Meade
+2024275,Frankfort,Frankfort,KS,Kansas,city,TRUE,20117,Marshall
+2024325,Franklin,Franklin,KS,Kansas,cdp,FALSE,20037,Crawford
+2024550,Frederick,Frederick,KS,Kansas,city,TRUE,20159,Rice
+2024575,Fredonia,Fredonia,KS,Kansas,city,TRUE,20205,Wilson
+2024850,Frontenac,Frontenac,KS,Kansas,city,TRUE,20037,Crawford
+2024925,Fulton,Fulton,KS,Kansas,city,TRUE,20011,Bourbon
+2024975,Furley,Furley,KS,Kansas,cdp,FALSE,20173,Sedgwick
+2025050,Galatia,Galatia,KS,Kansas,city,TRUE,20009,Barton
+2025100,Galena,Galena,KS,Kansas,city,TRUE,20021,Cherokee
+2025150,Galesburg,Galesburg,KS,Kansas,city,TRUE,20133,Neosho
+2025200,Galva,Galva,KS,Kansas,city,TRUE,20113,McPherson
+2025325,Garden City,Garden City,KS,Kansas,city,TRUE,20055,Finney
+2025375,Garden Plain,Garden Plain,KS,Kansas,city,TRUE,20173,Sedgwick
+2025425,Gardner,Gardner,KS,Kansas,city,TRUE,20091,Johnson
+2025750,Garfield,Garfield,KS,Kansas,city,TRUE,20145,Pawnee
+2025900,Garland,Garland,KS,Kansas,cdp,FALSE,20011,Bourbon
+2025925,Garnett,Garnett,KS,Kansas,city,TRUE,20003,Anderson
+2025975,Gas,Gas,KS,Kansas,city,TRUE,20001,Allen
+2026000,Gaylord,Gaylord,KS,Kansas,city,TRUE,20183,Smith
+2026050,Gem,Gem,KS,Kansas,city,TRUE,20193,Thomas
+2026075,Geneseo,Geneseo,KS,Kansas,city,TRUE,20159,Rice
+2026200,Geuda Springs,Geuda Springs,KS,Kansas,city,TRUE,20191,Sumner
+2026300,Girard,Girard,KS,Kansas,city,TRUE,20037,Crawford
+2026325,Glade,Glade,KS,Kansas,city,TRUE,20147,Phillips
+2026375,Glasco,Glasco,KS,Kansas,city,TRUE,20029,Cloud
+2026500,Glen Elder,Glen Elder,KS,Kansas,city,TRUE,20123,Mitchell
+2026725,Goddard,Goddard,KS,Kansas,city,TRUE,20173,Sedgwick
+2026750,Goessel,Goessel,KS,Kansas,city,TRUE,20115,Marion
+2026775,Goff,Goff,KS,Kansas,city,TRUE,20131,Nemaha
+2026875,Goodland,Goodland,KS,Kansas,city,TRUE,20181,Sherman
+2027000,Gorham,Gorham,KS,Kansas,city,TRUE,20167,Russell
+2027125,Gove City,Gove City,KS,Kansas,city,TRUE,20063,Gove
+2027200,Grainfield,Grainfield,KS,Kansas,city,TRUE,20063,Gove
+2027425,Grandview Plaza,Grandview Plaza,KS,Kansas,city,TRUE,20061,Geary
+2028200,Grantville,Grantville,KS,Kansas,cdp,FALSE,20087,Jefferson
+2028300,Great Bend,Great Bend,KS,Kansas,city,TRUE,20009,Barton
+2028350,Greeley,Greeley,KS,Kansas,city,TRUE,20003,Anderson
+2028412,Greeley,Greeley,KS,Kansas,balance,FALSE,20071,Greeley
+2028425,Green,Green,KS,Kansas,city,TRUE,20027,Clay
+2028625,Greenleaf,Greenleaf,KS,Kansas,city,TRUE,20201,Washington
+2028675,Greensburg,Greensburg,KS,Kansas,city,TRUE,20097,Kiowa
+2028700,Greenwich,Greenwich,KS,Kansas,cdp,FALSE,20173,Sedgwick
+2028800,Grenola,Grenola,KS,Kansas,city,TRUE,20049,Elk
+2028850,Gridley,Gridley,KS,Kansas,city,TRUE,20031,Coffey
+2028900,Grinnell,Grinnell,KS,Kansas,city,TRUE,20063,Gove
+2029250,Gypsum,Gypsum,KS,Kansas,city,TRUE,20169,Saline
+2029400,Haddam,Haddam,KS,Kansas,city,TRUE,20201,Washington
+2029550,Hallowell,Hallowell,KS,Kansas,cdp,FALSE,20021,Cherokee
+2029600,Halstead,Halstead,KS,Kansas,city,TRUE,20079,Harvey
+2029675,Hamilton,Hamilton,KS,Kansas,city,TRUE,20073,Greenwood
+2029700,Hamlin,Hamlin,KS,Kansas,city,TRUE,20013,Brown
+2029875,Hanover,Hanover,KS,Kansas,city,TRUE,20201,Washington
+2029925,Hanston,Hanston,KS,Kansas,city,TRUE,20083,Hodgeman
+2030000,Hardtner,Hardtner,KS,Kansas,city,TRUE,20007,Barber
+2030175,Harper,Harper,KS,Kansas,city,TRUE,20077,Harper
+2030250,Harris,Harris,KS,Kansas,cdp,FALSE,20003,Anderson
+2030475,Hartford,Hartford,KS,Kansas,city,TRUE,20111,Lyon
+2030575,Harveyville,Harveyville,KS,Kansas,city,TRUE,20197,Wabaunsee
+2030700,Havana,Havana,KS,Kansas,city,TRUE,20125,Montgomery
+2030725,Haven,Haven,KS,Kansas,city,TRUE,20155,Reno
+2030775,Havensville,Havensville,KS,Kansas,city,TRUE,20149,Pottawatomie
+2030825,Haviland,Haviland,KS,Kansas,city,TRUE,20097,Kiowa
+2031100,Hays,Hays,KS,Kansas,city,TRUE,20051,Ellis
+2031125,Haysville,Haysville,KS,Kansas,city,TRUE,20173,Sedgwick
+2031150,Hazelton,Hazelton,KS,Kansas,city,TRUE,20007,Barber
+2031200,Healy,Healy,KS,Kansas,cdp,FALSE,20101,Lane
+2031375,Hepler,Hepler,KS,Kansas,city,TRUE,20037,Crawford
+2031400,Herington,Herington,KS,Kansas,city,TRUE,20127,Morris
+2031425,Herkimer,Herkimer,KS,Kansas,cdp,FALSE,20117,Marshall
+2031475,Herndon,Herndon,KS,Kansas,city,TRUE,20153,Rawlins
+2031600,Hesston,Hesston,KS,Kansas,city,TRUE,20079,Harvey
+2031675,Hiawatha,Hiawatha,KS,Kansas,city,TRUE,20013,Brown
+2031850,Highland,Highland,KS,Kansas,city,TRUE,20043,Doniphan
+2032175,Hill City,Hill City,KS,Kansas,city,TRUE,20065,Graham
+2032275,Hillsboro,Hillsboro,KS,Kansas,city,TRUE,20115,Marion
+2032300,Hillsdale,Hillsdale,KS,Kansas,cdp,FALSE,20121,Miami
+2032550,Hoisington,Hoisington,KS,Kansas,city,TRUE,20009,Barton
+2032575,Holcomb,Holcomb,KS,Kansas,city,TRUE,20055,Finney
+2032650,Hollenberg,Hollenberg,KS,Kansas,city,TRUE,20201,Washington
+2032825,Holton,Holton,KS,Kansas,city,TRUE,20085,Jackson
+2032850,Holyrood,Holyrood,KS,Kansas,city,TRUE,20053,Ellsworth
+2032875,Home,Home,KS,Kansas,cdp,FALSE,20117,Marshall
+2033075,Hope,Hope,KS,Kansas,city,TRUE,20041,Dickinson
+2033150,Horace,Horace,KS,Kansas,city,TRUE,20071,Greeley
+2033200,Horton,Horton,KS,Kansas,city,TRUE,20013,Brown
+2033250,Howard,Howard,KS,Kansas,city,TRUE,20049,Elk
+2033350,Hoxie,Hoxie,KS,Kansas,city,TRUE,20179,Sheridan
+2033375,Hoyt,Hoyt,KS,Kansas,city,TRUE,20085,Jackson
+2033400,Hudson,Hudson,KS,Kansas,city,TRUE,20185,Stafford
+2033425,Hugoton,Hugoton,KS,Kansas,city,TRUE,20189,Stevens
+2033450,Humboldt,Humboldt,KS,Kansas,city,TRUE,20001,Allen
+2033500,Hunnewell,Hunnewell,KS,Kansas,city,TRUE,20191,Sumner
+2033525,Hunter,Hunter,KS,Kansas,city,TRUE,20123,Mitchell
+2033575,Huron,Huron,KS,Kansas,city,TRUE,20005,Atchison
+2033625,Hutchinson,Hutchinson,KS,Kansas,city,TRUE,20155,Reno
+2033700,Idana,Idana,KS,Kansas,cdp,FALSE,20027,Clay
+2033875,Independence,Independence,KS,Kansas,city,TRUE,20125,Montgomery
+2034225,Ingalls,Ingalls,KS,Kansas,city,TRUE,20069,Gray
+2034275,Inman,Inman,KS,Kansas,city,TRUE,20113,McPherson
+2034300,Iola,Iola,KS,Kansas,city,TRUE,20001,Allen
+2034350,Ionia,Ionia,KS,Kansas,cdp,FALSE,20089,Jewell
+2034550,Isabel,Isabel,KS,Kansas,city,TRUE,20007,Barber
+2034625,Iuka,Iuka,KS,Kansas,city,TRUE,20151,Pratt
+2034975,Jamestown,Jamestown,KS,Kansas,city,TRUE,20029,Cloud
+2035375,Jennings,Jennings,KS,Kansas,city,TRUE,20039,Decatur
+2035450,Jetmore,Jetmore,KS,Kansas,city,TRUE,20083,Hodgeman
+2035475,Jewell,Jewell,KS,Kansas,city,TRUE,20089,Jewell
+2035600,Johnson City,Johnson City,KS,Kansas,city,TRUE,20187,Stanton
+2035750,Junction City,Junction City,KS,Kansas,city,TRUE,20061,Geary
+2035950,Kanopolis,Kanopolis,KS,Kansas,city,TRUE,20053,Ellsworth
+2035975,Kanorado,Kanorado,KS,Kansas,city,TRUE,20181,Sherman
+2036000,Kansas City,Kansas City,KS,Kansas,city,TRUE,20209,Wyandotte
+2036200,Keats,Keats,KS,Kansas,cdp,FALSE,20161,Riley
+2036225,Kechi,Kechi,KS,Kansas,city,TRUE,20173,Sedgwick
+2036375,Kelly,Kelly,KS,Kansas,cdp,FALSE,20131,Nemaha
+2036550,Kensington,Kensington,KS,Kansas,city,TRUE,20183,Smith
+2036735,Kickapoo Site 1,Kickapoo Site 1,KS,Kansas,cdp,FALSE,20013,Brown
+2036736,Kickapoo Site 2,Kickapoo Site 2,KS,Kansas,cdp,FALSE,20013,Brown
+2036739,Kickapoo Site 5,Kickapoo Site 5,KS,Kansas,cdp,FALSE,20013,Brown
+2036740,Kickapoo Site 6,Kickapoo Site 6,KS,Kansas,cdp,FALSE,20013,Brown
+2036741,Kickapoo Site 7,Kickapoo Site 7,KS,Kansas,cdp,FALSE,20013,Brown
+2036744,Kickapoo Tribal Center,Kickapoo Tribal Center,KS,Kansas,cdp,FALSE,20013,Brown
+2036875,Kincaid,Kincaid,KS,Kansas,city,TRUE,20003,Anderson
+2036950,Kingman,Kingman,KS,Kansas,city,TRUE,20095,Kingman
+2037075,Kinsley,Kinsley,KS,Kansas,city,TRUE,20047,Edwards
+2037125,Kiowa,Kiowa,KS,Kansas,city,TRUE,20007,Barber
+2037200,Kipp,Kipp,KS,Kansas,cdp,FALSE,20169,Saline
+2037275,Kirwin,Kirwin,KS,Kansas,city,TRUE,20147,Phillips
+2037325,Kismet,Kismet,KS,Kansas,city,TRUE,20175,Seward
+2037375,Labette,Labette,KS,Kansas,city,TRUE,20099,Labette
+2037500,La Crosse,La Crosse,KS,Kansas,city,TRUE,20165,Rush
+2037575,La Cygne,La Cygne,KS,Kansas,city,TRUE,20107,Linn
+2037675,Lafontaine,Lafontaine,KS,Kansas,cdp,FALSE,20205,Wilson
+2037725,La Harpe,La Harpe,KS,Kansas,city,TRUE,20001,Allen
+2037875,Lake City,Lake City,KS,Kansas,cdp,FALSE,20007,Barber
+2037975,Lake Quivira,Lake Quivira,KS,Kansas,city,TRUE,20091,Johnson
+2038175,Lakin,Lakin,KS,Kansas,city,TRUE,20093,Kearny
+2038325,Lancaster,Lancaster,KS,Kansas,city,TRUE,20005,Atchison
+2038400,Lane,Lane,KS,Kansas,city,TRUE,20059,Franklin
+2038500,Langdon,Langdon,KS,Kansas,city,TRUE,20155,Reno
+2038650,Lansing,Lansing,KS,Kansas,city,TRUE,20103,Leavenworth
+2038700,Larned,Larned,KS,Kansas,city,TRUE,20145,Pawnee
+2038775,Latham,Latham,KS,Kansas,city,TRUE,20015,Butler
+2038800,Latimer,Latimer,KS,Kansas,city,TRUE,20127,Morris
+2038900,Lawrence,Lawrence,KS,Kansas,city,TRUE,20045,Douglas
+2039000,Leavenworth,Leavenworth,KS,Kansas,city,TRUE,20103,Leavenworth
+2039075,Leawood,Leawood,KS,Kansas,city,TRUE,20091,Johnson
+2039100,Lebanon,Lebanon,KS,Kansas,city,TRUE,20183,Smith
+2039125,Lebo,Lebo,KS,Kansas,city,TRUE,20031,Coffey
+2039150,Lecompton,Lecompton,KS,Kansas,city,TRUE,20045,Douglas
+2039225,Lehigh,Lehigh,KS,Kansas,city,TRUE,20115,Marion
+2039350,Lenexa,Lenexa,KS,Kansas,city,TRUE,20091,Johnson
+2039400,Lenora,Lenora,KS,Kansas,city,TRUE,20137,Norton
+2039450,Leon,Leon,KS,Kansas,city,TRUE,20015,Butler
+2039475,Leona,Leona,KS,Kansas,city,TRUE,20043,Doniphan
+2039500,Leonardville,Leonardville,KS,Kansas,city,TRUE,20161,Riley
+2039550,Leoti,Leoti,KS,Kansas,city,TRUE,20203,Wichita
+2039650,LeRoy,LeRoy,KS,Kansas,city,TRUE,20031,Coffey
+2039700,Levant,Levant,KS,Kansas,cdp,FALSE,20193,Thomas
+2039725,Lewis,Lewis,KS,Kansas,city,TRUE,20047,Edwards
+2039825,Liberal,Liberal,KS,Kansas,city,TRUE,20175,Seward
+2040250,Liberty,Liberty,KS,Kansas,city,TRUE,20125,Montgomery
+2040400,Liebenthal,Liebenthal,KS,Kansas,city,TRUE,20165,Rush
+2041300,Lincoln Center,Lincoln Center,KS,Kansas,city,TRUE,20105,Lincoln
+2041325,Lincolnville,Lincolnville,KS,Kansas,city,TRUE,20115,Marion
+2041375,Lindsborg,Lindsborg,KS,Kansas,city,TRUE,20113,McPherson
+2041425,Linn,Linn,KS,Kansas,city,TRUE,20201,Washington
+2041465,Linn Valley,Linn Valley,KS,Kansas,city,TRUE,20107,Linn
+2041475,Linwood,Linwood,KS,Kansas,city,TRUE,20103,Leavenworth
+2041575,Little River,Little River,KS,Kansas,city,TRUE,20159,Rice
+2042100,Logan,Logan,KS,Kansas,city,TRUE,20147,Phillips
+2042425,Lone Elm,Lone Elm,KS,Kansas,city,TRUE,20003,Anderson
+2042575,Longford,Longford,KS,Kansas,city,TRUE,20027,Clay
+2042600,Long Island,Long Island,KS,Kansas,city,TRUE,20147,Phillips
+2042650,Longton,Longton,KS,Kansas,city,TRUE,20049,Elk
+2042800,Lorraine,Lorraine,KS,Kansas,city,TRUE,20053,Ellsworth
+2042825,Lost Springs,Lost Springs,KS,Kansas,city,TRUE,20115,Marion
+2042875,Louisburg,Louisburg,KS,Kansas,city,TRUE,20121,Miami
+2042925,Louisville,Louisville,KS,Kansas,city,TRUE,20149,Pottawatomie
+2043050,Lowell,Lowell,KS,Kansas,cdp,FALSE,20021,Cherokee
+2043150,Lucas,Lucas,KS,Kansas,city,TRUE,20167,Russell
+2043175,Ludell,Ludell,KS,Kansas,cdp,FALSE,20153,Rawlins
+2043250,Luray,Luray,KS,Kansas,city,TRUE,20167,Russell
+2043350,Lyndon,Lyndon,KS,Kansas,city,TRUE,20139,Osage
+2043525,Lyons,Lyons,KS,Kansas,city,TRUE,20159,Rice
+2043675,McConnell AFB,McConnell AFB,KS,Kansas,cdp,FALSE,20173,Sedgwick
+2043700,McCracken,McCracken,KS,Kansas,city,TRUE,20165,Rush
+2043725,McCune,McCune,KS,Kansas,city,TRUE,20037,Crawford
+2043750,McDonald,McDonald,KS,Kansas,city,TRUE,20153,Rawlins
+2043775,McFarland,McFarland,KS,Kansas,city,TRUE,20197,Wabaunsee
+2043850,Macksville,Macksville,KS,Kansas,city,TRUE,20185,Stafford
+2043900,McLouth,McLouth,KS,Kansas,city,TRUE,20087,Jefferson
+2043950,McPherson,McPherson,KS,Kansas,city,TRUE,20113,McPherson
+2044050,Madison,Madison,KS,Kansas,city,TRUE,20073,Greenwood
+2044150,Mahaska,Mahaska,KS,Kansas,city,TRUE,20201,Washington
+2044200,Maize,Maize,KS,Kansas,city,TRUE,20173,Sedgwick
+2044225,Manchester,Manchester,KS,Kansas,city,TRUE,20041,Dickinson
+2044250,Manhattan,Manhattan,KS,Kansas,city,TRUE,20161,Riley
+2044300,Mankato,Mankato,KS,Kansas,city,TRUE,20089,Jewell
+2044375,Manter,Manter,KS,Kansas,city,TRUE,20187,Stanton
+2044500,Maple Hill,Maple Hill,KS,Kansas,city,TRUE,20197,Wabaunsee
+2044550,Mapleton,Mapleton,KS,Kansas,city,TRUE,20011,Bourbon
+2044600,Marienthal,Marienthal,KS,Kansas,cdp,FALSE,20203,Wichita
+2044750,Marion,Marion,KS,Kansas,city,TRUE,20115,Marion
+2044925,Marquette,Marquette,KS,Kansas,city,TRUE,20113,McPherson
+2045050,Marysville,Marysville,KS,Kansas,city,TRUE,20117,Marshall
+2045150,Matfield Green,Matfield Green,KS,Kansas,city,TRUE,20017,Chase
+2045250,Mayetta,Mayetta,KS,Kansas,city,TRUE,20085,Jackson
+2045275,Mayfield,Mayfield,KS,Kansas,city,TRUE,20191,Sumner
+2045325,Meade,Meade,KS,Kansas,city,TRUE,20119,Meade
+2045500,Medicine Lodge,Medicine Lodge,KS,Kansas,city,TRUE,20007,Barber
+2045700,Melvern,Melvern,KS,Kansas,city,TRUE,20139,Osage
+2045750,Menlo,Menlo,KS,Kansas,city,TRUE,20193,Thomas
+2045875,Mentor,Mentor,KS,Kansas,cdp,FALSE,20169,Saline
+2045950,Meriden,Meriden,KS,Kansas,city,TRUE,20087,Jefferson
+2046000,Merriam,Merriam,KS,Kansas,city,TRUE,20091,Johnson
+2046450,Milan,Milan,KS,Kansas,city,TRUE,20191,Sumner
+2046500,Mildred,Mildred,KS,Kansas,cdp,FALSE,20001,Allen
+2046525,Milford,Milford,KS,Kansas,city,TRUE,20061,Geary
+2046925,Milton,Milton,KS,Kansas,cdp,FALSE,20191,Sumner
+2046950,Miltonvale,Miltonvale,KS,Kansas,city,TRUE,20029,Cloud
+2047075,Minneapolis,Minneapolis,KS,Kansas,city,TRUE,20143,Ottawa
+2047150,Minneola,Minneola,KS,Kansas,city,TRUE,20025,Clark
+2047225,Mission,Mission,KS,Kansas,city,TRUE,20091,Johnson
+2047350,Mission Hills,Mission Hills,KS,Kansas,city,TRUE,20091,Johnson
+2047425,Mission Woods,Mission Woods,KS,Kansas,city,TRUE,20091,Johnson
+2047600,Moline,Moline,KS,Kansas,city,TRUE,20049,Elk
+2047875,Montezuma,Montezuma,KS,Kansas,city,TRUE,20069,Gray
+2047975,Mont Ida,Mont Ida,KS,Kansas,cdp,FALSE,20003,Anderson
+2048025,Monument,Monument,KS,Kansas,cdp,FALSE,20109,Logan
+2048125,Moran,Moran,KS,Kansas,city,TRUE,20001,Allen
+2048225,Morganville,Morganville,KS,Kansas,city,TRUE,20027,Clay
+2048275,Morland,Morland,KS,Kansas,city,TRUE,20065,Graham
+2048300,Morrill,Morrill,KS,Kansas,city,TRUE,20013,Brown
+2048450,Morrowville,Morrowville,KS,Kansas,city,TRUE,20201,Washington
+2048600,Moscow,Moscow,KS,Kansas,city,TRUE,20189,Stevens
+2048750,Mound City,Mound City,KS,Kansas,city,TRUE,20107,Linn
+2048800,Moundridge,Moundridge,KS,Kansas,city,TRUE,20113,McPherson
+2048825,Mound Valley,Mound Valley,KS,Kansas,city,TRUE,20099,Labette
+2048900,Mount Hope,Mount Hope,KS,Kansas,city,TRUE,20173,Sedgwick
+2049025,Mulberry,Mulberry,KS,Kansas,city,TRUE,20037,Crawford
+2049075,Mullinville,Mullinville,KS,Kansas,city,TRUE,20097,Kiowa
+2049100,Mulvane,Mulvane,KS,Kansas,city,TRUE,20173,Sedgwick
+2049150,Munden,Munden,KS,Kansas,city,TRUE,20157,Republic
+2049200,Munjor,Munjor,KS,Kansas,cdp,FALSE,20051,Ellis
+2049250,Murdock,Murdock,KS,Kansas,cdp,FALSE,20095,Kingman
+2049325,Muscotah,Muscotah,KS,Kansas,city,TRUE,20005,Atchison
+2049350,Narka,Narka,KS,Kansas,city,TRUE,20157,Republic
+2049400,Nashville,Nashville,KS,Kansas,city,TRUE,20095,Kingman
+2049425,Natoma,Natoma,KS,Kansas,city,TRUE,20141,Osborne
+2049525,Navarre,Navarre,KS,Kansas,cdp,FALSE,20041,Dickinson
+2049550,Neal,Neal,KS,Kansas,cdp,FALSE,20073,Greenwood
+2049650,Neodesha,Neodesha,KS,Kansas,city,TRUE,20205,Wilson
+2049825,Neosho Falls,Neosho Falls,KS,Kansas,city,TRUE,20207,Woodson
+2049875,Neosho Rapids,Neosho Rapids,KS,Kansas,city,TRUE,20111,Lyon
+2049925,Ness City,Ness City,KS,Kansas,city,TRUE,20135,Ness
+2049950,Netawaka,Netawaka,KS,Kansas,city,TRUE,20085,Jackson
+2050150,New Albany,New Albany,KS,Kansas,city,TRUE,20205,Wilson
+2050250,Newbury,Newbury,KS,Kansas,cdp,FALSE,20197,Wabaunsee
+2050300,New Cambria,New Cambria,KS,Kansas,city,TRUE,20169,Saline
+2050425,New Salem,New Salem,KS,Kansas,cdp,FALSE,20035,Cowley
+2050450,New Strawn,New Strawn,KS,Kansas,city,TRUE,20031,Coffey
+2050475,Newton,Newton,KS,Kansas,city,TRUE,20079,Harvey
+2050525,Nickerson,Nickerson,KS,Kansas,city,TRUE,20155,Reno
+2050550,Nicodemus,Nicodemus,KS,Kansas,cdp,FALSE,20065,Graham
+2050600,Niles,Niles,KS,Kansas,cdp,FALSE,20143,Ottawa
+2050750,Niotaze,Niotaze,KS,Kansas,city,TRUE,20019,Chautauqua
+2050925,Norcatur,Norcatur,KS,Kansas,city,TRUE,20039,Decatur
+2051225,North Newton,North Newton,KS,Kansas,city,TRUE,20079,Harvey
+2051500,Norton,Norton,KS,Kansas,city,TRUE,20137,Norton
+2051525,Nortonville,Nortonville,KS,Kansas,city,TRUE,20087,Jefferson
+2051550,Norway,Norway,KS,Kansas,cdp,FALSE,20157,Republic
+2051600,Norwich,Norwich,KS,Kansas,city,TRUE,20095,Kingman
+2051700,Oak Hill,Oak Hill,KS,Kansas,city,TRUE,20027,Clay
+2051810,Oaklawn-Sunview,Oaklawn-Sunview,KS,Kansas,cdp,FALSE,20173,Sedgwick
+2051825,Oakley,Oakley,KS,Kansas,city,TRUE,20109,Logan
+2052000,Oberlin,Oberlin,KS,Kansas,city,TRUE,20039,Decatur
+2052175,Odin,Odin,KS,Kansas,cdp,FALSE,20009,Barton
+2052200,Offerle,Offerle,KS,Kansas,city,TRUE,20047,Edwards
+2052225,Ogallah,Ogallah,KS,Kansas,cdp,FALSE,20195,Trego
+2052275,Ogden,Ogden,KS,Kansas,city,TRUE,20161,Riley
+2052525,Oketo,Oketo,KS,Kansas,city,TRUE,20117,Marshall
+2052575,Olathe,Olathe,KS,Kansas,city,TRUE,20091,Johnson
+2052700,Olivet,Olivet,KS,Kansas,city,TRUE,20139,Osage
+2052750,Olmitz,Olmitz,KS,Kansas,city,TRUE,20009,Barton
+2052800,Olpe,Olpe,KS,Kansas,city,TRUE,20111,Lyon
+2052825,Olsburg,Olsburg,KS,Kansas,city,TRUE,20149,Pottawatomie
+2052875,Onaga,Onaga,KS,Kansas,city,TRUE,20149,Pottawatomie
+2052900,Oneida,Oneida,KS,Kansas,city,TRUE,20131,Nemaha
+2052925,Opolis,Opolis,KS,Kansas,cdp,FALSE,20037,Crawford
+2053200,Osage City,Osage City,KS,Kansas,city,TRUE,20139,Osage
+2053225,Osawatomie,Osawatomie,KS,Kansas,city,TRUE,20121,Miami
+2053325,Osborne,Osborne,KS,Kansas,city,TRUE,20141,Osborne
+2053375,Oskaloosa,Oskaloosa,KS,Kansas,city,TRUE,20087,Jefferson
+2053450,Oswego,Oswego,KS,Kansas,city,TRUE,20099,Labette
+2053525,Otis,Otis,KS,Kansas,city,TRUE,20165,Rush
+2053550,Ottawa,Ottawa,KS,Kansas,city,TRUE,20059,Franklin
+2053725,Overbrook,Overbrook,KS,Kansas,city,TRUE,20139,Osage
+2053775,Overland Park,Overland Park,KS,Kansas,city,TRUE,20091,Johnson
+2053850,Oxford,Oxford,KS,Kansas,city,TRUE,20191,Sumner
+2053925,Ozawkie,Ozawkie,KS,Kansas,city,TRUE,20087,Jefferson
+2054125,Palco,Palco,KS,Kansas,city,TRUE,20163,Rooks
+2054200,Palmer,Palmer,KS,Kansas,city,TRUE,20201,Washington
+2054250,Paola,Paola,KS,Kansas,city,TRUE,20121,Miami
+2054325,Paradise,Paradise,KS,Kansas,city,TRUE,20167,Russell
+2054400,Park,Park,KS,Kansas,city,TRUE,20063,Gove
+2054450,Park City,Park City,KS,Kansas,city,TRUE,20173,Sedgwick
+2054500,Parker,Parker,KS,Kansas,city,TRUE,20107,Linn
+2054560,Parkerfield,Parkerfield,KS,Kansas,city,TRUE,20035,Cowley
+2054575,Parkerville,Parkerville,KS,Kansas,city,TRUE,20127,Morris
+2054675,Parsons,Parsons,KS,Kansas,city,TRUE,20099,Labette
+2054700,Partridge,Partridge,KS,Kansas,city,TRUE,20155,Reno
+2054875,Pawnee Rock,Pawnee Rock,KS,Kansas,city,TRUE,20009,Barton
+2054950,Paxico,Paxico,KS,Kansas,city,TRUE,20197,Wabaunsee
+2055100,Peabody,Peabody,KS,Kansas,city,TRUE,20115,Marion
+2055175,Peck,Peck,KS,Kansas,cdp,FALSE,20173,Sedgwick
+2055225,Penalosa,Penalosa,KS,Kansas,city,TRUE,20095,Kingman
+2055450,Perry,Perry,KS,Kansas,city,TRUE,20087,Jefferson
+2055525,Peru,Peru,KS,Kansas,city,TRUE,20019,Chautauqua
+2055675,Phillipsburg,Phillipsburg,KS,Kansas,city,TRUE,20147,Phillips
+2055750,Piedmont,Piedmont,KS,Kansas,cdp,FALSE,20073,Greenwood
+2055775,Pierceville,Pierceville,KS,Kansas,cdp,FALSE,20055,Finney
+2055875,Pilsen,Pilsen,KS,Kansas,cdp,FALSE,20115,Marion
+2056000,Piqua,Piqua,KS,Kansas,cdp,FALSE,20207,Woodson
+2056025,Pittsburg,Pittsburg,KS,Kansas,city,TRUE,20037,Crawford
+2056100,Plains,Plains,KS,Kansas,city,TRUE,20119,Meade
+2056150,Plainville,Plainville,KS,Kansas,city,TRUE,20163,Rooks
+2056450,Pleasanton,Pleasanton,KS,Kansas,city,TRUE,20107,Linn
+2056725,Plevna,Plevna,KS,Kansas,city,TRUE,20155,Reno
+2057000,Pomona,Pomona,KS,Kansas,city,TRUE,20059,Franklin
+2057100,Portis,Portis,KS,Kansas,city,TRUE,20141,Osborne
+2057300,Potwin,Potwin,KS,Kansas,city,TRUE,20015,Butler
+2057350,Powhattan,Powhattan,KS,Kansas,city,TRUE,20013,Brown
+2057525,Prairie View,Prairie View,KS,Kansas,city,TRUE,20147,Phillips
+2057575,Prairie Village,Prairie Village,KS,Kansas,city,TRUE,20091,Johnson
+2057625,Pratt,Pratt,KS,Kansas,city,TRUE,20151,Pratt
+2057650,Prescott,Prescott,KS,Kansas,city,TRUE,20107,Linn
+2057675,Preston,Preston,KS,Kansas,city,TRUE,20151,Pratt
+2057700,Pretty Prairie,Pretty Prairie,KS,Kansas,city,TRUE,20155,Reno
+2057725,Princeton,Princeton,KS,Kansas,city,TRUE,20059,Franklin
+2057850,Protection,Protection,KS,Kansas,city,TRUE,20033,Comanche
+2058100,Quenemo,Quenemo,KS,Kansas,city,TRUE,20139,Osage
+2058250,Quinter,Quinter,KS,Kansas,city,TRUE,20063,Gove
+2058300,Radium,Radium,KS,Kansas,city,TRUE,20185,Stafford
+2058325,Radley,Radley,KS,Kansas,cdp,FALSE,20037,Crawford
+2058375,Ramona,Ramona,KS,Kansas,city,TRUE,20115,Marion
+2058450,Randall,Randall,KS,Kansas,city,TRUE,20089,Jewell
+2058475,Randolph,Randolph,KS,Kansas,city,TRUE,20161,Riley
+2058500,Ransom,Ransom,KS,Kansas,city,TRUE,20135,Ness
+2058525,Rantoul,Rantoul,KS,Kansas,city,TRUE,20059,Franklin
+2058550,Raymond,Raymond,KS,Kansas,city,TRUE,20159,Rice
+2058600,Reading,Reading,KS,Kansas,city,TRUE,20111,Lyon
+2058725,Redfield,Redfield,KS,Kansas,city,TRUE,20011,Bourbon
+2059000,Republic,Republic,KS,Kansas,city,TRUE,20157,Republic
+2059050,Reserve,Reserve,KS,Kansas,city,TRUE,20013,Brown
+2059125,Rexford,Rexford,KS,Kansas,city,TRUE,20193,Thomas
+2059200,Richfield,Richfield,KS,Kansas,city,TRUE,20129,Morton
+2059675,Richmond,Richmond,KS,Kansas,city,TRUE,20059,Franklin
+2059875,Riley,Riley,KS,Kansas,city,TRUE,20161,Riley
+2059975,Ringo,Ringo,KS,Kansas,cdp,FALSE,20037,Crawford
+2060200,Riverton,Riverton,KS,Kansas,cdp,FALSE,20021,Cherokee
+2060325,Robinson,Robinson,KS,Kansas,city,TRUE,20013,Brown
+2060400,Rock,Rock,KS,Kansas,cdp,FALSE,20035,Cowley
+2060825,Roeland Park,Roeland Park,KS,Kansas,city,TRUE,20091,Johnson
+2060900,Rolla,Rolla,KS,Kansas,city,TRUE,20129,Morton
+2061100,Rosalia,Rosalia,KS,Kansas,cdp,FALSE,20015,Butler
+2061250,Rose Hill,Rose Hill,KS,Kansas,city,TRUE,20015,Butler
+2061275,Roseland,Roseland,KS,Kansas,city,TRUE,20021,Cherokee
+2061400,Rossville,Rossville,KS,Kansas,city,TRUE,20177,Shawnee
+2061550,Roxbury,Roxbury,KS,Kansas,cdp,FALSE,20113,McPherson
+2061600,Rozel,Rozel,KS,Kansas,city,TRUE,20145,Pawnee
+2061775,Rush Center,Rush Center,KS,Kansas,city,TRUE,20165,Rush
+2061825,Russell,Russell,KS,Kansas,city,TRUE,20167,Russell
+2061875,Russell Springs,Russell Springs,KS,Kansas,city,TRUE,20109,Logan
+2062025,Sabetha,Sabetha,KS,Kansas,city,TRUE,20131,Nemaha
+2062075,St. Benedict,St. Benedict,KS,Kansas,cdp,FALSE,20131,Nemaha
+2062175,St. Francis,St. Francis,KS,Kansas,city,TRUE,20023,Cheyenne
+2062200,St. George,St. George,KS,Kansas,city,TRUE,20149,Pottawatomie
+2062275,St. John,St. John,KS,Kansas,city,TRUE,20185,Stafford
+2062375,St. Marks,St. Marks,KS,Kansas,cdp,FALSE,20173,Sedgwick
+2062400,St. Marys,St. Marys,KS,Kansas,city,TRUE,20149,Pottawatomie
+2062500,St. Paul,St. Paul,KS,Kansas,city,TRUE,20133,Neosho
+2062700,Salina,Salina,KS,Kansas,city,TRUE,20169,Saline
+2063150,Satanta,Satanta,KS,Kansas,city,TRUE,20081,Haskell
+2063200,Savonburg,Savonburg,KS,Kansas,city,TRUE,20001,Allen
+2063275,Sawyer,Sawyer,KS,Kansas,city,TRUE,20151,Pratt
+2063325,Scammon,Scammon,KS,Kansas,city,TRUE,20021,Cherokee
+2063350,Scandia,Scandia,KS,Kansas,city,TRUE,20157,Republic
+2063425,Schoenchen,Schoenchen,KS,Kansas,city,TRUE,20051,Ellis
+2063600,Scott City,Scott City,KS,Kansas,city,TRUE,20171,Scott
+2063650,Scottsville,Scottsville,KS,Kansas,city,TRUE,20123,Mitchell
+2063675,Scranton,Scranton,KS,Kansas,city,TRUE,20139,Osage
+2063750,Sedan,Sedan,KS,Kansas,city,TRUE,20019,Chautauqua
+2063800,Sedgwick,Sedgwick,KS,Kansas,city,TRUE,20079,Harvey
+2063875,Selden,Selden,KS,Kansas,city,TRUE,20179,Sheridan
+2063950,Seneca,Seneca,KS,Kansas,city,TRUE,20131,Nemaha
+2064025,Severance,Severance,KS,Kansas,city,TRUE,20043,Doniphan
+2064050,Severy,Severy,KS,Kansas,city,TRUE,20073,Greenwood
+2064100,Seward,Seward,KS,Kansas,city,TRUE,20185,Stafford
+2064200,Shallow Water,Shallow Water,KS,Kansas,cdp,FALSE,20171,Scott
+2064325,Sharon,Sharon,KS,Kansas,city,TRUE,20007,Barber
+2064375,Sharon Springs,Sharon Springs,KS,Kansas,city,TRUE,20199,Wallace
+2064500,Shawnee,Shawnee,KS,Kansas,city,TRUE,20091,Johnson
+2065550,Silverdale,Silverdale,KS,Kansas,cdp,FALSE,20035,Cowley
+2065600,Silver Lake,Silver Lake,KS,Kansas,city,TRUE,20177,Shawnee
+2065650,Simpson,Simpson,KS,Kansas,city,TRUE,20123,Mitchell
+2065925,Smith Center,Smith Center,KS,Kansas,city,TRUE,20183,Smith
+2066100,Smolan,Smolan,KS,Kansas,city,TRUE,20169,Saline
+2066175,Soldier,Soldier,KS,Kansas,city,TRUE,20085,Jackson
+2066275,Solomon,Solomon,KS,Kansas,city,TRUE,20041,Dickinson
+2066475,Somerset,Somerset,KS,Kansas,cdp,FALSE,20121,Miami
+2066650,South Haven,South Haven,KS,Kansas,city,TRUE,20191,Sumner
+2066750,South Hutchinson,South Hutchinson,KS,Kansas,city,TRUE,20155,Reno
+2066800,South Mound,South Mound,KS,Kansas,cdp,FALSE,20133,Neosho
+2067125,Spearville,Spearville,KS,Kansas,city,TRUE,20057,Ford
+2067175,Speed,Speed,KS,Kansas,city,TRUE,20147,Phillips
+2067250,Spivey,Spivey,KS,Kansas,city,TRUE,20095,Kingman
+2067625,Spring Hill,Spring Hill,KS,Kansas,city,TRUE,20091,Johnson
+2067775,Stafford,Stafford,KS,Kansas,city,TRUE,20185,Stafford
+2068025,Stark,Stark,KS,Kansas,city,TRUE,20133,Neosho
+2068200,Sterling,Sterling,KS,Kansas,city,TRUE,20159,Rice
+2068350,Stockton,Stockton,KS,Kansas,city,TRUE,20163,Rooks
+2068650,Strong City,Strong City,KS,Kansas,city,TRUE,20017,Chase
+2068750,Stuttgart,Stuttgart,KS,Kansas,cdp,FALSE,20147,Phillips
+2068775,Sublette,Sublette,KS,Kansas,city,TRUE,20081,Haskell
+2068950,Summerfield,Summerfield,KS,Kansas,city,TRUE,20117,Marshall
+2069275,Sun City,Sun City,KS,Kansas,city,TRUE,20007,Barber
+2069525,Susank,Susank,KS,Kansas,city,TRUE,20009,Barton
+2069725,Sycamore,Sycamore,KS,Kansas,cdp,FALSE,20125,Montgomery
+2069775,Sylvan Grove,Sylvan Grove,KS,Kansas,city,TRUE,20105,Lincoln
+2069800,Sylvia,Sylvia,KS,Kansas,city,TRUE,20155,Reno
+2069850,Syracuse,Syracuse,KS,Kansas,city,TRUE,20075,Hamilton
+2069925,Talmage,Talmage,KS,Kansas,cdp,FALSE,20041,Dickinson
+2070000,Tampa,Tampa,KS,Kansas,city,TRUE,20115,Marion
+2070075,Tecumseh,Tecumseh,KS,Kansas,cdp,FALSE,20177,Shawnee
+2070250,Tescott,Tescott,KS,Kansas,city,TRUE,20143,Ottawa
+2070300,Thayer,Thayer,KS,Kansas,city,TRUE,20133,Neosho
+2070357,The Highlands,The Highlands,KS,Kansas,city,TRUE,20155,Reno
+2070625,Timken,Timken,KS,Kansas,city,TRUE,20165,Rush
+2070675,Tipton,Tipton,KS,Kansas,city,TRUE,20123,Mitchell
+2070800,Tonganoxie,Tonganoxie,KS,Kansas,city,TRUE,20103,Leavenworth
+2071000,Topeka,Topeka,KS,Kansas,city,TRUE,20177,Shawnee
+2071050,Toronto,Toronto,KS,Kansas,city,TRUE,20207,Woodson
+2071125,Towanda,Towanda,KS,Kansas,city,TRUE,20015,Butler
+2071450,Tribune,Tribune,KS,Kansas,city,TRUE,20071,Greeley
+2071575,Troy,Troy,KS,Kansas,city,TRUE,20043,Doniphan
+2071800,Turon,Turon,KS,Kansas,city,TRUE,20155,Reno
+2071925,Tyro,Tyro,KS,Kansas,city,TRUE,20125,Montgomery
+2071950,Udall,Udall,KS,Kansas,city,TRUE,20035,Cowley
+2071975,Ulysses,Ulysses,KS,Kansas,city,TRUE,20067,Grant
+2072525,Uniontown,Uniontown,KS,Kansas,city,TRUE,20011,Bourbon
+2072600,Urbana,Urbana,KS,Kansas,cdp,FALSE,20133,Neosho
+2072650,Utica,Utica,KS,Kansas,city,TRUE,20135,Ness
+2073250,Valley Center,Valley Center,KS,Kansas,city,TRUE,20173,Sedgwick
+2073300,Valley Falls,Valley Falls,KS,Kansas,city,TRUE,20087,Jefferson
+2073450,Vassar,Vassar,KS,Kansas,cdp,FALSE,20139,Osage
+2073525,Vermillion,Vermillion,KS,Kansas,city,TRUE,20117,Marshall
+2073775,Victoria,Victoria,KS,Kansas,city,TRUE,20051,Ellis
+2073950,Vining,Vining,KS,Kansas,city,TRUE,20201,Washington
+2074025,Viola,Viola,KS,Kansas,city,TRUE,20173,Sedgwick
+2074075,Virgil,Virgil,KS,Kansas,city,TRUE,20073,Greenwood
+2074225,Wabaunsee,Wabaunsee,KS,Kansas,cdp,FALSE,20197,Wabaunsee
+2074425,Wakarusa,Wakarusa,KS,Kansas,cdp,FALSE,20177,Shawnee
+2074450,WaKeeney,WaKeeney,KS,Kansas,city,TRUE,20195,Trego
+2074525,Wakefield,Wakefield,KS,Kansas,city,TRUE,20027,Clay
+2074575,Waldo,Waldo,KS,Kansas,city,TRUE,20167,Russell
+2074625,Waldron,Waldron,KS,Kansas,city,TRUE,20077,Harper
+2074750,Wallace,Wallace,KS,Kansas,city,TRUE,20199,Wallace
+2074950,Walnut,Walnut,KS,Kansas,city,TRUE,20037,Crawford
+2075200,Walton,Walton,KS,Kansas,city,TRUE,20079,Harvey
+2075325,Wamego,Wamego,KS,Kansas,city,TRUE,20149,Pottawatomie
+2075825,Washington,Washington,KS,Kansas,city,TRUE,20201,Washington
+2075950,Waterville,Waterville,KS,Kansas,city,TRUE,20117,Marshall
+2076000,Wathena,Wathena,KS,Kansas,city,TRUE,20043,Doniphan
+2076050,Waverly,Waverly,KS,Kansas,city,TRUE,20031,Coffey
+2076175,Wayside,Wayside,KS,Kansas,cdp,FALSE,20125,Montgomery
+2076250,Webber,Webber,KS,Kansas,city,TRUE,20089,Jewell
+2076350,Weir,Weir,KS,Kansas,city,TRUE,20021,Cherokee
+2076425,Welda,Welda,KS,Kansas,cdp,FALSE,20003,Anderson
+2076475,Wellington,Wellington,KS,Kansas,city,TRUE,20191,Sumner
+2076550,Wells,Wells,KS,Kansas,cdp,FALSE,20143,Ottawa
+2076625,Wellsville,Wellsville,KS,Kansas,city,TRUE,20059,Franklin
+2076675,Weskan,Weskan,KS,Kansas,cdp,FALSE,20199,Wallace
+2077150,West Mineral,West Mineral,KS,Kansas,city,TRUE,20021,Cherokee
+2077200,Westmoreland,Westmoreland,KS,Kansas,city,TRUE,20149,Pottawatomie
+2077250,Westphalia,Westphalia,KS,Kansas,city,TRUE,20003,Anderson
+2077500,Westwood,Westwood,KS,Kansas,city,TRUE,20091,Johnson
+2077525,Westwood Hills,Westwood Hills,KS,Kansas,city,TRUE,20091,Johnson
+2077550,Wetmore,Wetmore,KS,Kansas,city,TRUE,20131,Nemaha
+2077700,Wheaton,Wheaton,KS,Kansas,city,TRUE,20149,Pottawatomie
+2077825,White City,White City,KS,Kansas,city,TRUE,20127,Morris
+2077850,White Cloud,White Cloud,KS,Kansas,city,TRUE,20043,Doniphan
+2078050,Whitewater,Whitewater,KS,Kansas,city,TRUE,20015,Butler
+2078100,Whiting,Whiting,KS,Kansas,city,TRUE,20085,Jackson
+2079000,Wichita,Wichita,KS,Kansas,city,TRUE,20173,Sedgwick
+2079250,Willard,Willard,KS,Kansas,city,TRUE,20177,Shawnee
+2079300,Williamsburg,Williamsburg,KS,Kansas,city,TRUE,20059,Franklin
+2079375,Williamstown,Williamstown,KS,Kansas,cdp,FALSE,20087,Jefferson
+2079400,Willis,Willis,KS,Kansas,city,TRUE,20013,Brown
+2079425,Willowbrook,Willowbrook,KS,Kansas,city,TRUE,20155,Reno
+2079550,Wilmore,Wilmore,KS,Kansas,city,TRUE,20033,Comanche
+2079625,Wilroads Gardens,Wilroads Gardens,KS,Kansas,cdp,FALSE,20057,Ford
+2079650,Wilsey,Wilsey,KS,Kansas,city,TRUE,20127,Morris
+2079675,Wilson,Wilson,KS,Kansas,city,TRUE,20053,Ellsworth
+2079800,Winchester,Winchester,KS,Kansas,city,TRUE,20087,Jefferson
+2079850,Windom,Windom,KS,Kansas,city,TRUE,20113,McPherson
+2079950,Winfield,Winfield,KS,Kansas,city,TRUE,20035,Cowley
+2080075,Winona,Winona,KS,Kansas,city,TRUE,20109,Logan
+2080350,Woodbine,Woodbine,KS,Kansas,city,TRUE,20041,Dickinson
+2080400,Woodruff,Woodruff,KS,Kansas,cdp,FALSE,20147,Phillips
+2080450,Woodston,Woodston,KS,Kansas,city,TRUE,20163,Rooks
+2080500,Wright,Wright,KS,Kansas,cdp,FALSE,20057,Ford
+2080650,Yale,Yale,KS,Kansas,cdp,FALSE,20037,Crawford
+2080700,Yates Center,Yates Center,KS,Kansas,city,TRUE,20207,Woodson
+2080750,Yoder,Yoder,KS,Kansas,cdp,FALSE,20155,Reno
+2080875,Zeandale,Zeandale,KS,Kansas,cdp,FALSE,20161,Riley
+2080925,Zenda,Zenda,KS,Kansas,city,TRUE,20095,Kingman
+2081025,Zurich,Zurich,KS,Kansas,city,TRUE,20163,Rooks
+2000115825,Cottage Grove,Cottage Grove,KS,Kansas,township,FALSE,20001,Allen
+2000117175,Deer Creek,Deer Creek,KS,Kansas,township,FALSE,20001,Allen
+2000120900,Elsmore,Elsmore,KS,Kansas,township,FALSE,20001,Allen
+2000126100,Geneva,Geneva,KS,Kansas,township,FALSE,20001,Allen
+2000133475,Humboldt,Humboldt,KS,Kansas,township,FALSE,20001,Allen
+2000134325,Iola,Iola,KS,Kansas,township,FALSE,20001,Allen
+2000141725,Logan,Logan,KS,Kansas,township,FALSE,20001,Allen
+2000144850,Marmaton,Marmaton,KS,Kansas,township,FALSE,20001,Allen
+2000153075,Osage,Osage,KS,Kansas,township,FALSE,20001,Allen
+2000162600,Salem,Salem,KS,Kansas,township,FALSE,20001,Allen
+2000334050,Indian Creek,Indian Creek,KS,Kansas,township,FALSE,20003,Anderson
+2000334725,Jackson,Jackson,KS,Kansas,township,FALSE,20003,Anderson
+2000340475,Lincoln,Lincoln,KS,Kansas,township,FALSE,20003,Anderson
+2000342450,Lone Elm,Lone Elm,KS,Kansas,township,FALSE,20003,Anderson
+2000347725,Monroe,Monroe,KS,Kansas,township,FALSE,20003,Anderson
+2000353900,Ozark,Ozark,KS,Kansas,township,FALSE,20003,Anderson
+2000358000,Putnam,Putnam,KS,Kansas,township,FALSE,20003,Anderson
+2000358825,Reeder,Reeder,KS,Kansas,township,FALSE,20003,Anderson
+2000359175,Rich,Rich,KS,Kansas,township,FALSE,20003,Anderson
+2000374650,Walker,Walker,KS,Kansas,township,FALSE,20003,Anderson
+2000375500,Washington,Washington,KS,Kansas,township,FALSE,20003,Anderson
+2000376450,Welda,Welda,KS,Kansas,township,FALSE,20003,Anderson
+2000377275,Westphalia,Westphalia,KS,Kansas,township,FALSE,20003,Anderson
+2000506150,Benton,Benton,KS,Kansas,township,FALSE,20005,Atchison
+2000511550,Center,Center,KS,Kansas,township,FALSE,20005,Atchison
+2000528225,Grasshopper,Grasshopper,KS,Kansas,township,FALSE,20005,Atchison
+2000536100,Kapioma,Kapioma,KS,Kansas,township,FALSE,20005,Atchison
+2000538350,Lancaster,Lancaster,KS,Kansas,township,FALSE,20005,Atchison
+2000548925,Mount Pleasant,Mount Pleasant,KS,Kansas,township,FALSE,20005,Atchison
+2000564275,Shannon,Shannon,KS,Kansas,township,FALSE,20005,Atchison
+2000574800,Walnut,Walnut,KS,Kansas,township,FALSE,20005,Atchison
+2000700400,Aetna,Aetna,KS,Kansas,township,FALSE,20007,Barber
+2000717300,Deerhead,Deerhead,KS,Kansas,township,FALSE,20007,Barber
+2000719150,Eagle,Eagle,KS,Kansas,township,FALSE,20007,Barber
+2000720800,Elm Mills,Elm Mills,KS,Kansas,township,FALSE,20007,Barber
+2000720925,Elwood,Elwood,KS,Kansas,township,FALSE,20007,Barber
+2000731175,Hazelton,Hazelton,KS,Kansas,township,FALSE,20007,Barber
+2000737150,Kiowa,Kiowa,KS,Kansas,township,FALSE,20007,Barber
+2000737900,Lake City,Lake City,KS,Kansas,township,FALSE,20007,Barber
+2000743550,McAdoo,McAdoo,KS,Kansas,township,FALSE,20007,Barber
+2000745525,Medicine Lodge,Medicine Lodge,KS,Kansas,township,FALSE,20007,Barber
+2000747050,Mingona,Mingona,KS,Kansas,township,FALSE,20007,Barber
+2000748075,Moore,Moore,KS,Kansas,township,FALSE,20007,Barber
+2000764350,Sharon,Sharon,KS,Kansas,township,FALSE,20007,Barber
+2000769300,Sun City,Sun City,KS,Kansas,township,FALSE,20007,Barber
+2000771675,Turkey Creek,Turkey Creek,KS,Kansas,township,FALSE,20007,Barber
+2000772750,Valley,Valley,KS,Kansas,township,FALSE,20007,Barber
+2000900850,Albion,Albion,KS,Kansas,township,FALSE,20009,Barton
+2000904975,Beaver,Beaver,KS,Kansas,township,FALSE,20009,Barton
+2000909075,Buffalo,Buffalo,KS,Kansas,township,FALSE,20009,Barton
+2000913025,Cheyenne,Cheyenne,KS,Kansas,township,FALSE,20009,Barton
+2000913475,Clarence,Clarence,KS,Kansas,township,FALSE,20009,Barton
+2000914025,Cleveland,Cleveland,KS,Kansas,township,FALSE,20009,Barton
+2000915125,Comanche,Comanche,KS,Kansas,township,FALSE,20009,Barton
+2000921750,Eureka,Eureka,KS,Kansas,township,FALSE,20009,Barton
+2000922400,Fairview,Fairview,KS,Kansas,township,FALSE,20009,Barton
+2000927475,Grant,Grant,KS,Kansas,township,FALSE,20009,Barton
+2000928325,Great Bend,Great Bend,KS,Kansas,township,FALSE,20009,Barton
+2000933975,Independent,Independent,KS,Kansas,township,FALSE,20009,Barton
+2000938125,Lakin,Lakin,KS,Kansas,township,FALSE,20009,Barton
+2000939875,Liberty,Liberty,KS,Kansas,township,FALSE,20009,Barton
+2000941750,Logan,Logan,KS,Kansas,township,FALSE,20009,Barton
+2000951200,North Homestead,North Homestead,KS,Kansas,township,FALSE,20009,Barton
+2000954900,Pawnee Rock,Pawnee Rock,KS,Kansas,township,FALSE,20009,Barton
+2000966525,South Bend,South Bend,KS,Kansas,township,FALSE,20009,Barton
+2000966725,South Homestead,South Homestead,KS,Kansas,township,FALSE,20009,Barton
+2000972025,Union,Union,KS,Kansas,township,FALSE,20009,Barton
+2000974825,Walnut,Walnut,KS,Kansas,township,FALSE,20009,Barton
+2000977600,Wheatland,Wheatland,KS,Kansas,township,FALSE,20009,Barton
+2001118750,Drywood,Drywood,KS,Kansas,township,FALSE,20011,Bourbon
+2001124300,Franklin,Franklin,KS,Kansas,township,FALSE,20011,Bourbon
+2001124600,Freedom,Freedom,KS,Kansas,township,FALSE,20011,Bourbon
+2001144650,Marion,Marion,KS,Kansas,township,FALSE,20011,Bourbon
+2001144900,Marmaton,Marmaton,KS,Kansas,township,FALSE,20011,Bourbon
+2001146675,Mill Creek,Mill Creek,KS,Kansas,township,FALSE,20011,Bourbon
+2001153100,Osage,Osage,KS,Kansas,township,FALSE,20011,Bourbon
+2001154775,Pawnee,Pawnee,KS,Kansas,township,FALSE,20011,Bourbon
+2001163500,Scott,Scott,KS,Kansas,township,FALSE,20011,Bourbon
+2001170600,Timberhill,Timberhill,KS,Kansas,township,FALSE,20011,Bourbon
+2001174850,Walnut,Walnut,KS,Kansas,township,FALSE,20011,Bourbon
+2001329725,Hamlin,Hamlin,KS,Kansas,township,FALSE,20013,Brown
+2001331700,Hiawatha,Hiawatha,KS,Kansas,township,FALSE,20013,Brown
+2001334500,Irving,Irving,KS,Kansas,township,FALSE,20013,Brown
+2001347200,Mission,Mission,KS,Kansas,township,FALSE,20013,Brown
+2001348325,Morrill,Morrill,KS,Kansas,township,FALSE,20013,Brown
+2001354025,Padonia,Padonia,KS,Kansas,township,FALSE,20013,Brown
+2001357375,Powhattan,Powhattan,KS,Kansas,township,FALSE,20013,Brown
+2001360350,Robinson,Robinson,KS,Kansas,township,FALSE,20013,Brown
+2001374875,Walnut,Walnut,KS,Kansas,township,FALSE,20013,Brown
+2001375525,Washington,Washington,KS,Kansas,township,FALSE,20013,Brown
+2001503325,Augusta,Augusta,KS,Kansas,township,FALSE,20015,Butler
+2001506200,Benton,Benton,KS,Kansas,township,FALSE,20015,Butler
+2001507500,Bloomington,Bloomington,KS,Kansas,township,FALSE,20015,Butler
+2001508825,Bruno,Bruno,KS,Kansas,township,FALSE,20015,Butler
+2001512750,Chelsea,Chelsea,KS,Kansas,township,FALSE,20015,Butler
+2001513575,Clay,Clay,KS,Kansas,township,FALSE,20015,Butler
+2001514175,Clifford,Clifford,KS,Kansas,township,FALSE,20015,Butler
+2001518425,Douglass,Douglass,KS,Kansas,township,FALSE,20015,Butler
+2001520100,El Dorado,El Dorado,KS,Kansas,township,FALSE,20015,Butler
+2001522275,Fairmount,Fairmount,KS,Kansas,township,FALSE,20015,Butler
+2001522450,Fairview,Fairview,KS,Kansas,township,FALSE,20015,Butler
+2001526400,Glencoe,Glencoe,KS,Kansas,township,FALSE,20015,Butler
+2001531750,Hickory,Hickory,KS,Kansas,township,FALSE,20015,Butler
+2001540500,Lincoln,Lincoln,KS,Kansas,township,FALSE,20015,Butler
+2001541625,Little Walnut,Little Walnut,KS,Kansas,township,FALSE,20015,Butler
+2001541775,Logan,Logan,KS,Kansas,township,FALSE,20015,Butler
+2001546875,Milton,Milton,KS,Kansas,township,FALSE,20015,Butler
+2001549225,Murdock,Murdock,KS,Kansas,township,FALSE,20015,Butler
+2001556200,Pleasant,Pleasant,KS,Kansas,township,FALSE,20015,Butler
+2001556850,Plum Grove,Plum Grove,KS,Kansas,township,FALSE,20015,Butler
+2001557775,Prospect,Prospect,KS,Kansas,township,FALSE,20015,Butler
+2001559250,Richland,Richland,KS,Kansas,township,FALSE,20015,Butler
+2001560475,Rock Creek,Rock Creek,KS,Kansas,township,FALSE,20015,Butler
+2001561125,Rosalia,Rosalia,KS,Kansas,township,FALSE,20015,Butler
+2001567275,Spring,Spring,KS,Kansas,township,FALSE,20015,Butler
+2001569700,Sycamore,Sycamore,KS,Kansas,township,FALSE,20015,Butler
+2001571150,Towanda,Towanda,KS,Kansas,township,FALSE,20015,Butler
+2001572050,Union,Union,KS,Kansas,township,FALSE,20015,Butler
+2001574900,Walnut,Walnut,KS,Kansas,township,FALSE,20015,Butler
+2001704700,Bazaar,Bazaar,KS,Kansas,township,FALSE,20017,Chase
+2001711225,Cedar,Cedar,KS,Kansas,township,FALSE,20017,Chase
+2001715875,Cottonwood,Cottonwood,KS,Kansas,township,FALSE,20017,Chase
+2001717975,Diamond Creek,Diamond Creek,KS,Kansas,township,FALSE,20017,Chase
+2001722850,Falls,Falls,KS,Kansas,township,FALSE,20017,Chase
+2001732950,Homestead,Homestead,KS,Kansas,township,FALSE,20017,Chase
+2001745125,Matfield,Matfield,KS,Kansas,township,FALSE,20017,Chase
+2001768600,Strong,Strong,KS,Kansas,township,FALSE,20017,Chase
+2001770775,Toledo,Toledo,KS,Kansas,township,FALSE,20017,Chase
+2001905575,Belleville,Belleville,KS,Kansas,township,FALSE,20019,Chautauqua
+2001911575,Center,Center,KS,Kansas,township,FALSE,20019,Chautauqua
+2001937650,Lafayette,Lafayette,KS,Kansas,township,FALSE,20019,Chautauqua
+2001941525,Little Caney,Little Caney,KS,Kansas,township,FALSE,20019,Chautauqua
+2002112800,Cherokee,Cherokee,KS,Kansas,township,FALSE,20021,Cherokee
+2002116225,Crawford,Crawford,KS,Kansas,township,FALSE,20021,Cherokee
+2002125250,Garden,Garden,KS,Kansas,township,FALSE,20021,Cherokee
+2002142350,Lola,Lola,KS,Kansas,township,FALSE,20021,Cherokee
+2002143075,Lowell,Lowell,KS,Kansas,township,FALSE,20021,Cherokee
+2002143400,Lyon,Lyon,KS,Kansas,township,FALSE,20021,Cherokee
+2002147000,Mineral,Mineral,KS,Kansas,township,FALSE,20021,Cherokee
+2002149725,Neosho,Neosho,KS,Kansas,township,FALSE,20021,Cherokee
+2002156675,Pleasant View,Pleasant View,KS,Kansas,township,FALSE,20021,Cherokee
+2002161350,Ross,Ross,KS,Kansas,township,FALSE,20021,Cherokee
+2002162575,Salamanca,Salamanca,KS,Kansas,township,FALSE,20021,Cherokee
+2002164475,Shawnee,Shawnee,KS,Kansas,township,FALSE,20021,Cherokee
+2002164625,Sheridan,Sheridan,KS,Kansas,township,FALSE,20021,Cherokee
+2002167725,Spring Valley,Spring Valley,KS,Kansas,township,FALSE,20021,Cherokee
+2002306025,Benkelman,Benkelman,KS,Kansas,township,FALSE,20023,Cheyenne
+2002306850,Bird City,Bird City,KS,Kansas,township,FALSE,20023,Cheyenne
+2002309950,Calhoun,Calhoun,KS,Kansas,township,FALSE,20023,Cheyenne
+2002314150,Cleveland Run,Cleveland Run,KS,Kansas,township,FALSE,20023,Cheyenne
+2002335025,Jaqua,Jaqua,KS,Kansas,township,FALSE,20023,Cheyenne
+2002353050,Orlando,Orlando,KS,Kansas,township,FALSE,20023,Cheyenne
+2002375375,Wano,Wano,KS,Kansas,township,FALSE,20023,Cheyenne
+2002502100,Appleton,Appleton,KS,Kansas,township,FALSE,20025,Clark
+2002521375,Englewood,Englewood,KS,Kansas,township,FALSE,20025,Clark
+2002539775,Lexington,Lexington,KS,Kansas,township,FALSE,20025,Clark
+2002902275,Arion,Arion,KS,Kansas,township,FALSE,20029,Cloud
+2002903450,Aurora,Aurora,KS,Kansas,township,FALSE,20029,Cloud
+2002909100,Buffalo,Buffalo,KS,Kansas,township,FALSE,20029,Cloud
+2002911625,Center,Center,KS,Kansas,township,FALSE,20029,Cloud
+2002914775,Colfax,Colfax,KS,Kansas,township,FALSE,20029,Cloud
+2002920150,Elk,Elk,KS,Kansas,township,FALSE,20029,Cloud
+2002927525,Grant,Grant,KS,Kansas,township,FALSE,20029,Cloud
+2002938875,Lawrence,Lawrence,KS,Kansas,township,FALSE,20029,Cloud
+2002940525,Lincoln,Lincoln,KS,Kansas,township,FALSE,20029,Cloud
+2002943425,Lyon,Lyon,KS,Kansas,township,FALSE,20029,Cloud
+2002945925,Meredith,Meredith,KS,Kansas,township,FALSE,20029,Cloud
+2002949600,Nelson,Nelson,KS,Kansas,township,FALSE,20029,Cloud
+2002951750,Oakland,Oakland,KS,Kansas,township,FALSE,20029,Cloud
+2002965375,Shirley,Shirley,KS,Kansas,township,FALSE,20029,Cloud
+2002965425,Sibley,Sibley,KS,Kansas,township,FALSE,20029,Cloud
+2002966250,Solomon,Solomon,KS,Kansas,township,FALSE,20029,Cloud
+2002968050,Starr,Starr,KS,Kansas,township,FALSE,20029,Cloud
+2002969050,Summit,Summit,KS,Kansas,township,FALSE,20029,Cloud
+2003103550,Avon,Avon,KS,Kansas,township,FALSE,20031,Coffey
+2003109425,Burlington,Burlington,KS,Kansas,township,FALSE,20031,Coffey
+2003129775,Hampden,Hampden,KS,Kansas,township,FALSE,20031,Coffey
+2003136650,Key West,Key West,KS,Kansas,township,FALSE,20031,Coffey
+2003139675,LeRoy,LeRoy,KS,Kansas,township,FALSE,20031,Coffey
+2003139925,Liberty,Liberty,KS,Kansas,township,FALSE,20031,Coffey
+2003140550,Lincoln,Lincoln,KS,Kansas,township,FALSE,20031,Coffey
+2003149750,Neosho,Neosho,KS,Kansas,township,FALSE,20031,Coffey
+2003156225,Pleasant,Pleasant,KS,Kansas,township,FALSE,20031,Coffey
+2003157200,Pottawatomie,Pottawatomie,KS,Kansas,township,FALSE,20031,Coffey
+2003160500,Rock Creek,Rock Creek,KS,Kansas,township,FALSE,20031,Coffey
+2003167375,Spring Creek,Spring Creek,KS,Kansas,township,FALSE,20031,Coffey
+2003168000,Star,Star,KS,Kansas,township,FALSE,20031,Coffey
+2003303525,Avilla,Avilla,KS,Kansas,township,FALSE,20033,Comanche
+2003314725,Coldwater,Coldwater,KS,Kansas,township,FALSE,20033,Comanche
+2003357325,Powell,Powell,KS,Kansas,township,FALSE,20033,Comanche
+2003357875,Protection,Protection,KS,Kansas,township,FALSE,20033,Comanche
+2003505025,Beaver,Beaver,KS,Kansas,township,FALSE,20035,Cowley
+2003507875,Bolton,Bolton,KS,Kansas,township,FALSE,20035,Cowley
+2003511250,Cedar,Cedar,KS,Kansas,township,FALSE,20035,Cowley
+2003516375,Creswell,Creswell,KS,Kansas,township,FALSE,20035,Cowley
+2003517950,Dexter,Dexter,KS,Kansas,township,FALSE,20035,Cowley
+2003522475,Fairview,Fairview,KS,Kansas,township,FALSE,20035,Cowley
+2003527550,Grant,Grant,KS,Kansas,township,FALSE,20035,Cowley
+2003530525,Harvey,Harvey,KS,Kansas,township,FALSE,20035,Cowley
+2003539950,Liberty,Liberty,KS,Kansas,township,FALSE,20035,Cowley
+2003544450,Maple,Maple,KS,Kansas,township,FALSE,20035,Cowley
+2003550625,Ninnescah,Ninnescah,KS,Kansas,township,FALSE,20035,Cowley
+2003552850,Omnia,Omnia,KS,Kansas,township,FALSE,20035,Cowley
+2003553625,Otter,Otter,KS,Kansas,township,FALSE,20035,Cowley
+2003556500,Pleasant Valley,Pleasant Valley,KS,Kansas,township,FALSE,20035,Cowley
+2003559275,Richland,Richland,KS,Kansas,township,FALSE,20035,Cowley
+2003560525,Rock Creek,Rock Creek,KS,Kansas,township,FALSE,20035,Cowley
+2003562625,Salem,Salem,KS,Kansas,township,FALSE,20035,Cowley
+2003564650,Sheridan,Sheridan,KS,Kansas,township,FALSE,20035,Cowley
+2003565500,Silver Creek,Silver Creek,KS,Kansas,township,FALSE,20035,Cowley
+2003565575,Silverdale,Silverdale,KS,Kansas,township,FALSE,20035,Cowley
+2003567400,Spring Creek,Spring Creek,KS,Kansas,township,FALSE,20035,Cowley
+2003570725,Tisdale,Tisdale,KS,Kansas,township,FALSE,20035,Cowley
+2003573575,Vernon,Vernon,KS,Kansas,township,FALSE,20035,Cowley
+2003574925,Walnut,Walnut,KS,Kansas,township,FALSE,20035,Cowley
+2003579875,Windsor,Windsor,KS,Kansas,township,FALSE,20035,Cowley
+2003703750,Baker,Baker,KS,Kansas,township,FALSE,20037,Crawford
+2003716250,Crawford,Crawford,KS,Kansas,township,FALSE,20037,Crawford
+2003727575,Grant,Grant,KS,Kansas,township,FALSE,20037,Crawford
+2003740575,Lincoln,Lincoln,KS,Kansas,township,FALSE,20037,Crawford
+2003753125,Osage,Osage,KS,Kansas,township,FALSE,20037,Crawford
+2003764675,Sheridan,Sheridan,KS,Kansas,township,FALSE,20037,Crawford
+2003764875,Sherman,Sherman,KS,Kansas,township,FALSE,20037,Crawford
+2003774975,Walnut,Walnut,KS,Kansas,township,FALSE,20037,Crawford
+2003775575,Washington,Washington,KS,Kansas,township,FALSE,20037,Crawford
+2003901300,Allison,Allison,KS,Kansas,township,FALSE,20039,Decatur
+2003901650,Altory,Altory,KS,Kansas,township,FALSE,20039,Decatur
+2003904475,Bassettville,Bassettville,KS,Kansas,township,FALSE,20039,Decatur
+2003905050,Beaver,Beaver,KS,Kansas,township,FALSE,20039,Decatur
+2003911650,Center,Center,KS,Kansas,township,FALSE,20039,Decatur
+2003915375,Cook,Cook,KS,Kansas,township,FALSE,20039,Decatur
+2003916850,Custer,Custer,KS,Kansas,township,FALSE,20039,Decatur
+2003918625,Dresden,Dresden,KS,Kansas,township,FALSE,20039,Decatur
+2003923425,Finley,Finley,KS,Kansas,township,FALSE,20039,Decatur
+2003925525,Garfield,Garfield,KS,Kansas,township,FALSE,20039,Decatur
+2003927600,Grant,Grant,KS,Kansas,township,FALSE,20039,Decatur
+2003930050,Harlan,Harlan,KS,Kansas,township,FALSE,20039,Decatur
+2003935400,Jennings,Jennings,KS,Kansas,township,FALSE,20039,Decatur
+2003939975,Liberty,Liberty,KS,Kansas,township,FALSE,20039,Decatur
+2003940600,Lincoln,Lincoln,KS,Kansas,township,FALSE,20039,Decatur
+2003941825,Logan,Logan,KS,Kansas,township,FALSE,20039,Decatur
+2003943450,Lyon,Lyon,KS,Kansas,township,FALSE,20039,Decatur
+2003952025,Oberlin,Oberlin,KS,Kansas,township,FALSE,20039,Decatur
+2003952675,Olive,Olive,KS,Kansas,township,FALSE,20039,Decatur
+2003956525,Pleasant Valley,Pleasant Valley,KS,Kansas,township,FALSE,20039,Decatur
+2003957475,Prairie Dog,Prairie Dog,KS,Kansas,township,FALSE,20039,Decatur
+2003961025,Roosevelt,Roosevelt,KS,Kansas,township,FALSE,20039,Decatur
+2003963050,Sappa,Sappa,KS,Kansas,township,FALSE,20039,Decatur
+2003964900,Sherman,Sherman,KS,Kansas,township,FALSE,20039,Decatur
+2003969075,Summit,Summit,KS,Kansas,township,FALSE,20039,Decatur
+2004103975,Banner,Banner,KS,Kansas,township,FALSE,20041,Dickinson
+2004108925,Buckeye,Buckeye,KS,Kansas,township,FALSE,20041,Dickinson
+2004111675,Center,Center,KS,Kansas,township,FALSE,20041,Dickinson
+2004112700,Cheever,Cheever,KS,Kansas,township,FALSE,20041,Dickinson
+2004123550,Flora,Flora,KS,Kansas,township,FALSE,20041,Dickinson
+2004124250,Fragrant Hill,Fragrant Hill,KS,Kansas,township,FALSE,20041,Dickinson
+2004125550,Garfield,Garfield,KS,Kansas,township,FALSE,20041,Dickinson
+2004127625,Grant,Grant,KS,Kansas,township,FALSE,20041,Dickinson
+2004130900,Hayes,Hayes,KS,Kansas,township,FALSE,20041,Dickinson
+2004132625,Holland,Holland,KS,Kansas,township,FALSE,20041,Dickinson
+2004133100,Hope,Hope,KS,Kansas,township,FALSE,20041,Dickinson
+2004135175,Jefferson,Jefferson,KS,Kansas,township,FALSE,20041,Dickinson
+2004140000,Liberty,Liberty,KS,Kansas,township,FALSE,20041,Dickinson
+2004140625,Lincoln,Lincoln,KS,Kansas,township,FALSE,20041,Dickinson
+2004141850,Logan,Logan,KS,Kansas,township,FALSE,20041,Dickinson
+2004143475,Lyon,Lyon,KS,Kansas,township,FALSE,20041,Dickinson
+2004150225,Newbern,Newbern,KS,Kansas,township,FALSE,20041,Dickinson
+2004150800,Noble,Noble,KS,Kansas,township,FALSE,20041,Dickinson
+2004159800,Ridge,Ridge,KS,Kansas,township,FALSE,20041,Dickinson
+2004159900,Rinehart,Rinehart,KS,Kansas,township,FALSE,20041,Dickinson
+2004164925,Sherman,Sherman,KS,Kansas,township,FALSE,20041,Dickinson
+2004172100,Union,Union,KS,Kansas,township,FALSE,20041,Dickinson
+2004177625,Wheatland,Wheatland,KS,Kansas,township,FALSE,20041,Dickinson
+2004179450,Willowdale,Willowdale,KS,Kansas,township,FALSE,20041,Dickinson
+2004309500,Burr Oak,Burr Oak,KS,Kansas,township,FALSE,20043,Doniphan
+2004311700,Center,Center,KS,Kansas,township,FALSE,20043,Doniphan
+2004333850,Independence,Independence,KS,Kansas,township,FALSE,20043,Doniphan
+2004334400,Iowa,Iowa,KS,Kansas,township,FALSE,20043,Doniphan
+2004344675,Marion,Marion,KS,Kansas,township,FALSE,20043,Doniphan
+2004372125,Union,Union,KS,Kansas,township,FALSE,20043,Doniphan
+2004375600,Washington,Washington,KS,Kansas,township,FALSE,20043,Doniphan
+2004376100,Wayne,Wayne,KS,Kansas,township,FALSE,20043,Doniphan
+2004380275,Wolf River,Wolf River,KS,Kansas,township,FALSE,20043,Doniphan
+2004514325,Clinton,Clinton,KS,Kansas,township,FALSE,20045,Douglas
+2004521700,Eudora,Eudora,KS,Kansas,township,FALSE,20045,Douglas
+2004527650,Grant,Grant,KS,Kansas,township,FALSE,20045,Douglas
+2004536075,Kanwaka,Kanwaka,KS,Kansas,township,FALSE,20045,Douglas
+2004539175,Lecompton,Lecompton,KS,Kansas,township,FALSE,20045,Douglas
+2004544700,Marion,Marion,KS,Kansas,township,FALSE,20045,Douglas
+2004554225,Palmyra,Palmyra,KS,Kansas,township,FALSE,20045,Douglas
+2004574400,Wakarusa,Wakarusa,KS,Kansas,township,FALSE,20045,Douglas
+2004579500,Willow Springs,Willow Springs,KS,Kansas,township,FALSE,20045,Douglas
+2004705850,Belpre,Belpre,KS,Kansas,township,FALSE,20047,Edwards
+2004724350,Franklin,Franklin,KS,Kansas,township,FALSE,20047,Edwards
+2004734750,Jackson,Jackson,KS,Kansas,township,FALSE,20047,Edwards
+2004737100,Kinsley,Kinsley,KS,Kansas,township,FALSE,20047,Edwards
+2004740650,Lincoln,Lincoln,KS,Kansas,township,FALSE,20047,Edwards
+2004741875,Logan,Logan,KS,Kansas,township,FALSE,20047,Edwards
+2004751100,North Brown,North Brown,KS,Kansas,township,FALSE,20047,Edwards
+2004766550,South Brown,South Brown,KS,Kansas,township,FALSE,20047,Edwards
+2004771400,Trenton,Trenton,KS,Kansas,township,FALSE,20047,Edwards
+2004776125,Wayne,Wayne,KS,Kansas,township,FALSE,20047,Edwards
+2004920325,Elk Falls,Elk Falls,KS,Kansas,township,FALSE,20049,Elk
+2004928550,Greenfield,Greenfield,KS,Kansas,township,FALSE,20049,Elk
+2004933275,Howard,Howard,KS,Kansas,township,FALSE,20049,Elk
+2004940025,Liberty,Liberty,KS,Kansas,township,FALSE,20049,Elk
+2004942675,Longton,Longton,KS,Kansas,township,FALSE,20049,Elk
+2004951950,Oak Valley,Oak Valley,KS,Kansas,township,FALSE,20049,Elk
+2004954075,Painterhood,Painterhood,KS,Kansas,township,FALSE,20049,Elk
+2004954925,Paw Paw,Paw Paw,KS,Kansas,township,FALSE,20049,Elk
+2004972500,Union Center,Union Center,KS,Kansas,township,FALSE,20049,Elk
+2004979150,Wildcat,Wildcat,KS,Kansas,township,FALSE,20049,Elk
+2005106650,Big Creek,Big Creek,KS,Kansas,township,FALSE,20051,Ellis
+2005108950,Buckeye,Buckeye,KS,Kansas,township,FALSE,20051,Ellis
+2005124625,Freedom,Freedom,KS,Kansas,township,FALSE,20051,Ellis
+2005131525,Herzog,Herzog,KS,Kansas,township,FALSE,20051,Ellis
+2005302575,Ash Creek,Ash Creek,KS,Kansas,township,FALSE,20053,Ellsworth
+2005307025,Black Wolf,Black Wolf,KS,Kansas,township,FALSE,20053,Ellsworth
+2005310800,Carneiro,Carneiro,KS,Kansas,township,FALSE,20053,Ellsworth
+2005313725,Clear Creek,Clear Creek,KS,Kansas,township,FALSE,20053,Ellsworth
+2005315025,Columbia,Columbia,KS,Kansas,township,FALSE,20053,Ellsworth
+2005320525,Ellsworth,Ellsworth,KS,Kansas,township,FALSE,20053,Ellsworth
+2005321150,Empire,Empire,KS,Kansas,township,FALSE,20053,Ellsworth
+2005325575,Garfield,Garfield,KS,Kansas,township,FALSE,20053,Ellsworth
+2005328600,Green Garden,Green Garden,KS,Kansas,township,FALSE,20053,Ellsworth
+2005338600,Langley,Langley,KS,Kansas,township,FALSE,20053,Ellsworth
+2005340675,Lincoln,Lincoln,KS,Kansas,township,FALSE,20053,Ellsworth
+2005349050,Mulberry,Mulberry,KS,Kansas,township,FALSE,20053,Ellsworth
+2005350825,Noble,Noble,KS,Kansas,township,FALSE,20053,Ellsworth
+2005354100,Palacky,Palacky,KS,Kansas,township,FALSE,20053,Ellsworth
+2005364950,Sherman,Sherman,KS,Kansas,township,FALSE,20053,Ellsworth
+2005370450,Thomas,Thomas,KS,Kansas,township,FALSE,20053,Ellsworth
+2005371525,Trivoli,Trivoli,KS,Kansas,township,FALSE,20053,Ellsworth
+2005372800,Valley,Valley,KS,Kansas,township,FALSE,20053,Ellsworth
+2005379700,Wilson,Wilson,KS,Kansas,township,FALSE,20053,Ellsworth
+2005525350,Garden City,Garden City,KS,Kansas,township,FALSE,20055,Finney
+2005525600,Garfield,Garfield,KS,Kansas,township,FALSE,20055,Finney
+2005534675,Ivanhoe,Ivanhoe,KS,Kansas,township,FALSE,20055,Finney
+2005555800,Pierceville,Pierceville,KS,Kansas,township,FALSE,20055,Finney
+2005556550,Pleasant Valley,Pleasant Valley,KS,Kansas,township,FALSE,20055,Finney
+2005564800,Sherlock,Sherlock,KS,Kansas,township,FALSE,20055,Finney
+2005570225,Terry,Terry,KS,Kansas,township,FALSE,20055,Finney
+2005707375,Bloom,Bloom,KS,Kansas,township,FALSE,20057,Ford
+2005709025,Bucklin,Bucklin,KS,Kansas,township,FALSE,20057,Ford
+2005715150,Concord,Concord,KS,Kansas,township,FALSE,20057,Ford
+2005718225,Dodge,Dodge,KS,Kansas,township,FALSE,20057,Ford
+2005721450,Enterprise,Enterprise,KS,Kansas,township,FALSE,20057,Ford
+2005722500,Fairview,Fairview,KS,Kansas,township,FALSE,20057,Ford
+2005723750,Ford,Ford,KS,Kansas,township,FALSE,20057,Ford
+2005727350,Grandview,Grandview,KS,Kansas,township,FALSE,20057,Ford
+2005759300,Richland,Richland,KS,Kansas,township,FALSE,20057,Ford
+2005761575,Royal,Royal,KS,Kansas,township,FALSE,20057,Ford
+2005766150,Sodville,Sodville,KS,Kansas,township,FALSE,20057,Ford
+2005767150,Spearville,Spearville,KS,Kansas,township,FALSE,20057,Ford
+2005777675,Wheatland,Wheatland,KS,Kansas,township,FALSE,20057,Ford
+2005779100,Wilburn,Wilburn,KS,Kansas,township,FALSE,20057,Ford
+2005902075,Appanoose,Appanoose,KS,Kansas,township,FALSE,20059,Franklin
+2005912475,Centropolis,Centropolis,KS,Kansas,township,FALSE,20059,Franklin
+2005916900,Cutler,Cutler,KS,Kansas,township,FALSE,20059,Franklin
+2005924375,Franklin,Franklin,KS,Kansas,township,FALSE,20059,Franklin
+2005928750,Greenwood,Greenwood,KS,Kansas,township,FALSE,20059,Franklin
+2005930300,Harrison,Harrison,KS,Kansas,township,FALSE,20059,Franklin
+2005930925,Hayes,Hayes,KS,Kansas,township,FALSE,20059,Franklin
+2005933000,Homewood,Homewood,KS,Kansas,township,FALSE,20059,Franklin
+2005940700,Lincoln,Lincoln,KS,Kansas,township,FALSE,20059,Franklin
+2005952350,Ohio,Ohio,KS,Kansas,township,FALSE,20059,Franklin
+2005953575,Ottawa,Ottawa,KS,Kansas,township,FALSE,20059,Franklin
+2005955425,Peoria,Peoria,KS,Kansas,township,FALSE,20059,Franklin
+2005957025,Pomona,Pomona,KS,Kansas,township,FALSE,20059,Franklin
+2005957225,Pottawatomie,Pottawatomie,KS,Kansas,township,FALSE,20059,Franklin
+2005959700,Richmond,Richmond,KS,Kansas,township,FALSE,20059,Franklin
+2005979325,Williamsburg,Williamsburg,KS,Kansas,township,FALSE,20059,Franklin
+2006107275,Blakely,Blakely,KS,Kansas,township,FALSE,20061,Geary
+2006134775,Jackson,Jackson,KS,Kansas,township,FALSE,20061,Geary
+2006135200,Jefferson,Jefferson,KS,Kansas,township,FALSE,20061,Geary
+2006140050,Liberty,Liberty,KS,Kansas,township,FALSE,20061,Geary
+2006143500,Lyon,Lyon,KS,Kansas,township,FALSE,20061,Geary
+2006146550,Milford,Milford,KS,Kansas,township,FALSE,20061,Geary
+2006166000,Smoky Hill,Smoky Hill,KS,Kansas,township,FALSE,20061,Geary
+2006180025,Wingfield,Wingfield,KS,Kansas,township,FALSE,20061,Geary
+2006303775,Baker,Baker,KS,Kansas,township,FALSE,20063,Gove
+2006325000,Gaeland,Gaeland,KS,Kansas,township,FALSE,20063,Gove
+2006327075,Gove,Gove,KS,Kansas,township,FALSE,20063,Gove
+2006327225,Grainfield,Grainfield,KS,Kansas,township,FALSE,20063,Gove
+2006328925,Grinnell,Grinnell,KS,Kansas,township,FALSE,20063,Gove
+2006335425,Jerome,Jerome,KS,Kansas,township,FALSE,20063,Gove
+2006338750,Larrabee,Larrabee,KS,Kansas,township,FALSE,20063,Gove
+2006339750,Lewis,Lewis,KS,Kansas,township,FALSE,20063,Gove
+2006355050,Payne,Payne,KS,Kansas,township,FALSE,20063,Gove
+2006501325,Allodium,Allodium,KS,Kansas,township,FALSE,20065,Graham
+2006508850,Bryant,Bryant,KS,Kansas,township,FALSE,20065,Graham
+2006526175,Gettysburg,Gettysburg,KS,Kansas,township,FALSE,20065,Graham
+2006527175,Graham,Graham,KS,Kansas,township,FALSE,20065,Graham
+2006529950,Happy,Happy,KS,Kansas,township,FALSE,20065,Graham
+2006532200,Hill City,Hill City,KS,Kansas,township,FALSE,20065,Graham
+2006534000,Indiana,Indiana,KS,Kansas,township,FALSE,20065,Graham
+2006546625,Millbrook,Millbrook,KS,Kansas,township,FALSE,20065,Graham
+2006548250,Morlan,Morlan,KS,Kansas,township,FALSE,20065,Graham
+2006550575,Nicodemus,Nicodemus,KS,Kansas,township,FALSE,20065,Graham
+2006555900,Pioneer,Pioneer,KS,Kansas,township,FALSE,20065,Graham
+2006566300,Solomon,Solomon,KS,Kansas,township,FALSE,20065,Graham
+2006579225,Wildhorse,Wildhorse,KS,Kansas,township,FALSE,20065,Graham
+2006913300,Cimarron,Cimarron,KS,Kansas,township,FALSE,20069,Gray
+2006915500,Copeland,Copeland,KS,Kansas,township,FALSE,20069,Gray
+2006919525,East Hess,East Hess,KS,Kansas,township,FALSE,20069,Gray
+2006934250,Ingalls,Ingalls,KS,Kansas,township,FALSE,20069,Gray
+2006941900,Logan,Logan,KS,Kansas,township,FALSE,20069,Gray
+2006947900,Montezuma,Montezuma,KS,Kansas,township,FALSE,20069,Gray
+2007303625,Bachelor,Bachelor,KS,Kansas,township,FALSE,20073,Greenwood
+2007321825,Eureka,Eureka,KS,Kansas,township,FALSE,20073,Greenwood
+2007322800,Fall River,Fall River,KS,Kansas,township,FALSE,20073,Greenwood
+2007335000,Janesville,Janesville,KS,Kansas,township,FALSE,20073,Greenwood
+2007338425,Lane,Lane,KS,Kansas,township,FALSE,20073,Greenwood
+2007344075,Madison,Madison,KS,Kansas,township,FALSE,20073,Greenwood
+2007353650,Otter Creek,Otter Creek,KS,Kansas,township,FALSE,20073,Greenwood
+2007356375,Pleasant Grove,Pleasant Grove,KS,Kansas,township,FALSE,20073,Greenwood
+2007358175,Quincy,Quincy,KS,Kansas,township,FALSE,20073,Greenwood
+2007362650,Salem,Salem,KS,Kansas,township,FALSE,20073,Greenwood
+2007362875,Salt Springs,Salt Springs,KS,Kansas,township,FALSE,20073,Greenwood
+2007364600,Shell Rock,Shell Rock,KS,Kansas,township,FALSE,20073,Greenwood
+2007366925,South Salem,South Salem,KS,Kansas,township,FALSE,20073,Greenwood
+2007367425,Spring Creek,Spring Creek,KS,Kansas,township,FALSE,20073,Greenwood
+2007371825,Twin Grove,Twin Grove,KS,Kansas,township,FALSE,20073,Greenwood
+2007504850,Bear Creek,Bear Creek,KS,Kansas,township,FALSE,20075,Hamilton
+2007515425,Coolidge,Coolidge,KS,Kansas,township,FALSE,20075,Hamilton
+2007536425,Kendall,Kendall,KS,Kansas,township,FALSE,20075,Hamilton
+2007771201,Township 1,Township 1,KS,Kansas,township,FALSE,20077,Harper
+2007771205,Township 2,Township 2,KS,Kansas,township,FALSE,20077,Harper
+2007771209,Township 3,Township 3,KS,Kansas,township,FALSE,20077,Harper
+2007771213,Township 4,Township 4,KS,Kansas,township,FALSE,20077,Harper
+2007771217,Township 5,Township 5,KS,Kansas,township,FALSE,20077,Harper
+2007771221,Township 6,Township 6,KS,Kansas,township,FALSE,20077,Harper
+2007901500,Alta,Alta,KS,Kansas,township,FALSE,20079,Harvey
+2007909600,Burrton,Burrton,KS,Kansas,township,FALSE,20079,Harvey
+2007917025,Darlington,Darlington,KS,Kansas,township,FALSE,20079,Harvey
+2007921025,Emma,Emma,KS,Kansas,township,FALSE,20079,Harvey
+2007925300,Garden,Garden,KS,Kansas,township,FALSE,20079,Harvey
+2007929625,Halstead,Halstead,KS,Kansas,township,FALSE,20079,Harvey
+2007931875,Highland,Highland,KS,Kansas,township,FALSE,20079,Harvey
+2007937825,Lake,Lake,KS,Kansas,township,FALSE,20079,Harvey
+2007938150,Lakin,Lakin,KS,Kansas,township,FALSE,20079,Harvey
+2007943925,Macon,Macon,KS,Kansas,township,FALSE,20079,Harvey
+2007950500,Newton,Newton,KS,Kansas,township,FALSE,20079,Harvey
+2007956250,Pleasant,Pleasant,KS,Kansas,township,FALSE,20079,Harvey
+2007959350,Richland,Richland,KS,Kansas,township,FALSE,20079,Harvey
+2007963825,Sedgwick,Sedgwick,KS,Kansas,township,FALSE,20079,Harvey
+2007975225,Walton,Walton,KS,Kansas,township,FALSE,20079,Harvey
+2008118825,Dudley,Dudley,KS,Kansas,township,FALSE,20081,Haskell
+2008130625,Haskell,Haskell,KS,Kansas,township,FALSE,20081,Haskell
+2008141675,Lockport,Lockport,KS,Kansas,township,FALSE,20081,Haskell
+2008306225,Benton,Benton,KS,Kansas,township,FALSE,20083,Hodgeman
+2008311725,Center,Center,KS,Kansas,township,FALSE,20083,Hodgeman
+2008329525,Hallet,Hallet,KS,Kansas,township,FALSE,20083,Hodgeman
+2008344575,Marena,Marena,KS,Kansas,township,FALSE,20083,Hodgeman
+2008351350,North Roscoe,North Roscoe,KS,Kansas,township,FALSE,20083,Hodgeman
+2008363225,Sawlog,Sawlog,KS,Kansas,township,FALSE,20083,Hodgeman
+2008366900,South Roscoe,South Roscoe,KS,Kansas,township,FALSE,20083,Hodgeman
+2008368175,Sterling,Sterling,KS,Kansas,township,FALSE,20083,Hodgeman
+2008372825,Valley,Valley,KS,Kansas,township,FALSE,20083,Hodgeman
+2008717425,Delaware,Delaware,KS,Kansas,township,FALSE,20087,Jefferson
+2008722525,Fairview,Fairview,KS,Kansas,township,FALSE,20087,Jefferson
+2008735250,Jefferson,Jefferson,KS,Kansas,township,FALSE,20087,Jefferson
+2008736125,Kaw,Kaw,KS,Kansas,township,FALSE,20087,Jefferson
+2008736575,Kentucky,Kentucky,KS,Kansas,township,FALSE,20087,Jefferson
+2008751475,Norton,Norton,KS,Kansas,township,FALSE,20087,Jefferson
+2008753400,Oskaloosa,Oskaloosa,KS,Kansas,township,FALSE,20087,Jefferson
+2008753950,Ozawkie,Ozawkie,KS,Kansas,township,FALSE,20087,Jefferson
+2008760575,Rock Creek,Rock Creek,KS,Kansas,township,FALSE,20087,Jefferson
+2008761700,Rural,Rural,KS,Kansas,township,FALSE,20087,Jefferson
+2008763100,Sarcoxie,Sarcoxie,KS,Kansas,township,FALSE,20087,Jefferson
+2008772150,Union,Union,KS,Kansas,township,FALSE,20087,Jefferson
+2008901225,Allen,Allen,KS,Kansas,township,FALSE,20089,Jewell
+2008902975,Athens,Athens,KS,Kansas,township,FALSE,20089,Jewell
+2008908725,Browns Creek,Browns Creek,KS,Kansas,township,FALSE,20089,Jewell
+2008909125,Buffalo,Buffalo,KS,Kansas,township,FALSE,20089,Jewell
+2008909550,Burr Oak,Burr Oak,KS,Kansas,township,FALSE,20089,Jewell
+2008910075,Calvin,Calvin,KS,Kansas,township,FALSE,20089,Jewell
+2008911750,Center,Center,KS,Kansas,township,FALSE,20089,Jewell
+2008921575,Erving,Erving,KS,Kansas,township,FALSE,20089,Jewell
+2008921625,Esbon,Esbon,KS,Kansas,township,FALSE,20089,Jewell
+2008927725,Grant,Grant,KS,Kansas,township,FALSE,20089,Jewell
+2008930350,Harrison,Harrison,KS,Kansas,township,FALSE,20089,Jewell
+2008931900,Highland,Highland,KS,Kansas,township,FALSE,20089,Jewell
+2008932800,Holmwood,Holmwood,KS,Kansas,township,FALSE,20089,Jewell
+2008934375,Ionia,Ionia,KS,Kansas,township,FALSE,20089,Jewell
+2008934800,Jackson,Jackson,KS,Kansas,township,FALSE,20089,Jewell
+2008940450,Limestone,Limestone,KS,Kansas,township,FALSE,20089,Jewell
+2008947800,Montana,Montana,KS,Kansas,township,FALSE,20089,Jewell
+2008952125,Odessa,Odessa,KS,Kansas,township,FALSE,20089,Jewell
+2008957400,Prairie,Prairie,KS,Kansas,township,FALSE,20089,Jewell
+2008959375,Richland,Richland,KS,Kansas,township,FALSE,20089,Jewell
+2008965675,Sinclair,Sinclair,KS,Kansas,township,FALSE,20089,Jewell
+2008973725,Vicksburg,Vicksburg,KS,Kansas,township,FALSE,20089,Jewell
+2008975000,Walnut,Walnut,KS,Kansas,township,FALSE,20089,Jewell
+2008975650,Washington,Washington,KS,Kansas,township,FALSE,20089,Jewell
+2008977925,White Mound,White Mound,KS,Kansas,township,FALSE,20089,Jewell
+2009103225,Aubry,Aubry,KS,Kansas,township,FALSE,20091,Johnson
+2009125450,Gardner,Gardner,KS,Kansas,township,FALSE,20091,Johnson
+2009139800,Lexington,Lexington,KS,Kansas,township,FALSE,20091,Johnson
+2009143625,McCamish,McCamish,KS,Kansas,township,FALSE,20091,Johnson
+2009153825,Oxford,Oxford,KS,Kansas,township,FALSE,20091,Johnson
+2009167650,Spring Hill,Spring Hill,KS,Kansas,township,FALSE,20091,Johnson
+2009317250,Deerfield,Deerfield,KS,Kansas,township,FALSE,20093,Kearny
+2009319550,East Hibbard,East Hibbard,KS,Kansas,township,FALSE,20093,Kearny
+2009330500,Hartland,Hartland,KS,Kansas,township,FALSE,20093,Kearny
+2009336450,Kendall,Kendall,KS,Kansas,township,FALSE,20093,Kearny
+2009338200,Lakin,Lakin,KS,Kansas,township,FALSE,20093,Kearny
+2009367025,Southside,Southside,KS,Kansas,township,FALSE,20093,Kearny
+2009377050,West Hibbard,West Hibbard,KS,Kansas,township,FALSE,20093,Kearny
+2009501250,Allen,Allen,KS,Kansas,township,FALSE,20095,Kingman
+2009505675,Belmont,Belmont,KS,Kansas,township,FALSE,20095,Kingman
+2009506050,Bennett,Bennett,KS,Kansas,township,FALSE,20095,Kingman
+2009510450,Canton,Canton,KS,Kansas,township,FALSE,20095,Kingman
+2009513125,Chikaskia,Chikaskia,KS,Kansas,township,FALSE,20095,Kingman
+2009516925,Dale,Dale,KS,Kansas,township,FALSE,20095,Kingman
+2009518650,Dresden,Dresden,KS,Kansas,township,FALSE,20095,Kingman
+2009519225,Eagle,Eagle,KS,Kansas,township,FALSE,20095,Kingman
+2009521850,Eureka,Eureka,KS,Kansas,township,FALSE,20095,Kingman
+2009522000,Evan,Evan,KS,Kansas,township,FALSE,20095,Kingman
+2009525125,Galesburg,Galesburg,KS,Kansas,township,FALSE,20095,Kingman
+2009533050,Hoosier,Hoosier,KS,Kansas,township,FALSE,20095,Kingman
+2009536975,Kingman,Kingman,KS,Kansas,township,FALSE,20095,Kingman
+2009540150,Liberty,Liberty,KS,Kansas,township,FALSE,20095,Kingman
+2009550650,Ninnescah,Ninnescah,KS,Kansas,township,FALSE,20095,Kingman
+2009555550,Peters,Peters,KS,Kansas,township,FALSE,20095,Kingman
+2009559400,Richland,Richland,KS,Kansas,township,FALSE,20095,Kingman
+2009560375,Rochester,Rochester,KS,Kansas,township,FALSE,20095,Kingman
+2009561725,Rural,Rural,KS,Kansas,township,FALSE,20095,Kingman
+2009572175,Union,Union,KS,Kansas,township,FALSE,20095,Kingman
+2009572850,Valley,Valley,KS,Kansas,township,FALSE,20095,Kingman
+2009573975,Vinita,Vinita,KS,Kansas,township,FALSE,20095,Kingman
+2009577775,White,White,KS,Kansas,township,FALSE,20095,Kingman
+2009910325,Canada,Canada,KS,Kansas,township,FALSE,20099,Labette
+2009920750,Elm Grove,Elm Grove,KS,Kansas,township,FALSE,20099,Labette
+2009922550,Fairview,Fairview,KS,Kansas,township,FALSE,20099,Labette
+2009929350,Hackberry,Hackberry,KS,Kansas,township,FALSE,20099,Labette
+2009933300,Howard,Howard,KS,Kansas,township,FALSE,20099,Labette
+2009940175,Liberty,Liberty,KS,Kansas,township,FALSE,20099,Labette
+2009947850,Montana,Montana,KS,Kansas,township,FALSE,20099,Labette
+2009948850,Mound Valley,Mound Valley,KS,Kansas,township,FALSE,20099,Labette
+2009948950,Mount Pleasant,Mount Pleasant,KS,Kansas,township,FALSE,20099,Labette
+2009949775,Neosho,Neosho,KS,Kansas,township,FALSE,20099,Labette
+2009950975,North,North,KS,Kansas,township,FALSE,20099,Labette
+2009953150,Osage,Osage,KS,Kansas,township,FALSE,20099,Labette
+2009953475,Oswego,Oswego,KS,Kansas,township,FALSE,20099,Labette
+2010100775,Alamota,Alamota,KS,Kansas,township,FALSE,20101,Lane
+2010113050,Cheyenne,Cheyenne,KS,Kansas,township,FALSE,20101,Lane
+2010118075,Dighton,Dighton,KS,Kansas,township,FALSE,20101,Lane
+2010177950,White Rock,White Rock,KS,Kansas,township,FALSE,20101,Lane
+2010179725,Wilson,Wilson,KS,Kansas,township,FALSE,20101,Lane
+2010301100,Alexandria,Alexandria,KS,Kansas,township,FALSE,20103,Leavenworth
+2010317450,Delaware,Delaware,KS,Kansas,township,FALSE,20103,Leavenworth
+2010319625,Easton,Easton,KS,Kansas,township,FALSE,20103,Leavenworth
+2010322325,Fairmount,Fairmount,KS,Kansas,township,FALSE,20103,Leavenworth
+2010332125,High Prairie,High Prairie,KS,Kansas,township,FALSE,20103,Leavenworth
+2010336700,Kickapoo,Kickapoo,KS,Kansas,township,FALSE,20103,Leavenworth
+2010358950,Reno,Reno,KS,Kansas,township,FALSE,20103,Leavenworth
+2010365000,Sherman,Sherman,KS,Kansas,township,FALSE,20103,Leavenworth
+2010368500,Stranger,Stranger,KS,Kansas,township,FALSE,20103,Leavenworth
+2010370825,Tonganoxie,Tonganoxie,KS,Kansas,township,FALSE,20103,Leavenworth
+2010504525,Battle Creek,Battle Creek,KS,Kansas,township,FALSE,20105,Lincoln
+2010515000,Colorado,Colorado,KS,Kansas,township,FALSE,20105,Lincoln
+2010524425,Franklin,Franklin,KS,Kansas,township,FALSE,20105,Lincoln
+2010526800,Golden Belt,Golden Belt,KS,Kansas,township,FALSE,20105,Lincoln
+2010541925,Logan,Logan,KS,Kansas,township,FALSE,20105,Lincoln
+2010544100,Madison,Madison,KS,Kansas,township,FALSE,20105,Lincoln
+2010556275,Pleasant,Pleasant,KS,Kansas,township,FALSE,20105,Lincoln
+2010562800,Salt Creek,Salt Creek,KS,Kansas,township,FALSE,20105,Lincoln
+2010563525,Scott,Scott,KS,Kansas,township,FALSE,20105,Lincoln
+2010707625,Blue Mound,Blue Mound,KS,Kansas,township,FALSE,20107,Linn
+2010712350,Centerville,Centerville,KS,Kansas,township,FALSE,20107,Linn
+2010740200,Liberty,Liberty,KS,Kansas,township,FALSE,20107,Linn
+2010740825,Lincoln,Lincoln,KS,Kansas,township,FALSE,20107,Linn
+2010748775,Mound City,Mound City,KS,Kansas,township,FALSE,20107,Linn
+2010754375,Paris,Paris,KS,Kansas,township,FALSE,20107,Linn
+2010757175,Potosi,Potosi,KS,Kansas,township,FALSE,20107,Linn
+2010763550,Scott,Scott,KS,Kansas,township,FALSE,20107,Linn
+2010764700,Sheridan,Sheridan,KS,Kansas,township,FALSE,20107,Linn
+2010767875,Stanton,Stanton,KS,Kansas,township,FALSE,20107,Linn
+2010772925,Valley,Valley,KS,Kansas,township,FALSE,20107,Linn
+2010903350,Augustine,Augustine,KS,Kansas,township,FALSE,20109,Logan
+2010920225,Elkader,Elkader,KS,Kansas,township,FALSE,20109,Logan
+2010939200,Lees,Lees,KS,Kansas,township,FALSE,20109,Logan
+2010942325,Logansport,Logansport,KS,Kansas,township,FALSE,20109,Logan
+2010943600,McAllaster,McAllaster,KS,Kansas,township,FALSE,20109,Logan
+2010948050,Monument,Monument,KS,Kansas,township,FALSE,20109,Logan
+2010951850,Oakley,Oakley,KS,Kansas,township,FALSE,20109,Logan
+2010955025,Paxton,Paxton,KS,Kansas,township,FALSE,20109,Logan
+2010961900,Russell Springs,Russell Springs,KS,Kansas,township,FALSE,20109,Logan
+2010976900,Western,Western,KS,Kansas,township,FALSE,20109,Logan
+2010980100,Winona,Winona,KS,Kansas,township,FALSE,20109,Logan
+2011100525,Agnes City,Agnes City,KS,Kansas,township,FALSE,20111,Lyon
+2011101700,Americus,Americus,KS,Kansas,township,FALSE,20111,Lyon
+2011111800,Center,Center,KS,Kansas,township,FALSE,20111,Lyon
+2011120687,Elmendaro,Elmendaro,KS,Kansas,township,FALSE,20111,Lyon
+2011121300,Emporia,Emporia,KS,Kansas,township,FALSE,20111,Lyon
+2011124750,Fremont,Fremont,KS,Kansas,township,FALSE,20111,Lyon
+2011134700,Ivy,Ivy,KS,Kansas,township,FALSE,20111,Lyon
+2011134825,Jackson,Jackson,KS,Kansas,township,FALSE,20111,Lyon
+2011155825,Pike,Pike,KS,Kansas,township,FALSE,20111,Lyon
+2011158625,Reading,Reading,KS,Kansas,township,FALSE,20111,Lyon
+2011175925,Waterloo,Waterloo,KS,Kansas,township,FALSE,20111,Lyon
+2011304550,Battle Hill,Battle Hill,KS,Kansas,township,FALSE,20113,McPherson
+2011307925,Bonaville,Bonaville,KS,Kansas,township,FALSE,20113,McPherson
+2011310500,Canton,Canton,KS,Kansas,township,FALSE,20113,McPherson
+2011310950,Castle,Castle,KS,Kansas,township,FALSE,20113,McPherson
+2011317575,Delmore,Delmore,KS,Kansas,township,FALSE,20113,McPherson
+2011321200,Empire,Empire,KS,Kansas,township,FALSE,20113,McPherson
+2011329150,Groveland,Groveland,KS,Kansas,township,FALSE,20113,McPherson
+2011329325,Gypsum Creek,Gypsum Creek,KS,Kansas,township,FALSE,20113,McPherson
+2011330225,Harper,Harper,KS,Kansas,township,FALSE,20113,McPherson
+2011330950,Hayes,Hayes,KS,Kansas,township,FALSE,20113,McPherson
+2011334850,Jackson,Jackson,KS,Kansas,township,FALSE,20113,McPherson
+2011336900,King City,King City,KS,Kansas,township,FALSE,20113,McPherson
+2011341600,Little Valley,Little Valley,KS,Kansas,township,FALSE,20113,McPherson
+2011342525,Lone Tree,Lone Tree,KS,Kansas,township,FALSE,20113,McPherson
+2011343975,McPherson,McPherson,KS,Kansas,township,FALSE,20113,McPherson
+2011344950,Marquette,Marquette,KS,Kansas,township,FALSE,20113,McPherson
+2011345975,Meridian,Meridian,KS,Kansas,township,FALSE,20113,McPherson
+2011348675,Mound,Mound,KS,Kansas,township,FALSE,20113,McPherson
+2011350350,New Gottland,New Gottland,KS,Kansas,township,FALSE,20113,McPherson
+2011366025,Smoky Hill,Smoky Hill,KS,Kansas,township,FALSE,20113,McPherson
+2011367000,South Sharps Creek,South Sharps Creek,KS,Kansas,township,FALSE,20113,McPherson
+2011367750,Spring Valley,Spring Valley,KS,Kansas,township,FALSE,20113,McPherson
+2011369475,Superior,Superior,KS,Kansas,township,FALSE,20113,McPherson
+2011371700,Turkey Creek,Turkey Creek,KS,Kansas,township,FALSE,20113,McPherson
+2011372225,Union,Union,KS,Kansas,township,FALSE,20113,McPherson
+2011511075,Catlin,Catlin,KS,Kansas,township,FALSE,20115,Marion
+2011512437,Centre,Centre,KS,Kansas,township,FALSE,20115,Marion
+2011513750,Clear Creek,Clear Creek,KS,Kansas,township,FALSE,20115,Marion
+2011518550,Doyle,Doyle,KS,Kansas,township,FALSE,20115,Marion
+2011519100,Durham Park,Durham Park,KS,Kansas,township,FALSE,20115,Marion
+2011519325,East Branch,East Branch,KS,Kansas,township,FALSE,20115,Marion
+2011522350,Fairplay,Fairplay,KS,Kansas,township,FALSE,20115,Marion
+2011525075,Gale,Gale,KS,Kansas,township,FALSE,20115,Marion
+2011527775,Grant,Grant,KS,Kansas,township,FALSE,20115,Marion
+2011539250,Lehigh,Lehigh,KS,Kansas,township,FALSE,20115,Marion
+2011540225,Liberty,Liberty,KS,Kansas,township,FALSE,20115,Marion
+2011541950,Logan,Logan,KS,Kansas,township,FALSE,20115,Marion
+2011545800,Menno,Menno,KS,Kansas,township,FALSE,20115,Marion
+2011555125,Peabody,Peabody,KS,Kansas,township,FALSE,20115,Marion
+2011560000,Risley,Risley,KS,Kansas,township,FALSE,20115,Marion
+2011576775,West Branch,West Branch,KS,Kansas,township,FALSE,20115,Marion
+2011579750,Wilson,Wilson,KS,Kansas,township,FALSE,20115,Marion
+2011703850,Balderson,Balderson,KS,Kansas,township,FALSE,20117,Marshall
+2011706725,Bigelow,Bigelow,KS,Kansas,township,FALSE,20117,Marshall
+2011707675,Blue Rapids,Blue Rapids,KS,Kansas,township,FALSE,20117,Marshall
+2011707700,Blue Rapids City,Blue Rapids City,KS,Kansas,township,FALSE,20117,Marshall
+2011711850,Center,Center,KS,Kansas,township,FALSE,20117,Marshall
+2011713875,Clear Fork,Clear Fork,KS,Kansas,township,FALSE,20117,Marshall
+2011714100,Cleveland,Cleveland,KS,Kansas,township,FALSE,20117,Marshall
+2011715850,Cottage Hill,Cottage Hill,KS,Kansas,township,FALSE,20117,Marshall
+2011720600,Elm Creek,Elm Creek,KS,Kansas,township,FALSE,20117,Marshall
+2011724450,Franklin,Franklin,KS,Kansas,township,FALSE,20117,Marshall
+2011729225,Guittard,Guittard,KS,Kansas,township,FALSE,20117,Marshall
+2011731450,Herkimer,Herkimer,KS,Kansas,township,FALSE,20117,Marshall
+2011740850,Lincoln,Lincoln,KS,Kansas,township,FALSE,20117,Marshall
+2011741975,Logan,Logan,KS,Kansas,township,FALSE,20117,Marshall
+2011745075,Marysville,Marysville,KS,Kansas,township,FALSE,20117,Marshall
+2011749275,Murray,Murray,KS,Kansas,township,FALSE,20117,Marshall
+2011750850,Noble,Noble,KS,Kansas,township,FALSE,20117,Marshall
+2011752550,Oketo,Oketo,KS,Kansas,township,FALSE,20117,Marshall
+2011759450,Richland,Richland,KS,Kansas,township,FALSE,20117,Marshall
+2011760425,Rock,Rock,KS,Kansas,township,FALSE,20117,Marshall
+2011762100,St. Bridget,St. Bridget,KS,Kansas,township,FALSE,20117,Marshall
+2011773550,Vermillion,Vermillion,KS,Kansas,township,FALSE,20117,Marshall
+2011775025,Walnut,Walnut,KS,Kansas,township,FALSE,20117,Marshall
+2011775975,Waterville,Waterville,KS,Kansas,township,FALSE,20117,Marshall
+2011776525,Wells,Wells,KS,Kansas,township,FALSE,20117,Marshall
+2011913325,Cimarron,Cimarron,KS,Kansas,township,FALSE,20119,Meade
+2011916450,Crooked Creek,Crooked Creek,KS,Kansas,township,FALSE,20119,Meade
+2011945350,Meade Center,Meade Center,KS,Kansas,township,FALSE,20119,Meade
+2011946025,Mertilla,Mertilla,KS,Kansas,township,FALSE,20119,Meade
+2011962925,Sand Creek,Sand Creek,KS,Kansas,township,FALSE,20119,Meade
+2011977300,West Plains,West Plains,KS,Kansas,township,FALSE,20119,Meade
+2012145100,Marysville,Marysville,KS,Kansas,township,FALSE,20121,Miami
+2012146100,Miami,Miami,KS,Kansas,township,FALSE,20121,Miami
+2012146225,Middle Creek,Middle Creek,KS,Kansas,township,FALSE,20121,Miami
+2012148700,Mound,Mound,KS,Kansas,township,FALSE,20121,Miami
+2012153175,Osage,Osage,KS,Kansas,township,FALSE,20121,Miami
+2012153250,Osawatomie,Osawatomie,KS,Kansas,township,FALSE,20121,Miami
+2012154275,Paola,Paola,KS,Kansas,township,FALSE,20121,Miami
+2012159475,Richland,Richland,KS,Kansas,township,FALSE,20121,Miami
+2012167925,Stanton,Stanton,KS,Kansas,township,FALSE,20121,Miami
+2012168825,Sugar Creek,Sugar Creek,KS,Kansas,township,FALSE,20121,Miami
+2012170125,Ten Mile,Ten Mile,KS,Kansas,township,FALSE,20121,Miami
+2012172950,Valley,Valley,KS,Kansas,township,FALSE,20121,Miami
+2012176225,Wea,Wea,KS,Kansas,township,FALSE,20121,Miami
+2012302625,Asherville,Asherville,KS,Kansas,township,FALSE,20123,Mitchell
+2012305800,Beloit,Beloit,KS,Kansas,township,FALSE,20123,Mitchell
+2012307425,Bloomfield,Bloomfield,KS,Kansas,township,FALSE,20123,Mitchell
+2012307575,Blue Hill,Blue Hill,KS,Kansas,township,FALSE,20123,Mitchell
+2012310850,Carr Creek,Carr Creek,KS,Kansas,township,FALSE,20123,Mitchell
+2012311150,Cawker,Cawker,KS,Kansas,township,FALSE,20123,Mitchell
+2012316875,Custer,Custer,KS,Kansas,township,FALSE,20123,Mitchell
+2012321875,Eureka,Eureka,KS,Kansas,township,FALSE,20123,Mitchell
+2012326525,Glen Elder,Glen Elder,KS,Kansas,township,FALSE,20123,Mitchell
+2012342025,Logan,Logan,KS,Kansas,township,FALSE,20123,Mitchell
+2012356050,Pittsburg,Pittsburg,KS,Kansas,township,FALSE,20123,Mitchell
+2012356825,Plum Creek,Plum Creek,KS,Kansas,township,FALSE,20123,Mitchell
+2012361500,Round Springs,Round Springs,KS,Kansas,township,FALSE,20123,Mitchell
+2012362825,Salt Creek,Salt Creek,KS,Kansas,township,FALSE,20123,Mitchell
+2012366450,Solomon Rapids,Solomon Rapids,KS,Kansas,township,FALSE,20123,Mitchell
+2012371725,Turkey Creek,Turkey Creek,KS,Kansas,township,FALSE,20123,Mitchell
+2012375150,Walnut Creek,Walnut Creek,KS,Kansas,township,FALSE,20123,Mitchell
+2012510400,Caney,Caney,KS,Kansas,township,FALSE,20125,Montgomery
+2012512850,Cherokee,Cherokee,KS,Kansas,township,FALSE,20125,Montgomery
+2012512875,Cherry,Cherry,KS,Kansas,township,FALSE,20125,Montgomery
+2012518700,Drum Creek,Drum Creek,KS,Kansas,township,FALSE,20125,Montgomery
+2012523325,Fawn Creek,Fawn Creek,KS,Kansas,township,FALSE,20125,Montgomery
+2012533900,Independence,Independence,KS,Kansas,township,FALSE,20125,Montgomery
+2012540275,Liberty,Liberty,KS,Kansas,township,FALSE,20125,Montgomery
+2012542900,Louisburg,Louisburg,KS,Kansas,township,FALSE,20125,Montgomery
+2012554525,Parker,Parker,KS,Kansas,township,FALSE,20125,Montgomery
+2012561925,Rutland,Rutland,KS,Kansas,township,FALSE,20125,Montgomery
+2012569750,Sycamore,Sycamore,KS,Kansas,township,FALSE,20125,Montgomery
+2012576825,West Cherry,West Cherry,KS,Kansas,township,FALSE,20125,Montgomery
+2012731975,Highland,Highland,KS,Kansas,township,FALSE,20127,Morris
+2012771206,Township 2,Township 2,KS,Kansas,township,FALSE,20127,Morris
+2012771218,Township 5,Township 5,KS,Kansas,township,FALSE,20127,Morris
+2012771227,Township 7,Township 7,KS,Kansas,township,FALSE,20127,Morris
+2012771232,Township 8,Township 8,KS,Kansas,township,FALSE,20127,Morris
+2012771237,Township 9,Township 9,KS,Kansas,township,FALSE,20127,Morris
+2012959225,Richfield,Richfield,KS,Kansas,township,FALSE,20129,Morton
+2013100275,Adams,Adams,KS,Kansas,township,FALSE,20131,Nemaha
+2013106375,Berwick,Berwick,KS,Kansas,township,FALSE,20131,Nemaha
+2013110575,Capioma,Capioma,KS,Kansas,township,FALSE,20131,Nemaha
+2013111900,Center,Center,KS,Kansas,township,FALSE,20131,Nemaha
+2013113775,Clear Creek,Clear Creek,KS,Kansas,township,FALSE,20131,Nemaha
+2013126275,Gilman,Gilman,KS,Kansas,township,FALSE,20131,Nemaha
+2013127275,Granada,Granada,KS,Kansas,township,FALSE,20131,Nemaha
+2013130375,Harrison,Harrison,KS,Kansas,township,FALSE,20131,Nemaha
+2013132900,Home,Home,KS,Kansas,township,FALSE,20131,Nemaha
+2013133725,Illinois,Illinois,KS,Kansas,township,FALSE,20131,Nemaha
+2013144775,Marion,Marion,KS,Kansas,township,FALSE,20131,Nemaha
+2013147475,Mitchell,Mitchell,KS,Kansas,township,FALSE,20131,Nemaha
+2013149625,Nemaha,Nemaha,KS,Kansas,township,FALSE,20131,Nemaha
+2013150050,Neuchatel,Neuchatel,KS,Kansas,township,FALSE,20131,Nemaha
+2013158750,Red Vermillion,Red Vermillion,KS,Kansas,township,FALSE,20131,Nemaha
+2013158900,Reilly,Reilly,KS,Kansas,township,FALSE,20131,Nemaha
+2013159725,Richmond,Richmond,KS,Kansas,township,FALSE,20131,Nemaha
+2013160600,Rock Creek,Rock Creek,KS,Kansas,township,FALSE,20131,Nemaha
+2013175675,Washington,Washington,KS,Kansas,township,FALSE,20131,Nemaha
+2013177575,Wetmore,Wetmore,KS,Kansas,township,FALSE,20131,Nemaha
+2013306675,Big Creek,Big Creek,KS,Kansas,township,FALSE,20133,Neosho
+2013310525,Canville,Canville,KS,Kansas,township,FALSE,20133,Neosho
+2013312375,Centerville,Centerville,KS,Kansas,township,FALSE,20133,Neosho
+2013312975,Chetopa,Chetopa,KS,Kansas,township,FALSE,20133,Neosho
+2013321525,Erie,Erie,KS,Kansas,township,FALSE,20133,Neosho
+2013327800,Grant,Grant,KS,Kansas,township,FALSE,20133,Neosho
+2013337600,Ladore,Ladore,KS,Kansas,township,FALSE,20133,Neosho
+2013340875,Lincoln,Lincoln,KS,Kansas,township,FALSE,20133,Neosho
+2013347250,Mission,Mission,KS,Kansas,township,FALSE,20133,Neosho
+2013365300,Shiloh,Shiloh,KS,Kansas,township,FALSE,20133,Neosho
+2013370650,Tioga,Tioga,KS,Kansas,township,FALSE,20133,Neosho
+2013375175,Walnut Grove,Walnut Grove,KS,Kansas,township,FALSE,20133,Neosho
+2013504800,Bazine,Bazine,KS,Kansas,township,FALSE,20135,Ness
+2013511925,Center,Center,KS,Kansas,township,FALSE,20135,Ness
+2013519775,Eden,Eden,KS,Kansas,township,FALSE,20135,Ness
+2013523875,Forrester,Forrester,KS,Kansas,township,FALSE,20135,Ness
+2013524475,Franklin,Franklin,KS,Kansas,township,FALSE,20135,Ness
+2013532100,Highpoint,Highpoint,KS,Kansas,township,FALSE,20135,Ness
+2013535550,Johnson,Johnson,KS,Kansas,township,FALSE,20135,Ness
+2013550125,Nevada,Nevada,KS,Kansas,township,FALSE,20135,Ness
+2013552400,Ohio,Ohio,KS,Kansas,township,FALSE,20135,Ness
+2013575400,Waring,Waring,KS,Kansas,township,FALSE,20135,Ness
+2013701450,Almena-District 4,Almena-District 4,KS,Kansas,township,FALSE,20137,Norton
+2013712260,Center-District 1,Center-District 1,KS,Kansas,township,FALSE,20137,Norton
+2013732060,Highland-District 2,Highland-District 2,KS,Kansas,township,FALSE,20137,Norton
+2013766410,Solomon-District 3,Solomon-District 3,KS,Kansas,township,FALSE,20137,Norton
+2013900450,Agency,Agency,KS,Kansas,township,FALSE,20139,Osage
+2013902550,Arvonia,Arvonia,KS,Kansas,township,FALSE,20139,Osage
+2013904175,Barclay,Barclay,KS,Kansas,township,FALSE,20139,Osage
+2013909375,Burlingame,Burlingame,KS,Kansas,township,FALSE,20139,Osage
+2013918575,Dragoon,Dragoon,KS,Kansas,township,FALSE,20139,Osage
+2013920175,Elk,Elk,KS,Kansas,township,FALSE,20139,Osage
+2013922150,Fairfax,Fairfax,KS,Kansas,township,FALSE,20139,Osage
+2013927850,Grant,Grant,KS,Kansas,township,FALSE,20139,Osage
+2013935725,Junction,Junction,KS,Kansas,township,FALSE,20139,Osage
+2013940925,Lincoln,Lincoln,KS,Kansas,township,FALSE,20139,Osage
+2013945725,Melvern,Melvern,KS,Kansas,township,FALSE,20139,Osage
+2013952725,Olivet,Olivet,KS,Kansas,township,FALSE,20139,Osage
+2013959825,Ridgeway,Ridgeway,KS,Kansas,township,FALSE,20139,Osage
+2013963700,Scranton,Scranton,KS,Kansas,township,FALSE,20139,Osage
+2013969500,Superior,Superior,KS,Kansas,township,FALSE,20139,Osage
+2013973200,Valley Brook,Valley Brook,KS,Kansas,township,FALSE,20139,Osage
+2014106425,Bethany,Bethany,KS,Kansas,township,FALSE,20141,Osborne
+2014107400,Bloom,Bloom,KS,Kansas,township,FALSE,20141,Osborne
+2014115625,Corinth,Corinth,KS,Kansas,township,FALSE,20141,Osborne
+2014116100,Covert,Covert,KS,Kansas,township,FALSE,20141,Osborne
+2014117500,Delhi,Delhi,KS,Kansas,township,FALSE,20141,Osborne
+2014127875,Grant,Grant,KS,Kansas,township,FALSE,20141,Osborne
+2014129825,Hancock,Hancock,KS,Kansas,township,FALSE,20141,Osborne
+2014130850,Hawkeye,Hawkeye,KS,Kansas,township,FALSE,20141,Osborne
+2014133925,Independence,Independence,KS,Kansas,township,FALSE,20141,Osborne
+2014134875,Jackson,Jackson,KS,Kansas,township,FALSE,20141,Osborne
+2014136750,Kill Creek,Kill Creek,KS,Kansas,township,FALSE,20141,Osborne
+2014138925,Lawrence,Lawrence,KS,Kansas,township,FALSE,20141,Osborne
+2014140300,Liberty,Liberty,KS,Kansas,township,FALSE,20141,Osborne
+2014148875,Mount Ayr,Mount Ayr,KS,Kansas,township,FALSE,20141,Osborne
+2014149450,Natoma,Natoma,KS,Kansas,township,FALSE,20141,Osborne
+2014155350,Penn,Penn,KS,Kansas,township,FALSE,20141,Osborne
+2014161375,Ross,Ross,KS,Kansas,township,FALSE,20141,Osborne
+2014161475,Round Mound,Round Mound,KS,Kansas,township,FALSE,20141,Osborne
+2014169150,Sumner,Sumner,KS,Kansas,township,FALSE,20141,Osborne
+2014170575,Tilden,Tilden,KS,Kansas,township,FALSE,20141,Osborne
+2014173000,Valley,Valley,KS,Kansas,township,FALSE,20141,Osborne
+2014173750,Victor,Victor,KS,Kansas,township,FALSE,20141,Osborne
+2014179975,Winfield,Winfield,KS,Kansas,township,FALSE,20141,Osborne
+2014306100,Bennington,Bennington,KS,Kansas,township,FALSE,20143,Ottawa
+2014307150,Blaine,Blaine,KS,Kansas,township,FALSE,20143,Ottawa
+2014308975,Buckeye,Buckeye,KS,Kansas,township,FALSE,20143,Ottawa
+2014311975,Center,Center,KS,Kansas,township,FALSE,20143,Ottawa
+2014312575,Chapman,Chapman,KS,Kansas,township,FALSE,20143,Ottawa
+2014315175,Concord,Concord,KS,Kansas,township,FALSE,20143,Ottawa
+2014316725,Culver,Culver,KS,Kansas,township,FALSE,20143,Ottawa
+2014319075,Durham,Durham,KS,Kansas,township,FALSE,20143,Ottawa
+2014324075,Fountain,Fountain,KS,Kansas,township,FALSE,20143,Ottawa
+2014325725,Garfield,Garfield,KS,Kansas,township,FALSE,20143,Ottawa
+2014327900,Grant,Grant,KS,Kansas,township,FALSE,20143,Ottawa
+2014331325,Henry,Henry,KS,Kansas,township,FALSE,20143,Ottawa
+2014340950,Lincoln,Lincoln,KS,Kansas,township,FALSE,20143,Ottawa
+2014342050,Logan,Logan,KS,Kansas,township,FALSE,20143,Ottawa
+2014348500,Morton,Morton,KS,Kansas,township,FALSE,20143,Ottawa
+2014353600,Ottawa,Ottawa,KS,Kansas,township,FALSE,20143,Ottawa
+2014359500,Richland,Richland,KS,Kansas,township,FALSE,20143,Ottawa
+2014364725,Sheridan,Sheridan,KS,Kansas,township,FALSE,20143,Ottawa
+2014365025,Sherman,Sherman,KS,Kansas,township,FALSE,20143,Ottawa
+2014367950,Stanton,Stanton,KS,Kansas,township,FALSE,20143,Ottawa
+2014502825,Ash Valley,Ash Valley,KS,Kansas,township,FALSE,20145,Pawnee
+2014508750,Browns Grove,Browns Grove,KS,Kansas,township,FALSE,20145,Pawnee
+2014515225,Conkling,Conkling,KS,Kansas,township,FALSE,20145,Pawnee
+2014525775,Garfield,Garfield,KS,Kansas,township,FALSE,20145,Pawnee
+2014527925,Grant,Grant,KS,Kansas,township,FALSE,20145,Pawnee
+2014536625,Keysville,Keysville,KS,Kansas,township,FALSE,20145,Pawnee
+2014538725,Larned,Larned,KS,Kansas,township,FALSE,20145,Pawnee
+2014540975,Lincoln,Lincoln,KS,Kansas,township,FALSE,20145,Pawnee
+2014542075,Logan,Logan,KS,Kansas,township,FALSE,20145,Pawnee
+2014548525,Morton,Morton,KS,Kansas,township,FALSE,20145,Pawnee
+2014553000,Orange,Orange,KS,Kansas,township,FALSE,20145,Pawnee
+2014554800,Pawnee,Pawnee,KS,Kansas,township,FALSE,20145,Pawnee
+2014556400,Pleasant Grove,Pleasant Grove,KS,Kansas,township,FALSE,20145,Pawnee
+2014556475,Pleasant Ridge,Pleasant Ridge,KS,Kansas,township,FALSE,20145,Pawnee
+2014556600,Pleasant Valley,Pleasant Valley,KS,Kansas,township,FALSE,20145,Pawnee
+2014560050,River,River,KS,Kansas,township,FALSE,20145,Pawnee
+2014563025,Santa Fe,Santa Fe,KS,Kansas,township,FALSE,20145,Pawnee
+2014563250,Sawmill,Sawmill,KS,Kansas,township,FALSE,20145,Pawnee
+2014565275,Shiley,Shiley,KS,Kansas,township,FALSE,20145,Pawnee
+2014573225,Valley Center,Valley Center,KS,Kansas,township,FALSE,20145,Pawnee
+2014575050,Walnut,Walnut,KS,Kansas,township,FALSE,20145,Pawnee
+2014702150,Arcade,Arcade,KS,Kansas,township,FALSE,20147,Phillips
+2014705100,Beaver,Beaver,KS,Kansas,township,FALSE,20147,Phillips
+2014705700,Belmont,Belmont,KS,Kansas,township,FALSE,20147,Phillips
+2014708075,Bow Creek,Bow Creek,KS,Kansas,township,FALSE,20147,Phillips
+2014716550,Crystal,Crystal,KS,Kansas,township,FALSE,20147,Phillips
+2014717100,Dayton,Dayton,KS,Kansas,township,FALSE,20147,Phillips
+2014717200,Deer Creek,Deer Creek,KS,Kansas,township,FALSE,20147,Phillips
+2014724650,Freedom,Freedom,KS,Kansas,township,FALSE,20147,Phillips
+2014726650,Glenwood,Glenwood,KS,Kansas,township,FALSE,20147,Phillips
+2014727450,Granite,Granite,KS,Kansas,township,FALSE,20147,Phillips
+2014728775,Greenwood,Greenwood,KS,Kansas,township,FALSE,20147,Phillips
+2014737300,Kirwin,Kirwin,KS,Kansas,township,FALSE,20147,Phillips
+2014742125,Logan,Logan,KS,Kansas,township,FALSE,20147,Phillips
+2014742625,Long Island,Long Island,KS,Kansas,township,FALSE,20147,Phillips
+2014748725,Mound,Mound,KS,Kansas,township,FALSE,20147,Phillips
+2014755700,Phillipsburg,Phillipsburg,KS,Kansas,township,FALSE,20147,Phillips
+2014756125,Plainview,Plainview,KS,Kansas,township,FALSE,20147,Phillips
+2014756775,Plum,Plum,KS,Kansas,township,FALSE,20147,Phillips
+2014757550,Prairie View,Prairie View,KS,Kansas,township,FALSE,20147,Phillips
+2014761800,Rushville,Rushville,KS,Kansas,township,FALSE,20147,Phillips
+2014766350,Solomon,Solomon,KS,Kansas,township,FALSE,20147,Phillips
+2014769175,Sumner,Sumner,KS,Kansas,township,FALSE,20147,Phillips
+2014771175,Towanda,Towanda,KS,Kansas,township,FALSE,20147,Phillips
+2014773025,Valley,Valley,KS,Kansas,township,FALSE,20147,Phillips
+2014775075,Walnut,Walnut,KS,Kansas,township,FALSE,20147,Phillips
+2014905950,Belvue,Belvue,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014907550,Blue,Blue,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014907725,Blue Valley,Blue Valley,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014912000,Center,Center,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014913800,Clear Creek,Clear Creek,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014921125,Emmett,Emmett,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014927950,Grant,Grant,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014928450,Green,Green,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014941000,Lincoln,Lincoln,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014942550,Lone Tree,Lone Tree,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014942950,Louisville,Louisville,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014946700,Mill Creek,Mill Creek,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014957250,Pottawatomie,Pottawatomie,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014960625,Rock Creek,Rock Creek,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014962150,St. Clere,St. Clere,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014962225,St. George,St. George,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014962425,St. Marys,St. Marys,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014964300,Shannon,Shannon,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014965050,Sherman,Sherman,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014967475,Spring Creek,Spring Creek,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014972250,Union,Union,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014973875,Vienna,Vienna,KS,Kansas,township,FALSE,20149,Pottawatomie
+2014975350,Wamego,Wamego,KS,Kansas,township,FALSE,20149,Pottawatomie
+2015171223,Township 6,Township 6,KS,Kansas,township,FALSE,20151,Pratt
+2015171228,Township 7,Township 7,KS,Kansas,township,FALSE,20151,Pratt
+2015171233,Township 8,Township 8,KS,Kansas,township,FALSE,20151,Pratt
+2015171238,Township 9,Township 9,KS,Kansas,township,FALSE,20151,Pratt
+2015171242,Township 10,Township 10,KS,Kansas,township,FALSE,20151,Pratt
+2015171245,Township 11,Township 11,KS,Kansas,township,FALSE,20151,Pratt
+2015171248,Township 12,Township 12,KS,Kansas,township,FALSE,20151,Pratt
+2015300175,Achilles,Achilles,KS,Kansas,township,FALSE,20153,Rawlins
+2015303175,Atwood,Atwood,KS,Kansas,township,FALSE,20153,Rawlins
+2015312037,Center,Center,KS,Kansas,township,FALSE,20153,Rawlins
+2015318675,Driftwood,Driftwood,KS,Kansas,township,FALSE,20153,Rawlins
+2015331462,Herl,Herl,KS,Kansas,township,FALSE,20153,Rawlins
+2015335300,Jefferson,Jefferson,KS,Kansas,township,FALSE,20153,Rawlins
+2015343200,Ludell,Ludell,KS,Kansas,township,FALSE,20153,Rawlins
+2015347175,Mirage,Mirage,KS,Kansas,township,FALSE,20153,Rawlins
+2015360362,Rocewood,Rocewood,KS,Kansas,township,FALSE,20153,Rawlins
+2015372275,Union,Union,KS,Kansas,township,FALSE,20153,Rawlins
+2015500875,Albion,Albion,KS,Kansas,township,FALSE,20155,Reno
+2015502350,Arlington,Arlington,KS,Kansas,township,FALSE,20155,Reno
+2015505350,Bell,Bell,KS,Kansas,township,FALSE,20155,Reno
+2015511000,Castleton,Castleton,KS,Kansas,township,FALSE,20155,Reno
+2015512050,Center,Center,KS,Kansas,township,FALSE,20155,Reno
+2015513600,Clay,Clay,KS,Kansas,township,FALSE,20155,Reno
+2015521475,Enterprise,Enterprise,KS,Kansas,township,FALSE,20155,Reno
+2015528025,Grant,Grant,KS,Kansas,township,FALSE,20155,Reno
+2015529025,Grove,Grove,KS,Kansas,township,FALSE,20155,Reno
+2015530750,Haven,Haven,KS,Kansas,township,FALSE,20155,Reno
+2015531000,Hayes,Hayes,KS,Kansas,township,FALSE,20155,Reno
+2015533550,Huntsville,Huntsville,KS,Kansas,township,FALSE,20155,Reno
+2015538525,Langdon,Langdon,KS,Kansas,township,FALSE,20155,Reno
+2015541050,Lincoln,Lincoln,KS,Kansas,township,FALSE,20155,Reno
+2015541550,Little River,Little River,KS,Kansas,township,FALSE,20155,Reno
+2015541700,Loda,Loda,KS,Kansas,township,FALSE,20155,Reno
+2015545450,Medford,Medford,KS,Kansas,township,FALSE,20155,Reno
+2015545600,Medora,Medora,KS,Kansas,township,FALSE,20155,Reno
+2015546125,Miami,Miami,KS,Kansas,township,FALSE,20155,Reno
+2015550700,Ninnescah,Ninnescah,KS,Kansas,township,FALSE,20155,Reno
+2015556750,Plevna,Plevna,KS,Kansas,township,FALSE,20155,Reno
+2015558975,Reno,Reno,KS,Kansas,township,FALSE,20155,Reno
+2015561150,Roscoe,Roscoe,KS,Kansas,township,FALSE,20155,Reno
+2015562850,Salt Creek,Salt Creek,KS,Kansas,township,FALSE,20155,Reno
+2015569200,Sumner,Sumner,KS,Kansas,township,FALSE,20155,Reno
+2015569825,Sylvia,Sylvia,KS,Kansas,township,FALSE,20155,Reno
+2015571600,Troy,Troy,KS,Kansas,township,FALSE,20155,Reno
+2015573075,Valley,Valley,KS,Kansas,township,FALSE,20155,Reno
+2015575100,Walnut,Walnut,KS,Kansas,township,FALSE,20155,Reno
+2015577175,Westminster,Westminster,KS,Kansas,township,FALSE,20155,Reno
+2015580775,Yoder,Yoder,KS,Kansas,township,FALSE,20155,Reno
+2015700900,Albion,Albion,KS,Kansas,township,FALSE,20157,Republic
+2015705150,Beaver,Beaver,KS,Kansas,township,FALSE,20157,Republic
+2015705625,Belleville,Belleville,KS,Kansas,township,FALSE,20157,Republic
+2015706550,Big Bend,Big Bend,KS,Kansas,township,FALSE,20157,Republic
+2015716050,Courtland,Courtland,KS,Kansas,township,FALSE,20157,Republic
+2015720275,Elk Creek,Elk Creek,KS,Kansas,township,FALSE,20157,Republic
+2015722575,Fairview,Fairview,KS,Kansas,township,FALSE,20157,Republic
+2015723200,Farmington,Farmington,KS,Kansas,township,FALSE,20157,Republic
+2015724675,Freedom,Freedom,KS,Kansas,township,FALSE,20157,Republic
+2015728050,Grant,Grant,KS,Kansas,township,FALSE,20157,Republic
+2015735325,Jefferson,Jefferson,KS,Kansas,township,FALSE,20157,Republic
+2015740325,Liberty,Liberty,KS,Kansas,township,FALSE,20157,Republic
+2015741075,Lincoln,Lincoln,KS,Kansas,township,FALSE,20157,Republic
+2015751575,Norway,Norway,KS,Kansas,township,FALSE,20157,Republic
+2015759575,Richland,Richland,KS,Kansas,township,FALSE,20157,Republic
+2015761200,Rose Creek,Rose Creek,KS,Kansas,township,FALSE,20157,Republic
+2015763375,Scandia,Scandia,KS,Kansas,township,FALSE,20157,Republic
+2015772300,Union,Union,KS,Kansas,township,FALSE,20157,Republic
+2015775700,Washington,Washington,KS,Kansas,township,FALSE,20157,Republic
+2015777975,White Rock,White Rock,KS,Kansas,township,FALSE,20157,Republic
+2015903075,Atlanta,Atlanta,KS,Kansas,township,FALSE,20159,Rice
+2015905375,Bell,Bell,KS,Kansas,township,FALSE,20159,Rice
+2015912075,Center,Center,KS,Kansas,township,FALSE,20159,Rice
+2015919725,East Washington,East Washington,KS,Kansas,township,FALSE,20159,Rice
+2015921900,Eureka,Eureka,KS,Kansas,township,FALSE,20159,Rice
+2015923100,Farmer,Farmer,KS,Kansas,township,FALSE,20159,Rice
+2015925175,Galt,Galt,KS,Kansas,township,FALSE,20159,Rice
+2015930425,Harrison,Harrison,KS,Kansas,township,FALSE,20159,Rice
+2015941100,Lincoln,Lincoln,KS,Kansas,township,FALSE,20159,Rice
+2015947525,Mitchell,Mitchell,KS,Kansas,township,FALSE,20159,Rice
+2015952150,Odessa,Odessa,KS,Kansas,township,FALSE,20159,Rice
+2015955925,Pioneer,Pioneer,KS,Kansas,township,FALSE,20159,Rice
+2015958575,Raymond,Raymond,KS,Kansas,township,FALSE,20159,Rice
+2015960725,Rockville,Rockville,KS,Kansas,township,FALSE,20159,Rice
+2015968225,Sterling,Sterling,KS,Kansas,township,FALSE,20159,Rice
+2015972325,Union,Union,KS,Kansas,township,FALSE,20159,Rice
+2015973100,Valley,Valley,KS,Kansas,township,FALSE,20159,Rice
+2015973825,Victoria,Victoria,KS,Kansas,township,FALSE,20159,Rice
+2015977425,West Washington,West Washington,KS,Kansas,township,FALSE,20159,Rice
+2015979775,Wilson,Wilson,KS,Kansas,township,FALSE,20159,Rice
+2016102725,Ashland,Ashland,KS,Kansas,township,FALSE,20161,Riley
+2016103825,Bala,Bala,KS,Kansas,township,FALSE,20161,Riley
+2016112100,Center,Center,KS,Kansas,township,FALSE,20161,Riley
+2016122950,Fancy Creek,Fancy Creek,KS,Kansas,township,FALSE,20161,Riley
+2016128075,Grant,Grant,KS,Kansas,township,FALSE,20161,Riley
+2016134900,Jackson,Jackson,KS,Kansas,township,FALSE,20161,Riley
+2016144125,Madison,Madison,KS,Kansas,township,FALSE,20161,Riley
+2016144275,Manhattan,Manhattan,KS,Kansas,township,FALSE,20161,Riley
+2016145225,May Day,May Day,KS,Kansas,township,FALSE,20161,Riley
+2016152300,Ogden,Ogden,KS,Kansas,township,FALSE,20161,Riley
+2016165075,Sherman,Sherman,KS,Kansas,township,FALSE,20161,Riley
+2016169650,Swede Creek,Swede Creek,KS,Kansas,township,FALSE,20161,Riley
+2016179175,Wildcat,Wildcat,KS,Kansas,township,FALSE,20161,Riley
+2016180900,Zeandale,Zeandale,KS,Kansas,township,FALSE,20161,Riley
+2016371203,Township 1,Township 1,KS,Kansas,township,FALSE,20163,Rooks
+2016371207,Township 2,Township 2,KS,Kansas,township,FALSE,20163,Rooks
+2016371211,Township 3,Township 3,KS,Kansas,township,FALSE,20163,Rooks
+2016371215,Township 4,Township 4,KS,Kansas,township,FALSE,20163,Rooks
+2016371219,Township 5,Township 5,KS,Kansas,township,FALSE,20163,Rooks
+2016371224,Township 6,Township 6,KS,Kansas,township,FALSE,20163,Rooks
+2016371229,Township 7,Township 7,KS,Kansas,township,FALSE,20163,Rooks
+2016371234,Township 8,Township 8,KS,Kansas,township,FALSE,20163,Rooks
+2016371239,Township 9,Township 9,KS,Kansas,township,FALSE,20163,Rooks
+2016371243,Township 10,Township 10,KS,Kansas,township,FALSE,20163,Rooks
+2016371246,Township 11,Township 11,KS,Kansas,township,FALSE,20163,Rooks
+2016371249,Township 12,Township 12,KS,Kansas,township,FALSE,20163,Rooks
+2016501087,Alexander-Belle Prairie,Alexander-Belle Prairie,KS,Kansas,township,FALSE,20165,Rush
+2016504075,Banner,Banner,KS,Kansas,township,FALSE,20165,Rush
+2016506775,Big Timber,Big Timber,KS,Kansas,township,FALSE,20165,Rush
+2016512125,Center,Center,KS,Kansas,township,FALSE,20165,Rush
+2016525800,Garfield,Garfield,KS,Kansas,township,FALSE,20165,Rush
+2016529812,Hampton-Fairview,Hampton-Fairview,KS,Kansas,township,FALSE,20165,Rush
+2016533750,Illinois,Illinois,KS,Kansas,township,FALSE,20165,Rush
+2016537525,La Crosse-Brookdale,La Crosse-Brookdale,KS,Kansas,township,FALSE,20165,Rush
+2016542500,Lone Star,Lone Star,KS,Kansas,township,FALSE,20165,Rush
+2016555950,Pioneer,Pioneer,KS,Kansas,township,FALSE,20165,Rush
+2016556325,Pleasantdale,Pleasantdale,KS,Kansas,township,FALSE,20165,Rush
+2016572350,Union,Union,KS,Kansas,township,FALSE,20165,Rush
+2016706700,Big Creek,Big Creek,KS,Kansas,township,FALSE,20167,Russell
+2016712150,Center,Center,KS,Kansas,township,FALSE,20167,Russell
+2016722200,Fairfield,Fairfield,KS,Kansas,township,FALSE,20167,Russell
+2016722650,Fairview,Fairview,KS,Kansas,township,FALSE,20167,Russell
+2016728100,Grant,Grant,KS,Kansas,township,FALSE,20167,Russell
+2016741125,Lincoln,Lincoln,KS,Kansas,township,FALSE,20167,Russell
+2016743275,Luray,Luray,KS,Kansas,township,FALSE,20167,Russell
+2016754350,Paradise,Paradise,KS,Kansas,township,FALSE,20167,Russell
+2016756925,Plymouth,Plymouth,KS,Kansas,township,FALSE,20167,Russell
+2016761850,Russell,Russell,KS,Kansas,township,FALSE,20167,Russell
+2016774600,Waldo,Waldo,KS,Kansas,township,FALSE,20167,Russell
+2016780125,Winterset,Winterset,KS,Kansas,township,FALSE,20167,Russell
+2016910100,Cambria,Cambria,KS,Kansas,township,FALSE,20169,Saline
+2016917125,Dayton,Dayton,KS,Kansas,township,FALSE,20169,Saline
+2016920650,Elm Creek,Elm Creek,KS,Kansas,township,FALSE,20169,Saline
+2016921925,Eureka,Eureka,KS,Kansas,township,FALSE,20169,Saline
+2016922925,Falun,Falun,KS,Kansas,township,FALSE,20169,Saline
+2016926475,Glendale,Glendale,KS,Kansas,township,FALSE,20169,Saline
+2016928375,Greeley,Greeley,KS,Kansas,township,FALSE,20169,Saline
+2016929275,Gypsum,Gypsum,KS,Kansas,township,FALSE,20169,Saline
+2016940350,Liberty,Liberty,KS,Kansas,township,FALSE,20169,Saline
+2016952425,Ohio,Ohio,KS,Kansas,township,FALSE,20169,Saline
+2016956625,Pleasant Valley,Pleasant Valley,KS,Kansas,township,FALSE,20169,Saline
+2016966050,Smoky Hill,Smoky Hill,KS,Kansas,township,FALSE,20169,Saline
+2016966075,Smoky View,Smoky View,KS,Kansas,township,FALSE,20169,Saline
+2016966125,Smolan,Smolan,KS,Kansas,township,FALSE,20169,Saline
+2016966375,Solomon,Solomon,KS,Kansas,township,FALSE,20169,Saline
+2016967500,Spring Creek,Spring Creek,KS,Kansas,township,FALSE,20169,Saline
+2016975125,Walnut,Walnut,KS,Kansas,township,FALSE,20169,Saline
+2016975725,Washington,Washington,KS,Kansas,township,FALSE,20169,Saline
+2017105175,Beaver,Beaver,KS,Kansas,township,FALSE,20171,Scott
+2017134575,Isbel,Isbel,KS,Kansas,township,FALSE,20171,Scott
+2017300425,Afton,Afton,KS,Kansas,township,FALSE,20173,Sedgwick
+2017303125,Attica,Attica,KS,Kansas,township,FALSE,20173,Sedgwick
+2017319250,Eagle,Eagle,KS,Kansas,township,FALSE,20173,Sedgwick
+2017321550,Erie,Erie,KS,Kansas,township,FALSE,20173,Sedgwick
+2017325400,Garden Plain,Garden Plain,KS,Kansas,township,FALSE,20173,Sedgwick
+2017327300,Grand River,Grand River,KS,Kansas,township,FALSE,20173,Sedgwick
+2017328125,Grant,Grant,KS,Kansas,township,FALSE,20173,Sedgwick
+2017328400,Greeley,Greeley,KS,Kansas,township,FALSE,20173,Sedgwick
+2017329300,Gypsum,Gypsum,KS,Kansas,township,FALSE,20173,Sedgwick
+2017333775,Illinois,Illinois,KS,Kansas,township,FALSE,20173,Sedgwick
+2017336250,Kechi,Kechi,KS,Kansas,township,FALSE,20173,Sedgwick
+2017341150,Lincoln,Lincoln,KS,Kansas,township,FALSE,20173,Sedgwick
+2017347125,Minneha,Minneha,KS,Kansas,township,FALSE,20173,Sedgwick
+2017348550,Morton,Morton,KS,Kansas,township,FALSE,20173,Sedgwick
+2017350725,Ninnescah,Ninnescah,KS,Kansas,township,FALSE,20173,Sedgwick
+2017352450,Ohio,Ohio,KS,Kansas,township,FALSE,20173,Sedgwick
+2017354425,Park,Park,KS,Kansas,township,FALSE,20173,Sedgwick
+2017355075,Payne,Payne,KS,Kansas,township,FALSE,20173,Sedgwick
+2017360125,Riverside,Riverside,KS,Kansas,township,FALSE,20173,Sedgwick
+2017360675,Rockford,Rockford,KS,Kansas,township,FALSE,20173,Sedgwick
+2017362675,Salem,Salem,KS,Kansas,township,FALSE,20173,Sedgwick
+2017365100,Sherman,Sherman,KS,Kansas,township,FALSE,20173,Sedgwick
+2017372375,Union,Union,KS,Kansas,township,FALSE,20173,Sedgwick
+2017373275,Valley Center,Valley Center,KS,Kansas,township,FALSE,20173,Sedgwick
+2017374050,Viola,Viola,KS,Kansas,township,FALSE,20173,Sedgwick
+2017374300,Waco,Waco,KS,Kansas,township,FALSE,20173,Sedgwick
+2017523000,Fargo,Fargo,KS,Kansas,township,FALSE,20175,Seward
+2017539850,Liberal,Liberal,KS,Kansas,township,FALSE,20175,Seward
+2017564075,Seward,Seward,KS,Kansas,township,FALSE,20175,Seward
+2017703275,Auburn,Auburn,KS,Kansas,township,FALSE,20177,Shawnee
+2017718475,Dover,Dover,KS,Kansas,township,FALSE,20177,Shawnee
+2017729075,Grove,Grove,KS,Kansas,township,FALSE,20177,Shawnee
+2017745850,Menoken,Menoken,KS,Kansas,township,FALSE,20177,Shawnee
+2017747275,Mission,Mission,KS,Kansas,township,FALSE,20177,Shawnee
+2017747700,Monmouth,Monmouth,KS,Kansas,township,FALSE,20177,Shawnee
+2017761425,Rossville,Rossville,KS,Kansas,township,FALSE,20177,Shawnee
+2017765625,Silver Lake,Silver Lake,KS,Kansas,township,FALSE,20177,Shawnee
+2017766225,Soldier,Soldier,KS,Kansas,township,FALSE,20177,Shawnee
+2017770100,Tecumseh,Tecumseh,KS,Kansas,township,FALSE,20177,Shawnee
+2017771025,Topeka,Topeka,KS,Kansas,township,FALSE,20177,Shawnee
+2017779350,Williamsport,Williamsport,KS,Kansas,township,FALSE,20177,Shawnee
+2017908125,Bowcreek,Bowcreek,KS,Kansas,township,FALSE,20179,Sheridan
+2017966400,Solomon,Solomon,KS,Kansas,township,FALSE,20179,Sheridan
+2018128150,Grant,Grant,KS,Kansas,township,FALSE,20181,Sherman
+2018134600,Itasca,Itasca,KS,Kansas,township,FALSE,20181,Sherman
+2018141650,Llanos,Llanos,KS,Kansas,township,FALSE,20181,Sherman
+2018142250,Logan,Logan,KS,Kansas,township,FALSE,20181,Sherman
+2018144025,McPherson,McPherson,KS,Kansas,township,FALSE,20181,Sherman
+2018168150,Stateline,Stateline,KS,Kansas,township,FALSE,20181,Sherman
+2018174175,Voltaire,Voltaire,KS,Kansas,township,FALSE,20181,Sherman
+2018175750,Washington,Washington,KS,Kansas,township,FALSE,20181,Sherman
+2018304100,Banner,Banner,KS,Kansas,township,FALSE,20183,Smith
+2018305200,Beaver,Beaver,KS,Kansas,township,FALSE,20183,Smith
+2018307200,Blaine,Blaine,KS,Kansas,township,FALSE,20183,Smith
+2018311350,Cedar,Cedar,KS,Kansas,township,FALSE,20183,Smith
+2018312175,Center,Center,KS,Kansas,township,FALSE,20183,Smith
+2018315525,Cora,Cora,KS,Kansas,township,FALSE,20183,Smith
+2018316575,Crystal Plains,Crystal Plains,KS,Kansas,township,FALSE,20183,Smith
+2018318300,Dor,Dor,KS,Kansas,township,FALSE,20183,Smith
+2018325825,Garfield,Garfield,KS,Kansas,township,FALSE,20183,Smith
+2018326150,German,German,KS,Kansas,township,FALSE,20183,Smith
+2018330100,Harlan,Harlan,KS,Kansas,township,FALSE,20183,Smith
+2018330550,Harvey,Harvey,KS,Kansas,township,FALSE,20183,Smith
+2018333225,Houston,Houston,KS,Kansas,township,FALSE,20183,Smith
+2018338450,Lane,Lane,KS,Kansas,township,FALSE,20183,Smith
+2018341200,Lincoln,Lincoln,KS,Kansas,township,FALSE,20183,Smith
+2018342275,Logan,Logan,KS,Kansas,township,FALSE,20183,Smith
+2018345000,Martin,Martin,KS,Kansas,township,FALSE,20183,Smith
+2018351650,Oak,Oak,KS,Kansas,township,FALSE,20183,Smith
+2018354825,Pawnee,Pawnee,KS,Kansas,township,FALSE,20183,Smith
+2018356300,Pleasant,Pleasant,KS,Kansas,township,FALSE,20183,Smith
+2018369625,Swan,Swan,KS,Kansas,township,FALSE,20183,Smith
+2018373175,Valley,Valley,KS,Kansas,township,FALSE,20183,Smith
+2018375775,Washington,Washington,KS,Kansas,township,FALSE,20183,Smith
+2018376275,Webster,Webster,KS,Kansas,township,FALSE,20183,Smith
+2018378000,White Rock,White Rock,KS,Kansas,township,FALSE,20183,Smith
+2018500800,Albano,Albano,KS,Kansas,township,FALSE,20185,Stafford
+2018509825,Byron,Byron,KS,Kansas,township,FALSE,20185,Stafford
+2018513825,Clear Creek,Clear Creek,KS,Kansas,township,FALSE,20185,Stafford
+2018514125,Cleveland,Cleveland,KS,Kansas,township,FALSE,20185,Stafford
+2018518375,Douglas,Douglas,KS,Kansas,township,FALSE,20185,Stafford
+2018519350,East Cooper,East Cooper,KS,Kansas,township,FALSE,20185,Stafford
+2018522675,Fairview,Fairview,KS,Kansas,township,FALSE,20185,Stafford
+2018523250,Farmington,Farmington,KS,Kansas,township,FALSE,20185,Stafford
+2018531025,Hayes,Hayes,KS,Kansas,township,FALSE,20185,Stafford
+2018541225,Lincoln,Lincoln,KS,Kansas,township,FALSE,20185,Stafford
+2018551375,North Seward,North Seward,KS,Kansas,township,FALSE,20185,Stafford
+2018552475,Ohio,Ohio,KS,Kansas,township,FALSE,20185,Stafford
+2018558050,Putnam,Putnam,KS,Kansas,township,FALSE,20185,Stafford
+2018559650,Richland,Richland,KS,Kansas,township,FALSE,20185,Stafford
+2018561300,Rose Valley,Rose Valley,KS,Kansas,township,FALSE,20185,Stafford
+2018562300,St. John,St. John,KS,Kansas,township,FALSE,20185,Stafford
+2018566975,South Seward,South Seward,KS,Kansas,township,FALSE,20185,Stafford
+2018567800,Stafford,Stafford,KS,Kansas,township,FALSE,20185,Stafford
+2018572450,Union,Union,KS,Kansas,township,FALSE,20185,Stafford
+2018576875,West Cooper,West Cooper,KS,Kansas,township,FALSE,20185,Stafford
+2018580800,York,York,KS,Kansas,township,FALSE,20185,Stafford
+2019103575,Avon,Avon,KS,Kansas,township,FALSE,20191,Sumner
+2019105525,Belle Plaine,Belle Plaine,KS,Kansas,township,FALSE,20191,Sumner
+2019107750,Bluff,Bluff,KS,Kansas,township,FALSE,20191,Sumner
+2019109925,Caldwell,Caldwell,KS,Kansas,township,FALSE,20191,Sumner
+2019113150,Chikaskia,Chikaskia,KS,Kansas,township,FALSE,20191,Sumner
+2019115300,Conway,Conway,KS,Kansas,township,FALSE,20191,Sumner
+2019116300,Creek,Creek,KS,Kansas,township,FALSE,20191,Sumner
+2019118200,Dixon,Dixon,KS,Kansas,township,FALSE,20191,Sumner
+2019118525,Downs,Downs,KS,Kansas,township,FALSE,20191,Sumner
+2019119800,Eden,Eden,KS,Kansas,township,FALSE,20191,Sumner
+2019122875,Falls,Falls,KS,Kansas,township,FALSE,20191,Sumner
+2019126975,Gore,Gore,KS,Kansas,township,FALSE,20191,Sumner
+2019128525,Greene,Greene,KS,Kansas,township,FALSE,20191,Sumner
+2019129175,Guelph,Guelph,KS,Kansas,township,FALSE,20191,Sumner
+2019130125,Harmon,Harmon,KS,Kansas,township,FALSE,20191,Sumner
+2019133800,Illinois,Illinois,KS,Kansas,township,FALSE,20191,Sumner
+2019134925,Jackson,Jackson,KS,Kansas,township,FALSE,20191,Sumner
+2019142400,London,London,KS,Kansas,township,FALSE,20191,Sumner
+2019148375,Morris,Morris,KS,Kansas,township,FALSE,20191,Sumner
+2019153335,Osborne,Osborne,KS,Kansas,township,FALSE,20191,Sumner
+2019153875,Oxford,Oxford,KS,Kansas,township,FALSE,20191,Sumner
+2019154175,Palestine,Palestine,KS,Kansas,township,FALSE,20191,Sumner
+2019161950,Ryan,Ryan,KS,Kansas,township,FALSE,20191,Sumner
+2019164000,Seventy-Six,Seventy-Six,KS,Kansas,township,FALSE,20191,Sumner
+2019166675,South Haven,South Haven,KS,Kansas,township,FALSE,20191,Sumner
+2019167575,Springdale,Springdale,KS,Kansas,township,FALSE,20191,Sumner
+2019169225,Sumner,Sumner,KS,Kansas,township,FALSE,20191,Sumner
+2019173350,Valverde,Valverde,KS,Kansas,township,FALSE,20191,Sumner
+2019175300,Walton,Walton,KS,Kansas,township,FALSE,20191,Sumner
+2019176500,Wellington,Wellington,KS,Kansas,township,FALSE,20191,Sumner
+2019304325,Barrett,Barrett,KS,Kansas,township,FALSE,20193,Thomas
+2019319475,East Hale,East Hale,KS,Kansas,township,FALSE,20193,Thomas
+2019336925,Kingery,Kingery,KS,Kansas,township,FALSE,20193,Thomas
+2019337425,Lacey,Lacey,KS,Kansas,township,FALSE,20193,Thomas
+2019345775,Menlo,Menlo,KS,Kansas,township,FALSE,20193,Thomas
+2019348200,Morgan,Morgan,KS,Kansas,township,FALSE,20193,Thomas
+2019351300,North Randall,North Randall,KS,Kansas,township,FALSE,20193,Thomas
+2019361525,Rovohl,Rovohl,KS,Kansas,township,FALSE,20193,Thomas
+2019365900,Smith,Smith,KS,Kansas,township,FALSE,20193,Thomas
+2019366875,South Randall,South Randall,KS,Kansas,township,FALSE,20193,Thomas
+2019368975,Summers,Summers,KS,Kansas,township,FALSE,20193,Thomas
+2019376650,Wendell,Wendell,KS,Kansas,township,FALSE,20193,Thomas
+2019376975,West Hale,West Hale,KS,Kansas,township,FALSE,20193,Thomas
+2019514925,Collyer,Collyer,KS,Kansas,township,FALSE,20195,Trego
+2019524500,Franklin,Franklin,KS,Kansas,township,FALSE,20195,Trego
+2019526425,Glencoe,Glencoe,KS,Kansas,township,FALSE,20195,Trego
+2019552250,Ogallah,Ogallah,KS,Kansas,township,FALSE,20195,Trego
+2019560150,Riverside,Riverside,KS,Kansas,township,FALSE,20195,Trego
+2019574475,WaKeeney,WaKeeney,KS,Kansas,township,FALSE,20195,Trego
+2019579137,Wilcox,Wilcox,KS,Kansas,township,FALSE,20195,Trego
+2019701375,Alma,Alma,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019723125,Farmer,Farmer,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019725850,Garfield,Garfield,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019736150,Kaw,Kaw,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019744525,Maple Hill,Maple Hill,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019746725,Mill Creek,Mill Creek,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019747300,Mission Creek,Mission Creek,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019750275,Newbury,Newbury,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019756800,Plumb,Plumb,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019760650,Rock Creek,Rock Creek,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019774250,Wabaunsee,Wabaunsee,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019775800,Washington,Washington,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019779525,Wilmington,Wilmington,KS,Kansas,township,FALSE,20197,Wabaunsee
+2019930450,Harrison,Harrison,KS,Kansas,township,FALSE,20199,Wallace
+2019964400,Sharon Springs,Sharon Springs,KS,Kansas,township,FALSE,20199,Wallace
+2019974775,Wallace,Wallace,KS,Kansas,township,FALSE,20199,Wallace
+2019976700,Weskan,Weskan,KS,Kansas,township,FALSE,20199,Wallace
+2020104275,Barnes,Barnes,KS,Kansas,township,FALSE,20201,Washington
+2020108250,Brantford,Brantford,KS,Kansas,township,FALSE,20201,Washington
+2020112625,Charleston,Charleston,KS,Kansas,township,FALSE,20201,Washington
+2020114225,Clifton,Clifton,KS,Kansas,township,FALSE,20201,Washington
+2020114750,Coleman,Coleman,KS,Kansas,township,FALSE,20201,Washington
+2020123275,Farmington,Farmington,KS,Kansas,township,FALSE,20201,Washington
+2020124525,Franklin,Franklin,KS,Kansas,township,FALSE,20201,Washington
+2020128175,Grant,Grant,KS,Kansas,township,FALSE,20201,Washington
+2020128650,Greenleaf,Greenleaf,KS,Kansas,township,FALSE,20201,Washington
+2020129425,Haddam,Haddam,KS,Kansas,township,FALSE,20201,Washington
+2020129900,Hanover,Hanover,KS,Kansas,township,FALSE,20201,Washington
+2020132025,Highland,Highland,KS,Kansas,township,FALSE,20201,Washington
+2020133950,Independence,Independence,KS,Kansas,township,FALSE,20201,Washington
+2020136850,Kimeo,Kimeo,KS,Kansas,township,FALSE,20201,Washington
+2020141250,Lincoln,Lincoln,KS,Kansas,township,FALSE,20201,Washington
+2020141450,Linn,Linn,KS,Kansas,township,FALSE,20201,Washington
+2020141500,Little Blue,Little Blue,KS,Kansas,township,FALSE,20201,Washington
+2020142300,Logan,Logan,KS,Kansas,township,FALSE,20201,Washington
+2020143025,Lowe,Lowe,KS,Kansas,township,FALSE,20201,Washington
+2020146750,Mill Creek,Mill Creek,KS,Kansas,township,FALSE,20201,Washington
+2020164775,Sheridan,Sheridan,KS,Kansas,township,FALSE,20201,Washington
+2020165125,Sherman,Sherman,KS,Kansas,township,FALSE,20201,Washington
+2020168550,Strawberry,Strawberry,KS,Kansas,township,FALSE,20201,Washington
+2020172475,Union,Union,KS,Kansas,township,FALSE,20201,Washington
+2020175850,Washington,Washington,KS,Kansas,township,FALSE,20201,Washington
+2020511375,Cedar,Cedar,KS,Kansas,township,FALSE,20205,Wilson
+2020512225,Center,Center,KS,Kansas,township,FALSE,20205,Wilson
+2020513000,Chetopa,Chetopa,KS,Kansas,township,FALSE,20205,Wilson
+2020514825,Colfax,Colfax,KS,Kansas,township,FALSE,20205,Wilson
+2020522825,Fall River,Fall River,KS,Kansas,township,FALSE,20205,Wilson
+2020529200,Guilford,Guilford,KS,Kansas,township,FALSE,20205,Wilson
+2020549675,Neodesha,Neodesha,KS,Kansas,township,FALSE,20205,Wilson
+2020550200,Newark,Newark,KS,Kansas,township,FALSE,20205,Wilson
+2020556650,Pleasant Valley,Pleasant Valley,KS,Kansas,township,FALSE,20205,Wilson
+2020557425,Prairie,Prairie,KS,Kansas,township,FALSE,20205,Wilson
+2020573500,Verdigris,Verdigris,KS,Kansas,township,FALSE,20205,Wilson
+2020712250,Center,Center,KS,Kansas,township,FALSE,20207,Woodson
+2020740375,Liberty,Liberty,KS,Kansas,township,FALSE,20207,Woodson
+2020749850,Neosho Falls,Neosho Falls,KS,Kansas,township,FALSE,20207,Woodson
+2020751025,North,North,KS,Kansas,township,FALSE,20207,Woodson
+2020755475,Perry,Perry,KS,Kansas,township,FALSE,20207,Woodson
+2020771075,Toronto,Toronto,KS,Kansas,township,FALSE,20207,Woodson

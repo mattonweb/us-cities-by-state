@@ -1,0 +1,2574 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3900142,Aberdeen,Aberdeen,OH,Ohio,village,TRUE,39015,Brown
+3900198,Ada,Ada,OH,Ohio,village,TRUE,39065,Hardin
+3900380,Adamsville,Adamsville,OH,Ohio,village,TRUE,39119,Muskingum
+3900436,Addyston,Addyston,OH,Ohio,village,TRUE,39061,Hamilton
+3900450,Adelphi,Adelphi,OH,Ohio,village,TRUE,39141,Ross
+3900464,Adena,Adena,OH,Ohio,village,TRUE,39081,Jefferson
+3900541,Ai,Ai,OH,Ohio,cdp,FALSE,39051,Fulton
+3901000,Akron,Akron,OH,Ohio,city,TRUE,39153,Summit
+3901042,Albany,Albany,OH,Ohio,village,TRUE,39009,Athens
+3901154,Alexandria,Alexandria,OH,Ohio,village,TRUE,39089,Licking
+3901210,Alger,Alger,OH,Ohio,village,TRUE,39065,Hardin
+3901420,Alliance,Alliance,OH,Ohio,city,TRUE,39151,Stark
+3901588,Alvordton,Alvordton,OH,Ohio,cdp,FALSE,39171,Williams
+3901630,Amanda,Amanda,OH,Ohio,village,TRUE,39045,Fairfield
+3901672,Amberley,Amberley,OH,Ohio,village,TRUE,39061,Hamilton
+3901742,Amelia,Amelia,OH,Ohio,cdp,FALSE,39025,Clermont
+3901784,Amesville,Amesville,OH,Ohio,village,TRUE,39009,Athens
+3901798,Amherst,Amherst,OH,Ohio,city,TRUE,39093,Lorain
+3901938,Amsterdam,Amsterdam,OH,Ohio,village,TRUE,39081,Jefferson
+3902022,Andersonville,Andersonville,OH,Ohio,cdp,FALSE,39141,Ross
+3902050,Andover,Andover,OH,Ohio,village,TRUE,39007,Ashtabula
+3902092,Anna,Anna,OH,Ohio,village,TRUE,39149,Shelby
+3902120,Ansonia,Ansonia,OH,Ohio,village,TRUE,39037,Darke
+3902148,Antioch,Antioch,OH,Ohio,village,TRUE,39111,Monroe
+3902204,Antwerp,Antwerp,OH,Ohio,village,TRUE,39125,Paulding
+3902232,Apple Creek,Apple Creek,OH,Ohio,village,TRUE,39169,Wayne
+3902266,Apple Valley,Apple Valley,OH,Ohio,cdp,FALSE,39083,Knox
+3902274,Aquilla,Aquilla,OH,Ohio,village,TRUE,39055,Geauga
+3902316,Arcadia,Arcadia,OH,Ohio,village,TRUE,39063,Hancock
+3902330,Arcanum,Arcanum,OH,Ohio,village,TRUE,39037,Darke
+3902344,Archbold,Archbold,OH,Ohio,village,TRUE,39051,Fulton
+3902400,Arlington,Arlington,OH,Ohio,village,TRUE,39063,Hancock
+3902428,Arlington Heights,Arlington Heights,OH,Ohio,village,TRUE,39061,Hamilton
+3902568,Ashland,Ashland,OH,Ohio,city,TRUE,39005,Ashland
+3902582,Ashley,Ashley,OH,Ohio,village,TRUE,39041,Delaware
+3902638,Ashtabula,Ashtabula,OH,Ohio,city,TRUE,39007,Ashtabula
+3902680,Ashville,Ashville,OH,Ohio,village,TRUE,39129,Pickaway
+3902722,Athalia,Athalia,OH,Ohio,village,TRUE,39087,Lawrence
+3902736,Athens,Athens,OH,Ohio,city,TRUE,39009,Athens
+3902820,Attica,Attica,OH,Ohio,village,TRUE,39147,Seneca
+3902848,Atwater,Atwater,OH,Ohio,cdp,FALSE,39133,Portage
+3903086,Aurora,Aurora,OH,Ohio,city,TRUE,39133,Portage
+3903142,Austinburg,Austinburg,OH,Ohio,cdp,FALSE,39007,Ashtabula
+3903184,Austintown,Austintown,OH,Ohio,cdp,FALSE,39099,Mahoning
+3903352,Avon,Avon,OH,Ohio,city,TRUE,39093,Lorain
+3903464,Avon Lake,Avon Lake,OH,Ohio,city,TRUE,39093,Lorain
+3903562,Bailey Lakes,Bailey Lakes,OH,Ohio,village,TRUE,39005,Ashland
+3903585,Bainbridge,Bainbridge,OH,Ohio,cdp,FALSE,39055,Geauga
+3903604,Bainbridge,Bainbridge,OH,Ohio,village,TRUE,39141,Ross
+3903646,Bairdstown,Bairdstown,OH,Ohio,village,TRUE,39173,Wood
+3903716,Ballville,Ballville,OH,Ohio,cdp,FALSE,39143,Sandusky
+3903744,Baltic,Baltic,OH,Ohio,village,TRUE,39157,Tuscarawas
+3903758,Baltimore,Baltimore,OH,Ohio,village,TRUE,39045,Fairfield
+3903786,Bannock,Bannock,OH,Ohio,cdp,FALSE,39013,Belmont
+3903828,Barberton,Barberton,OH,Ohio,city,TRUE,39153,Summit
+3903926,Barnesville,Barnesville,OH,Ohio,village,TRUE,39013,Belmont
+3903940,Barnhill,Barnhill,OH,Ohio,village,TRUE,39157,Tuscarawas
+3904094,Bascom,Bascom,OH,Ohio,cdp,FALSE,39147,Seneca
+3904136,Bass Lake,Bass Lake,OH,Ohio,cdp,FALSE,39055,Geauga
+3904150,Batavia,Batavia,OH,Ohio,village,TRUE,39025,Clermont
+3904192,Batesville,Batesville,OH,Ohio,village,TRUE,39121,Noble
+3904402,Bay View,Bay View,OH,Ohio,village,TRUE,39043,Erie
+3904416,Bay Village,Bay Village,OH,Ohio,city,TRUE,39035,Cuyahoga
+3904458,Beach City,Beach City,OH,Ohio,village,TRUE,39151,Stark
+3904500,Beachwood,Beachwood,OH,Ohio,city,TRUE,39035,Cuyahoga
+3904542,Beallsville,Beallsville,OH,Ohio,village,TRUE,39111,Monroe
+3904696,Beaver,Beaver,OH,Ohio,village,TRUE,39131,Pike
+3904720,Beavercreek,Beavercreek,OH,Ohio,city,TRUE,39057,Greene
+3904752,Beaverdam,Beaverdam,OH,Ohio,village,TRUE,39003,Allen
+3904840,Beckett Ridge,Beckett Ridge,OH,Ohio,cdp,FALSE,39017,Butler
+3904878,Bedford,Bedford,OH,Ohio,city,TRUE,39035,Cuyahoga
+3904920,Bedford Heights,Bedford Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3905013,Beechwood Trails,Beechwood Trails,OH,Ohio,cdp,FALSE,39089,Licking
+3905074,Bellaire,Bellaire,OH,Ohio,village,TRUE,39013,Belmont
+3905102,Bellbrook,Bellbrook,OH,Ohio,city,TRUE,39057,Greene
+3905116,Belle Center,Belle Center,OH,Ohio,village,TRUE,39091,Logan
+3905130,Bellefontaine,Bellefontaine,OH,Ohio,city,TRUE,39091,Logan
+3905158,Belle Valley,Belle Valley,OH,Ohio,village,TRUE,39121,Noble
+3905228,Bellevue,Bellevue,OH,Ohio,city,TRUE,39077,Huron
+3905284,Bellville,Bellville,OH,Ohio,village,TRUE,39139,Richland
+3905312,Belmont,Belmont,OH,Ohio,village,TRUE,39013,Belmont
+3905396,Belmore,Belmore,OH,Ohio,village,TRUE,39137,Putnam
+3905410,Beloit,Beloit,OH,Ohio,village,TRUE,39099,Mahoning
+3905424,Belpre,Belpre,OH,Ohio,city,TRUE,39167,Washington
+3905550,Bentleyville,Bentleyville,OH,Ohio,village,TRUE,39035,Cuyahoga
+3905662,Benton Ridge,Benton Ridge,OH,Ohio,village,TRUE,39063,Hancock
+3905676,Bentonville,Bentonville,OH,Ohio,cdp,FALSE,39001,Adams
+3905690,Berea,Berea,OH,Ohio,city,TRUE,39035,Cuyahoga
+3905718,Bergholz,Bergholz,OH,Ohio,village,TRUE,39081,Jefferson
+3905732,Berkey,Berkey,OH,Ohio,village,TRUE,39095,Lucas
+3905816,Berlin,Berlin,OH,Ohio,cdp,FALSE,39075,Holmes
+3905900,Berlin Heights,Berlin Heights,OH,Ohio,village,TRUE,39043,Erie
+3906068,Bethel,Bethel,OH,Ohio,village,TRUE,39025,Clermont
+3906138,Bethesda,Bethesda,OH,Ohio,village,TRUE,39013,Belmont
+3906194,Bettsville,Bettsville,OH,Ohio,village,TRUE,39147,Seneca
+3906208,Beulah Beach,Beulah Beach,OH,Ohio,cdp,FALSE,39043,Erie
+3906222,Beverly,Beverly,OH,Ohio,village,TRUE,39167,Washington
+3906278,Bexley,Bexley,OH,Ohio,city,TRUE,39049,Franklin
+3906320,Bidwell,Bidwell,OH,Ohio,cdp,FALSE,39053,Gallia
+3906502,Birmingham,Birmingham,OH,Ohio,cdp,FALSE,39043,Erie
+3906670,Blacklick Estates,Blacklick Estates,OH,Ohio,cdp,FALSE,39049,Franklin
+3906740,Bladensburg,Bladensburg,OH,Ohio,cdp,FALSE,39083,Knox
+3906754,Blaine,Blaine,OH,Ohio,cdp,FALSE,39013,Belmont
+3906810,Blakeslee,Blakeslee,OH,Ohio,village,TRUE,39171,Williams
+3906908,Blanchester,Blanchester,OH,Ohio,village,TRUE,39027,Clinton
+3907062,Bloomdale,Bloomdale,OH,Ohio,village,TRUE,39173,Wood
+3907188,Bloomingburg,Bloomingburg,OH,Ohio,village,TRUE,39047,Fayette
+3907202,Bloomingdale,Bloomingdale,OH,Ohio,village,TRUE,39081,Jefferson
+3907258,Bloomingville,Bloomingville,OH,Ohio,cdp,FALSE,39043,Erie
+3907286,Bloomville,Bloomville,OH,Ohio,village,TRUE,39147,Seneca
+3907300,Blue Ash,Blue Ash,OH,Ohio,city,TRUE,39061,Hamilton
+3907377,Blue Jay,Blue Jay,OH,Ohio,cdp,FALSE,39061,Hamilton
+3907426,Bluffton,Bluffton,OH,Ohio,village,TRUE,39003,Allen
+3907583,Bolindale,Bolindale,OH,Ohio,cdp,FALSE,39155,Trumbull
+3907594,Bolivar,Bolivar,OH,Ohio,village,TRUE,39157,Tuscarawas
+3907608,Bolton,Bolton,OH,Ohio,cdp,FALSE,39151,Stark
+3907790,Boston Heights,Boston Heights,OH,Ohio,village,TRUE,39153,Summit
+3907832,Botkins,Botkins,OH,Ohio,village,TRUE,39149,Shelby
+3907888,Bourneville,Bourneville,OH,Ohio,cdp,FALSE,39141,Ross
+3907916,Bowerston,Bowerston,OH,Ohio,village,TRUE,39067,Harrison
+3907930,Bowersville,Bowersville,OH,Ohio,village,TRUE,39057,Greene
+3907972,Bowling Green,Bowling Green,OH,Ohio,city,TRUE,39173,Wood
+3908084,Bradford,Bradford,OH,Ohio,village,TRUE,39109,Miami
+3908112,Bradner,Bradner,OH,Ohio,village,TRUE,39173,Wood
+3908168,Brady Lake,Brady Lake,OH,Ohio,cdp,FALSE,39133,Portage
+3908308,Brandt,Brandt,OH,Ohio,cdp,FALSE,39109,Miami
+3908336,Bratenahl,Bratenahl,OH,Ohio,village,TRUE,39035,Cuyahoga
+3908364,Brecksville,Brecksville,OH,Ohio,city,TRUE,39035,Cuyahoga
+3908378,Brecon,Brecon,OH,Ohio,cdp,FALSE,39061,Hamilton
+3908392,Bremen,Bremen,OH,Ohio,village,TRUE,39045,Fairfield
+3908504,Brewster,Brewster,OH,Ohio,village,TRUE,39151,Stark
+3908532,Brice,Brice,OH,Ohio,village,TRUE,39049,Franklin
+3908560,Bridgeport,Bridgeport,OH,Ohio,village,TRUE,39013,Belmont
+3908602,Bridgetown,Bridgetown,OH,Ohio,cdp,FALSE,39061,Hamilton
+3908812,Brilliant,Brilliant,OH,Ohio,cdp,FALSE,39081,Jefferson
+3908826,Brimfield,Brimfield,OH,Ohio,cdp,FALSE,39133,Portage
+3909064,Broadview Heights,Broadview Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3909200,Brookfield Center,Brookfield Center,OH,Ohio,cdp,FALSE,39155,Trumbull
+3909246,Brooklyn,Brooklyn,OH,Ohio,city,TRUE,39035,Cuyahoga
+3909274,Brooklyn Heights,Brooklyn Heights,OH,Ohio,village,TRUE,39035,Cuyahoga
+3909288,Brook Park,Brook Park,OH,Ohio,city,TRUE,39035,Cuyahoga
+3909316,Brookside,Brookside,OH,Ohio,village,TRUE,39013,Belmont
+3909358,Brookville,Brookville,OH,Ohio,city,TRUE,39113,Montgomery
+3909386,Broughton,Broughton,OH,Ohio,village,TRUE,39125,Paulding
+3909596,Brownsville,Brownsville,OH,Ohio,cdp,FALSE,39089,Licking
+3909652,Brunersburg,Brunersburg,OH,Ohio,cdp,FALSE,39039,Defiance
+3909680,Brunswick,Brunswick,OH,Ohio,city,TRUE,39103,Medina
+3909792,Bryan,Bryan,OH,Ohio,city,TRUE,39171,Williams
+3909834,Buchtel,Buchtel,OH,Ohio,village,TRUE,39009,Athens
+3909890,Buckeye Lake,Buckeye Lake,OH,Ohio,village,TRUE,39089,Licking
+3909974,Buckland,Buckland,OH,Ohio,village,TRUE,39011,Auglaize
+3910030,Bucyrus,Bucyrus,OH,Ohio,city,TRUE,39033,Crawford
+3910128,Buffalo,Buffalo,OH,Ohio,cdp,FALSE,39059,Guernsey
+3910156,Buford,Buford,OH,Ohio,cdp,FALSE,39071,Highland
+3910254,Burbank,Burbank,OH,Ohio,village,TRUE,39169,Wayne
+3910282,Burgoon,Burgoon,OH,Ohio,village,TRUE,39143,Sandusky
+3910296,Burkettsville,Burkettsville,OH,Ohio,village,TRUE,39107,Mercer
+3910352,Burlington,Burlington,OH,Ohio,cdp,FALSE,39087,Lawrence
+3910436,Burton,Burton,OH,Ohio,village,TRUE,39055,Geauga
+3910632,Butler,Butler,OH,Ohio,village,TRUE,39139,Richland
+3910674,Butlerville,Butlerville,OH,Ohio,village,TRUE,39165,Warren
+3910716,Byesville,Byesville,OH,Ohio,village,TRUE,39059,Guernsey
+3910800,Cadiz,Cadiz,OH,Ohio,village,TRUE,39067,Harrison
+3910884,Cairo,Cairo,OH,Ohio,village,TRUE,39003,Allen
+3910926,Calcutta,Calcutta,OH,Ohio,cdp,FALSE,39029,Columbiana
+3910940,Caldwell,Caldwell,OH,Ohio,village,TRUE,39121,Noble
+3910954,Caledonia,Caledonia,OH,Ohio,village,TRUE,39101,Marion
+3910996,Cambridge,Cambridge,OH,Ohio,city,TRUE,39059,Guernsey
+3911024,Camden,Camden,OH,Ohio,village,TRUE,39135,Preble
+3911066,Campbell,Campbell,OH,Ohio,city,TRUE,39099,Mahoning
+3911150,Camp Dennison,Camp Dennison,OH,Ohio,cdp,FALSE,39061,Hamilton
+3911304,Canal Fulton,Canal Fulton,OH,Ohio,city,TRUE,39151,Stark
+3911318,Canal Lewisville,Canal Lewisville,OH,Ohio,cdp,FALSE,39031,Coshocton
+3911332,Canal Winchester,Canal Winchester,OH,Ohio,city,TRUE,39049,Franklin
+3911334,Candlewood Lake,Candlewood Lake,OH,Ohio,cdp,FALSE,39117,Morrow
+3911360,Canfield,Canfield,OH,Ohio,city,TRUE,39099,Mahoning
+3912000,Canton,Canton,OH,Ohio,city,TRUE,39151,Stark
+3912056,Carbon Hill,Carbon Hill,OH,Ohio,cdp,FALSE,39073,Hocking
+3912084,Cardington,Cardington,OH,Ohio,village,TRUE,39117,Morrow
+3912112,Carey,Carey,OH,Ohio,village,TRUE,39175,Wyandot
+3912168,Carlisle,Carlisle,OH,Ohio,city,TRUE,39165,Warren
+3912252,Carroll,Carroll,OH,Ohio,village,TRUE,39045,Fairfield
+3912280,Carrollton,Carrollton,OH,Ohio,village,TRUE,39019,Carroll
+3912462,Casstown,Casstown,OH,Ohio,village,TRUE,39109,Miami
+3912476,Castalia,Castalia,OH,Ohio,village,TRUE,39043,Erie
+3912504,Castine,Castine,OH,Ohio,village,TRUE,39037,Darke
+3912560,Catawba,Catawba,OH,Ohio,village,TRUE,39023,Clark
+3912700,Cecil,Cecil,OH,Ohio,village,TRUE,39125,Paulding
+3912784,Cedarville,Cedarville,OH,Ohio,village,TRUE,39057,Greene
+3912854,Celeryville,Celeryville,OH,Ohio,cdp,FALSE,39077,Huron
+3912868,Celina,Celina,OH,Ohio,city,TRUE,39107,Mercer
+3913036,Centerburg,Centerburg,OH,Ohio,village,TRUE,39083,Knox
+3913169,Centerville (Thurman),Centerville (Thurman),OH,Ohio,village,TRUE,39053,Gallia
+3913190,Centerville,Centerville,OH,Ohio,city,TRUE,39113,Montgomery
+3913358,Chagrin Falls,Chagrin Falls,OH,Ohio,village,TRUE,39035,Cuyahoga
+3913484,Champion Heights,Champion Heights,OH,Ohio,cdp,FALSE,39155,Trumbull
+3913554,Chardon,Chardon,OH,Ohio,city,TRUE,39055,Geauga
+3913694,Chatfield,Chatfield,OH,Ohio,village,TRUE,39033,Crawford
+3913778,Chauncey,Chauncey,OH,Ohio,village,TRUE,39009,Athens
+3913834,Cherry Fork,Cherry Fork,OH,Ohio,cdp,FALSE,39001,Adams
+3913848,Cherry Grove,Cherry Grove,OH,Ohio,cdp,FALSE,39061,Hamilton
+3913904,Chesapeake,Chesapeake,OH,Ohio,village,TRUE,39087,Lawrence
+3913932,Cheshire,Cheshire,OH,Ohio,village,TRUE,39053,Gallia
+3914086,Chesterhill,Chesterhill,OH,Ohio,village,TRUE,39115,Morgan
+3914100,Chesterland,Chesterland,OH,Ohio,cdp,FALSE,39055,Geauga
+3914114,Chesterville,Chesterville,OH,Ohio,village,TRUE,39117,Morrow
+3914128,Cheviot,Cheviot,OH,Ohio,city,TRUE,39061,Hamilton
+3914156,Chickasaw,Chickasaw,OH,Ohio,village,TRUE,39107,Mercer
+3914184,Chillicothe,Chillicothe,OH,Ohio,city,TRUE,39141,Ross
+3914226,Chilo,Chilo,OH,Ohio,village,TRUE,39025,Clermont
+3914254,Chippewa Lake,Chippewa Lake,OH,Ohio,village,TRUE,39103,Medina
+3914280,Chippewa Park,Chippewa Park,OH,Ohio,cdp,FALSE,39091,Logan
+3914288,Choctaw Lake,Choctaw Lake,OH,Ohio,cdp,FALSE,39097,Madison
+3914296,Christiansburg,Christiansburg,OH,Ohio,village,TRUE,39021,Champaign
+3914324,Churchill,Churchill,OH,Ohio,cdp,FALSE,39155,Trumbull
+3915000,Cincinnati,Cincinnati,OH,Ohio,city,TRUE,39061,Hamilton
+3915008,Cinnamon Lake,Cinnamon Lake,OH,Ohio,cdp,FALSE,39005,Ashland
+3915070,Circleville,Circleville,OH,Ohio,city,TRUE,39129,Pickaway
+3915210,Clarington,Clarington,OH,Ohio,village,TRUE,39111,Monroe
+3915336,Clarksburg,Clarksburg,OH,Ohio,village,TRUE,39141,Ross
+3915406,Clarksville,Clarksville,OH,Ohio,village,TRUE,39027,Clinton
+3915434,Clarktown,Clarktown,OH,Ohio,cdp,FALSE,39145,Scioto
+3915588,Clay Center,Clay Center,OH,Ohio,village,TRUE,39123,Ottawa
+3915644,Clayton,Clayton,OH,Ohio,city,TRUE,39113,Montgomery
+3916000,Cleveland,Cleveland,OH,Ohio,city,TRUE,39035,Cuyahoga
+3916014,Cleveland Heights,Cleveland Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3916028,Cleves,Cleves,OH,Ohio,village,TRUE,39061,Hamilton
+3916056,Clifton,Clifton,OH,Ohio,village,TRUE,39057,Greene
+3916182,Clinton,Clinton,OH,Ohio,village,TRUE,39153,Summit
+3916266,Cloverdale,Cloverdale,OH,Ohio,village,TRUE,39137,Putnam
+3916308,Clyde,Clyde,OH,Ohio,city,TRUE,39143,Sandusky
+3916378,Coal Grove,Coal Grove,OH,Ohio,village,TRUE,39087,Lawrence
+3916434,Coalton,Coalton,OH,Ohio,village,TRUE,39079,Jackson
+3916521,Coldstream,Coldstream,OH,Ohio,cdp,FALSE,39061,Hamilton
+3916532,Coldwater,Coldwater,OH,Ohio,village,TRUE,39107,Mercer
+3916700,College Corner,College Corner,OH,Ohio,village,TRUE,39135,Preble
+3916784,Collins,Collins,OH,Ohio,cdp,FALSE,39077,Huron
+3917036,Columbiana,Columbiana,OH,Ohio,city,TRUE,39029,Columbiana
+3918000,Columbus,Columbus,OH,Ohio,city,TRUE,39049,Franklin
+3918014,Columbus Grove,Columbus Grove,OH,Ohio,village,TRUE,39137,Putnam
+3918070,Commercial Point,Commercial Point,OH,Ohio,village,TRUE,39129,Pickaway
+3918244,Concorde Hills,Concorde Hills,OH,Ohio,cdp,FALSE,39061,Hamilton
+3918266,Conesville,Conesville,OH,Ohio,village,TRUE,39031,Coshocton
+3918308,Congress,Congress,OH,Ohio,village,TRUE,39169,Wayne
+3918350,Conneaut,Conneaut,OH,Ohio,city,TRUE,39007,Ashtabula
+3918420,Connorville,Connorville,OH,Ohio,cdp,FALSE,39081,Jefferson
+3918504,Continental,Continental,OH,Ohio,village,TRUE,39137,Putnam
+3918546,Convoy,Convoy,OH,Ohio,village,TRUE,39161,Van Wert
+3918588,Coolville,Coolville,OH,Ohio,village,TRUE,39009,Athens
+3918770,Corning,Corning,OH,Ohio,village,TRUE,39127,Perry
+3918812,Cortland,Cortland,OH,Ohio,city,TRUE,39155,Trumbull
+3918840,Corwin,Corwin,OH,Ohio,village,TRUE,39165,Warren
+3918868,Coshocton,Coshocton,OH,Ohio,city,TRUE,39031,Coshocton
+3919008,Covedale,Covedale,OH,Ohio,cdp,FALSE,39061,Hamilton
+3919050,Covington,Covington,OH,Ohio,village,TRUE,39109,Miami
+3919106,Craig Beach,Craig Beach,OH,Ohio,village,TRUE,39099,Mahoning
+3919330,Crestline,Crestline,OH,Ohio,village,TRUE,39033,Crawford
+3919344,Creston,Creston,OH,Ohio,village,TRUE,39169,Wayne
+3919400,Cridersville,Cridersville,OH,Ohio,village,TRUE,39011,Auglaize
+3919456,Crooksville,Crooksville,OH,Ohio,village,TRUE,39127,Perry
+3919554,Crown City,Crown City,OH,Ohio,village,TRUE,39053,Gallia
+3919596,Crystal Lakes,Crystal Lakes,OH,Ohio,cdp,FALSE,39023,Clark
+3919615,Crystal Rock,Crystal Rock,OH,Ohio,cdp,FALSE,39043,Erie
+3919694,Cumberland,Cumberland,OH,Ohio,village,TRUE,39059,Guernsey
+3919736,Curtice,Curtice,OH,Ohio,cdp,FALSE,39123,Ottawa
+3919750,Custar,Custar,OH,Ohio,village,TRUE,39173,Wood
+3919778,Cuyahoga Falls,Cuyahoga Falls,OH,Ohio,city,TRUE,39153,Summit
+3919806,Cuyahoga Heights,Cuyahoga Heights,OH,Ohio,village,TRUE,39035,Cuyahoga
+3919820,Cygnet,Cygnet,OH,Ohio,village,TRUE,39173,Wood
+3919848,Cynthiana,Cynthiana,OH,Ohio,cdp,FALSE,39131,Pike
+3919974,Dalton,Dalton,OH,Ohio,village,TRUE,39169,Wayne
+3920030,Damascus,Damascus,OH,Ohio,cdp,FALSE,39099,Mahoning
+3920114,Danville,Danville,OH,Ohio,village,TRUE,39083,Knox
+3920198,Darbydale,Darbydale,OH,Ohio,cdp,FALSE,39049,Franklin
+3920212,Darbyville,Darbyville,OH,Ohio,village,TRUE,39129,Pickaway
+3920268,Darrtown,Darrtown,OH,Ohio,cdp,FALSE,39017,Butler
+3920366,Day Heights,Day Heights,OH,Ohio,cdp,FALSE,39025,Clermont
+3921000,Dayton,Dayton,OH,Ohio,city,TRUE,39113,Montgomery
+3921266,Deer Park,Deer Park,OH,Ohio,city,TRUE,39061,Hamilton
+3921294,Deersville,Deersville,OH,Ohio,village,TRUE,39067,Harrison
+3921308,Defiance,Defiance,OH,Ohio,city,TRUE,39039,Defiance
+3921378,De Graff,De Graff,OH,Ohio,village,TRUE,39091,Logan
+3921434,Delaware,Delaware,OH,Ohio,city,TRUE,39041,Delaware
+3921518,Delhi Hills,Delhi Hills,OH,Ohio,cdp,FALSE,39061,Hamilton
+3921560,Dellroy,Dellroy,OH,Ohio,village,TRUE,39019,Carroll
+3921602,Delphos,Delphos,OH,Ohio,city,TRUE,39003,Allen
+3921610,Delshire,Delshire,OH,Ohio,cdp,FALSE,39061,Hamilton
+3921616,Delta,Delta,OH,Ohio,village,TRUE,39051,Fulton
+3921714,Dennison,Dennison,OH,Ohio,village,TRUE,39157,Tuscarawas
+3921742,Dent,Dent,OH,Ohio,cdp,FALSE,39061,Hamilton
+3921784,Derby,Derby,OH,Ohio,cdp,FALSE,39129,Pickaway
+3921812,Deshler,Deshler,OH,Ohio,village,TRUE,39069,Henry
+3921868,Devola,Devola,OH,Ohio,cdp,FALSE,39167,Washington
+3921910,Dexter City,Dexter City,OH,Ohio,village,TRUE,39121,Noble
+3922008,Dillonvale,Dillonvale,OH,Ohio,cdp,FALSE,39061,Hamilton
+3922022,Dillonvale,Dillonvale,OH,Ohio,village,TRUE,39081,Jefferson
+3922260,Dola,Dola,OH,Ohio,cdp,FALSE,39065,Hardin
+3922288,Donnelsville,Donnelsville,OH,Ohio,village,TRUE,39023,Clark
+3922456,Dover,Dover,OH,Ohio,city,TRUE,39157,Tuscarawas
+3922568,Doylestown,Doylestown,OH,Ohio,village,TRUE,39169,Wayne
+3922610,Dresden,Dresden,OH,Ohio,village,TRUE,39119,Muskingum
+3922624,Drexel,Drexel,OH,Ohio,cdp,FALSE,39113,Montgomery
+3922660,Dry Ridge,Dry Ridge,OH,Ohio,cdp,FALSE,39061,Hamilton
+3922674,Dry Run,Dry Run,OH,Ohio,cdp,FALSE,39061,Hamilton
+3922694,Dublin,Dublin,OH,Ohio,city,TRUE,39049,Franklin
+3922820,Duncan Falls,Duncan Falls,OH,Ohio,cdp,FALSE,39119,Muskingum
+3922848,Dundee,Dundee,OH,Ohio,cdp,FALSE,39157,Tuscarawas
+3922946,Dunkirk,Dunkirk,OH,Ohio,village,TRUE,39065,Hardin
+3922960,Dunlap,Dunlap,OH,Ohio,cdp,FALSE,39061,Hamilton
+3922974,Dupont,Dupont,OH,Ohio,village,TRUE,39137,Putnam
+3923254,East Alliance,East Alliance,OH,Ohio,cdp,FALSE,39099,Mahoning
+3923324,East Canton,East Canton,OH,Ohio,village,TRUE,39151,Stark
+3923380,East Cleveland,East Cleveland,OH,Ohio,city,TRUE,39035,Cuyahoga
+3923534,East Fultonham,East Fultonham,OH,Ohio,cdp,FALSE,39119,Muskingum
+3923618,Eastlake,Eastlake,OH,Ohio,city,TRUE,39085,Lake
+3923702,East Liberty,East Liberty,OH,Ohio,cdp,FALSE,39091,Logan
+3923730,East Liverpool,East Liverpool,OH,Ohio,city,TRUE,39029,Columbiana
+3923940,East Palestine,East Palestine,OH,Ohio,village,TRUE,39029,Columbiana
+3924024,East Rochester,East Rochester,OH,Ohio,cdp,FALSE,39029,Columbiana
+3924052,East Sparta,East Sparta,OH,Ohio,village,TRUE,39151,Stark
+3924066,East Springfield,East Springfield,OH,Ohio,cdp,FALSE,39081,Jefferson
+3924234,Eaton,Eaton,OH,Ohio,city,TRUE,39135,Preble
+3924262,Eaton Estates,Eaton Estates,OH,Ohio,cdp,FALSE,39093,Lorain
+3924486,Edgerton,Edgerton,OH,Ohio,village,TRUE,39171,Williams
+3924542,Edgewood,Edgewood,OH,Ohio,cdp,FALSE,39007,Ashtabula
+3924598,Edison,Edison,OH,Ohio,village,TRUE,39117,Morrow
+3924640,Edon,Edon,OH,Ohio,village,TRUE,39171,Williams
+3924766,Eldorado,Eldorado,OH,Ohio,village,TRUE,39135,Preble
+3924794,Elgin,Elgin,OH,Ohio,village,TRUE,39161,Van Wert
+3924808,Elida,Elida,OH,Ohio,village,TRUE,39003,Allen
+3924850,Elizabethtown,Elizabethtown,OH,Ohio,cdp,FALSE,39061,Hamilton
+3925144,Elmore,Elmore,OH,Ohio,village,TRUE,39123,Ottawa
+3925186,Elmwood Place,Elmwood Place,OH,Ohio,village,TRUE,39061,Hamilton
+3925256,Elyria,Elyria,OH,Ohio,city,TRUE,39093,Lorain
+3925368,Empire,Empire,OH,Ohio,village,TRUE,39081,Jefferson
+3925396,Englewood,Englewood,OH,Ohio,city,TRUE,39113,Montgomery
+3925452,Enon,Enon,OH,Ohio,village,TRUE,39023,Clark
+3925676,Etna,Etna,OH,Ohio,cdp,FALSE,39089,Licking
+3925704,Euclid,Euclid,OH,Ohio,city,TRUE,39035,Cuyahoga
+3925802,Evendale,Evendale,OH,Ohio,village,TRUE,39061,Hamilton
+3925914,Fairborn,Fairborn,OH,Ohio,city,TRUE,39057,Greene
+3925942,Fairfax,Fairfax,OH,Ohio,village,TRUE,39061,Hamilton
+3925970,Fairfield,Fairfield,OH,Ohio,city,TRUE,39017,Butler
+3926110,Fairfield Beach,Fairfield Beach,OH,Ohio,cdp,FALSE,39045,Fairfield
+3926166,Fairlawn,Fairlawn,OH,Ohio,city,TRUE,39153,Summit
+3926306,Fairport Harbor,Fairport Harbor,OH,Ohio,village,TRUE,39085,Lake
+3926348,Fairview,Fairview,OH,Ohio,village,TRUE,39059,Guernsey
+3926446,Fairview Park,Fairview Park,OH,Ohio,city,TRUE,39035,Cuyahoga
+3926656,Farmersville,Farmersville,OH,Ohio,village,TRUE,39113,Montgomery
+3926768,Fayette,Fayette,OH,Ohio,village,TRUE,39051,Fulton
+3926796,Fayetteville,Fayetteville,OH,Ohio,village,TRUE,39015,Brown
+3926880,Felicity,Felicity,OH,Ohio,village,TRUE,39025,Clermont
+3927048,Findlay,Findlay,OH,Ohio,city,TRUE,39063,Hancock
+3927104,Finneytown,Finneytown,OH,Ohio,cdp,FALSE,39061,Hamilton
+3927303,Five Points,Five Points,OH,Ohio,cdp,FALSE,39165,Warren
+3927356,Flat Rock,Flat Rock,OH,Ohio,cdp,FALSE,39147,Seneca
+3927412,Fletcher,Fletcher,OH,Ohio,village,TRUE,39109,Miami
+3927538,Florida,Florida,OH,Ohio,village,TRUE,39069,Henry
+3927552,Flushing,Flushing,OH,Ohio,village,TRUE,39013,Belmont
+3927636,Forest,Forest,OH,Ohio,village,TRUE,39065,Hardin
+3927706,Forest Park,Forest Park,OH,Ohio,city,TRUE,39061,Hamilton
+3927776,Forestville,Forestville,OH,Ohio,cdp,FALSE,39061,Hamilton
+3927818,Fort Jennings,Fort Jennings,OH,Ohio,village,TRUE,39137,Putnam
+3927832,Fort Loramie,Fort Loramie,OH,Ohio,village,TRUE,39149,Shelby
+3927846,Fort McKinley,Fort McKinley,OH,Ohio,cdp,FALSE,39113,Montgomery
+3927902,Fort Recovery,Fort Recovery,OH,Ohio,village,TRUE,39107,Mercer
+3927930,Fort Seneca,Fort Seneca,OH,Ohio,cdp,FALSE,39147,Seneca
+3927944,Fort Shawnee,Fort Shawnee,OH,Ohio,cdp,FALSE,39003,Allen
+3928014,Fostoria,Fostoria,OH,Ohio,city,TRUE,39147,Seneca
+3928058,Four Bridges,Four Bridges,OH,Ohio,cdp,FALSE,39017,Butler
+3928182,Frankfort,Frankfort,OH,Ohio,village,TRUE,39141,Ross
+3928476,Franklin,Franklin,OH,Ohio,city,TRUE,39165,Warren
+3928532,Franklin Furnace,Franklin Furnace,OH,Ohio,cdp,FALSE,39145,Scioto
+3928574,Frazeysburg,Frazeysburg,OH,Ohio,village,TRUE,39119,Muskingum
+3928616,Fredericksburg,Fredericksburg,OH,Ohio,village,TRUE,39169,Wayne
+3928658,Fredericktown,Fredericktown,OH,Ohio,village,TRUE,39083,Knox
+3928798,Freeport,Freeport,OH,Ohio,village,TRUE,39067,Harrison
+3928826,Fremont,Fremont,OH,Ohio,city,TRUE,39143,Sandusky
+3928882,Fresno,Fresno,OH,Ohio,cdp,FALSE,39031,Coshocton
+3928896,Friendship,Friendship,OH,Ohio,cdp,FALSE,39145,Scioto
+3928966,Fruit Hill,Fruit Hill,OH,Ohio,cdp,FALSE,39061,Hamilton
+3929050,Fulton,Fulton,OH,Ohio,village,TRUE,39117,Morrow
+3929064,Fultonham,Fultonham,OH,Ohio,village,TRUE,39119,Muskingum
+3929106,Gahanna,Gahanna,OH,Ohio,city,TRUE,39049,Franklin
+3929148,Galena,Galena,OH,Ohio,village,TRUE,39041,Delaware
+3929162,Galion,Galion,OH,Ohio,city,TRUE,39033,Crawford
+3929204,Gallipolis,Gallipolis,OH,Ohio,village,TRUE,39053,Gallia
+3929246,Gambier,Gambier,OH,Ohio,village,TRUE,39083,Knox
+3929288,Gann (Brinkhaven),Gann (Brinkhaven),OH,Ohio,village,TRUE,39083,Knox
+3929428,Garfield Heights,Garfield Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3929442,Garrettsville,Garrettsville,OH,Ohio,village,TRUE,39133,Portage
+3929498,Gates Mills,Gates Mills,OH,Ohio,village,TRUE,39035,Cuyahoga
+3929610,Geneva,Geneva,OH,Ohio,city,TRUE,39007,Ashtabula
+3929652,Geneva-on-the-Lake,Geneva-on-the-Lake,OH,Ohio,village,TRUE,39007,Ashtabula
+3929722,Genoa,Genoa,OH,Ohio,village,TRUE,39123,Ottawa
+3929778,Georgetown,Georgetown,OH,Ohio,village,TRUE,39015,Brown
+3929932,Germantown,Germantown,OH,Ohio,city,TRUE,39113,Montgomery
+3929974,Gettysburg,Gettysburg,OH,Ohio,village,TRUE,39037,Darke
+3930072,Gibsonburg,Gibsonburg,OH,Ohio,village,TRUE,39143,Sandusky
+3930114,Gilboa,Gilboa,OH,Ohio,village,TRUE,39137,Putnam
+3930198,Girard,Girard,OH,Ohio,city,TRUE,39155,Trumbull
+3930282,Glandorf,Glandorf,OH,Ohio,village,TRUE,39137,Putnam
+3930352,Glencoe,Glencoe,OH,Ohio,cdp,FALSE,39013,Belmont
+3930380,Glendale,Glendale,OH,Ohio,village,TRUE,39061,Hamilton
+3930436,Glenford,Glenford,OH,Ohio,village,TRUE,39127,Perry
+3930506,Glenmont,Glenmont,OH,Ohio,village,TRUE,39075,Holmes
+3930520,Glenmoor,Glenmoor,OH,Ohio,cdp,FALSE,39029,Columbiana
+3930632,Glenwillow,Glenwillow,OH,Ohio,village,TRUE,39035,Cuyahoga
+3930660,Gloria Glens Park,Gloria Glens Park,OH,Ohio,village,TRUE,39103,Medina
+3930674,Glouster,Glouster,OH,Ohio,village,TRUE,39009,Athens
+3930702,Gnadenhutten,Gnadenhutten,OH,Ohio,village,TRUE,39157,Tuscarawas
+3930786,Golf Manor,Golf Manor,OH,Ohio,village,TRUE,39061,Hamilton
+3930814,Gomer,Gomer,OH,Ohio,cdp,FALSE,39003,Allen
+3930828,Good Hope,Good Hope,OH,Ohio,cdp,FALSE,39047,Fayette
+3930912,Gordon,Gordon,OH,Ohio,village,TRUE,39037,Darke
+3930996,Goshen,Goshen,OH,Ohio,cdp,FALSE,39025,Clermont
+3931150,Grafton,Grafton,OH,Ohio,village,TRUE,39093,Lorain
+3931206,Grand Rapids,Grand Rapids,OH,Ohio,village,TRUE,39173,Wood
+3931234,Grand River,Grand River,OH,Ohio,village,TRUE,39085,Lake
+3931262,Grandview,Grandview,OH,Ohio,cdp,FALSE,39061,Hamilton
+3931304,Grandview Heights,Grandview Heights,OH,Ohio,city,TRUE,39049,Franklin
+3931402,Granville,Granville,OH,Ohio,village,TRUE,39089,Licking
+3931434,Granville South,Granville South,OH,Ohio,cdp,FALSE,39089,Licking
+3931458,Gratiot,Gratiot,OH,Ohio,village,TRUE,39089,Licking
+3931472,Gratis,Gratis,OH,Ohio,village,TRUE,39135,Preble
+3931542,Graysville,Graysville,OH,Ohio,village,TRUE,39111,Monroe
+3931860,Green,Green,OH,Ohio,city,TRUE,39153,Summit
+3931948,Green Camp,Green Camp,OH,Ohio,village,TRUE,39101,Marion
+3932088,Greenfield,Greenfield,OH,Ohio,village,TRUE,39071,Highland
+3932158,Greenhills,Greenhills,OH,Ohio,village,TRUE,39061,Hamilton
+3932207,Green Meadows,Green Meadows,OH,Ohio,cdp,FALSE,39023,Clark
+3932256,Green Springs,Green Springs,OH,Ohio,village,TRUE,39143,Sandusky
+3932298,Greentown,Greentown,OH,Ohio,cdp,FALSE,39151,Stark
+3932340,Greenville,Greenville,OH,Ohio,city,TRUE,39037,Darke
+3932368,Greenwich,Greenwich,OH,Ohio,village,TRUE,39077,Huron
+3932536,Groesbeck,Groesbeck,OH,Ohio,cdp,FALSE,39061,Hamilton
+3932592,Grove City,Grove City,OH,Ohio,city,TRUE,39049,Franklin
+3932606,Groveport,Groveport,OH,Ohio,city,TRUE,39049,Franklin
+3932620,Grover Hill,Grover Hill,OH,Ohio,village,TRUE,39125,Paulding
+3932680,Guilford Lake,Guilford Lake,OH,Ohio,cdp,FALSE,39029,Columbiana
+3932928,Hamburg,Hamburg,OH,Ohio,cdp,FALSE,39045,Fairfield
+3932956,Hamden,Hamden,OH,Ohio,village,TRUE,39163,Vinton
+3932984,Hamersville,Hamersville,OH,Ohio,village,TRUE,39015,Brown
+3933012,Hamilton,Hamilton,OH,Ohio,city,TRUE,39017,Butler
+3933096,Hamler,Hamler,OH,Ohio,village,TRUE,39069,Henry
+3933194,Hanging Rock,Hanging Rock,OH,Ohio,village,TRUE,39087,Lawrence
+3933222,Hannibal,Hannibal,OH,Ohio,cdp,FALSE,39111,Monroe
+3933292,Hanover,Hanover,OH,Ohio,village,TRUE,39089,Licking
+3933306,Hanoverton,Hanoverton,OH,Ohio,village,TRUE,39029,Columbiana
+3933362,Harbor Hills,Harbor Hills,OH,Ohio,cdp,FALSE,39089,Licking
+3933376,Harbor View,Harbor View,OH,Ohio,village,TRUE,39095,Lucas
+3933656,Harpster,Harpster,OH,Ohio,village,TRUE,39175,Wyandot
+3933740,Harrisburg,Harrisburg,OH,Ohio,village,TRUE,39049,Franklin
+3933768,Harrisburg,Harrisburg,OH,Ohio,cdp,FALSE,39151,Stark
+3933838,Harrison,Harrison,OH,Ohio,city,TRUE,39061,Hamilton
+3934090,Harrisville,Harrisville,OH,Ohio,village,TRUE,39067,Harrison
+3934118,Harrod,Harrod,OH,Ohio,village,TRUE,39003,Allen
+3934202,Hartford (Croton),Hartford (Croton),OH,Ohio,village,TRUE,39089,Licking
+3934328,Hartville,Hartville,OH,Ohio,village,TRUE,39151,Stark
+3934384,Harveysburg,Harveysburg,OH,Ohio,village,TRUE,39165,Warren
+3934412,Haskins,Haskins,OH,Ohio,village,TRUE,39173,Wood
+3934552,Haviland,Haviland,OH,Ohio,village,TRUE,39125,Paulding
+3934594,Haydenville,Haydenville,OH,Ohio,cdp,FALSE,39073,Hocking
+3934636,Hayesville,Hayesville,OH,Ohio,village,TRUE,39005,Ashland
+3934748,Heath,Heath,OH,Ohio,city,TRUE,39089,Licking
+3934790,Hebron,Hebron,OH,Ohio,village,TRUE,39089,Licking
+3934860,Helena,Helena,OH,Ohio,village,TRUE,39143,Sandusky
+3934888,Hemlock,Hemlock,OH,Ohio,village,TRUE,39127,Perry
+3935028,Hessville,Hessville,OH,Ohio,cdp,FALSE,39143,Sandusky
+3935098,Hicksville,Hicksville,OH,Ohio,village,TRUE,39039,Defiance
+3935119,Hidden Lakes,Hidden Lakes,OH,Ohio,cdp,FALSE,39117,Morrow
+3935126,Hide-A-Way Hills,Hide-A-Way Hills,OH,Ohio,cdp,FALSE,39073,Hocking
+3935168,Higginsport,Higginsport,OH,Ohio,village,TRUE,39015,Brown
+3935210,Highland,Highland,OH,Ohio,village,TRUE,39071,Highland
+3935252,Highland Heights,Highland Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3935255,Highland Hills,Highland Hills,OH,Ohio,village,TRUE,39035,Cuyahoga
+3935256,Highland Holiday,Highland Holiday,OH,Ohio,cdp,FALSE,39071,Highland
+3935322,Highpoint,Highpoint,OH,Ohio,cdp,FALSE,39061,Hamilton
+3935476,Hilliard,Hilliard,OH,Ohio,city,TRUE,39049,Franklin
+3935532,Hills and Dales,Hills and Dales,OH,Ohio,village,TRUE,39151,Stark
+3935560,Hillsboro,Hillsboro,OH,Ohio,city,TRUE,39071,Highland
+3935613,Hilltop,Hilltop,OH,Ohio,cdp,FALSE,39155,Trumbull
+3935658,Hiram,Hiram,OH,Ohio,village,TRUE,39133,Portage
+3935826,Hockingport,Hockingport,OH,Ohio,cdp,FALSE,39009,Athens
+3935854,Holgate,Holgate,OH,Ohio,village,TRUE,39069,Henry
+3935864,Holiday City,Holiday City,OH,Ohio,village,TRUE,39171,Williams
+3935866,Holiday Lakes,Holiday Lakes,OH,Ohio,cdp,FALSE,39077,Huron
+3935868,Holiday Valley,Holiday Valley,OH,Ohio,cdp,FALSE,39023,Clark
+3935882,Holland,Holland,OH,Ohio,village,TRUE,39095,Lucas
+3935896,Hollansburg,Hollansburg,OH,Ohio,village,TRUE,39037,Darke
+3935924,Holloway,Holloway,OH,Ohio,village,TRUE,39013,Belmont
+3935994,Holmesville,Holmesville,OH,Ohio,village,TRUE,39075,Holmes
+3936176,Homeworth,Homeworth,OH,Ohio,cdp,FALSE,39029,Columbiana
+3936232,Hooven,Hooven,OH,Ohio,cdp,FALSE,39061,Hamilton
+3936260,Hopedale,Hopedale,OH,Ohio,village,TRUE,39067,Harrison
+3936512,Howard,Howard,OH,Ohio,cdp,FALSE,39083,Knox
+3936557,Howland Center,Howland Center,OH,Ohio,cdp,FALSE,39155,Trumbull
+3936568,Hoytville,Hoytville,OH,Ohio,village,TRUE,39173,Wood
+3936582,Hubbard,Hubbard,OH,Ohio,city,TRUE,39155,Trumbull
+3936610,Huber Heights,Huber Heights,OH,Ohio,city,TRUE,39113,Montgomery
+3936624,Huber Ridge,Huber Ridge,OH,Ohio,cdp,FALSE,39049,Franklin
+3936651,Hudson,Hudson,OH,Ohio,city,TRUE,39153,Summit
+3936806,Hunter,Hunter,OH,Ohio,cdp,FALSE,39165,Warren
+3936918,Hunting Valley,Hunting Valley,OH,Ohio,village,TRUE,39035,Cuyahoga
+3936988,Huntsville,Huntsville,OH,Ohio,village,TRUE,39091,Logan
+3937016,Huron,Huron,OH,Ohio,city,TRUE,39043,Erie
+3937142,Iberia,Iberia,OH,Ohio,cdp,FALSE,39117,Morrow
+3937240,Independence,Independence,OH,Ohio,city,TRUE,39035,Cuyahoga
+3937422,Irondale,Irondale,OH,Ohio,village,TRUE,39081,Jefferson
+3937464,Ironton,Ironton,OH,Ohio,city,TRUE,39087,Lawrence
+3937604,Ithaca,Ithaca,OH,Ohio,village,TRUE,39037,Darke
+3937842,Jackson,Jackson,OH,Ohio,city,TRUE,39079,Jackson
+3938192,Jacksonburg,Jacksonburg,OH,Ohio,village,TRUE,39017,Butler
+3938220,Jackson Center,Jackson Center,OH,Ohio,village,TRUE,39149,Shelby
+3938276,Jacksontown,Jacksontown,OH,Ohio,cdp,FALSE,39089,Licking
+3938304,Jacksonville,Jacksonville,OH,Ohio,village,TRUE,39009,Athens
+3938374,Jamestown,Jamestown,OH,Ohio,village,TRUE,39057,Greene
+3938500,Jefferson,Jefferson,OH,Ohio,village,TRUE,39007,Ashtabula
+3938920,Jeffersonville,Jeffersonville,OH,Ohio,village,TRUE,39047,Fayette
+3938948,Jenera,Jenera,OH,Ohio,village,TRUE,39063,Hancock
+3939060,Jeromesville,Jeromesville,OH,Ohio,village,TRUE,39005,Ashland
+3939074,Jerry City,Jerry City,OH,Ohio,village,TRUE,39173,Wood
+3939088,Jersey,Jersey,OH,Ohio,cdp,FALSE,39089,Licking
+3939130,Jerusalem,Jerusalem,OH,Ohio,village,TRUE,39111,Monroe
+3939172,Jewett,Jewett,OH,Ohio,village,TRUE,39067,Harrison
+3939340,Johnstown,Johnstown,OH,Ohio,city,TRUE,39089,Licking
+3939508,Junction City,Junction City,OH,Ohio,village,TRUE,39127,Perry
+3939536,Kalida,Kalida,OH,Ohio,village,TRUE,39137,Putnam
+3939564,Kanauga,Kanauga,OH,Ohio,cdp,FALSE,39053,Gallia
+3939578,Kansas,Kansas,OH,Ohio,cdp,FALSE,39147,Seneca
+3939662,Kelleys Island,Kelleys Island,OH,Ohio,village,TRUE,39043,Erie
+3939872,Kent,Kent,OH,Ohio,city,TRUE,39133,Portage
+3939886,Kenton,Kenton,OH,Ohio,city,TRUE,39065,Hardin
+3939914,Kenwood,Kenwood,OH,Ohio,cdp,FALSE,39061,Hamilton
+3940040,Kettering,Kettering,OH,Ohio,city,TRUE,39113,Montgomery
+3940054,Kettlersville,Kettlersville,OH,Ohio,village,TRUE,39149,Shelby
+3940096,Kidron,Kidron,OH,Ohio,cdp,FALSE,39169,Wayne
+3940124,Kilbourne,Kilbourne,OH,Ohio,cdp,FALSE,39041,Delaware
+3940180,Killbuck,Killbuck,OH,Ohio,village,TRUE,39075,Holmes
+3940264,Kimbolton,Kimbolton,OH,Ohio,cdp,FALSE,39059,Guernsey
+3940348,Kings Mills,Kings Mills,OH,Ohio,cdp,FALSE,39165,Warren
+3940376,Kingston,Kingston,OH,Ohio,village,TRUE,39141,Ross
+3940390,Kingsville,Kingsville,OH,Ohio,cdp,FALSE,39007,Ashtabula
+3940507,Kinsman Center,Kinsman Center,OH,Ohio,cdp,FALSE,39155,Trumbull
+3940544,Kipton,Kipton,OH,Ohio,village,TRUE,39093,Lorain
+3940558,Kirby,Kirby,OH,Ohio,village,TRUE,39175,Wyandot
+3940572,Kirkersville,Kirkersville,OH,Ohio,village,TRUE,39089,Licking
+3940642,Kirtland,Kirtland,OH,Ohio,city,TRUE,39085,Lake
+3940670,Kirtland Hills,Kirtland Hills,OH,Ohio,village,TRUE,39085,Lake
+3940978,Kunkle,Kunkle,OH,Ohio,cdp,FALSE,39171,Williams
+3941090,La Croft,La Croft,OH,Ohio,cdp,FALSE,39029,Columbiana
+3941118,Lafayette,Lafayette,OH,Ohio,village,TRUE,39003,Allen
+3941146,Lafayette,Lafayette,OH,Ohio,cdp,FALSE,39097,Madison
+3941188,Lafferty,Lafferty,OH,Ohio,cdp,FALSE,39013,Belmont
+3941230,LaGrange,LaGrange,OH,Ohio,village,TRUE,39093,Lorain
+3941349,Lake Buckhorn,Lake Buckhorn,OH,Ohio,cdp,FALSE,39075,Holmes
+3941363,Lake Darby,Lake Darby,OH,Ohio,cdp,FALSE,39049,Franklin
+3941373,Lake Lakengren,Lake Lakengren,OH,Ohio,cdp,FALSE,39135,Preble
+3941398,Lakeline,Lakeline,OH,Ohio,village,TRUE,39085,Lake
+3941419,Lake Lorelei,Lake Lorelei,OH,Ohio,cdp,FALSE,39015,Brown
+3941440,Lake Milton,Lake Milton,OH,Ohio,cdp,FALSE,39099,Mahoning
+3941443,Lake Mohawk,Lake Mohawk,OH,Ohio,cdp,FALSE,39019,Carroll
+3941454,Lakemore,Lakemore,OH,Ohio,village,TRUE,39153,Summit
+3941500,Lake Seneca,Lake Seneca,OH,Ohio,cdp,FALSE,39171,Williams
+3941552,Lakeside,Lakeside,OH,Ohio,cdp,FALSE,39123,Ottawa
+3941597,Lake Tomahawk,Lake Tomahawk,OH,Ohio,cdp,FALSE,39029,Columbiana
+3941608,Lakeview,Lakeview,OH,Ohio,village,TRUE,39091,Logan
+3941657,Lake Waynoka,Lake Waynoka,OH,Ohio,cdp,FALSE,39015,Brown
+3941664,Lakewood,Lakewood,OH,Ohio,city,TRUE,39035,Cuyahoga
+3941720,Lancaster,Lancaster,OH,Ohio,city,TRUE,39045,Fairfield
+3941755,Landen,Landen,OH,Ohio,cdp,FALSE,39165,Warren
+3941860,Lansing,Lansing,OH,Ohio,cdp,FALSE,39013,Belmont
+3941902,La Rue,La Rue,OH,Ohio,village,TRUE,39101,Marion
+3941986,Latty,Latty,OH,Ohio,village,TRUE,39125,Paulding
+3942028,Laura,Laura,OH,Ohio,village,TRUE,39109,Miami
+3942084,Laurelville,Laurelville,OH,Ohio,village,TRUE,39073,Hocking
+3942210,Lawrenceville,Lawrenceville,OH,Ohio,cdp,FALSE,39023,Clark
+3942308,Leavittsburg,Leavittsburg,OH,Ohio,cdp,FALSE,39155,Trumbull
+3942364,Lebanon,Lebanon,OH,Ohio,city,TRUE,39165,Warren
+3942476,Leesburg,Leesburg,OH,Ohio,village,TRUE,39071,Highland
+3942518,Leesville,Leesville,OH,Ohio,village,TRUE,39019,Carroll
+3942560,Leetonia,Leetonia,OH,Ohio,village,TRUE,39029,Columbiana
+3942602,Leipsic,Leipsic,OH,Ohio,village,TRUE,39137,Putnam
+3942938,Lewisburg,Lewisburg,OH,Ohio,village,TRUE,39135,Preble
+3942966,Lewistown,Lewistown,OH,Ohio,cdp,FALSE,39091,Logan
+3942980,Lewisville,Lewisville,OH,Ohio,village,TRUE,39111,Monroe
+3942994,Lexington,Lexington,OH,Ohio,village,TRUE,39139,Richland
+3943414,Liberty Center,Liberty Center,OH,Ohio,village,TRUE,39069,Henry
+3943554,Lima,Lima,OH,Ohio,city,TRUE,39003,Allen
+3943596,Limaville,Limaville,OH,Ohio,cdp,FALSE,39151,Stark
+3943722,Lincoln Heights,Lincoln Heights,OH,Ohio,village,TRUE,39061,Hamilton
+3943764,Lincoln Heights,Lincoln Heights,OH,Ohio,cdp,FALSE,39139,Richland
+3943792,Lincoln Village,Lincoln Village,OH,Ohio,cdp,FALSE,39049,Franklin
+3943904,Lindsey,Lindsey,OH,Ohio,village,TRUE,39143,Sandusky
+3943918,Linndale,Linndale,OH,Ohio,village,TRUE,39035,Cuyahoga
+3944030,Lisbon,Lisbon,OH,Ohio,village,TRUE,39029,Columbiana
+3944086,Lithopolis,Lithopolis,OH,Ohio,village,TRUE,39045,Fairfield
+3944128,Little Hocking,Little Hocking,OH,Ohio,cdp,FALSE,39167,Washington
+3944282,Lloydsville,Lloydsville,OH,Ohio,cdp,FALSE,39013,Belmont
+3944310,Lockbourne,Lockbourne,OH,Ohio,village,TRUE,39049,Franklin
+3944352,Lockington,Lockington,OH,Ohio,village,TRUE,39149,Shelby
+3944366,Lockland,Lockland,OH,Ohio,village,TRUE,39061,Hamilton
+3944604,Lodi,Lodi,OH,Ohio,village,TRUE,39103,Medina
+3944632,Logan,Logan,OH,Ohio,city,TRUE,39073,Hocking
+3944636,Logan Elm Village,Logan Elm Village,OH,Ohio,cdp,FALSE,39129,Pickaway
+3944674,London,London,OH,Ohio,city,TRUE,39097,Madison
+3944856,Lorain,Lorain,OH,Ohio,city,TRUE,39093,Lorain
+3944912,Lordstown,Lordstown,OH,Ohio,village,TRUE,39155,Trumbull
+3944954,Lore City,Lore City,OH,Ohio,village,TRUE,39059,Guernsey
+3945066,Loudonville,Loudonville,OH,Ohio,village,TRUE,39005,Ashland
+3945094,Louisville,Louisville,OH,Ohio,city,TRUE,39151,Stark
+3945108,Loveland,Loveland,OH,Ohio,city,TRUE,39061,Hamilton
+3945122,Loveland Park,Loveland Park,OH,Ohio,cdp,FALSE,39165,Warren
+3945164,Lowell,Lowell,OH,Ohio,village,TRUE,39167,Washington
+3945178,Lowellville,Lowellville,OH,Ohio,village,TRUE,39099,Mahoning
+3945220,Lower Salem,Lower Salem,OH,Ohio,village,TRUE,39167,Washington
+3945276,Lucas,Lucas,OH,Ohio,village,TRUE,39139,Richland
+3945304,Lucasville,Lucasville,OH,Ohio,cdp,FALSE,39145,Scioto
+3945332,Luckey,Luckey,OH,Ohio,village,TRUE,39173,Wood
+3945374,Ludlow Falls,Ludlow Falls,OH,Ohio,village,TRUE,39109,Miami
+3945542,Lynchburg,Lynchburg,OH,Ohio,village,TRUE,39071,Highland
+3945556,Lyndhurst,Lyndhurst,OH,Ohio,city,TRUE,39035,Cuyahoga
+3945626,Lyons,Lyons,OH,Ohio,village,TRUE,39051,Fulton
+3945696,McArthur,McArthur,OH,Ohio,village,TRUE,39163,Vinton
+3945794,McClure,McClure,OH,Ohio,village,TRUE,39069,Henry
+3945808,McComb,McComb,OH,Ohio,village,TRUE,39063,Hancock
+3945822,McConnelsville,McConnelsville,OH,Ohio,village,TRUE,39115,Morgan
+3945892,McCutchenville,McCutchenville,OH,Ohio,cdp,FALSE,39147,Seneca
+3945906,McDermott,McDermott,OH,Ohio,cdp,FALSE,39145,Scioto
+3945934,McDonald,McDonald,OH,Ohio,village,TRUE,39155,Trumbull
+3945976,Macedonia,Macedonia,OH,Ohio,city,TRUE,39153,Summit
+3946046,McGuffey,McGuffey,OH,Ohio,village,TRUE,39065,Hardin
+3946088,Mack,Mack,OH,Ohio,cdp,FALSE,39061,Hamilton
+3946144,McKinley Heights,McKinley Heights,OH,Ohio,cdp,FALSE,39155,Trumbull
+3946158,Macksburg,Macksburg,OH,Ohio,village,TRUE,39167,Washington
+3946312,Madeira,Madeira,OH,Ohio,city,TRUE,39061,Hamilton
+3946480,Madison,Madison,OH,Ohio,village,TRUE,39085,Lake
+3946736,Madison Place,Madison Place,OH,Ohio,cdp,FALSE,39061,Hamilton
+3946830,Magnetic Springs,Magnetic Springs,OH,Ohio,village,TRUE,39159,Union
+3946844,Magnolia,Magnolia,OH,Ohio,village,TRUE,39151,Stark
+3946872,Maineville,Maineville,OH,Ohio,village,TRUE,39165,Warren
+3946942,Malinta,Malinta,OH,Ohio,village,TRUE,39069,Henry
+3946970,Malta,Malta,OH,Ohio,village,TRUE,39115,Morgan
+3946998,Malvern,Malvern,OH,Ohio,village,TRUE,39019,Carroll
+3947012,Manchester,Manchester,OH,Ohio,village,TRUE,39001,Adams
+3947138,Mansfield,Mansfield,OH,Ohio,city,TRUE,39139,Richland
+3947180,Mantua,Mantua,OH,Ohio,village,TRUE,39133,Portage
+3947306,Maple Heights,Maple Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3947362,Maple Ridge,Maple Ridge,OH,Ohio,cdp,FALSE,39099,Mahoning
+3947445,Maplewood Park,Maplewood Park,OH,Ohio,cdp,FALSE,39155,Trumbull
+3947460,Marathon,Marathon,OH,Ohio,cdp,FALSE,39025,Clermont
+3947474,Marble Cliff,Marble Cliff,OH,Ohio,village,TRUE,39049,Franklin
+3947502,Marblehead,Marblehead,OH,Ohio,village,TRUE,39123,Ottawa
+3947558,Marengo,Marengo,OH,Ohio,village,TRUE,39117,Morrow
+3947586,Maria Stein,Maria Stein,OH,Ohio,cdp,FALSE,39107,Mercer
+3947600,Mariemont,Mariemont,OH,Ohio,village,TRUE,39061,Hamilton
+3947628,Marietta,Marietta,OH,Ohio,city,TRUE,39167,Washington
+3947754,Marion,Marion,OH,Ohio,city,TRUE,39101,Marion
+3947922,Marlboro,Marlboro,OH,Ohio,cdp,FALSE,39151,Stark
+3947950,Marne,Marne,OH,Ohio,cdp,FALSE,39089,Licking
+3947992,Marseilles,Marseilles,OH,Ohio,village,TRUE,39175,Wyandot
+3948048,Marshallville,Marshallville,OH,Ohio,village,TRUE,39169,Wayne
+3948090,Martinsburg,Martinsburg,OH,Ohio,village,TRUE,39083,Knox
+3948104,Martins Ferry,Martins Ferry,OH,Ohio,city,TRUE,39013,Belmont
+3948118,Martinsville,Martinsville,OH,Ohio,village,TRUE,39027,Clinton
+3948160,Marysville,Marysville,OH,Ohio,city,TRUE,39159,Union
+3948188,Mason,Mason,OH,Ohio,city,TRUE,39165,Warren
+3948230,Massieville,Massieville,OH,Ohio,cdp,FALSE,39141,Ross
+3948244,Massillon,Massillon,OH,Ohio,city,TRUE,39151,Stark
+3948272,Masury,Masury,OH,Ohio,cdp,FALSE,39155,Trumbull
+3948286,Matamoras (New Matamoras),Matamoras (New Matamoras),OH,Ohio,village,TRUE,39167,Washington
+3948342,Maumee,Maumee,OH,Ohio,city,TRUE,39095,Lucas
+3948468,Mayfield,Mayfield,OH,Ohio,village,TRUE,39035,Cuyahoga
+3948482,Mayfield Heights,Mayfield Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3948706,Mechanicsburg,Mechanicsburg,OH,Ohio,village,TRUE,39021,Champaign
+3948790,Medina,Medina,OH,Ohio,city,TRUE,39103,Medina
+3948832,Medway,Medway,OH,Ohio,cdp,FALSE,39023,Clark
+3948972,Melmore,Melmore,OH,Ohio,cdp,FALSE,39147,Seneca
+3949000,Melrose,Melrose,OH,Ohio,village,TRUE,39125,Paulding
+3949042,Mendon,Mendon,OH,Ohio,village,TRUE,39107,Mercer
+3949056,Mentor,Mentor,OH,Ohio,city,TRUE,39085,Lake
+3949098,Mentor-on-the-Lake,Mentor-on-the-Lake,OH,Ohio,city,TRUE,39085,Lake
+3949238,Metamora,Metamora,OH,Ohio,village,TRUE,39051,Fulton
+3949294,Meyers Lake,Meyers Lake,OH,Ohio,village,TRUE,39151,Stark
+3949420,Miami Heights,Miami Heights,OH,Ohio,cdp,FALSE,39061,Hamilton
+3949434,Miamisburg,Miamisburg,OH,Ohio,city,TRUE,39113,Montgomery
+3949462,Miamitown,Miamitown,OH,Ohio,cdp,FALSE,39061,Hamilton
+3949504,Miamiville,Miamiville,OH,Ohio,cdp,FALSE,39025,Clermont
+3949588,Middlebranch,Middlebranch,OH,Ohio,cdp,FALSE,39151,Stark
+3949644,Middleburg Heights,Middleburg Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3949700,Middlefield,Middlefield,OH,Ohio,village,TRUE,39055,Geauga
+3949728,Middle Point,Middle Point,OH,Ohio,village,TRUE,39161,Van Wert
+3949756,Middleport,Middleport,OH,Ohio,village,TRUE,39105,Meigs
+3949840,Middletown,Middletown,OH,Ohio,city,TRUE,39017,Butler
+3949896,Midland,Midland,OH,Ohio,village,TRUE,39027,Clinton
+3949966,Midvale,Midvale,OH,Ohio,village,TRUE,39157,Tuscarawas
+3950008,Midway,Midway,OH,Ohio,village,TRUE,39097,Madison
+3950036,Mifflin,Mifflin,OH,Ohio,village,TRUE,39005,Ashland
+3950134,Milan,Milan,OH,Ohio,village,TRUE,39043,Erie
+3950176,Milford,Milford,OH,Ohio,city,TRUE,39025,Clermont
+3950218,Milford Center,Milford Center,OH,Ohio,village,TRUE,39159,Union
+3950260,Millbury,Millbury,OH,Ohio,village,TRUE,39173,Wood
+3950316,Milledgeville,Milledgeville,OH,Ohio,village,TRUE,39047,Fayette
+3950344,Miller,Miller,OH,Ohio,cdp,FALSE,39087,Lawrence
+3950358,Miller City,Miller City,OH,Ohio,village,TRUE,39137,Putnam
+3950372,Millersburg,Millersburg,OH,Ohio,village,TRUE,39075,Holmes
+3950400,Millersport,Millersport,OH,Ohio,village,TRUE,39045,Fairfield
+3950456,Millfield,Millfield,OH,Ohio,cdp,FALSE,39009,Athens
+3950540,Millville,Millville,OH,Ohio,village,TRUE,39017,Butler
+3950708,Milton Center,Milton Center,OH,Ohio,village,TRUE,39173,Wood
+3950722,Miltonsburg,Miltonsburg,OH,Ohio,village,TRUE,39111,Monroe
+3950764,Mineral City,Mineral City,OH,Ohio,village,TRUE,39157,Tuscarawas
+3950778,Mineral Ridge,Mineral Ridge,OH,Ohio,cdp,FALSE,39155,Trumbull
+3950834,Minerva,Minerva,OH,Ohio,village,TRUE,39151,Stark
+3950862,Minerva Park,Minerva Park,OH,Ohio,village,TRUE,39049,Franklin
+3950876,Minford,Minford,OH,Ohio,cdp,FALSE,39145,Scioto
+3950904,Mingo Junction,Mingo Junction,OH,Ohio,village,TRUE,39081,Jefferson
+3950918,Minster,Minster,OH,Ohio,village,TRUE,39011,Auglaize
+3950974,Mitiwanga,Mitiwanga,OH,Ohio,cdp,FALSE,39043,Erie
+3951058,Mogadore,Mogadore,OH,Ohio,village,TRUE,39153,Summit
+3951212,Monfort Heights,Monfort Heights,OH,Ohio,cdp,FALSE,39061,Hamilton
+3951310,Monroe,Monroe,OH,Ohio,city,TRUE,39017,Butler
+3951618,Monroeville,Monroeville,OH,Ohio,village,TRUE,39077,Huron
+3951674,Montezuma,Montezuma,OH,Ohio,village,TRUE,39107,Mercer
+3951716,Montgomery,Montgomery,OH,Ohio,city,TRUE,39061,Hamilton
+3951772,Montpelier,Montpelier,OH,Ohio,village,TRUE,39171,Williams
+3951816,Montrose-Ghent,Montrose-Ghent,OH,Ohio,cdp,FALSE,39153,Summit
+3952010,Moraine,Moraine,OH,Ohio,city,TRUE,39113,Montgomery
+3952052,Moreland Hills,Moreland Hills,OH,Ohio,village,TRUE,39035,Cuyahoga
+3952178,Morgandale,Morgandale,OH,Ohio,cdp,FALSE,39155,Trumbull
+3952276,Morral,Morral,OH,Ohio,village,TRUE,39101,Marion
+3952346,Morristown,Morristown,OH,Ohio,village,TRUE,39013,Belmont
+3952374,Morrow,Morrow,OH,Ohio,village,TRUE,39165,Warren
+3952416,Moscow,Moscow,OH,Ohio,village,TRUE,39025,Clermont
+3952598,Mount Blanchard,Mount Blanchard,OH,Ohio,village,TRUE,39063,Hancock
+3952612,Mount Carmel,Mount Carmel,OH,Ohio,cdp,FALSE,39025,Clermont
+3952668,Mount Cory,Mount Cory,OH,Ohio,village,TRUE,39063,Hancock
+3952682,Mount Eaton,Mount Eaton,OH,Ohio,village,TRUE,39169,Wayne
+3952738,Mount Gilead,Mount Gilead,OH,Ohio,village,TRUE,39117,Morrow
+3952752,Mount Healthy,Mount Healthy,OH,Ohio,city,TRUE,39061,Hamilton
+3952780,Mount Healthy Heights,Mount Healthy Heights,OH,Ohio,cdp,FALSE,39061,Hamilton
+3952822,Mount Hope,Mount Hope,OH,Ohio,cdp,FALSE,39075,Holmes
+3952906,Mount Orab,Mount Orab,OH,Ohio,village,TRUE,39015,Brown
+3952976,Mount Pleasant,Mount Pleasant,OH,Ohio,village,TRUE,39081,Jefferson
+3953032,Mount Repose,Mount Repose,OH,Ohio,cdp,FALSE,39025,Clermont
+3953046,Mount Sterling,Mount Sterling,OH,Ohio,village,TRUE,39097,Madison
+3953102,Mount Vernon,Mount Vernon,OH,Ohio,city,TRUE,39083,Knox
+3953144,Mount Victory,Mount Victory,OH,Ohio,village,TRUE,39065,Hardin
+3953186,Mowrystown,Mowrystown,OH,Ohio,village,TRUE,39071,Highland
+3953270,Mulberry,Mulberry,OH,Ohio,cdp,FALSE,39025,Clermont
+3953312,Munroe Falls,Munroe Falls,OH,Ohio,city,TRUE,39153,Summit
+3953410,Murray City,Murray City,OH,Ohio,village,TRUE,39073,Hocking
+3953480,Mutual,Mutual,OH,Ohio,village,TRUE,39021,Champaign
+3953536,Nankin,Nankin,OH,Ohio,cdp,FALSE,39005,Ashland
+3953550,Napoleon,Napoleon,OH,Ohio,city,TRUE,39069,Henry
+3953606,Nashport,Nashport,OH,Ohio,cdp,FALSE,39119,Muskingum
+3953634,Nashville,Nashville,OH,Ohio,village,TRUE,39075,Holmes
+3953690,Navarre,Navarre,OH,Ohio,village,TRUE,39151,Stark
+3953718,Neapolis,Neapolis,OH,Ohio,cdp,FALSE,39095,Lucas
+3953788,Neffs,Neffs,OH,Ohio,cdp,FALSE,39013,Belmont
+3953802,Negley,Negley,OH,Ohio,cdp,FALSE,39029,Columbiana
+3953816,Nellie,Nellie,OH,Ohio,village,TRUE,39031,Coshocton
+3953886,Nelsonville,Nelsonville,OH,Ohio,city,TRUE,39009,Athens
+3953914,Nettle Lake,Nettle Lake,OH,Ohio,cdp,FALSE,39171,Williams
+3953942,Nevada,Nevada,OH,Ohio,village,TRUE,39175,Wyandot
+3953956,Neville,Neville,OH,Ohio,village,TRUE,39025,Clermont
+3953970,New Albany,New Albany,OH,Ohio,city,TRUE,39049,Franklin
+3954012,New Alexandria,New Alexandria,OH,Ohio,village,TRUE,39081,Jefferson
+3954040,Newark,Newark,OH,Ohio,city,TRUE,39089,Licking
+3954068,New Athens,New Athens,OH,Ohio,village,TRUE,39067,Harrison
+3954082,New Baltimore,New Baltimore,OH,Ohio,cdp,FALSE,39061,Hamilton
+3954110,New Bavaria,New Bavaria,OH,Ohio,village,TRUE,39069,Henry
+3954152,New Bloomington,New Bloomington,OH,Ohio,village,TRUE,39101,Marion
+3954166,New Boston,New Boston,OH,Ohio,village,TRUE,39145,Scioto
+3954194,New Bremen,New Bremen,OH,Ohio,village,TRUE,39011,Auglaize
+3954250,Newburgh Heights,Newburgh Heights,OH,Ohio,village,TRUE,39035,Cuyahoga
+3954264,New Burlington,New Burlington,OH,Ohio,cdp,FALSE,39061,Hamilton
+3954320,New California,New California,OH,Ohio,cdp,FALSE,39159,Union
+3954334,New Carlisle,New Carlisle,OH,Ohio,city,TRUE,39023,Clark
+3954432,Newcomerstown,Newcomerstown,OH,Ohio,village,TRUE,39157,Tuscarawas
+3954446,New Concord,New Concord,OH,Ohio,village,TRUE,39119,Muskingum
+3954562,New Franklin,New Franklin,OH,Ohio,city,TRUE,39153,Summit
+3954628,New Hampshire,New Hampshire,OH,Ohio,cdp,FALSE,39011,Auglaize
+3954684,New Haven,New Haven,OH,Ohio,cdp,FALSE,39061,Hamilton
+3954698,New Haven,New Haven,OH,Ohio,cdp,FALSE,39077,Huron
+3954726,New Holland,New Holland,OH,Ohio,village,TRUE,39129,Pickaway
+3954838,New Knoxville,New Knoxville,OH,Ohio,village,TRUE,39011,Auglaize
+3954852,New Lebanon,New Lebanon,OH,Ohio,village,TRUE,39113,Montgomery
+3954866,New Lexington,New Lexington,OH,Ohio,village,TRUE,39127,Perry
+3954908,New London,New London,OH,Ohio,village,TRUE,39077,Huron
+3954978,New Madison,New Madison,OH,Ohio,village,TRUE,39037,Darke
+3955062,New Marshfield,New Marshfield,OH,Ohio,cdp,FALSE,39009,Athens
+3955104,New Miami,New Miami,OH,Ohio,village,TRUE,39017,Butler
+3955118,New Middletown,New Middletown,OH,Ohio,village,TRUE,39099,Mahoning
+3955188,New Paris,New Paris,OH,Ohio,village,TRUE,39135,Preble
+3955216,New Philadelphia,New Philadelphia,OH,Ohio,city,TRUE,39157,Tuscarawas
+3955244,New Pittsburg,New Pittsburg,OH,Ohio,cdp,FALSE,39169,Wayne
+3955314,Newport,Newport,OH,Ohio,cdp,FALSE,39149,Shelby
+3955342,Newport,Newport,OH,Ohio,cdp,FALSE,39167,Washington
+3955384,New Richmond,New Richmond,OH,Ohio,village,TRUE,39025,Clermont
+3955398,New Riegel,New Riegel,OH,Ohio,village,TRUE,39147,Seneca
+3955524,New Springfield,New Springfield,OH,Ohio,cdp,FALSE,39099,Mahoning
+3955552,New Straitsville,New Straitsville,OH,Ohio,village,TRUE,39127,Perry
+3955650,Newton Falls,Newton Falls,OH,Ohio,village,TRUE,39155,Trumbull
+3955678,Newtown,Newtown,OH,Ohio,village,TRUE,39061,Hamilton
+3955748,New Vienna,New Vienna,OH,Ohio,village,TRUE,39027,Clinton
+3955776,New Washington,New Washington,OH,Ohio,village,TRUE,39033,Crawford
+3955790,New Waterford,New Waterford,OH,Ohio,village,TRUE,39029,Columbiana
+3955818,New Weston,New Weston,OH,Ohio,village,TRUE,39037,Darke
+3955874,Ney,Ney,OH,Ohio,village,TRUE,39039,Defiance
+3955916,Niles,Niles,OH,Ohio,city,TRUE,39155,Trumbull
+3956154,North Baltimore,North Baltimore,OH,Ohio,village,TRUE,39173,Wood
+3956182,North Bend,North Bend,OH,Ohio,village,TRUE,39061,Hamilton
+3956280,Northbrook,Northbrook,OH,Ohio,cdp,FALSE,39061,Hamilton
+3956294,North Canton,North Canton,OH,Ohio,city,TRUE,39151,Stark
+3956322,North College Hill,North College Hill,OH,Ohio,city,TRUE,39061,Hamilton
+3956420,North Fairfield,North Fairfield,OH,Ohio,village,TRUE,39077,Huron
+3956448,Northfield,Northfield,OH,Ohio,village,TRUE,39153,Summit
+3956553,Northgate,Northgate,OH,Ohio,cdp,FALSE,39061,Hamilton
+3956588,North Hampton,North Hampton,OH,Ohio,village,TRUE,39023,Clark
+3956658,North Industry,North Industry,OH,Ohio,cdp,FALSE,39151,Stark
+3956700,North Kingsville,North Kingsville,OH,Ohio,village,TRUE,39007,Ashtabula
+3956756,North Lawrence,North Lawrence,OH,Ohio,cdp,FALSE,39151,Stark
+3956770,North Lewisburg,North Lewisburg,OH,Ohio,village,TRUE,39021,Champaign
+3956798,North Lima,North Lima,OH,Ohio,cdp,FALSE,39099,Mahoning
+3956812,North Madison,North Madison,OH,Ohio,cdp,FALSE,39085,Lake
+3956882,North Olmsted,North Olmsted,OH,Ohio,city,TRUE,39035,Cuyahoga
+3956910,North Perry,North Perry,OH,Ohio,village,TRUE,39085,Lake
+3956924,North Randall,North Randall,OH,Ohio,village,TRUE,39035,Cuyahoga
+3956938,Northridge,Northridge,OH,Ohio,cdp,FALSE,39023,Clark
+3956966,North Ridgeville,North Ridgeville,OH,Ohio,city,TRUE,39093,Lorain
+3956994,North Robinson,North Robinson,OH,Ohio,village,TRUE,39033,Crawford
+3957008,North Royalton,North Royalton,OH,Ohio,city,TRUE,39035,Cuyahoga
+3957064,North Star,North Star,OH,Ohio,village,TRUE,39037,Darke
+3957190,Northwood,Northwood,OH,Ohio,city,TRUE,39173,Wood
+3957218,North Zanesville,North Zanesville,OH,Ohio,cdp,FALSE,39119,Muskingum
+3957260,Norton,Norton,OH,Ohio,city,TRUE,39153,Summit
+3957302,Norwalk,Norwalk,OH,Ohio,city,TRUE,39077,Huron
+3957372,Norwich,Norwich,OH,Ohio,village,TRUE,39119,Muskingum
+3957386,Norwood,Norwood,OH,Ohio,city,TRUE,39061,Hamilton
+3957582,Oak Harbor,Oak Harbor,OH,Ohio,village,TRUE,39123,Ottawa
+3957596,Oak Hill,Oak Hill,OH,Ohio,village,TRUE,39079,Jackson
+3957750,Oakwood,Oakwood,OH,Ohio,village,TRUE,39035,Cuyahoga
+3957764,Oakwood,Oakwood,OH,Ohio,city,TRUE,39113,Montgomery
+3957792,Oakwood,Oakwood,OH,Ohio,village,TRUE,39125,Paulding
+3957834,Oberlin,Oberlin,OH,Ohio,city,TRUE,39093,Lorain
+3957862,Obetz,Obetz,OH,Ohio,city,TRUE,39049,Franklin
+3957876,Oceola,Oceola,OH,Ohio,cdp,FALSE,39033,Crawford
+3957918,Octa,Octa,OH,Ohio,village,TRUE,39047,Fayette
+3958002,Ohio City,Ohio City,OH,Ohio,village,TRUE,39161,Van Wert
+3958149,Olde West Chester,Olde West Chester,OH,Ohio,cdp,FALSE,39017,Butler
+3958156,Old Fort,Old Fort,OH,Ohio,cdp,FALSE,39147,Seneca
+3958226,Old Washington,Old Washington,OH,Ohio,village,TRUE,39059,Guernsey
+3958422,Olmsted Falls,Olmsted Falls,OH,Ohio,city,TRUE,39035,Cuyahoga
+3958520,Ontario,Ontario,OH,Ohio,city,TRUE,39139,Richland
+3958604,Orange,Orange,OH,Ohio,village,TRUE,39035,Cuyahoga
+3958674,Orangeville,Orangeville,OH,Ohio,village,TRUE,39155,Trumbull
+3958730,Oregon,Oregon,OH,Ohio,city,TRUE,39095,Lucas
+3958800,Orient,Orient,OH,Ohio,cdp,FALSE,39129,Pickaway
+3958828,Orrville,Orrville,OH,Ohio,city,TRUE,39169,Wayne
+3958856,Orwell,Orwell,OH,Ohio,village,TRUE,39007,Ashtabula
+3958912,Osgood,Osgood,OH,Ohio,village,TRUE,39037,Darke
+3958940,Ostrander,Ostrander,OH,Ohio,village,TRUE,39041,Delaware
+3958982,Ottawa,Ottawa,OH,Ohio,village,TRUE,39137,Putnam
+3959010,Ottawa Hills,Ottawa Hills,OH,Ohio,village,TRUE,39095,Lucas
+3959052,Ottoville,Ottoville,OH,Ohio,village,TRUE,39137,Putnam
+3959066,Otway,Otway,OH,Ohio,village,TRUE,39145,Scioto
+3959220,Owensville,Owensville,OH,Ohio,village,TRUE,39025,Clermont
+3959234,Oxford,Oxford,OH,Ohio,city,TRUE,39017,Butler
+3959416,Painesville,Painesville,OH,Ohio,city,TRUE,39085,Lake
+3959598,Palestine,Palestine,OH,Ohio,village,TRUE,39037,Darke
+3959724,Pancoastburg,Pancoastburg,OH,Ohio,cdp,FALSE,39047,Fayette
+3959738,Pandora,Pandora,OH,Ohio,village,TRUE,39137,Putnam
+3959920,Park Layne,Park Layne,OH,Ohio,cdp,FALSE,39023,Clark
+3959934,Parkman,Parkman,OH,Ohio,cdp,FALSE,39055,Geauga
+3961000,Parma,Parma,OH,Ohio,city,TRUE,39035,Cuyahoga
+3961028,Parma Heights,Parma Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3961056,Parral,Parral,OH,Ohio,village,TRUE,39157,Tuscarawas
+3961112,Pataskala,Pataskala,OH,Ohio,city,TRUE,39089,Licking
+3961182,Patterson,Patterson,OH,Ohio,village,TRUE,39065,Hardin
+3961252,Paulding,Paulding,OH,Ohio,village,TRUE,39125,Paulding
+3961322,Payne,Payne,OH,Ohio,village,TRUE,39125,Paulding
+3961420,Peebles,Peebles,OH,Ohio,village,TRUE,39001,Adams
+3961448,Pekin,Pekin,OH,Ohio,cdp,FALSE,39019,Carroll
+3961504,Pemberville,Pemberville,OH,Ohio,village,TRUE,39173,Wood
+3961574,Peninsula,Peninsula,OH,Ohio,village,TRUE,39153,Summit
+3961686,Pepper Pike,Pepper Pike,OH,Ohio,city,TRUE,39035,Cuyahoga
+3961882,Perry,Perry,OH,Ohio,village,TRUE,39085,Lake
+3962134,Perry Heights,Perry Heights,OH,Ohio,cdp,FALSE,39151,Stark
+3962148,Perrysburg,Perrysburg,OH,Ohio,city,TRUE,39173,Wood
+3962190,Perrysville,Perrysville,OH,Ohio,village,TRUE,39005,Ashland
+3962302,Petersburg,Petersburg,OH,Ohio,cdp,FALSE,39099,Mahoning
+3962344,Pettisville,Pettisville,OH,Ohio,cdp,FALSE,39051,Fulton
+3962404,Pheasant Run,Pheasant Run,OH,Ohio,cdp,FALSE,39093,Lorain
+3962414,Phillipsburg,Phillipsburg,OH,Ohio,village,TRUE,39113,Montgomery
+3962442,Philo,Philo,OH,Ohio,village,TRUE,39119,Muskingum
+3962498,Pickerington,Pickerington,OH,Ohio,city,TRUE,39045,Fairfield
+3962578,Pigeon Creek,Pigeon Creek,OH,Ohio,cdp,FALSE,39153,Summit
+3962708,Piketon,Piketon,OH,Ohio,village,TRUE,39131,Pike
+3962834,Pioneer,Pioneer,OH,Ohio,village,TRUE,39171,Williams
+3962848,Piqua,Piqua,OH,Ohio,city,TRUE,39109,Miami
+3962890,Pitsburg,Pitsburg,OH,Ohio,village,TRUE,39037,Darke
+3963030,Plain City,Plain City,OH,Ohio,village,TRUE,39097,Madison
+3963044,Plainfield,Plainfield,OH,Ohio,village,TRUE,39031,Coshocton
+3963072,Plainville,Plainville,OH,Ohio,cdp,FALSE,39061,Hamilton
+3963436,Pleasant City,Pleasant City,OH,Ohio,village,TRUE,39059,Guernsey
+3963478,Pleasant Grove,Pleasant Grove,OH,Ohio,cdp,FALSE,39119,Muskingum
+3963534,Pleasant Hill,Pleasant Hill,OH,Ohio,village,TRUE,39109,Miami
+3963548,Pleasant Hills,Pleasant Hills,OH,Ohio,cdp,FALSE,39061,Hamilton
+3963576,Pleasant Plain,Pleasant Plain,OH,Ohio,village,TRUE,39165,Warren
+3963604,Pleasant Run,Pleasant Run,OH,Ohio,cdp,FALSE,39061,Hamilton
+3963618,Pleasant Run Farm,Pleasant Run Farm,OH,Ohio,cdp,FALSE,39061,Hamilton
+3963716,Pleasantville,Pleasantville,OH,Ohio,village,TRUE,39045,Fairfield
+3963758,Plumwood,Plumwood,OH,Ohio,cdp,FALSE,39097,Madison
+3963800,Plymouth,Plymouth,OH,Ohio,village,TRUE,39077,Huron
+3963954,Poland,Poland,OH,Ohio,village,TRUE,39099,Mahoning
+3963996,Polk,Polk,OH,Ohio,village,TRUE,39005,Ashland
+3964024,Pomeroy,Pomeroy,OH,Ohio,village,TRUE,39105,Meigs
+3964108,Portage,Portage,OH,Ohio,village,TRUE,39173,Wood
+3964136,Portage Lakes,Portage Lakes,OH,Ohio,cdp,FALSE,39153,Summit
+3964150,Port Clinton,Port Clinton,OH,Ohio,city,TRUE,39123,Ottawa
+3964262,Port Jefferson,Port Jefferson,OH,Ohio,village,TRUE,39149,Shelby
+3964304,Portsmouth,Portsmouth,OH,Ohio,city,TRUE,39145,Scioto
+3964346,Port Washington,Port Washington,OH,Ohio,village,TRUE,39157,Tuscarawas
+3964360,Port William,Port William,OH,Ohio,village,TRUE,39027,Clinton
+3964430,Potsdam,Potsdam,OH,Ohio,village,TRUE,39109,Miami
+3964472,Pottery Addition,Pottery Addition,OH,Ohio,cdp,FALSE,39081,Jefferson
+3964486,Powell,Powell,OH,Ohio,city,TRUE,39041,Delaware
+3964542,Powhatan Point,Powhatan Point,OH,Ohio,village,TRUE,39013,Belmont
+3964766,Proctorville,Proctorville,OH,Ohio,village,TRUE,39087,Lawrence
+3964780,Prospect,Prospect,OH,Ohio,village,TRUE,39101,Marion
+3964906,Pulaski,Pulaski,OH,Ohio,cdp,FALSE,39171,Williams
+3965032,Put-in-Bay,Put-in-Bay,OH,Ohio,village,TRUE,39123,Ottawa
+3965116,Quaker City,Quaker City,OH,Ohio,village,TRUE,39059,Guernsey
+3965200,Quincy,Quincy,OH,Ohio,village,TRUE,39091,Logan
+3965256,Racine,Racine,OH,Ohio,village,TRUE,39105,Meigs
+3965298,Radnor,Radnor,OH,Ohio,cdp,FALSE,39041,Delaware
+3965508,Rarden,Rarden,OH,Ohio,village,TRUE,39145,Scioto
+3965592,Ravenna,Ravenna,OH,Ohio,city,TRUE,39133,Portage
+3965634,Rawson,Rawson,OH,Ohio,village,TRUE,39063,Hancock
+3965662,Rayland,Rayland,OH,Ohio,village,TRUE,39081,Jefferson
+3965676,Raymond,Raymond,OH,Ohio,cdp,FALSE,39159,Union
+3965732,Reading,Reading,OH,Ohio,city,TRUE,39061,Hamilton
+3966012,Reedurban,Reedurban,OH,Ohio,cdp,FALSE,39151,Stark
+3966152,Reminderville,Reminderville,OH,Ohio,city,TRUE,39153,Summit
+3966180,Remington,Remington,OH,Ohio,cdp,FALSE,39061,Hamilton
+3966222,Rendville,Rendville,OH,Ohio,village,TRUE,39127,Perry
+3966250,Reno,Reno,OH,Ohio,cdp,FALSE,39167,Washington
+3966264,Reno Beach,Reno Beach,OH,Ohio,cdp,FALSE,39095,Lucas
+3966320,Republic,Republic,OH,Ohio,village,TRUE,39147,Seneca
+3966390,Reynoldsburg,Reynoldsburg,OH,Ohio,city,TRUE,39049,Franklin
+3966530,Richfield,Richfield,OH,Ohio,village,TRUE,39153,Summit
+3966824,Richmond,Richmond,OH,Ohio,village,TRUE,39081,Jefferson
+3966880,Richmond Dale,Richmond Dale,OH,Ohio,cdp,FALSE,39141,Ross
+3966894,Richmond Heights,Richmond Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3966922,Richville,Richville,OH,Ohio,cdp,FALSE,39151,Stark
+3966936,Richwood,Richwood,OH,Ohio,village,TRUE,39159,Union
+3967104,Ridgeville Corners,Ridgeville Corners,OH,Ohio,cdp,FALSE,39069,Henry
+3967118,Ridgeway,Ridgeway,OH,Ohio,village,TRUE,39091,Logan
+3967128,Ridgewood,Ridgewood,OH,Ohio,cdp,FALSE,39061,Hamilton
+3967258,Rio Grande,Rio Grande,OH,Ohio,village,TRUE,39053,Gallia
+3967272,Ripley,Ripley,OH,Ohio,village,TRUE,39015,Brown
+3967314,Risingsun,Risingsun,OH,Ohio,village,TRUE,39173,Wood
+3967356,Rittman,Rittman,OH,Ohio,city,TRUE,39169,Wayne
+3967440,Riverlea,Riverlea,OH,Ohio,village,TRUE,39049,Franklin
+3967468,Riverside,Riverside,OH,Ohio,city,TRUE,39113,Montgomery
+3967580,Roachester,Roachester,OH,Ohio,cdp,FALSE,39165,Warren
+3967600,Roaming Shores,Roaming Shores,OH,Ohio,village,TRUE,39007,Ashtabula
+3967664,Robertsville,Robertsville,OH,Ohio,cdp,FALSE,39151,Stark
+3967762,Rochester,Rochester,OH,Ohio,village,TRUE,39093,Lorain
+3967804,Rockbridge,Rockbridge,OH,Ohio,cdp,FALSE,39073,Hocking
+3967846,Rock Creek,Rock Creek,OH,Ohio,village,TRUE,39007,Ashtabula
+3967874,Rockford,Rockford,OH,Ohio,village,TRUE,39107,Mercer
+3968004,Rocky Fork Point,Rocky Fork Point,OH,Ohio,cdp,FALSE,39071,Highland
+3968042,Rocky Ridge,Rocky Ridge,OH,Ohio,village,TRUE,39123,Ottawa
+3968056,Rocky River,Rocky River,OH,Ohio,city,TRUE,39035,Cuyahoga
+3968084,Rogers,Rogers,OH,Ohio,village,TRUE,39029,Columbiana
+3968196,Rome,Rome,OH,Ohio,cdp,FALSE,39001,Adams
+3968448,Rose Farm,Rose Farm,OH,Ohio,cdp,FALSE,39115,Morgan
+3968490,Roseland,Roseland,OH,Ohio,cdp,FALSE,39139,Richland
+3968546,Rosemount,Rosemount,OH,Ohio,cdp,FALSE,39145,Scioto
+3968560,Roseville,Roseville,OH,Ohio,village,TRUE,39127,Perry
+3968574,Rosewood,Rosewood,OH,Ohio,cdp,FALSE,39021,Champaign
+3968602,Ross,Ross,OH,Ohio,cdp,FALSE,39017,Butler
+3968672,Rossburg,Rossburg,OH,Ohio,village,TRUE,39037,Darke
+3968686,Rossford,Rossford,OH,Ohio,city,TRUE,39173,Wood
+3968714,Rossmoyne,Rossmoyne,OH,Ohio,cdp,FALSE,39061,Hamilton
+3968742,Roswell,Roswell,OH,Ohio,village,TRUE,39157,Tuscarawas
+3968938,Rudolph,Rudolph,OH,Ohio,cdp,FALSE,39173,Wood
+3969176,Rushsylvania,Rushsylvania,OH,Ohio,village,TRUE,39091,Logan
+3969204,Rushville,Rushville,OH,Ohio,village,TRUE,39045,Fairfield
+3969302,Russells Point,Russells Point,OH,Ohio,village,TRUE,39091,Logan
+3969316,Russellville,Russellville,OH,Ohio,village,TRUE,39015,Brown
+3969344,Russia,Russia,OH,Ohio,village,TRUE,39149,Shelby
+3969358,Rutland,Rutland,OH,Ohio,village,TRUE,39105,Meigs
+3969400,Sabina,Sabina,OH,Ohio,village,TRUE,39027,Clinton
+3969470,St. Bernard,St. Bernard,OH,Ohio,village,TRUE,39061,Hamilton
+3969526,St. Clairsville,St. Clairsville,OH,Ohio,city,TRUE,39013,Belmont
+3969540,St. Henry,St. Henry,OH,Ohio,village,TRUE,39107,Mercer
+3969596,St. Johns,St. Johns,OH,Ohio,cdp,FALSE,39011,Auglaize
+3969652,St. Louisville,St. Louisville,OH,Ohio,village,TRUE,39089,Licking
+3969666,St. Martin,St. Martin,OH,Ohio,cdp,FALSE,39015,Brown
+3969680,St. Marys,St. Marys,OH,Ohio,city,TRUE,39011,Auglaize
+3969708,St. Paris,St. Paris,OH,Ohio,village,TRUE,39021,Champaign
+3969834,Salem,Salem,OH,Ohio,city,TRUE,39029,Columbiana
+3970044,Salem Heights,Salem Heights,OH,Ohio,cdp,FALSE,39029,Columbiana
+3970050,Salem Heights,Salem Heights,OH,Ohio,cdp,FALSE,39061,Hamilton
+3970072,Salesville,Salesville,OH,Ohio,cdp,FALSE,39059,Guernsey
+3970100,Salineville,Salineville,OH,Ohio,village,TRUE,39029,Columbiana
+3970380,Sandusky,Sandusky,OH,Ohio,city,TRUE,39043,Erie
+3970464,Sandyville,Sandyville,OH,Ohio,cdp,FALSE,39157,Tuscarawas
+3970520,Sarahsville,Sarahsville,OH,Ohio,village,TRUE,39121,Noble
+3970534,Sardinia,Sardinia,OH,Ohio,village,TRUE,39015,Brown
+3970548,Sardis,Sardis,OH,Ohio,cdp,FALSE,39111,Monroe
+3970576,Savannah,Savannah,OH,Ohio,village,TRUE,39005,Ashland
+3970618,Sawyerwood,Sawyerwood,OH,Ohio,cdp,FALSE,39153,Summit
+3970655,Saybrook-on-the-Lake,Saybrook-on-the-Lake,OH,Ohio,cdp,FALSE,39007,Ashtabula
+3970814,Scio,Scio,OH,Ohio,village,TRUE,39067,Harrison
+3970912,Sciotodale,Sciotodale,OH,Ohio,cdp,FALSE,39145,Scioto
+3971080,Scott,Scott,OH,Ohio,village,TRUE,39161,Van Wert
+3971206,Seaman,Seaman,OH,Ohio,village,TRUE,39001,Adams
+3971220,Sebring,Sebring,OH,Ohio,village,TRUE,39099,Mahoning
+3971360,Senecaville,Senecaville,OH,Ohio,village,TRUE,39059,Guernsey
+3971416,Seven Hills,Seven Hills,OH,Ohio,city,TRUE,39035,Cuyahoga
+3971444,Seven Mile,Seven Mile,OH,Ohio,village,TRUE,39017,Butler
+3971486,Seville,Seville,OH,Ohio,village,TRUE,39103,Medina
+3971640,Shadyside,Shadyside,OH,Ohio,village,TRUE,39013,Belmont
+3971682,Shaker Heights,Shaker Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3971836,Sharon Center,Sharon Center,OH,Ohio,cdp,FALSE,39103,Medina
+3971892,Sharonville,Sharonville,OH,Ohio,city,TRUE,39061,Hamilton
+3971958,Shawnee,Shawnee,OH,Ohio,cdp,FALSE,39061,Hamilton
+3971962,Shawnee,Shawnee,OH,Ohio,village,TRUE,39127,Perry
+3971976,Shawnee Hills,Shawnee Hills,OH,Ohio,village,TRUE,39041,Delaware
+3971983,Shawnee Hills,Shawnee Hills,OH,Ohio,cdp,FALSE,39057,Greene
+3972060,Sheffield,Sheffield,OH,Ohio,village,TRUE,39093,Lorain
+3972088,Sheffield Lake,Sheffield Lake,OH,Ohio,city,TRUE,39093,Lorain
+3972102,Shelby,Shelby,OH,Ohio,city,TRUE,39139,Richland
+3972242,Sherrodsville,Sherrodsville,OH,Ohio,village,TRUE,39019,Carroll
+3972256,Sherwood,Sherwood,OH,Ohio,village,TRUE,39039,Defiance
+3972258,Sherwood,Sherwood,OH,Ohio,cdp,FALSE,39061,Hamilton
+3972284,Shiloh,Shiloh,OH,Ohio,cdp,FALSE,39113,Montgomery
+3972298,Shiloh,Shiloh,OH,Ohio,village,TRUE,39139,Richland
+3972396,Shreve,Shreve,OH,Ohio,village,TRUE,39169,Wayne
+3972424,Sidney,Sidney,OH,Ohio,city,TRUE,39149,Shelby
+3972494,Silver Lake,Silver Lake,OH,Ohio,village,TRUE,39153,Summit
+3972522,Silverton,Silverton,OH,Ohio,village,TRUE,39061,Hamilton
+3972578,Sinking Spring,Sinking Spring,OH,Ohio,village,TRUE,39071,Highland
+3972620,Sixteen Mile Stand,Sixteen Mile Stand,OH,Ohio,cdp,FALSE,39061,Hamilton
+3972648,Skyline Acres,Skyline Acres,OH,Ohio,cdp,FALSE,39061,Hamilton
+3972788,Smithville,Smithville,OH,Ohio,village,TRUE,39169,Wayne
+3972928,Solon,Solon,OH,Ohio,city,TRUE,39035,Cuyahoga
+3972977,Somerset,Somerset,OH,Ohio,village,TRUE,39127,Perry
+3972998,Somerville,Somerville,OH,Ohio,cdp,FALSE,39017,Butler
+3973040,South Amherst,South Amherst,OH,Ohio,village,TRUE,39093,Lorain
+3973068,South Bloomfield,South Bloomfield,OH,Ohio,village,TRUE,39129,Pickaway
+3973118,South Canal,South Canal,OH,Ohio,cdp,FALSE,39155,Trumbull
+3973124,South Charleston,South Charleston,OH,Ohio,village,TRUE,39023,Clark
+3973264,South Euclid,South Euclid,OH,Ohio,city,TRUE,39035,Cuyahoga
+3973446,South Lebanon,South Lebanon,OH,Ohio,village,TRUE,39165,Warren
+3973530,South Mount Vernon,South Mount Vernon,OH,Ohio,cdp,FALSE,39083,Knox
+3973670,South Point,South Point,OH,Ohio,village,TRUE,39087,Lawrence
+3973684,South Russell,South Russell,OH,Ohio,village,TRUE,39055,Geauga
+3973698,South Salem,South Salem,OH,Ohio,village,TRUE,39141,Ross
+3973768,South Solon,South Solon,OH,Ohio,village,TRUE,39097,Madison
+3973796,South Vienna,South Vienna,OH,Ohio,village,TRUE,39023,Clark
+3973824,South Webster,South Webster,OH,Ohio,village,TRUE,39145,Scioto
+3973894,South Zanesville,South Zanesville,OH,Ohio,village,TRUE,39119,Muskingum
+3973950,Sparta,Sparta,OH,Ohio,village,TRUE,39117,Morrow
+3973992,Spencer,Spencer,OH,Ohio,village,TRUE,39103,Medina
+3974034,Spencerville,Spencerville,OH,Ohio,village,TRUE,39003,Allen
+3974076,Springboro,Springboro,OH,Ohio,city,TRUE,39165,Warren
+3974104,Springdale,Springdale,OH,Ohio,city,TRUE,39061,Hamilton
+3974118,Springfield,Springfield,OH,Ohio,city,TRUE,39023,Clark
+3974216,Spring Valley,Spring Valley,OH,Ohio,village,TRUE,39057,Greene
+3974300,Stafford,Stafford,OH,Ohio,village,TRUE,39111,Monroe
+3974566,Sterling,Sterling,OH,Ohio,cdp,FALSE,39169,Wayne
+3974608,Steubenville,Steubenville,OH,Ohio,city,TRUE,39081,Jefferson
+3974622,Stewart,Stewart,OH,Ohio,cdp,FALSE,39009,Athens
+3974734,Stockdale,Stockdale,OH,Ohio,cdp,FALSE,39131,Pike
+3974748,Stockport,Stockport,OH,Ohio,village,TRUE,39115,Morgan
+3974804,Stone Creek,Stone Creek,OH,Ohio,village,TRUE,39157,Tuscarawas
+3974832,Stony Prairie,Stony Prairie,OH,Ohio,cdp,FALSE,39143,Sandusky
+3974846,Stony Ridge,Stony Ridge,OH,Ohio,cdp,FALSE,39173,Wood
+3974916,Stoutsville,Stoutsville,OH,Ohio,village,TRUE,39045,Fairfield
+3974944,Stow,Stow,OH,Ohio,city,TRUE,39153,Summit
+3974958,Strasburg,Strasburg,OH,Ohio,village,TRUE,39157,Tuscarawas
+3975000,Stratton,Stratton,OH,Ohio,village,TRUE,39081,Jefferson
+3975014,Streetsboro,Streetsboro,OH,Ohio,city,TRUE,39133,Portage
+3975098,Strongsville,Strongsville,OH,Ohio,city,TRUE,39035,Cuyahoga
+3975126,Struthers,Struthers,OH,Ohio,city,TRUE,39099,Mahoning
+3975140,Stryker,Stryker,OH,Ohio,village,TRUE,39171,Williams
+3975182,Suffield,Suffield,OH,Ohio,cdp,FALSE,39133,Portage
+3975196,Sugar Bush Knolls,Sugar Bush Knolls,OH,Ohio,village,TRUE,39133,Portage
+3975210,Sugarcreek,Sugarcreek,OH,Ohio,village,TRUE,39157,Tuscarawas
+3975252,Sugar Grove,Sugar Grove,OH,Ohio,village,TRUE,39045,Fairfield
+3975350,Sullivan,Sullivan,OH,Ohio,cdp,FALSE,39005,Ashland
+3975392,Sulphur Springs,Sulphur Springs,OH,Ohio,cdp,FALSE,39033,Crawford
+3975406,Summerfield,Summerfield,OH,Ohio,village,TRUE,39121,Noble
+3975434,Summerside,Summerside,OH,Ohio,cdp,FALSE,39025,Clermont
+3975574,Summitville,Summitville,OH,Ohio,village,TRUE,39029,Columbiana
+3975602,Sunbury,Sunbury,OH,Ohio,city,TRUE,39041,Delaware
+3975896,Swanton,Swanton,OH,Ohio,village,TRUE,39051,Fulton
+3975980,Sycamore,Sycamore,OH,Ohio,village,TRUE,39175,Wyandot
+3976022,Sylvania,Sylvania,OH,Ohio,city,TRUE,39095,Lucas
+3976050,Syracuse,Syracuse,OH,Ohio,village,TRUE,39105,Meigs
+3976106,Tallmadge,Tallmadge,OH,Ohio,city,TRUE,39153,Summit
+3976148,Tarlton,Tarlton,OH,Ohio,village,TRUE,39129,Pickaway
+3976197,Taylor Creek,Taylor Creek,OH,Ohio,cdp,FALSE,39061,Hamilton
+3976358,Tedrow,Tedrow,OH,Ohio,cdp,FALSE,39051,Fulton
+3976428,Terrace Park,Terrace Park,OH,Ohio,village,TRUE,39061,Hamilton
+3976568,The Plains,The Plains,OH,Ohio,cdp,FALSE,39009,Athens
+3976582,The Village of Indian Hill,The Village of Indian Hill,OH,Ohio,city,TRUE,39061,Hamilton
+3976666,Thornport,Thornport,OH,Ohio,cdp,FALSE,39127,Perry
+3976680,Thornville,Thornville,OH,Ohio,village,TRUE,39127,Perry
+3976764,Thurston,Thurston,OH,Ohio,village,TRUE,39045,Fairfield
+3976778,Tiffin,Tiffin,OH,Ohio,city,TRUE,39147,Seneca
+3976806,Tiltonsville,Tiltonsville,OH,Ohio,village,TRUE,39081,Jefferson
+3976834,Timberlake,Timberlake,OH,Ohio,village,TRUE,39085,Lake
+3976876,Tipp City,Tipp City,OH,Ohio,city,TRUE,39109,Miami
+3976890,Tippecanoe,Tippecanoe,OH,Ohio,cdp,FALSE,39067,Harrison
+3976932,Tiro,Tiro,OH,Ohio,village,TRUE,39033,Crawford
+3977000,Toledo,Toledo,OH,Ohio,city,TRUE,39095,Lucas
+3977070,Tontogany,Tontogany,OH,Ohio,village,TRUE,39173,Wood
+3977112,Toronto,Toronto,OH,Ohio,city,TRUE,39081,Jefferson
+3977308,Tremont City,Tremont City,OH,Ohio,village,TRUE,39023,Clark
+3977322,Trenton,Trenton,OH,Ohio,city,TRUE,39017,Butler
+3977406,Trimble,Trimble,OH,Ohio,village,TRUE,39009,Athens
+3977434,Trinway,Trinway,OH,Ohio,cdp,FALSE,39119,Muskingum
+3977504,Trotwood,Trotwood,OH,Ohio,city,TRUE,39113,Montgomery
+3977588,Troy,Troy,OH,Ohio,city,TRUE,39109,Miami
+3977812,Tuppers Plains,Tuppers Plains,OH,Ohio,cdp,FALSE,39105,Meigs
+3977840,Turpin Hills,Turpin Hills,OH,Ohio,cdp,FALSE,39061,Hamilton
+3977924,Tuscarawas,Tuscarawas,OH,Ohio,village,TRUE,39157,Tuscarawas
+3978050,Twinsburg,Twinsburg,OH,Ohio,city,TRUE,39153,Summit
+3978078,Twinsburg Heights,Twinsburg Heights,OH,Ohio,cdp,FALSE,39153,Summit
+3978176,Uhrichsville,Uhrichsville,OH,Ohio,city,TRUE,39157,Tuscarawas
+3978470,Union,Union,OH,Ohio,city,TRUE,39113,Montgomery
+3978624,Union City,Union City,OH,Ohio,village,TRUE,39037,Darke
+3978736,Uniontown,Uniontown,OH,Ohio,cdp,FALSE,39151,Stark
+3978834,Unionville Center,Unionville Center,OH,Ohio,village,TRUE,39159,Union
+3978848,Uniopolis,Uniopolis,OH,Ohio,cdp,FALSE,39011,Auglaize
+3978932,University Heights,University Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3979002,Upper Arlington,Upper Arlington,OH,Ohio,city,TRUE,39049,Franklin
+3979044,Upper Sandusky,Upper Sandusky,OH,Ohio,city,TRUE,39175,Wyandot
+3979072,Urbana,Urbana,OH,Ohio,city,TRUE,39021,Champaign
+3979100,Urbancrest,Urbancrest,OH,Ohio,village,TRUE,39049,Franklin
+3979114,Utica,Utica,OH,Ohio,village,TRUE,39089,Licking
+3979184,Valley City,Valley City,OH,Ohio,cdp,FALSE,39103,Medina
+3979226,Valley Hi,Valley Hi,OH,Ohio,village,TRUE,39091,Logan
+3979268,Valley View,Valley View,OH,Ohio,village,TRUE,39035,Cuyahoga
+3979282,Valleyview,Valleyview,OH,Ohio,village,TRUE,39049,Franklin
+3979394,Van Buren,Van Buren,OH,Ohio,village,TRUE,39063,Hancock
+3979492,Vandalia,Vandalia,OH,Ohio,city,TRUE,39113,Montgomery
+3979534,Vanlue,Vanlue,OH,Ohio,village,TRUE,39063,Hancock
+3979562,Van Wert,Van Wert,OH,Ohio,city,TRUE,39161,Van Wert
+3979590,Vaughnsville,Vaughnsville,OH,Ohio,cdp,FALSE,39137,Putnam
+3979632,Venedocia,Venedocia,OH,Ohio,village,TRUE,39161,Van Wert
+3979716,Vermilion,Vermilion,OH,Ohio,city,TRUE,39093,Lorain
+3979898,Verona,Verona,OH,Ohio,village,TRUE,39135,Preble
+3979912,Versailles,Versailles,OH,Ohio,village,TRUE,39037,Darke
+3979982,Vickery,Vickery,OH,Ohio,cdp,FALSE,39143,Sandusky
+3980066,Vienna Center,Vienna Center,OH,Ohio,cdp,FALSE,39155,Trumbull
+3980150,Vincent,Vincent,OH,Ohio,cdp,FALSE,39167,Washington
+3980178,Vinton,Vinton,OH,Ohio,village,TRUE,39053,Gallia
+3980304,Wadsworth,Wadsworth,OH,Ohio,city,TRUE,39103,Medina
+3980402,Waite Hill,Waite Hill,OH,Ohio,village,TRUE,39085,Lake
+3980458,Wakeman,Wakeman,OH,Ohio,village,TRUE,39077,Huron
+3980486,Walbridge,Walbridge,OH,Ohio,village,TRUE,39173,Wood
+3980500,Waldo,Waldo,OH,Ohio,village,TRUE,39101,Marion
+3980612,Walnut Creek,Walnut Creek,OH,Ohio,cdp,FALSE,39075,Holmes
+3980738,Walton Hills,Walton Hills,OH,Ohio,village,TRUE,39035,Cuyahoga
+3980766,Wapakoneta,Wapakoneta,OH,Ohio,city,TRUE,39011,Auglaize
+3980892,Warren,Warren,OH,Ohio,city,TRUE,39155,Trumbull
+3980990,Warrensville Heights,Warrensville Heights,OH,Ohio,city,TRUE,39035,Cuyahoga
+3981032,Warsaw,Warsaw,OH,Ohio,village,TRUE,39031,Coshocton
+3981718,Washington Court House,Washington Court House,OH,Ohio,city,TRUE,39047,Fayette
+3981732,Washingtonville,Washingtonville,OH,Ohio,village,TRUE,39029,Columbiana
+3981760,Waterford,Waterford,OH,Ohio,cdp,FALSE,39167,Washington
+3981858,Waterville,Waterville,OH,Ohio,city,TRUE,39095,Lucas
+3981928,Wauseon,Wauseon,OH,Ohio,city,TRUE,39051,Fulton
+3981935,Waverly,Waverly,OH,Ohio,village,TRUE,39131,Pike
+3982334,Wayne,Wayne,OH,Ohio,village,TRUE,39173,Wood
+3982348,Wayne Lakes,Wayne Lakes,OH,Ohio,village,TRUE,39037,Darke
+3982376,Waynesburg,Waynesburg,OH,Ohio,village,TRUE,39151,Stark
+3982390,Waynesfield,Waynesfield,OH,Ohio,village,TRUE,39011,Auglaize
+3982418,Waynesville,Waynesville,OH,Ohio,village,TRUE,39165,Warren
+3982642,Wellington,Wellington,OH,Ohio,village,TRUE,39093,Lorain
+3982712,Wellston,Wellston,OH,Ohio,city,TRUE,39079,Jackson
+3982740,Wellsville,Wellsville,OH,Ohio,village,TRUE,39029,Columbiana
+3982880,West Alexandria,West Alexandria,OH,Ohio,village,TRUE,39135,Preble
+3983090,West Carrollton,West Carrollton,OH,Ohio,city,TRUE,39113,Montgomery
+3983216,West Elkton,West Elkton,OH,Ohio,village,TRUE,39135,Preble
+3983342,Westerville,Westerville,OH,Ohio,city,TRUE,39049,Franklin
+3983384,West Farmington,West Farmington,OH,Ohio,village,TRUE,39155,Trumbull
+3983468,Westfield Center,Westfield Center,OH,Ohio,village,TRUE,39103,Medina
+3983541,West Hill,West Hill,OH,Ohio,cdp,FALSE,39155,Trumbull
+3983580,West Jefferson,West Jefferson,OH,Ohio,village,TRUE,39097,Madison
+3983608,West Lafayette,West Lafayette,OH,Ohio,village,TRUE,39031,Coshocton
+3983622,Westlake,Westlake,OH,Ohio,city,TRUE,39035,Cuyahoga
+3983706,West Leipsic,West Leipsic,OH,Ohio,village,TRUE,39137,Putnam
+3983734,West Liberty,West Liberty,OH,Ohio,village,TRUE,39091,Logan
+3983776,West Logan,West Logan,OH,Ohio,cdp,FALSE,39073,Hocking
+3983804,West Manchester,West Manchester,OH,Ohio,village,TRUE,39135,Preble
+3983818,West Mansfield,West Mansfield,OH,Ohio,village,TRUE,39091,Logan
+3983888,West Millgrove,West Millgrove,OH,Ohio,village,TRUE,39173,Wood
+3983902,West Milton,West Milton,OH,Ohio,village,TRUE,39109,Miami
+3983930,Westminster,Westminster,OH,Ohio,cdp,FALSE,39003,Allen
+3983972,Weston,Weston,OH,Ohio,village,TRUE,39173,Wood
+3984140,West Portsmouth,West Portsmouth,OH,Ohio,cdp,FALSE,39145,Scioto
+3984182,West Rushville,West Rushville,OH,Ohio,village,TRUE,39045,Fairfield
+3984196,West Salem,West Salem,OH,Ohio,village,TRUE,39169,Wayne
+3984294,West Union,West Union,OH,Ohio,village,TRUE,39001,Adams
+3984308,West Unity,West Unity,OH,Ohio,village,TRUE,39171,Williams
+3984528,Wetherington,Wetherington,OH,Ohio,cdp,FALSE,39017,Butler
+3984574,Wharton,Wharton,OH,Ohio,village,TRUE,39175,Wyandot
+3984588,Wheelersburg,Wheelersburg,OH,Ohio,cdp,FALSE,39145,Scioto
+3984742,Whitehall,Whitehall,OH,Ohio,city,TRUE,39049,Franklin
+3984770,Whitehouse,Whitehouse,OH,Ohio,village,TRUE,39095,Lucas
+3984812,White Oak,White Oak,OH,Ohio,cdp,FALSE,39061,Hamilton
+3984882,Whites Landing,Whites Landing,OH,Ohio,cdp,FALSE,39043,Erie
+3985036,Wickliffe,Wickliffe,OH,Ohio,city,TRUE,39085,Lake
+3985085,Wightmans Grove,Wightmans Grove,OH,Ohio,cdp,FALSE,39143,Sandusky
+3985092,Wilberforce,Wilberforce,OH,Ohio,cdp,FALSE,39057,Greene
+3985190,Wilkesville,Wilkesville,OH,Ohio,village,TRUE,39163,Vinton
+3985228,Wilkshire Hills,Wilkshire Hills,OH,Ohio,cdp,FALSE,39157,Tuscarawas
+3985232,Willard,Willard,OH,Ohio,city,TRUE,39077,Huron
+3985288,Williamsburg,Williamsburg,OH,Ohio,village,TRUE,39025,Clermont
+3985344,Williamsdale,Williamsdale,OH,Ohio,cdp,FALSE,39017,Butler
+3985414,Williamsport,Williamsport,OH,Ohio,village,TRUE,39129,Pickaway
+3985442,Williston,Williston,OH,Ohio,cdp,FALSE,39123,Ottawa
+3985484,Willoughby,Willoughby,OH,Ohio,city,TRUE,39085,Lake
+3985512,Willoughby Hills,Willoughby Hills,OH,Ohio,city,TRUE,39085,Lake
+3985638,Willowick,Willowick,OH,Ohio,city,TRUE,39085,Lake
+3985736,Willshire,Willshire,OH,Ohio,village,TRUE,39161,Van Wert
+3985792,Wilmington,Wilmington,OH,Ohio,city,TRUE,39027,Clinton
+3985806,Wilmot,Wilmot,OH,Ohio,village,TRUE,39151,Stark
+3985834,Wilson,Wilson,OH,Ohio,village,TRUE,39111,Monroe
+3985876,Winchester,Winchester,OH,Ohio,village,TRUE,39001,Adams
+3985946,Windham,Windham,OH,Ohio,village,TRUE,39133,Portage
+3986072,Winesburg,Winesburg,OH,Ohio,cdp,FALSE,39075,Holmes
+3986184,Wintersville,Wintersville,OH,Ohio,village,TRUE,39081,Jefferson
+3986254,Withamsville,Withamsville,OH,Ohio,cdp,FALSE,39025,Clermont
+3986282,Wolfhurst,Wolfhurst,OH,Ohio,cdp,FALSE,39013,Belmont
+3986366,Woodlawn,Woodlawn,OH,Ohio,village,TRUE,39061,Hamilton
+3986394,Woodmere,Woodmere,OH,Ohio,village,TRUE,39035,Cuyahoga
+3986422,Woodsdale,Woodsdale,OH,Ohio,cdp,FALSE,39017,Butler
+3986436,Woodsfield,Woodsfield,OH,Ohio,village,TRUE,39111,Monroe
+3986478,Woodstock,Woodstock,OH,Ohio,village,TRUE,39021,Champaign
+3986492,Woodville,Woodville,OH,Ohio,village,TRUE,39143,Sandusky
+3986534,Woodworth,Woodworth,OH,Ohio,cdp,FALSE,39099,Mahoning
+3986548,Wooster,Wooster,OH,Ohio,city,TRUE,39169,Wayne
+3986604,Worthington,Worthington,OH,Ohio,city,TRUE,39049,Franklin
+3986632,Wren,Wren,OH,Ohio,village,TRUE,39161,Van Wert
+3986660,Wright-Patterson AFB,Wright-Patterson AFB,OH,Ohio,cdp,FALSE,39057,Greene
+3986730,Wyoming,Wyoming,OH,Ohio,city,TRUE,39061,Hamilton
+3986772,Xenia,Xenia,OH,Ohio,city,TRUE,39057,Greene
+3986856,Yankee Lake,Yankee Lake,OH,Ohio,village,TRUE,39155,Trumbull
+3986940,Yellow Springs,Yellow Springs,OH,Ohio,village,TRUE,39057,Greene
+3987164,Yorkshire,Yorkshire,OH,Ohio,village,TRUE,39037,Darke
+3987178,Yorkville,Yorkville,OH,Ohio,village,TRUE,39013,Belmont
+3988000,Youngstown,Youngstown,OH,Ohio,city,TRUE,39099,Mahoning
+3988028,Zaleski,Zaleski,OH,Ohio,village,TRUE,39163,Vinton
+3988070,Zanesfield,Zanesfield,OH,Ohio,village,TRUE,39091,Logan
+3988084,Zanesville,Zanesville,OH,Ohio,city,TRUE,39119,Muskingum
+3988168,Zoar,Zoar,OH,Ohio,village,TRUE,39157,Tuscarawas
+3900108350,Bratton,Bratton,OH,Ohio,township,FALSE,39001,Adams
+3900109722,Brush Creek,Brush Creek,OH,Ohio,township,FALSE,39001,Adams
+3900128196,Franklin,Franklin,OH,Ohio,township,FALSE,39001,Adams
+3900131668,Green,Green,OH,Ohio,township,FALSE,39001,Adams
+3900138486,Jefferson,Jefferson,OH,Ohio,township,FALSE,39001,Adams
+3900143036,Liberty,Liberty,OH,Ohio,township,FALSE,39001,Adams
+3900147026,Manchester,Manchester,OH,Ohio,township,FALSE,39001,Adams
+3900148888,Meigs,Meigs,OH,Ohio,township,FALSE,39001,Adams
+3900151268,Monroe,Monroe,OH,Ohio,township,FALSE,39001,Adams
+3900158366,Oliver,Oliver,OH,Ohio,township,FALSE,39001,Adams
+3900171052,Scott,Scott,OH,Ohio,township,FALSE,39001,Adams
+3900174069,Sprigg,Sprigg,OH,Ohio,township,FALSE,39001,Adams
+3900176768,Tiffin,Tiffin,OH,Ohio,township,FALSE,39001,Adams
+3900182012,Wayne,Wayne,OH,Ohio,township,FALSE,39001,Adams
+3900185890,Winchester,Winchester,OH,Ohio,township,FALSE,39001,Adams
+3900301602,Amanda,Amanda,OH,Ohio,township,FALSE,39003,Allen
+3900301756,American,American,OH,Ohio,township,FALSE,39003,Allen
+3900302988,Auglaize,Auglaize,OH,Ohio,township,FALSE,39003,Allen
+3900304206,Bath,Bath,OH,Ohio,township,FALSE,39003,Allen
+3900337646,Jackson,Jackson,OH,Ohio,township,FALSE,39003,Allen
+3900347656,Marion,Marion,OH,Ohio,township,FALSE,39003,Allen
+3900351282,Monroe,Monroe,OH,Ohio,township,FALSE,39003,Allen
+3900361742,Perry,Perry,OH,Ohio,township,FALSE,39003,Allen
+3900366614,Richland,Richland,OH,Ohio,township,FALSE,39003,Allen
+3900371955,Shawnee,Shawnee,OH,Ohio,township,FALSE,39003,Allen
+3900373982,Spencer,Spencer,OH,Ohio,township,FALSE,39003,Allen
+3900375199,Sugar Creek,Sugar Creek,OH,Ohio,township,FALSE,39003,Allen
+3900515672,Clear Creek,Clear Creek,OH,Ohio,township,FALSE,39005,Ashland
+3900531682,Green,Green,OH,Ohio,township,FALSE,39005,Ashland
+3900533236,Hanover,Hanover,OH,Ohio,township,FALSE,39005,Ashland
+3900537660,Jackson,Jackson,OH,Ohio,township,FALSE,39005,Ashland
+3900541272,Lake,Lake,OH,Ohio,township,FALSE,39005,Ashland
+3900550050,Mifflin,Mifflin,OH,Ohio,township,FALSE,39005,Ashland
+3900550610,Milton,Milton,OH,Ohio,township,FALSE,39005,Ashland
+3900551086,Mohican,Mohican,OH,Ohio,township,FALSE,39005,Ashland
+3900551688,Montgomery,Montgomery,OH,Ohio,township,FALSE,39005,Ashland
+3900558562,Orange,Orange,OH,Ohio,township,FALSE,39005,Ashland
+3900561756,Perry,Perry,OH,Ohio,township,FALSE,39005,Ashland
+3900568966,Ruggles,Ruggles,OH,Ohio,township,FALSE,39005,Ashland
+3900575357,Sullivan,Sullivan,OH,Ohio,township,FALSE,39005,Ashland
+3900577532,Troy,Troy,OH,Ohio,township,FALSE,39005,Ashland
+3900579758,Vermillion,Vermillion,OH,Ohio,township,FALSE,39005,Ashland
+3900702064,Andover,Andover,OH,Ohio,township,FALSE,39007,Ashtabula
+3900702652,Ashtabula,Ashtabula,OH,Ohio,township,FALSE,39007,Ashtabula
+3900703156,Austinburg,Austinburg,OH,Ohio,township,FALSE,39007,Ashtabula
+3900713890,Cherry Valley,Cherry Valley,OH,Ohio,township,FALSE,39007,Ashtabula
+3900716560,Colebrook,Colebrook,OH,Ohio,township,FALSE,39007,Ashtabula
+3900721672,Denmark,Denmark,OH,Ohio,township,FALSE,39007,Ashtabula
+3900722344,Dorset,Dorset,OH,Ohio,township,FALSE,39007,Ashtabula
+3900729624,Geneva,Geneva,OH,Ohio,township,FALSE,39007,Ashtabula
+3900733642,Harpersfield,Harpersfield,OH,Ohio,township,FALSE,39007,Ashtabula
+3900734300,Hartsgrove,Hartsgrove,OH,Ohio,township,FALSE,39007,Ashtabula
+3900738514,Jefferson,Jefferson,OH,Ohio,township,FALSE,39007,Ashtabula
+3900740404,Kingsville,Kingsville,OH,Ohio,township,FALSE,39007,Ashtabula
+3900742742,Lenox,Lenox,OH,Ohio,township,FALSE,39007,Ashtabula
+3900751296,Monroe,Monroe,OH,Ohio,township,FALSE,39007,Ashtabula
+3900752066,Morgan,Morgan,OH,Ohio,township,FALSE,39007,Ashtabula
+3900754964,New Lyme,New Lyme,OH,Ohio,township,FALSE,39007,Ashtabula
+3900758870,Orwell,Orwell,OH,Ohio,township,FALSE,39007,Ashtabula
+3900762568,Pierpont,Pierpont,OH,Ohio,township,FALSE,39007,Ashtabula
+3900763772,Plymouth,Plymouth,OH,Ohio,township,FALSE,39007,Ashtabula
+3900766796,Richmond,Richmond,OH,Ohio,township,FALSE,39007,Ashtabula
+3900768224,Rome,Rome,OH,Ohio,township,FALSE,39007,Ashtabula
+3900770646,Saybrook,Saybrook,OH,Ohio,township,FALSE,39007,Ashtabula
+3900772053,Sheffield,Sheffield,OH,Ohio,township,FALSE,39007,Ashtabula
+3900777686,Trumbull,Trumbull,OH,Ohio,township,FALSE,39007,Ashtabula
+3900782040,Wayne,Wayne,OH,Ohio,township,FALSE,39007,Ashtabula
+3900785372,Williamsfield,Williamsfield,OH,Ohio,township,FALSE,39007,Ashtabula
+3900785988,Windsor,Windsor,OH,Ohio,township,FALSE,39007,Ashtabula
+3900901112,Alexander,Alexander,OH,Ohio,township,FALSE,39009,Athens
+3900901770,Ames,Ames,OH,Ohio,township,FALSE,39009,Athens
+3900902750,Athens,Athens,OH,Ohio,township,FALSE,39009,Athens
+3900905942,Bern,Bern,OH,Ohio,township,FALSE,39009,Athens
+3900911220,Canaan,Canaan,OH,Ohio,township,FALSE,39009,Athens
+3900912336,Carthage,Carthage,OH,Ohio,township,FALSE,39009,Athens
+3900922414,Dover,Dover,OH,Ohio,township,FALSE,39009,Athens
+3900942420,Lee,Lee,OH,Ohio,township,FALSE,39009,Athens
+3900944590,Lodi,Lodi,OH,Ohio,township,FALSE,39009,Athens
+3900968238,Rome,Rome,OH,Ohio,township,FALSE,39009,Athens
+3900977420,Trimble,Trimble,OH,Ohio,township,FALSE,39009,Athens
+3900977546,Troy,Troy,OH,Ohio,township,FALSE,39009,Athens
+3900981777,Waterloo,Waterloo,OH,Ohio,township,FALSE,39009,Athens
+3900986982,York,York,OH,Ohio,township,FALSE,39009,Athens
+3901115448,Clay,Clay,OH,Ohio,township,FALSE,39011,Auglaize
+3901122722,Duchouquet,Duchouquet,OH,Ohio,township,FALSE,39011,Auglaize
+3901129848,German,German,OH,Ohio,township,FALSE,39011,Auglaize
+3901130954,Goshen,Goshen,OH,Ohio,township,FALSE,39011,Auglaize
+3901137674,Jackson,Jackson,OH,Ohio,township,FALSE,39011,Auglaize
+3901144618,Logan,Logan,OH,Ohio,township,FALSE,39011,Auglaize
+3901152472,Moulton,Moulton,OH,Ohio,township,FALSE,39011,Auglaize
+3901155986,Noble,Noble,OH,Ohio,township,FALSE,39011,Auglaize
+3901165018,Pusheta,Pusheta,OH,Ohio,township,FALSE,39011,Auglaize
+3901169694,St. Marys,St. Marys,OH,Ohio,township,FALSE,39011,Auglaize
+3901169806,Salem,Salem,OH,Ohio,township,FALSE,39011,Auglaize
+3901178204,Union,Union,OH,Ohio,township,FALSE,39011,Auglaize
+3901181074,Washington,Washington,OH,Ohio,township,FALSE,39011,Auglaize
+3901182054,Wayne,Wayne,OH,Ohio,township,FALSE,39011,Auglaize
+3901316602,Colerain,Colerain,OH,Ohio,township,FALSE,39013,Belmont
+3901327566,Flushing,Flushing,OH,Ohio,township,FALSE,39013,Belmont
+3901330968,Goshen,Goshen,OH,Ohio,township,FALSE,39013,Belmont
+3901340600,Kirkwood,Kirkwood,OH,Ohio,township,FALSE,39013,Belmont
+3901348580,Mead,Mead,OH,Ohio,township,FALSE,39013,Belmont
+3901361378,Pease,Pease,OH,Ohio,township,FALSE,39013,Belmont
+3901364962,Pultney,Pultney,OH,Ohio,township,FALSE,39013,Belmont
+3901366628,Richland,Richland,OH,Ohio,township,FALSE,39013,Belmont
+3901372736,Smith,Smith,OH,Ohio,township,FALSE,39013,Belmont
+3901372970,Somerset,Somerset,OH,Ohio,township,FALSE,39013,Belmont
+3901378218,Union,Union,OH,Ohio,township,FALSE,39013,Belmont
+3901380864,Warren,Warren,OH,Ohio,township,FALSE,39013,Belmont
+3901381088,Washington,Washington,OH,Ohio,township,FALSE,39013,Belmont
+3901382068,Wayne,Wayne,OH,Ohio,township,FALSE,39013,Belmont
+3901384602,Wheeling,Wheeling,OH,Ohio,township,FALSE,39013,Belmont
+3901386996,York,York,OH,Ohio,township,FALSE,39013,Belmont
+3901510758,Byrd,Byrd,OH,Ohio,township,FALSE,39015,Brown
+3901515224,Clark,Clark,OH,Ohio,township,FALSE,39015,Brown
+3901523072,Eagle,Eagle,OH,Ohio,township,FALSE,39015,Brown
+3901528210,Franklin,Franklin,OH,Ohio,township,FALSE,39015,Brown
+3901531696,Green,Green,OH,Ohio,township,FALSE,39015,Brown
+3901536834,Huntington,Huntington,OH,Ohio,township,FALSE,39015,Brown
+3901537688,Jackson,Jackson,OH,Ohio,township,FALSE,39015,Brown
+3901538528,Jefferson,Jefferson,OH,Ohio,township,FALSE,39015,Brown
+3901542910,Lewis,Lewis,OH,Ohio,township,FALSE,39015,Brown
+3901561770,Perry,Perry,OH,Ohio,township,FALSE,39015,Brown
+3901562596,Pike,Pike,OH,Ohio,township,FALSE,39015,Brown
+3901563212,Pleasant,Pleasant,OH,Ohio,township,FALSE,39015,Brown
+3901571066,Scott,Scott,OH,Ohio,township,FALSE,39015,Brown
+3901574559,Sterling,Sterling,OH,Ohio,township,FALSE,39015,Brown
+3901578232,Union,Union,OH,Ohio,township,FALSE,39015,Brown
+3901581102,Washington,Washington,OH,Ohio,township,FALSE,39015,Brown
+3901725984,Fairfield,Fairfield,OH,Ohio,township,FALSE,39017,Butler
+3901733250,Hanover,Hanover,OH,Ohio,township,FALSE,39017,Butler
+3901742672,Lemon,Lemon,OH,Ohio,township,FALSE,39017,Butler
+3901743050,Liberty,Liberty,OH,Ohio,township,FALSE,39017,Butler
+3901746340,Madison,Madison,OH,Ohio,township,FALSE,39017,Butler
+3901750162,Milford,Milford,OH,Ohio,township,FALSE,39017,Butler
+3901752080,Morgan,Morgan,OH,Ohio,township,FALSE,39017,Butler
+3901759241,Oxford,Oxford,OH,Ohio,township,FALSE,39017,Butler
+3901766096,Reily,Reily,OH,Ohio,township,FALSE,39017,Butler
+3901768616,Ross,Ross,OH,Ohio,township,FALSE,39017,Butler
+3901769498,St. Clair,St. Clair,OH,Ohio,township,FALSE,39017,Butler
+3901782082,Wayne,Wayne,OH,Ohio,township,FALSE,39017,Butler
+3901783150,West Chester,West Chester,OH,Ohio,township,FALSE,39017,Butler
+3901903030,Augusta,Augusta,OH,Ohio,township,FALSE,39019,Carroll
+3901909400,Brown,Brown,OH,Ohio,township,FALSE,39019,Carroll
+3901912896,Center,Center,OH,Ohio,township,FALSE,39019,Carroll
+3901923226,East,East,OH,Ohio,township,FALSE,39019,Carroll
+3901928126,Fox,Fox,OH,Ohio,township,FALSE,39019,Carroll
+3901933782,Harrison,Harrison,OH,Ohio,township,FALSE,39019,Carroll
+3901942434,Lee,Lee,OH,Ohio,township,FALSE,39019,Carroll
+3901945038,Loudon,Loudon,OH,Ohio,township,FALSE,39019,Carroll
+3901951324,Monroe,Monroe,OH,Ohio,township,FALSE,39019,Carroll
+3901958576,Orange,Orange,OH,Ohio,township,FALSE,39019,Carroll
+3901961784,Perry,Perry,OH,Ohio,township,FALSE,39019,Carroll
+3901968420,Rose,Rose,OH,Ohio,township,FALSE,39019,Carroll
+3901978260,Union,Union,OH,Ohio,township,FALSE,39019,Carroll
+3901981116,Washington,Washington,OH,Ohio,township,FALSE,39019,Carroll
+3902100212,Adams,Adams,OH,Ohio,township,FALSE,39021,Champaign
+3902118126,Concord,Concord,OH,Ohio,township,FALSE,39021,Champaign
+3902130982,Goshen,Goshen,OH,Ohio,township,FALSE,39021,Champaign
+3902133796,Harrison,Harrison,OH,Ohio,township,FALSE,39021,Champaign
+3902137702,Jackson,Jackson,OH,Ohio,township,FALSE,39021,Champaign
+3902139228,Johnson,Johnson,OH,Ohio,township,FALSE,39021,Champaign
+3902146760,Mad River,Mad River,OH,Ohio,township,FALSE,39021,Champaign
+3902169078,Rush,Rush,OH,Ohio,township,FALSE,39021,Champaign
+3902169820,Salem,Salem,OH,Ohio,township,FALSE,39021,Champaign
+3902178274,Union,Union,OH,Ohio,township,FALSE,39021,Champaign
+3902179086,Urbana,Urbana,OH,Ohio,township,FALSE,39021,Champaign
+3902182096,Wayne,Wayne,OH,Ohio,township,FALSE,39021,Champaign
+3902306054,Bethel,Bethel,OH,Ohio,township,FALSE,39023,Clark
+3902329862,German,German,OH,Ohio,township,FALSE,39023,Clark
+3902331703,Green,Green,OH,Ohio,township,FALSE,39023,Clark
+3902333586,Harmony,Harmony,OH,Ohio,township,FALSE,39023,Clark
+3902346354,Madison,Madison,OH,Ohio,township,FALSE,39023,Clark
+3902346788,Mad River,Mad River,OH,Ohio,township,FALSE,39023,Clark
+3902351912,Moorefield,Moorefield,OH,Ohio,township,FALSE,39023,Clark
+3902362610,Pike,Pike,OH,Ohio,township,FALSE,39023,Clark
+3902363226,Pleasant,Pleasant,OH,Ohio,township,FALSE,39023,Clark
+3902374119,Springfield,Springfield,OH,Ohio,township,FALSE,39023,Clark
+3902504157,Batavia,Batavia,OH,Ohio,township,FALSE,39025,Clermont
+3902528224,Franklin,Franklin,OH,Ohio,township,FALSE,39025,Clermont
+3902531010,Goshen,Goshen,OH,Ohio,township,FALSE,39025,Clermont
+3902537716,Jackson,Jackson,OH,Ohio,township,FALSE,39025,Clermont
+3902549322,Miami,Miami,OH,Ohio,township,FALSE,39025,Clermont
+3902551338,Monroe,Monroe,OH,Ohio,township,FALSE,39025,Clermont
+3902557960,Ohio,Ohio,OH,Ohio,township,FALSE,39025,Clermont
+3902562540,Pierce,Pierce,OH,Ohio,township,FALSE,39025,Clermont
+3902574825,Stonelick,Stonelick,OH,Ohio,township,FALSE,39025,Clermont
+3902576155,Tate,Tate,OH,Ohio,township,FALSE,39025,Clermont
+3902578288,Union,Union,OH,Ohio,township,FALSE,39025,Clermont
+3902581130,Washington,Washington,OH,Ohio,township,FALSE,39025,Clermont
+3902582110,Wayne,Wayne,OH,Ohio,township,FALSE,39025,Clermont
+3902585302,Williamsburg,Williamsburg,OH,Ohio,township,FALSE,39025,Clermont
+3902700226,Adams,Adams,OH,Ohio,township,FALSE,39027,Clinton
+3902713974,Chester,Chester,OH,Ohio,township,FALSE,39027,Clinton
+3902715238,Clark,Clark,OH,Ohio,township,FALSE,39027,Clinton
+3902731710,Green,Green,OH,Ohio,township,FALSE,39027,Clinton
+3902738542,Jefferson,Jefferson,OH,Ohio,township,FALSE,39027,Clinton
+3902743064,Liberty,Liberty,OH,Ohio,township,FALSE,39027,Clinton
+3902747670,Marion,Marion,OH,Ohio,township,FALSE,39027,Clinton
+3902766642,Richland,Richland,OH,Ohio,township,FALSE,39027,Clinton
+3902778302,Union,Union,OH,Ohio,township,FALSE,39027,Clinton
+3902779772,Vernon,Vernon,OH,Ohio,township,FALSE,39027,Clinton
+3902781144,Washington,Washington,OH,Ohio,township,FALSE,39027,Clinton
+3902782124,Wayne,Wayne,OH,Ohio,township,FALSE,39027,Clinton
+3902785820,Wilson,Wilson,OH,Ohio,township,FALSE,39027,Clinton
+3902910562,Butler,Butler,OH,Ohio,township,FALSE,39029,Columbiana
+3902912910,Center,Center,OH,Ohio,township,FALSE,39029,Columbiana
+3902924906,Elkrun,Elkrun,OH,Ohio,township,FALSE,39029,Columbiana
+3902925998,Fairfield,Fairfield,OH,Ohio,township,FALSE,39029,Columbiana
+3902928238,Franklin,Franklin,OH,Ohio,township,FALSE,39029,Columbiana
+3902933264,Hanover,Hanover,OH,Ohio,township,FALSE,39029,Columbiana
+3902940824,Knox,Knox,OH,Ohio,township,FALSE,39029,Columbiana
+3902944226,Liverpool,Liverpool,OH,Ohio,township,FALSE,39029,Columbiana
+3902946368,Madison,Madison,OH,Ohio,township,FALSE,39029,Columbiana
+3902949784,Middleton,Middleton,OH,Ohio,township,FALSE,39029,Columbiana
+3902961798,Perry,Perry,OH,Ohio,township,FALSE,39029,Columbiana
+3902969512,St. Clair,St. Clair,OH,Ohio,township,FALSE,39029,Columbiana
+3902969848,Salem,Salem,OH,Ohio,township,FALSE,39029,Columbiana
+3902978890,Unity,Unity,OH,Ohio,township,FALSE,39029,Columbiana
+3902981158,Washington,Washington,OH,Ohio,township,FALSE,39029,Columbiana
+3902982138,Wayne,Wayne,OH,Ohio,township,FALSE,39029,Columbiana
+3902982852,West,West,OH,Ohio,township,FALSE,39029,Columbiana
+3902986912,Yellow Creek,Yellow Creek,OH,Ohio,township,FALSE,39029,Columbiana
+3903100240,Adams,Adams,OH,Ohio,township,FALSE,39031,Coshocton
+3903104864,Bedford,Bedford,OH,Ohio,township,FALSE,39031,Coshocton
+3903106152,Bethlehem,Bethlehem,OH,Ohio,township,FALSE,39031,Coshocton
+3903115266,Clark,Clark,OH,Ohio,township,FALSE,39031,Coshocton
+3903119218,Crawford,Crawford,OH,Ohio,township,FALSE,39031,Coshocton
+3903128252,Franklin,Franklin,OH,Ohio,township,FALSE,39031,Coshocton
+3903137730,Jackson,Jackson,OH,Ohio,township,FALSE,39031,Coshocton
+3903138556,Jefferson,Jefferson,OH,Ohio,township,FALSE,39031,Coshocton
+3903139634,Keene,Keene,OH,Ohio,township,FALSE,39031,Coshocton
+3903141132,Lafayette,Lafayette,OH,Ohio,township,FALSE,39031,Coshocton
+3903143960,Linton,Linton,OH,Ohio,township,FALSE,39031,Coshocton
+3903150274,Mill Creek,Mill Creek,OH,Ohio,township,FALSE,39031,Coshocton
+3903151352,Monroe,Monroe,OH,Ohio,township,FALSE,39031,Coshocton
+3903154376,Newcastle,Newcastle,OH,Ohio,township,FALSE,39031,Coshocton
+3903159248,Oxford,Oxford,OH,Ohio,township,FALSE,39031,Coshocton
+3903161812,Perry,Perry,OH,Ohio,township,FALSE,39031,Coshocton
+3903162624,Pike,Pike,OH,Ohio,township,FALSE,39031,Coshocton
+3903176953,Tiverton,Tiverton,OH,Ohio,township,FALSE,39031,Coshocton
+3903177896,Tuscarawas,Tuscarawas,OH,Ohio,township,FALSE,39031,Coshocton
+3903180220,Virginia,Virginia,OH,Ohio,township,FALSE,39031,Coshocton
+3903181172,Washington,Washington,OH,Ohio,township,FALSE,39031,Coshocton
+3903184714,White Eyes,White Eyes,OH,Ohio,township,FALSE,39031,Coshocton
+3903302890,Auburn,Auburn,OH,Ohio,township,FALSE,39033,Crawford
+3903310044,Bucyrus,Bucyrus,OH,Ohio,township,FALSE,39033,Crawford
+3903313708,Chatfield,Chatfield,OH,Ohio,township,FALSE,39033,Crawford
+3903319134,Cranberry,Cranberry,OH,Ohio,township,FALSE,39033,Crawford
+3903319932,Dallas,Dallas,OH,Ohio,township,FALSE,39033,Crawford
+3903335980,Holmes,Holmes,OH,Ohio,township,FALSE,39033,Crawford
+3903337744,Jackson,Jackson,OH,Ohio,township,FALSE,39033,Crawford
+3903338570,Jefferson,Jefferson,OH,Ohio,township,FALSE,39033,Crawford
+3903343078,Liberty,Liberty,OH,Ohio,township,FALSE,39033,Crawford
+3903345500,Lykens,Lykens,OH,Ohio,township,FALSE,39033,Crawford
+3903364010,Polk,Polk,OH,Ohio,township,FALSE,39033,Crawford
+3903370366,Sandusky,Sandusky,OH,Ohio,township,FALSE,39033,Crawford
+3903376463,Texas,Texas,OH,Ohio,township,FALSE,39033,Crawford
+3903376967,Tod,Tod,OH,Ohio,township,FALSE,39033,Crawford
+3903379786,Vernon,Vernon,OH,Ohio,township,FALSE,39033,Crawford
+3903384644,Whetstone,Whetstone,OH,Ohio,township,FALSE,39033,Crawford
+3903513372,Chagrin Falls,Chagrin Falls,OH,Ohio,township,FALSE,39035,Cuyahoga
+3903558408,Olmsted,Olmsted,OH,Ohio,township,FALSE,39035,Cuyahoga
+3903700254,Adams,Adams,OH,Ohio,township,FALSE,39037,Darke
+3903701294,Allen,Allen,OH,Ohio,township,FALSE,39037,Darke
+3903709414,Brown,Brown,OH,Ohio,township,FALSE,39037,Darke
+3903710576,Butler,Butler,OH,Ohio,township,FALSE,39037,Darke
+3903728266,Franklin,Franklin,OH,Ohio,township,FALSE,39037,Darke
+3903732354,Greenville,Greenville,OH,Ohio,township,FALSE,39037,Darke
+3903733810,Harrison,Harrison,OH,Ohio,township,FALSE,39037,Darke
+3903737758,Jackson,Jackson,OH,Ohio,township,FALSE,39037,Darke
+3903743092,Liberty,Liberty,OH,Ohio,township,FALSE,39037,Darke
+3903750960,Mississinawa,Mississinawa,OH,Ohio,township,FALSE,39037,Darke
+3903751366,Monroe,Monroe,OH,Ohio,township,FALSE,39037,Darke
+3903753732,Neave,Neave,OH,Ohio,township,FALSE,39037,Darke
+3903761168,Patterson,Patterson,OH,Ohio,township,FALSE,39037,Darke
+3903766656,Richland,Richland,OH,Ohio,township,FALSE,39037,Darke
+3903777980,Twin,Twin,OH,Ohio,township,FALSE,39037,Darke
+3903779380,Van Buren,Van Buren,OH,Ohio,township,FALSE,39037,Darke
+3903780248,Wabash,Wabash,OH,Ohio,township,FALSE,39037,Darke
+3903781186,Washington,Washington,OH,Ohio,township,FALSE,39037,Darke
+3903782152,Wayne,Wayne,OH,Ohio,township,FALSE,39037,Darke
+3903787010,York,York,OH,Ohio,township,FALSE,39037,Darke
+3903900268,Adams,Adams,OH,Ohio,township,FALSE,39039,Defiance
+3903921322,Defiance,Defiance,OH,Ohio,township,FALSE,39039,Defiance
+3903921420,Delaware,Delaware,OH,Ohio,township,FALSE,39039,Defiance
+3903926614,Farmer,Farmer,OH,Ohio,township,FALSE,39039,Defiance
+3903935112,Hicksville,Hicksville,OH,Ohio,township,FALSE,39039,Defiance
+3903935196,Highland,Highland,OH,Ohio,township,FALSE,39039,Defiance
+3903947852,Mark,Mark,OH,Ohio,township,FALSE,39039,Defiance
+3903950190,Milford,Milford,OH,Ohio,township,FALSE,39039,Defiance
+3903956014,Noble,Noble,OH,Ohio,township,FALSE,39039,Defiance
+3903966670,Richland,Richland,OH,Ohio,township,FALSE,39039,Defiance
+3903976772,Tiffin,Tiffin,OH,Ohio,township,FALSE,39039,Defiance
+3903981200,Washington,Washington,OH,Ohio,township,FALSE,39039,Defiance
+3904105774,Berkshire,Berkshire,OH,Ohio,township,FALSE,39041,Delaware
+3904105788,Berlin,Berlin,OH,Ohio,township,FALSE,39041,Delaware
+3904109428,Brown,Brown,OH,Ohio,township,FALSE,39041,Delaware
+3904118140,Concord,Concord,OH,Ohio,township,FALSE,39041,Delaware
+3904121448,Delaware,Delaware,OH,Ohio,township,FALSE,39041,Delaware
+3904129694,Genoa,Genoa,OH,Ohio,township,FALSE,39041,Delaware
+3904133516,Harlem,Harlem,OH,Ohio,township,FALSE,39041,Delaware
+3904140362,Kingston,Kingston,OH,Ohio,township,FALSE,39041,Delaware
+3904143106,Liberty,Liberty,OH,Ohio,township,FALSE,39041,Delaware
+3904147908,Marlboro,Marlboro,OH,Ohio,township,FALSE,39041,Delaware
+3904158618,Orange,Orange,OH,Ohio,township,FALSE,39041,Delaware
+3904159262,Oxford,Oxford,OH,Ohio,township,FALSE,39041,Delaware
+3904164178,Porter,Porter,OH,Ohio,township,FALSE,39041,Delaware
+3904165312,Radnor,Radnor,OH,Ohio,township,FALSE,39041,Delaware
+3904170842,Scioto,Scioto,OH,Ohio,township,FALSE,39041,Delaware
+3904176617,Thompson,Thompson,OH,Ohio,township,FALSE,39041,Delaware
+3904177336,Trenton,Trenton,OH,Ohio,township,FALSE,39041,Delaware
+3904177560,Troy,Troy,OH,Ohio,township,FALSE,39041,Delaware
+3904305802,Berlin,Berlin,OH,Ohio,township,FALSE,39043,Erie
+3904327482,Florence,Florence,OH,Ohio,township,FALSE,39043,Erie
+3904332578,Groton,Groton,OH,Ohio,township,FALSE,39043,Erie
+3904337030,Huron,Huron,OH,Ohio,township,FALSE,39043,Erie
+3904347572,Margaretta,Margaretta,OH,Ohio,township,FALSE,39043,Erie
+3904350148,Milan,Milan,OH,Ohio,township,FALSE,39043,Erie
+3904359276,Oxford,Oxford,OH,Ohio,township,FALSE,39043,Erie
+3904361714,Perkins,Perkins,OH,Ohio,township,FALSE,39043,Erie
+3904379730,Vermilion,Vermilion,OH,Ohio,township,FALSE,39043,Erie
+3904501637,Amanda,Amanda,OH,Ohio,township,FALSE,39045,Fairfield
+3904505956,Berne,Berne,OH,Ohio,township,FALSE,39045,Fairfield
+3904506950,Bloom,Bloom,OH,Ohio,township,FALSE,39045,Fairfield
+3904515686,Clearcreek,Clearcreek,OH,Ohio,township,FALSE,39045,Fairfield
+3904532060,Greenfield,Greenfield,OH,Ohio,township,FALSE,39045,Fairfield
+3904535812,Hocking,Hocking,OH,Ohio,township,FALSE,39045,Fairfield
+3904543120,Liberty,Liberty,OH,Ohio,township,FALSE,39045,Fairfield
+3904546382,Madison,Madison,OH,Ohio,township,FALSE,39045,Fairfield
+3904563240,Pleasant,Pleasant,OH,Ohio,township,FALSE,39045,Fairfield
+3904566684,Richland,Richland,OH,Ohio,township,FALSE,39045,Fairfield
+3904569120,Rush Creek,Rush Creek,OH,Ohio,township,FALSE,39045,Fairfield
+3904580206,Violet,Violet,OH,Ohio,township,FALSE,39045,Fairfield
+3904580570,Walnut,Walnut,OH,Ohio,township,FALSE,39045,Fairfield
+3904718154,Concord,Concord,OH,Ohio,township,FALSE,39047,Fayette
+3904731724,Green,Green,OH,Ohio,township,FALSE,39047,Fayette
+3904738388,Jasper,Jasper,OH,Ohio,township,FALSE,39047,Fayette
+3904738598,Jefferson,Jefferson,OH,Ohio,township,FALSE,39047,Fayette
+3904746396,Madison,Madison,OH,Ohio,township,FALSE,39047,Fayette
+3904747684,Marion,Marion,OH,Ohio,township,FALSE,39047,Fayette
+3904759486,Paint,Paint,OH,Ohio,township,FALSE,39047,Fayette
+3904761826,Perry,Perry,OH,Ohio,township,FALSE,39047,Fayette
+3904778316,Union,Union,OH,Ohio,township,FALSE,39047,Fayette
+3904782166,Wayne,Wayne,OH,Ohio,township,FALSE,39047,Fayette
+3904906922,Blendon,Blendon,OH,Ohio,township,FALSE,39049,Franklin
+3904909442,Brown,Brown,OH,Ohio,township,FALSE,39049,Franklin
+3904916112,Clinton,Clinton,OH,Ohio,township,FALSE,39049,Franklin
+3904928280,Franklin,Franklin,OH,Ohio,township,FALSE,39049,Franklin
+3904933026,Hamilton,Hamilton,OH,Ohio,township,FALSE,39049,Franklin
+3904937772,Jackson,Jackson,OH,Ohio,township,FALSE,39049,Franklin
+3904938612,Jefferson,Jefferson,OH,Ohio,township,FALSE,39049,Franklin
+3904946410,Madison,Madison,OH,Ohio,township,FALSE,39049,Franklin
+3904950064,Mifflin,Mifflin,OH,Ohio,township,FALSE,39049,Franklin
+3904957344,Norwich,Norwich,OH,Ohio,township,FALSE,39049,Franklin
+3904961840,Perry,Perry,OH,Ohio,township,FALSE,39049,Franklin
+3904962974,Plain,Plain,OH,Ohio,township,FALSE,39049,Franklin
+3904963254,Pleasant,Pleasant,OH,Ohio,township,FALSE,39049,Franklin
+3904964570,Prairie,Prairie,OH,Ohio,township,FALSE,39049,Franklin
+3904971787,Sharon,Sharon,OH,Ohio,township,FALSE,39049,Franklin
+3904977714,Truro,Truro,OH,Ohio,township,FALSE,39049,Franklin
+3904981242,Washington,Washington,OH,Ohio,township,FALSE,39049,Franklin
+3905101728,Amboy,Amboy,OH,Ohio,township,FALSE,39051,Fulton
+3905114072,Chesterfield,Chesterfield,OH,Ohio,township,FALSE,39051,Fulton
+3905116126,Clinton,Clinton,OH,Ohio,township,FALSE,39051,Fulton
+3905122442,Dover,Dover,OH,Ohio,township,FALSE,39051,Fulton
+3905128294,Franklin,Franklin,OH,Ohio,township,FALSE,39051,Fulton
+3905129036,Fulton,Fulton,OH,Ohio,township,FALSE,39051,Fulton
+3905129876,German,German,OH,Ohio,township,FALSE,39051,Fulton
+3905130940,Gorham,Gorham,OH,Ohio,township,FALSE,39051,Fulton
+3905162638,Pike,Pike,OH,Ohio,township,FALSE,39051,Fulton
+3905168896,Royalton,Royalton,OH,Ohio,township,FALSE,39051,Fulton
+3905175861,Swan Creek,Swan Creek,OH,Ohio,township,FALSE,39051,Fulton
+3905187024,York,York,OH,Ohio,township,FALSE,39051,Fulton
+3905300422,Addison,Addison,OH,Ohio,township,FALSE,39053,Gallia
+3905313946,Cheshire,Cheshire,OH,Ohio,township,FALSE,39053,Gallia
+3905315462,Clay,Clay,OH,Ohio,township,FALSE,39053,Gallia
+3905329218,Gallipolis,Gallipolis,OH,Ohio,township,FALSE,39053,Gallia
+3905331738,Green,Green,OH,Ohio,township,FALSE,39053,Gallia
+3905332074,Greenfield,Greenfield,OH,Ohio,township,FALSE,39053,Gallia
+3905332760,Guyan,Guyan,OH,Ohio,township,FALSE,39053,Gallia
+3905333824,Harrison,Harrison,OH,Ohio,township,FALSE,39053,Gallia
+3905336848,Huntington,Huntington,OH,Ohio,township,FALSE,39053,Gallia
+3905352094,Morgan,Morgan,OH,Ohio,township,FALSE,39053,Gallia
+3905357974,Ohio,Ohio,OH,Ohio,township,FALSE,39053,Gallia
+3905361854,Perry,Perry,OH,Ohio,township,FALSE,39053,Gallia
+3905365228,Raccoon,Raccoon,OH,Ohio,township,FALSE,39053,Gallia
+3905374120,Springfield,Springfield,OH,Ohio,township,FALSE,39053,Gallia
+3905380584,Walnut,Walnut,OH,Ohio,township,FALSE,39053,Gallia
+3905502904,Auburn,Auburn,OH,Ohio,township,FALSE,39055,Geauga
+3905503590,Bainbridge,Bainbridge,OH,Ohio,township,FALSE,39055,Geauga
+3905510464,Burton,Burton,OH,Ohio,township,FALSE,39055,Geauga
+3905513561,Chardon,Chardon,OH,Ohio,township,FALSE,39055,Geauga
+3905513988,Chester,Chester,OH,Ohio,township,FALSE,39055,Geauga
+3905515168,Claridon,Claridon,OH,Ohio,township,FALSE,39055,Geauga
+3905532914,Hambden,Hambden,OH,Ohio,township,FALSE,39055,Geauga
+3905536946,Huntsburg,Huntsburg,OH,Ohio,township,FALSE,39055,Geauga
+3905549714,Middlefield,Middlefield,OH,Ohio,township,FALSE,39055,Geauga
+3905551842,Montville,Montville,OH,Ohio,township,FALSE,39055,Geauga
+3905553340,Munson,Munson,OH,Ohio,township,FALSE,39055,Geauga
+3905554292,Newbury,Newbury,OH,Ohio,township,FALSE,39055,Geauga
+3905559948,Parkman,Parkman,OH,Ohio,township,FALSE,39055,Geauga
+3905569232,Russell,Russell,OH,Ohio,township,FALSE,39055,Geauga
+3905576628,Thompson,Thompson,OH,Ohio,township,FALSE,39055,Geauga
+3905577574,Troy,Troy,OH,Ohio,township,FALSE,39055,Geauga
+3905704220,Bath,Bath,OH,Ohio,township,FALSE,39057,Greene
+3905704724,Beavercreek,Beavercreek,OH,Ohio,township,FALSE,39057,Greene
+3905710856,Caesarscreek,Caesarscreek,OH,Ohio,township,FALSE,39057,Greene
+3905712798,Cedarville,Cedarville,OH,Ohio,township,FALSE,39057,Greene
+3905738626,Jefferson,Jefferson,OH,Ohio,township,FALSE,39057,Greene
+3905749336,Miami,Miami,OH,Ohio,township,FALSE,39057,Greene
+3905754810,New Jasper,New Jasper,OH,Ohio,township,FALSE,39057,Greene
+3905768630,Ross,Ross,OH,Ohio,township,FALSE,39057,Greene
+3905772473,Silvercreek,Silvercreek,OH,Ohio,township,FALSE,39057,Greene
+3905774223,Spring Valley,Spring Valley,OH,Ohio,township,FALSE,39057,Greene
+3905775201,Sugarcreek,Sugarcreek,OH,Ohio,township,FALSE,39057,Greene
+3905786786,Xenia,Xenia,OH,Ohio,township,FALSE,39057,Greene
+3905900282,Adams,Adams,OH,Ohio,township,FALSE,39059,Guernsey
+3905911003,Cambridge,Cambridge,OH,Ohio,township,FALSE,39059,Guernsey
+3905912938,Center,Center,OH,Ohio,township,FALSE,39059,Guernsey
+3905937786,Jackson,Jackson,OH,Ohio,township,FALSE,39059,Guernsey
+3905938640,Jefferson,Jefferson,OH,Ohio,township,FALSE,39059,Guernsey
+3905940838,Knox,Knox,OH,Ohio,township,FALSE,39059,Guernsey
+3905943134,Liberty,Liberty,OH,Ohio,township,FALSE,39059,Guernsey
+3905944716,Londonderry,Londonderry,OH,Ohio,township,FALSE,39059,Guernsey
+3905946424,Madison,Madison,OH,Ohio,township,FALSE,39059,Guernsey
+3905950568,Millwood,Millwood,OH,Ohio,township,FALSE,39059,Guernsey
+3905951380,Monroe,Monroe,OH,Ohio,township,FALSE,39059,Guernsey
+3905959290,Oxford,Oxford,OH,Ohio,township,FALSE,39059,Guernsey
+3905966698,Richland,Richland,OH,Ohio,township,FALSE,39059,Guernsey
+3905973986,Spencer,Spencer,OH,Ohio,township,FALSE,39059,Guernsey
+3905979156,Valley,Valley,OH,Ohio,township,FALSE,39059,Guernsey
+3905981256,Washington,Washington,OH,Ohio,township,FALSE,39059,Guernsey
+3905983664,Westland,Westland,OH,Ohio,township,FALSE,39059,Guernsey
+3905984616,Wheeling,Wheeling,OH,Ohio,township,FALSE,39059,Guernsey
+3905985708,Wills,Wills,OH,Ohio,township,FALSE,39059,Guernsey
+3906101980,Anderson,Anderson,OH,Ohio,township,FALSE,39061,Hamilton
+3906116616,Colerain,Colerain,OH,Ohio,township,FALSE,39061,Hamilton
+3906116882,Columbia,Columbia,OH,Ohio,township,FALSE,39061,Hamilton
+3906119470,Crosby,Crosby,OH,Ohio,township,FALSE,39061,Hamilton
+3906121504,Delhi,Delhi,OH,Ohio,township,FALSE,39061,Hamilton
+3906131752,Green,Green,OH,Ohio,township,FALSE,39061,Hamilton
+3906133852,Harrison,Harrison,OH,Ohio,township,FALSE,39061,Hamilton
+3906149364,Miami,Miami,OH,Ohio,township,FALSE,39061,Hamilton
+3906174121,Springfield,Springfield,OH,Ohio,township,FALSE,39061,Hamilton
+3906175973,Sycamore,Sycamore,OH,Ohio,township,FALSE,39061,Hamilton
+3906176028,Symmes,Symmes,OH,Ohio,township,FALSE,39061,Hamilton
+3906184938,Whitewater,Whitewater,OH,Ohio,township,FALSE,39061,Hamilton
+3906301308,Allen,Allen,OH,Ohio,township,FALSE,39063,Hancock
+3906301644,Amanda,Amanda,OH,Ohio,township,FALSE,39063,Hancock
+3906306362,Biglick,Biglick,OH,Ohio,township,FALSE,39063,Hancock
+3906306838,Blanchard,Blanchard,OH,Ohio,township,FALSE,39063,Hancock
+3906312392,Cass,Cass,OH,Ohio,township,FALSE,39063,Hancock
+3906321462,Delaware,Delaware,OH,Ohio,township,FALSE,39063,Hancock
+3906323086,Eagle,Eagle,OH,Ohio,township,FALSE,39063,Hancock
+3906337800,Jackson,Jackson,OH,Ohio,township,FALSE,39063,Hancock
+3906343148,Liberty,Liberty,OH,Ohio,township,FALSE,39063,Hancock
+3906346438,Madison,Madison,OH,Ohio,township,FALSE,39063,Hancock
+3906347698,Marion,Marion,OH,Ohio,township,FALSE,39063,Hancock
+3906358632,Orange,Orange,OH,Ohio,township,FALSE,39063,Hancock
+3906363268,Pleasant,Pleasant,OH,Ohio,township,FALSE,39063,Hancock
+3906364066,Portage,Portage,OH,Ohio,township,FALSE,39063,Hancock
+3906378330,Union,Union,OH,Ohio,township,FALSE,39063,Hancock
+3906379408,Van Buren,Van Buren,OH,Ohio,township,FALSE,39063,Hancock
+3906381284,Washington,Washington,OH,Ohio,township,FALSE,39063,Hancock
+3906506866,Blanchard,Blanchard,OH,Ohio,township,FALSE,39065,Hardin
+3906509848,Buck,Buck,OH,Ohio,township,FALSE,39065,Hardin
+3906513316,Cessna,Cessna,OH,Ohio,township,FALSE,39065,Hardin
+3906522736,Dudley,Dudley,OH,Ohio,township,FALSE,39065,Hardin
+3906531024,Goshen,Goshen,OH,Ohio,township,FALSE,39065,Hardin
+3906532837,Hale,Hale,OH,Ohio,township,FALSE,39065,Hardin
+3906537814,Jackson,Jackson,OH,Ohio,township,FALSE,39065,Hardin
+3906543162,Liberty,Liberty,OH,Ohio,township,FALSE,39065,Hardin
+3906545598,Lynn,Lynn,OH,Ohio,township,FALSE,39065,Hardin
+3906545920,McDonald,McDonald,OH,Ohio,township,FALSE,39065,Hardin
+3906547712,Marion,Marion,OH,Ohio,township,FALSE,39065,Hardin
+3906563282,Pleasant,Pleasant,OH,Ohio,township,FALSE,39065,Hardin
+3906568784,Roundhead,Roundhead,OH,Ohio,township,FALSE,39065,Hardin
+3906576198,Taylor Creek,Taylor Creek,OH,Ohio,township,FALSE,39065,Hardin
+3906581298,Washington,Washington,OH,Ohio,township,FALSE,39065,Hardin
+3906702358,Archer,Archer,OH,Ohio,township,FALSE,39067,Harrison
+3906702764,Athens,Athens,OH,Ohio,township,FALSE,39067,Harrison
+3906710814,Cadiz,Cadiz,OH,Ohio,township,FALSE,39067,Harrison
+3906728308,Franklin,Franklin,OH,Ohio,township,FALSE,39067,Harrison
+3906728812,Freeport,Freeport,OH,Ohio,township,FALSE,39067,Harrison
+3906729890,German,German,OH,Ohio,township,FALSE,39067,Harrison
+3906731766,Green,Green,OH,Ohio,township,FALSE,39067,Harrison
+3906751394,Monroe,Monroe,OH,Ohio,township,FALSE,39067,Harrison
+3906751940,Moorefield,Moorefield,OH,Ohio,township,FALSE,39067,Harrison
+3906756084,North,North,OH,Ohio,township,FALSE,39067,Harrison
+3906757456,Nottingham,Nottingham,OH,Ohio,township,FALSE,39067,Harrison
+3906768994,Rumley,Rumley,OH,Ohio,township,FALSE,39067,Harrison
+3906772361,Short Creek,Short Creek,OH,Ohio,township,FALSE,39067,Harrison
+3906774724,Stock,Stock,OH,Ohio,township,FALSE,39067,Harrison
+3906781312,Washington,Washington,OH,Ohio,township,FALSE,39067,Harrison
+3906904052,Bartlow,Bartlow,OH,Ohio,township,FALSE,39069,Henry
+3906920016,Damascus,Damascus,OH,Ohio,township,FALSE,39069,Henry
+3906927342,Flatrock,Flatrock,OH,Ohio,township,FALSE,39069,Henry
+3906928700,Freedom,Freedom,OH,Ohio,township,FALSE,39069,Henry
+3906933866,Harrison,Harrison,OH,Ohio,township,FALSE,39069,Henry
+3906943176,Liberty,Liberty,OH,Ohio,township,FALSE,39069,Henry
+3906947726,Marion,Marion,OH,Ohio,township,FALSE,39069,Henry
+3906951408,Monroe,Monroe,OH,Ohio,township,FALSE,39069,Henry
+3906953564,Napoleon,Napoleon,OH,Ohio,township,FALSE,39069,Henry
+3906963296,Pleasant,Pleasant,OH,Ohio,township,FALSE,39069,Henry
+3906966502,Richfield,Richfield,OH,Ohio,township,FALSE,39069,Henry
+3906967062,Ridgeville,Ridgeville,OH,Ohio,township,FALSE,39069,Henry
+3906981326,Washington,Washington,OH,Ohio,township,FALSE,39069,Henry
+3907109736,Brushcreek,Brushcreek,OH,Ohio,township,FALSE,39071,Highland
+3907115476,Clay,Clay,OH,Ohio,township,FALSE,39071,Highland
+3907118168,Concord,Concord,OH,Ohio,township,FALSE,39071,Highland
+3907122204,Dodson,Dodson,OH,Ohio,township,FALSE,39071,Highland
+3907126026,Fairfield,Fairfield,OH,Ohio,township,FALSE,39071,Highland
+3907132970,Hamer,Hamer,OH,Ohio,township,FALSE,39071,Highland
+3907137828,Jackson,Jackson,OH,Ohio,township,FALSE,39071,Highland
+3907143190,Liberty,Liberty,OH,Ohio,township,FALSE,39071,Highland
+3907146452,Madison,Madison,OH,Ohio,township,FALSE,39071,Highland
+3907148034,Marshall,Marshall,OH,Ohio,township,FALSE,39071,Highland
+3907155048,New Market,New Market,OH,Ohio,township,FALSE,39071,Highland
+3907159500,Paint,Paint,OH,Ohio,township,FALSE,39071,Highland
+3907161588,Penn,Penn,OH,Ohio,township,FALSE,39071,Highland
+3907169862,Salem,Salem,OH,Ohio,township,FALSE,39071,Highland
+3907178344,Union,Union,OH,Ohio,township,FALSE,39071,Highland
+3907181340,Washington,Washington,OH,Ohio,township,FALSE,39071,Highland
+3907184826,Whiteoak,Whiteoak,OH,Ohio,township,FALSE,39071,Highland
+3907305578,Benton,Benton,OH,Ohio,township,FALSE,39073,Hocking
+3907326488,Falls,Falls,OH,Ohio,township,FALSE,39073,Hocking
+3907330842,Good Hope,Good Hope,OH,Ohio,township,FALSE,39073,Hocking
+3907331780,Green,Green,OH,Ohio,township,FALSE,39073,Hocking
+3907342056,Laurel,Laurel,OH,Ohio,township,FALSE,39073,Hocking
+3907347740,Marion,Marion,OH,Ohio,township,FALSE,39073,Hocking
+3907361868,Perry,Perry,OH,Ohio,township,FALSE,39073,Hocking
+3907370142,Salt Creek,Salt Creek,OH,Ohio,township,FALSE,39073,Hocking
+3907374405,Starr,Starr,OH,Ohio,township,FALSE,39073,Hocking
+3907380780,Ward,Ward,OH,Ohio,township,FALSE,39073,Hocking
+3907381354,Washington,Washington,OH,Ohio,township,FALSE,39073,Hocking
+3907505830,Berlin,Berlin,OH,Ohio,township,FALSE,39075,Holmes
+3907515280,Clark,Clark,OH,Ohio,township,FALSE,39075,Holmes
+3907533460,Hardy,Hardy,OH,Ohio,township,FALSE,39075,Holmes
+3907540194,Killbuck,Killbuck,OH,Ohio,township,FALSE,39075,Holmes
+3907540852,Knox,Knox,OH,Ohio,township,FALSE,39075,Holmes
+3907548692,Mechanic,Mechanic,OH,Ohio,township,FALSE,39075,Holmes
+3907551422,Monroe,Monroe,OH,Ohio,township,FALSE,39075,Holmes
+3907559514,Paint,Paint,OH,Ohio,township,FALSE,39075,Holmes
+3907564584,Prairie,Prairie,OH,Ohio,township,FALSE,39075,Holmes
+3907566712,Richland,Richland,OH,Ohio,township,FALSE,39075,Holmes
+3907567286,Ripley,Ripley,OH,Ohio,township,FALSE,39075,Holmes
+3907570156,Salt Creek,Salt Creek,OH,Ohio,township,FALSE,39075,Holmes
+3907580626,Walnut Creek,Walnut Creek,OH,Ohio,township,FALSE,39075,Holmes
+3907581368,Washington,Washington,OH,Ohio,township,FALSE,39075,Holmes
+3907709148,Bronson,Bronson,OH,Ohio,township,FALSE,39077,Huron
+3907715364,Clarksfield,Clarksfield,OH,Ohio,township,FALSE,39077,Huron
+3907726040,Fairfield,Fairfield,OH,Ohio,township,FALSE,39077,Huron
+3907727216,Fitchville,Fitchville,OH,Ohio,township,FALSE,39077,Huron
+3907732102,Greenfield,Greenfield,OH,Ohio,township,FALSE,39077,Huron
+3907732382,Greenwich,Greenwich,OH,Ohio,township,FALSE,39077,Huron
+3907734258,Hartland,Hartland,OH,Ohio,township,FALSE,39077,Huron
+3907745514,Lyme,Lyme,OH,Ohio,township,FALSE,39077,Huron
+3907754712,New Haven,New Haven,OH,Ohio,township,FALSE,39077,Huron
+3907754922,New London,New London,OH,Ohio,township,FALSE,39077,Huron
+3907757316,Norwalk,Norwalk,OH,Ohio,township,FALSE,39077,Huron
+3907757358,Norwich,Norwich,OH,Ohio,township,FALSE,39077,Huron
+3907762246,Peru,Peru,OH,Ohio,township,FALSE,39077,Huron
+3907766810,Richmond,Richmond,OH,Ohio,township,FALSE,39077,Huron
+3907767006,Ridgefield,Ridgefield,OH,Ohio,township,FALSE,39077,Huron
+3907767300,Ripley,Ripley,OH,Ohio,township,FALSE,39077,Huron
+3907772193,Sherman,Sherman,OH,Ohio,township,FALSE,39077,Huron
+3907777158,Townsend,Townsend,OH,Ohio,township,FALSE,39077,Huron
+3907780472,Wakeman,Wakeman,OH,Ohio,township,FALSE,39077,Huron
+3907907090,Bloomfield,Bloomfield,OH,Ohio,township,FALSE,39079,Jackson
+3907916336,Coal,Coal,OH,Ohio,township,FALSE,39079,Jackson
+3907928322,Franklin,Franklin,OH,Ohio,township,FALSE,39079,Jackson
+3907933040,Hamilton,Hamilton,OH,Ohio,township,FALSE,39079,Jackson
+3907937856,Jackson,Jackson,OH,Ohio,township,FALSE,39079,Jackson
+3907938654,Jefferson,Jefferson,OH,Ohio,township,FALSE,39079,Jackson
+3907943204,Liberty,Liberty,OH,Ohio,township,FALSE,39079,Jackson
+3907943442,Lick,Lick,OH,Ohio,township,FALSE,39079,Jackson
+3907946466,Madison,Madison,OH,Ohio,township,FALSE,39079,Jackson
+3907950624,Milton,Milton,OH,Ohio,township,FALSE,39079,Jackson
+3907970856,Scioto,Scioto,OH,Ohio,township,FALSE,39079,Jackson
+3907981382,Washington,Washington,OH,Ohio,township,FALSE,39079,Jackson
+3908109750,Brush Creek,Brush Creek,OH,Ohio,township,FALSE,39081,Jefferson
+3908119484,Cross Creek,Cross Creek,OH,Ohio,township,FALSE,39081,Jefferson
+3908137534,Island Creek,Island Creek,OH,Ohio,township,FALSE,39081,Jefferson
+3908140866,Knox,Knox,OH,Ohio,township,FALSE,39081,Jefferson
+3908152990,Mount Pleasant,Mount Pleasant,OH,Ohio,township,FALSE,39081,Jefferson
+3908168644,Ross,Ross,OH,Ohio,township,FALSE,39081,Jefferson
+3908169876,Salem,Salem,OH,Ohio,township,FALSE,39081,Jefferson
+3908170086,Saline,Saline,OH,Ohio,township,FALSE,39081,Jefferson
+3908172767,Smithfield,Smithfield,OH,Ohio,township,FALSE,39081,Jefferson
+3908174122,Springfield,Springfield,OH,Ohio,township,FALSE,39081,Jefferson
+3908174615,Steubenville,Steubenville,OH,Ohio,township,FALSE,39081,Jefferson
+3908180878,Warren,Warren,OH,Ohio,township,FALSE,39081,Jefferson
+3908182180,Wayne,Wayne,OH,Ohio,township,FALSE,39081,Jefferson
+3908182698,Wells,Wells,OH,Ohio,township,FALSE,39081,Jefferson
+3908305844,Berlin,Berlin,OH,Ohio,township,FALSE,39083,Knox
+3908309470,Brown,Brown,OH,Ohio,township,FALSE,39083,Knox
+3908310590,Butler,Butler,OH,Ohio,township,FALSE,39083,Knox
+3908315504,Clay,Clay,OH,Ohio,township,FALSE,39083,Knox
+3908316140,Clinton,Clinton,OH,Ohio,township,FALSE,39083,Knox
+3908316686,College,College,OH,Ohio,township,FALSE,39083,Knox
+3908333880,Harrison,Harrison,OH,Ohio,township,FALSE,39083,Knox
+3908335462,Hilliar,Hilliar,OH,Ohio,township,FALSE,39083,Knox
+3908336526,Howard,Howard,OH,Ohio,township,FALSE,39083,Knox
+3908337870,Jackson,Jackson,OH,Ohio,township,FALSE,39083,Knox
+3908338668,Jefferson,Jefferson,OH,Ohio,township,FALSE,39083,Knox
+3908343218,Liberty,Liberty,OH,Ohio,township,FALSE,39083,Knox
+3908349658,Middlebury,Middlebury,OH,Ohio,township,FALSE,39083,Knox
+3908350204,Milford,Milford,OH,Ohio,township,FALSE,39083,Knox
+3908350330,Miller,Miller,OH,Ohio,township,FALSE,39083,Knox
+3908351436,Monroe,Monroe,OH,Ohio,township,FALSE,39083,Knox
+3908352108,Morgan,Morgan,OH,Ohio,township,FALSE,39083,Knox
+3908352290,Morris,Morris,OH,Ohio,township,FALSE,39083,Knox
+3908362652,Pike,Pike,OH,Ohio,township,FALSE,39083,Knox
+3908363310,Pleasant,Pleasant,OH,Ohio,township,FALSE,39083,Knox
+3908378358,Union,Union,OH,Ohio,township,FALSE,39083,Knox
+3908382194,Wayne,Wayne,OH,Ohio,township,FALSE,39083,Knox
+3908518196,Concord,Concord,OH,Ohio,township,FALSE,39085,Lake
+3908542812,Leroy,Leroy,OH,Ohio,township,FALSE,39085,Lake
+3908546494,Madison,Madison,OH,Ohio,township,FALSE,39085,Lake
+3908559430,Painesville,Painesville,OH,Ohio,township,FALSE,39085,Lake
+3908561896,Perry,Perry,OH,Ohio,township,FALSE,39085,Lake
+3908700562,Aid,Aid,OH,Ohio,township,FALSE,39087,Lawrence
+3908721084,Decatur,Decatur,OH,Ohio,township,FALSE,39087,Lawrence
+3908724822,Elizabeth,Elizabeth,OH,Ohio,township,FALSE,39087,Lawrence
+3908726782,Fayette,Fayette,OH,Ohio,township,FALSE,39087,Lawrence
+3908733054,Hamilton,Hamilton,OH,Ohio,township,FALSE,39087,Lawrence
+3908742154,Lawrence,Lawrence,OH,Ohio,township,FALSE,39087,Lawrence
+3908748174,Mason,Mason,OH,Ohio,township,FALSE,39087,Lawrence
+3908761910,Perry,Perry,OH,Ohio,township,FALSE,39087,Lawrence
+3908768280,Rome,Rome,OH,Ohio,township,FALSE,39087,Lawrence
+3908776031,Symmes,Symmes,OH,Ohio,township,FALSE,39087,Lawrence
+3908778372,Union,Union,OH,Ohio,township,FALSE,39087,Lawrence
+3908778974,Upper,Upper,OH,Ohio,township,FALSE,39087,Lawrence
+3908781396,Washington,Washington,OH,Ohio,township,FALSE,39087,Lawrence
+3908786002,Windsor,Windsor,OH,Ohio,township,FALSE,39087,Lawrence
+3908905494,Bennington,Bennington,OH,Ohio,township,FALSE,39089,Licking
+3908907944,Bowling Green,Bowling Green,OH,Ohio,township,FALSE,39089,Licking
+3908910366,Burlington,Burlington,OH,Ohio,township,FALSE,39089,Licking
+3908924332,Eden,Eden,OH,Ohio,township,FALSE,39089,Licking
+3908925690,Etna,Etna,OH,Ohio,township,FALSE,39089,Licking
+3908926530,Fallsbury,Fallsbury,OH,Ohio,township,FALSE,39089,Licking
+3908928336,Franklin,Franklin,OH,Ohio,township,FALSE,39089,Licking
+3908931416,Granville,Granville,OH,Ohio,township,FALSE,39089,Licking
+3908933299,Hanover,Hanover,OH,Ohio,township,FALSE,39089,Licking
+3908933894,Harrison,Harrison,OH,Ohio,township,FALSE,39089,Licking
+3908934188,Hartford,Hartford,OH,Ohio,township,FALSE,39089,Licking
+3908936316,Hopewell,Hopewell,OH,Ohio,township,FALSE,39089,Licking
+3908939102,Jersey,Jersey,OH,Ohio,township,FALSE,39089,Licking
+3908943232,Liberty,Liberty,OH,Ohio,township,FALSE,39089,Licking
+3908943456,Licking,Licking,OH,Ohio,township,FALSE,39089,Licking
+3908946116,McKean,McKean,OH,Ohio,township,FALSE,39089,Licking
+3908946508,Madison,Madison,OH,Ohio,township,FALSE,39089,Licking
+3908948132,Mary Ann,Mary Ann,OH,Ohio,township,FALSE,39089,Licking
+3908951450,Monroe,Monroe,OH,Ohio,township,FALSE,39089,Licking
+3908954054,Newark,Newark,OH,Ohio,township,FALSE,39089,Licking
+3908955580,Newton,Newton,OH,Ohio,township,FALSE,39089,Licking
+3908961924,Perry,Perry,OH,Ohio,township,FALSE,39089,Licking
+3908969456,St. Albans,St. Albans,OH,Ohio,township,FALSE,39089,Licking
+3908978400,Union,Union,OH,Ohio,township,FALSE,39089,Licking
+3908981410,Washington,Washington,OH,Ohio,township,FALSE,39089,Licking
+3909107118,Bloomfield,Bloomfield,OH,Ohio,township,FALSE,39091,Logan
+3909107552,Bokescreek,Bokescreek,OH,Ohio,township,FALSE,39091,Logan
+3909133908,Harrison,Harrison,OH,Ohio,township,FALSE,39091,Logan
+3909138682,Jefferson,Jefferson,OH,Ohio,township,FALSE,39091,Logan
+3909141286,Lake,Lake,OH,Ohio,township,FALSE,39091,Logan
+3909143246,Liberty,Liberty,OH,Ohio,township,FALSE,39091,Logan
+3909145682,McArthur,McArthur,OH,Ohio,township,FALSE,39091,Logan
+3909149378,Miami,Miami,OH,Ohio,township,FALSE,39091,Logan
+3909151464,Monroe,Monroe,OH,Ohio,township,FALSE,39091,Logan
+3909161938,Perry,Perry,OH,Ohio,township,FALSE,39091,Logan
+3909163324,Pleasant,Pleasant,OH,Ohio,township,FALSE,39091,Logan
+3909166740,Richland,Richland,OH,Ohio,township,FALSE,39091,Logan
+3909169134,Rushcreek,Rushcreek,OH,Ohio,township,FALSE,39091,Logan
+3909174780,Stokes,Stokes,OH,Ohio,township,FALSE,39091,Logan
+3909178414,Union,Union,OH,Ohio,township,FALSE,39091,Logan
+3909181424,Washington,Washington,OH,Ohio,township,FALSE,39091,Logan
+3909188042,Zane,Zane,OH,Ohio,township,FALSE,39091,Logan
+3909301812,Amherst,Amherst,OH,Ohio,township,FALSE,39093,Lorain
+3909308770,Brighton,Brighton,OH,Ohio,township,FALSE,39093,Lorain
+3909309568,Brownhelm,Brownhelm,OH,Ohio,township,FALSE,39093,Lorain
+3909311010,Camden,Camden,OH,Ohio,township,FALSE,39093,Lorain
+3909312140,Carlisle,Carlisle,OH,Ohio,township,FALSE,39093,Lorain
+3909316910,Columbia,Columbia,OH,Ohio,township,FALSE,39093,Lorain
+3909324220,Eaton,Eaton,OH,Ohio,township,FALSE,39093,Lorain
+3909325270,Elyria,Elyria,OH,Ohio,township,FALSE,39093,Lorain
+3909331164,Grafton,Grafton,OH,Ohio,township,FALSE,39093,Lorain
+3909334972,Henrietta,Henrietta,OH,Ohio,township,FALSE,39093,Lorain
+3909336876,Huntington,Huntington,OH,Ohio,township,FALSE,39093,Lorain
+3909341244,LaGrange,LaGrange,OH,Ohio,township,FALSE,39093,Lorain
+3909355446,New Russia,New Russia,OH,Ohio,township,FALSE,39093,Lorain
+3909361532,Penfield,Penfield,OH,Ohio,township,FALSE,39093,Lorain
+3909362960,Pittsfield,Pittsfield,OH,Ohio,township,FALSE,39093,Lorain
+3909367776,Rochester,Rochester,OH,Ohio,township,FALSE,39093,Lorain
+3909372067,Sheffield,Sheffield,OH,Ohio,township,FALSE,39093,Lorain
+3909382656,Wellington,Wellington,OH,Ohio,township,FALSE,39093,Lorain
+3909533418,Harding,Harding,OH,Ohio,township,FALSE,39095,Lucas
+3909539116,Jerusalem,Jerusalem,OH,Ohio,township,FALSE,39095,Lucas
+3909551156,Monclova,Monclova,OH,Ohio,township,FALSE,39095,Lucas
+3909564836,Providence,Providence,OH,Ohio,township,FALSE,39095,Lucas
+3909566516,Richfield,Richfield,OH,Ohio,township,FALSE,39095,Lucas
+3909573990,Spencer,Spencer,OH,Ohio,township,FALSE,39095,Lucas
+3909574123,Springfield,Springfield,OH,Ohio,township,FALSE,39095,Lucas
+3909575903,Swanton,Swanton,OH,Ohio,township,FALSE,39095,Lucas
+3909576025,Sylvania,Sylvania,OH,Ohio,township,FALSE,39095,Lucas
+3909581438,Washington,Washington,OH,Ohio,township,FALSE,39095,Lucas
+3909581872,Waterville,Waterville,OH,Ohio,township,FALSE,39095,Lucas
+3909711234,Canaan,Canaan,OH,Ohio,township,FALSE,39097,Madison
+3909720142,Darby,Darby,OH,Ohio,township,FALSE,39097,Madison
+3909721154,Deer Creek,Deer Creek,OH,Ohio,township,FALSE,39097,Madison
+3909726068,Fairfield,Fairfield,OH,Ohio,township,FALSE,39097,Madison
+3909738696,Jefferson,Jefferson,OH,Ohio,township,FALSE,39097,Madison
+3909751478,Monroe,Monroe,OH,Ohio,township,FALSE,39097,Madison
+3909757708,Oak Run,Oak Run,OH,Ohio,township,FALSE,39097,Madison
+3909759528,Paint,Paint,OH,Ohio,township,FALSE,39097,Madison
+3909762666,Pike,Pike,OH,Ohio,township,FALSE,39097,Madison
+3909763338,Pleasant,Pleasant,OH,Ohio,township,FALSE,39097,Madison
+3909765480,Range,Range,OH,Ohio,township,FALSE,39097,Madison
+3909772960,Somerford,Somerford,OH,Ohio,township,FALSE,39097,Madison
+3909774784,Stokes,Stokes,OH,Ohio,township,FALSE,39097,Madison
+3909778428,Union,Union,OH,Ohio,township,FALSE,39097,Madison
+3909903198,Austintown,Austintown,OH,Ohio,township,FALSE,39099,Mahoning
+3909904668,Beaver,Beaver,OH,Ohio,township,FALSE,39099,Mahoning
+3909905858,Berlin,Berlin,OH,Ohio,township,FALSE,39099,Mahoning
+3909907468,Boardman,Boardman,OH,Ohio,township,FALSE,39099,Mahoning
+3909911374,Canfield,Canfield,OH,Ohio,township,FALSE,39099,Mahoning
+3909916476,Coitsville,Coitsville,OH,Ohio,township,FALSE,39099,Mahoning
+3909925088,Ellsworth,Ellsworth,OH,Ohio,township,FALSE,39099,Mahoning
+3909931038,Goshen,Goshen,OH,Ohio,township,FALSE,39099,Mahoning
+3909931794,Green,Green,OH,Ohio,township,FALSE,39099,Mahoning
+3909937884,Jackson,Jackson,OH,Ohio,township,FALSE,39099,Mahoning
+3909950638,Milton,Milton,OH,Ohio,township,FALSE,39099,Mahoning
+3909963968,Poland,Poland,OH,Ohio,township,FALSE,39099,Mahoning
+3909972740,Smith,Smith,OH,Ohio,township,FALSE,39099,Mahoning
+3909974124,Springfield,Springfield,OH,Ohio,township,FALSE,39099,Mahoning
+3910106348,Big Island,Big Island,OH,Ohio,township,FALSE,39101,Marion
+3910107958,Bowling Green,Bowling Green,OH,Ohio,township,FALSE,39101,Marion
+3910115196,Claridon,Claridon,OH,Ohio,township,FALSE,39101,Marion
+3910131178,Grand,Grand,OH,Ohio,township,FALSE,39101,Marion
+3910131192,Grand Prairie,Grand Prairie,OH,Ohio,township,FALSE,39101,Marion
+3910131962,Green Camp,Green Camp,OH,Ohio,township,FALSE,39101,Marion
+3910147768,Marion,Marion,OH,Ohio,township,FALSE,39101,Marion
+3910151730,Montgomery,Montgomery,OH,Ohio,township,FALSE,39101,Marion
+3910163352,Pleasant,Pleasant,OH,Ohio,township,FALSE,39101,Marion
+3910164794,Prospect,Prospect,OH,Ohio,township,FALSE,39101,Marion
+3910166754,Richland,Richland,OH,Ohio,township,FALSE,39101,Marion
+3910170240,Salt Rock,Salt Rock,OH,Ohio,township,FALSE,39101,Marion
+3910171073,Scott,Scott,OH,Ohio,township,FALSE,39101,Marion
+3910177742,Tully,Tully,OH,Ohio,township,FALSE,39101,Marion
+3910180514,Waldo,Waldo,OH,Ohio,township,FALSE,39101,Marion
+3910309708,Brunswick Hills,Brunswick Hills,OH,Ohio,township,FALSE,39103,Medina
+3910313750,Chatham,Chatham,OH,Ohio,township,FALSE,39103,Medina
+3910331374,Granger,Granger,OH,Ohio,township,FALSE,39103,Medina
+3910332676,Guilford,Guilford,OH,Ohio,township,FALSE,39103,Medina
+3910334104,Harrisville,Harrisville,OH,Ohio,township,FALSE,39103,Medina
+3910335644,Hinckley,Hinckley,OH,Ohio,township,FALSE,39103,Medina
+3910336078,Homer,Homer,OH,Ohio,township,FALSE,39103,Medina
+3910341174,Lafayette,Lafayette,OH,Ohio,township,FALSE,39103,Medina
+3910344072,Litchfield,Litchfield,OH,Ohio,township,FALSE,39103,Medina
+3910344240,Liverpool,Liverpool,OH,Ohio,township,FALSE,39103,Medina
+3910348804,Medina,Medina,OH,Ohio,township,FALSE,39103,Medina
+3910351856,Montville,Montville,OH,Ohio,township,FALSE,39103,Medina
+3910371801,Sharon,Sharon,OH,Ohio,township,FALSE,39103,Medina
+3910373999,Spencer,Spencer,OH,Ohio,township,FALSE,39103,Medina
+3910380318,Wadsworth,Wadsworth,OH,Ohio,township,FALSE,39103,Medina
+3910383426,Westfield,Westfield,OH,Ohio,township,FALSE,39103,Medina
+3910387052,York,York,OH,Ohio,township,FALSE,39103,Medina
+3910504906,Bedford,Bedford,OH,Ohio,township,FALSE,39105,Meigs
+3910514016,Chester,Chester,OH,Ohio,township,FALSE,39105,Meigs
+3910516924,Columbia,Columbia,OH,Ohio,township,FALSE,39105,Meigs
+3910542336,Lebanon,Lebanon,OH,Ohio,township,FALSE,39105,Meigs
+3910542868,Letart,Letart,OH,Ohio,township,FALSE,39105,Meigs
+3910558282,Olive,Olive,OH,Ohio,township,FALSE,39105,Meigs
+3910558646,Orange,Orange,OH,Ohio,township,FALSE,39105,Meigs
+3910569372,Rutland,Rutland,OH,Ohio,township,FALSE,39105,Meigs
+3910569904,Salem,Salem,OH,Ohio,township,FALSE,39105,Meigs
+3910570114,Salisbury,Salisbury,OH,Ohio,township,FALSE,39105,Meigs
+3910570996,Scipio,Scipio,OH,Ohio,township,FALSE,39105,Meigs
+3910575847,Sutton,Sutton,OH,Ohio,township,FALSE,39105,Meigs
+3910706586,Black Creek,Black Creek,OH,Ohio,township,FALSE,39107,Mercer
+3910710604,Butler,Butler,OH,Ohio,township,FALSE,39107,Mercer
+3910712952,Center,Center,OH,Ohio,township,FALSE,39107,Mercer
+3910722708,Dublin,Dublin,OH,Ohio,township,FALSE,39107,Mercer
+3910728350,Franklin,Franklin,OH,Ohio,township,FALSE,39107,Mercer
+3910730058,Gibson,Gibson,OH,Ohio,township,FALSE,39107,Mercer
+3910731430,Granville,Granville,OH,Ohio,township,FALSE,39107,Mercer
+3910736344,Hopewell,Hopewell,OH,Ohio,township,FALSE,39107,Mercer
+3910738724,Jefferson,Jefferson,OH,Ohio,township,FALSE,39107,Mercer
+3910743260,Liberty,Liberty,OH,Ohio,township,FALSE,39107,Mercer
+3910747782,Marion,Marion,OH,Ohio,township,FALSE,39107,Mercer
+3910765781,Recovery,Recovery,OH,Ohio,township,FALSE,39107,Mercer
+3910778442,Union,Union,OH,Ohio,township,FALSE,39107,Mercer
+3910781452,Washington,Washington,OH,Ohio,township,FALSE,39107,Mercer
+3910906110,Bethel,Bethel,OH,Ohio,township,FALSE,39109,Miami
+3910909498,Brown,Brown,OH,Ohio,township,FALSE,39109,Miami
+3910918224,Concord,Concord,OH,Ohio,township,FALSE,39109,Miami
+3910924836,Elizabeth,Elizabeth,OH,Ohio,township,FALSE,39109,Miami
+3910944968,Lostcreek,Lostcreek,OH,Ohio,township,FALSE,39109,Miami
+3910951492,Monroe,Monroe,OH,Ohio,township,FALSE,39109,Miami
+3910954138,Newberry,Newberry,OH,Ohio,township,FALSE,39109,Miami
+3910955594,Newton,Newton,OH,Ohio,township,FALSE,39109,Miami
+3910974097,Springcreek,Springcreek,OH,Ohio,township,FALSE,39109,Miami
+3910974475,Staunton,Staunton,OH,Ohio,township,FALSE,39109,Miami
+3910978456,Union,Union,OH,Ohio,township,FALSE,39109,Miami
+3910981466,Washington,Washington,OH,Ohio,township,FALSE,39109,Miami
+3911100296,Adams,Adams,OH,Ohio,township,FALSE,39111,Monroe
+3911105606,Benton,Benton,OH,Ohio,township,FALSE,39111,Monroe
+3911106124,Bethel,Bethel,OH,Ohio,township,FALSE,39111,Monroe
+3911112966,Center,Center,OH,Ohio,township,FALSE,39111,Monroe
+3911128357,Franklin,Franklin,OH,Ohio,township,FALSE,39111,Monroe
+3911131808,Green,Green,OH,Ohio,township,FALSE,39111,Monroe
+3911137898,Jackson,Jackson,OH,Ohio,township,FALSE,39111,Monroe
+3911142448,Lee,Lee,OH,Ohio,township,FALSE,39111,Monroe
+3911146928,Malaga,Malaga,OH,Ohio,township,FALSE,39111,Monroe
+3911157988,Ohio,Ohio,OH,Ohio,township,FALSE,39111,Monroe
+3911161952,Perry,Perry,OH,Ohio,township,FALSE,39111,Monroe
+3911169918,Salem,Salem,OH,Ohio,township,FALSE,39111,Monroe
+3911171349,Seneca,Seneca,OH,Ohio,township,FALSE,39111,Monroe
+3911175497,Summit,Summit,OH,Ohio,township,FALSE,39111,Monroe
+3911175686,Sunsbury,Sunsbury,OH,Ohio,township,FALSE,39111,Monroe
+3911175945,Switzerland,Switzerland,OH,Ohio,township,FALSE,39111,Monroe
+3911181480,Washington,Washington,OH,Ohio,township,FALSE,39111,Monroe
+3911182208,Wayne,Wayne,OH,Ohio,township,FALSE,39111,Monroe
+3911310618,Butler,Butler,OH,Ohio,township,FALSE,39113,Montgomery
+3911315518,Clay,Clay,OH,Ohio,township,FALSE,39113,Montgomery
+3911329904,German,German,OH,Ohio,township,FALSE,39113,Montgomery
+3911333922,Harrison,Harrison,OH,Ohio,township,FALSE,39113,Montgomery
+3911337912,Jackson,Jackson,OH,Ohio,township,FALSE,39113,Montgomery
+3911338738,Jefferson,Jefferson,OH,Ohio,township,FALSE,39113,Montgomery
+3911349392,Miami,Miami,OH,Ohio,township,FALSE,39113,Montgomery
+3911361966,Perry,Perry,OH,Ohio,township,FALSE,39113,Montgomery
+3911381494,Washington,Washington,OH,Ohio,township,FALSE,39113,Montgomery
+3911506964,Bloom,Bloom,OH,Ohio,township,FALSE,39115,Morgan
+3911508910,Bristol,Bristol,OH,Ohio,township,FALSE,39115,Morgan
+3911512980,Center,Center,OH,Ohio,township,FALSE,39115,Morgan
+3911521182,Deerfield,Deerfield,OH,Ohio,township,FALSE,39115,Morgan
+3911536092,Homer,Homer,OH,Ohio,township,FALSE,39115,Morgan
+3911546984,Malta,Malta,OH,Ohio,township,FALSE,39115,Morgan
+3911547040,Manchester,Manchester,OH,Ohio,township,FALSE,39115,Morgan
+3911547796,Marion,Marion,OH,Ohio,township,FALSE,39115,Morgan
+3911548930,Meigsville,Meigsville,OH,Ohio,township,FALSE,39115,Morgan
+3911552122,Morgan,Morgan,OH,Ohio,township,FALSE,39115,Morgan
+3911561602,Penn,Penn,OH,Ohio,township,FALSE,39115,Morgan
+3911578484,Union,Union,OH,Ohio,township,FALSE,39115,Morgan
+3911586016,Windsor,Windsor,OH,Ohio,township,FALSE,39115,Morgan
+3911587066,York,York,OH,Ohio,township,FALSE,39115,Morgan
+3911705508,Bennington,Bennington,OH,Ohio,township,FALSE,39117,Morrow
+3911711248,Canaan,Canaan,OH,Ohio,township,FALSE,39117,Morrow
+3911712098,Cardington,Cardington,OH,Ohio,township,FALSE,39117,Morrow
+3911714030,Chester,Chester,OH,Ohio,township,FALSE,39117,Morrow
+3911718294,Congress,Congress,OH,Ohio,township,FALSE,39117,Morrow
+3911728378,Franklin,Franklin,OH,Ohio,township,FALSE,39117,Morrow
+3911730128,Gilead,Gilead,OH,Ohio,township,FALSE,39117,Morrow
+3911733600,Harmony,Harmony,OH,Ohio,township,FALSE,39117,Morrow
+3911743680,Lincoln,Lincoln,OH,Ohio,township,FALSE,39117,Morrow
+3911756224,North Bloomfield,North Bloomfield,OH,Ohio,township,FALSE,39117,Morrow
+3911761980,Perry,Perry,OH,Ohio,township,FALSE,39117,Morrow
+3911762260,Peru,Peru,OH,Ohio,township,FALSE,39117,Morrow
+3911773061,South Bloomfield,South Bloomfield,OH,Ohio,township,FALSE,39117,Morrow
+3911777602,Troy,Troy,OH,Ohio,township,FALSE,39117,Morrow
+3911781508,Washington,Washington,OH,Ohio,township,FALSE,39117,Morrow
+3911783454,Westfield,Westfield,OH,Ohio,township,FALSE,39117,Morrow
+3911900310,Adams,Adams,OH,Ohio,township,FALSE,39119,Muskingum
+3911907398,Blue Rock,Blue Rock,OH,Ohio,township,FALSE,39119,Muskingum
+3911909757,Brush Creek,Brush Creek,OH,Ohio,township,FALSE,39119,Muskingum
+3911912406,Cass,Cass,OH,Ohio,township,FALSE,39119,Muskingum
+3911915532,Clay,Clay,OH,Ohio,township,FALSE,39119,Muskingum
+3911926502,Falls,Falls,OH,Ohio,township,FALSE,39119,Muskingum
+3911933936,Harrison,Harrison,OH,Ohio,township,FALSE,39119,Muskingum
+3911935238,Highland,Highland,OH,Ohio,township,FALSE,39119,Muskingum
+3911936372,Hopewell,Hopewell,OH,Ohio,township,FALSE,39119,Muskingum
+3911937926,Jackson,Jackson,OH,Ohio,township,FALSE,39119,Muskingum
+3911938752,Jefferson,Jefferson,OH,Ohio,township,FALSE,39119,Muskingum
+3911943470,Licking,Licking,OH,Ohio,township,FALSE,39119,Muskingum
+3911946536,Madison,Madison,OH,Ohio,township,FALSE,39119,Muskingum
+3911948916,Meigs,Meigs,OH,Ohio,township,FALSE,39119,Muskingum
+3911951506,Monroe,Monroe,OH,Ohio,township,FALSE,39119,Muskingum
+3911953438,Muskingum,Muskingum,OH,Ohio,township,FALSE,39119,Muskingum
+3911955608,Newton,Newton,OH,Ohio,township,FALSE,39119,Muskingum
+3911961994,Perry,Perry,OH,Ohio,township,FALSE,39119,Muskingum
+3911966600,Rich Hill,Rich Hill,OH,Ohio,township,FALSE,39119,Muskingum
+3911969932,Salem,Salem,OH,Ohio,township,FALSE,39119,Muskingum
+3911970170,Salt Creek,Salt Creek,OH,Ohio,township,FALSE,39119,Muskingum
+3911974125,Springfield,Springfield,OH,Ohio,township,FALSE,39119,Muskingum
+3911978498,Union,Union,OH,Ohio,township,FALSE,39119,Muskingum
+3911981522,Washington,Washington,OH,Ohio,township,FALSE,39119,Muskingum
+3911982236,Wayne,Wayne,OH,Ohio,township,FALSE,39119,Muskingum
+3912104682,Beaver,Beaver,OH,Ohio,township,FALSE,39121,Noble
+3912109162,Brookfield,Brookfield,OH,Ohio,township,FALSE,39121,Noble
+3912110142,Buffalo,Buffalo,OH,Ohio,township,FALSE,39121,Noble
+3912112994,Center,Center,OH,Ohio,township,FALSE,39121,Noble
+3912124878,Elk,Elk,OH,Ohio,township,FALSE,39121,Noble
+3912125438,Enoch,Enoch,OH,Ohio,township,FALSE,39121,Noble
+3912137940,Jackson,Jackson,OH,Ohio,township,FALSE,39121,Noble
+3912138766,Jefferson,Jefferson,OH,Ohio,township,FALSE,39121,Noble
+3912147810,Marion,Marion,OH,Ohio,township,FALSE,39121,Noble
+3912156028,Noble,Noble,OH,Ohio,township,FALSE,39121,Noble
+3912158310,Olive,Olive,OH,Ohio,township,FALSE,39121,Noble
+3912171352,Seneca,Seneca,OH,Ohio,township,FALSE,39121,Noble
+3912171826,Sharon,Sharon,OH,Ohio,township,FALSE,39121,Noble
+3912174728,Stock,Stock,OH,Ohio,township,FALSE,39121,Noble
+3912182250,Wayne,Wayne,OH,Ohio,township,FALSE,39121,Noble
+3912301322,Allen,Allen,OH,Ohio,township,FALSE,39123,Ottawa
+3912304304,Bay,Bay,OH,Ohio,township,FALSE,39123,Ottawa
+3912305620,Benton,Benton,OH,Ohio,township,FALSE,39123,Ottawa
+3912312266,Carroll,Carroll,OH,Ohio,township,FALSE,39123,Ottawa
+3912312588,Catawba Island,Catawba Island,OH,Ohio,township,FALSE,39123,Ottawa
+3912315546,Clay,Clay,OH,Ohio,township,FALSE,39123,Ottawa
+3912320058,Danbury,Danbury,OH,Ohio,township,FALSE,39123,Ottawa
+3912325578,Erie,Erie,OH,Ohio,township,FALSE,39123,Ottawa
+3912333726,Harris,Harris,OH,Ohio,township,FALSE,39123,Ottawa
+3912364080,Portage,Portage,OH,Ohio,township,FALSE,39123,Ottawa
+3912365046,Put-in-Bay,Put-in-Bay,OH,Ohio,township,FALSE,39123,Ottawa
+3912369946,Salem,Salem,OH,Ohio,township,FALSE,39123,Ottawa
+3912503002,Auglaize,Auglaize,OH,Ohio,township,FALSE,39125,Paulding
+3912505634,Benton,Benton,OH,Ohio,township,FALSE,39125,Paulding
+3912507370,Blue Creek,Blue Creek,OH,Ohio,township,FALSE,39125,Paulding
+3912509512,Brown,Brown,OH,Ohio,township,FALSE,39125,Paulding
+3912512308,Carryall,Carryall,OH,Ohio,township,FALSE,39125,Paulding
+3912519176,Crane,Crane,OH,Ohio,township,FALSE,39125,Paulding
+3912525298,Emerald,Emerald,OH,Ohio,township,FALSE,39125,Paulding
+3912533950,Harrison,Harrison,OH,Ohio,township,FALSE,39125,Paulding
+3912537954,Jackson,Jackson,OH,Ohio,township,FALSE,39125,Paulding
+3912542000,Latty,Latty,OH,Ohio,township,FALSE,39125,Paulding
+3912561266,Paulding,Paulding,OH,Ohio,township,FALSE,39125,Paulding
+3912581536,Washington,Washington,OH,Ohio,township,FALSE,39125,Paulding
+3912704584,Bearfield,Bearfield,OH,Ohio,township,FALSE,39127,Perry
+3912715658,Clayton,Clayton,OH,Ohio,township,FALSE,39127,Perry
+3912716350,Coal,Coal,OH,Ohio,township,FALSE,39127,Perry
+3912733964,Harrison,Harrison,OH,Ohio,township,FALSE,39127,Perry
+3912736386,Hopewell,Hopewell,OH,Ohio,township,FALSE,39127,Perry
+3912737968,Jackson,Jackson,OH,Ohio,township,FALSE,39127,Perry
+3912746550,Madison,Madison,OH,Ohio,township,FALSE,39127,Perry
+3912751198,Monday Creek,Monday Creek,OH,Ohio,township,FALSE,39127,Perry
+3912751520,Monroe,Monroe,OH,Ohio,township,FALSE,39127,Perry
+3912762680,Pike,Pike,OH,Ohio,township,FALSE,39127,Perry
+3912763366,Pleasant,Pleasant,OH,Ohio,township,FALSE,39127,Perry
+3912765760,Reading,Reading,OH,Ohio,township,FALSE,39127,Perry
+3912770226,Salt Lick,Salt Lick,OH,Ohio,township,FALSE,39127,Perry
+3912776659,Thorn,Thorn,OH,Ohio,township,FALSE,39127,Perry
+3912915077,Circleville,Circleville,OH,Ohio,township,FALSE,39129,Pickaway
+3912920156,Darby,Darby,OH,Ohio,township,FALSE,39129,Pickaway
+3912921168,Deercreek,Deercreek,OH,Ohio,township,FALSE,39129,Pickaway
+3912933978,Harrison,Harrison,OH,Ohio,township,FALSE,39129,Pickaway
+3912937982,Jackson,Jackson,OH,Ohio,township,FALSE,39129,Pickaway
+3912946564,Madison,Madison,OH,Ohio,township,FALSE,39129,Pickaway
+3912951534,Monroe,Monroe,OH,Ohio,township,FALSE,39129,Pickaway
+3912953256,Muhlenberg,Muhlenberg,OH,Ohio,township,FALSE,39129,Pickaway
+3912962008,Perry,Perry,OH,Ohio,township,FALSE,39129,Pickaway
+3912962484,Pickaway,Pickaway,OH,Ohio,township,FALSE,39129,Pickaway
+3912970184,Saltcreek,Saltcreek,OH,Ohio,township,FALSE,39129,Pickaway
+3912970870,Scioto,Scioto,OH,Ohio,township,FALSE,39129,Pickaway
+3912980598,Walnut,Walnut,OH,Ohio,township,FALSE,39129,Pickaway
+3912981550,Washington,Washington,OH,Ohio,township,FALSE,39129,Pickaway
+3912982264,Wayne,Wayne,OH,Ohio,township,FALSE,39129,Pickaway
+3913104710,Beaver,Beaver,OH,Ohio,township,FALSE,39131,Pike
+3913105648,Benton,Benton,OH,Ohio,township,FALSE,39131,Pike
+3913111122,Camp Creek,Camp Creek,OH,Ohio,township,FALSE,39131,Pike
+3913137996,Jackson,Jackson,OH,Ohio,township,FALSE,39131,Pike
+3913147824,Marion,Marion,OH,Ohio,township,FALSE,39131,Pike
+3913150078,Mifflin,Mifflin,OH,Ohio,township,FALSE,39131,Pike
+3913155622,Newton,Newton,OH,Ohio,township,FALSE,39131,Pike
+3913161392,Pebble,Pebble,OH,Ohio,township,FALSE,39131,Pike
+3913161434,Pee Pee,Pee Pee,OH,Ohio,township,FALSE,39131,Pike
+3913162022,Perry,Perry,OH,Ohio,township,FALSE,39131,Pike
+3913170884,Scioto,Scioto,OH,Ohio,township,FALSE,39131,Pike
+3913171171,Seal,Seal,OH,Ohio,township,FALSE,39131,Pike
+3913175637,Sunfish,Sunfish,OH,Ohio,township,FALSE,39131,Pike
+3913178512,Union,Union,OH,Ohio,township,FALSE,39131,Pike
+3913302862,Atwater,Atwater,OH,Ohio,township,FALSE,39133,Portage
+3913308840,Brimfield,Brimfield,OH,Ohio,township,FALSE,39133,Portage
+3913313610,Charlestown,Charlestown,OH,Ohio,township,FALSE,39133,Portage
+3913321210,Deerfield,Deerfield,OH,Ohio,township,FALSE,39133,Portage
+3913324584,Edinburg,Edinburg,OH,Ohio,township,FALSE,39133,Portage
+3913328392,Franklin,Franklin,OH,Ohio,township,FALSE,39133,Portage
+3913328742,Freedom,Freedom,OH,Ohio,township,FALSE,39133,Portage
+3913335672,Hiram,Hiram,OH,Ohio,township,FALSE,39133,Portage
+3913347194,Mantua,Mantua,OH,Ohio,township,FALSE,39133,Portage
+3913353858,Nelson,Nelson,OH,Ohio,township,FALSE,39133,Portage
+3913359668,Palmyra,Palmyra,OH,Ohio,township,FALSE,39133,Portage
+3913359822,Paris,Paris,OH,Ohio,township,FALSE,39133,Portage
+3913365452,Randolph,Randolph,OH,Ohio,township,FALSE,39133,Portage
+3913365606,Ravenna,Ravenna,OH,Ohio,township,FALSE,39133,Portage
+3913368392,Rootstown,Rootstown,OH,Ohio,township,FALSE,39133,Portage
+3913371731,Shalersville,Shalersville,OH,Ohio,township,FALSE,39133,Portage
+3913375189,Suffield,Suffield,OH,Ohio,township,FALSE,39133,Portage
+3913385960,Windham,Windham,OH,Ohio,township,FALSE,39133,Portage
+3913522106,Dixon,Dixon,OH,Ohio,township,FALSE,39135,Preble
+3913529484,Gasper,Gasper,OH,Ohio,township,FALSE,39135,Preble
+3913531486,Gratis,Gratis,OH,Ohio,township,FALSE,39135,Preble
+3913533992,Harrison,Harrison,OH,Ohio,township,FALSE,39135,Preble
+3913537590,Israel,Israel,OH,Ohio,township,FALSE,39135,Preble
+3913538010,Jackson,Jackson,OH,Ohio,township,FALSE,39135,Preble
+3913538780,Jefferson,Jefferson,OH,Ohio,township,FALSE,39135,Preble
+3913541846,Lanier,Lanier,OH,Ohio,township,FALSE,39135,Preble
+3913551548,Monroe,Monroe,OH,Ohio,township,FALSE,39135,Preble
+3913572964,Somers,Somers,OH,Ohio,township,FALSE,39135,Preble
+3913577994,Twin,Twin,OH,Ohio,township,FALSE,39135,Preble
+3913581564,Washington,Washington,OH,Ohio,township,FALSE,39135,Preble
+3913706880,Blanchard,Blanchard,OH,Ohio,township,FALSE,39137,Putnam
+3913732228,Greensburg,Greensburg,OH,Ohio,township,FALSE,39137,Putnam
+3913738024,Jackson,Jackson,OH,Ohio,township,FALSE,39137,Putnam
+3913738976,Jennings,Jennings,OH,Ohio,township,FALSE,39137,Putnam
+3913743288,Liberty,Liberty,OH,Ohio,township,FALSE,39137,Putnam
+3913751562,Monroe,Monroe,OH,Ohio,township,FALSE,39137,Putnam
+3913751660,Monterey,Monterey,OH,Ohio,township,FALSE,39137,Putnam
+3913758996,Ottawa,Ottawa,OH,Ohio,township,FALSE,39137,Putnam
+3913759612,Palmer,Palmer,OH,Ohio,township,FALSE,39137,Putnam
+3913762036,Perry,Perry,OH,Ohio,township,FALSE,39137,Putnam
+3913763380,Pleasant,Pleasant,OH,Ohio,township,FALSE,39137,Putnam
+3913767174,Riley,Riley,OH,Ohio,township,FALSE,39137,Putnam
+3913775206,Sugar Creek,Sugar Creek,OH,Ohio,township,FALSE,39137,Putnam
+3913778526,Union,Union,OH,Ohio,township,FALSE,39137,Putnam
+3913779450,Van Buren,Van Buren,OH,Ohio,township,FALSE,39137,Putnam
+3913907230,Bloominggrove,Bloominggrove,OH,Ohio,township,FALSE,39139,Richland
+3913910646,Butler,Butler,OH,Ohio,township,FALSE,39139,Richland
+3913912420,Cass,Cass,OH,Ohio,township,FALSE,39139,Richland
+3913928406,Franklin,Franklin,OH,Ohio,township,FALSE,39139,Richland
+3913938038,Jackson,Jackson,OH,Ohio,township,FALSE,39139,Richland
+3913938794,Jefferson,Jefferson,OH,Ohio,township,FALSE,39139,Richland
+3913946578,Madison,Madison,OH,Ohio,township,FALSE,39139,Richland
+3913950092,Mifflin,Mifflin,OH,Ohio,township,FALSE,39139,Richland
+3913951576,Monroe,Monroe,OH,Ohio,township,FALSE,39139,Richland
+3913962050,Perry,Perry,OH,Ohio,township,FALSE,39139,Richland
+3913963814,Plymouth,Plymouth,OH,Ohio,township,FALSE,39139,Richland
+3913970394,Sandusky,Sandusky,OH,Ohio,township,FALSE,39139,Richland
+3913971830,Sharon,Sharon,OH,Ohio,township,FALSE,39139,Richland
+3913974128,Springfield,Springfield,OH,Ohio,township,FALSE,39139,Richland
+3913977616,Troy,Troy,OH,Ohio,township,FALSE,39139,Richland
+3913981578,Washington,Washington,OH,Ohio,township,FALSE,39139,Richland
+3913982628,Weller,Weller,OH,Ohio,township,FALSE,39139,Richland
+3913986618,Worthington,Worthington,OH,Ohio,township,FALSE,39139,Richland
+3914110016,Buckskin,Buckskin,OH,Ohio,township,FALSE,39141,Ross
+3914116630,Colerain,Colerain,OH,Ohio,township,FALSE,39141,Ross
+3914118238,Concord,Concord,OH,Ohio,township,FALSE,39141,Ross
+3914121224,Deerfield,Deerfield,OH,Ohio,township,FALSE,39141,Ross
+3914128420,Franklin,Franklin,OH,Ohio,township,FALSE,39141,Ross
+3914131822,Green,Green,OH,Ohio,township,FALSE,39141,Ross
+3914134006,Harrison,Harrison,OH,Ohio,township,FALSE,39141,Ross
+3914136890,Huntington,Huntington,OH,Ohio,township,FALSE,39141,Ross
+3914138808,Jefferson,Jefferson,OH,Ohio,township,FALSE,39141,Ross
+3914143302,Liberty,Liberty,OH,Ohio,township,FALSE,39141,Ross
+3914159542,Paint,Paint,OH,Ohio,township,FALSE,39141,Ross
+3914161308,Paxton,Paxton,OH,Ohio,township,FALSE,39141,Ross
+3914170898,Scioto,Scioto,OH,Ohio,township,FALSE,39141,Ross
+3914174129,Springfield,Springfield,OH,Ohio,township,FALSE,39141,Ross
+3914178008,Twin,Twin,OH,Ohio,township,FALSE,39141,Ross
+3914178540,Union,Union,OH,Ohio,township,FALSE,39141,Ross
+3914303730,Ballville,Ballville,OH,Ohio,township,FALSE,39143,Sandusky
+3914331990,Green Creek,Green Creek,OH,Ohio,township,FALSE,39143,Sandusky
+3914338052,Jackson,Jackson,OH,Ohio,township,FALSE,39143,Sandusky
+3914346592,Madison,Madison,OH,Ohio,township,FALSE,39143,Sandusky
+3914366460,Rice,Rice,OH,Ohio,township,FALSE,39143,Sandusky
+3914367188,Riley,Riley,OH,Ohio,township,FALSE,39143,Sandusky
+3914370408,Sandusky,Sandusky,OH,Ohio,township,FALSE,39143,Sandusky
+3914371087,Scott,Scott,OH,Ohio,township,FALSE,39143,Sandusky
+3914377162,Townsend,Townsend,OH,Ohio,township,FALSE,39143,Sandusky
+3914381592,Washington,Washington,OH,Ohio,township,FALSE,39143,Sandusky
+3914386506,Woodville,Woodville,OH,Ohio,township,FALSE,39143,Sandusky
+3914387080,York,York,OH,Ohio,township,FALSE,39143,Sandusky
+3914506992,Bloom,Bloom,OH,Ohio,township,FALSE,39145,Scioto
+3914509764,Brush Creek,Brush Creek,OH,Ohio,township,FALSE,39145,Scioto
+3914515560,Clay,Clay,OH,Ohio,township,FALSE,39145,Scioto
+3914531836,Green,Green,OH,Ohio,township,FALSE,39145,Scioto
+3914534020,Harrison,Harrison,OH,Ohio,township,FALSE,39145,Scioto
+3914538815,Jefferson,Jefferson,OH,Ohio,township,FALSE,39145,Scioto
+3914546606,Madison,Madison,OH,Ohio,township,FALSE,39145,Scioto
+3914552150,Morgan,Morgan,OH,Ohio,township,FALSE,39145,Scioto
+3914555902,Nile,Nile,OH,Ohio,township,FALSE,39145,Scioto
+3914564206,Porter,Porter,OH,Ohio,township,FALSE,39145,Scioto
+3914565522,Rarden,Rarden,OH,Ohio,township,FALSE,39145,Scioto
+3914569092,Rush,Rush,OH,Ohio,township,FALSE,39145,Scioto
+3914578554,Union,Union,OH,Ohio,township,FALSE,39145,Scioto
+3914579170,Valley,Valley,OH,Ohio,township,FALSE,39145,Scioto
+3914579828,Vernon,Vernon,OH,Ohio,township,FALSE,39145,Scioto
+3914581606,Washington,Washington,OH,Ohio,township,FALSE,39145,Scioto
+3914700324,Adams,Adams,OH,Ohio,township,FALSE,39147,Seneca
+3914706432,Big Spring,Big Spring,OH,Ohio,township,FALSE,39147,Seneca
+3914707006,Bloom,Bloom,OH,Ohio,township,FALSE,39147,Seneca
+3914716154,Clinton,Clinton,OH,Ohio,township,FALSE,39147,Seneca
+3914724346,Eden,Eden,OH,Ohio,township,FALSE,39147,Seneca
+3914736400,Hopewell,Hopewell,OH,Ohio,township,FALSE,39147,Seneca
+3914738066,Jackson,Jackson,OH,Ohio,township,FALSE,39147,Seneca
+3914743316,Liberty,Liberty,OH,Ohio,township,FALSE,39147,Seneca
+3914745052,Loudon,Loudon,OH,Ohio,township,FALSE,39147,Seneca
+3914763394,Pleasant,Pleasant,OH,Ohio,township,FALSE,39147,Seneca
+3914765942,Reed,Reed,OH,Ohio,township,FALSE,39147,Seneca
+3914771024,Scipio,Scipio,OH,Ohio,township,FALSE,39147,Seneca
+3914771355,Seneca,Seneca,OH,Ohio,township,FALSE,39147,Seneca
+3914776632,Thompson,Thompson,OH,Ohio,township,FALSE,39147,Seneca
+3914779674,Venice,Venice,OH,Ohio,township,FALSE,39147,Seneca
+3914916168,Clinton,Clinton,OH,Ohio,township,FALSE,39149,Shelby
+3914919834,Cynthian,Cynthian,OH,Ohio,township,FALSE,39149,Shelby
+3914922050,Dinsmore,Dinsmore,OH,Ohio,township,FALSE,39149,Shelby
+3914928434,Franklin,Franklin,OH,Ohio,township,FALSE,39149,Shelby
+3914931850,Green,Green,OH,Ohio,township,FALSE,39149,Shelby
+3914938080,Jackson,Jackson,OH,Ohio,township,FALSE,39149,Shelby
+3914944884,Loramie,Loramie,OH,Ohio,township,FALSE,39149,Shelby
+3914946172,McLean,McLean,OH,Ohio,township,FALSE,39149,Shelby
+3914958660,Orange,Orange,OH,Ohio,township,FALSE,39149,Shelby
+3914962064,Perry,Perry,OH,Ohio,township,FALSE,39149,Shelby
+3914969960,Salem,Salem,OH,Ohio,township,FALSE,39149,Shelby
+3914977854,Turtle Creek,Turtle Creek,OH,Ohio,township,FALSE,39149,Shelby
+3914979464,Van Buren,Van Buren,OH,Ohio,township,FALSE,39149,Shelby
+3914981620,Washington,Washington,OH,Ohio,township,FALSE,39149,Shelby
+3915106180,Bethlehem,Bethlehem,OH,Ohio,township,FALSE,39151,Stark
+3915112014,Canton,Canton,OH,Ohio,township,FALSE,39151,Stark
+3915138094,Jackson,Jackson,OH,Ohio,township,FALSE,39151,Stark
+3915141314,Lake,Lake,OH,Ohio,township,FALSE,39151,Stark
+3915142168,Lawrence,Lawrence,OH,Ohio,township,FALSE,39151,Stark
+3915143022,Lexington,Lexington,OH,Ohio,township,FALSE,39151,Stark
+3915147936,Marlboro,Marlboro,OH,Ohio,township,FALSE,39151,Stark
+3915155944,Nimishillen,Nimishillen,OH,Ohio,township,FALSE,39151,Stark
+3915158926,Osnaburg,Osnaburg,OH,Ohio,township,FALSE,39151,Stark
+3915159850,Paris,Paris,OH,Ohio,township,FALSE,39151,Stark
+3915162078,Perry,Perry,OH,Ohio,township,FALSE,39151,Stark
+3915162694,Pike,Pike,OH,Ohio,township,FALSE,39151,Stark
+3915162988,Plain,Plain,OH,Ohio,township,FALSE,39151,Stark
+3915170436,Sandy,Sandy,OH,Ohio,township,FALSE,39151,Stark
+3915175208,Sugarcreek,Sugarcreek,OH,Ohio,township,FALSE,39151,Stark
+3915177910,Tuscarawas,Tuscarawas,OH,Ohio,township,FALSE,39151,Stark
+3915181634,Washington,Washington,OH,Ohio,township,FALSE,39151,Stark
+3915304248,Bath,Bath,OH,Ohio,township,FALSE,39153,Summit
+3915307776,Boston,Boston,OH,Ohio,township,FALSE,39153,Summit
+3915318658,Copley,Copley,OH,Ohio,township,FALSE,39153,Summit
+3915319036,Coventry,Coventry,OH,Ohio,township,FALSE,39153,Summit
+3915356490,Northfield Center,Northfield Center,OH,Ohio,township,FALSE,39153,Summit
+3915366544,Richfield,Richfield,OH,Ohio,township,FALSE,39153,Summit
+3915369428,Sagamore Hills,Sagamore Hills,OH,Ohio,township,FALSE,39153,Summit
+3915374130,Springfield,Springfield,OH,Ohio,township,FALSE,39153,Summit
+3915378064,Twinsburg,Twinsburg,OH,Ohio,township,FALSE,39153,Summit
+3915504444,Bazetta,Bazetta,OH,Ohio,township,FALSE,39155,Trumbull
+3915507160,Bloomfield,Bloomfield,OH,Ohio,township,FALSE,39155,Trumbull
+3915508056,Braceville,Braceville,OH,Ohio,township,FALSE,39155,Trumbull
+3915508938,Bristol,Bristol,OH,Ohio,township,FALSE,39155,Trumbull
+3915509190,Brookfield,Brookfield,OH,Ohio,township,FALSE,39155,Trumbull
+3915513470,Champion,Champion,OH,Ohio,township,FALSE,39155,Trumbull
+3915526684,Farmington,Farmington,OH,Ohio,township,FALSE,39155,Trumbull
+3915528098,Fowler,Fowler,OH,Ohio,township,FALSE,39155,Trumbull
+3915532046,Greene,Greene,OH,Ohio,township,FALSE,39155,Trumbull
+3915532732,Gustavus,Gustavus,OH,Ohio,township,FALSE,39155,Trumbull
+3915534230,Hartford,Hartford,OH,Ohio,township,FALSE,39155,Trumbull
+3915536554,Howland,Howland,OH,Ohio,township,FALSE,39155,Trumbull
+3915536596,Hubbard,Hubbard,OH,Ohio,township,FALSE,39155,Trumbull
+3915539298,Johnston,Johnston,OH,Ohio,township,FALSE,39155,Trumbull
+3915540502,Kinsman,Kinsman,OH,Ohio,township,FALSE,39155,Trumbull
+3915543344,Liberty,Liberty,OH,Ohio,township,FALSE,39155,Trumbull
+3915548678,Mecca,Mecca,OH,Ohio,township,FALSE,39155,Trumbull
+3915549210,Mesopotamia,Mesopotamia,OH,Ohio,township,FALSE,39155,Trumbull
+3915555636,Newton,Newton,OH,Ohio,township,FALSE,39155,Trumbull
+3915573397,Southington,Southington,OH,Ohio,township,FALSE,39155,Trumbull
+3915579856,Vernon,Vernon,OH,Ohio,township,FALSE,39155,Trumbull
+3915580052,Vienna,Vienna,OH,Ohio,township,FALSE,39155,Trumbull
+3915580906,Warren,Warren,OH,Ohio,township,FALSE,39155,Trumbull
+3915582446,Weathersfield,Weathersfield,OH,Ohio,township,FALSE,39155,Trumbull
+3915702918,Auburn,Auburn,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915709988,Bucks,Bucks,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915715574,Clay,Clay,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915722470,Dover,Dover,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915726082,Fairfield,Fairfield,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915728462,Franklin,Franklin,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915731066,Goshen,Goshen,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915738836,Jefferson,Jefferson,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915742182,Lawrence,Lawrence,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915750232,Mill,Mill,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915759304,Oxford,Oxford,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915762092,Perry,Perry,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915769106,Rush,Rush,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915769974,Salem,Salem,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915770443,Sandy,Sandy,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915775217,Sugar Creek,Sugar Creek,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915778568,Union,Union,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915780920,Warren,Warren,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915781060,Warwick,Warwick,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915781648,Washington,Washington,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915782292,Wayne,Wayne,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915787094,York,York,OH,Ohio,township,FALSE,39157,Tuscarawas
+3915901336,Allen,Allen,OH,Ohio,township,FALSE,39159,Union
+3915915112,Claibourne,Claibourne,OH,Ohio,township,FALSE,39159,Union
+3915920170,Darby,Darby,OH,Ohio,township,FALSE,39159,Union
+3915922484,Dover,Dover,OH,Ohio,township,FALSE,39159,Union
+3915938108,Jackson,Jackson,OH,Ohio,township,FALSE,39159,Union
+3915939046,Jerome,Jerome,OH,Ohio,township,FALSE,39159,Union
+3915942490,Leesburg,Leesburg,OH,Ohio,township,FALSE,39159,Union
+3915943358,Liberty,Liberty,OH,Ohio,township,FALSE,39159,Union
+3915950288,Millcreek,Millcreek,OH,Ohio,township,FALSE,39159,Union
+3915959864,Paris,Paris,OH,Ohio,township,FALSE,39159,Union
+3915976194,Taylor,Taylor,OH,Ohio,township,FALSE,39159,Union
+3915978582,Union,Union,OH,Ohio,township,FALSE,39159,Union
+3915981662,Washington,Washington,OH,Ohio,township,FALSE,39159,Union
+3915987122,York,York,OH,Ohio,township,FALSE,39159,Union
+3916134034,Harrison,Harrison,OH,Ohio,township,FALSE,39161,Van Wert
+3916135756,Hoaglin,Hoaglin,OH,Ohio,township,FALSE,39161,Van Wert
+3916138122,Jackson,Jackson,OH,Ohio,township,FALSE,39161,Van Wert
+3916138990,Jennings,Jennings,OH,Ohio,township,FALSE,39161,Van Wert
+3916143372,Liberty,Liberty,OH,Ohio,township,FALSE,39161,Van Wert
+3916163408,Pleasant,Pleasant,OH,Ohio,township,FALSE,39161,Van Wert
+3916166978,Ridge,Ridge,OH,Ohio,township,FALSE,39161,Van Wert
+3916177756,Tully,Tully,OH,Ohio,township,FALSE,39161,Van Wert
+3916178596,Union,Union,OH,Ohio,township,FALSE,39161,Van Wert
+3916181676,Washington,Washington,OH,Ohio,township,FALSE,39161,Van Wert
+3916185750,Willshire,Willshire,OH,Ohio,township,FALSE,39161,Van Wert
+3916187136,York,York,OH,Ohio,township,FALSE,39161,Van Wert
+3916309526,Brown,Brown,OH,Ohio,township,FALSE,39163,Vinton
+3916316210,Clinton,Clinton,OH,Ohio,township,FALSE,39163,Vinton
+3916323100,Eagle,Eagle,OH,Ohio,township,FALSE,39163,Vinton
+3916324892,Elk,Elk,OH,Ohio,township,FALSE,39163,Vinton
+3916334048,Harrison,Harrison,OH,Ohio,township,FALSE,39163,Vinton
+3916338136,Jackson,Jackson,OH,Ohio,township,FALSE,39163,Vinton
+3916340880,Knox,Knox,OH,Ohio,township,FALSE,39163,Vinton
+3916346620,Madison,Madison,OH,Ohio,township,FALSE,39163,Vinton
+3916366768,Richland,Richland,OH,Ohio,township,FALSE,39163,Vinton
+3916375854,Swan,Swan,OH,Ohio,township,FALSE,39163,Vinton
+3916380192,Vinton,Vinton,OH,Ohio,township,FALSE,39163,Vinton
+3916385204,Wilkesville,Wilkesville,OH,Ohio,township,FALSE,39163,Vinton
+3916515700,Clear Creek,Clear Creek,OH,Ohio,township,FALSE,39165,Warren
+3916521238,Deerfield,Deerfield,OH,Ohio,township,FALSE,39165,Warren
+3916528490,Franklin,Franklin,OH,Ohio,township,FALSE,39165,Warren
+3916533068,Hamilton,Hamilton,OH,Ohio,township,FALSE,39165,Warren
+3916533474,Harlan,Harlan,OH,Ohio,township,FALSE,39165,Warren
+3916548216,Massie,Massie,OH,Ohio,township,FALSE,39165,Warren
+3916569988,Salem,Salem,OH,Ohio,township,FALSE,39165,Warren
+3916577868,Turtlecreek,Turtlecreek,OH,Ohio,township,FALSE,39165,Warren
+3916578610,Union,Union,OH,Ohio,township,FALSE,39165,Warren
+3916581690,Washington,Washington,OH,Ohio,township,FALSE,39165,Warren
+3916582306,Wayne,Wayne,OH,Ohio,township,FALSE,39165,Warren
+3916700338,Adams,Adams,OH,Ohio,township,FALSE,39167,Washington
+3916703072,Aurelius,Aurelius,OH,Ohio,township,FALSE,39167,Washington
+3916703898,Barlow,Barlow,OH,Ohio,township,FALSE,39167,Washington
+3916705438,Belpre,Belpre,OH,Ohio,township,FALSE,39167,Washington
+3916721098,Decatur,Decatur,OH,Ohio,township,FALSE,39167,Washington
+3916722918,Dunham,Dunham,OH,Ohio,township,FALSE,39167,Washington
+3916726096,Fairfield,Fairfield,OH,Ohio,township,FALSE,39167,Washington
+3916726810,Fearing,Fearing,OH,Ohio,township,FALSE,39167,Washington
+3916731276,Grandview,Grandview,OH,Ohio,township,FALSE,39167,Washington
+3916737268,Independence,Independence,OH,Ohio,township,FALSE,39167,Washington
+3916742196,Lawrence,Lawrence,OH,Ohio,township,FALSE,39167,Washington
+3916743386,Liberty,Liberty,OH,Ohio,township,FALSE,39167,Washington
+3916745360,Ludlow,Ludlow,OH,Ohio,township,FALSE,39167,Washington
+3916747642,Marietta,Marietta,OH,Ohio,township,FALSE,39167,Washington
+3916753452,Muskingum,Muskingum,OH,Ohio,township,FALSE,39167,Washington
+3916755356,Newport,Newport,OH,Ohio,township,FALSE,39167,Washington
+3916759626,Palmer,Palmer,OH,Ohio,township,FALSE,39167,Washington
+3916770002,Salem,Salem,OH,Ohio,township,FALSE,39167,Washington
+3916780934,Warren,Warren,OH,Ohio,township,FALSE,39167,Washington
+3916781774,Waterford,Waterford,OH,Ohio,township,FALSE,39167,Washington
+3916781844,Watertown,Watertown,OH,Ohio,township,FALSE,39167,Washington
+3916782838,Wesley,Wesley,OH,Ohio,township,FALSE,39167,Washington
+3916904276,Baughman,Baughman,OH,Ohio,township,FALSE,39169,Wayne
+3916911276,Canaan,Canaan,OH,Ohio,township,FALSE,39169,Wayne
+3916914044,Chester,Chester,OH,Ohio,township,FALSE,39169,Wayne
+3916914240,Chippewa,Chippewa,OH,Ohio,township,FALSE,39169,Wayne
+3916916224,Clinton,Clinton,OH,Ohio,township,FALSE,39169,Wayne
+3916918322,Congress,Congress,OH,Ohio,township,FALSE,39169,Wayne
+3916924136,East Union,East Union,OH,Ohio,township,FALSE,39169,Wayne
+3916928504,Franklin,Franklin,OH,Ohio,township,FALSE,39169,Wayne
+3916931878,Green,Green,OH,Ohio,township,FALSE,39169,Wayne
+3916950666,Milton,Milton,OH,Ohio,township,FALSE,39169,Wayne
+3916959556,Paint,Paint,OH,Ohio,township,FALSE,39169,Wayne
+3916962995,Plain,Plain,OH,Ohio,township,FALSE,39169,Wayne
+3916970198,Salt Creek,Salt Creek,OH,Ohio,township,FALSE,39169,Wayne
+3916975231,Sugar Creek,Sugar Creek,OH,Ohio,township,FALSE,39169,Wayne
+3916982320,Wayne,Wayne,OH,Ohio,township,FALSE,39169,Wayne
+3916986562,Wooster,Wooster,OH,Ohio,township,FALSE,39169,Wayne
+3917108140,Brady,Brady,OH,Ohio,township,FALSE,39171,Williams
+3917108630,Bridgewater,Bridgewater,OH,Ohio,township,FALSE,39171,Williams
+3917113008,Center,Center,OH,Ohio,township,FALSE,39171,Williams
+3917127530,Florence,Florence,OH,Ohio,township,FALSE,39171,Williams
+3917138864,Jefferson,Jefferson,OH,Ohio,township,FALSE,39171,Williams
+3917146634,Madison,Madison,OH,Ohio,township,FALSE,39171,Williams
+3917150302,Mill Creek,Mill Creek,OH,Ohio,township,FALSE,39171,Williams
+3917157162,Northwest,Northwest,OH,Ohio,township,FALSE,39171,Williams
+3917164920,Pulaski,Pulaski,OH,Ohio,township,FALSE,39171,Williams
+3917169638,St. Joseph,St. Joseph,OH,Ohio,township,FALSE,39171,Williams
+3917174131,Springfield,Springfield,OH,Ohio,township,FALSE,39171,Williams
+3917175819,Superior,Superior,OH,Ohio,township,FALSE,39171,Williams
+3917307020,Bloom,Bloom,OH,Ohio,township,FALSE,39173,Wood
+3917313015,Center,Center,OH,Ohio,township,FALSE,39173,Wood
+3917328756,Freedom,Freedom,OH,Ohio,township,FALSE,39173,Wood
+3917331220,Grand Rapids,Grand Rapids,OH,Ohio,township,FALSE,39173,Wood
+3917334986,Henry,Henry,OH,Ohio,township,FALSE,39173,Wood
+3917338164,Jackson,Jackson,OH,Ohio,township,FALSE,39173,Wood
+3917341328,Lake,Lake,OH,Ohio,township,FALSE,39173,Wood
+3917343400,Liberty,Liberty,OH,Ohio,township,FALSE,39173,Wood
+3917349812,Middleton,Middleton,OH,Ohio,township,FALSE,39173,Wood
+3917350680,Milton,Milton,OH,Ohio,township,FALSE,39173,Wood
+3917351744,Montgomery,Montgomery,OH,Ohio,township,FALSE,39173,Wood
+3917362106,Perry,Perry,OH,Ohio,township,FALSE,39173,Wood
+3917362162,Perrysburg,Perrysburg,OH,Ohio,township,FALSE,39173,Wood
+3917363002,Plain,Plain,OH,Ohio,township,FALSE,39173,Wood
+3917364122,Portage,Portage,OH,Ohio,township,FALSE,39173,Wood
+3917377630,Troy,Troy,OH,Ohio,township,FALSE,39173,Wood
+3917381704,Washington,Washington,OH,Ohio,township,FALSE,39173,Wood
+3917382544,Webster,Webster,OH,Ohio,township,FALSE,39173,Wood
+3917383986,Weston,Weston,OH,Ohio,township,FALSE,39173,Wood
+3917502190,Antrim,Antrim,OH,Ohio,township,FALSE,39175,Wyandot
+3917519190,Crane,Crane,OH,Ohio,township,FALSE,39175,Wyandot
+3917519246,Crawford,Crawford,OH,Ohio,township,FALSE,39175,Wyandot
+3917524360,Eden,Eden,OH,Ohio,township,FALSE,39175,Wyandot
+3917538178,Jackson,Jackson,OH,Ohio,township,FALSE,39175,Wyandot
+3917548006,Marseilles,Marseilles,OH,Ohio,township,FALSE,39175,Wyandot
+3917550106,Mifflin,Mifflin,OH,Ohio,township,FALSE,39175,Wyandot
+3917562904,Pitt,Pitt,OH,Ohio,township,FALSE,39175,Wyandot
+3917566782,Richland,Richland,OH,Ohio,township,FALSE,39175,Wyandot
+3917566992,Ridge,Ridge,OH,Ohio,township,FALSE,39175,Wyandot
+3917570016,Salem,Salem,OH,Ohio,township,FALSE,39175,Wyandot
+3917575987,Sycamore,Sycamore,OH,Ohio,township,FALSE,39175,Wyandot
+3917578141,Tymochtee,Tymochtee,OH,Ohio,township,FALSE,39175,Wyandot

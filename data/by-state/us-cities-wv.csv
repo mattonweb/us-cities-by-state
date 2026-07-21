@@ -1,0 +1,440 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+5400196,Accoville,Accoville,WV,West Virginia,cdp,FALSE,54045,Logan
+5400364,Addison (Webster Springs),Addison (Webster Springs),WV,West Virginia,town,TRUE,54101,Webster
+5400460,Adrian,Adrian,WV,West Virginia,cdp,FALSE,54097,Upshur
+5400748,Albright,Albright,WV,West Virginia,town,TRUE,54077,Preston
+5400772,Alderson,Alderson,WV,West Virginia,town,TRUE,54025,Greenbrier
+5401396,Alum Creek,Alum Creek,WV,West Virginia,cdp,FALSE,54043,Lincoln
+5401660,Amherstdale,Amherstdale,WV,West Virginia,cdp,FALSE,54045,Logan
+5401780,Anawalt,Anawalt,WV,West Virginia,town,TRUE,54047,McDowell
+5401900,Anmoore,Anmoore,WV,West Virginia,town,TRUE,54033,Harrison
+5401996,Ansted,Ansted,WV,West Virginia,town,TRUE,54019,Fayette
+5402188,Apple Grove,Apple Grove,WV,West Virginia,cdp,FALSE,54053,Mason
+5402260,Arbovale,Arbovale,WV,West Virginia,cdp,FALSE,54075,Pocahontas
+5402908,Arthurdale,Arthurdale,WV,West Virginia,cdp,FALSE,54077,Preston
+5403292,Athens,Athens,WV,West Virginia,town,TRUE,54055,Mercer
+5403364,Auburn,Auburn,WV,West Virginia,town,TRUE,54085,Ritchie
+5403460,Aurora,Aurora,WV,West Virginia,cdp,FALSE,54077,Preston
+5404204,Bancroft,Bancroft,WV,West Virginia,town,TRUE,54079,Putnam
+5404276,Barboursville,Barboursville,WV,West Virginia,village,TRUE,54011,Cabell
+5404612,Barrackville,Barrackville,WV,West Virginia,town,TRUE,54049,Marion
+5404732,Bartley,Bartley,WV,West Virginia,cdp,FALSE,54047,McDowell
+5404780,Bartow,Bartow,WV,West Virginia,cdp,FALSE,54075,Pocahontas
+5404876,Bath (Berkeley Springs),Bath (Berkeley Springs),WV,West Virginia,town,TRUE,54065,Morgan
+5404900,Baxter,Baxter,WV,West Virginia,cdp,FALSE,54049,Marion
+5404924,Bayard,Bayard,WV,West Virginia,town,TRUE,54023,Grant
+5405068,Beards Fork,Beards Fork,WV,West Virginia,cdp,FALSE,54019,Fayette
+5405260,Beaver,Beaver,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5405332,Beckley,Beckley,WV,West Virginia,city,TRUE,54081,Raleigh
+5405452,Beech Bottom,Beech Bottom,WV,West Virginia,village,TRUE,54009,Brooke
+5405788,Belington,Belington,WV,West Virginia,town,TRUE,54001,Barbour
+5405836,Belle,Belle,WV,West Virginia,town,TRUE,54039,Kanawha
+5406004,Belmont,Belmont,WV,West Virginia,city,TRUE,54073,Pleasants
+5406052,Belva,Belva,WV,West Virginia,cdp,FALSE,54067,Nicholas
+5406340,Benwood,Benwood,WV,West Virginia,city,TRUE,54051,Marshall
+5406436,Bergoo,Bergoo,WV,West Virginia,cdp,FALSE,54101,Webster
+5406748,Berwind,Berwind,WV,West Virginia,cdp,FALSE,54047,McDowell
+5406844,Bethany,Bethany,WV,West Virginia,town,TRUE,54009,Brooke
+5406940,Bethlehem,Bethlehem,WV,West Virginia,village,TRUE,54069,Ohio
+5406988,Beverly,Beverly,WV,West Virginia,town,TRUE,54083,Randolph
+5407204,Big Chimney,Big Chimney,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5407228,Big Creek,Big Creek,WV,West Virginia,cdp,FALSE,54045,Logan
+5407516,Big Sandy,Big Sandy,WV,West Virginia,cdp,FALSE,54047,McDowell
+5407756,Birch River,Birch River,WV,West Virginia,cdp,FALSE,54067,Nicholas
+5408092,Blacksville,Blacksville,WV,West Virginia,town,TRUE,54061,Monongalia
+5408308,Blennerhassett,Blennerhassett,WV,West Virginia,cdp,FALSE,54107,Wood
+5408524,Bluefield,Bluefield,WV,West Virginia,city,TRUE,54055,Mercer
+5408764,Bluewell,Bluewell,WV,West Virginia,cdp,FALSE,54055,Mercer
+5408836,Boaz,Boaz,WV,West Virginia,cdp,FALSE,54107,Wood
+5408932,Bolivar,Bolivar,WV,West Virginia,town,TRUE,54037,Jefferson
+5408956,Bolt,Bolt,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5409100,Boomer,Boomer,WV,West Virginia,cdp,FALSE,54019,Fayette
+5409148,Booth,Booth,WV,West Virginia,cdp,FALSE,54061,Monongalia
+5409364,Bowden,Bowden,WV,West Virginia,cdp,FALSE,54083,Randolph
+5409676,Bradley,Bradley,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5409700,Bradshaw,Bradshaw,WV,West Virginia,town,TRUE,54047,McDowell
+5409796,Bramwell,Bramwell,WV,West Virginia,town,TRUE,54055,Mercer
+5409844,Brandonville,Brandonville,WV,West Virginia,town,TRUE,54077,Preston
+5409868,Brandywine,Brandywine,WV,West Virginia,cdp,FALSE,54071,Pendleton
+5409964,Brenton,Brenton,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5410180,Bridgeport,Bridgeport,WV,West Virginia,city,TRUE,54033,Harrison
+5410420,Brookhaven,Brookhaven,WV,West Virginia,cdp,FALSE,54061,Monongalia
+5410852,Bruceton Mills,Bruceton Mills,WV,West Virginia,town,TRUE,54077,Preston
+5410876,Bruno,Bruno,WV,West Virginia,cdp,FALSE,54045,Logan
+5410948,Brush Fork,Brush Fork,WV,West Virginia,cdp,FALSE,54055,Mercer
+5411188,Buckhannon,Buckhannon,WV,West Virginia,city,TRUE,54097,Upshur
+5411212,Bud,Bud,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5411284,Buffalo,Buffalo,WV,West Virginia,town,TRUE,54079,Putnam
+5411620,Burlington,Burlington,WV,West Virginia,cdp,FALSE,54057,Mineral
+5411716,Burnsville,Burnsville,WV,West Virginia,town,TRUE,54007,Braxton
+5412124,Cairo,Cairo,WV,West Virginia,town,TRUE,54085,Ritchie
+5412436,Camden-on-Gauley,Camden-on-Gauley,WV,West Virginia,town,TRUE,54101,Webster
+5412484,Cameron,Cameron,WV,West Virginia,city,TRUE,54051,Marshall
+5413108,Capon Bridge,Capon Bridge,WV,West Virginia,town,TRUE,54027,Hampshire
+5413468,Carolina,Carolina,WV,West Virginia,cdp,FALSE,54049,Marion
+5413525,Carpendale,Carpendale,WV,West Virginia,town,TRUE,54057,Mineral
+5413684,Cass,Cass,WV,West Virginia,cdp,FALSE,54075,Pocahontas
+5413756,Cassville,Cassville,WV,West Virginia,cdp,FALSE,54061,Monongalia
+5413924,Cedar Grove,Cedar Grove,WV,West Virginia,town,TRUE,54039,Kanawha
+5414212,Century,Century,WV,West Virginia,cdp,FALSE,54001,Barbour
+5414308,Ceredo,Ceredo,WV,West Virginia,city,TRUE,54099,Wayne
+5414524,Chapmanville,Chapmanville,WV,West Virginia,town,TRUE,54045,Logan
+5414600,Charleston,Charleston,WV,West Virginia,city,TRUE,54039,Kanawha
+5414610,Charles Town,Charles Town,WV,West Virginia,city,TRUE,54037,Jefferson
+5414630,Charlton Heights,Charlton Heights,WV,West Virginia,cdp,FALSE,54019,Fayette
+5414692,Chattaroy,Chattaroy,WV,West Virginia,cdp,FALSE,54059,Mingo
+5414716,Chauncey,Chauncey,WV,West Virginia,cdp,FALSE,54045,Logan
+5414775,Cheat Lake,Cheat Lake,WV,West Virginia,cdp,FALSE,54061,Monongalia
+5414812,Chelyan,Chelyan,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5415028,Chesapeake,Chesapeake,WV,West Virginia,town,TRUE,54039,Kanawha
+5415076,Chester,Chester,WV,West Virginia,city,TRUE,54029,Hancock
+5415628,Clarksburg,Clarksburg,WV,West Virginia,city,TRUE,54033,Harrison
+5415676,Clay,Clay,WV,West Virginia,town,TRUE,54015,Clay
+5415916,Clearview,Clearview,WV,West Virginia,village,TRUE,54069,Ohio
+5416012,Clendenin,Clendenin,WV,West Virginia,town,TRUE,54039,Kanawha
+5416132,Clifton,Clifton,WV,West Virginia,cdp,FALSE,54053,Mason
+5416516,Coal City,Coal City,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5416612,Coal Fork,Coal Fork,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5416972,Colcord,Colcord,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5417140,Colliers,Colliers,WV,West Virginia,cdp,FALSE,54009,Brooke
+5417380,Comfort,Comfort,WV,West Virginia,cdp,FALSE,54005,Boone
+5417836,Corinne,Corinne,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5418124,Cottageville,Cottageville,WV,West Virginia,cdp,FALSE,54035,Jackson
+5418388,Covel,Covel,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5418412,Cowen,Cowen,WV,West Virginia,town,TRUE,54101,Webster
+5418508,Crab Orchard,Crab Orchard,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5418604,Craigsville,Craigsville,WV,West Virginia,cdp,FALSE,54067,Nicholas
+5419060,Crooked Creek,Crooked Creek,WV,West Virginia,cdp,FALSE,54045,Logan
+5419108,Cross Lanes,Cross Lanes,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5419300,Crum,Crum,WV,West Virginia,cdp,FALSE,54099,Wayne
+5419324,Crumpler,Crumpler,WV,West Virginia,cdp,FALSE,54047,McDowell
+5419492,Cucumber,Cucumber,WV,West Virginia,cdp,FALSE,54047,McDowell
+5419516,Culloden,Culloden,WV,West Virginia,cdp,FALSE,54011,Cabell
+5419588,Cunard,Cunard,WV,West Virginia,cdp,FALSE,54019,Fayette
+5419948,Dailey,Dailey,WV,West Virginia,cdp,FALSE,54083,Randolph
+5420164,Daniels,Daniels,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5420212,Danville,Danville,WV,West Virginia,town,TRUE,54005,Boone
+5420428,Davis,Davis,WV,West Virginia,town,TRUE,54093,Tucker
+5420500,Davy,Davy,WV,West Virginia,town,TRUE,54047,McDowell
+5420764,Deep Water,Deep Water,WV,West Virginia,cdp,FALSE,54019,Fayette
+5420980,Delbarton,Delbarton,WV,West Virginia,town,TRUE,54059,Mingo
+5421316,Despard,Despard,WV,West Virginia,cdp,FALSE,54033,Harrison
+5421628,Dixie,Dixie,WV,West Virginia,cdp,FALSE,54067,Nicholas
+5421964,Dorothy,Dorothy,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5422564,Dunbar,Dunbar,WV,West Virginia,city,TRUE,54039,Kanawha
+5422828,Dupont City,Dupont City,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5422852,Durbin,Durbin,WV,West Virginia,town,TRUE,54075,Pocahontas
+5423020,Earling,Earling,WV,West Virginia,cdp,FALSE,54045,Logan
+5423092,East Bank,East Bank,WV,West Virginia,town,TRUE,54039,Kanawha
+5423140,East Dailey,East Dailey,WV,West Virginia,cdp,FALSE,54083,Randolph
+5423524,East View,East View,WV,West Virginia,cdp,FALSE,54033,Harrison
+5423644,Eccles,Eccles,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5424292,Eleanor,Eleanor,WV,West Virginia,town,TRUE,54079,Putnam
+5424364,Elizabeth,Elizabeth,WV,West Virginia,town,TRUE,54105,Wirt
+5424484,Elk Garden,Elk Garden,WV,West Virginia,town,TRUE,54057,Mineral
+5424580,Elkins,Elkins,WV,West Virginia,city,TRUE,54083,Randolph
+5424748,Elkview,Elkview,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5424844,Ellenboro,Ellenboro,WV,West Virginia,town,TRUE,54085,Ritchie
+5425516,Enterprise,Enterprise,WV,West Virginia,cdp,FALSE,54033,Harrison
+5425732,Eskdale,Eskdale,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5426428,Fairlea,Fairlea,WV,West Virginia,cdp,FALSE,54025,Greenbrier
+5426452,Fairmont,Fairmont,WV,West Virginia,city,TRUE,54049,Marion
+5426524,Fairview,Fairview,WV,West Virginia,town,TRUE,54049,Marion
+5426692,Falling Spring,Falling Spring,WV,West Virginia,town,TRUE,54025,Greenbrier
+5426716,Falling Waters,Falling Waters,WV,West Virginia,cdp,FALSE,54003,Berkeley
+5426812,Falls View,Falls View,WV,West Virginia,cdp,FALSE,54019,Fayette
+5426932,Farmington,Farmington,WV,West Virginia,town,TRUE,54049,Marion
+5427028,Fayetteville,Fayetteville,WV,West Virginia,town,TRUE,54019,Fayette
+5427196,Fenwick,Fenwick,WV,West Virginia,cdp,FALSE,54067,Nicholas
+5427868,Flatwoods,Flatwoods,WV,West Virginia,town,TRUE,54007,Braxton
+5427940,Flemington,Flemington,WV,West Virginia,town,TRUE,54091,Taylor
+5428204,Follansbee,Follansbee,WV,West Virginia,city,TRUE,54009,Brooke
+5428444,Fort Ashby,Fort Ashby,WV,West Virginia,cdp,FALSE,54057,Mineral
+5428516,Fort Gay,Fort Gay,WV,West Virginia,town,TRUE,54099,Wayne
+5428948,Frank,Frank,WV,West Virginia,cdp,FALSE,54075,Pocahontas
+5429044,Franklin,Franklin,WV,West Virginia,town,TRUE,54071,Pendleton
+5429404,Friendly,Friendly,WV,West Virginia,town,TRUE,54095,Tyler
+5429716,Gallipolis Ferry,Gallipolis Ferry,WV,West Virginia,cdp,FALSE,54053,Mason
+5429740,Galloway,Galloway,WV,West Virginia,cdp,FALSE,54001,Barbour
+5430148,Garten,Garten,WV,West Virginia,cdp,FALSE,54019,Fayette
+5430196,Gary,Gary,WV,West Virginia,city,TRUE,54047,McDowell
+5430220,Gassaway,Gassaway,WV,West Virginia,town,TRUE,54007,Braxton
+5430316,Gatewood,Gatewood,WV,West Virginia,cdp,FALSE,54019,Fayette
+5430364,Gauley Bridge,Gauley Bridge,WV,West Virginia,town,TRUE,54019,Fayette
+5430724,Ghent,Ghent,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5430772,Gilbert,Gilbert,WV,West Virginia,town,TRUE,54059,Mingo
+5430777,Gilbert Creek,Gilbert Creek,WV,West Virginia,cdp,FALSE,54059,Mingo
+5431324,Glasgow,Glasgow,WV,West Virginia,town,TRUE,54039,Kanawha
+5431492,Glen Dale,Glen Dale,WV,West Virginia,city,TRUE,54051,Marshall
+5431732,Glen Ferris,Glen Ferris,WV,West Virginia,cdp,FALSE,54019,Fayette
+5431756,Glen Fork,Glen Fork,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5431876,Glen Jean,Glen Jean,WV,West Virginia,cdp,FALSE,54019,Fayette
+5432044,Glenville,Glenville,WV,West Virginia,town,TRUE,54021,Gilmer
+5432068,Glen White,Glen White,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5432716,Grafton,Grafton,WV,West Virginia,city,TRUE,54091,Taylor
+5432884,Grantsville,Grantsville,WV,West Virginia,town,TRUE,54013,Calhoun
+5432908,Grant Town,Grant Town,WV,West Virginia,town,TRUE,54049,Marion
+5432932,Granville,Granville,WV,West Virginia,town,TRUE,54061,Monongalia
+5433100,Great Cacapon,Great Cacapon,WV,West Virginia,cdp,FALSE,54065,Morgan
+5433124,Green Bank,Green Bank,WV,West Virginia,cdp,FALSE,54075,Pocahontas
+5433436,Green Spring,Green Spring,WV,West Virginia,cdp,FALSE,54027,Hampshire
+5433580,Greenview,Greenview,WV,West Virginia,cdp,FALSE,54005,Boone
+5433604,Greenville,Greenville,WV,West Virginia,cdp,FALSE,54045,Logan
+5434180,Gypsy,Gypsy,WV,West Virginia,cdp,FALSE,54033,Harrison
+5434492,Hambleton,Hambleton,WV,West Virginia,town,TRUE,54093,Tucker
+5434516,Hamlin,Hamlin,WV,West Virginia,town,TRUE,54043,Lincoln
+5434756,Handley,Handley,WV,West Virginia,town,TRUE,54039,Kanawha
+5434852,Hansford,Hansford,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5435092,Harman,Harman,WV,West Virginia,town,TRUE,54083,Randolph
+5435284,Harpers Ferry,Harpers Ferry,WV,West Virginia,town,TRUE,54037,Jefferson
+5435428,Harrisville,Harrisville,WV,West Virginia,town,TRUE,54085,Ritchie
+5435500,Hartford City,Hartford City,WV,West Virginia,town,TRUE,54053,Mason
+5435596,Harts,Harts,WV,West Virginia,cdp,FALSE,54043,Lincoln
+5436220,Hedgesville,Hedgesville,WV,West Virginia,town,TRUE,54003,Berkeley
+5436292,Helen,Helen,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5436340,Helvetia,Helvetia,WV,West Virginia,cdp,FALSE,54083,Randolph
+5436436,Henderson,Henderson,WV,West Virginia,town,TRUE,54053,Mason
+5436460,Hendricks,Hendricks,WV,West Virginia,town,TRUE,54093,Tucker
+5436484,Henlawson,Henlawson,WV,West Virginia,cdp,FALSE,54045,Logan
+5436628,Hepzibah,Hepzibah,WV,West Virginia,cdp,FALSE,54033,Harrison
+5437036,Hico,Hico,WV,West Virginia,cdp,FALSE,54019,Fayette
+5437372,Hillsboro,Hillsboro,WV,West Virginia,town,TRUE,54075,Pocahontas
+5437444,Hilltop,Hilltop,WV,West Virginia,cdp,FALSE,54019,Fayette
+5437612,Hinkleville,Hinkleville,WV,West Virginia,cdp,FALSE,54097,Upshur
+5437636,Hinton,Hinton,WV,West Virginia,city,TRUE,54089,Summers
+5437948,Holden,Holden,WV,West Virginia,cdp,FALSE,54045,Logan
+5438092,Hollygrove,Hollygrove,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5438260,Hometown,Hometown,WV,West Virginia,cdp,FALSE,54079,Putnam
+5438476,Hooverson Heights,Hooverson Heights,WV,West Virginia,cdp,FALSE,54009,Brooke
+5439340,Hundred,Hundred,WV,West Virginia,town,TRUE,54103,Wetzel
+5439412,Huntersville,Huntersville,WV,West Virginia,cdp,FALSE,54075,Pocahontas
+5439460,Huntington,Huntington,WV,West Virginia,city,TRUE,54011,Cabell
+5439532,Hurricane,Hurricane,WV,West Virginia,city,TRUE,54079,Putnam
+5439628,Huttonsville,Huttonsville,WV,West Virginia,town,TRUE,54083,Randolph
+5439652,Iaeger,Iaeger,WV,West Virginia,town,TRUE,54047,McDowell
+5439676,Idamay,Idamay,WV,West Virginia,cdp,FALSE,54049,Marion
+5440156,Institute,Institute,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5440204,Inwood,Inwood,WV,West Virginia,cdp,FALSE,54003,Berkeley
+5440444,Itmann,Itmann,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5440636,Jacksonburg,Jacksonburg,WV,West Virginia,cdp,FALSE,54103,Wetzel
+5440828,Jane Lew,Jane Lew,WV,West Virginia,town,TRUE,54041,Lewis
+5441010,Jefferson,Jefferson,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5442244,Junior,Junior,WV,West Virginia,town,TRUE,54001,Barbour
+5442292,Justice,Justice,WV,West Virginia,cdp,FALSE,54059,Mingo
+5442316,Justice Addition,Justice Addition,WV,West Virginia,cdp,FALSE,54045,Logan
+5442388,Kanawha,Kanawha,WV,West Virginia,cdp,FALSE,54107,Wood
+5443180,Kenova,Kenova,WV,West Virginia,city,TRUE,54099,Wayne
+5443300,Kermit,Kermit,WV,West Virginia,town,TRUE,54059,Mingo
+5443492,Keyser,Keyser,WV,West Virginia,city,TRUE,54057,Mineral
+5443516,Keystone,Keystone,WV,West Virginia,city,TRUE,54047,McDowell
+5443780,Kimball,Kimball,WV,West Virginia,town,TRUE,54047,McDowell
+5443828,Kimberly,Kimberly,WV,West Virginia,cdp,FALSE,54019,Fayette
+5443852,Kincaid,Kincaid,WV,West Virginia,cdp,FALSE,54019,Fayette
+5444044,Kingwood,Kingwood,WV,West Virginia,city,TRUE,54077,Preston
+5444188,Kistler,Kistler,WV,West Virginia,cdp,FALSE,54045,Logan
+5444548,Kopperston,Kopperston,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5445292,Lashmeet,Lashmeet,WV,West Virginia,cdp,FALSE,54055,Mercer
+5445580,Lavalette,Lavalette,WV,West Virginia,cdp,FALSE,54099,Wayne
+5446300,Leon,Leon,WV,West Virginia,town,TRUE,54053,Mason
+5446420,Lesage,Lesage,WV,West Virginia,cdp,FALSE,54011,Cabell
+5446468,Lester,Lester,WV,West Virginia,town,TRUE,54081,Raleigh
+5446636,Lewisburg,Lewisburg,WV,West Virginia,city,TRUE,54025,Greenbrier
+5447788,Littleton,Littleton,WV,West Virginia,cdp,FALSE,54103,Wetzel
+5448148,Logan,Logan,WV,West Virginia,city,TRUE,54045,Logan
+5448748,Lost Creek,Lost Creek,WV,West Virginia,town,TRUE,54033,Harrison
+5449156,Lubeck,Lubeck,WV,West Virginia,cdp,FALSE,54107,Wood
+5449252,Lumberport,Lumberport,WV,West Virginia,town,TRUE,54033,Harrison
+5449492,Mabscott,Mabscott,WV,West Virginia,town,TRUE,54081,Raleigh
+5449564,MacArthur,MacArthur,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5449732,McConnell,McConnell,WV,West Virginia,cdp,FALSE,54045,Logan
+5450260,McMechen,McMechen,WV,West Virginia,city,TRUE,54051,Marshall
+5450524,Madison,Madison,WV,West Virginia,city,TRUE,54005,Boone
+5450836,Malden,Malden,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5450860,Mallory,Mallory,WV,West Virginia,cdp,FALSE,54045,Logan
+5450932,Man,Man,WV,West Virginia,town,TRUE,54045,Logan
+5451100,Mannington,Mannington,WV,West Virginia,city,TRUE,54049,Marion
+5451676,Marlinton,Marlinton,WV,West Virginia,town,TRUE,54075,Pocahontas
+5451724,Marmet,Marmet,WV,West Virginia,city,TRUE,54039,Kanawha
+5452060,Martinsburg,Martinsburg,WV,West Virginia,city,TRUE,54003,Berkeley
+5452180,Mason,Mason,WV,West Virginia,town,TRUE,54053,Mason
+5452228,Masontown,Masontown,WV,West Virginia,town,TRUE,54077,Preston
+5452324,Matewan,Matewan,WV,West Virginia,town,TRUE,54059,Mingo
+5452372,Matheny,Matheny,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5452420,Matoaka,Matoaka,WV,West Virginia,cdp,FALSE,54055,Mercer
+5452588,Maybeury,Maybeury,WV,West Virginia,cdp,FALSE,54047,McDowell
+5452780,Meadow Bridge,Meadow Bridge,WV,West Virginia,town,TRUE,54019,Fayette
+5453572,Middlebourne,Middlebourne,WV,West Virginia,town,TRUE,54095,Tyler
+5453692,Middleway,Middleway,WV,West Virginia,cdp,FALSE,54037,Jefferson
+5454100,Mill Creek,Mill Creek,WV,West Virginia,town,TRUE,54083,Randolph
+5454484,Milton,Milton,WV,West Virginia,town,TRUE,54011,Cabell
+5454580,Mineralwells,Mineralwells,WV,West Virginia,cdp,FALSE,54107,Wood
+5454892,Mitchell Heights,Mitchell Heights,WV,West Virginia,town,TRUE,54045,Logan
+5455132,Monaville,Monaville,WV,West Virginia,cdp,FALSE,54045,Logan
+5455276,Monongah,Monongah,WV,West Virginia,town,TRUE,54049,Marion
+5455372,Montcalm,Montcalm,WV,West Virginia,cdp,FALSE,54055,Mercer
+5455468,Montgomery,Montgomery,WV,West Virginia,city,TRUE,54019,Fayette
+5455540,Montrose,Montrose,WV,West Virginia,town,TRUE,54083,Randolph
+5455588,Moorefield,Moorefield,WV,West Virginia,town,TRUE,54031,Hardy
+5455756,Morgantown,Morgantown,WV,West Virginia,city,TRUE,54061,Monongalia
+5456020,Moundsville,Moundsville,WV,West Virginia,city,TRUE,54051,Marshall
+5456212,Mount Carbon,Mount Carbon,WV,West Virginia,cdp,FALSE,54019,Fayette
+5456342,Mount Gay-Shamrock,Mount Gay-Shamrock,WV,West Virginia,cdp,FALSE,54045,Logan
+5456404,Mount Hope,Mount Hope,WV,West Virginia,city,TRUE,54019,Fayette
+5457148,Mullens,Mullens,WV,West Virginia,city,TRUE,54109,Wyoming
+5457916,Neibert,Neibert,WV,West Virginia,cdp,FALSE,54045,Logan
+5458180,Nettie,Nettie,WV,West Virginia,cdp,FALSE,54067,Nicholas
+5458252,Newark,Newark,WV,West Virginia,cdp,FALSE,54105,Wirt
+5458300,Newburg,Newburg,WV,West Virginia,town,TRUE,54077,Preston
+5458372,New Cumberland,New Cumberland,WV,West Virginia,city,TRUE,54029,Hancock
+5458420,Newell,Newell,WV,West Virginia,cdp,FALSE,54029,Hancock
+5458564,New Haven,New Haven,WV,West Virginia,town,TRUE,54053,Mason
+5458684,New Martinsville,New Martinsville,WV,West Virginia,city,TRUE,54103,Wetzel
+5458756,New Richmond,New Richmond,WV,West Virginia,cdp,FALSE,54109,Wyoming
+5459068,Nitro,Nitro,WV,West Virginia,city,TRUE,54039,Kanawha
+5459428,Northfork,Northfork,WV,West Virginia,town,TRUE,54047,McDowell
+5459458,North Hills,North Hills,WV,West Virginia,town,TRUE,54107,Wood
+5459668,Norton,Norton,WV,West Virginia,cdp,FALSE,54083,Randolph
+5459836,Nutter Fort,Nutter Fort,WV,West Virginia,town,TRUE,54033,Harrison
+5460028,Oak Hill,Oak Hill,WV,West Virginia,city,TRUE,54019,Fayette
+5460196,Oakvale,Oakvale,WV,West Virginia,town,TRUE,54055,Mercer
+5460364,Oceana,Oceana,WV,West Virginia,town,TRUE,54109,Wyoming
+5460628,Omar,Omar,WV,West Virginia,cdp,FALSE,54045,Logan
+5461180,Osage,Osage,WV,West Virginia,cdp,FALSE,54061,Monongalia
+5461636,Paden City,Paden City,WV,West Virginia,city,TRUE,54103,Wetzel
+5461660,Page,Page,WV,West Virginia,cdp,FALSE,54019,Fayette
+5461684,Pageton,Pageton,WV,West Virginia,cdp,FALSE,54047,McDowell
+5462044,Parcoal,Parcoal,WV,West Virginia,cdp,FALSE,54101,Webster
+5462140,Parkersburg,Parkersburg,WV,West Virginia,city,TRUE,54107,Wood
+5462284,Parsons,Parsons,WV,West Virginia,city,TRUE,54093,Tucker
+5462332,Paw Paw,Paw Paw,WV,West Virginia,town,TRUE,54065,Morgan
+5462356,Pax,Pax,WV,West Virginia,town,TRUE,54019,Fayette
+5462428,Peach Creek,Peach Creek,WV,West Virginia,cdp,FALSE,54045,Logan
+5462488,Pea Ridge,Pea Ridge,WV,West Virginia,cdp,FALSE,54011,Cabell
+5462764,Pennsboro,Pennsboro,WV,West Virginia,city,TRUE,54085,Ritchie
+5462788,Pentress,Pentress,WV,West Virginia,cdp,FALSE,54061,Monongalia
+5462956,Petersburg,Petersburg,WV,West Virginia,city,TRUE,54023,Grant
+5463052,Peterstown,Peterstown,WV,West Virginia,town,TRUE,54063,Monroe
+5463292,Philippi,Philippi,WV,West Virginia,city,TRUE,54001,Barbour
+5463484,Pickens,Pickens,WV,West Virginia,cdp,FALSE,54083,Randolph
+5463604,Piedmont,Piedmont,WV,West Virginia,town,TRUE,54057,Mineral
+5463772,Pinch,Pinch,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5463892,Pine Grove,Pine Grove,WV,West Virginia,town,TRUE,54103,Wetzel
+5463940,Pineville,Pineville,WV,West Virginia,town,TRUE,54109,Wyoming
+5463988,Piney View,Piney View,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5464228,Pleasant Valley,Pleasant Valley,WV,West Virginia,city,TRUE,54049,Marion
+5464516,Poca,Poca,WV,West Virginia,town,TRUE,54079,Putnam
+5464708,Point Pleasant,Point Pleasant,WV,West Virginia,city,TRUE,54053,Mason
+5465284,Powellton,Powellton,WV,West Virginia,cdp,FALSE,54019,Fayette
+5465356,Pratt,Pratt,WV,West Virginia,town,TRUE,54039,Kanawha
+5465596,Prichard,Prichard,WV,West Virginia,cdp,FALSE,54099,Wayne
+5465668,Prince,Prince,WV,West Virginia,cdp,FALSE,54019,Fayette
+5465692,Princeton,Princeton,WV,West Virginia,city,TRUE,54055,Mercer
+5465836,Prosperity,Prosperity,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5465956,Pullman,Pullman,WV,West Virginia,town,TRUE,54085,Ritchie
+5466412,Quinwood,Quinwood,WV,West Virginia,town,TRUE,54025,Greenbrier
+5466460,Rachel,Rachel,WV,West Virginia,cdp,FALSE,54049,Marion
+5466484,Racine,Racine,WV,West Virginia,cdp,FALSE,54005,Boone
+5466652,Rainelle,Rainelle,WV,West Virginia,town,TRUE,54025,Greenbrier
+5466748,Raleigh,Raleigh,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5466892,Rand,Rand,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5466988,Ranson,Ranson,WV,West Virginia,consolidated_city,TRUE,54037,Jefferson
+5467108,Ravenswood,Ravenswood,WV,West Virginia,city,TRUE,54035,Jackson
+5467204,Raymond City,Raymond City,WV,West Virginia,cdp,FALSE,54079,Putnam
+5467228,Raysal,Raysal,WV,West Virginia,cdp,FALSE,54047,McDowell
+5467252,Reader,Reader,WV,West Virginia,cdp,FALSE,54103,Wetzel
+5467396,Red Jacket,Red Jacket,WV,West Virginia,cdp,FALSE,54059,Mingo
+5467636,Reedsville,Reedsville,WV,West Virginia,town,TRUE,54077,Preston
+5467660,Reedy,Reedy,WV,West Virginia,town,TRUE,54087,Roane
+5467972,Reynoldsville,Reynoldsville,WV,West Virginia,cdp,FALSE,54033,Harrison
+5467996,Rhodell,Rhodell,WV,West Virginia,town,TRUE,54081,Raleigh
+5468116,Richwood,Richwood,WV,West Virginia,city,TRUE,54067,Nicholas
+5468260,Ridgeley,Ridgeley,WV,West Virginia,town,TRUE,54057,Mineral
+5468596,Ripley,Ripley,WV,West Virginia,city,TRUE,54035,Jackson
+5468908,Rivesville,Rivesville,WV,West Virginia,town,TRUE,54049,Marion
+5469100,Robinette,Robinette,WV,West Virginia,cdp,FALSE,54045,Logan
+5469244,Rock Cave,Rock Cave,WV,West Virginia,cdp,FALSE,54097,Upshur
+5469844,Roderfield,Roderfield,WV,West Virginia,cdp,FALSE,54047,McDowell
+5470084,Romney,Romney,WV,West Virginia,city,TRUE,54027,Hampshire
+5470156,Ronceverte,Ronceverte,WV,West Virginia,city,TRUE,54025,Greenbrier
+5470468,Rossmore,Rossmore,WV,West Virginia,cdp,FALSE,54045,Logan
+5470588,Rowlesburg,Rowlesburg,WV,West Virginia,town,TRUE,54077,Preston
+5470828,Rupert,Rupert,WV,West Virginia,town,TRUE,54025,Greenbrier
+5471212,St. Albans,St. Albans,WV,West Virginia,city,TRUE,54039,Kanawha
+5471284,St. George,St. George,WV,West Virginia,cdp,FALSE,54093,Tucker
+5471356,St. Marys,St. Marys,WV,West Virginia,city,TRUE,54073,Pleasants
+5471380,Salem,Salem,WV,West Virginia,city,TRUE,54033,Harrison
+5471476,Salt Rock,Salt Rock,WV,West Virginia,cdp,FALSE,54011,Cabell
+5471620,Sand Fork,Sand Fork,WV,West Virginia,town,TRUE,54021,Gilmer
+5472004,Sarah Ann,Sarah Ann,WV,West Virginia,cdp,FALSE,54045,Logan
+5472292,Scarbro,Scarbro,WV,West Virginia,cdp,FALSE,54019,Fayette
+5473108,Shady Spring,Shady Spring,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5473252,Shannondale,Shannondale,WV,West Virginia,cdp,FALSE,54037,Jefferson
+5473444,Shenandoah Junction,Shenandoah Junction,WV,West Virginia,cdp,FALSE,54037,Jefferson
+5473468,Shepherdstown,Shepherdstown,WV,West Virginia,town,TRUE,54037,Jefferson
+5473636,Shinnston,Shinnston,WV,West Virginia,city,TRUE,54033,Harrison
+5473876,Shrewsbury,Shrewsbury,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5474356,Sissonville,Sissonville,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5474380,Sistersville,Sistersville,WV,West Virginia,city,TRUE,54095,Tyler
+5474740,Smithers,Smithers,WV,West Virginia,city,TRUE,54019,Fayette
+5474788,Smithfield,Smithfield,WV,West Virginia,town,TRUE,54103,Wetzel
+5475172,Sophia,Sophia,WV,West Virginia,town,TRUE,54081,Raleigh
+5475292,South Charleston,South Charleston,WV,West Virginia,city,TRUE,54039,Kanawha
+5475796,Spelter,Spelter,WV,West Virginia,cdp,FALSE,54033,Harrison
+5475820,Spencer,Spencer,WV,West Virginia,city,TRUE,54087,Roane
+5475868,Sprague,Sprague,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5476084,Springfield,Springfield,WV,West Virginia,cdp,FALSE,54027,Hampshire
+5476444,Stanaford,Stanaford,WV,West Virginia,cdp,FALSE,54081,Raleigh
+5476516,Star City,Star City,WV,West Virginia,town,TRUE,54061,Monongalia
+5476996,Stollings,Stollings,WV,West Virginia,cdp,FALSE,54045,Logan
+5477188,Stonewood,Stonewood,WV,West Virginia,city,TRUE,54033,Harrison
+5477980,Summersville,Summersville,WV,West Virginia,city,TRUE,54067,Nicholas
+5478580,Sutton,Sutton,WV,West Virginia,town,TRUE,54007,Braxton
+5478796,Switzer,Switzer,WV,West Virginia,cdp,FALSE,54045,Logan
+5478964,Sylvester,Sylvester,WV,West Virginia,town,TRUE,54005,Boone
+5479545,Teays Valley,Teays Valley,WV,West Virginia,cdp,FALSE,54079,Putnam
+5479708,Terra Alta,Terra Alta,WV,West Virginia,town,TRUE,54077,Preston
+5480020,Thomas,Thomas,WV,West Virginia,city,TRUE,54093,Tucker
+5480284,Thurmond,Thurmond,WV,West Virginia,town,TRUE,54019,Fayette
+5480476,Tioga,Tioga,WV,West Virginia,cdp,FALSE,54067,Nicholas
+5480764,Tornado,Tornado,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5480932,Triadelphia,Triadelphia,WV,West Virginia,town,TRUE,54069,Ohio
+5481268,Tunnelton,Tunnelton,WV,West Virginia,town,TRUE,54077,Preston
+5481484,Twilight,Twilight,WV,West Virginia,cdp,FALSE,54005,Boone
+5481940,Union,Union,WV,West Virginia,town,TRUE,54063,Monroe
+5482564,Valley Bend,Valley Bend,WV,West Virginia,cdp,FALSE,54083,Randolph
+5482732,Valley Grove,Valley Grove,WV,West Virginia,village,TRUE,54069,Ohio
+5482756,Valley Head,Valley Head,WV,West Virginia,cdp,FALSE,54083,Randolph
+5482852,Van,Van,WV,West Virginia,cdp,FALSE,54005,Boone
+5483332,Verdunville,Verdunville,WV,West Virginia,cdp,FALSE,54045,Logan
+5483500,Vienna,Vienna,WV,West Virginia,city,TRUE,54107,Wood
+5483764,Vivian,Vivian,WV,West Virginia,cdp,FALSE,54047,McDowell
+5484172,Wallace,Wallace,WV,West Virginia,cdp,FALSE,54033,Harrison
+5484484,War,War,WV,West Virginia,city,TRUE,54047,McDowell
+5484580,Wardensville,Wardensville,WV,West Virginia,town,TRUE,54031,Hardy
+5484724,Washington,Washington,WV,West Virginia,cdp,FALSE,54107,Wood
+5484916,Waverly,Waverly,WV,West Virginia,cdp,FALSE,54107,Wood
+5484940,Wayne,Wayne,WV,West Virginia,town,TRUE,54099,Wayne
+5485156,Weirton,Weirton,WV,West Virginia,city,TRUE,54029,Hancock
+5485228,Welch,Welch,WV,West Virginia,city,TRUE,54047,McDowell
+5485324,Wellsburg,Wellsburg,WV,West Virginia,city,TRUE,54009,Brooke
+5485636,West Dunbar,West Dunbar,WV,West Virginia,cdp,FALSE,54039,Kanawha
+5485804,West Hamlin,West Hamlin,WV,West Virginia,town,TRUE,54043,Lincoln
+5485876,West Liberty,West Liberty,WV,West Virginia,town,TRUE,54069,Ohio
+5485900,West Logan,West Logan,WV,West Virginia,town,TRUE,54045,Logan
+5485924,West Milford,West Milford,WV,West Virginia,town,TRUE,54033,Harrison
+5485972,Weston,Weston,WV,West Virginia,city,TRUE,54041,Lewis
+5485996,Westover,Westover,WV,West Virginia,city,TRUE,54061,Monongalia
+5486116,West Union,West Union,WV,West Virginia,town,TRUE,54017,Doddridge
+5486452,Wheeling,Wheeling,WV,West Virginia,city,TRUE,54069,Ohio
+5486620,White Hall,White Hall,WV,West Virginia,town,TRUE,54049,Marion
+5486812,White Sulphur Springs,White Sulphur Springs,WV,West Virginia,city,TRUE,54025,Greenbrier
+5486836,Whitesville,Whitesville,WV,West Virginia,town,TRUE,54005,Boone
+5486932,Whitmer,Whitmer,WV,West Virginia,cdp,FALSE,54083,Randolph
+5487316,Wiley Ford,Wiley Ford,WV,West Virginia,cdp,FALSE,54057,Mineral
+5487508,Williamson,Williamson,WV,West Virginia,city,TRUE,54059,Mingo
+5487556,Williamstown,Williamstown,WV,West Virginia,city,TRUE,54107,Wood
+5487892,Windsor Heights,Windsor Heights,WV,West Virginia,village,TRUE,54009,Brooke
+5487988,Winfield,Winfield,WV,West Virginia,town,TRUE,54079,Putnam
+5488276,Wolf Summit,Wolf Summit,WV,West Virginia,cdp,FALSE,54033,Harrison
+5488324,Womelsdorf (Coalton),Womelsdorf (Coalton),WV,West Virginia,town,TRUE,54083,Randolph
+5488708,Worthington,Worthington,WV,West Virginia,town,TRUE,54049,Marion

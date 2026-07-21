@@ -1,0 +1,1385 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+4600100,Aberdeen,Aberdeen,SD,South Dakota,city,TRUE,46013,Brown
+4600460,Agar,Agar,SD,South Dakota,town,TRUE,46119,Sully
+4600520,Agency Village,Agency Village,SD,South Dakota,cdp,FALSE,46109,Roberts
+4600540,Akaska,Akaska,SD,South Dakota,town,TRUE,46129,Walworth
+4600620,Albee,Albee,SD,South Dakota,town,TRUE,46051,Grant
+4600700,Alcester,Alcester,SD,South Dakota,city,TRUE,46127,Union
+4600820,Alexandria,Alexandria,SD,South Dakota,city,TRUE,46061,Hanson
+4600900,Allen,Allen,SD,South Dakota,cdp,FALSE,46007,Bennett
+4601020,Alpena,Alpena,SD,South Dakota,town,TRUE,46073,Jerauld
+4601140,Altamont,Altamont,SD,South Dakota,town,TRUE,46039,Deuel
+4601450,Anderson,Anderson,SD,South Dakota,cdp,FALSE,46099,Minnehaha
+4601500,Andover,Andover,SD,South Dakota,town,TRUE,46037,Day
+4601560,Angostura,Angostura,SD,South Dakota,cdp,FALSE,46047,Fall River
+4601740,Antelope,Antelope,SD,South Dakota,cdp,FALSE,46121,Todd
+4601980,Ardmore,Ardmore,SD,South Dakota,cdp,FALSE,46047,Fall River
+4602180,Arlington,Arlington,SD,South Dakota,city,TRUE,46077,Kingsbury
+4602260,Armour,Armour,SD,South Dakota,city,TRUE,46043,Douglas
+4602340,Artas,Artas,SD,South Dakota,town,TRUE,46021,Campbell
+4602380,Artesian,Artesian,SD,South Dakota,town,TRUE,46111,Sanborn
+4602530,Ashland Heights,Ashland Heights,SD,South Dakota,cdp,FALSE,46103,Pennington
+4602540,Ashton,Ashton,SD,South Dakota,city,TRUE,46115,Spink
+4602580,Astoria,Astoria,SD,South Dakota,town,TRUE,46039,Deuel
+4602780,Aurora,Aurora,SD,South Dakota,town,TRUE,46011,Brookings
+4602860,Aurora Center,Aurora Center,SD,South Dakota,cdp,FALSE,46003,Aurora
+4602900,Avon,Avon,SD,South Dakota,city,TRUE,46009,Bon Homme
+4603060,Badger,Badger,SD,South Dakota,town,TRUE,46077,Kingsbury
+4603380,Baltic,Baltic,SD,South Dakota,city,TRUE,46099,Minnehaha
+4603420,Bancroft,Bancroft,SD,South Dakota,town,TRUE,46077,Kingsbury
+4603860,Batesland,Batesland,SD,South Dakota,town,TRUE,46102,Oglala Lakota
+4603900,Bath,Bath,SD,South Dakota,cdp,FALSE,46013,Brown
+4603960,Bath Corner,Bath Corner,SD,South Dakota,cdp,FALSE,46013,Brown
+4604380,Belle Fourche,Belle Fourche,SD,South Dakota,city,TRUE,46019,Butte
+4604620,Belvidere,Belvidere,SD,South Dakota,town,TRUE,46071,Jackson
+4604980,Beresford,Beresford,SD,South Dakota,city,TRUE,46127,Union
+4605540,Big Stone City,Big Stone City,SD,South Dakota,city,TRUE,46051,Grant
+4605580,Bijou Hills,Bijou Hills,SD,South Dakota,cdp,FALSE,46015,Brule
+4605620,Bison,Bison,SD,South Dakota,town,TRUE,46105,Perkins
+4605780,Blackhawk,Blackhawk,SD,South Dakota,cdp,FALSE,46093,Meade
+4606120,Blucksberg Mountain,Blucksberg Mountain,SD,South Dakota,cdp,FALSE,46093,Meade
+4606140,Blumengard Colony,Blumengard Colony,SD,South Dakota,cdp,FALSE,46049,Faulk
+4606180,Blunt,Blunt,SD,South Dakota,city,TRUE,46065,Hughes
+4606220,Bonesteel,Bonesteel,SD,South Dakota,city,TRUE,46053,Gregory
+4606300,Bon Homme Colony,Bon Homme Colony,SD,South Dakota,cdp,FALSE,46009,Bon Homme
+4606440,Boulder Canyon,Boulder Canyon,SD,South Dakota,cdp,FALSE,46081,Lawrence
+4606540,Bowdle,Bowdle,SD,South Dakota,city,TRUE,46045,Edmunds
+4606620,Box Elder,Box Elder,SD,South Dakota,city,TRUE,46103,Pennington
+4606660,Bradley,Bradley,SD,South Dakota,town,TRUE,46025,Clark
+4606840,Brandon,Brandon,SD,South Dakota,city,TRUE,46099,Minnehaha
+4606940,Brandt,Brandt,SD,South Dakota,town,TRUE,46039,Deuel
+4607040,Brant Lake,Brant Lake,SD,South Dakota,city,TRUE,46079,Lake
+4607044,Brant Lake South,Brant Lake South,SD,South Dakota,cdp,FALSE,46079,Lake
+4607060,Brentford,Brentford,SD,South Dakota,town,TRUE,46115,Spink
+4607068,Brentwood Colony,Brentwood Colony,SD,South Dakota,cdp,FALSE,46049,Faulk
+4607140,Bridger,Bridger,SD,South Dakota,cdp,FALSE,46137,Ziebach
+4607180,Bridgewater,Bridgewater,SD,South Dakota,city,TRUE,46087,McCook
+4607300,Bristol,Bristol,SD,South Dakota,city,TRUE,46037,Day
+4607380,Britton,Britton,SD,South Dakota,city,TRUE,46091,Marshall
+4607420,Broadland,Broadland,SD,South Dakota,town,TRUE,46005,Beadle
+4607580,Brookings,Brookings,SD,South Dakota,city,TRUE,46011,Brookings
+4607740,Bruce,Bruce,SD,South Dakota,city,TRUE,46011,Brookings
+4608060,Bryant,Bryant,SD,South Dakota,city,TRUE,46057,Hamlin
+4608140,Buffalo,Buffalo,SD,South Dakota,town,TRUE,46063,Harding
+4608340,Buffalo Gap,Buffalo Gap,SD,South Dakota,town,TRUE,46033,Custer
+4608460,Bullhead,Bullhead,SD,South Dakota,cdp,FALSE,46031,Corson
+4608500,Burbank,Burbank,SD,South Dakota,cdp,FALSE,46027,Clay
+4608700,Burke,Burke,SD,South Dakota,city,TRUE,46053,Gregory
+4608820,Bushnell,Bushnell,SD,South Dakota,town,TRUE,46011,Brookings
+4608860,Butler,Butler,SD,South Dakota,town,TRUE,46037,Day
+4609204,Cameron Colony,Cameron Colony,SD,South Dakota,cdp,FALSE,46125,Turner
+4609260,Camp Crook,Camp Crook,SD,South Dakota,town,TRUE,46063,Harding
+4609278,Camrose Colony,Camrose Colony,SD,South Dakota,cdp,FALSE,46115,Spink
+4609300,Canistota,Canistota,SD,South Dakota,city,TRUE,46087,McCook
+4609420,Canova,Canova,SD,South Dakota,town,TRUE,46097,Miner
+4609500,Canton,Canton,SD,South Dakota,city,TRUE,46083,Lincoln
+4609780,Caputa,Caputa,SD,South Dakota,cdp,FALSE,46103,Pennington
+4610220,Carthage,Carthage,SD,South Dakota,city,TRUE,46097,Miner
+4610500,Castlewood,Castlewood,SD,South Dakota,city,TRUE,46057,Hamlin
+4610620,Cavour,Cavour,SD,South Dakota,town,TRUE,46005,Beadle
+4610835,Cedar Grove Colony,Cedar Grove Colony,SD,South Dakota,cdp,FALSE,46015,Brule
+4611060,Centerville,Centerville,SD,South Dakota,city,TRUE,46125,Turner
+4611140,Central City,Central City,SD,South Dakota,city,TRUE,46081,Lawrence
+4611220,Chamberlain,Chamberlain,SD,South Dakota,city,TRUE,46015,Brule
+4611380,Chancellor,Chancellor,SD,South Dakota,town,TRUE,46125,Turner
+4611500,Chelsea,Chelsea,SD,South Dakota,town,TRUE,46049,Faulk
+4611540,Cherry Creek,Cherry Creek,SD,South Dakota,cdp,FALSE,46137,Ziebach
+4611660,Chester,Chester,SD,South Dakota,cdp,FALSE,46079,Lake
+4612020,Claire City,Claire City,SD,South Dakota,town,TRUE,46109,Roberts
+4612100,Claremont,Claremont,SD,South Dakota,town,TRUE,46013,Brown
+4612148,Claremont Colony,Claremont Colony,SD,South Dakota,cdp,FALSE,46057,Hamlin
+4612180,Clark,Clark,SD,South Dakota,city,TRUE,46025,Clark
+4612340,Clark Colony,Clark Colony,SD,South Dakota,cdp,FALSE,46115,Spink
+4612508,Clearfield Colony,Clearfield Colony,SD,South Dakota,cdp,FALSE,46023,Charles Mix
+4612540,Clear Lake,Clear Lake,SD,South Dakota,city,TRUE,46039,Deuel
+4612640,Clear Lake,Clear Lake,SD,South Dakota,cdp,FALSE,46091,Marshall
+4613010,Cloverleaf Colony,Cloverleaf Colony,SD,South Dakota,cdp,FALSE,46097,Miner
+4613188,Collins Colony,Collins Colony,SD,South Dakota,cdp,FALSE,46025,Clark
+4613220,Colman,Colman,SD,South Dakota,city,TRUE,46101,Moody
+4613300,Colome,Colome,SD,South Dakota,city,TRUE,46123,Tripp
+4613355,Colonial Pine Hills,Colonial Pine Hills,SD,South Dakota,cdp,FALSE,46103,Pennington
+4613380,Colton,Colton,SD,South Dakota,city,TRUE,46099,Minnehaha
+4613420,Columbia,Columbia,SD,South Dakota,city,TRUE,46013,Brown
+4613700,Conde,Conde,SD,South Dakota,city,TRUE,46115,Spink
+4613840,Corn Creek,Corn Creek,SD,South Dakota,cdp,FALSE,46095,Mellette
+4613940,Corona,Corona,SD,South Dakota,town,TRUE,46109,Roberts
+4613980,Corsica,Corsica,SD,South Dakota,city,TRUE,46043,Douglas
+4614220,Cottonwood,Cottonwood,SD,South Dakota,town,TRUE,46071,Jackson
+4614320,Cow Creek,Cow Creek,SD,South Dakota,cdp,FALSE,46119,Sully
+4614580,Cresbard,Cresbard,SD,South Dakota,town,TRUE,46049,Faulk
+4614660,Crocker,Crocker,SD,South Dakota,cdp,FALSE,46025,Clark
+4614680,Crook City,Crook City,SD,South Dakota,cdp,FALSE,46081,Lawrence
+4614740,Crooks,Crooks,SD,South Dakota,city,TRUE,46099,Minnehaha
+4615140,Custer,Custer,SD,South Dakota,city,TRUE,46033,Custer
+4615256,Dakota Dunes,Dakota Dunes,SD,South Dakota,cdp,FALSE,46127,Union
+4615300,Dallas,Dallas,SD,South Dakota,town,TRUE,46053,Gregory
+4615420,Dante,Dante,SD,South Dakota,town,TRUE,46023,Charles Mix
+4615540,Davis,Davis,SD,South Dakota,town,TRUE,46125,Turner
+4615700,Deadwood,Deadwood,SD,South Dakota,city,TRUE,46081,Lawrence
+4615774,Deerfield Colony,Deerfield Colony,SD,South Dakota,cdp,FALSE,46045,Edmunds
+4615980,Dell Rapids,Dell Rapids,SD,South Dakota,city,TRUE,46099,Minnehaha
+4616060,Delmont,Delmont,SD,South Dakota,city,TRUE,46043,Douglas
+4616260,De Smet,De Smet,SD,South Dakota,city,TRUE,46077,Kingsbury
+4616620,Dimock,Dimock,SD,South Dakota,town,TRUE,46067,Hutchinson
+4616820,Doland,Doland,SD,South Dakota,city,TRUE,46115,Spink
+4616860,Dolton,Dolton,SD,South Dakota,town,TRUE,46125,Turner
+4617020,Draper,Draper,SD,South Dakota,town,TRUE,46075,Jones
+4617215,Dudley,Dudley,SD,South Dakota,cdp,FALSE,46047,Fall River
+4617420,Dupree,Dupree,SD,South Dakota,city,TRUE,46137,Ziebach
+4617620,Eagle Butte,Eagle Butte,SD,South Dakota,city,TRUE,46041,Dewey
+4618180,Eden,Eden,SD,South Dakota,town,TRUE,46091,Marshall
+4618300,Edgemont,Edgemont,SD,South Dakota,city,TRUE,46047,Fall River
+4618460,Egan,Egan,SD,South Dakota,city,TRUE,46101,Moody
+4618620,Elk Point,Elk Point,SD,South Dakota,city,TRUE,46127,Union
+4618700,Elkton,Elkton,SD,South Dakota,city,TRUE,46011,Brookings
+4619420,Emery,Emery,SD,South Dakota,city,TRUE,46061,Hanson
+4619556,Enemy Swim,Enemy Swim,SD,South Dakota,cdp,FALSE,46037,Day
+4619860,Erwin,Erwin,SD,South Dakota,town,TRUE,46077,Kingsbury
+4619980,Estelline,Estelline,SD,South Dakota,city,TRUE,46057,Hamlin
+4620060,Ethan,Ethan,SD,South Dakota,town,TRUE,46035,Davison
+4620180,Eureka,Eureka,SD,South Dakota,city,TRUE,46089,McPherson
+4620208,Evergreen Colony,Evergreen Colony,SD,South Dakota,cdp,FALSE,46049,Faulk
+4620340,Fairburn,Fairburn,SD,South Dakota,town,TRUE,46033,Custer
+4620380,Fairfax,Fairfax,SD,South Dakota,town,TRUE,46053,Gregory
+4620780,Fairview,Fairview,SD,South Dakota,town,TRUE,46083,Lincoln
+4620980,Faith,Faith,SD,South Dakota,city,TRUE,46093,Meade
+4621060,Farmer,Farmer,SD,South Dakota,town,TRUE,46061,Hanson
+4621260,Faulkton,Faulkton,SD,South Dakota,city,TRUE,46049,Faulk
+4621340,Fedora,Fedora,SD,South Dakota,cdp,FALSE,46097,Miner
+4621380,Ferney,Ferney,SD,South Dakota,cdp,FALSE,46013,Brown
+4621540,Flandreau,Flandreau,SD,South Dakota,city,TRUE,46101,Moody
+4621820,Florence,Florence,SD,South Dakota,town,TRUE,46029,Codington
+4622070,Fordham Colony,Fordham Colony,SD,South Dakota,cdp,FALSE,46025,Clark
+4622100,Forestburg,Forestburg,SD,South Dakota,cdp,FALSE,46111,Sanborn
+4622260,Fort Pierre,Fort Pierre,SD,South Dakota,city,TRUE,46117,Stanley
+4622340,Fort Thompson,Fort Thompson,SD,South Dakota,cdp,FALSE,46017,Buffalo
+4622580,Frankfort,Frankfort,SD,South Dakota,city,TRUE,46115,Spink
+4622860,Frederick,Frederick,SD,South Dakota,town,TRUE,46013,Brown
+4623020,Freeman,Freeman,SD,South Dakota,city,TRUE,46067,Hutchinson
+4623140,Fruitdale,Fruitdale,SD,South Dakota,town,TRUE,46019,Butte
+4623220,Fulton,Fulton,SD,South Dakota,town,TRUE,46061,Hanson
+4623421,Gann Valley,Gann Valley,SD,South Dakota,cdp,FALSE,46017,Buffalo
+4623460,Garden City,Garden City,SD,South Dakota,town,TRUE,46025,Clark
+4623820,Garretson,Garretson,SD,South Dakota,city,TRUE,46099,Minnehaha
+4623860,Gary,Gary,SD,South Dakota,city,TRUE,46039,Deuel
+4623900,Gayville,Gayville,SD,South Dakota,town,TRUE,46135,Yankton
+4623980,Geddes,Geddes,SD,South Dakota,city,TRUE,46023,Charles Mix
+4624260,Gettysburg,Gettysburg,SD,South Dakota,city,TRUE,46107,Potter
+4624540,Glendale Colony,Glendale Colony,SD,South Dakota,cdp,FALSE,46115,Spink
+4624620,Glenham,Glenham,SD,South Dakota,town,TRUE,46129,Walworth
+4624760,Golden View Colony,Golden View Colony,SD,South Dakota,cdp,FALSE,46087,McCook
+4624820,Goodwin,Goodwin,SD,South Dakota,town,TRUE,46039,Deuel
+4625020,Graceville Colony,Graceville Colony,SD,South Dakota,cdp,FALSE,46079,Lake
+4625741,Grassland Colony,Grassland Colony,SD,South Dakota,cdp,FALSE,46089,McPherson
+4625743,Grass Ranch Colony,Grass Ranch Colony,SD,South Dakota,cdp,FALSE,46015,Brule
+4625900,Green Grass,Green Grass,SD,South Dakota,cdp,FALSE,46041,Dewey
+4626035,Green Valley,Green Valley,SD,South Dakota,cdp,FALSE,46103,Pennington
+4626150,Greenwood Colony,Greenwood Colony,SD,South Dakota,cdp,FALSE,46043,Douglas
+4626180,Gregory,Gregory,SD,South Dakota,city,TRUE,46053,Gregory
+4626220,Grenville,Grenville,SD,South Dakota,town,TRUE,46037,Day
+4626340,Groton,Groton,SD,South Dakota,city,TRUE,46013,Brown
+4626660,Hamill,Hamill,SD,South Dakota,cdp,FALSE,46123,Tripp
+4627260,Harrisburg,Harrisburg,SD,South Dakota,city,TRUE,46083,Lincoln
+4627300,Harrison,Harrison,SD,South Dakota,cdp,FALSE,46043,Douglas
+4627420,Harrold,Harrold,SD,South Dakota,town,TRUE,46065,Hughes
+4627540,Hartford,Hartford,SD,South Dakota,city,TRUE,46099,Minnehaha
+4627820,Hayti,Hayti,SD,South Dakota,town,TRUE,46057,Hamlin
+4627940,Hazel,Hazel,SD,South Dakota,town,TRUE,46057,Hamlin
+4627980,Hecla,Hecla,SD,South Dakota,city,TRUE,46013,Brown
+4628140,Henry,Henry,SD,South Dakota,town,TRUE,46029,Codington
+4628300,Hermosa,Hermosa,SD,South Dakota,town,TRUE,46033,Custer
+4628340,Herreid,Herreid,SD,South Dakota,city,TRUE,46021,Campbell
+4628420,Herrick,Herrick,SD,South Dakota,town,TRUE,46053,Gregory
+4628460,Hetland,Hetland,SD,South Dakota,town,TRUE,46077,Kingsbury
+4628980,Highmore,Highmore,SD,South Dakota,city,TRUE,46069,Hyde
+4629100,Hill City,Hill City,SD,South Dakota,city,TRUE,46103,Pennington
+4629116,Hillcrest Colony,Hillcrest Colony,SD,South Dakota,cdp,FALSE,46025,Clark
+4629300,Hillside Colony,Hillside Colony,SD,South Dakota,cdp,FALSE,46115,Spink
+4629340,Hillsview,Hillsview,SD,South Dakota,town,TRUE,46089,McPherson
+4629500,Hitchcock,Hitchcock,SD,South Dakota,town,TRUE,46005,Beadle
+4630056,Horse Creek,Horse Creek,SD,South Dakota,cdp,FALSE,46095,Mellette
+4630140,Hosmer,Hosmer,SD,South Dakota,city,TRUE,46045,Edmunds
+4630220,Hot Springs,Hot Springs,SD,South Dakota,city,TRUE,46047,Fall River
+4630300,Hoven,Hoven,SD,South Dakota,town,TRUE,46107,Potter
+4630460,Howard,Howard,SD,South Dakota,city,TRUE,46097,Miner
+4630740,Hudson,Hudson,SD,South Dakota,town,TRUE,46083,Lincoln
+4630900,Humboldt,Humboldt,SD,South Dakota,town,TRUE,46099,Minnehaha
+4630980,Hurley,Hurley,SD,South Dakota,city,TRUE,46125,Turner
+4631060,Huron,Huron,SD,South Dakota,city,TRUE,46005,Beadle
+4631140,Huron Colony,Huron Colony,SD,South Dakota,cdp,FALSE,46005,Beadle
+4631196,Hutterville Colony,Hutterville Colony,SD,South Dakota,cdp,FALSE,46013,Brown
+4631220,Ideal,Ideal,SD,South Dakota,cdp,FALSE,46123,Tripp
+4631620,Interior,Interior,SD,South Dakota,town,TRUE,46071,Jackson
+4631860,Ipswich,Ipswich,SD,South Dakota,city,TRUE,46045,Edmunds
+4631940,Irene,Irene,SD,South Dakota,city,TRUE,46125,Turner
+4632020,Iroquois,Iroquois,SD,South Dakota,city,TRUE,46077,Kingsbury
+4632140,Isabel,Isabel,SD,South Dakota,town,TRUE,46041,Dewey
+4632388,Jamesville Colony,Jamesville Colony,SD,South Dakota,cdp,FALSE,46135,Yankton
+4632460,Java,Java,SD,South Dakota,town,TRUE,46129,Walworth
+4632700,Jefferson,Jefferson,SD,South Dakota,city,TRUE,46127,Union
+4632820,Johnson Siding,Johnson Siding,SD,South Dakota,cdp,FALSE,46103,Pennington
+4633180,Kadoka,Kadoka,SD,South Dakota,city,TRUE,46071,Jackson
+4633380,Kaylor,Kaylor,SD,South Dakota,cdp,FALSE,46067,Hutchinson
+4633540,Kenel,Kenel,SD,South Dakota,cdp,FALSE,46031,Corson
+4633580,Kennebec,Kennebec,SD,South Dakota,town,TRUE,46085,Lyman
+4633820,Keystone,Keystone,SD,South Dakota,town,TRUE,46103,Pennington
+4633900,Kidder,Kidder,SD,South Dakota,cdp,FALSE,46091,Marshall
+4633980,Kimball,Kimball,SD,South Dakota,city,TRUE,46015,Brule
+4634340,Kranzburg,Kranzburg,SD,South Dakota,town,TRUE,46029,Codington
+4634460,Kyle,Kyle,SD,South Dakota,cdp,FALSE,46102,Oglala Lakota
+4634540,La Bolt,La Bolt,SD,South Dakota,town,TRUE,46051,Grant
+4635100,Lake Andes,Lake Andes,SD,South Dakota,city,TRUE,46023,Charles Mix
+4635220,Lake City,Lake City,SD,South Dakota,town,TRUE,46091,Marshall
+4635430,Lake Madison,Lake Madison,SD,South Dakota,cdp,FALSE,46079,Lake
+4635460,Lake Norden,Lake Norden,SD,South Dakota,city,TRUE,46057,Hamlin
+4635480,Lake Poinsett,Lake Poinsett,SD,South Dakota,cdp,FALSE,46057,Hamlin
+4635500,Lake Preston,Lake Preston,SD,South Dakota,city,TRUE,46077,Kingsbury
+4635671,Lakeview Colony,Lakeview Colony,SD,South Dakota,cdp,FALSE,46023,Charles Mix
+4635780,Lane,Lane,SD,South Dakota,town,TRUE,46073,Jerauld
+4635820,Langford,Langford,SD,South Dakota,town,TRUE,46091,Marshall
+4635900,Lantry,Lantry,SD,South Dakota,cdp,FALSE,46041,Dewey
+4635940,La Plant,La Plant,SD,South Dakota,cdp,FALSE,46041,Dewey
+4636220,Lead,Lead,SD,South Dakota,city,TRUE,46081,Lawrence
+4636260,Lebanon,Lebanon,SD,South Dakota,town,TRUE,46107,Potter
+4636340,Lemmon,Lemmon,SD,South Dakota,city,TRUE,46105,Perkins
+4636380,Lennox,Lennox,SD,South Dakota,city,TRUE,46083,Lincoln
+4636460,Leola,Leola,SD,South Dakota,city,TRUE,46089,McPherson
+4636540,Lesterville,Lesterville,SD,South Dakota,town,TRUE,46135,Yankton
+4636620,Letcher,Letcher,SD,South Dakota,town,TRUE,46111,Sanborn
+4637900,Little Eagle,Little Eagle,SD,South Dakota,cdp,FALSE,46031,Corson
+4638760,Long Hollow,Long Hollow,SD,South Dakota,cdp,FALSE,46109,Roberts
+4638860,Long Lake,Long Lake,SD,South Dakota,town,TRUE,46089,McPherson
+4638900,Long Lake Colony,Long Lake Colony,SD,South Dakota,cdp,FALSE,46089,McPherson
+4639020,Loomis,Loomis,SD,South Dakota,cdp,FALSE,46035,Davison
+4639180,Lower Brule,Lower Brule,SD,South Dakota,cdp,FALSE,46085,Lyman
+4639260,Lowry,Lowry,SD,South Dakota,town,TRUE,46129,Walworth
+4639740,Lyons,Lyons,SD,South Dakota,cdp,FALSE,46099,Minnehaha
+4639940,McIntosh,McIntosh,SD,South Dakota,city,TRUE,46031,Corson
+4640020,McLaughlin,McLaughlin,SD,South Dakota,city,TRUE,46031,Corson
+4640220,Madison,Madison,SD,South Dakota,city,TRUE,46079,Lake
+4640550,Manderson-White Horse Creek,Manderson-White Horse Creek,SD,South Dakota,cdp,FALSE,46102,Oglala Lakota
+4640580,Mansfield,Mansfield,SD,South Dakota,cdp,FALSE,46013,Brown
+4640860,Marion,Marion,SD,South Dakota,city,TRUE,46125,Turner
+4641100,Martin,Martin,SD,South Dakota,city,TRUE,46007,Bennett
+4641180,Marty,Marty,SD,South Dakota,cdp,FALSE,46023,Charles Mix
+4641220,Marvin,Marvin,SD,South Dakota,town,TRUE,46051,Grant
+4641398,Maverick Junction,Maverick Junction,SD,South Dakota,cdp,FALSE,46047,Fall River
+4641420,Maxwell Colony,Maxwell Colony,SD,South Dakota,cdp,FALSE,46067,Hutchinson
+4641548,Mayfield Colony,Mayfield Colony,SD,South Dakota,cdp,FALSE,46025,Clark
+4641680,Meadow View Addition,Meadow View Addition,SD,South Dakota,cdp,FALSE,46099,Minnehaha
+4641700,Meckling,Meckling,SD,South Dakota,cdp,FALSE,46027,Clay
+4641860,Mellette,Mellette,SD,South Dakota,city,TRUE,46115,Spink
+4641980,Menno,Menno,SD,South Dakota,city,TRUE,46067,Hutchinson
+4642140,Midland,Midland,SD,South Dakota,town,TRUE,46055,Haakon
+4642260,Milbank,Milbank,SD,South Dakota,city,TRUE,46051,Grant
+4642440,Millbrook Colony,Millbrook Colony,SD,South Dakota,cdp,FALSE,46061,Hanson
+4642460,Miller,Miller,SD,South Dakota,city,TRUE,46059,Hand
+4642579,Millerdale Colony,Millerdale Colony,SD,South Dakota,cdp,FALSE,46059,Hand
+4642620,Milltown,Milltown,SD,South Dakota,cdp,FALSE,46067,Hutchinson
+4642700,Mina,Mina,SD,South Dakota,cdp,FALSE,46045,Edmunds
+4642940,Mission,Mission,SD,South Dakota,city,TRUE,46121,Todd
+4642980,Mission Hill,Mission Hill,SD,South Dakota,town,TRUE,46135,Yankton
+4643100,Mitchell,Mitchell,SD,South Dakota,city,TRUE,46035,Davison
+4643180,Mobridge,Mobridge,SD,South Dakota,city,TRUE,46129,Walworth
+4643380,Monroe,Monroe,SD,South Dakota,town,TRUE,46125,Turner
+4643500,Montrose,Montrose,SD,South Dakota,city,TRUE,46087,McCook
+4643780,Morningside,Morningside,SD,South Dakota,cdp,FALSE,46005,Beadle
+4643860,Morristown,Morristown,SD,South Dakota,town,TRUE,46031,Corson
+4644020,Mound City,Mound City,SD,South Dakota,town,TRUE,46021,Campbell
+4644032,Mountain Plains,Mountain Plains,SD,South Dakota,cdp,FALSE,46081,Lawrence
+4644100,Mount Vernon,Mount Vernon,SD,South Dakota,city,TRUE,46035,Davison
+4644260,Murdo,Murdo,SD,South Dakota,city,TRUE,46075,Jones
+4644620,Naples,Naples,SD,South Dakota,town,TRUE,46025,Clark
+4644800,Newdale Colony,Newdale Colony,SD,South Dakota,cdp,FALSE,46011,Brookings
+4644820,New Effington,New Effington,SD,South Dakota,town,TRUE,46109,Roberts
+4644860,Newell,Newell,SD,South Dakota,city,TRUE,46019,Butte
+4644900,New Elm Spring Colony,New Elm Spring Colony,SD,South Dakota,cdp,FALSE,46067,Hutchinson
+4644940,New Holland,New Holland,SD,South Dakota,cdp,FALSE,46043,Douglas
+4645024,Newport Colony,Newport Colony,SD,South Dakota,cdp,FALSE,46091,Marshall
+4645060,New Underwood,New Underwood,SD,South Dakota,city,TRUE,46103,Pennington
+4645100,New Witten,New Witten,SD,South Dakota,town,TRUE,46123,Tripp
+4645180,Nisland,Nisland,SD,South Dakota,town,TRUE,46019,Butte
+4645390,Norfeld Colony,Norfeld Colony,SD,South Dakota,cdp,FALSE,46011,Brookings
+4645420,Norris,Norris,SD,South Dakota,cdp,FALSE,46095,Mellette
+4645548,North Eagle Butte,North Eagle Butte,SD,South Dakota,cdp,FALSE,46041,Dewey
+4645700,North Sioux City,North Sioux City,SD,South Dakota,city,TRUE,46127,Union
+4645715,North Spearfish,North Spearfish,SD,South Dakota,cdp,FALSE,46081,Lawrence
+4645740,Northville,Northville,SD,South Dakota,town,TRUE,46115,Spink
+4646060,Nunda,Nunda,SD,South Dakota,town,TRUE,46079,Lake
+4646180,Oacoma,Oacoma,SD,South Dakota,town,TRUE,46085,Lyman
+4646240,Oahe Acres,Oahe Acres,SD,South Dakota,cdp,FALSE,46065,Hughes
+4646388,Oak Lane Colony,Oak Lane Colony,SD,South Dakota,cdp,FALSE,46061,Hanson
+4646500,Oelrichs,Oelrichs,SD,South Dakota,town,TRUE,46047,Fall River
+4646540,Oglala,Oglala,SD,South Dakota,cdp,FALSE,46102,Oglala Lakota
+4646620,Okaton,Okaton,SD,South Dakota,cdp,FALSE,46075,Jones
+4646660,Okreek,Okreek,SD,South Dakota,cdp,FALSE,46121,Todd
+4646700,Ola,Ola,SD,South Dakota,cdp,FALSE,46015,Brule
+4646770,Old Elm Spring Colony,Old Elm Spring Colony,SD,South Dakota,cdp,FALSE,46067,Hutchinson
+4646780,Oldham,Oldham,SD,South Dakota,city,TRUE,46077,Kingsbury
+4646900,Olivet,Olivet,SD,South Dakota,town,TRUE,46067,Hutchinson
+4646980,Onaka,Onaka,SD,South Dakota,town,TRUE,46049,Faulk
+4647180,Onida,Onida,SD,South Dakota,city,TRUE,46119,Sully
+4647340,Oral,Oral,SD,South Dakota,cdp,FALSE,46047,Fall River
+4647460,Orient,Orient,SD,South Dakota,town,TRUE,46049,Faulk
+4647588,Orland Colony,Orland Colony,SD,South Dakota,cdp,FALSE,46087,McCook
+4647660,Ortley,Ortley,SD,South Dakota,town,TRUE,46109,Roberts
+4648380,Parker,Parker,SD,South Dakota,city,TRUE,46125,Turner
+4648460,Parkston,Parkston,SD,South Dakota,city,TRUE,46067,Hutchinson
+4648500,Parmelee,Parmelee,SD,South Dakota,cdp,FALSE,46121,Todd
+4648820,Pearl Creek Colony,Pearl Creek Colony,SD,South Dakota,cdp,FALSE,46005,Beadle
+4648940,Peever,Peever,SD,South Dakota,town,TRUE,46109,Roberts
+4648948,Peever Flats,Peever Flats,SD,South Dakota,cdp,FALSE,46109,Roberts
+4649028,Pembrook Colony,Pembrook Colony,SD,South Dakota,cdp,FALSE,46045,Edmunds
+4649300,Philip,Philip,SD,South Dakota,city,TRUE,46055,Haakon
+4649460,Pickstown,Pickstown,SD,South Dakota,town,TRUE,46023,Charles Mix
+4649500,Piedmont,Piedmont,SD,South Dakota,city,TRUE,46093,Meade
+4649540,Pierpont,Pierpont,SD,South Dakota,town,TRUE,46037,Day
+4649600,Pierre,Pierre,SD,South Dakota,city,TRUE,46065,Hughes
+4649640,Pine Lakes Addition,Pine Lakes Addition,SD,South Dakota,cdp,FALSE,46099,Minnehaha
+4649660,Pine Ridge,Pine Ridge,SD,South Dakota,cdp,FALSE,46102,Oglala Lakota
+4649980,Plainview Colony,Plainview Colony,SD,South Dakota,cdp,FALSE,46045,Edmunds
+4650020,Plankinton,Plankinton,SD,South Dakota,city,TRUE,46003,Aurora
+4650260,Platte,Platte,SD,South Dakota,city,TRUE,46023,Charles Mix
+4650310,Platte Colony,Platte Colony,SD,South Dakota,cdp,FALSE,46023,Charles Mix
+4650988,Pleasant Valley Colony,Pleasant Valley Colony,SD,South Dakota,cdp,FALSE,46101,Moody
+4651220,Poinsett Colony,Poinsett Colony,SD,South Dakota,cdp,FALSE,46057,Hamlin
+4651260,Pollock,Pollock,SD,South Dakota,town,TRUE,46021,Campbell
+4651340,Porcupine,Porcupine,SD,South Dakota,cdp,FALSE,46102,Oglala Lakota
+4651660,Prairie City,Prairie City,SD,South Dakota,cdp,FALSE,46105,Perkins
+4651724,Prairiewood Village,Prairiewood Village,SD,South Dakota,cdp,FALSE,46013,Brown
+4651820,Presho,Presho,SD,South Dakota,city,TRUE,46085,Lyman
+4651940,Pringle,Pringle,SD,South Dakota,town,TRUE,46033,Custer
+4652140,Provo,Provo,SD,South Dakota,cdp,FALSE,46047,Fall River
+4652220,Pukwana,Pukwana,SD,South Dakota,town,TRUE,46015,Brule
+4652500,Quinn,Quinn,SD,South Dakota,town,TRUE,46103,Pennington
+4652860,Ramona,Ramona,SD,South Dakota,town,TRUE,46079,Lake
+4652980,Rapid City,Rapid City,SD,South Dakota,city,TRUE,46103,Pennington
+4653007,Rapid Valley,Rapid Valley,SD,South Dakota,cdp,FALSE,46103,Pennington
+4653220,Ravinia,Ravinia,SD,South Dakota,town,TRUE,46023,Charles Mix
+4653260,Raymond,Raymond,SD,South Dakota,town,TRUE,46025,Clark
+4653460,Redfield,Redfield,SD,South Dakota,city,TRUE,46115,Spink
+4653940,Ree Heights,Ree Heights,SD,South Dakota,town,TRUE,46059,Hand
+4654020,Reliance,Reliance,SD,South Dakota,town,TRUE,46085,Lyman
+4654145,Renner Corner,Renner Corner,SD,South Dakota,cdp,FALSE,46099,Minnehaha
+4654220,Revillo,Revillo,SD,South Dakota,town,TRUE,46051,Grant
+4654750,Richland,Richland,SD,South Dakota,cdp,FALSE,46127,Union
+4655220,Riverside Colony,Riverside Colony,SD,South Dakota,cdp,FALSE,46005,Beadle
+4655540,Rockham,Rockham,SD,South Dakota,town,TRUE,46049,Faulk
+4655620,Rockport Colony,Rockport Colony,SD,South Dakota,cdp,FALSE,46061,Hanson
+4655684,Rolland Colony,Rolland Colony,SD,South Dakota,cdp,FALSE,46011,Brookings
+4655820,Roscoe,Roscoe,SD,South Dakota,city,TRUE,46045,Edmunds
+4655940,Rosebud,Rosebud,SD,South Dakota,cdp,FALSE,46121,Todd
+4656140,Rosedale Colony,Rosedale Colony,SD,South Dakota,cdp,FALSE,46061,Hanson
+4656340,Rosholt,Rosholt,SD,South Dakota,town,TRUE,46109,Roberts
+4656380,Roslyn,Roslyn,SD,South Dakota,town,TRUE,46037,Day
+4656420,Roswell,Roswell,SD,South Dakota,cdp,FALSE,46097,Miner
+4656580,Rowena,Rowena,SD,South Dakota,cdp,FALSE,46099,Minnehaha
+4656820,Running Water,Running Water,SD,South Dakota,cdp,FALSE,46009,Bon Homme
+4656964,Rustic Acres Colony,Rustic Acres Colony,SD,South Dakota,cdp,FALSE,46079,Lake
+4657060,St. Charles,St. Charles,SD,South Dakota,cdp,FALSE,46053,Gregory
+4657140,St. Francis,St. Francis,SD,South Dakota,town,TRUE,46121,Todd
+4657180,St. Lawrence,St. Lawrence,SD,South Dakota,town,TRUE,46059,Hand
+4657260,St. Onge,St. Onge,SD,South Dakota,cdp,FALSE,46081,Lawrence
+4657340,Salem,Salem,SD,South Dakota,city,TRUE,46087,McCook
+4657940,Scotland,Scotland,SD,South Dakota,city,TRUE,46009,Bon Homme
+4658140,Selby,Selby,SD,South Dakota,city,TRUE,46129,Walworth
+4658180,Seneca,Seneca,SD,South Dakota,town,TRUE,46049,Faulk
+4658310,Shamrock Colony,Shamrock Colony,SD,South Dakota,cdp,FALSE,46005,Beadle
+4658332,Shannon Colony,Shannon Colony,SD,South Dakota,cdp,FALSE,46097,Miner
+4658580,Sherman,Sherman,SD,South Dakota,town,TRUE,46099,Minnehaha
+4658590,Shindler,Shindler,SD,South Dakota,cdp,FALSE,46083,Lincoln
+4658680,Sicangu Village,Sicangu Village,SD,South Dakota,cdp,FALSE,46121,Todd
+4658868,Silver Lake Colony,Silver Lake Colony,SD,South Dakota,cdp,FALSE,46025,Clark
+4658900,Sinai,Sinai,SD,South Dakota,town,TRUE,46011,Brookings
+4659020,Sioux Falls,Sioux Falls,SD,South Dakota,city,TRUE,46099,Minnehaha
+4659260,Sisseton,Sisseton,SD,South Dakota,city,TRUE,46109,Roberts
+4659620,Smithwick,Smithwick,SD,South Dakota,cdp,FALSE,46047,Fall River
+4659700,Soldier Creek,Soldier Creek,SD,South Dakota,cdp,FALSE,46121,Todd
+4659940,South Shore,South Shore,SD,South Dakota,town,TRUE,46029,Codington
+4660020,Spearfish,Spearfish,SD,South Dakota,city,TRUE,46081,Lawrence
+4660060,Spencer,Spencer,SD,South Dakota,city,TRUE,46087,McCook
+4660180,Spink Colony,Spink Colony,SD,South Dakota,cdp,FALSE,46115,Spink
+4660500,Spring Creek,Spring Creek,SD,South Dakota,cdp,FALSE,46121,Todd
+4660540,Spring Creek Colony,Spring Creek Colony,SD,South Dakota,cdp,FALSE,46089,McPherson
+4660660,Springfield,Springfield,SD,South Dakota,city,TRUE,46009,Bon Homme
+4660958,Spring Lake Colony,Spring Lake Colony,SD,South Dakota,cdp,FALSE,46077,Kingsbury
+4661180,Spring Valley Colony,Spring Valley Colony,SD,South Dakota,cdp,FALSE,46073,Jerauld
+4661580,Stephan,Stephan,SD,South Dakota,cdp,FALSE,46069,Hyde
+4661700,Stickney,Stickney,SD,South Dakota,town,TRUE,46003,Aurora
+4661740,Stockholm,Stockholm,SD,South Dakota,town,TRUE,46051,Grant
+4661940,Storla,Storla,SD,South Dakota,cdp,FALSE,46003,Aurora
+4661980,Strandburg,Strandburg,SD,South Dakota,town,TRUE,46051,Grant
+4662020,Stratford,Stratford,SD,South Dakota,town,TRUE,46013,Brown
+4662100,Sturgis,Sturgis,SD,South Dakota,city,TRUE,46093,Meade
+4662155,Summerset,Summerset,SD,South Dakota,city,TRUE,46093,Meade
+4662220,Summit,Summit,SD,South Dakota,town,TRUE,46109,Roberts
+4662434,Sunset Colony,Sunset Colony,SD,South Dakota,cdp,FALSE,46091,Marshall
+4662716,Swift Bird,Swift Bird,SD,South Dakota,cdp,FALSE,46041,Dewey
+4662820,Tabor,Tabor,SD,South Dakota,town,TRUE,46009,Bon Homme
+4663100,Tea,Tea,SD,South Dakota,city,TRUE,46083,Lincoln
+4663452,Thunderbird Colony,Thunderbird Colony,SD,South Dakota,cdp,FALSE,46049,Faulk
+4663620,Timber Lake,Timber Lake,SD,South Dakota,city,TRUE,46041,Dewey
+4663700,Tolstoy,Tolstoy,SD,South Dakota,town,TRUE,46107,Potter
+4663740,Toronto,Toronto,SD,South Dakota,town,TRUE,46039,Deuel
+4663940,Trent,Trent,SD,South Dakota,town,TRUE,46101,Moody
+4664020,Tripp,Tripp,SD,South Dakota,city,TRUE,46067,Hutchinson
+4664260,Tschetter Colony,Tschetter Colony,SD,South Dakota,cdp,FALSE,46067,Hutchinson
+4664300,Tulare,Tulare,SD,South Dakota,town,TRUE,46115,Spink
+4664540,Turton,Turton,SD,South Dakota,town,TRUE,46115,Spink
+4664700,Twin Brooks,Twin Brooks,SD,South Dakota,town,TRUE,46051,Grant
+4664840,Two Strike,Two Strike,SD,South Dakota,cdp,FALSE,46121,Todd
+4664860,Tyndall,Tyndall,SD,South Dakota,city,TRUE,46009,Bon Homme
+4665628,Upland Colony,Upland Colony,SD,South Dakota,cdp,FALSE,46111,Sanborn
+4665780,Utica,Utica,SD,South Dakota,town,TRUE,46135,Yankton
+4665900,Vale,Vale,SD,South Dakota,cdp,FALSE,46019,Butte
+4666260,Valley Springs,Valley Springs,SD,South Dakota,city,TRUE,46099,Minnehaha
+4666540,Veblen,Veblen,SD,South Dakota,city,TRUE,46091,Marshall
+4666660,Verdon,Verdon,SD,South Dakota,town,TRUE,46013,Brown
+4666700,Vermillion,Vermillion,SD,South Dakota,city,TRUE,46027,Clay
+4667020,Viborg,Viborg,SD,South Dakota,city,TRUE,46125,Turner
+4667220,Vienna,Vienna,SD,South Dakota,town,TRUE,46025,Clark
+4667340,Vilas,Vilas,SD,South Dakota,town,TRUE,46097,Miner
+4667500,Virgil,Virgil,SD,South Dakota,town,TRUE,46005,Beadle
+4667620,Vivian,Vivian,SD,South Dakota,cdp,FALSE,46085,Lyman
+4667700,Volga,Volga,SD,South Dakota,city,TRUE,46011,Brookings
+4667780,Volin,Volin,SD,South Dakota,town,TRUE,46135,Yankton
+4668020,Wagner,Wagner,SD,South Dakota,city,TRUE,46023,Charles Mix
+4668100,Wakonda,Wakonda,SD,South Dakota,town,TRUE,46027,Clay
+4668140,Wakpala,Wakpala,SD,South Dakota,cdp,FALSE,46031,Corson
+4668380,Wall,Wall,SD,South Dakota,town,TRUE,46103,Pennington
+4668420,Wallace,Wallace,SD,South Dakota,town,TRUE,46029,Codington
+4668580,Wanblee,Wanblee,SD,South Dakota,cdp,FALSE,46071,Jackson
+4668660,Ward,Ward,SD,South Dakota,town,TRUE,46101,Moody
+4668740,Warner,Warner,SD,South Dakota,town,TRUE,46013,Brown
+4669140,Wasta,Wasta,SD,South Dakota,town,TRUE,46103,Pennington
+4669300,Watertown,Watertown,SD,South Dakota,city,TRUE,46029,Codington
+4669340,Waubay,Waubay,SD,South Dakota,city,TRUE,46037,Day
+4669420,Waverly,Waverly,SD,South Dakota,cdp,FALSE,46029,Codington
+4669780,Webster,Webster,SD,South Dakota,city,TRUE,46037,Day
+4670020,Wentworth,Wentworth,SD,South Dakota,village,TRUE,46079,Lake
+4670140,Wessington,Wessington,SD,South Dakota,city,TRUE,46005,Beadle
+4670220,Wessington Springs,Wessington Springs,SD,South Dakota,city,TRUE,46073,Jerauld
+4670284,West Brule,West Brule,SD,South Dakota,cdp,FALSE,46085,Lyman
+4670540,Westport,Westport,SD,South Dakota,town,TRUE,46013,Brown
+4670646,Westwood Colony,Westwood Colony,SD,South Dakota,cdp,FALSE,46091,Marshall
+4670740,Wetonka,Wetonka,SD,South Dakota,town,TRUE,46089,McPherson
+4670940,White,White,SD,South Dakota,city,TRUE,46011,Brookings
+4671140,Whitehorse,Whitehorse,SD,South Dakota,cdp,FALSE,46041,Dewey
+4671150,White Horse,White Horse,SD,South Dakota,cdp,FALSE,46121,Todd
+4671180,White Lake,White Lake,SD,South Dakota,city,TRUE,46003,Aurora
+4671340,White River,White River,SD,South Dakota,city,TRUE,46095,Mellette
+4671380,White Rock,White Rock,SD,South Dakota,town,TRUE,46109,Roberts
+4671440,White Rock Colony,White Rock Colony,SD,South Dakota,cdp,FALSE,46109,Roberts
+4671580,Whitewood,Whitewood,SD,South Dakota,city,TRUE,46081,Lawrence
+4671940,Willow Lake,Willow Lake,SD,South Dakota,city,TRUE,46025,Clark
+4671980,Wilmot,Wilmot,SD,South Dakota,city,TRUE,46109,Roberts
+4672100,Winfred,Winfred,SD,South Dakota,cdp,FALSE,46079,Lake
+4672180,Winner,Winner,SD,South Dakota,city,TRUE,46123,Tripp
+4672500,Wolf Creek Colony,Wolf Creek Colony,SD,South Dakota,cdp,FALSE,46067,Hutchinson
+4672540,Wolsey,Wolsey,SD,South Dakota,town,TRUE,46005,Beadle
+4672590,Wonderland Homes,Wonderland Homes,SD,South Dakota,cdp,FALSE,46093,Meade
+4672620,Wood,Wood,SD,South Dakota,town,TRUE,46095,Mellette
+4672700,Woonsocket,Woonsocket,SD,South Dakota,city,TRUE,46111,Sanborn
+4672820,Worthing,Worthing,SD,South Dakota,city,TRUE,46083,Lincoln
+4672900,Wounded Knee,Wounded Knee,SD,South Dakota,cdp,FALSE,46102,Oglala Lakota
+4673020,Yale,Yale,SD,South Dakota,town,TRUE,46005,Beadle
+4673060,Yankton,Yankton,SD,South Dakota,city,TRUE,46135,Yankton
+4600302740,Aurora,Aurora,SD,South Dakota,township,FALSE,46003,Aurora
+4600304300,Belford,Belford,SD,South Dakota,township,FALSE,46003,Aurora
+4600307260,Bristol,Bristol,SD,South Dakota,township,FALSE,46003,Aurora
+4600310900,Center,Center,SD,South Dakota,township,FALSE,46003,Aurora
+4600313820,Cooper,Cooper,SD,South Dakota,township,FALSE,46003,Aurora
+4600314960,Crystal Lake,Crystal Lake,SD,South Dakota,township,FALSE,46003,Aurora
+4600317180,Dudley,Dudley,SD,South Dakota,township,FALSE,46003,Aurora
+4600320100,Eureka,Eureka,SD,South Dakota,township,FALSE,46003,Aurora
+4600321420,Firesteel,Firesteel,SD,South Dakota,township,FALSE,46003,Aurora
+4600323300,Gales,Gales,SD,South Dakota,township,FALSE,46003,Aurora
+4600330020,Hopper,Hopper,SD,South Dakota,township,FALSE,46003,Aurora
+4600334780,Lake,Lake,SD,South Dakota,township,FALSE,46003,Aurora
+4600348180,Palatine,Palatine,SD,South Dakota,township,FALSE,46003,Aurora
+4600348660,Patten,Patten,SD,South Dakota,township,FALSE,46003,Aurora
+4600350060,Plankinton,Plankinton,SD,South Dakota,township,FALSE,46003,Aurora
+4600350620,Pleasant Lake,Pleasant Lake,SD,South Dakota,township,FALSE,46003,Aurora
+4600350700,Pleasant Valley,Pleasant Valley,SD,South Dakota,township,FALSE,46003,Aurora
+4600364220,Truro,Truro,SD,South Dakota,township,FALSE,46003,Aurora
+4600368900,Washington,Washington,SD,South Dakota,township,FALSE,46003,Aurora
+4600371220,White Lake,White Lake,SD,South Dakota,township,FALSE,46003,Aurora
+4600500860,Allen,Allen,SD,South Dakota,township,FALSE,46005,Beadle
+4600501300,Altoona,Altoona,SD,South Dakota,township,FALSE,46005,Beadle
+4600503500,Banner,Banner,SD,South Dakota,township,FALSE,46005,Beadle
+4600503700,Barrett,Barrett,SD,South Dakota,township,FALSE,46005,Beadle
+4600504460,Belle Prairie,Belle Prairie,SD,South Dakota,township,FALSE,46005,Beadle
+4600506380,Bonilla,Bonilla,SD,South Dakota,township,FALSE,46005,Beadle
+4600507460,Broadland,Broadland,SD,South Dakota,township,FALSE,46005,Beadle
+4600508780,Burr Oak,Burr Oak,SD,South Dakota,township,FALSE,46005,Beadle
+4600509980,Carlyle,Carlyle,SD,South Dakota,township,FALSE,46005,Beadle
+4600510660,Cavour,Cavour,SD,South Dakota,township,FALSE,46005,Beadle
+4600512900,Clifton,Clifton,SD,South Dakota,township,FALSE,46005,Beadle
+4600513060,Clyde,Clyde,SD,South Dakota,township,FALSE,46005,Beadle
+4600515060,Custer,Custer,SD,South Dakota,township,FALSE,46005,Beadle
+4600515740,Dearborn,Dearborn,SD,South Dakota,township,FALSE,46005,Beadle
+4600520460,Fairfield,Fairfield,SD,South Dakota,township,FALSE,46005,Beadle
+4600522380,Foster,Foster,SD,South Dakota,township,FALSE,46005,Beadle
+4600525580,Grant,Grant,SD,South Dakota,township,FALSE,46005,Beadle
+4600527660,Hartland,Hartland,SD,South Dakota,township,FALSE,46005,Beadle
+4600531780,Iowa,Iowa,SD,South Dakota,township,FALSE,46005,Beadle
+4600533500,Kellogg,Kellogg,SD,South Dakota,township,FALSE,46005,Beadle
+4600535140,Lake Byron,Lake Byron,SD,South Dakota,township,FALSE,46005,Beadle
+4600536740,Liberty,Liberty,SD,South Dakota,township,FALSE,46005,Beadle
+4600538180,Logan,Logan,SD,South Dakota,township,FALSE,46005,Beadle
+4600542340,Milford,Milford,SD,South Dakota,township,FALSE,46005,Beadle
+4600544500,Nance,Nance,SD,South Dakota,township,FALSE,46005,Beadle
+4600548780,Pearl Creek,Pearl Creek,SD,South Dakota,township,FALSE,46005,Beadle
+4600551020,Pleasant View,Pleasant View,SD,South Dakota,township,FALSE,46005,Beadle
+4600554420,Richland,Richland,SD,South Dakota,township,FALSE,46005,Beadle
+4600557500,Sand Creek,Sand Creek,SD,South Dakota,township,FALSE,46005,Beadle
+4600563300,Theresa,Theresa,SD,South Dakota,township,FALSE,46005,Beadle
+4600565980,Valley,Valley,SD,South Dakota,township,FALSE,46005,Beadle
+4600566860,Vernon,Vernon,SD,South Dakota,township,FALSE,46005,Beadle
+4600570180,Wessington,Wessington,SD,South Dakota,township,FALSE,46005,Beadle
+4600571460,Whiteside,Whiteside,SD,South Dakota,township,FALSE,46005,Beadle
+4600572580,Wolsey,Wolsey,SD,South Dakota,township,FALSE,46005,Beadle
+4601100380,Afton,Afton,SD,South Dakota,township,FALSE,46011,Brookings
+4601101260,Alton,Alton,SD,South Dakota,township,FALSE,46011,Brookings
+4601102100,Argo,Argo,SD,South Dakota,township,FALSE,46011,Brookings
+4601102820,Aurora,Aurora,SD,South Dakota,township,FALSE,46011,Brookings
+4601103460,Bangor,Bangor,SD,South Dakota,township,FALSE,46011,Brookings
+4601107620,Brookings,Brookings,SD,South Dakota,township,FALSE,46011,Brookings
+4601118740,Elkton,Elkton,SD,South Dakota,township,FALSE,46011,Brookings
+4601120140,Eureka,Eureka,SD,South Dakota,township,FALSE,46011,Brookings
+4601135380,Lake Hendricks,Lake Hendricks,SD,South Dakota,township,FALSE,46011,Brookings
+4601135580,Lake Sinai,Lake Sinai,SD,South Dakota,township,FALSE,46011,Brookings
+4601135620,Laketon,Laketon,SD,South Dakota,township,FALSE,46011,Brookings
+4601141780,Medary,Medary,SD,South Dakota,township,FALSE,46011,Brookings
+4601146340,Oak Lake,Oak Lake,SD,South Dakota,township,FALSE,46011,Brookings
+4601146440,Oakwood,Oakwood,SD,South Dakota,township,FALSE,46011,Brookings
+4601147860,Oslo,Oslo,SD,South Dakota,township,FALSE,46011,Brookings
+4601148540,Parnell,Parnell,SD,South Dakota,township,FALSE,46011,Brookings
+4601151900,Preston,Preston,SD,South Dakota,township,FALSE,46011,Brookings
+4601154460,Richland,Richland,SD,South Dakota,township,FALSE,46011,Brookings
+4601158460,Sherman,Sherman,SD,South Dakota,township,FALSE,46011,Brookings
+4601161620,Sterling,Sterling,SD,South Dakota,township,FALSE,46011,Brookings
+4601163980,Trenton,Trenton,SD,South Dakota,township,FALSE,46011,Brookings
+4601167740,Volga,Volga,SD,South Dakota,township,FALSE,46011,Brookings
+4601172260,Winsor,Winsor,SD,South Dakota,township,FALSE,46011,Brookings
+4601300140,Aberdeen,Aberdeen,SD,South Dakota,township,FALSE,46013,Brown
+4601300980,Allison,Allison,SD,South Dakota,township,FALSE,46013,Brown
+4601303780,Bates,Bates,SD,South Dakota,township,FALSE,46013,Brown
+4601303940,Bath,Bath,SD,South Dakota,township,FALSE,46013,Brown
+4601306700,Brainard,Brainard,SD,South Dakota,township,FALSE,46013,Brown
+4601309180,Cambria,Cambria,SD,South Dakota,township,FALSE,46013,Brown
+4601309860,Carlisle,Carlisle,SD,South Dakota,township,FALSE,46013,Brown
+4601312140,Claremont,Claremont,SD,South Dakota,township,FALSE,46013,Brown
+4601313460,Columbia,Columbia,SD,South Dakota,township,FALSE,46013,Brown
+4601317820,East Hanson,East Hanson,SD,South Dakota,township,FALSE,46013,Brown
+4601317900,East Rondell,East Rondell,SD,South Dakota,township,FALSE,46013,Brown
+4601322820,Franklyn,Franklyn,SD,South Dakota,township,FALSE,46013,Brown
+4601322900,Frederick,Frederick,SD,South Dakota,township,FALSE,46013,Brown
+4601323500,Garden Prairie,Garden Prairie,SD,South Dakota,township,FALSE,46013,Brown
+4601323780,Garland,Garland,SD,South Dakota,township,FALSE,46013,Brown
+4601324020,Gem,Gem,SD,South Dakota,township,FALSE,46013,Brown
+4601325820,Greenfield,Greenfield,SD,South Dakota,township,FALSE,46013,Brown
+4601326380,Groton,Groton,SD,South Dakota,township,FALSE,46013,Brown
+4601328020,Hecla,Hecla,SD,South Dakota,township,FALSE,46013,Brown
+4601328100,Henry,Henry,SD,South Dakota,township,FALSE,46013,Brown
+4601328660,Highland,Highland,SD,South Dakota,township,FALSE,46013,Brown
+4601335860,Lansing,Lansing,SD,South Dakota,township,FALSE,46013,Brown
+4601336780,Liberty,Liberty,SD,South Dakota,township,FALSE,46013,Brown
+4601337260,Lincoln,Lincoln,SD,South Dakota,township,FALSE,46013,Brown
+4601342020,Mercier,Mercier,SD,South Dakota,township,FALSE,46013,Brown
+4601344980,New Hope,New Hope,SD,South Dakota,township,FALSE,46013,Brown
+4601345540,North Detroit,North Detroit,SD,South Dakota,township,FALSE,46013,Brown
+4601347100,Oneota,Oneota,SD,South Dakota,township,FALSE,46013,Brown
+4601347420,Ordway,Ordway,SD,South Dakota,township,FALSE,46013,Brown
+4601347740,Osceola,Osceola,SD,South Dakota,township,FALSE,46013,Brown
+4601348260,Palmyra,Palmyra,SD,South Dakota,township,FALSE,46013,Brown
+4601351380,Portage,Portage,SD,South Dakota,township,FALSE,46013,Brown
+4601351720,Prairiewood,Prairiewood,SD,South Dakota,township,FALSE,46013,Brown
+4601352460,Putney,Putney,SD,South Dakota,township,FALSE,46013,Brown
+4601353180,Ravinia,Ravinia,SD,South Dakota,township,FALSE,46013,Brown
+4601354500,Richland,Richland,SD,South Dakota,township,FALSE,46013,Brown
+4601354980,Riverside,Riverside,SD,South Dakota,township,FALSE,46013,Brown
+4601357660,Savo,Savo,SD,South Dakota,township,FALSE,46013,Brown
+4601358380,Shelby,Shelby,SD,South Dakota,township,FALSE,46013,Brown
+4601359840,South Detroit,South Detroit,SD,South Dakota,township,FALSE,46013,Brown
+4601368780,Warner,Warner,SD,South Dakota,township,FALSE,46013,Brown
+4601370380,West Hanson,West Hanson,SD,South Dakota,township,FALSE,46013,Brown
+4601370580,Westport,Westport,SD,South Dakota,township,FALSE,46013,Brown
+4601370620,West Rondell,West Rondell,SD,South Dakota,township,FALSE,46013,Brown
+4601501340,America,America,SD,South Dakota,township,FALSE,46015,Brule
+4601507780,Brule,Brule,SD,South Dakota,township,FALSE,46015,Brule
+4601511260,Chamberlain,Chamberlain,SD,South Dakota,township,FALSE,46015,Brule
+4601512780,Cleveland,Cleveland,SD,South Dakota,township,FALSE,46015,Brule
+4601517500,Eagle,Eagle,SD,South Dakota,township,FALSE,46015,Brule
+4601528700,Highland,Highland,SD,South Dakota,township,FALSE,46015,Brule
+4601534020,Kimball,Kimball,SD,South Dakota,township,FALSE,46015,Brule
+4601539700,Lyon,Lyon,SD,South Dakota,township,FALSE,46015,Brule
+4601546740,Ola,Ola,SD,South Dakota,township,FALSE,46015,Brule
+4601549860,Plainfield,Plainfield,SD,South Dakota,township,FALSE,46015,Brule
+4601550580,Pleasant Grove,Pleasant Grove,SD,South Dakota,township,FALSE,46015,Brule
+4601551180,Plummer,Plummer,SD,South Dakota,township,FALSE,46015,Brule
+4601552260,Pukwana,Pukwana,SD,South Dakota,township,FALSE,46015,Brule
+4601553660,Red Lake,Red Lake,SD,South Dakota,township,FALSE,46015,Brule
+4601554540,Richland,Richland,SD,South Dakota,township,FALSE,46015,Brule
+4601559540,Smith,Smith,SD,South Dakota,township,FALSE,46015,Brule
+4601563780,Torrey Lake,Torrey Lake,SD,South Dakota,township,FALSE,46015,Brule
+4601564940,Union,Union,SD,South Dakota,township,FALSE,46015,Brule
+4601568220,Waldro,Waldro,SD,South Dakota,township,FALSE,46015,Brule
+4601570500,West Point,West Point,SD,South Dakota,township,FALSE,46015,Brule
+4601571700,Wilbur,Wilbur,SD,South Dakota,township,FALSE,46015,Brule
+4601571900,Willow Lake,Willow Lake,SD,South Dakota,township,FALSE,46015,Brule
+4601719300,Elvira,Elvira,SD,South Dakota,township,FALSE,46017,Buffalo
+4601964980,Union,Union,SD,South Dakota,township,FALSE,46019,Butte
+4601965940,Vale,Vale,SD,South Dakota,township,FALSE,46019,Butte
+4602307940,Bryan,Bryan,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602311940,Choteau Creek,Choteau Creek,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602315460,Darlington,Darlington,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602322020,Forbes,Forbes,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602324900,Goose Lake,Goose Lake,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602326700,Hamilton,Hamilton,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602328740,Highland,Highland,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602330380,Howard,Howard,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602332220,Jackson,Jackson,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602333660,Kennedy,Kennedy,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602335340,Lake George,Lake George,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602336020,La Roche,La Roche,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602336100,Lawrence,Lawrence,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602338620,Lone Tree,Lone Tree,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602343580,Moore,Moore,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602349820,Plain Center,Plain Center,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602350300,Platte,Platte,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602353900,Ree,Ree,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602354340,Rhoda,Rhoda,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602356500,Rouse,Rouse,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602358740,Signal,Signal,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602368060,Wahehe,Wahehe,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602371500,White Swan,White Swan,SD,South Dakota,township,FALSE,46023,Charles Mix
+4602502500,Ash,Ash,SD,South Dakota,township,FALSE,46025,Clark
+4602505900,Blaine,Blaine,SD,South Dakota,township,FALSE,46025,Clark
+4602513180,Collins,Collins,SD,South Dakota,township,FALSE,46025,Clark
+4602514140,Cottonwood,Cottonwood,SD,South Dakota,township,FALSE,46025,Clark
+4602515500,Darlington,Darlington,SD,South Dakota,township,FALSE,46025,Clark
+4602515580,Day,Day,SD,South Dakota,township,FALSE,46025,Clark
+4602518020,Eden,Eden,SD,South Dakota,township,FALSE,46025,Clark
+4602519220,Elrod,Elrod,SD,South Dakota,township,FALSE,46025,Clark
+4602522060,Fordham,Fordham,SD,South Dakota,township,FALSE,46025,Clark
+4602522540,Foxton,Foxton,SD,South Dakota,township,FALSE,46025,Clark
+4602523540,Garfield,Garfield,SD,South Dakota,township,FALSE,46025,Clark
+4602526580,Hague,Hague,SD,South Dakota,township,FALSE,46025,Clark
+4602534820,Lake,Lake,SD,South Dakota,township,FALSE,46025,Clark
+4602537300,Lincoln,Lincoln,SD,South Dakota,township,FALSE,46025,Clark
+4602538220,Logan,Logan,SD,South Dakota,township,FALSE,46025,Clark
+4602541460,Maydell,Maydell,SD,South Dakota,township,FALSE,46025,Clark
+4602542060,Merton,Merton,SD,South Dakota,township,FALSE,46025,Clark
+4602544060,Mount Pleasant,Mount Pleasant,SD,South Dakota,township,FALSE,46025,Clark
+4602550340,Pleasant,Pleasant,SD,South Dakota,township,FALSE,46025,Clark
+4602553300,Raymond,Raymond,SD,South Dakota,township,FALSE,46025,Clark
+4602554580,Richland,Richland,SD,South Dakota,township,FALSE,46025,Clark
+4602556020,Rosedale,Rosedale,SD,South Dakota,township,FALSE,46025,Clark
+4602560980,Spring Valley,Spring Valley,SD,South Dakota,township,FALSE,46025,Clark
+4602563380,Thorp,Thorp,SD,South Dakota,township,FALSE,46025,Clark
+4602568820,Warren,Warren,SD,South Dakota,township,FALSE,46025,Clark
+4602568980,Washington,Washington,SD,South Dakota,township,FALSE,46025,Clark
+4602572660,Woodland,Woodland,SD,South Dakota,township,FALSE,46025,Clark
+4602705100,Bethel,Bethel,SD,South Dakota,township,FALSE,46027,Clay
+4602720580,Fairview,Fairview,SD,South Dakota,township,FALSE,46027,Clay
+4602723580,Garfield,Garfield,SD,South Dakota,township,FALSE,46027,Clay
+4602724660,Glenwood,Glenwood,SD,South Dakota,township,FALSE,46027,Clay
+4602741740,Meckling,Meckling,SD,South Dakota,township,FALSE,46027,Clay
+4602745860,Norway,Norway,SD,South Dakota,township,FALSE,46027,Clay
+4602750740,Pleasant Valley,Pleasant Valley,SD,South Dakota,township,FALSE,46027,Clay
+4602751580,Prairie Center,Prairie Center,SD,South Dakota,township,FALSE,46027,Clay
+4602755020,Riverside,Riverside,SD,South Dakota,township,FALSE,46027,Clay
+4602760260,Spirit Mound,Spirit Mound,SD,South Dakota,township,FALSE,46027,Clay
+4602761340,Star,Star,SD,South Dakota,township,FALSE,46027,Clay
+4602766740,Vermillion,Vermillion,SD,South Dakota,township,FALSE,46027,Clay
+4602916500,Dexter,Dexter,SD,South Dakota,township,FALSE,46029,Codington
+4602918060,Eden,Eden,SD,South Dakota,township,FALSE,46029,Codington
+4602919020,Elmira,Elmira,SD,South Dakota,township,FALSE,46029,Codington
+4602923180,Fuller,Fuller,SD,South Dakota,township,FALSE,46029,Codington
+4602924180,Germantown,Germantown,SD,South Dakota,township,FALSE,46029,Codington
+4602924980,Graceland,Graceland,SD,South Dakota,township,FALSE,46029,Codington
+4602928180,Henry,Henry,SD,South Dakota,township,FALSE,46029,Codington
+4602933300,Kampeska,Kampeska,SD,South Dakota,township,FALSE,46029,Codington
+4602934380,Kranzburg,Kranzburg,SD,South Dakota,township,FALSE,46029,Codington
+4602934860,Lake,Lake,SD,South Dakota,township,FALSE,46029,Codington
+4602936420,Leola,Leola,SD,South Dakota,township,FALSE,46029,Codington
+4602948980,Pelican,Pelican,SD,South Dakota,township,FALSE,46029,Codington
+4602949340,Phipps,Phipps,SD,South Dakota,township,FALSE,46029,Codington
+4602953100,Rauville,Rauville,SD,South Dakota,township,FALSE,46029,Codington
+4602954620,Richland,Richland,SD,South Dakota,township,FALSE,46029,Codington
+4602958420,Sheridan,Sheridan,SD,South Dakota,township,FALSE,46029,Codington
+4602969460,Waverly,Waverly,SD,South Dakota,township,FALSE,46029,Codington
+4603115100,Custer,Custer,SD,South Dakota,township,FALSE,46031,Corson
+4603150660,Pleasant Ridge,Pleasant Ridge,SD,South Dakota,township,FALSE,46031,Corson
+4603151700,Prairie View,Prairie View,SD,South Dakota,township,FALSE,46031,Corson
+4603154860,Ridgeland,Ridgeland,SD,South Dakota,township,FALSE,46031,Corson
+4603155700,Rolling Green,Rolling Green,SD,South Dakota,township,FALSE,46031,Corson
+4603168180,Wakpala,Wakpala,SD,South Dakota,township,FALSE,46031,Corson
+4603169260,Watauga,Watauga,SD,South Dakota,township,FALSE,46031,Corson
+4603503020,Badger,Badger,SD,South Dakota,township,FALSE,46035,Davison
+4603503300,Baker,Baker,SD,South Dakota,township,FALSE,46035,Davison
+4603505220,Beulah,Beulah,SD,South Dakota,township,FALSE,46035,Davison
+4603505980,Blendon,Blendon,SD,South Dakota,township,FALSE,46035,Davison
+4603537820,Lisbon,Lisbon,SD,South Dakota,township,FALSE,46035,Davison
+4603544140,Mount Vernon,Mount Vernon,SD,South Dakota,township,FALSE,46035,Davison
+4603549220,Perry,Perry,SD,South Dakota,township,FALSE,46035,Davison
+4603552100,Prosper,Prosper,SD,South Dakota,township,FALSE,46035,Davison
+4603555740,Rome,Rome,SD,South Dakota,township,FALSE,46035,Davison
+4603563660,Tobin,Tobin,SD,South Dakota,township,FALSE,46035,Davison
+4603565020,Union,Union,SD,South Dakota,township,FALSE,46035,Davison
+4603701540,Andover,Andover,SD,South Dakota,township,FALSE,46037,Day
+4603707340,Bristol,Bristol,SD,South Dakota,township,FALSE,46037,Day
+4603708900,Butler,Butler,SD,South Dakota,township,FALSE,46037,Day
+4603711180,Central Point,Central Point,SD,South Dakota,township,FALSE,46037,Day
+4603718540,Egeland,Egeland,SD,South Dakota,township,FALSE,46037,Day
+4603721140,Farmington,Farmington,SD,South Dakota,township,FALSE,46037,Day
+4603726260,Grenville,Grenville,SD,South Dakota,township,FALSE,46037,Day
+4603728780,Highland,Highland,SD,South Dakota,township,FALSE,46037,Day
+4603729860,Homer,Homer,SD,South Dakota,township,FALSE,46037,Day
+4603731460,Independence,Independence,SD,South Dakota,township,FALSE,46037,Day
+4603733860,Kidder,Kidder,SD,South Dakota,township,FALSE,46037,Day
+4603734300,Kosciusko,Kosciusko,SD,South Dakota,township,FALSE,46037,Day
+4603736860,Liberty,Liberty,SD,South Dakota,township,FALSE,46037,Day
+4603739580,Lynn,Lynn,SD,South Dakota,township,FALSE,46037,Day
+4603743900,Morton,Morton,SD,South Dakota,township,FALSE,46037,Day
+4603746140,Nutley,Nutley,SD,South Dakota,township,FALSE,46037,Day
+4603746260,Oak Gulch,Oak Gulch,SD,South Dakota,township,FALSE,46037,Day
+4603752660,Racine,Racine,SD,South Dakota,township,FALSE,46037,Day
+4603753020,Raritan,Raritan,SD,South Dakota,township,FALSE,46037,Day
+4603756940,Rusk,Rusk,SD,South Dakota,township,FALSE,46037,Day
+4603758020,Scotland,Scotland,SD,South Dakota,township,FALSE,46037,Day
+4603764100,Troy,Troy,SD,South Dakota,township,FALSE,46037,Day
+4603765060,Union,Union,SD,South Dakota,township,FALSE,46037,Day
+4603766020,Valley,Valley,SD,South Dakota,township,FALSE,46037,Day
+4603769380,Waubay,Waubay,SD,South Dakota,township,FALSE,46037,Day
+4603769740,Webster,Webster,SD,South Dakota,township,FALSE,46037,Day
+4603770820,Wheatland,Wheatland,SD,South Dakota,township,FALSE,46037,Day
+4603773220,York,York,SD,South Dakota,township,FALSE,46037,Day
+4603901180,Altamont,Altamont,SD,South Dakota,township,FALSE,46039,Deuel
+4603901780,Antelope Valley,Antelope Valley,SD,South Dakota,township,FALSE,46039,Deuel
+4603906060,Blom,Blom,SD,South Dakota,township,FALSE,46039,Deuel
+4603906980,Brandt,Brandt,SD,South Dakota,township,FALSE,46039,Deuel
+4603912580,Clear Lake,Clear Lake,SD,South Dakota,township,FALSE,46039,Deuel
+4603924700,Glenwood,Glenwood,SD,South Dakota,township,FALSE,46039,Deuel
+4603924860,Goodwin,Goodwin,SD,South Dakota,township,FALSE,46039,Deuel
+4603925540,Grange,Grange,SD,South Dakota,township,FALSE,46039,Deuel
+4603927740,Havana,Havana,SD,South Dakota,township,FALSE,46039,Deuel
+4603928380,Herrick,Herrick,SD,South Dakota,township,FALSE,46039,Deuel
+4603928620,Hidewood,Hidewood,SD,South Dakota,township,FALSE,46039,Deuel
+4603939060,Lowe,Lowe,SD,South Dakota,township,FALSE,46039,Deuel
+4603945300,Norden,Norden,SD,South Dakota,township,FALSE,46039,Deuel
+4603951420,Portland,Portland,SD,South Dakota,township,FALSE,46039,Deuel
+4603955780,Rome,Rome,SD,South Dakota,township,FALSE,46039,Deuel
+4603957740,Scandinavia,Scandinavia,SD,South Dakota,township,FALSE,46039,Deuel
+4604304540,Belmont,Belmont,SD,South Dakota,township,FALSE,46043,Douglas
+4604311620,Chester,Chester,SD,South Dakota,township,FALSE,46043,Douglas
+4604312220,Clark,Clark,SD,South Dakota,township,FALSE,46043,Douglas
+4604317740,East Choteau,East Choteau,SD,South Dakota,township,FALSE,46043,Douglas
+4604323620,Garfield,Garfield,SD,South Dakota,township,FALSE,46043,Douglas
+4604325340,Grandview,Grandview,SD,South Dakota,township,FALSE,46043,Douglas
+4604329700,Holland,Holland,SD,South Dakota,township,FALSE,46043,Douglas
+4604331500,Independence,Independence,SD,South Dakota,township,FALSE,46043,Douglas
+4604331820,Iowa,Iowa,SD,South Dakota,township,FALSE,46043,Douglas
+4604333060,Joubert,Joubert,SD,South Dakota,township,FALSE,46043,Douglas
+4604337380,Lincoln,Lincoln,SD,South Dakota,township,FALSE,46043,Douglas
+4604366060,Valley,Valley,SD,South Dakota,township,FALSE,46043,Douglas
+4604368500,Walnut Grove,Walnut Grove,SD,South Dakota,township,FALSE,46043,Douglas
+4604369020,Washington,Washington,SD,South Dakota,township,FALSE,46043,Douglas
+4604500340,Adrian,Adrian,SD,South Dakota,township,FALSE,46045,Edmunds
+4604504340,Belle,Belle,SD,South Dakota,township,FALSE,46045,Edmunds
+4604506580,Bowdle,Bowdle,SD,South Dakota,township,FALSE,46045,Edmunds
+4604507980,Bryant,Bryant,SD,South Dakota,township,FALSE,46045,Edmunds
+4604512620,Clear Lake,Clear Lake,SD,South Dakota,township,FALSE,46045,Edmunds
+4604512820,Cleveland,Cleveland,SD,South Dakota,township,FALSE,46045,Edmunds
+4604513020,Cloyd Valley,Cloyd Valley,SD,South Dakota,township,FALSE,46045,Edmunds
+4604514060,Cortlandt,Cortlandt,SD,South Dakota,township,FALSE,46045,Edmunds
+4604514260,Cottonwood Lake,Cottonwood Lake,SD,South Dakota,township,FALSE,46045,Edmunds
+4604522500,Fountain,Fountain,SD,South Dakota,township,FALSE,46045,Edmunds
+4604524420,Glen,Glen,SD,South Dakota,township,FALSE,46045,Edmunds
+4604524740,Glover,Glover,SD,South Dakota,township,FALSE,46045,Edmunds
+4604527060,Harmony,Harmony,SD,South Dakota,township,FALSE,46045,Edmunds
+4604529260,Hillside,Hillside,SD,South Dakota,township,FALSE,46045,Edmunds
+4604530180,Hosmer,Hosmer,SD,South Dakota,township,FALSE,46045,Edmunds
+4604530700,Hudson,Hudson,SD,South Dakota,township,FALSE,46045,Edmunds
+4604530960,Huntley,Huntley,SD,South Dakota,township,FALSE,46045,Edmunds
+4604531900,Ipswich,Ipswich,SD,South Dakota,township,FALSE,46045,Edmunds
+4604533700,Kent,Kent,SD,South Dakota,township,FALSE,46045,Edmunds
+4604536900,Liberty,Liberty,SD,South Dakota,township,FALSE,46045,Edmunds
+4604540140,Madison,Madison,SD,South Dakota,township,FALSE,46045,Edmunds
+4604543200,Modena,Modena,SD,South Dakota,township,FALSE,46045,Edmunds
+4604543460,Montpelier,Montpelier,SD,South Dakota,township,FALSE,46045,Edmunds
+4604545500,North Bryant,North Bryant,SD,South Dakota,township,FALSE,46045,Edmunds
+4604546460,Odessa,Odessa,SD,South Dakota,township,FALSE,46045,Edmunds
+4604549020,Pembrook,Pembrook,SD,South Dakota,township,FALSE,46045,Edmunds
+4604551500,Powell,Powell,SD,South Dakota,township,FALSE,46045,Edmunds
+4604554660,Richland,Richland,SD,South Dakota,township,FALSE,46045,Edmunds
+4604556300,Rosette,Rosette,SD,South Dakota,township,FALSE,46045,Edmunds
+4604557540,Sangamon,Sangamon,SD,South Dakota,township,FALSE,46045,Edmunds
+4604565100,Union,Union,SD,South Dakota,township,FALSE,46045,Edmunds
+4604566820,Vermont,Vermont,SD,South Dakota,township,FALSE,46045,Edmunds
+4604702060,Argentine,Argentine,SD,South Dakota,township,FALSE,46047,Fall River
+4604752180,Provo,Provo,SD,South Dakota,township,FALSE,46047,Fall River
+4604901940,Arcade,Arcade,SD,South Dakota,township,FALSE,46049,Faulk
+4604908020,Bryant,Bryant,SD,South Dakota,township,FALSE,46049,Faulk
+4604911020,Centerville,Centerville,SD,South Dakota,township,FALSE,46049,Faulk
+4604912260,Clark,Clark,SD,South Dakota,township,FALSE,46049,Faulk
+4604916340,Devoe,Devoe,SD,South Dakota,township,FALSE,46049,Faulk
+4604918900,Ellisville,Ellisville,SD,South Dakota,township,FALSE,46049,Faulk
+4604919380,Emerson,Emerson,SD,South Dakota,township,FALSE,46049,Faulk
+4604919700,Enterprise,Enterprise,SD,South Dakota,township,FALSE,46049,Faulk
+4604920660,Fairview,Fairview,SD,South Dakota,township,FALSE,46049,Faulk
+4604922980,Freedom,Freedom,SD,South Dakota,township,FALSE,46049,Faulk
+4604929180,Hillsdale,Hillsdale,SD,South Dakota,township,FALSE,46049,Faulk
+4604932080,Irving,Irving,SD,South Dakota,township,FALSE,46049,Faulk
+4604934700,Lafoon,Lafoon,SD,South Dakota,township,FALSE,46049,Faulk
+4604944420,Myron,Myron,SD,South Dakota,township,FALSE,46049,Faulk
+4604947060,O'Neil,O'Neil,SD,South Dakota,township,FALSE,46049,Faulk
+4604947500,Orient,Orient,SD,South Dakota,township,FALSE,46049,Faulk
+4604949780,Pioneer,Pioneer,SD,South Dakota,township,FALSE,46049,Faulk
+4604957620,Saratoga,Saratoga,SD,South Dakota,township,FALSE,46049,Faulk
+4604958540,Sherman,Sherman,SD,South Dakota,township,FALSE,46049,Faulk
+4604962940,Tamworth,Tamworth,SD,South Dakota,township,FALSE,46049,Faulk
+4604965140,Union,Union,SD,South Dakota,township,FALSE,46049,Faulk
+4604970100,Wesley,Wesley,SD,South Dakota,township,FALSE,46049,Faulk
+4604973340,Zell,Zell,SD,South Dakota,township,FALSE,46049,Faulk
+4605100260,Adams,Adams,SD,South Dakota,township,FALSE,46051,Grant
+4605100580,Alban,Alban,SD,South Dakota,township,FALSE,46051,Grant
+4605105500,Big Stone,Big Stone,SD,South Dakota,township,FALSE,46051,Grant
+4605106100,Blooming Valley,Blooming Valley,SD,South Dakota,township,FALSE,46051,Grant
+4605121180,Farmington,Farmington,SD,South Dakota,township,FALSE,46051,Grant
+4605124100,Georgia,Georgia,SD,South Dakota,township,FALSE,46051,Grant
+4605125740,Grant Center,Grant Center,SD,South Dakota,township,FALSE,46051,Grant
+4605133940,Kilborn,Kilborn,SD,South Dakota,township,FALSE,46051,Grant
+4605139500,Lura,Lura,SD,South Dakota,township,FALSE,46051,Grant
+4605140180,Madison,Madison,SD,South Dakota,township,FALSE,46051,Grant
+4605141580,Mazeppa,Mazeppa,SD,South Dakota,township,FALSE,46051,Grant
+4605141940,Melrose,Melrose,SD,South Dakota,township,FALSE,46051,Grant
+4605147780,Osceola,Osceola,SD,South Dakota,township,FALSE,46051,Grant
+4605161780,Stockholm,Stockholm,SD,South Dakota,township,FALSE,46051,Grant
+4605164180,Troy,Troy,SD,South Dakota,township,FALSE,46051,Grant
+4605164740,Twin Brooks,Twin Brooks,SD,South Dakota,township,FALSE,46051,Grant
+4605166900,Vernon,Vernon,SD,South Dakota,township,FALSE,46051,Grant
+4605316700,Dixon,Dixon,SD,South Dakota,township,FALSE,46053,Gregory
+4605318260,Edens,Edens,SD,South Dakota,township,FALSE,46053,Gregory
+4605320420,Fairfax,Fairfax,SD,South Dakota,township,FALSE,46053,Gregory
+4605332940,Jones,Jones,SD,South Dakota,township,FALSE,46053,Gregory
+4605335740,Landing Creek,Landing Creek,SD,South Dakota,township,FALSE,46053,Gregory
+4605350780,Pleasant Valley,Pleasant Valley,SD,South Dakota,township,FALSE,46053,Gregory
+4605357860,Schriever,Schriever,SD,South Dakota,township,FALSE,46053,Gregory
+4605361460,Star Valley,Star Valley,SD,South Dakota,township,FALSE,46053,Gregory
+4605707020,Brantford,Brantford,SD,South Dakota,township,FALSE,46057,Hamlin
+4605710540,Castlewood,Castlewood,SD,South Dakota,township,FALSE,46057,Hamlin
+4605712860,Cleveland,Cleveland,SD,South Dakota,township,FALSE,46057,Hamlin
+4605716140,Dempster,Dempster,SD,South Dakota,township,FALSE,46057,Hamlin
+4605716740,Dixon,Dixon,SD,South Dakota,township,FALSE,46057,Hamlin
+4605720020,Estelline,Estelline,SD,South Dakota,township,FALSE,46057,Hamlin
+4605721860,Florence,Florence,SD,South Dakota,township,FALSE,46057,Hamlin
+4605723660,Garfield,Garfield,SD,South Dakota,township,FALSE,46057,Hamlin
+4605726780,Hamlin,Hamlin,SD,South Dakota,township,FALSE,46057,Hamlin
+4605727860,Hayti,Hayti,SD,South Dakota,township,FALSE,46057,Hamlin
+4605745340,Norden,Norden,SD,South Dakota,township,FALSE,46057,Hamlin
+4605747300,Opdahl,Opdahl,SD,South Dakota,township,FALSE,46057,Hamlin
+4605748060,Oxford,Oxford,SD,South Dakota,township,FALSE,46057,Hamlin
+4605900780,Alden,Alden,SD,South Dakota,township,FALSE,46059,Hand
+4605901100,Alpha,Alpha,SD,South Dakota,township,FALSE,46059,Hand
+4605903820,Bates,Bates,SD,South Dakota,township,FALSE,46059,Hand
+4605908540,Burdette,Burdette,SD,South Dakota,township,FALSE,46059,Hand
+4605909220,Campbell,Campbell,SD,South Dakota,township,FALSE,46059,Hand
+4605909940,Carlton,Carlton,SD,South Dakota,township,FALSE,46059,Hand
+4605910700,Cedar,Cedar,SD,South Dakota,township,FALSE,46059,Hand
+4605913540,Como,Como,SD,South Dakota,township,FALSE,46059,Hand
+4605921900,Florence,Florence,SD,South Dakota,township,FALSE,46059,Hand
+4605924340,Gilbert,Gilbert,SD,South Dakota,township,FALSE,46059,Hand
+4605924500,Glendale,Glendale,SD,South Dakota,township,FALSE,46059,Hand
+4605925100,Grand,Grand,SD,South Dakota,township,FALSE,46059,Hand
+4605925980,Greenleaf,Greenleaf,SD,South Dakota,township,FALSE,46059,Hand
+4605929060,Hiland,Hiland,SD,South Dakota,township,FALSE,46059,Hand
+4605929660,Holden,Holden,SD,South Dakota,township,FALSE,46059,Hand
+4605930860,Hulbert,Hulbert,SD,South Dakota,township,FALSE,46059,Hand
+4605937780,Linn,Linn,SD,South Dakota,township,FALSE,46059,Hand
+4605938260,Logan,Logan,SD,South Dakota,township,FALSE,46059,Hand
+4605942180,Midland,Midland,SD,South Dakota,township,FALSE,46059,Hand
+4605942500,Miller,Miller,SD,South Dakota,township,FALSE,46059,Hand
+4605943300,Mondamin,Mondamin,SD,South Dakota,township,FALSE,46059,Hand
+4605946580,Ohio,Ohio,SD,South Dakota,township,FALSE,46059,Hand
+4605947220,Ontario,Ontario,SD,South Dakota,township,FALSE,46059,Hand
+4605948340,Park,Park,SD,South Dakota,township,FALSE,46059,Hand
+4605948700,Pearl,Pearl,SD,South Dakota,township,FALSE,46059,Hand
+4605950220,Plato,Plato,SD,South Dakota,township,FALSE,46059,Hand
+4605950820,Pleasant Valley,Pleasant Valley,SD,South Dakota,township,FALSE,46059,Hand
+4605955100,Riverside,Riverside,SD,South Dakota,township,FALSE,46059,Hand
+4605955420,Rockdale,Rockdale,SD,South Dakota,township,FALSE,46059,Hand
+4605956220,Rose Hill,Rose Hill,SD,South Dakota,township,FALSE,46059,Hand
+4605957220,St. Lawrence,St. Lawrence,SD,South Dakota,township,FALSE,46059,Hand
+4605960780,Spring Hill,Spring Hill,SD,South Dakota,township,FALSE,46059,Hand
+4605960820,Spring Lake,Spring Lake,SD,South Dakota,township,FALSE,46059,Hand
+4605970860,Wheaton,Wheaton,SD,South Dakota,township,FALSE,46059,Hand
+4605973260,York,York,SD,South Dakota,township,FALSE,46059,Hand
+4606105260,Beulah,Beulah,SD,South Dakota,township,FALSE,46061,Hanson
+4606118340,Edgerton,Edgerton,SD,South Dakota,township,FALSE,46061,Hanson
+4606120740,Fairview,Fairview,SD,South Dakota,township,FALSE,46061,Hanson
+4606126940,Hanson,Hanson,SD,South Dakota,township,FALSE,46061,Hanson
+4606132420,Jasper,Jasper,SD,South Dakota,township,FALSE,46061,Hanson
+4606150140,Plano,Plano,SD,South Dakota,township,FALSE,46061,Hanson
+4606150380,Pleasant,Pleasant,SD,South Dakota,township,FALSE,46061,Hanson
+4606156060,Rosedale,Rosedale,SD,South Dakota,township,FALSE,46061,Hanson
+4606160860,Spring Lake,Spring Lake,SD,South Dakota,township,FALSE,46061,Hanson
+4606163020,Taylor,Taylor,SD,South Dakota,township,FALSE,46061,Hanson
+4606169540,Wayne,Wayne,SD,South Dakota,township,FALSE,46061,Hanson
+4606172780,Worthen,Worthen,SD,South Dakota,township,FALSE,46061,Hanson
+4606552620,Raber,Raber,SD,South Dakota,township,FALSE,46065,Hughes
+4606709700,Capital,Capital,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606712460,Clayton,Clayton,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606714780,Cross Plains,Cross Plains,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606720300,Fair,Fair,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606722420,Foster,Foster,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606724140,German,German,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606725420,Grandview,Grandview,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606733340,Kassel,Kassel,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606733420,Kaylor,Kaylor,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606734420,Kulm,Kulm,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606736940,Liberty,Liberty,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606742660,Milltown,Milltown,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606743260,Molan,Molan,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606746300,Oak Hollow,Oak Hollow,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606750420,Pleasant,Pleasant,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606758340,Sharon,Sharon,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606758860,Silver Lake,Silver Lake,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606761420,Starr,Starr,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606762500,Susquehanna,Susquehanna,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606762620,Sweet,Sweet,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606766140,Valley,Valley,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606772420,Wittenberg,Wittenberg,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606772460,Wolf Creek,Wolf Creek,SD,South Dakota,township,FALSE,46067,Hutchinson
+4606966180,Valley,Valley,SD,South Dakota,township,FALSE,46069,Hyde
+4606971740,William Hamilton,William Hamilton,SD,South Dakota,township,FALSE,46069,Hyde
+4607125520,Grandview II,Grandview II,SD,South Dakota,township,FALSE,46071,Jackson
+4607131660,Interior,Interior,SD,South Dakota,township,FALSE,46071,Jackson
+4607168340,Wall,Wall,SD,South Dakota,township,FALSE,46071,Jackson
+4607170700,Weta,Weta,SD,South Dakota,township,FALSE,46071,Jackson
+4607301060,Alpena,Alpena,SD,South Dakota,township,FALSE,46073,Jerauld
+4607301580,Anina,Anina,SD,South Dakota,township,FALSE,46073,Jerauld
+4607305940,Blaine,Blaine,SD,South Dakota,township,FALSE,46073,Jerauld
+4607311580,Chery,Chery,SD,South Dakota,township,FALSE,46073,Jerauld
+4607314820,Crow,Crow,SD,South Dakota,township,FALSE,46073,Jerauld
+4607314940,Crow Lake,Crow Lake,SD,South Dakota,township,FALSE,46073,Jerauld
+4607322700,Franklin,Franklin,SD,South Dakota,township,FALSE,46073,Jerauld
+4607327140,Harmony,Harmony,SD,South Dakota,township,FALSE,46073,Jerauld
+4607338340,Logan,Logan,SD,South Dakota,township,FALSE,46073,Jerauld
+4607340980,Marlar,Marlar,SD,South Dakota,township,FALSE,46073,Jerauld
+4607350460,Pleasant,Pleasant,SD,South Dakota,township,FALSE,46073,Jerauld
+4607367460,Viola,Viola,SD,South Dakota,township,FALSE,46073,Jerauld
+4607370260,Wessington Springs,Wessington Springs,SD,South Dakota,township,FALSE,46073,Jerauld
+4607508180,Buffalo,Buffalo,SD,South Dakota,township,FALSE,46075,Jones
+4607517060,Draper,Draper,SD,South Dakota,township,FALSE,46075,Jones
+4607517380,Dunkel,Dunkel,SD,South Dakota,township,FALSE,46075,Jones
+4607534220,Kolls,Kolls,SD,South Dakota,township,FALSE,46075,Jones
+4607544220,Mullen,Mullen,SD,South Dakota,township,FALSE,46075,Jones
+4607544380,Mussman,Mussman,SD,South Dakota,township,FALSE,46075,Jones
+4607546640,Okaton,Okaton,SD,South Dakota,township,FALSE,46075,Jones
+4607558060,Scovil,Scovil,SD,South Dakota,township,FALSE,46075,Jones
+4607567540,Virgil,Virgil,SD,South Dakota,township,FALSE,46075,Jones
+4607571780,Williams Creek,Williams Creek,SD,South Dakota,township,FALSE,46075,Jones
+4607573420,Zickrick,Zickrick,SD,South Dakota,township,FALSE,46075,Jones
+4607703100,Badger,Badger,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607703340,Baker,Baker,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607716220,Denver,Denver,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607716300,De Smet,De Smet,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607719940,Esmond,Esmond,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607727700,Hartland,Hartland,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607732060,Iroquois,Iroquois,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607736580,Le Sueur,Le Sueur,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607740500,Manchester,Manchester,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607741260,Mathews,Mathews,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607760220,Spirit Lake,Spirit Lake,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607760940,Spring Lake,Spring Lake,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607771540,Whitewood,Whitewood,SD,South Dakota,township,FALSE,46077,Kingsbury
+4607903180,Badus,Badus,SD,South Dakota,township,FALSE,46079,Lake
+4607911700,Chester,Chester,SD,South Dakota,township,FALSE,46079,Lake
+4607912380,Clarno,Clarno,SD,South Dakota,township,FALSE,46079,Lake
+4607913660,Concord,Concord,SD,South Dakota,township,FALSE,46079,Lake
+4607921220,Farmington,Farmington,SD,South Dakota,township,FALSE,46079,Lake
+4607922780,Franklin,Franklin,SD,South Dakota,township,FALSE,46079,Lake
+4607928260,Herman,Herman,SD,South Dakota,township,FALSE,46079,Lake
+4607935660,Lake View,Lake View,SD,South Dakota,township,FALSE,46079,Lake
+4607936500,Le Roy,Le Roy,SD,South Dakota,township,FALSE,46079,Lake
+4607946100,Nunda,Nunda,SD,South Dakota,township,FALSE,46079,Lake
+4607947580,Orland,Orland,SD,South Dakota,township,FALSE,46079,Lake
+4607957020,Rutland,Rutland,SD,South Dakota,township,FALSE,46079,Lake
+4607962180,Summit,Summit,SD,South Dakota,township,FALSE,46079,Lake
+4607969580,Wayne,Wayne,SD,South Dakota,township,FALSE,46079,Lake
+4607970060,Wentworth,Wentworth,SD,South Dakota,township,FALSE,46079,Lake
+4607972140,Winfred,Winfred,SD,South Dakota,township,FALSE,46079,Lake
+4608157300,St. Onge,St. Onge,SD,South Dakota,township,FALSE,46081,Lawrence
+4608307660,Brooklyn,Brooklyn,SD,South Dakota,township,FALSE,46083,Lincoln
+4608309540,Canton,Canton,SD,South Dakota,township,FALSE,46083,Lincoln
+4608315620,Dayton,Dayton,SD,South Dakota,township,FALSE,46083,Lincoln
+4608315900,Delapre,Delapre,SD,South Dakota,township,FALSE,46083,Lincoln
+4608315940,Delaware,Delaware,SD,South Dakota,township,FALSE,46083,Lincoln
+4608318140,Eden,Eden,SD,South Dakota,township,FALSE,46083,Lincoln
+4608320820,Fairview,Fairview,SD,South Dakota,township,FALSE,46083,Lincoln
+4608325620,Grant,Grant,SD,South Dakota,township,FALSE,46083,Lincoln
+4608328860,Highland,Highland,SD,South Dakota,township,FALSE,46083,Lincoln
+4608336060,La Valley,La Valley,SD,South Dakota,township,FALSE,46083,Lincoln
+4608337500,Lincoln,Lincoln,SD,South Dakota,township,FALSE,46083,Lincoln
+4608339620,Lynn,Lynn,SD,South Dakota,township,FALSE,46083,Lincoln
+4608345900,Norway,Norway,SD,South Dakota,township,FALSE,46083,Lincoln
+4608349260,Perry,Perry,SD,South Dakota,township,FALSE,46083,Lincoln
+4608350500,Pleasant,Pleasant,SD,South Dakota,township,FALSE,46083,Lincoln
+4608360580,Springdale,Springdale,SD,South Dakota,township,FALSE,46083,Lincoln
+4608503220,Bailey,Bailey,SD,South Dakota,township,FALSE,46085,Lyman
+4608531740,Iona,Iona,SD,South Dakota,township,FALSE,46085,Lyman
+4608546220,Oacoma,Oacoma,SD,South Dakota,township,FALSE,46085,Lyman
+4608551780,Pratt,Pratt,SD,South Dakota,township,FALSE,46085,Lyman
+4608554260,Rex,Rex,SD,South Dakota,township,FALSE,46085,Lyman
+4608567660,Vivian,Vivian,SD,South Dakota,township,FALSE,46085,Lyman
+4608704820,Benton,Benton,SD,South Dakota,township,FALSE,46087,McCook
+4608707220,Bridgewater,Bridgewater,SD,South Dakota,township,FALSE,46087,McCook
+4608707540,Brookfield,Brookfield,SD,South Dakota,township,FALSE,46087,McCook
+4608709340,Canistota,Canistota,SD,South Dakota,township,FALSE,46087,McCook
+4608719460,Emery,Emery,SD,South Dakota,township,FALSE,46087,McCook
+4608725660,Grant,Grant,SD,South Dakota,township,FALSE,46087,McCook
+4608725940,Greenland,Greenland,SD,South Dakota,township,FALSE,46087,McCook
+4608732580,Jefferson,Jefferson,SD,South Dakota,township,FALSE,46087,McCook
+4608743540,Montrose,Montrose,SD,South Dakota,township,FALSE,46087,McCook
+4608748740,Pearl,Pearl,SD,South Dakota,township,FALSE,46087,McCook
+4608752900,Ramsey,Ramsey,SD,South Dakota,township,FALSE,46087,McCook
+4608754740,Richland,Richland,SD,South Dakota,township,FALSE,46087,McCook
+4608757380,Salem,Salem,SD,South Dakota,township,FALSE,46087,McCook
+4608761060,Spring Valley,Spring Valley,SD,South Dakota,township,FALSE,46087,McCook
+4608762420,Sun Prairie,Sun Prairie,SD,South Dakota,township,FALSE,46087,McCook
+4608765340,Union,Union,SD,South Dakota,township,FALSE,46087,McCook
+4608909820,Carl,Carl,SD,South Dakota,township,FALSE,46089,McPherson
+4608929540,Hoffman,Hoffman,SD,South Dakota,township,FALSE,46089,McPherson
+4608967940,Wachter,Wachter,SD,South Dakota,township,FALSE,46089,McPherson
+4608967980,Wacker,Wacker,SD,South Dakota,township,FALSE,46089,McPherson
+4608969700,Weber,Weber,SD,South Dakota,township,FALSE,46089,McPherson
+4609108220,Buffalo,Buffalo,SD,South Dakota,township,FALSE,46091,Marshall
+4609115660,Dayton,Dayton,SD,South Dakota,township,FALSE,46091,Marshall
+4609117300,Dumarce,Dumarce,SD,South Dakota,township,FALSE,46091,Marshall
+4609118220,Eden,Eden,SD,South Dakota,township,FALSE,46091,Marshall
+4609122180,Fort,Fort,SD,South Dakota,township,FALSE,46091,Marshall
+4609126740,Hamilton,Hamilton,SD,South Dakota,township,FALSE,46091,Marshall
+4609128540,Hickman,Hickman,SD,South Dakota,township,FALSE,46091,Marshall
+4609134500,La Belle,La Belle,SD,South Dakota,township,FALSE,46091,Marshall
+4609134940,Lake,Lake,SD,South Dakota,township,FALSE,46091,Marshall
+4609139100,Lowell,Lowell,SD,South Dakota,township,FALSE,46091,Marshall
+4609139980,McKinley,McKinley,SD,South Dakota,township,FALSE,46091,Marshall
+4609142540,Miller,Miller,SD,South Dakota,township,FALSE,46091,Marshall
+4609144780,Newark,Newark,SD,South Dakota,township,FALSE,46091,Marshall
+4609145020,Newport,Newport,SD,South Dakota,township,FALSE,46091,Marshall
+4609145380,Nordland,Nordland,SD,South Dakota,township,FALSE,46091,Marshall
+4609150900,Pleasant Valley,Pleasant Valley,SD,South Dakota,township,FALSE,46091,Marshall
+4609153620,Red Iron Lake,Red Iron Lake,SD,South Dakota,township,FALSE,46091,Marshall
+4609159220,Sisseton,Sisseton,SD,South Dakota,township,FALSE,46091,Marshall
+4609161540,Stena,Stena,SD,South Dakota,township,FALSE,46091,Marshall
+4609166580,Veblen,Veblen,SD,South Dakota,township,FALSE,46091,Marshall
+4609167100,Victor,Victor,SD,South Dakota,township,FALSE,46091,Marshall
+4609169500,Waverly,Waverly,SD,South Dakota,township,FALSE,46091,Marshall
+4609170420,Weston,Weston,SD,South Dakota,township,FALSE,46091,Marshall
+4609170980,White,White,SD,South Dakota,township,FALSE,46091,Marshall
+4609172300,Wismer,Wismer,SD,South Dakota,township,FALSE,46091,Marshall
+4609315255,Dakota,Dakota,SD,South Dakota,township,FALSE,46093,Meade
+4609317580,Eagle,Eagle,SD,South Dakota,township,FALSE,46093,Meade
+4609319100,Elm Springs,Elm Springs,SD,South Dakota,township,FALSE,46093,Meade
+4609330420,Howard,Howard,SD,South Dakota,township,FALSE,46093,Meade
+4609335540,Lakeside,Lakeside,SD,South Dakota,township,FALSE,46093,Meade
+4609359610,Smithville,Smithville,SD,South Dakota,township,FALSE,46093,Meade
+4609365380,Union,Union,SD,South Dakota,township,FALSE,46093,Meade
+4609365660,Upper Red Owl,Upper Red Owl,SD,South Dakota,township,FALSE,46093,Meade
+4609367262,Viewfield,Viewfield,SD,South Dakota,township,FALSE,46093,Meade
+4609503140,Bad Nation,Bad Nation,SD,South Dakota,township,FALSE,46095,Mellette
+4609505820,Blackpipe,Blackpipe,SD,South Dakota,township,FALSE,46095,Mellette
+4609509060,Butte,Butte,SD,South Dakota,township,FALSE,46095,Mellette
+4609513100,Cody,Cody,SD,South Dakota,township,FALSE,46095,Mellette
+4609520860,Fairview,Fairview,SD,South Dakota,township,FALSE,46095,Mellette
+4609543980,Mosher,Mosher,SD,South Dakota,township,FALSE,46095,Mellette
+4609545040,New Surprise Valley,New Surprise Valley,SD,South Dakota,township,FALSE,46095,Mellette
+4609545460,Norris,Norris,SD,South Dakota,township,FALSE,46095,Mellette
+4609552060,Prospect,Prospect,SD,South Dakota,township,FALSE,46095,Mellette
+4609553540,Red Fish,Red Fish,SD,South Dakota,township,FALSE,46095,Mellette
+4609555660,Rocky Ford,Rocky Ford,SD,South Dakota,township,FALSE,46095,Mellette
+4609555900,Rosebud,Rosebud,SD,South Dakota,township,FALSE,46095,Mellette
+4609556780,Running Bird,Running Bird,SD,South Dakota,township,FALSE,46095,Mellette
+4609562460,Surprise Valley,Surprise Valley,SD,South Dakota,township,FALSE,46095,Mellette
+4609700300,Adams,Adams,SD,South Dakota,township,FALSE,46097,Miner
+4609704100,Beaver,Beaver,SD,South Dakota,township,FALSE,46097,Miner
+4609704500,Belleview,Belleview,SD,South Dakota,township,FALSE,46097,Miner
+4609709460,Canova,Canova,SD,South Dakota,township,FALSE,46097,Miner
+4609710260,Carthage,Carthage,SD,South Dakota,township,FALSE,46097,Miner
+4609712700,Clearwater,Clearwater,SD,South Dakota,township,FALSE,46097,Miner
+4609712980,Clinton,Clinton,SD,South Dakota,township,FALSE,46097,Miner
+4609725060,Grafton,Grafton,SD,South Dakota,township,FALSE,46097,Miner
+4609726020,Green Valley,Green Valley,SD,South Dakota,township,FALSE,46097,Miner
+4609728060,Henden,Henden,SD,South Dakota,township,FALSE,46097,Miner
+4609730500,Howard,Howard,SD,South Dakota,township,FALSE,46097,Miner
+4609742740,Miner,Miner,SD,South Dakota,township,FALSE,46097,Miner
+4609753860,Redstone,Redstone,SD,South Dakota,township,FALSE,46097,Miner
+4609755380,Rock Creek,Rock Creek,SD,South Dakota,township,FALSE,46097,Miner
+4609756460,Roswell,Roswell,SD,South Dakota,township,FALSE,46097,Miner
+4609766780,Vermillion,Vermillion,SD,South Dakota,township,FALSE,46097,Miner
+4609904860,Benton,Benton,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609906820,Brandon,Brandon,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609908260,Buffalo,Buffalo,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609908660,Burk,Burk,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609912660,Clear Lake,Clear Lake,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609916020,Dell Rapids,Dell Rapids,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609918380,Edison,Edison,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609925180,Grand Meadow,Grand Meadow,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609927580,Hartford,Hartford,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609928900,Highland,Highland,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609930940,Humboldt,Humboldt,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609938380,Logan,Logan,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609939780,Lyons,Lyons,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609940660,Mapleton,Mapleton,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609948220,Palisade,Palisade,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609953740,Red Rock,Red Rock,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609960300,Split Rock,Split Rock,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609962540,Sverdrup,Sverdrup,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609962980,Taopi,Taopi,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609966300,Valley Springs,Valley Springs,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609968460,Wall Lake,Wall Lake,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609969620,Wayne,Wayne,SD,South Dakota,township,FALSE,46099,Minnehaha
+4609969940,Wellington,Wellington,SD,South Dakota,township,FALSE,46099,Minnehaha
+4610100940,Alliance,Alliance,SD,South Dakota,township,FALSE,46101,Moody
+4610106020,Blinsmon,Blinsmon,SD,South Dakota,township,FALSE,46101,Moody
+4610112060,Clare,Clare,SD,South Dakota,township,FALSE,46101,Moody
+4610113260,Colman,Colman,SD,South Dakota,township,FALSE,46101,Moody
+4610118500,Egan,Egan,SD,South Dakota,township,FALSE,46101,Moody
+4610119740,Enterprise,Enterprise,SD,South Dakota,township,FALSE,46101,Moody
+4610121580,Flandreau,Flandreau,SD,South Dakota,township,FALSE,46101,Moody
+4610123060,Fremont,Fremont,SD,South Dakota,township,FALSE,46101,Moody
+4610126500,Grovena,Grovena,SD,South Dakota,township,FALSE,46101,Moody
+4610132620,Jefferson,Jefferson,SD,South Dakota,township,FALSE,46101,Moody
+4610138500,Lone Rock,Lone Rock,SD,South Dakota,township,FALSE,46101,Moody
+4610139660,Lynn,Lynn,SD,South Dakota,township,FALSE,46101,Moody
+4610155260,Riverview,Riverview,SD,South Dakota,township,FALSE,46101,Moody
+4610160460,Spring Creek,Spring Creek,SD,South Dakota,township,FALSE,46101,Moody
+4610165420,Union,Union,SD,South Dakota,township,FALSE,46101,Moody
+4610168700,Ward,Ward,SD,South Dakota,township,FALSE,46101,Moody
+4610302520,Ash,Ash,SD,South Dakota,township,FALSE,46103,Pennington
+4610310380,Castle Butte,Castle Butte,SD,South Dakota,township,FALSE,46103,Pennington
+4610310820,Cedar Butte,Cedar Butte,SD,South Dakota,township,FALSE,46103,Pennington
+4610313620,Conata,Conata,SD,South Dakota,township,FALSE,46103,Pennington
+4610314700,Crooked Creek,Crooked Creek,SD,South Dakota,township,FALSE,46103,Pennington
+4610320900,Fairview,Fairview,SD,South Dakota,township,FALSE,46103,Pennington
+4610321660,Flat Butte,Flat Butte,SD,South Dakota,township,FALSE,46103,Pennington
+4610331100,Huron,Huron,SD,South Dakota,township,FALSE,46103,Pennington
+4610331420,Imlay,Imlay,SD,South Dakota,township,FALSE,46103,Pennington
+4610335280,Lake Creek,Lake Creek,SD,South Dakota,township,FALSE,46103,Pennington
+4610335300,Lake Flat,Lake Flat,SD,South Dakota,township,FALSE,46103,Pennington
+4610335420,Lake Hill,Lake Hill,SD,South Dakota,township,FALSE,46103,Pennington
+4610347980,Owanka,Owanka,SD,South Dakota,township,FALSE,46103,Pennington
+4610349140,Peno,Peno,SD,South Dakota,township,FALSE,46103,Pennington
+4610352540,Quinn,Quinn,SD,South Dakota,township,FALSE,46103,Pennington
+4610352720,Rainy Creek/Cheyenne,Rainy Creek/Cheyenne,SD,South Dakota,township,FALSE,46103,Pennington
+4610357820,Scenic,Scenic,SD,South Dakota,township,FALSE,46103,Pennington
+4610358660,Shyne,Shyne,SD,South Dakota,township,FALSE,46103,Pennington
+4610362340,Sunnyside,Sunnyside,SD,South Dakota,township,FALSE,46103,Pennington
+4610369180,Wasta,Wasta,SD,South Dakota,township,FALSE,46103,Pennington
+4610500220,Ada,Ada,SD,South Dakota,township,FALSE,46105,Perkins
+4610501660,Antelope,Antelope,SD,South Dakota,township,FALSE,46105,Perkins
+4610503740,Barrett,Barrett,SD,South Dakota,township,FALSE,46105,Perkins
+4610504225,Beck-Highland,Beck-Highland,SD,South Dakota,township,FALSE,46105,Perkins
+4610505660,Bison,Bison,SD,South Dakota,township,FALSE,46105,Perkins
+4610508580,Burdick,Burdick,SD,South Dakota,township,FALSE,46105,Perkins
+4610510300,Cash,Cash,SD,South Dakota,township,FALSE,46105,Perkins
+4610511340,Chance,Chance,SD,South Dakota,township,FALSE,46105,Perkins
+4610511420,Chaudoin,Chaudoin,SD,South Dakota,township,FALSE,46105,Perkins
+4610512300,Clark,Clark,SD,South Dakota,township,FALSE,46105,Perkins
+4610516460,De Witt,De Witt,SD,South Dakota,township,FALSE,46105,Perkins
+4610517260,Duell,Duell,SD,South Dakota,township,FALSE,46105,Perkins
+4610519620,Englewood,Englewood,SD,South Dakota,township,FALSE,46105,Perkins
+4610521700,Flat Creek,Flat Creek,SD,South Dakota,township,FALSE,46105,Perkins
+4610522460,Foster,Foster,SD,South Dakota,township,FALSE,46105,Perkins
+4610522940,Fredlund,Fredlund,SD,South Dakota,township,FALSE,46105,Perkins
+4610524580,Glendo,Glendo,SD,South Dakota,township,FALSE,46105,Perkins
+4610525220,Grand River,Grand River,SD,South Dakota,township,FALSE,46105,Perkins
+4610526620,Hall,Hall,SD,South Dakota,township,FALSE,46105,Perkins
+4610530060,Horse Creek,Horse Creek,SD,South Dakota,township,FALSE,46105,Perkins
+4610537020,Liberty,Liberty,SD,South Dakota,township,FALSE,46105,Perkins
+4610537580,Lincoln,Lincoln,SD,South Dakota,township,FALSE,46105,Perkins
+4610538100,Lodgepole,Lodgepole,SD,South Dakota,township,FALSE,46105,Perkins
+4610538700,Lone Tree,Lone Tree,SD,South Dakota,township,FALSE,46105,Perkins
+4610540420,Maltby,Maltby,SD,South Dakota,township,FALSE,46105,Perkins
+4610541060,Marshfield,Marshfield,SD,South Dakota,township,FALSE,46105,Perkins
+4610541140,Martin,Martin,SD,South Dakota,township,FALSE,46105,Perkins
+4610541660,Meadow,Meadow,SD,South Dakota,township,FALSE,46105,Perkins
+4610543660,Moreau,Moreau,SD,South Dakota,township,FALSE,46105,Perkins
+4610552700,Rainbow,Rainbow,SD,South Dakota,township,FALSE,46105,Perkins
+4610555500,Rockford,Rockford,SD,South Dakota,township,FALSE,46105,Perkins
+4610557900,Scotch Cap,Scotch Cap,SD,South Dakota,township,FALSE,46105,Perkins
+4610558700,Sidney,Sidney,SD,South Dakota,township,FALSE,46105,Perkins
+4610562073,Strool-Plateau,Strool-Plateau,SD,South Dakota,township,FALSE,46105,Perkins
+4610563860,Trail,Trail,SD,South Dakota,township,FALSE,46105,Perkins
+4610565860,Vail,Vail,SD,South Dakota,township,FALSE,46105,Perkins
+4610567900,Vrooman,Vrooman,SD,South Dakota,township,FALSE,46105,Perkins
+4610569960,Wells,Wells,SD,South Dakota,township,FALSE,46105,Perkins
+4610571060,White Butte,White Butte,SD,South Dakota,township,FALSE,46105,Perkins
+4610572020,Wilson,Wilson,SD,South Dakota,township,FALSE,46105,Perkins
+4610900500,Agency,Agency,SD,South Dakota,township,FALSE,46109,Roberts
+4610901220,Alto,Alto,SD,South Dakota,township,FALSE,46109,Roberts
+4610904220,Becker,Becker,SD,South Dakota,township,FALSE,46109,Roberts
+4610906420,Bossko,Bossko,SD,South Dakota,township,FALSE,46109,Roberts
+4610908100,Bryant,Bryant,SD,South Dakota,township,FALSE,46109,Roberts
+4610917140,Dry Wood Lake,Dry Wood Lake,SD,South Dakota,township,FALSE,46109,Roberts
+4610917780,Easter,Easter,SD,South Dakota,township,FALSE,46109,Roberts
+4610919780,Enterprise,Enterprise,SD,South Dakota,township,FALSE,46109,Roberts
+4610923700,Garfield,Garfield,SD,South Dakota,township,FALSE,46109,Roberts
+4610924060,Geneseo,Geneseo,SD,South Dakota,township,FALSE,46109,Roberts
+4610924780,Goodwill,Goodwill,SD,South Dakota,township,FALSE,46109,Roberts
+4610925700,Grant,Grant,SD,South Dakota,township,FALSE,46109,Roberts
+4610927020,Harmon,Harmon,SD,South Dakota,township,FALSE,46109,Roberts
+4610927500,Hart,Hart,SD,South Dakota,township,FALSE,46109,Roberts
+4610934980,Lake,Lake,SD,South Dakota,township,FALSE,46109,Roberts
+4610936140,Lawrence,Lawrence,SD,South Dakota,township,FALSE,46109,Roberts
+4610936300,Lee,Lee,SD,South Dakota,township,FALSE,46109,Roberts
+4610937100,Lien,Lien,SD,South Dakota,township,FALSE,46109,Roberts
+4610937980,Lockwood,Lockwood,SD,South Dakota,township,FALSE,46109,Roberts
+4610938780,Long Hollow,Long Hollow,SD,South Dakota,township,FALSE,46109,Roberts
+4610942820,Minnesota,Minnesota,SD,South Dakota,township,FALSE,46109,Roberts
+4610945940,Norway,Norway,SD,South Dakota,township,FALSE,46109,Roberts
+4610947140,One Road,One Road,SD,South Dakota,township,FALSE,46109,Roberts
+4610947700,Ortley,Ortley,SD,South Dakota,township,FALSE,46109,Roberts
+4610959300,Sisseton,Sisseton,SD,South Dakota,township,FALSE,46109,Roberts
+4610960620,Springdale,Springdale,SD,South Dakota,township,FALSE,46109,Roberts
+4610960740,Spring Grove,Spring Grove,SD,South Dakota,township,FALSE,46109,Roberts
+4610962260,Summit,Summit,SD,South Dakota,township,FALSE,46109,Roberts
+4610967180,Victor,Victor,SD,South Dakota,township,FALSE,46109,Roberts
+4610971420,White Rock,White Rock,SD,South Dakota,township,FALSE,46109,Roberts
+4611100420,Afton,Afton,SD,South Dakota,township,FALSE,46111,Sanborn
+4611104780,Benedict,Benedict,SD,South Dakota,township,FALSE,46111,Sanborn
+4611108940,Butler,Butler,SD,South Dakota,township,FALSE,46111,Sanborn
+4611116540,Diana,Diana,SD,South Dakota,township,FALSE,46111,Sanborn
+4611118780,Elliott,Elliott,SD,South Dakota,township,FALSE,46111,Sanborn
+4611121940,Floyd,Floyd,SD,South Dakota,township,FALSE,46111,Sanborn
+4611132300,Jackson,Jackson,SD,South Dakota,township,FALSE,46111,Sanborn
+4611136660,Letcher,Letcher,SD,South Dakota,township,FALSE,46111,Sanborn
+4611138460,Logan,Logan,SD,South Dakota,township,FALSE,46111,Sanborn
+4611147020,Oneida,Oneida,SD,South Dakota,township,FALSE,46111,Sanborn
+4611153140,Ravenna,Ravenna,SD,South Dakota,township,FALSE,46111,Sanborn
+4611158820,Silver Creek,Silver Creek,SD,South Dakota,township,FALSE,46111,Sanborn
+4611164820,Twin Lake,Twin Lake,SD,South Dakota,township,FALSE,46111,Sanborn
+4611165460,Union,Union,SD,South Dakota,township,FALSE,46111,Sanborn
+4611168860,Warren,Warren,SD,South Dakota,township,FALSE,46111,Sanborn
+4611172740,Woonsocket,Woonsocket,SD,South Dakota,township,FALSE,46111,Sanborn
+4611501700,Antelope,Antelope,SD,South Dakota,township,FALSE,46115,Spink
+4611502700,Athol,Athol,SD,South Dakota,township,FALSE,46115,Spink
+4611504420,Belle Plaine,Belle Plaine,SD,South Dakota,township,FALSE,46115,Spink
+4611504580,Belmont,Belmont,SD,South Dakota,township,FALSE,46115,Spink
+4611504900,Benton,Benton,SD,South Dakota,township,FALSE,46115,Spink
+4611504940,Beotia,Beotia,SD,South Dakota,township,FALSE,46115,Spink
+4611508300,Buffalo,Buffalo,SD,South Dakota,township,FALSE,46115,Spink
+4611509740,Capitola,Capitola,SD,South Dakota,township,FALSE,46115,Spink
+4611512940,Clifton,Clifton,SD,South Dakota,township,FALSE,46115,Spink
+4611513740,Conde,Conde,SD,South Dakota,township,FALSE,46115,Spink
+4611513900,Cornwall,Cornwall,SD,South Dakota,township,FALSE,46115,Spink
+4611514420,Crandon,Crandon,SD,South Dakota,township,FALSE,46115,Spink
+4611520260,Exline,Exline,SD,South Dakota,township,FALSE,46115,Spink
+4611522620,Frankfort,Frankfort,SD,South Dakota,township,FALSE,46115,Spink
+4611523740,Garfield,Garfield,SD,South Dakota,township,FALSE,46115,Spink
+4611525780,Great Bend,Great Bend,SD,South Dakota,township,FALSE,46115,Spink
+4611526460,Groveland,Groveland,SD,South Dakota,township,FALSE,46115,Spink
+4611527180,Harmony,Harmony,SD,South Dakota,township,FALSE,46115,Spink
+4611527380,Harrison,Harrison,SD,South Dakota,township,FALSE,46115,Spink
+4611532660,Jefferson,Jefferson,SD,South Dakota,township,FALSE,46115,Spink
+4611535020,Lake,Lake,SD,South Dakota,township,FALSE,46115,Spink
+4611535980,La Prairie,La Prairie,SD,South Dakota,township,FALSE,46115,Spink
+4611537660,Lincoln,Lincoln,SD,South Dakota,township,FALSE,46115,Spink
+4611538140,Lodi,Lodi,SD,South Dakota,township,FALSE,46115,Spink
+4611541900,Mellette,Mellette,SD,South Dakota,township,FALSE,46115,Spink
+4611545780,Northville,Northville,SD,South Dakota,township,FALSE,46115,Spink
+4611546860,Olean,Olean,SD,South Dakota,township,FALSE,46115,Spink
+4611551620,Prairie Center,Prairie Center,SD,South Dakota,township,FALSE,46115,Spink
+4611553500,Redfield,Redfield,SD,South Dakota,township,FALSE,46115,Spink
+4611554380,Richfield,Richfield,SD,South Dakota,township,FALSE,46115,Spink
+4611560420,Spring,Spring,SD,South Dakota,township,FALSE,46115,Spink
+4611562300,Sumner,Sumner,SD,South Dakota,township,FALSE,46115,Spink
+4611563260,Tetonka,Tetonka,SD,South Dakota,township,FALSE,46115,Spink
+4611563420,Three Rivers,Three Rivers,SD,South Dakota,township,FALSE,46115,Spink
+4611564340,Tulare,Tulare,SD,South Dakota,township,FALSE,46115,Spink
+4611564580,Turton,Turton,SD,South Dakota,township,FALSE,46115,Spink
+4611565500,Union,Union,SD,South Dakota,township,FALSE,46115,Spink
+4612303620,Banner,Banner,SD,South Dakota,township,FALSE,46123,Tripp
+4612304140,Beaver Creek,Beaver Creek,SD,South Dakota,township,FALSE,46123,Tripp
+4612305700,Black,Black,SD,South Dakota,township,FALSE,46123,Tripp
+4612307900,Brunson,Brunson,SD,South Dakota,township,FALSE,46123,Tripp
+4612308420,Bull Creek,Bull Creek,SD,South Dakota,township,FALSE,46123,Tripp
+4612310180,Carter,Carter,SD,South Dakota,township,FALSE,46123,Tripp
+4612313340,Colome,Colome,SD,South Dakota,township,FALSE,46123,Tripp
+4612313780,Condon,Condon,SD,South Dakota,township,FALSE,46123,Tripp
+4612315020,Curlew,Curlew,SD,South Dakota,township,FALSE,46123,Tripp
+4612316780,Dog Ear,Dog Ear,SD,South Dakota,township,FALSE,46123,Tripp
+4612318860,Elliston,Elliston,SD,South Dakota,township,FALSE,46123,Tripp
+4612326140,Greenwood,Greenwood,SD,South Dakota,township,FALSE,46123,Tripp
+4612329780,Holsclaw,Holsclaw,SD,South Dakota,township,FALSE,46123,Tripp
+4612330820,Huggins,Huggins,SD,South Dakota,township,FALSE,46123,Tripp
+4612331260,Ideal,Ideal,SD,South Dakota,township,FALSE,46123,Tripp
+4612332100,Irwin,Irwin,SD,South Dakota,township,FALSE,46123,Tripp
+4612332980,Jordan,Jordan,SD,South Dakota,township,FALSE,46123,Tripp
+4612333780,Keyapaha,Keyapaha,SD,South Dakota,township,FALSE,46123,Tripp
+4612334060,King,King,SD,South Dakota,township,FALSE,46123,Tripp
+4612335060,Lake,Lake,SD,South Dakota,township,FALSE,46123,Tripp
+4612335700,Lamro,Lamro,SD,South Dakota,township,FALSE,46123,Tripp
+4612337700,Lincoln,Lincoln,SD,South Dakota,township,FALSE,46123,Tripp
+4612338580,Lone Star,Lone Star,SD,South Dakota,township,FALSE,46123,Tripp
+4612338740,Lone Tree,Lone Tree,SD,South Dakota,township,FALSE,46123,Tripp
+4612340100,McNeely,McNeely,SD,South Dakota,township,FALSE,46123,Tripp
+4612342420,Millboro,Millboro,SD,South Dakota,township,FALSE,46123,Tripp
+4612349940,Plainview,Plainview,SD,South Dakota,township,FALSE,46123,Tripp
+4612350980,Pleasant Valley,Pleasant Valley,SD,South Dakota,township,FALSE,46123,Tripp
+4612351100,Pleasant View,Pleasant View,SD,South Dakota,township,FALSE,46123,Tripp
+4612352820,Rames,Rames,SD,South Dakota,township,FALSE,46123,Tripp
+4612356100,Rosedale,Rosedale,SD,South Dakota,township,FALSE,46123,Tripp
+4612356260,Roseland,Roseland,SD,South Dakota,township,FALSE,46123,Tripp
+4612361380,Star Prairie,Star Prairie,SD,South Dakota,township,FALSE,46123,Tripp
+4612361500,Star Valley,Star Valley,SD,South Dakota,township,FALSE,46123,Tripp
+4612361660,Stewart,Stewart,SD,South Dakota,township,FALSE,46123,Tripp
+4612362140,Sully,Sully,SD,South Dakota,township,FALSE,46123,Tripp
+4612363060,Taylor,Taylor,SD,South Dakota,township,FALSE,46123,Tripp
+4612366220,Valley,Valley,SD,South Dakota,township,FALSE,46123,Tripp
+4612369660,Weaver,Weaver,SD,South Dakota,township,FALSE,46123,Tripp
+4612371860,Willow Creek,Willow Creek,SD,South Dakota,township,FALSE,46123,Tripp
+4612372060,Wilson,Wilson,SD,South Dakota,township,FALSE,46123,Tripp
+4612372380,Witten,Witten,SD,South Dakota,township,FALSE,46123,Tripp
+4612372860,Wortman,Wortman,SD,South Dakota,township,FALSE,46123,Tripp
+4612507700,Brothersfield,Brothersfield,SD,South Dakota,township,FALSE,46125,Turner
+4612511100,Centerville,Centerville,SD,South Dakota,township,FALSE,46125,Turner
+4612511900,Childstown,Childstown,SD,South Dakota,township,FALSE,46125,Turner
+4612515380,Daneville,Daneville,SD,South Dakota,township,FALSE,46125,Turner
+4612516900,Dolton,Dolton,SD,South Dakota,township,FALSE,46125,Turner
+4612524220,Germantown,Germantown,SD,South Dakota,township,FALSE,46125,Turner
+4612529820,Home,Home,SD,South Dakota,township,FALSE,46125,Turner
+4612531020,Hurley,Hurley,SD,South Dakota,township,FALSE,46125,Turner
+4612540900,Marion,Marion,SD,South Dakota,township,FALSE,46125,Turner
+4612542100,Middleton,Middleton,SD,South Dakota,township,FALSE,46125,Turner
+4612543420,Monroe,Monroe,SD,South Dakota,township,FALSE,46125,Turner
+4612545980,Norway,Norway,SD,South Dakota,township,FALSE,46125,Turner
+4612548420,Parker,Parker,SD,South Dakota,township,FALSE,46125,Turner
+4612556180,Rosefield,Rosefield,SD,South Dakota,township,FALSE,46125,Turner
+4612557420,Salem,Salem,SD,South Dakota,township,FALSE,46125,Turner
+4612561140,Spring Valley,Spring Valley,SD,South Dakota,township,FALSE,46125,Turner
+4612562580,Swan Lake,Swan Lake,SD,South Dakota,township,FALSE,46125,Turner
+4612564500,Turner,Turner,SD,South Dakota,township,FALSE,46125,Turner
+4612700740,Alcester,Alcester,SD,South Dakota,township,FALSE,46127,Union
+4612705380,Big Sioux,Big Sioux,SD,South Dakota,township,FALSE,46127,Union
+4612705460,Big Springs,Big Springs,SD,South Dakota,township,FALSE,46127,Union
+4612707860,Brule,Brule,SD,South Dakota,township,FALSE,46127,Union
+4612711980,Civil Bend,Civil Bend,SD,South Dakota,township,FALSE,46127,Union
+4612718660,Elk Point,Elk Point,SD,South Dakota,township,FALSE,46127,Union
+4612719500,Emmet,Emmet,SD,South Dakota,township,FALSE,46127,Union
+4612732740,Jefferson,Jefferson,SD,South Dakota,township,FALSE,46127,Union
+4612751540,Prairie,Prairie,SD,South Dakota,township,FALSE,46127,Union
+4612759140,Sioux Valley,Sioux Valley,SD,South Dakota,township,FALSE,46127,Union
+4612760140,Spink,Spink,SD,South Dakota,township,FALSE,46127,Union
+4612767580,Virginia,Virginia,SD,South Dakota,township,FALSE,46127,Union
+4613523940,Gayville,Gayville,SD,South Dakota,township,FALSE,46135,Yankton
+4613532380,Jamesville,Jamesville,SD,South Dakota,township,FALSE,46135,Yankton
+4613540820,Marindahl,Marindahl,SD,South Dakota,township,FALSE,46135,Yankton
+4613541540,Mayfield,Mayfield,SD,South Dakota,township,FALSE,46135,Yankton
+4613543020,Mission Hill,Mission Hill,SD,South Dakota,township,FALSE,46135,Yankton
+4613564460,Turkey Valley,Turkey Valley,SD,South Dakota,township,FALSE,46135,Yankton
+4613565820,Utica,Utica,SD,South Dakota,township,FALSE,46135,Yankton
+4613567820,Volin,Volin,SD,South Dakota,township,FALSE,46135,Yankton
+4613568540,Walshtown,Walshtown,SD,South Dakota,township,FALSE,46135,Yankton

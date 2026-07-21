@@ -1,0 +1,1982 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+1800140,Aberdeen,Aberdeen,IN,Indiana,cdp,FALSE,18127,Porter
+1800154,Abington,Abington,IN,Indiana,cdp,FALSE,18177,Wayne
+1800352,Adams,Adams,IN,Indiana,cdp,FALSE,18031,Decatur
+1800532,Adams Lake,Adams Lake,IN,Indiana,cdp,FALSE,18087,LaGrange
+1800640,Advance,Advance,IN,Indiana,town,TRUE,18011,Boone
+1800748,Akron,Akron,IN,Indiana,town,TRUE,18049,Fulton
+1800784,Alamo,Alamo,IN,Indiana,town,TRUE,18107,Montgomery
+1800802,Albany,Albany,IN,Indiana,town,TRUE,18035,Delaware
+1800820,Albion,Albion,IN,Indiana,town,TRUE,18113,Noble
+1800910,Alexandria,Alexandria,IN,Indiana,city,TRUE,18095,Madison
+1800946,Alford,Alford,IN,Indiana,cdp,FALSE,18125,Pike
+1800964,Alfordsville,Alfordsville,IN,Indiana,town,TRUE,18027,Daviess
+1801270,Alton,Alton,IN,Indiana,town,TRUE,18025,Crawford
+1801288,Altona,Altona,IN,Indiana,town,TRUE,18033,DeKalb
+1801342,Ambia,Ambia,IN,Indiana,town,TRUE,18007,Benton
+1801360,Amboy,Amboy,IN,Indiana,town,TRUE,18103,Miami
+1801396,Americus,Americus,IN,Indiana,cdp,FALSE,18157,Tippecanoe
+1801432,Amity,Amity,IN,Indiana,cdp,FALSE,18081,Johnson
+1801450,Amo,Amo,IN,Indiana,town,TRUE,18063,Hendricks
+1801468,Anderson,Anderson,IN,Indiana,city,TRUE,18095,Madison
+1801594,Andersonville,Andersonville,IN,Indiana,cdp,FALSE,18047,Franklin
+1801612,Andrews,Andrews,IN,Indiana,town,TRUE,18069,Huntington
+1801666,Angola,Angola,IN,Indiana,city,TRUE,18151,Steuben
+1801738,Anoka,Anoka,IN,Indiana,cdp,FALSE,18017,Cass
+1801810,Antioch,Antioch,IN,Indiana,cdp,FALSE,18023,Clinton
+1801954,Arcadia,Arcadia,IN,Indiana,town,TRUE,18057,Hamilton
+1801990,Arcola,Arcola,IN,Indiana,cdp,FALSE,18003,Allen
+1802026,Ardmore,Ardmore,IN,Indiana,cdp,FALSE,18141,St. Joseph
+1802044,Argos,Argos,IN,Indiana,town,TRUE,18099,Marshall
+1802116,Arlington,Arlington,IN,Indiana,cdp,FALSE,18139,Rush
+1802296,Arthur,Arthur,IN,Indiana,cdp,FALSE,18125,Pike
+1802458,Ashley,Ashley,IN,Indiana,town,TRUE,18033,DeKalb
+1802602,Atlanta,Atlanta,IN,Indiana,town,TRUE,18057,Hamilton
+1802620,Attica,Attica,IN,Indiana,city,TRUE,18045,Fountain
+1802674,Auburn,Auburn,IN,Indiana,city,TRUE,18033,DeKalb
+1802782,Aurora,Aurora,IN,Indiana,city,TRUE,18029,Dearborn
+1802800,Austin,Austin,IN,Indiana,city,TRUE,18143,Scott
+1802872,Avilla,Avilla,IN,Indiana,town,TRUE,18113,Noble
+1802890,Avoca,Avoca,IN,Indiana,cdp,FALSE,18093,Lawrence
+1802908,Avon,Avon,IN,Indiana,town,TRUE,18063,Hendricks
+1803052,Azalia,Azalia,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1803142,Bainbridge,Bainbridge,IN,Indiana,town,TRUE,18133,Putnam
+1803358,Barbee,Barbee,IN,Indiana,cdp,FALSE,18085,Kosciusko
+1803394,Bargersville,Bargersville,IN,Indiana,town,TRUE,18081,Johnson
+1803610,Bass Lake,Bass Lake,IN,Indiana,cdp,FALSE,18149,Starke
+1803664,Batesville,Batesville,IN,Indiana,city,TRUE,18137,Ripley
+1803718,Battle Ground,Battle Ground,IN,Indiana,town,TRUE,18157,Tippecanoe
+1803898,Bear Lake,Bear Lake,IN,Indiana,cdp,FALSE,18113,Noble
+1804032,Beaver Dam,Beaver Dam,IN,Indiana,cdp,FALSE,18085,Kosciusko
+1804114,Bedford,Bedford,IN,Indiana,city,TRUE,18093,Lawrence
+1804204,Beech Grove,Beech Grove,IN,Indiana,city,TRUE,18097,Marion
+1804456,Belleville,Belleville,IN,Indiana,cdp,FALSE,18063,Hendricks
+1804726,Bennetts Switch,Bennetts Switch,IN,Indiana,cdp,FALSE,18103,Miami
+1804780,Benton,Benton,IN,Indiana,cdp,FALSE,18039,Elkhart
+1804888,Berne,Berne,IN,Indiana,city,TRUE,18001,Adams
+1804978,Bethany,Bethany,IN,Indiana,town,TRUE,18109,Morgan
+1805050,Bethel Village,Bethel Village,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1805158,Beverly Shores,Beverly Shores,IN,Indiana,town,TRUE,18127,Porter
+1805176,Bicknell,Bicknell,IN,Indiana,city,TRUE,18083,Knox
+1805230,Big Lake,Big Lake,IN,Indiana,cdp,FALSE,18113,Noble
+1805284,Billtown,Billtown,IN,Indiana,cdp,FALSE,18021,Clay
+1805338,Bippus,Bippus,IN,Indiana,cdp,FALSE,18069,Huntington
+1805374,Birdseye,Birdseye,IN,Indiana,town,TRUE,18037,Dubois
+1805644,Blairsville,Blairsville,IN,Indiana,cdp,FALSE,18129,Posey
+1805662,Blanford,Blanford,IN,Indiana,cdp,FALSE,18165,Vermillion
+1805680,Blocher,Blocher,IN,Indiana,cdp,FALSE,18143,Scott
+1805716,Bloomfield,Bloomfield,IN,Indiana,town,TRUE,18055,Greene
+1805788,Bloomingdale,Bloomingdale,IN,Indiana,town,TRUE,18121,Parke
+1805806,Blooming Grove,Blooming Grove,IN,Indiana,cdp,FALSE,18047,Franklin
+1805860,Bloomington,Bloomington,IN,Indiana,city,TRUE,18105,Monroe
+1805896,Blountsville,Blountsville,IN,Indiana,town,TRUE,18065,Henry
+1806022,Blue Ridge,Blue Ridge,IN,Indiana,cdp,FALSE,18145,Shelby
+1806220,Bluffton,Bluffton,IN,Indiana,city,TRUE,18179,Wells
+1806292,Boggstown,Boggstown,IN,Indiana,cdp,FALSE,18145,Shelby
+1806598,Boone Grove,Boone Grove,IN,Indiana,cdp,FALSE,18127,Porter
+1806616,Boonville,Boonville,IN,Indiana,city,TRUE,18173,Warrick
+1806634,Borden,Borden,IN,Indiana,town,TRUE,18019,Clark
+1806652,Boston,Boston,IN,Indiana,town,TRUE,18177,Wayne
+1806706,Boswell,Boswell,IN,Indiana,town,TRUE,18007,Benton
+1806760,Bourbon,Bourbon,IN,Indiana,town,TRUE,18099,Marshall
+1806832,Bowling Green,Bowling Green,IN,Indiana,cdp,FALSE,18021,Clay
+1806904,Boxley,Boxley,IN,Indiana,cdp,FALSE,18057,Hamilton
+1807174,Brazil,Brazil,IN,Indiana,city,TRUE,18021,Clay
+1807318,Bremen,Bremen,IN,Indiana,town,TRUE,18099,Marshall
+1807426,Bretzville,Bretzville,IN,Indiana,cdp,FALSE,18037,Dubois
+1807570,Bridgeton,Bridgeton,IN,Indiana,cdp,FALSE,18121,Parke
+1807624,Bright,Bright,IN,Indiana,cdp,FALSE,18029,Dearborn
+1807678,Brimfield,Brimfield,IN,Indiana,cdp,FALSE,18113,Noble
+1807714,Bringhurst,Bringhurst,IN,Indiana,cdp,FALSE,18015,Carroll
+1807750,Bristol,Bristol,IN,Indiana,town,TRUE,18039,Elkhart
+1807966,Brook,Brook,IN,Indiana,town,TRUE,18111,Newton
+1808038,Brooklyn,Brooklyn,IN,Indiana,town,TRUE,18109,Morgan
+1808092,Brooksburg,Brooksburg,IN,Indiana,town,TRUE,18077,Jefferson
+1808146,Brookston,Brookston,IN,Indiana,town,TRUE,18181,White
+1808182,Brookville,Brookville,IN,Indiana,town,TRUE,18047,Franklin
+1808416,Brownsburg,Brownsburg,IN,Indiana,town,TRUE,18063,Hendricks
+1808434,Browns Crossing,Browns Crossing,IN,Indiana,cdp,FALSE,18109,Morgan
+1808470,Brownstown,Brownstown,IN,Indiana,town,TRUE,18071,Jackson
+1808524,Brownsville,Brownsville,IN,Indiana,cdp,FALSE,18161,Union
+1808578,Bruceville,Bruceville,IN,Indiana,town,TRUE,18083,Knox
+1808704,Bryant,Bryant,IN,Indiana,town,TRUE,18075,Jay
+1808812,Buck Creek,Buck Creek,IN,Indiana,cdp,FALSE,18157,Tippecanoe
+1808848,Buckskin,Buckskin,IN,Indiana,cdp,FALSE,18051,Gibson
+1808992,Buffalo,Buffalo,IN,Indiana,cdp,FALSE,18181,White
+1809136,Bunker Hill,Bunker Hill,IN,Indiana,town,TRUE,18103,Miami
+1809226,Burket,Burket,IN,Indiana,town,TRUE,18085,Kosciusko
+1809244,Burlington,Burlington,IN,Indiana,town,TRUE,18015,Carroll
+1809298,Burnett,Burnett,IN,Indiana,cdp,FALSE,18167,Vigo
+1809316,Burnettsville,Burnettsville,IN,Indiana,town,TRUE,18181,White
+1809334,Burney,Burney,IN,Indiana,cdp,FALSE,18031,Decatur
+1809352,Burns City,Burns City,IN,Indiana,cdp,FALSE,18101,Martin
+1809370,Burns Harbor,Burns Harbor,IN,Indiana,town,TRUE,18127,Porter
+1809460,Burrows,Burrows,IN,Indiana,cdp,FALSE,18015,Carroll
+1809532,Butler,Butler,IN,Indiana,city,TRUE,18033,DeKalb
+1809622,Butlerville,Butlerville,IN,Indiana,cdp,FALSE,18079,Jennings
+1809712,Cadiz,Cadiz,IN,Indiana,town,TRUE,18065,Henry
+1809874,Cambridge City,Cambridge City,IN,Indiana,town,TRUE,18177,Wayne
+1809910,Camden,Camden,IN,Indiana,town,TRUE,18015,Carroll
+1810000,Campbellsburg,Campbellsburg,IN,Indiana,town,TRUE,18175,Washington
+1810036,Canaan,Canaan,IN,Indiana,cdp,FALSE,18077,Jefferson
+1810090,Cannelburg,Cannelburg,IN,Indiana,town,TRUE,18027,Daviess
+1810108,Cannelton,Cannelton,IN,Indiana,city,TRUE,18123,Perry
+1810144,Canton,Canton,IN,Indiana,cdp,FALSE,18175,Washington
+1810198,Carbon,Carbon,IN,Indiana,town,TRUE,18021,Clay
+1810270,Carlisle,Carlisle,IN,Indiana,town,TRUE,18153,Sullivan
+1810342,Carmel,Carmel,IN,Indiana,city,TRUE,18057,Hamilton
+1810558,Carrollton,Carrollton,IN,Indiana,cdp,FALSE,18059,Hancock
+1810594,Cartersburg,Cartersburg,IN,Indiana,cdp,FALSE,18063,Hendricks
+1810612,Carthage,Carthage,IN,Indiana,town,TRUE,18139,Rush
+1810774,Cass,Cass,IN,Indiana,cdp,FALSE,18153,Sullivan
+1810828,Cassville,Cassville,IN,Indiana,cdp,FALSE,18067,Howard
+1810900,Cates,Cates,IN,Indiana,cdp,FALSE,18045,Fountain
+1810954,Cayuga,Cayuga,IN,Indiana,town,TRUE,18165,Vermillion
+1811044,Cedar Grove,Cedar Grove,IN,Indiana,town,TRUE,18047,Franklin
+1811062,Cedar Lake,Cedar Lake,IN,Indiana,town,TRUE,18089,Lake
+1811134,Celestine,Celestine,IN,Indiana,cdp,FALSE,18037,Dubois
+1811188,Centenary,Centenary,IN,Indiana,cdp,FALSE,18165,Vermillion
+1811404,Center,Center,IN,Indiana,cdp,FALSE,18067,Howard
+1811746,Center Point,Center Point,IN,Indiana,town,TRUE,18021,Clay
+1811782,Centerton,Centerton,IN,Indiana,cdp,FALSE,18109,Morgan
+1811836,Centerville,Centerville,IN,Indiana,town,TRUE,18177,Wayne
+1811926,Chain-O-Lakes,Chain-O-Lakes,IN,Indiana,cdp,FALSE,18141,St. Joseph
+1811944,Chalmers,Chalmers,IN,Indiana,town,TRUE,18181,White
+1812034,Chandler,Chandler,IN,Indiana,town,TRUE,18173,Warrick
+1812124,Charlestown,Charlestown,IN,Indiana,city,TRUE,18019,Clark
+1812196,Charlottesville,Charlottesville,IN,Indiana,cdp,FALSE,18059,Hancock
+1812376,Chesterfield,Chesterfield,IN,Indiana,town,TRUE,18095,Madison
+1812412,Chesterton,Chesterton,IN,Indiana,town,TRUE,18127,Porter
+1812502,Chili,Chili,IN,Indiana,cdp,FALSE,18103,Miami
+1812574,Chrisney,Chrisney,IN,Indiana,town,TRUE,18147,Spencer
+1812610,Churubusco,Churubusco,IN,Indiana,town,TRUE,18183,Whitley
+1812628,Cicero,Cicero,IN,Indiana,town,TRUE,18057,Hamilton
+1812880,Clarksburg,Clarksburg,IN,Indiana,cdp,FALSE,18031,Decatur
+1812898,Clarks Hill,Clarks Hill,IN,Indiana,town,TRUE,18157,Tippecanoe
+1812934,Clarksville,Clarksville,IN,Indiana,town,TRUE,18019,Clark
+1813276,Clay City,Clay City,IN,Indiana,town,TRUE,18021,Clay
+1813312,Claypool,Claypool,IN,Indiana,town,TRUE,18085,Kosciusko
+1813366,Clayton,Clayton,IN,Indiana,town,TRUE,18063,Hendricks
+1813438,Clear Lake,Clear Lake,IN,Indiana,town,TRUE,18151,Steuben
+1813492,Clermont,Clermont,IN,Indiana,town,TRUE,18097,Marion
+1813582,Clifford,Clifford,IN,Indiana,town,TRUE,18005,Bartholomew
+1813780,Clinton,Clinton,IN,Indiana,city,TRUE,18165,Vermillion
+1813852,Cloverdale,Cloverdale,IN,Indiana,town,TRUE,18133,Putnam
+1813888,Cloverland,Cloverland,IN,Indiana,cdp,FALSE,18021,Clay
+1813978,Coal City,Coal City,IN,Indiana,cdp,FALSE,18119,Owen
+1814032,Coalmont,Coalmont,IN,Indiana,cdp,FALSE,18021,Clay
+1814050,Coatesville,Coatesville,IN,Indiana,town,TRUE,18063,Hendricks
+1814104,Coesse,Coesse,IN,Indiana,cdp,FALSE,18183,Whitley
+1814176,Colburn,Colburn,IN,Indiana,cdp,FALSE,18157,Tippecanoe
+1814284,Colfax,Colfax,IN,Indiana,town,TRUE,18023,Clinton
+1814716,Columbia City,Columbia City,IN,Indiana,city,TRUE,18183,Whitley
+1814734,Columbus,Columbus,IN,Indiana,city,TRUE,18005,Bartholomew
+1814788,Commiskey,Commiskey,IN,Indiana,cdp,FALSE,18079,Jennings
+1814932,Connersville,Connersville,IN,Indiana,city,TRUE,18041,Fayette
+1814986,Converse,Converse,IN,Indiana,town,TRUE,18103,Miami
+1815115,Cordry Sweetwater Lakes,Cordry Sweetwater Lakes,IN,Indiana,cdp,FALSE,18013,Brown
+1815202,Cortland,Cortland,IN,Indiana,cdp,FALSE,18071,Jackson
+1815220,Corunna,Corunna,IN,Indiana,town,TRUE,18033,DeKalb
+1815238,Cory,Cory,IN,Indiana,cdp,FALSE,18021,Clay
+1815256,Corydon,Corydon,IN,Indiana,town,TRUE,18061,Harrison
+1815364,Country Club Heights,Country Club Heights,IN,Indiana,town,TRUE,18095,Madison
+1815409,Country Squire Lakes,Country Squire Lakes,IN,Indiana,cdp,FALSE,18079,Jennings
+1815490,Covington,Covington,IN,Indiana,city,TRUE,18045,Fountain
+1815526,Cowan,Cowan,IN,Indiana,cdp,FALSE,18035,Delaware
+1815616,Craigville,Craigville,IN,Indiana,cdp,FALSE,18179,Wells
+1815634,Crandall,Crandall,IN,Indiana,town,TRUE,18061,Harrison
+1815652,Crane,Crane,IN,Indiana,town,TRUE,18101,Martin
+1815742,Crawfordsville,Crawfordsville,IN,Indiana,city,TRUE,18107,Montgomery
+1815778,Cree Lake,Cree Lake,IN,Indiana,cdp,FALSE,18113,Noble
+1815994,Cromwell,Cromwell,IN,Indiana,town,TRUE,18113,Noble
+1816030,Cross Plains,Cross Plains,IN,Indiana,cdp,FALSE,18137,Ripley
+1816084,Crothersville,Crothersville,IN,Indiana,town,TRUE,18071,Jackson
+1816138,Crown Point,Crown Point,IN,Indiana,city,TRUE,18089,Lake
+1816156,Crows Nest,Crows Nest,IN,Indiana,town,TRUE,18097,Marion
+1816300,Culver,Culver,IN,Indiana,town,TRUE,18099,Marshall
+1816336,Cumberland,Cumberland,IN,Indiana,town,TRUE,18059,Hancock
+1816480,Cutler,Cutler,IN,Indiana,cdp,FALSE,18015,Carroll
+1816534,Cynthiana,Cynthiana,IN,Indiana,town,TRUE,18129,Posey
+1816624,Dale,Dale,IN,Indiana,town,TRUE,18147,Spencer
+1816642,Daleville,Daleville,IN,Indiana,town,TRUE,18035,Delaware
+1816732,Dana,Dana,IN,Indiana,town,TRUE,18165,Vermillion
+1816804,Danville,Danville,IN,Indiana,town,TRUE,18063,Hendricks
+1816840,Darlington,Darlington,IN,Indiana,town,TRUE,18107,Montgomery
+1816858,Darmstadt,Darmstadt,IN,Indiana,town,TRUE,18163,Vanderburgh
+1817002,Dayton,Dayton,IN,Indiana,town,TRUE,18157,Tippecanoe
+1817074,Decatur,Decatur,IN,Indiana,city,TRUE,18001,Adams
+1817110,Decker,Decker,IN,Indiana,town,TRUE,18083,Knox
+1817245,Deer Creek,Deer Creek,IN,Indiana,cdp,FALSE,18015,Carroll
+1817506,Delaware,Delaware,IN,Indiana,cdp,FALSE,18137,Ripley
+1817614,Delphi,Delphi,IN,Indiana,city,TRUE,18015,Carroll
+1817704,DeMotte,DeMotte,IN,Indiana,town,TRUE,18073,Jasper
+1817776,Denver,Denver,IN,Indiana,town,TRUE,18103,Miami
+1817794,Depauw,Depauw,IN,Indiana,cdp,FALSE,18061,Harrison
+1817812,Deputy,Deputy,IN,Indiana,cdp,FALSE,18077,Jefferson
+1818190,Dillsboro,Dillsboro,IN,Indiana,town,TRUE,18029,Dearborn
+1818388,Donaldson,Donaldson,IN,Indiana,cdp,FALSE,18099,Marshall
+1818550,Dover Hill,Dover Hill,IN,Indiana,cdp,FALSE,18101,Martin
+1818658,Dresser,Dresser,IN,Indiana,cdp,FALSE,18167,Vigo
+1818766,Dublin,Dublin,IN,Indiana,town,TRUE,18177,Wayne
+1818784,Dubois,Dubois,IN,Indiana,cdp,FALSE,18037,Dubois
+1818892,Dugger,Dugger,IN,Indiana,town,TRUE,18153,Sullivan
+1818982,Dune Acres,Dune Acres,IN,Indiana,town,TRUE,18127,Porter
+1819000,Duneland Beach,Duneland Beach,IN,Indiana,cdp,FALSE,18091,LaPorte
+1819054,Dunkirk,Dunkirk,IN,Indiana,city,TRUE,18075,Jay
+1819072,Dunlap,Dunlap,IN,Indiana,cdp,FALSE,18039,Elkhart
+1819162,Dunreith,Dunreith,IN,Indiana,town,TRUE,18065,Henry
+1819180,Dupont,Dupont,IN,Indiana,town,TRUE,18077,Jefferson
+1819270,Dyer,Dyer,IN,Indiana,town,TRUE,18089,Lake
+1819450,Earl Park,Earl Park,IN,Indiana,town,TRUE,18007,Benton
+1819486,East Chicago,East Chicago,IN,Indiana,city,TRUE,18089,Lake
+1819576,East Enterprise,East Enterprise,IN,Indiana,cdp,FALSE,18155,Switzerland
+1819756,East Germantown,East Germantown,IN,Indiana,town,TRUE,18177,Wayne
+1819936,East Oolitic,East Oolitic,IN,Indiana,cdp,FALSE,18093,Lawrence
+1820080,Eaton,Eaton,IN,Indiana,town,TRUE,18035,Delaware
+1820134,Eckerty,Eckerty,IN,Indiana,cdp,FALSE,18025,Crawford
+1820152,Economy,Economy,IN,Indiana,town,TRUE,18177,Wayne
+1820188,Eden,Eden,IN,Indiana,cdp,FALSE,18059,Hancock
+1820332,Edgewood,Edgewood,IN,Indiana,town,TRUE,18095,Madison
+1820404,Edinburgh,Edinburgh,IN,Indiana,town,TRUE,18081,Johnson
+1820458,Edwardsport,Edwardsport,IN,Indiana,town,TRUE,18083,Knox
+1820638,Elberfeld,Elberfeld,IN,Indiana,town,TRUE,18173,Warrick
+1820674,Elizabeth,Elizabeth,IN,Indiana,town,TRUE,18061,Harrison
+1820692,Elizabethtown,Elizabethtown,IN,Indiana,town,TRUE,18005,Bartholomew
+1820710,Elizaville,Elizaville,IN,Indiana,cdp,FALSE,18011,Boone
+1820728,Elkhart,Elkhart,IN,Indiana,city,TRUE,18039,Elkhart
+1820800,Ellettsville,Ellettsville,IN,Indiana,town,TRUE,18105,Monroe
+1820998,Elnora,Elnora,IN,Indiana,town,TRUE,18027,Daviess
+1821034,Elrod,Elrod,IN,Indiana,cdp,FALSE,18137,Ripley
+1821070,Elwood,Elwood,IN,Indiana,city,TRUE,18095,Madison
+1821106,Eminence,Eminence,IN,Indiana,cdp,FALSE,18109,Morgan
+1821124,Emison,Emison,IN,Indiana,cdp,FALSE,18083,Knox
+1821178,Enchanted Hills,Enchanted Hills,IN,Indiana,cdp,FALSE,18085,Kosciusko
+1821214,English,English,IN,Indiana,town,TRUE,18025,Crawford
+1821502,Etna Green,Etna Green,IN,Indiana,town,TRUE,18085,Kosciusko
+1821538,Eugene,Eugene,IN,Indiana,cdp,FALSE,18165,Vermillion
+1822000,Evansville,Evansville,IN,Indiana,city,TRUE,18163,Vanderburgh
+1822072,Everton,Everton,IN,Indiana,cdp,FALSE,18041,Fayette
+1822180,Fairbanks,Fairbanks,IN,Indiana,cdp,FALSE,18153,Sullivan
+1822396,Fairland,Fairland,IN,Indiana,town,TRUE,18145,Shelby
+1822432,Fairmount,Fairmount,IN,Indiana,town,TRUE,18053,Grant
+1822468,Fair Oaks,Fair Oaks,IN,Indiana,cdp,FALSE,18073,Jasper
+1822540,Fairview,Fairview,IN,Indiana,cdp,FALSE,18135,Randolph
+1822576,Fairview Park,Fairview Park,IN,Indiana,town,TRUE,18165,Vermillion
+1822738,Farmersburg,Farmersburg,IN,Indiana,town,TRUE,18153,Sullivan
+1822792,Farmland,Farmland,IN,Indiana,town,TRUE,18135,Randolph
+1822990,Ferdinand,Ferdinand,IN,Indiana,town,TRUE,18037,Dubois
+1823188,Fillmore,Fillmore,IN,Indiana,town,TRUE,18133,Putnam
+1823278,Fishers,Fishers,IN,Indiana,city,TRUE,18057,Hamilton
+1823296,Fishersburg,Fishersburg,IN,Indiana,cdp,FALSE,18095,Madison
+1823386,Fish Lake,Fish Lake,IN,Indiana,cdp,FALSE,18091,LaPorte
+1823566,Flat Rock,Flat Rock,IN,Indiana,cdp,FALSE,18145,Shelby
+1823692,Flora,Flora,IN,Indiana,town,TRUE,18015,Carroll
+1823728,Florence,Florence,IN,Indiana,cdp,FALSE,18155,Switzerland
+1823800,Floyds Knobs,Floyds Knobs,IN,Indiana,cdp,FALSE,18043,Floyd
+1823836,Folsomville,Folsomville,IN,Indiana,cdp,FALSE,18173,Warrick
+1823854,Fontanet,Fontanet,IN,Indiana,cdp,FALSE,18167,Vigo
+1823926,Forest,Forest,IN,Indiana,cdp,FALSE,18023,Clinton
+1824250,Fort Branch,Fort Branch,IN,Indiana,town,TRUE,18051,Gibson
+1824286,Fortville,Fortville,IN,Indiana,town,TRUE,18059,Hancock
+1825000,Fort Wayne,Fort Wayne,IN,Indiana,city,TRUE,18003,Allen
+1825054,Foster,Foster,IN,Indiana,cdp,FALSE,18171,Warren
+1825090,Fountain City,Fountain City,IN,Indiana,town,TRUE,18177,Wayne
+1825162,Fountaintown,Fountaintown,IN,Indiana,cdp,FALSE,18145,Shelby
+1825180,Fowler,Fowler,IN,Indiana,town,TRUE,18007,Benton
+1825198,Fowlerton,Fowlerton,IN,Indiana,town,TRUE,18053,Grant
+1825212,Foxcliff Estates,Foxcliff Estates,IN,Indiana,cdp,FALSE,18109,Morgan
+1825288,Francesville,Francesville,IN,Indiana,town,TRUE,18131,Pulaski
+1825306,Francisco,Francisco,IN,Indiana,town,TRUE,18051,Gibson
+1825324,Frankfort,Frankfort,IN,Indiana,city,TRUE,18023,Clinton
+1825450,Franklin,Franklin,IN,Indiana,city,TRUE,18081,Johnson
+1825702,Frankton,Frankton,IN,Indiana,town,TRUE,18095,Madison
+1825720,Fredericksburg,Fredericksburg,IN,Indiana,cdp,FALSE,18175,Washington
+1825810,Freelandville,Freelandville,IN,Indiana,cdp,FALSE,18083,Knox
+1825864,Freetown,Freetown,IN,Indiana,cdp,FALSE,18071,Jackson
+1825882,Fremont,Fremont,IN,Indiana,town,TRUE,18151,Steuben
+1825972,French Lick,French Lick,IN,Indiana,town,TRUE,18117,Orange
+1826152,Fulton,Fulton,IN,Indiana,town,TRUE,18049,Fulton
+1826206,Galena,Galena,IN,Indiana,cdp,FALSE,18043,Floyd
+1826242,Galveston,Galveston,IN,Indiana,town,TRUE,18017,Cass
+1826386,Garrett,Garrett,IN,Indiana,city,TRUE,18033,DeKalb
+1827000,Gary,Gary,IN,Indiana,city,TRUE,18089,Lake
+1827054,Gas City,Gas City,IN,Indiana,city,TRUE,18053,Grant
+1827072,Gaston,Gaston,IN,Indiana,town,TRUE,18035,Delaware
+1827216,Geneva,Geneva,IN,Indiana,town,TRUE,18001,Adams
+1827252,Geneva,Geneva,IN,Indiana,cdp,FALSE,18145,Shelby
+1827270,Gentryville,Gentryville,IN,Indiana,town,TRUE,18147,Spencer
+1827324,Georgetown,Georgetown,IN,Indiana,town,TRUE,18043,Floyd
+1827720,Gilmer Park,Gilmer Park,IN,Indiana,cdp,FALSE,18141,St. Joseph
+1828062,Glenwood,Glenwood,IN,Indiana,town,TRUE,18139,Rush
+1828116,Glezen,Glezen,IN,Indiana,cdp,FALSE,18125,Pike
+1828296,Goldsmith,Goldsmith,IN,Indiana,cdp,FALSE,18159,Tipton
+1828332,Goodland,Goodland,IN,Indiana,town,TRUE,18111,Newton
+1828386,Goshen,Goshen,IN,Indiana,city,TRUE,18039,Elkhart
+1828440,Gosport,Gosport,IN,Indiana,town,TRUE,18119,Owen
+1828494,Grabill,Grabill,IN,Indiana,town,TRUE,18003,Allen
+1828620,Grammer,Grammer,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1828692,Grandview,Grandview,IN,Indiana,town,TRUE,18147,Spencer
+1828728,Grandview Lake,Grandview Lake,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1828800,Granger,Granger,IN,Indiana,cdp,FALSE,18141,St. Joseph
+1828908,Grantsburg,Grantsburg,IN,Indiana,cdp,FALSE,18025,Crawford
+1829070,Grayford,Grayford,IN,Indiana,cdp,FALSE,18079,Jennings
+1829106,Graysville,Graysville,IN,Indiana,cdp,FALSE,18153,Sullivan
+1829358,Greencastle,Greencastle,IN,Indiana,city,TRUE,18133,Putnam
+1829448,Greendale,Greendale,IN,Indiana,city,TRUE,18029,Dearborn
+1829520,Greenfield,Greenfield,IN,Indiana,city,TRUE,18059,Hancock
+1829592,Green Hill,Green Hill,IN,Indiana,cdp,FALSE,18171,Warren
+1829682,Greensboro,Greensboro,IN,Indiana,town,TRUE,18065,Henry
+1829718,Greensburg,Greensburg,IN,Indiana,city,TRUE,18031,Decatur
+1829754,Greens Fork,Greens Fork,IN,Indiana,town,TRUE,18177,Wayne
+1829772,Greentown,Greentown,IN,Indiana,town,TRUE,18067,Howard
+1829844,Greenville,Greenville,IN,Indiana,town,TRUE,18043,Floyd
+1829898,Greenwood,Greenwood,IN,Indiana,city,TRUE,18081,Johnson
+1830024,Griffin,Griffin,IN,Indiana,town,TRUE,18129,Posey
+1830042,Griffith,Griffith,IN,Indiana,town,TRUE,18089,Lake
+1830060,Grissom AFB,Grissom AFB,IN,Indiana,cdp,FALSE,18103,Miami
+1830114,Groveland,Groveland,IN,Indiana,cdp,FALSE,18133,Putnam
+1830150,Groverton,Groverton,IN,Indiana,cdp,FALSE,18149,Starke
+1830294,Gwynneville,Gwynneville,IN,Indiana,cdp,FALSE,18145,Shelby
+1830402,Hagerstown,Hagerstown,IN,Indiana,town,TRUE,18177,Wayne
+1830564,Hamburg,Hamburg,IN,Indiana,cdp,FALSE,18047,Franklin
+1830594,Hamilton,Hamilton,IN,Indiana,town,TRUE,18151,Steuben
+1830708,Hamlet,Hamlet,IN,Indiana,town,TRUE,18149,Starke
+1831000,Hammond,Hammond,IN,Indiana,city,TRUE,18089,Lake
+1831180,Hanna,Hanna,IN,Indiana,cdp,FALSE,18091,LaPorte
+1831216,Hanover,Hanover,IN,Indiana,town,TRUE,18077,Jefferson
+1831396,Hardinsburg,Hardinsburg,IN,Indiana,cdp,FALSE,18175,Washington
+1831432,Harlan,Harlan,IN,Indiana,cdp,FALSE,18003,Allen
+1831486,Harmony,Harmony,IN,Indiana,town,TRUE,18021,Clay
+1832098,Harrison Lake,Harrison Lake,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1832170,Harrodsburg,Harrodsburg,IN,Indiana,cdp,FALSE,18105,Monroe
+1832242,Hartford City,Hartford City,IN,Indiana,city,TRUE,18009,Blackford
+1832332,Hartsville,Hartsville,IN,Indiana,town,TRUE,18005,Bartholomew
+1832422,Hashtown,Hashtown,IN,Indiana,cdp,FALSE,18055,Greene
+1832494,Hatfield,Hatfield,IN,Indiana,cdp,FALSE,18147,Spencer
+1832512,Haubstadt,Haubstadt,IN,Indiana,town,TRUE,18051,Gibson
+1832584,Hayden,Hayden,IN,Indiana,cdp,FALSE,18079,Jennings
+1832638,Haysville,Haysville,IN,Indiana,cdp,FALSE,18037,Dubois
+1832728,Hazleton,Hazleton,IN,Indiana,town,TRUE,18051,Gibson
+1832768,Hartz Lake,Hartz Lake,IN,Indiana,cdp,FALSE,18149,Starke
+1832818,Hebron,Hebron,IN,Indiana,town,TRUE,18127,Porter
+1832854,Hedrick,Hedrick,IN,Indiana,cdp,FALSE,18171,Warren
+1832926,Helmer,Helmer,IN,Indiana,cdp,FALSE,18151,Steuben
+1832944,Helmsburg,Helmsburg,IN,Indiana,cdp,FALSE,18013,Brown
+1832980,Heltonville,Heltonville,IN,Indiana,cdp,FALSE,18093,Lawrence
+1832998,Hemlock,Hemlock,IN,Indiana,cdp,FALSE,18067,Howard
+1833142,Henryville,Henryville,IN,Indiana,cdp,FALSE,18019,Clark
+1833178,Herbst,Herbst,IN,Indiana,cdp,FALSE,18053,Grant
+1833187,Heritage Lake,Heritage Lake,IN,Indiana,cdp,FALSE,18133,Putnam
+1833214,Hessen Cassel,Hessen Cassel,IN,Indiana,cdp,FALSE,18003,Allen
+1833392,Hidden Valley,Hidden Valley,IN,Indiana,cdp,FALSE,18029,Dearborn
+1833466,Highland,Highland,IN,Indiana,town,TRUE,18089,Lake
+1833484,Highland,Highland,IN,Indiana,cdp,FALSE,18163,Vanderburgh
+1833826,Hillisburg,Hillisburg,IN,Indiana,cdp,FALSE,18023,Clinton
+1833862,Hillsboro,Hillsboro,IN,Indiana,town,TRUE,18045,Fountain
+1833952,Hillsdale,Hillsdale,IN,Indiana,cdp,FALSE,18165,Vermillion
+1834096,Hoagland,Hoagland,IN,Indiana,cdp,FALSE,18003,Allen
+1834114,Hobart,Hobart,IN,Indiana,city,TRUE,18089,Lake
+1834168,Hobbs,Hobbs,IN,Indiana,cdp,FALSE,18159,Tipton
+1834186,Hoffman Lake,Hoffman Lake,IN,Indiana,cdp,FALSE,18085,Kosciusko
+1834284,Holiday Woods,Holiday Woods,IN,Indiana,cdp,FALSE,18151,Steuben
+1834294,Holland,Holland,IN,Indiana,town,TRUE,18037,Dubois
+1834366,Holton,Holton,IN,Indiana,town,TRUE,18137,Ripley
+1834420,Homecroft,Homecroft,IN,Indiana,town,TRUE,18097,Marion
+1834456,Homer,Homer,IN,Indiana,cdp,FALSE,18139,Rush
+1834744,Hope,Hope,IN,Indiana,town,TRUE,18005,Bartholomew
+1834816,Hortonville,Hortonville,IN,Indiana,cdp,FALSE,18057,Hamilton
+1834978,Howe,Howe,IN,Indiana,cdp,FALSE,18087,LaGrange
+1835086,Hudson,Hudson,IN,Indiana,town,TRUE,18151,Steuben
+1835104,Hudson Lake,Hudson Lake,IN,Indiana,cdp,FALSE,18091,LaPorte
+1835266,Huntertown,Huntertown,IN,Indiana,town,TRUE,18003,Allen
+1835284,Huntingburg,Huntingburg,IN,Indiana,city,TRUE,18037,Dubois
+1835302,Huntington,Huntington,IN,Indiana,city,TRUE,18069,Huntington
+1835392,Huron,Huron,IN,Indiana,cdp,FALSE,18093,Lawrence
+1835500,Hymera,Hymera,IN,Indiana,town,TRUE,18153,Sullivan
+1835536,Idaville,Idaville,IN,Indiana,cdp,FALSE,18181,White
+1835626,Independence,Independence,IN,Indiana,cdp,FALSE,18171,Warren
+1836003,Indianapolis,Indianapolis,IN,Indiana,balance,FALSE,18097,Marion
+1836306,Indian Village,Indian Village,IN,Indiana,town,TRUE,18141,St. Joseph
+1836342,Ingalls,Ingalls,IN,Indiana,town,TRUE,18095,Madison
+1836468,Ireland,Ireland,IN,Indiana,cdp,FALSE,18037,Dubois
+1837674,Jalapa,Jalapa,IN,Indiana,cdp,FALSE,18053,Grant
+1837692,Jamestown,Jamestown,IN,Indiana,town,TRUE,18011,Boone
+1837764,Jasonville,Jasonville,IN,Indiana,city,TRUE,18055,Greene
+1837782,Jasper,Jasper,IN,Indiana,city,TRUE,18037,Dubois
+1837908,Jefferson,Jefferson,IN,Indiana,cdp,FALSE,18023,Clinton
+1838358,Jeffersonville,Jeffersonville,IN,Indiana,city,TRUE,18019,Clark
+1838484,Jerome,Jerome,IN,Indiana,cdp,FALSE,18067,Howard
+1838547,Jimmerson Lake,Jimmerson Lake,IN,Indiana,cdp,FALSE,18151,Steuben
+1838664,Johnson,Johnson,IN,Indiana,cdp,FALSE,18051,Gibson
+1838862,Jonesboro,Jonesboro,IN,Indiana,city,TRUE,18053,Grant
+1838916,Jonesville,Jonesville,IN,Indiana,town,TRUE,18005,Bartholomew
+1839042,Judah,Judah,IN,Indiana,cdp,FALSE,18093,Lawrence
+1839078,Judson,Judson,IN,Indiana,cdp,FALSE,18121,Parke
+1839096,Judyville,Judyville,IN,Indiana,cdp,FALSE,18171,Warren
+1839366,Kempton,Kempton,IN,Indiana,town,TRUE,18159,Tipton
+1839402,Kendallville,Kendallville,IN,Indiana,city,TRUE,18113,Noble
+1839438,Kennard,Kennard,IN,Indiana,town,TRUE,18065,Henry
+1839510,Kent,Kent,IN,Indiana,cdp,FALSE,18077,Jefferson
+1839546,Kentland,Kentland,IN,Indiana,town,TRUE,18111,Newton
+1839618,Kewanna,Kewanna,IN,Indiana,town,TRUE,18049,Fulton
+1839654,Keystone,Keystone,IN,Indiana,cdp,FALSE,18179,Wells
+1839744,Kimmell,Kimmell,IN,Indiana,cdp,FALSE,18113,Noble
+1839798,Kingman,Kingman,IN,Indiana,town,TRUE,18045,Fountain
+1839816,Kingsbury,Kingsbury,IN,Indiana,town,TRUE,18091,LaPorte
+1839852,Kingsford Heights,Kingsford Heights,IN,Indiana,town,TRUE,18091,LaPorte
+1839942,Kirklin,Kirklin,IN,Indiana,town,TRUE,18023,Clinton
+1840266,Knightstown,Knightstown,IN,Indiana,town,TRUE,18065,Henry
+1840302,Knightsville,Knightsville,IN,Indiana,town,TRUE,18021,Clay
+1840374,Knox,Knox,IN,Indiana,city,TRUE,18149,Starke
+1840392,Kokomo,Kokomo,IN,Indiana,city,TRUE,18067,Howard
+1840464,Koontz Lake,Koontz Lake,IN,Indiana,cdp,FALSE,18149,Starke
+1840518,Kouts,Kouts,IN,Indiana,town,TRUE,18127,Porter
+1840536,Kramer,Kramer,IN,Indiana,cdp,FALSE,18171,Warren
+1840644,Laconia,Laconia,IN,Indiana,town,TRUE,18061,Harrison
+1840662,La Crosse,La Crosse,IN,Indiana,town,TRUE,18091,LaPorte
+1840698,Ladoga,Ladoga,IN,Indiana,town,TRUE,18107,Montgomery
+1840788,Lafayette,Lafayette,IN,Indiana,city,TRUE,18157,Tippecanoe
+1840842,La Fontaine,La Fontaine,IN,Indiana,town,TRUE,18169,Wabash
+1840860,Lagrange,Lagrange,IN,Indiana,town,TRUE,18087,LaGrange
+1840896,Lagro,Lagro,IN,Indiana,town,TRUE,18169,Wabash
+1841004,Lake Bruce,Lake Bruce,IN,Indiana,cdp,FALSE,18049,Fulton
+1841022,Lake Cicott,Lake Cicott,IN,Indiana,cdp,FALSE,18017,Cass
+1841058,Lake Dalecarlia,Lake Dalecarlia,IN,Indiana,cdp,FALSE,18089,Lake
+1841112,Lake Eliza,Lake Eliza,IN,Indiana,cdp,FALSE,18127,Porter
+1841130,Lake Everett,Lake Everett,IN,Indiana,cdp,FALSE,18003,Allen
+1841211,Lake Holiday,Lake Holiday,IN,Indiana,cdp,FALSE,18107,Montgomery
+1841215,Lake Holiday Hideaway,Lake Holiday Hideaway,IN,Indiana,cdp,FALSE,18045,Fountain
+1841400,Lake of the Woods,Lake of the Woods,IN,Indiana,cdp,FALSE,18099,Marshall
+1841444,Lake Santee,Lake Santee,IN,Indiana,cdp,FALSE,18031,Decatur
+1841463,Lakeshore Resort,Lakeshore Resort,IN,Indiana,cdp,FALSE,18047,Franklin
+1841530,Lakes of the Four Seasons,Lakes of the Four Seasons,IN,Indiana,cdp,FALSE,18089,Lake
+1841535,Lake Station,Lake Station,IN,Indiana,city,TRUE,18089,Lake
+1841562,Laketon,Laketon,IN,Indiana,cdp,FALSE,18169,Wabash
+1841580,Lake View,Lake View,IN,Indiana,cdp,FALSE,18047,Franklin
+1841652,Lake Village,Lake Village,IN,Indiana,cdp,FALSE,18111,Newton
+1841670,Lakeville,Lakeville,IN,Indiana,town,TRUE,18141,St. Joseph
+1841706,Lakewood,Lakewood,IN,Indiana,cdp,FALSE,18167,Vigo
+1841796,Lamb,Lamb,IN,Indiana,cdp,FALSE,18155,Switzerland
+1841994,Landess,Landess,IN,Indiana,cdp,FALSE,18053,Grant
+1842048,Lanesville,Lanesville,IN,Indiana,town,TRUE,18061,Harrison
+1842138,Laotto,Laotto,IN,Indiana,cdp,FALSE,18113,Noble
+1842192,La Paz,La Paz,IN,Indiana,town,TRUE,18099,Marshall
+1842228,Lapel,Lapel,IN,Indiana,town,TRUE,18095,Madison
+1842246,La Porte,La Porte,IN,Indiana,city,TRUE,18091,LaPorte
+1842282,Larwill,Larwill,IN,Indiana,town,TRUE,18183,Whitley
+1842318,Laud,Laud,IN,Indiana,cdp,FALSE,18183,Whitley
+1842372,Laurel,Laurel,IN,Indiana,town,TRUE,18047,Franklin
+1842426,Lawrence,Lawrence,IN,Indiana,city,TRUE,18097,Marion
+1842462,Lawrenceburg,Lawrenceburg,IN,Indiana,city,TRUE,18029,Dearborn
+1842516,Lawrenceport,Lawrenceport,IN,Indiana,cdp,FALSE,18093,Lawrence
+1842606,Leavenworth,Leavenworth,IN,Indiana,town,TRUE,18025,Crawford
+1842624,Lebanon,Lebanon,IN,Indiana,city,TRUE,18011,Boone
+1842678,Leesburg,Leesburg,IN,Indiana,town,TRUE,18085,Kosciusko
+1842822,Leiters Ford,Leiters Ford,IN,Indiana,cdp,FALSE,18049,Fulton
+1842861,Leo-Cedarville,Leo-Cedarville,IN,Indiana,town,TRUE,18003,Allen
+1842876,Leopold,Leopold,IN,Indiana,cdp,FALSE,18123,Perry
+1842930,Leroy,Leroy,IN,Indiana,cdp,FALSE,18089,Lake
+1842984,Letts,Letts,IN,Indiana,cdp,FALSE,18031,Decatur
+1843020,Lewis,Lewis,IN,Indiana,cdp,FALSE,18167,Vigo
+1843074,Lewisville,Lewisville,IN,Indiana,town,TRUE,18065,Henry
+1843434,Liberty,Liberty,IN,Indiana,town,TRUE,18161,Union
+1843542,Liberty Center,Liberty Center,IN,Indiana,cdp,FALSE,18179,Wells
+1843596,Liberty Mills,Liberty Mills,IN,Indiana,cdp,FALSE,18169,Wabash
+1843632,Libertyville,Libertyville,IN,Indiana,cdp,FALSE,18167,Vigo
+1843686,Ligonier,Ligonier,IN,Indiana,city,TRUE,18113,Noble
+1843776,Lincoln,Lincoln,IN,Indiana,cdp,FALSE,18017,Cass
+1844082,Linden,Linden,IN,Indiana,town,TRUE,18107,Montgomery
+1844154,Linn Grove,Linn Grove,IN,Indiana,cdp,FALSE,18001,Adams
+1844172,Linnsburg,Linnsburg,IN,Indiana,cdp,FALSE,18107,Montgomery
+1844190,Linton,Linton,IN,Indiana,city,TRUE,18055,Greene
+1844370,Little York,Little York,IN,Indiana,town,TRUE,18175,Washington
+1844424,Livonia,Livonia,IN,Indiana,town,TRUE,18175,Washington
+1844442,Lizton,Lizton,IN,Indiana,town,TRUE,18063,Hendricks
+1844658,Logansport,Logansport,IN,Indiana,city,TRUE,18017,Cass
+1844712,London,London,IN,Indiana,cdp,FALSE,18145,Shelby
+1844784,Long Beach,Long Beach,IN,Indiana,town,TRUE,18091,LaPorte
+1844910,Loogootee,Loogootee,IN,Indiana,city,TRUE,18101,Martin
+1845000,Losantville,Losantville,IN,Indiana,town,TRUE,18135,Randolph
+1845144,Lowell,Lowell,IN,Indiana,town,TRUE,18089,Lake
+1845234,Lucerne,Lucerne,IN,Indiana,cdp,FALSE,18017,Cass
+1845396,Lyford,Lyford,IN,Indiana,cdp,FALSE,18121,Parke
+1845468,Lynn,Lynn,IN,Indiana,town,TRUE,18135,Randolph
+1845486,Lynnville,Lynnville,IN,Indiana,town,TRUE,18173,Warrick
+1845504,Lyons,Lyons,IN,Indiana,town,TRUE,18055,Greene
+1845648,McCordsville,McCordsville,IN,Indiana,town,TRUE,18059,Hancock
+1845720,Mace,Mace,IN,Indiana,cdp,FALSE,18107,Montgomery
+1845774,Mackey,Mackey,IN,Indiana,town,TRUE,18051,Gibson
+1845864,Macy,Macy,IN,Indiana,town,TRUE,18103,Miami
+1845990,Madison,Madison,IN,Indiana,city,TRUE,18077,Jefferson
+1846296,Malden,Malden,IN,Indiana,cdp,FALSE,18127,Porter
+1846350,Manchester,Manchester,IN,Indiana,cdp,FALSE,18029,Dearborn
+1846422,Manilla,Manilla,IN,Indiana,cdp,FALSE,18139,Rush
+1846566,Maples,Maples,IN,Indiana,cdp,FALSE,18003,Allen
+1846746,Marengo,Marengo,IN,Indiana,town,TRUE,18025,Crawford
+1846764,Mariah Hill,Mariah Hill,IN,Indiana,cdp,FALSE,18147,Spencer
+1846782,Marietta,Marietta,IN,Indiana,cdp,FALSE,18145,Shelby
+1846908,Marion,Marion,IN,Indiana,city,TRUE,18053,Grant
+1847045,Marion,Marion,IN,Indiana,cdp,FALSE,18145,Shelby
+1847160,Markle,Markle,IN,Indiana,town,TRUE,18069,Huntington
+1847178,Markleville,Markleville,IN,Indiana,town,TRUE,18095,Madison
+1847322,Marshall,Marshall,IN,Indiana,town,TRUE,18121,Parke
+1847340,Marshfield,Marshfield,IN,Indiana,cdp,FALSE,18171,Warren
+1847430,Martinsburg,Martinsburg,IN,Indiana,cdp,FALSE,18175,Washington
+1847448,Martinsville,Martinsville,IN,Indiana,city,TRUE,18109,Morgan
+1847592,Matthews,Matthews,IN,Indiana,town,TRUE,18053,Grant
+1847628,Mauckport,Mauckport,IN,Indiana,town,TRUE,18061,Harrison
+1847736,Maxwell,Maxwell,IN,Indiana,cdp,FALSE,18059,Hancock
+1847826,Mays,Mays,IN,Indiana,cdp,FALSE,18139,Rush
+1848132,Mecca,Mecca,IN,Indiana,town,TRUE,18121,Parke
+1848186,Medaryville,Medaryville,IN,Indiana,town,TRUE,18131,Pulaski
+1848240,Medora,Medora,IN,Indiana,town,TRUE,18071,Jackson
+1848294,Mellott,Mellott,IN,Indiana,town,TRUE,18045,Fountain
+1848330,Melody Hill,Melody Hill,IN,Indiana,cdp,FALSE,18163,Vanderburgh
+1848384,Memphis,Memphis,IN,Indiana,cdp,FALSE,18019,Clark
+1848402,Mentone,Mentone,IN,Indiana,town,TRUE,18085,Kosciusko
+1848456,Meridian Hills,Meridian Hills,IN,Indiana,town,TRUE,18097,Marion
+1848474,Merom,Merom,IN,Indiana,town,TRUE,18153,Sullivan
+1848510,Merriam,Merriam,IN,Indiana,cdp,FALSE,18113,Noble
+1848528,Merrillville,Merrillville,IN,Indiana,town,TRUE,18089,Lake
+1848563,Metamora,Metamora,IN,Indiana,cdp,FALSE,18047,Franklin
+1848618,Metz,Metz,IN,Indiana,cdp,FALSE,18151,Steuben
+1848636,Mexico,Mexico,IN,Indiana,cdp,FALSE,18103,Miami
+1848672,Miami,Miami,IN,Indiana,cdp,FALSE,18103,Miami
+1848744,Michiana Shores,Michiana Shores,IN,Indiana,town,TRUE,18091,LaPorte
+1848798,Michigan City,Michigan City,IN,Indiana,city,TRUE,18091,LaPorte
+1848816,Michigantown,Michigantown,IN,Indiana,town,TRUE,18023,Clinton
+1848906,Middlebury,Middlebury,IN,Indiana,cdp,FALSE,18021,Clay
+1848924,Middlebury,Middlebury,IN,Indiana,town,TRUE,18039,Elkhart
+1849014,Middletown,Middletown,IN,Indiana,town,TRUE,18065,Henry
+1849086,Midland,Midland,IN,Indiana,cdp,FALSE,18055,Greene
+1849212,Mier,Mier,IN,Indiana,cdp,FALSE,18053,Grant
+1849266,Milan,Milan,IN,Indiana,town,TRUE,18137,Ripley
+1849302,Milford,Milford,IN,Indiana,cdp,FALSE,18031,Decatur
+1849320,Milford,Milford,IN,Indiana,town,TRUE,18085,Kosciusko
+1849536,Millersburg,Millersburg,IN,Indiana,town,TRUE,18039,Elkhart
+1849626,Millgrove,Millgrove,IN,Indiana,cdp,FALSE,18009,Blackford
+1849662,Millhousen,Millhousen,IN,Indiana,town,TRUE,18031,Decatur
+1849716,Milltown,Milltown,IN,Indiana,town,TRUE,18025,Crawford
+1849734,Millville,Millville,IN,Indiana,cdp,FALSE,18065,Henry
+1849806,Milroy,Milroy,IN,Indiana,cdp,FALSE,18139,Rush
+1849860,Milton,Milton,IN,Indiana,town,TRUE,18177,Wayne
+1849892,Mineral Springs,Mineral Springs,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1849932,Mishawaka,Mishawaka,IN,Indiana,city,TRUE,18141,St. Joseph
+1849950,Mitchell,Mitchell,IN,Indiana,city,TRUE,18093,Lawrence
+1850058,Modoc,Modoc,IN,Indiana,town,TRUE,18135,Randolph
+1850094,Mongo,Mongo,IN,Indiana,cdp,FALSE,18087,LaGrange
+1850148,Monon,Monon,IN,Indiana,town,TRUE,18181,White
+1850202,Monroe,Monroe,IN,Indiana,town,TRUE,18001,Adams
+1850526,Monroe City,Monroe City,IN,Indiana,town,TRUE,18083,Knox
+1850562,Monroeville,Monroeville,IN,Indiana,town,TRUE,18003,Allen
+1850580,Monrovia,Monrovia,IN,Indiana,town,TRUE,18109,Morgan
+1850616,Monterey,Monterey,IN,Indiana,town,TRUE,18131,Pulaski
+1850652,Montezuma,Montezuma,IN,Indiana,town,TRUE,18121,Parke
+1850688,Montgomery,Montgomery,IN,Indiana,town,TRUE,18027,Daviess
+1850760,Monticello,Monticello,IN,Indiana,city,TRUE,18181,White
+1850778,Montmorenci,Montmorenci,IN,Indiana,cdp,FALSE,18157,Tippecanoe
+1850796,Montpelier,Montpelier,IN,Indiana,city,TRUE,18009,Blackford
+1850940,Mooreland,Mooreland,IN,Indiana,town,TRUE,18065,Henry
+1850958,Moores Hill,Moores Hill,IN,Indiana,town,TRUE,18029,Dearborn
+1850976,Mooresville,Mooresville,IN,Indiana,town,TRUE,18109,Morgan
+1851102,Morgantown,Morgantown,IN,Indiana,town,TRUE,18109,Morgan
+1851138,Morocco,Morocco,IN,Indiana,town,TRUE,18111,Newton
+1851174,Morris,Morris,IN,Indiana,cdp,FALSE,18137,Ripley
+1851192,Morristown,Morristown,IN,Indiana,town,TRUE,18145,Shelby
+1851318,Mount Auburn,Mount Auburn,IN,Indiana,town,TRUE,18177,Wayne
+1851336,Mount Ayr,Mount Ayr,IN,Indiana,town,TRUE,18111,Newton
+1851354,Mount Carmel,Mount Carmel,IN,Indiana,town,TRUE,18047,Franklin
+1851408,Mount Etna,Mount Etna,IN,Indiana,town,TRUE,18069,Huntington
+1851714,Mount Summit,Mount Summit,IN,Indiana,town,TRUE,18065,Henry
+1851732,Mount Vernon,Mount Vernon,IN,Indiana,city,TRUE,18129,Posey
+1851840,Mulberry,Mulberry,IN,Indiana,town,TRUE,18023,Clinton
+1851876,Muncie,Muncie,IN,Indiana,city,TRUE,18035,Delaware
+1851912,Munster,Munster,IN,Indiana,town,TRUE,18089,Lake
+1852002,Napoleon,Napoleon,IN,Indiana,town,TRUE,18137,Ripley
+1852020,Nappanee,Nappanee,IN,Indiana,city,TRUE,18039,Elkhart
+1852038,Nashville,Nashville,IN,Indiana,town,TRUE,18013,Brown
+1852146,Needham,Needham,IN,Indiana,cdp,FALSE,18081,Johnson
+1852200,Needmore,Needmore,IN,Indiana,cdp,FALSE,18093,Lawrence
+1852326,New Albany,New Albany,IN,Indiana,city,TRUE,18043,Floyd
+1852398,New Amsterdam,New Amsterdam,IN,Indiana,town,TRUE,18061,Harrison
+1852506,Newbern,Newbern,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1852524,Newberry,Newberry,IN,Indiana,town,TRUE,18055,Greene
+1852650,Newburgh,Newburgh,IN,Indiana,town,TRUE,18173,Warrick
+1852704,New Carlisle,New Carlisle,IN,Indiana,town,TRUE,18141,St. Joseph
+1852740,New Castle,New Castle,IN,Indiana,city,TRUE,18065,Henry
+1852776,New Chicago,New Chicago,IN,Indiana,town,TRUE,18089,Lake
+1852956,New Goshen,New Goshen,IN,Indiana,cdp,FALSE,18167,Vigo
+1852974,New Harmony,New Harmony,IN,Indiana,town,TRUE,18129,Posey
+1852992,New Haven,New Haven,IN,Indiana,city,TRUE,18003,Allen
+1853118,New Lebanon,New Lebanon,IN,Indiana,cdp,FALSE,18153,Sullivan
+1853154,New Lisbon,New Lisbon,IN,Indiana,cdp,FALSE,18065,Henry
+1853190,New London,New London,IN,Indiana,cdp,FALSE,18067,Howard
+1853226,New Marion,New Marion,IN,Indiana,cdp,FALSE,18137,Ripley
+1853262,New Market,New Market,IN,Indiana,town,TRUE,18107,Montgomery
+1853298,New Middletown,New Middletown,IN,Indiana,town,TRUE,18061,Harrison
+1853352,New Palestine,New Palestine,IN,Indiana,town,TRUE,18059,Hancock
+1853370,New Paris,New Paris,IN,Indiana,cdp,FALSE,18039,Elkhart
+1853388,New Pekin,New Pekin,IN,Indiana,town,TRUE,18175,Washington
+1853478,New Point,New Point,IN,Indiana,town,TRUE,18031,Decatur
+1853496,Newport,Newport,IN,Indiana,town,TRUE,18165,Vermillion
+1853532,New Richmond,New Richmond,IN,Indiana,town,TRUE,18107,Montgomery
+1853550,New Ross,New Ross,IN,Indiana,town,TRUE,18107,Montgomery
+1853586,New Salisbury,New Salisbury,IN,Indiana,cdp,FALSE,18061,Harrison
+1853676,Newtonville,Newtonville,IN,Indiana,cdp,FALSE,18147,Spencer
+1853694,Newtown,Newtown,IN,Indiana,town,TRUE,18045,Fountain
+1853712,New Trenton,New Trenton,IN,Indiana,cdp,FALSE,18047,Franklin
+1853820,New Washington,New Washington,IN,Indiana,cdp,FALSE,18019,Clark
+1853874,New Whiteland,New Whiteland,IN,Indiana,town,TRUE,18081,Johnson
+1853982,Nineveh,Nineveh,IN,Indiana,cdp,FALSE,18081,Johnson
+1854180,Noblesville,Noblesville,IN,Indiana,city,TRUE,18057,Hamilton
+1854612,North Crows Nest,North Crows Nest,IN,Indiana,town,TRUE,18097,Marion
+1854792,North Grove,North Grove,IN,Indiana,cdp,FALSE,18103,Miami
+1854900,North Judson,North Judson,IN,Indiana,town,TRUE,18149,Starke
+1854918,North Liberty,North Liberty,IN,Indiana,town,TRUE,18141,St. Joseph
+1854954,North Manchester,North Manchester,IN,Indiana,town,TRUE,18169,Wabash
+1855080,North Salem,North Salem,IN,Indiana,town,TRUE,18063,Hendricks
+1855098,North Terre Haute,North Terre Haute,IN,Indiana,cdp,FALSE,18167,Vigo
+1855116,North Vernon,North Vernon,IN,Indiana,city,TRUE,18079,Jennings
+1855134,North Webster,North Webster,IN,Indiana,town,TRUE,18085,Kosciusko
+1855350,Norway,Norway,IN,Indiana,cdp,FALSE,18181,White
+1855386,Notre Dame,Notre Dame,IN,Indiana,cdp,FALSE,18141,St. Joseph
+1855512,Nyona Lake,Nyona Lake,IN,Indiana,cdp,FALSE,18049,Fulton
+1855710,Oakland City,Oakland City,IN,Indiana,city,TRUE,18051,Gibson
+1855800,Oaktown,Oaktown,IN,Indiana,town,TRUE,18083,Knox
+1855818,Oakville,Oakville,IN,Indiana,cdp,FALSE,18035,Delaware
+1856052,Odon,Odon,IN,Indiana,town,TRUE,18027,Daviess
+1856088,Ogden Dunes,Ogden Dunes,IN,Indiana,town,TRUE,18127,Porter
+1856286,Oldenburg,Oldenburg,IN,Indiana,town,TRUE,18047,Franklin
+1856646,Ontario,Ontario,IN,Indiana,cdp,FALSE,18087,LaGrange
+1856664,Onward,Onward,IN,Indiana,town,TRUE,18017,Cass
+1856682,Oolitic,Oolitic,IN,Indiana,town,TRUE,18093,Lawrence
+1856700,Ora,Ora,IN,Indiana,cdp,FALSE,18149,Starke
+1856952,Orestes,Orestes,IN,Indiana,town,TRUE,18095,Madison
+1857006,Orland,Orland,IN,Indiana,town,TRUE,18151,Steuben
+1857024,Orleans,Orleans,IN,Indiana,town,TRUE,18117,Orange
+1857114,Osceola,Osceola,IN,Indiana,town,TRUE,18141,St. Joseph
+1857132,Osgood,Osgood,IN,Indiana,town,TRUE,18137,Ripley
+1857168,Ossian,Ossian,IN,Indiana,town,TRUE,18179,Wells
+1857186,Oswego,Oswego,IN,Indiana,cdp,FALSE,18085,Kosciusko
+1857222,Otisco,Otisco,IN,Indiana,cdp,FALSE,18019,Clark
+1857258,Otterbein,Otterbein,IN,Indiana,town,TRUE,18157,Tippecanoe
+1857330,Otter Lake,Otter Lake,IN,Indiana,cdp,FALSE,18151,Steuben
+1857384,Otwell,Otwell,IN,Indiana,cdp,FALSE,18125,Pike
+1857510,Owensburg,Owensburg,IN,Indiana,cdp,FALSE,18055,Greene
+1857528,Owensville,Owensville,IN,Indiana,town,TRUE,18051,Gibson
+1857546,Oxford,Oxford,IN,Indiana,town,TRUE,18007,Benton
+1857632,Painted Hills,Painted Hills,IN,Indiana,cdp,FALSE,18109,Morgan
+1857672,Palestine,Palestine,IN,Indiana,cdp,FALSE,18085,Kosciusko
+1857726,Palmyra,Palmyra,IN,Indiana,town,TRUE,18061,Harrison
+1857780,Paoli,Paoli,IN,Indiana,town,TRUE,18117,Orange
+1857870,Paragon,Paragon,IN,Indiana,town,TRUE,18109,Morgan
+1857924,Paris Crossing,Paris Crossing,IN,Indiana,cdp,FALSE,18079,Jennings
+1857978,Parker City,Parker City,IN,Indiana,town,TRUE,18135,Randolph
+1858050,Parkers Settlement,Parkers Settlement,IN,Indiana,cdp,FALSE,18129,Posey
+1858320,Patoka,Patoka,IN,Indiana,town,TRUE,18051,Gibson
+1858374,Patricksburg,Patricksburg,IN,Indiana,cdp,FALSE,18119,Owen
+1858392,Patriot,Patriot,IN,Indiana,town,TRUE,18155,Switzerland
+1858500,Paxton,Paxton,IN,Indiana,cdp,FALSE,18153,Sullivan
+1858644,Pence,Pence,IN,Indiana,cdp,FALSE,18171,Warren
+1858662,Pendleton,Pendleton,IN,Indiana,town,TRUE,18095,Madison
+1858770,Penntown,Penntown,IN,Indiana,cdp,FALSE,18137,Ripley
+1858788,Pennville,Pennville,IN,Indiana,town,TRUE,18075,Jay
+1858878,Peppertown,Peppertown,IN,Indiana,cdp,FALSE,18047,Franklin
+1858932,Perkinsville,Perkinsville,IN,Indiana,cdp,FALSE,18095,Madison
+1859238,Perrysville,Perrysville,IN,Indiana,town,TRUE,18165,Vermillion
+1859328,Peru,Peru,IN,Indiana,city,TRUE,18103,Miami
+1859364,Petersburg,Petersburg,IN,Indiana,city,TRUE,18125,Pike
+1859400,Petersville,Petersville,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1859418,Petroleum,Petroleum,IN,Indiana,cdp,FALSE,18179,Wells
+1859490,Philadelphia,Philadelphia,IN,Indiana,cdp,FALSE,18059,Hancock
+1859598,Pierceton,Pierceton,IN,Indiana,town,TRUE,18085,Kosciusko
+1859616,Pierceville,Pierceville,IN,Indiana,cdp,FALSE,18137,Ripley
+1860084,Pine Village,Pine Village,IN,Indiana,town,TRUE,18171,Warren
+1860192,Pittsboro,Pittsboro,IN,Indiana,town,TRUE,18063,Hendricks
+1860210,Pittsburg,Pittsburg,IN,Indiana,cdp,FALSE,18015,Carroll
+1860246,Plainfield,Plainfield,IN,Indiana,town,TRUE,18063,Hendricks
+1860264,Plainville,Plainville,IN,Indiana,town,TRUE,18027,Daviess
+1860534,Pleasant Lake,Pleasant Lake,IN,Indiana,cdp,FALSE,18151,Steuben
+1860552,Pleasant Mills,Pleasant Mills,IN,Indiana,cdp,FALSE,18001,Adams
+1860678,Pleasant View,Pleasant View,IN,Indiana,cdp,FALSE,18145,Shelby
+1860696,Pleasant View Village,Pleasant View Village,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1860732,Pleasantville,Pleasantville,IN,Indiana,cdp,FALSE,18153,Sullivan
+1860822,Plymouth,Plymouth,IN,Indiana,city,TRUE,18099,Marshall
+1860894,Point Isabel,Point Isabel,IN,Indiana,cdp,FALSE,18053,Grant
+1860912,Poland,Poland,IN,Indiana,cdp,FALSE,18021,Clay
+1861020,Poneto,Poneto,IN,Indiana,town,TRUE,18179,Wells
+1861092,Portage,Portage,IN,Indiana,city,TRUE,18127,Porter
+1861164,Porter,Porter,IN,Indiana,town,TRUE,18127,Porter
+1861236,Portland,Portland,IN,Indiana,city,TRUE,18075,Jay
+1861416,Poseyville,Poseyville,IN,Indiana,town,TRUE,18129,Posey
+1861470,Pottawattamie Park,Pottawattamie Park,IN,Indiana,town,TRUE,18091,LaPorte
+1861686,Prairie Creek,Prairie Creek,IN,Indiana,cdp,FALSE,18167,Vigo
+1861758,Prairieton,Prairieton,IN,Indiana,cdp,FALSE,18167,Vigo
+1861866,Preble,Preble,IN,Indiana,cdp,FALSE,18001,Adams
+1862028,Prince's Lakes,Prince's Lakes,IN,Indiana,town,TRUE,18081,Johnson
+1862046,Princeton,Princeton,IN,Indiana,city,TRUE,18051,Gibson
+1862154,Prospect,Prospect,IN,Indiana,cdp,FALSE,18117,Orange
+1862280,Pulaski,Pulaski,IN,Indiana,cdp,FALSE,18131,Pulaski
+1862406,Putnamville,Putnamville,IN,Indiana,cdp,FALSE,18133,Putnam
+1862712,Raglesville,Raglesville,IN,Indiana,cdp,FALSE,18027,Daviess
+1862730,Ragsdale,Ragsdale,IN,Indiana,cdp,FALSE,18083,Knox
+1862856,Rainsville,Rainsville,IN,Indiana,cdp,FALSE,18171,Warren
+1862892,Ramsey,Ramsey,IN,Indiana,cdp,FALSE,18061,Harrison
+1863072,Raub,Raub,IN,Indiana,cdp,FALSE,18007,Benton
+1863432,Reddington,Reddington,IN,Indiana,cdp,FALSE,18071,Jackson
+1863450,Redkey,Redkey,IN,Indiana,town,TRUE,18075,Jay
+1863756,Remington,Remington,IN,Indiana,town,TRUE,18073,Jasper
+1863792,Rensselaer,Rensselaer,IN,Indiana,city,TRUE,18073,Jasper
+1863810,Reo,Reo,IN,Indiana,cdp,FALSE,18147,Spencer
+1863918,Reynolds,Reynolds,IN,Indiana,town,TRUE,18181,White
+1864206,Richland,Richland,IN,Indiana,town,TRUE,18147,Spencer
+1864260,Richmond,Richmond,IN,Indiana,city,TRUE,18177,Wayne
+1864422,Ridgeville,Ridgeville,IN,Indiana,town,TRUE,18135,Randolph
+1864512,Riley,Riley,IN,Indiana,town,TRUE,18167,Vigo
+1864674,Rising Sun,Rising Sun,IN,Indiana,city,TRUE,18115,Ohio
+1864728,River Forest,River Forest,IN,Indiana,town,TRUE,18095,Madison
+1864944,Riverwood,Riverwood,IN,Indiana,cdp,FALSE,18057,Hamilton
+1864980,Roachdale,Roachdale,IN,Indiana,town,TRUE,18133,Putnam
+1864998,Roann,Roann,IN,Indiana,town,TRUE,18169,Wabash
+1865016,Roanoke,Roanoke,IN,Indiana,town,TRUE,18069,Huntington
+1865178,Rob Roy,Rob Roy,IN,Indiana,cdp,FALSE,18045,Fountain
+1865214,Rochester,Rochester,IN,Indiana,city,TRUE,18049,Fulton
+1865358,Rockfield,Rockfield,IN,Indiana,cdp,FALSE,18015,Carroll
+1865376,Rockford,Rockford,IN,Indiana,cdp,FALSE,18071,Jackson
+1865484,Rockport,Rockport,IN,Indiana,city,TRUE,18147,Spencer
+1865520,Rockville,Rockville,IN,Indiana,town,TRUE,18121,Parke
+1865556,Rocky Ripple,Rocky Ripple,IN,Indiana,town,TRUE,18097,Marion
+1865592,Roll,Roll,IN,Indiana,cdp,FALSE,18009,Blackford
+1865736,Rolling Prairie,Rolling Prairie,IN,Indiana,cdp,FALSE,18091,LaPorte
+1865808,Rome City,Rome City,IN,Indiana,town,TRUE,18113,Noble
+1865826,Romney,Romney,IN,Indiana,cdp,FALSE,18157,Tippecanoe
+1865934,Rosedale,Rosedale,IN,Indiana,town,TRUE,18121,Parke
+1865988,Roseland,Roseland,IN,Indiana,town,TRUE,18141,St. Joseph
+1866006,Roselawn,Roselawn,IN,Indiana,cdp,FALSE,18111,Newton
+1866085,Ross,Ross,IN,Indiana,cdp,FALSE,18089,Lake
+1866150,Rossville,Rossville,IN,Indiana,town,TRUE,18023,Clinton
+1866222,Royal Center,Royal Center,IN,Indiana,town,TRUE,18017,Cass
+1866312,Royerton,Royerton,IN,Indiana,cdp,FALSE,18035,Delaware
+1866438,Rushville,Rushville,IN,Indiana,city,TRUE,18139,Rush
+1866510,Russellville,Russellville,IN,Indiana,town,TRUE,18133,Putnam
+1866546,Russiaville,Russiaville,IN,Indiana,town,TRUE,18067,Howard
+1866744,St. Anthony,St. Anthony,IN,Indiana,cdp,FALSE,18037,Dubois
+1866762,St. Bernice,St. Bernice,IN,Indiana,cdp,FALSE,18165,Vermillion
+1866834,St. Joe,St. Joe,IN,Indiana,town,TRUE,18033,DeKalb
+1866852,St. John,St. John,IN,Indiana,town,TRUE,18089,Lake
+1866978,St. Leon,St. Leon,IN,Indiana,town,TRUE,18029,Dearborn
+1867050,St. Mary of the Woods,St. Mary of the Woods,IN,Indiana,cdp,FALSE,18167,Vigo
+1867176,St. Meinrad,St. Meinrad,IN,Indiana,cdp,FALSE,18147,Spencer
+1867194,St. Omer,St. Omer,IN,Indiana,cdp,FALSE,18031,Decatur
+1867212,St. Paul,St. Paul,IN,Indiana,town,TRUE,18031,Decatur
+1867284,St. Wendel,St. Wendel,IN,Indiana,cdp,FALSE,18129,Posey
+1867302,Salamonia,Salamonia,IN,Indiana,town,TRUE,18075,Jay
+1867464,Salem,Salem,IN,Indiana,city,TRUE,18175,Washington
+1867518,Saline City,Saline City,IN,Indiana,cdp,FALSE,18021,Clay
+1867608,Salt Creek Commons,Salt Creek Commons,IN,Indiana,cdp,FALSE,18127,Porter
+1867626,Saltillo,Saltillo,IN,Indiana,town,TRUE,18175,Washington
+1867698,Sandborn,Sandborn,IN,Indiana,town,TRUE,18083,Knox
+1867896,Sandusky,Sandusky,IN,Indiana,cdp,FALSE,18031,Decatur
+1868004,San Pierre,San Pierre,IN,Indiana,cdp,FALSE,18149,Starke
+1868022,Santa Claus,Santa Claus,IN,Indiana,town,TRUE,18147,Spencer
+1868058,Saratoga,Saratoga,IN,Indiana,town,TRUE,18135,Randolph
+1868076,Sardinia,Sardinia,IN,Indiana,cdp,FALSE,18031,Decatur
+1868103,Saugany Lake,Saugany Lake,IN,Indiana,cdp,FALSE,18091,LaPorte
+1868202,Schaefer Lake,Schaefer Lake,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1868220,Schererville,Schererville,IN,Indiana,town,TRUE,18089,Lake
+1868238,Schneider,Schneider,IN,Indiana,town,TRUE,18089,Lake
+1868256,Schnellville,Schnellville,IN,Indiana,cdp,FALSE,18037,Dubois
+1868328,Scipio,Scipio,IN,Indiana,cdp,FALSE,18079,Jennings
+1868364,Scircleville,Scircleville,IN,Indiana,cdp,FALSE,18023,Clinton
+1868382,Scotland,Scotland,IN,Indiana,cdp,FALSE,18055,Greene
+1868418,Scott,Scott,IN,Indiana,cdp,FALSE,18087,LaGrange
+1868526,Scottsburg,Scottsburg,IN,Indiana,city,TRUE,18143,Scott
+1868652,Seelyville,Seelyville,IN,Indiana,town,TRUE,18167,Vigo
+1868670,Sellersburg,Sellersburg,IN,Indiana,town,TRUE,18019,Clark
+1868706,Selma,Selma,IN,Indiana,town,TRUE,18035,Delaware
+1868742,Servia,Servia,IN,Indiana,cdp,FALSE,18169,Wabash
+1868832,Seymour,Seymour,IN,Indiana,city,TRUE,18071,Jackson
+1868868,Shadeland,Shadeland,IN,Indiana,town,TRUE,18157,Tippecanoe
+1868976,Shamrock Lakes,Shamrock Lakes,IN,Indiana,town,TRUE,18009,Blackford
+1869048,Sharpsville,Sharpsville,IN,Indiana,town,TRUE,18159,Tipton
+1869192,Shelburn,Shelburn,IN,Indiana,town,TRUE,18153,Sullivan
+1869246,Shelby,Shelby,IN,Indiana,cdp,FALSE,18089,Lake
+1869318,Shelbyville,Shelbyville,IN,Indiana,city,TRUE,18145,Shelby
+1869336,Shepardsville,Shepardsville,IN,Indiana,cdp,FALSE,18167,Vigo
+1869354,Sheridan,Sheridan,IN,Indiana,town,TRUE,18057,Hamilton
+1869480,Shipshewana,Shipshewana,IN,Indiana,town,TRUE,18087,LaGrange
+1869489,Shipshewana Lake,Shipshewana Lake,IN,Indiana,cdp,FALSE,18087,LaGrange
+1869516,Shirley,Shirley,IN,Indiana,town,TRUE,18059,Hancock
+1869552,Shoals,Shoals,IN,Indiana,town,TRUE,18101,Martin
+1869642,Shorewood Forest,Shorewood Forest,IN,Indiana,cdp,FALSE,18127,Porter
+1869678,Sidney,Sidney,IN,Indiana,town,TRUE,18085,Kosciusko
+1869768,Silver Lake,Silver Lake,IN,Indiana,town,TRUE,18085,Kosciusko
+1869840,Simonton Lake,Simonton Lake,IN,Indiana,cdp,FALSE,18039,Elkhart
+1869894,Sims,Sims,IN,Indiana,cdp,FALSE,18053,Grant
+1870330,Smithville-Sanders,Smithville-Sanders,IN,Indiana,cdp,FALSE,18105,Monroe
+1870470,Snow Lake,Snow Lake,IN,Indiana,cdp,FALSE,18151,Steuben
+1870506,Solsberry,Solsberry,IN,Indiana,cdp,FALSE,18055,Greene
+1870524,Somerset,Somerset,IN,Indiana,cdp,FALSE,18169,Wabash
+1870542,Somerville,Somerville,IN,Indiana,town,TRUE,18051,Gibson
+1871000,South Bend,South Bend,IN,Indiana,city,TRUE,18141,St. Joseph
+1871072,South Center,South Center,IN,Indiana,cdp,FALSE,18091,LaPorte
+1871288,South Haven,South Haven,IN,Indiana,cdp,FALSE,18127,Porter
+1871396,South Milford,South Milford,IN,Indiana,cdp,FALSE,18087,LaGrange
+1871486,Southport,Southport,IN,Indiana,city,TRUE,18097,Marion
+1871612,South Whitley,South Whitley,IN,Indiana,town,TRUE,18183,Whitley
+1871774,Spartanburg,Spartanburg,IN,Indiana,cdp,FALSE,18135,Randolph
+1871828,Speedway,Speedway,IN,Indiana,town,TRUE,18097,Marion
+1871972,Spencer,Spencer,IN,Indiana,town,TRUE,18119,Owen
+1871990,Spencerville,Spencerville,IN,Indiana,cdp,FALSE,18033,DeKalb
+1872008,Spiceland,Spiceland,IN,Indiana,town,TRUE,18065,Henry
+1872206,Spring Grove,Spring Grove,IN,Indiana,town,TRUE,18177,Wayne
+1872232,Spring Hill,Spring Hill,IN,Indiana,town,TRUE,18097,Marion
+1872296,Spring Lake,Spring Lake,IN,Indiana,town,TRUE,18059,Hancock
+1872332,Springport,Springport,IN,Indiana,town,TRUE,18065,Henry
+1872440,Spurgeon,Spurgeon,IN,Indiana,town,TRUE,18125,Pike
+1872584,Stanford,Stanford,IN,Indiana,cdp,FALSE,18105,Monroe
+1872638,Star City,Star City,IN,Indiana,cdp,FALSE,18131,Pulaski
+1872764,State Line City,State Line City,IN,Indiana,town,TRUE,18171,Warren
+1872782,Staunton,Staunton,IN,Indiana,town,TRUE,18021,Clay
+1872980,Stendal,Stendal,IN,Indiana,cdp,FALSE,18125,Pike
+1873160,Stewartsville,Stewartsville,IN,Indiana,cdp,FALSE,18129,Posey
+1873178,Stilesville,Stilesville,IN,Indiana,town,TRUE,18063,Hendricks
+1873214,Stillwell,Stillwell,IN,Indiana,cdp,FALSE,18091,LaPorte
+1873232,Stinesville,Stinesville,IN,Indiana,town,TRUE,18105,Monroe
+1873340,Stockwell,Stockwell,IN,Indiana,cdp,FALSE,18157,Tippecanoe
+1873376,Stone Bluff,Stone Bluff,IN,Indiana,cdp,FALSE,18045,Fountain
+1873664,Straughn,Straughn,IN,Indiana,town,TRUE,18065,Henry
+1873790,Stroh,Stroh,IN,Indiana,cdp,FALSE,18087,LaGrange
+1874006,Sullivan,Sullivan,IN,Indiana,city,TRUE,18153,Sullivan
+1874060,Sulphur Springs,Sulphur Springs,IN,Indiana,town,TRUE,18065,Henry
+1874078,Sumava Resorts,Sumava Resorts,IN,Indiana,cdp,FALSE,18111,Newton
+1874132,Summitville,Summitville,IN,Indiana,town,TRUE,18095,Madison
+1874168,Sunman,Sunman,IN,Indiana,town,TRUE,18137,Ripley
+1874510,Swayzee,Swayzee,IN,Indiana,town,TRUE,18053,Grant
+1874546,Sweetser,Sweetser,IN,Indiana,town,TRUE,18053,Grant
+1874582,Switz City,Switz City,IN,Indiana,town,TRUE,18055,Greene
+1874744,Syracuse,Syracuse,IN,Indiana,town,TRUE,18085,Kosciusko
+1874780,Tab,Tab,IN,Indiana,cdp,FALSE,18171,Warren
+1874870,Talma,Talma,IN,Indiana,cdp,FALSE,18049,Fulton
+1874978,Taswell,Taswell,IN,Indiana,cdp,FALSE,18025,Crawford
+1875104,Taylorsville,Taylorsville,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1875176,Tecumseh,Tecumseh,IN,Indiana,cdp,FALSE,18167,Vigo
+1875194,Teegarden,Teegarden,IN,Indiana,cdp,FALSE,18099,Marshall
+1875248,Tell City,Tell City,IN,Indiana,city,TRUE,18123,Perry
+1875284,Templeton,Templeton,IN,Indiana,cdp,FALSE,18007,Benton
+1875302,Tennyson,Tennyson,IN,Indiana,town,TRUE,18173,Warrick
+1875428,Terre Haute,Terre Haute,IN,Indiana,city,TRUE,18167,Vigo
+1875518,Thayer,Thayer,IN,Indiana,cdp,FALSE,18111,Newton
+1875626,Thorntown,Thorntown,IN,Indiana,town,TRUE,18011,Boone
+1875860,Tippecanoe,Tippecanoe,IN,Indiana,cdp,FALSE,18099,Marshall
+1875986,Tipton,Tipton,IN,Indiana,city,TRUE,18159,Tipton
+1876022,Toad Hop,Toad Hop,IN,Indiana,cdp,FALSE,18167,Vigo
+1876076,Tocsin,Tocsin,IN,Indiana,cdp,FALSE,18179,Wells
+1876184,Topeka,Topeka,IN,Indiana,town,TRUE,18087,LaGrange
+1876256,Town of Pines,Town of Pines,IN,Indiana,town,TRUE,18127,Porter
+1876310,Trafalgar,Trafalgar,IN,Indiana,town,TRUE,18081,Johnson
+1876328,Trail Creek,Trail Creek,IN,Indiana,town,TRUE,18091,LaPorte
+1876526,Tri-Lakes,Tri-Lakes,IN,Indiana,cdp,FALSE,18183,Whitley
+1876634,Troy,Troy,IN,Indiana,town,TRUE,18123,Perry
+1876742,Tunnelton,Tunnelton,IN,Indiana,cdp,FALSE,18093,Lawrence
+1876886,Twelve Mile,Twelve Mile,IN,Indiana,cdp,FALSE,18017,Cass
+1877030,Tyner,Tyner,IN,Indiana,cdp,FALSE,18099,Marshall
+1877066,Ulen,Ulen,IN,Indiana,town,TRUE,18011,Boone
+1877084,Underwood,Underwood,IN,Indiana,cdp,FALSE,18019,Clark
+1877768,Union City,Union City,IN,Indiana,city,TRUE,18135,Randolph
+1877786,Uniondale,Uniondale,IN,Indiana,town,TRUE,18179,Wells
+1877804,Union Mills,Union Mills,IN,Indiana,cdp,FALSE,18091,LaPorte
+1877912,Universal,Universal,IN,Indiana,town,TRUE,18165,Vermillion
+1877966,Upland,Upland,IN,Indiana,town,TRUE,18053,Grant
+1878056,Urbana,Urbana,IN,Indiana,cdp,FALSE,18169,Wabash
+1878110,Utica,Utica,IN,Indiana,town,TRUE,18019,Clark
+1878290,Vallonia,Vallonia,IN,Indiana,cdp,FALSE,18071,Jackson
+1878326,Valparaiso,Valparaiso,IN,Indiana,city,TRUE,18127,Porter
+1878380,Van Bibber Lake,Van Bibber Lake,IN,Indiana,cdp,FALSE,18133,Putnam
+1878470,Van Buren,Van Buren,IN,Indiana,town,TRUE,18053,Grant
+1878740,Veedersburg,Veedersburg,IN,Indiana,town,TRUE,18045,Fountain
+1878758,Velpen,Velpen,IN,Indiana,cdp,FALSE,18125,Pike
+1878776,Vera Cruz,Vera Cruz,IN,Indiana,town,TRUE,18179,Wells
+1878902,Vernon,Vernon,IN,Indiana,town,TRUE,18079,Jennings
+1878974,Versailles,Versailles,IN,Indiana,town,TRUE,18137,Ripley
+1879010,Vevay,Vevay,IN,Indiana,town,TRUE,18155,Switzerland
+1879028,Vicksburg,Vicksburg,IN,Indiana,cdp,FALSE,18055,Greene
+1879208,Vincennes,Vincennes,IN,Indiana,city,TRUE,18083,Knox
+1879226,Vistula,Vistula,IN,Indiana,cdp,FALSE,18039,Elkhart
+1879370,Wabash,Wabash,IN,Indiana,city,TRUE,18169,Wabash
+1879442,Wadesville,Wadesville,IN,Indiana,cdp,FALSE,18129,Posey
+1879478,Wakarusa,Wakarusa,IN,Indiana,town,TRUE,18039,Elkhart
+1879568,Waldron,Waldron,IN,Indiana,cdp,FALSE,18145,Shelby
+1879604,Walesboro,Walesboro,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1879694,Walkerton,Walkerton,IN,Indiana,town,TRUE,18141,St. Joseph
+1879730,Wallace,Wallace,IN,Indiana,town,TRUE,18045,Fountain
+1879784,Wall Lake,Wall Lake,IN,Indiana,cdp,FALSE,18087,LaGrange
+1879964,Walton,Walton,IN,Indiana,town,TRUE,18017,Cass
+1880018,Wanatah,Wanatah,IN,Indiana,town,TRUE,18091,LaPorte
+1880108,Warren,Warren,IN,Indiana,town,TRUE,18069,Huntington
+1880234,Warren Park,Warren Park,IN,Indiana,town,TRUE,18097,Marion
+1880288,Warrington,Warrington,IN,Indiana,cdp,FALSE,18059,Hancock
+1880306,Warsaw,Warsaw,IN,Indiana,city,TRUE,18085,Kosciusko
+1880504,Washington,Washington,IN,Indiana,city,TRUE,18027,Daviess
+1881278,Waterloo,Waterloo,IN,Indiana,town,TRUE,18033,DeKalb
+1881458,Waveland,Waveland,IN,Indiana,town,TRUE,18107,Montgomery
+1881494,Waverly,Waverly,IN,Indiana,cdp,FALSE,18109,Morgan
+1881530,Wawaka,Wawaka,IN,Indiana,cdp,FALSE,18113,Noble
+1882034,Waynesville,Waynesville,IN,Indiana,cdp,FALSE,18005,Bartholomew
+1882052,Waynetown,Waynetown,IN,Indiana,town,TRUE,18107,Montgomery
+1882142,Webster,Webster,IN,Indiana,cdp,FALSE,18177,Wayne
+1882250,Wellsboro,Wellsboro,IN,Indiana,cdp,FALSE,18091,LaPorte
+1882376,West Baden Springs,West Baden Springs,IN,Indiana,town,TRUE,18117,Orange
+1882556,West College Corner,West College Corner,IN,Indiana,town,TRUE,18161,Union
+1882700,Westfield,Westfield,IN,Indiana,city,TRUE,18057,Hamilton
+1882790,West Harrison,West Harrison,IN,Indiana,town,TRUE,18029,Dearborn
+1882862,West Lafayette,West Lafayette,IN,Indiana,city,TRUE,18157,Tippecanoe
+1882934,West Lebanon,West Lebanon,IN,Indiana,town,TRUE,18171,Warren
+1883042,West Middleton,West Middleton,IN,Indiana,cdp,FALSE,18067,Howard
+1883204,Westphalia,Westphalia,IN,Indiana,cdp,FALSE,18083,Knox
+1883222,West Point,West Point,IN,Indiana,cdp,FALSE,18157,Tippecanoe
+1883276,Westport,Westport,IN,Indiana,town,TRUE,18031,Decatur
+1883384,West Terre Haute,West Terre Haute,IN,Indiana,town,TRUE,18167,Vigo
+1883420,Westville,Westville,IN,Indiana,town,TRUE,18091,LaPorte
+1883456,Westwood,Westwood,IN,Indiana,cdp,FALSE,18065,Henry
+1883528,Wheatfield,Wheatfield,IN,Indiana,town,TRUE,18073,Jasper
+1883564,Wheatland,Wheatland,IN,Indiana,town,TRUE,18083,Knox
+1883600,Wheeler,Wheeler,IN,Indiana,cdp,FALSE,18127,Porter
+1883816,Whiteland,Whiteland,IN,Indiana,town,TRUE,18081,Johnson
+1884014,Whitestown,Whitestown,IN,Indiana,town,TRUE,18011,Boone
+1884086,Whitewater,Whitewater,IN,Indiana,town,TRUE,18177,Wayne
+1884122,Whiting,Whiting,IN,Indiana,city,TRUE,18089,Lake
+1884234,Wildwood,Wildwood,IN,Indiana,cdp,FALSE,18151,Steuben
+1884302,Wilkinson,Wilkinson,IN,Indiana,town,TRUE,18059,Hancock
+1884338,Williams,Williams,IN,Indiana,cdp,FALSE,18093,Lawrence
+1884356,Williamsburg,Williamsburg,IN,Indiana,cdp,FALSE,18177,Wayne
+1884374,Williams Creek,Williams Creek,IN,Indiana,town,TRUE,18097,Marion
+1884410,Williamsport,Williamsport,IN,Indiana,town,TRUE,18171,Warren
+1884482,Willow Branch,Willow Branch,IN,Indiana,cdp,FALSE,18059,Hancock
+1884734,Winamac,Winamac,IN,Indiana,town,TRUE,18131,Pulaski
+1884752,Winchester,Winchester,IN,Indiana,city,TRUE,18135,Randolph
+1884806,Windfall City,Windfall City,IN,Indiana,town,TRUE,18159,Tipton
+1884842,Windsor,Windsor,IN,Indiana,cdp,FALSE,18135,Randolph
+1884878,Winfield,Winfield,IN,Indiana,town,TRUE,18089,Lake
+1884914,Wingate,Wingate,IN,Indiana,town,TRUE,18107,Montgomery
+1884950,Winona Lake,Winona Lake,IN,Indiana,town,TRUE,18085,Kosciusko
+1884968,Winslow,Winslow,IN,Indiana,town,TRUE,18125,Pike
+1885058,Wolcott,Wolcott,IN,Indiana,town,TRUE,18181,White
+1885076,Wolcottville,Wolcottville,IN,Indiana,town,TRUE,18113,Noble
+1885130,Wolflake,Wolflake,IN,Indiana,cdp,FALSE,18113,Noble
+1885184,Woodburn,Woodburn,IN,Indiana,city,TRUE,18003,Allen
+1885400,Woodlawn Heights,Woodlawn Heights,IN,Indiana,town,TRUE,18095,Madison
+1885562,Wooster,Wooster,IN,Indiana,cdp,FALSE,18085,Kosciusko
+1885598,Worthington,Worthington,IN,Indiana,town,TRUE,18055,Greene
+1885724,Wyatt,Wyatt,IN,Indiana,cdp,FALSE,18141,St. Joseph
+1885742,Wynnedale,Wynnedale,IN,Indiana,town,TRUE,18097,Marion
+1885886,Yeoman,Yeoman,IN,Indiana,town,TRUE,18015,Carroll
+1886084,Yorktown,Yorktown,IN,Indiana,town,TRUE,18035,Delaware
+1886156,Young America,Young America,IN,Indiana,cdp,FALSE,18017,Cass
+1886318,Zanesville,Zanesville,IN,Indiana,town,TRUE,18179,Wells
+1886372,Zionsville,Zionsville,IN,Indiana,town,TRUE,18011,Boone
+1800105914,Blue Creek,Blue Creek,IN,Indiana,township,FALSE,18001,Adams
+1800125900,French,French,IN,Indiana,township,FALSE,18001,Adams
+1800132206,Hartford,Hartford,IN,Indiana,township,FALSE,18001,Adams
+1800137818,Jefferson,Jefferson,IN,Indiana,township,FALSE,18001,Adams
+1800139924,Kirkland,Kirkland,IN,Indiana,township,FALSE,18001,Adams
+1800150220,Monroe,Monroe,IN,Indiana,township,FALSE,18001,Adams
+1800161884,Preble,Preble,IN,Indiana,township,FALSE,18001,Adams
+1800165862,Root,Root,IN,Indiana,township,FALSE,18001,Adams
+1800167068,St. Marys,St. Marys,IN,Indiana,township,FALSE,18001,Adams
+1800177120,Union,Union,IN,Indiana,township,FALSE,18001,Adams
+1800179262,Wabash,Wabash,IN,Indiana,township,FALSE,18001,Adams
+1800180324,Washington,Washington,IN,Indiana,township,FALSE,18001,Adams
+1800300208,Aboite,Aboite,IN,Indiana,township,FALSE,18003,Allen
+1800300298,Adams,Adams,IN,Indiana,township,FALSE,18003,Allen
+1800310990,Cedar Creek,Cedar Creek,IN,Indiana,township,FALSE,18003,Allen
+1800320512,Eel River,Eel River,IN,Indiana,township,FALSE,18003,Allen
+1800336738,Jackson,Jackson,IN,Indiana,township,FALSE,18003,Allen
+1800337836,Jefferson,Jefferson,IN,Indiana,township,FALSE,18003,Allen
+1800340716,Lafayette,Lafayette,IN,Indiana,township,FALSE,18003,Allen
+1800340932,Lake,Lake,IN,Indiana,township,FALSE,18003,Allen
+1800345882,Madison,Madison,IN,Indiana,township,FALSE,18003,Allen
+1800346836,Marion,Marion,IN,Indiana,township,FALSE,18003,Allen
+1800347646,Maumee,Maumee,IN,Indiana,township,FALSE,18003,Allen
+1800349248,Milan,Milan,IN,Indiana,township,FALSE,18003,Allen
+1800350238,Monroe,Monroe,IN,Indiana,township,FALSE,18003,Allen
+1800358950,Perry,Perry,IN,Indiana,township,FALSE,18003,Allen
+1800360354,Pleasant,Pleasant,IN,Indiana,township,FALSE,18003,Allen
+1800366924,St. Joseph,St. Joseph,IN,Indiana,township,FALSE,18003,Allen
+1800368292,Scipio,Scipio,IN,Indiana,township,FALSE,18003,Allen
+1800372116,Springfield,Springfield,IN,Indiana,township,FALSE,18003,Allen
+1800380342,Washington,Washington,IN,Indiana,township,FALSE,18003,Allen
+1800381620,Wayne,Wayne,IN,Indiana,township,FALSE,18003,Allen
+1800512970,Clay,Clay,IN,Indiana,township,FALSE,18005,Bartholomew
+1800513618,Clifty,Clifty,IN,Indiana,township,FALSE,18005,Bartholomew
+1800514752,Columbus,Columbus,IN,Indiana,township,FALSE,18005,Bartholomew
+1800523548,Flat Rock,Flat Rock,IN,Indiana,township,FALSE,18005,Bartholomew
+1800527432,German,German,IN,Indiana,township,FALSE,18005,Bartholomew
+1800531612,Harrison,Harrison,IN,Indiana,township,FALSE,18005,Bartholomew
+1800532530,Haw Creek,Haw Creek,IN,Indiana,township,FALSE,18005,Bartholomew
+1800536756,Jackson,Jackson,IN,Indiana,township,FALSE,18005,Bartholomew
+1800556124,Ohio,Ohio,IN,Indiana,township,FALSE,18005,Bartholomew
+1800565250,Rock Creek,Rock Creek,IN,Indiana,township,FALSE,18005,Bartholomew
+1800567716,Sand Creek,Sand Creek,IN,Indiana,township,FALSE,18005,Bartholomew
+1800581656,Wayne,Wayne,IN,Indiana,township,FALSE,18005,Bartholomew
+1800706328,Bolivar,Bolivar,IN,Indiana,township,FALSE,18007,Benton
+1800711224,Center,Center,IN,Indiana,township,FALSE,18007,Benton
+1800727630,Gilboa,Gilboa,IN,Indiana,township,FALSE,18007,Benton
+1800728818,Grant,Grant,IN,Indiana,township,FALSE,18007,Benton
+1800733358,Hickory Grove,Hickory Grove,IN,Indiana,township,FALSE,18007,Benton
+1800755620,Oak Grove,Oak Grove,IN,Indiana,township,FALSE,18007,Benton
+1800757942,Parish Grove,Parish Grove,IN,Indiana,township,FALSE,18007,Benton
+1800759886,Pine,Pine,IN,Indiana,township,FALSE,18007,Benton
+1800763990,Richland,Richland,IN,Indiana,township,FALSE,18007,Benton
+1800777138,Union,Union,IN,Indiana,township,FALSE,18007,Benton
+1800785940,York,York,IN,Indiana,township,FALSE,18007,Benton
+1800931630,Harrison,Harrison,IN,Indiana,township,FALSE,18009,Blackford
+1800936774,Jackson,Jackson,IN,Indiana,township,FALSE,18009,Blackford
+1800943650,Licking,Licking,IN,Indiana,township,FALSE,18009,Blackford
+1800980360,Washington,Washington,IN,Indiana,township,FALSE,18009,Blackford
+1801111242,Center,Center,IN,Indiana,township,FALSE,18011,Boone
+1801113672,Clinton,Clinton,IN,Indiana,township,FALSE,18011,Boone
+1801131648,Harrison,Harrison,IN,Indiana,township,FALSE,18011,Boone
+1801136792,Jackson,Jackson,IN,Indiana,township,FALSE,18011,Boone
+1801137854,Jefferson,Jefferson,IN,Indiana,township,FALSE,18011,Boone
+1801146854,Marion,Marion,IN,Indiana,township,FALSE,18011,Boone
+1801158968,Perry,Perry,IN,Indiana,township,FALSE,18011,Boone
+1801173844,Sugar Creek,Sugar Creek,IN,Indiana,township,FALSE,18011,Boone
+1801180378,Washington,Washington,IN,Indiana,township,FALSE,18011,Boone
+1801185580,Worth,Worth,IN,Indiana,township,FALSE,18011,Boone
+1801330528,Hamblen,Hamblen,IN,Indiana,township,FALSE,18013,Brown
+1801336810,Jackson,Jackson,IN,Indiana,township,FALSE,18013,Brown
+1801378398,Van Buren,Van Buren,IN,Indiana,township,FALSE,18013,Brown
+1801380396,Washington,Washington,IN,Indiana,township,FALSE,18013,Brown
+1801500316,Adams,Adams,IN,Indiana,township,FALSE,18015,Carroll
+1801509262,Burlington,Burlington,IN,Indiana,township,FALSE,18015,Carroll
+1801510540,Carrollton,Carrollton,IN,Indiana,township,FALSE,18015,Carroll
+1801512988,Clay,Clay,IN,Indiana,township,FALSE,18015,Carroll
+1801517236,Deer Creek,Deer Creek,IN,Indiana,township,FALSE,18015,Carroll
+1801517686,Democrat,Democrat,IN,Indiana,township,FALSE,18015,Carroll
+1801536828,Jackson,Jackson,IN,Indiana,township,FALSE,18015,Carroll
+1801537872,Jefferson,Jefferson,IN,Indiana,township,FALSE,18015,Carroll
+1801543200,Liberty,Liberty,IN,Indiana,township,FALSE,18015,Carroll
+1801545900,Madison,Madison,IN,Indiana,township,FALSE,18015,Carroll
+1801550256,Monroe,Monroe,IN,Indiana,township,FALSE,18015,Carroll
+1801565268,Rock Creek,Rock Creek,IN,Indiana,township,FALSE,18015,Carroll
+1801575824,Tippecanoe,Tippecanoe,IN,Indiana,township,FALSE,18015,Carroll
+1801580414,Washington,Washington,IN,Indiana,township,FALSE,18015,Carroll
+1801700334,Adams,Adams,IN,Indiana,township,FALSE,18017,Cass
+1801705086,Bethlehem,Bethlehem,IN,Indiana,township,FALSE,18017,Cass
+1801706490,Boone,Boone,IN,Indiana,township,FALSE,18017,Cass
+1801713006,Clay,Clay,IN,Indiana,township,FALSE,18017,Cass
+1801713690,Clinton,Clinton,IN,Indiana,township,FALSE,18017,Cass
+1801717254,Deer Creek,Deer Creek,IN,Indiana,township,FALSE,18017,Cass
+1801720494,Eel,Eel,IN,Indiana,township,FALSE,18017,Cass
+1801731666,Harrison,Harrison,IN,Indiana,township,FALSE,18017,Cass
+1801736846,Jackson,Jackson,IN,Indiana,township,FALSE,18017,Cass
+1801737890,Jefferson,Jefferson,IN,Indiana,township,FALSE,18017,Cass
+1801748654,Miami,Miami,IN,Indiana,township,FALSE,18017,Cass
+1801754054,Noble,Noble,IN,Indiana,township,FALSE,18017,Cass
+1801775968,Tipton,Tipton,IN,Indiana,township,FALSE,18017,Cass
+1801780432,Washington,Washington,IN,Indiana,township,FALSE,18017,Cass
+1801905122,Bethlehem,Bethlehem,IN,Indiana,township,FALSE,18019,Clark
+1801910432,Carr,Carr,IN,Indiana,township,FALSE,18019,Clark
+1801912142,Charlestown,Charlestown,IN,Indiana,township,FALSE,18019,Clark
+1801938367,Jeffersonville,Jeffersonville,IN,Indiana,township,FALSE,18019,Clark
+1801950274,Monroe,Monroe,IN,Indiana,township,FALSE,18019,Clark
+1801956898,Oregon,Oregon,IN,Indiana,township,FALSE,18019,Clark
+1801957438,Owen,Owen,IN,Indiana,township,FALSE,18019,Clark
+1801969696,Silver Creek,Silver Creek,IN,Indiana,township,FALSE,18019,Clark
+1801977174,Union,Union,IN,Indiana,township,FALSE,18019,Clark
+1801978128,Utica,Utica,IN,Indiana,township,FALSE,18019,Clark
+1801980450,Washington,Washington,IN,Indiana,township,FALSE,18019,Clark
+1801985166,Wood,Wood,IN,Indiana,township,FALSE,18019,Clark
+1802107192,Brazil,Brazil,IN,Indiana,township,FALSE,18021,Clay
+1802110666,Cass,Cass,IN,Indiana,township,FALSE,18021,Clay
+1802118118,Dick Johnson,Dick Johnson,IN,Indiana,township,FALSE,18021,Clay
+1802131684,Harrison,Harrison,IN,Indiana,township,FALSE,18021,Clay
+1802136864,Jackson,Jackson,IN,Indiana,township,FALSE,18021,Clay
+1802143002,Lewis,Lewis,IN,Indiana,township,FALSE,18021,Clay
+1802158986,Perry,Perry,IN,Indiana,township,FALSE,18021,Clay
+1802161290,Posey,Posey,IN,Indiana,township,FALSE,18021,Clay
+1802173988,Sugar Ridge,Sugar Ridge,IN,Indiana,township,FALSE,18021,Clay
+1802178416,Van Buren,Van Buren,IN,Indiana,township,FALSE,18021,Clay
+1802180468,Washington,Washington,IN,Indiana,township,FALSE,18021,Clay
+1802311260,Center,Center,IN,Indiana,township,FALSE,18023,Clinton
+1802323944,Forest,Forest,IN,Indiana,township,FALSE,18023,Clinton
+1802336882,Jackson,Jackson,IN,Indiana,township,FALSE,18023,Clinton
+1802338628,Johnson,Johnson,IN,Indiana,township,FALSE,18023,Clinton
+1802339960,Kirklin,Kirklin,IN,Indiana,township,FALSE,18023,Clinton
+1802345918,Madison,Madison,IN,Indiana,township,FALSE,18023,Clinton
+1802348762,Michigan,Michigan,IN,Indiana,township,FALSE,18023,Clinton
+1802357456,Owen,Owen,IN,Indiana,township,FALSE,18023,Clinton
+1802359004,Perry,Perry,IN,Indiana,township,FALSE,18023,Clinton
+1802366078,Ross,Ross,IN,Indiana,township,FALSE,18023,Clinton
+1802373862,Sugar Creek,Sugar Creek,IN,Indiana,township,FALSE,18023,Clinton
+1802377192,Union,Union,IN,Indiana,township,FALSE,18023,Clinton
+1802380090,Warren,Warren,IN,Indiana,township,FALSE,18023,Clinton
+1802380486,Washington,Washington,IN,Indiana,township,FALSE,18023,Clinton
+1802506508,Boone,Boone,IN,Indiana,township,FALSE,18025,Crawford
+1802538394,Jennings,Jennings,IN,Indiana,township,FALSE,18025,Crawford
+1802538646,Johnson,Johnson,IN,Indiana,township,FALSE,18025,Crawford
+1802543218,Liberty,Liberty,IN,Indiana,township,FALSE,18025,Crawford
+1802556142,Ohio,Ohio,IN,Indiana,township,FALSE,18025,Crawford
+1802558284,Patoka,Patoka,IN,Indiana,township,FALSE,18025,Crawford
+1802573016,Sterling,Sterling,IN,Indiana,township,FALSE,18025,Crawford
+1802577210,Union,Union,IN,Indiana,township,FALSE,18025,Crawford
+1802583690,Whiskey Run,Whiskey Run,IN,Indiana,township,FALSE,18025,Crawford
+1802703484,Barr,Barr,IN,Indiana,township,FALSE,18027,Daviess
+1802706274,Bogard,Bogard,IN,Indiana,township,FALSE,18027,Daviess
+1802720962,Elmore,Elmore,IN,Indiana,township,FALSE,18027,Daviess
+1802731702,Harrison,Harrison,IN,Indiana,township,FALSE,18027,Daviess
+1802745936,Madison,Madison,IN,Indiana,township,FALSE,18027,Daviess
+1802763702,Reeve,Reeve,IN,Indiana,township,FALSE,18027,Daviess
+1802772890,Steele,Steele,IN,Indiana,township,FALSE,18027,Daviess
+1802778434,Van Buren,Van Buren,IN,Indiana,township,FALSE,18027,Daviess
+1802778722,Veale,Veale,IN,Indiana,township,FALSE,18027,Daviess
+1802780522,Washington,Washington,IN,Indiana,township,FALSE,18027,Daviess
+1802909730,Caesar Creek,Caesar Creek,IN,Indiana,township,FALSE,18029,Dearborn
+1802911278,Center,Center,IN,Indiana,township,FALSE,18029,Dearborn
+1802913024,Clay,Clay,IN,Indiana,township,FALSE,18029,Dearborn
+1802931720,Harrison,Harrison,IN,Indiana,township,FALSE,18029,Dearborn
+1802934222,Hogan,Hogan,IN,Indiana,township,FALSE,18029,Dearborn
+1802936900,Jackson,Jackson,IN,Indiana,township,FALSE,18029,Dearborn
+1802939330,Kelso,Kelso,IN,Indiana,township,FALSE,18029,Dearborn
+1802942480,Lawrenceburg,Lawrenceburg,IN,Indiana,township,FALSE,18029,Dearborn
+1802944604,Logan,Logan,IN,Indiana,township,FALSE,18029,Dearborn
+1802946368,Manchester,Manchester,IN,Indiana,township,FALSE,18029,Dearborn
+1802949464,Miller,Miller,IN,Indiana,township,FALSE,18029,Dearborn
+1802971738,Sparta,Sparta,IN,Indiana,township,FALSE,18029,Dearborn
+1802980540,Washington,Washington,IN,Indiana,township,FALSE,18029,Dearborn
+1802985958,York,York,IN,Indiana,township,FALSE,18029,Dearborn
+1803100370,Adams,Adams,IN,Indiana,township,FALSE,18031,Decatur
+1803113042,Clay,Clay,IN,Indiana,township,FALSE,18031,Decatur
+1803113708,Clinton,Clinton,IN,Indiana,township,FALSE,18031,Decatur
+1803126098,Fugit,Fugit,IN,Indiana,township,FALSE,18031,Decatur
+1803136918,Jackson,Jackson,IN,Indiana,township,FALSE,18031,Decatur
+1803146872,Marion,Marion,IN,Indiana,township,FALSE,18031,Decatur
+1803167536,Saltcreek,Saltcreek,IN,Indiana,township,FALSE,18031,Decatur
+1803167734,Sandcreek,Sandcreek,IN,Indiana,township,FALSE,18031,Decatur
+1803180558,Washington,Washington,IN,Indiana,township,FALSE,18031,Decatur
+1803309550,Butler,Butler,IN,Indiana,township,FALSE,18033,DeKalb
+1803314824,Concord,Concord,IN,Indiana,township,FALSE,18033,DeKalb
+1803322288,Fairfield,Fairfield,IN,Indiana,township,FALSE,18033,DeKalb
+1803325342,Franklin,Franklin,IN,Indiana,township,FALSE,18033,DeKalb
+1803328836,Grant,Grant,IN,Indiana,township,FALSE,18033,DeKalb
+1803336936,Jackson,Jackson,IN,Indiana,township,FALSE,18033,DeKalb
+1803339636,Keyser,Keyser,IN,Indiana,township,FALSE,18033,DeKalb
+1803353784,Newville,Newville,IN,Indiana,township,FALSE,18033,DeKalb
+1803364008,Richland,Richland,IN,Indiana,township,FALSE,18033,DeKalb
+1803370200,Smithfield,Smithfield,IN,Indiana,township,FALSE,18033,DeKalb
+1803371918,Spencer,Spencer,IN,Indiana,township,FALSE,18033,DeKalb
+1803372512,Stafford,Stafford,IN,Indiana,township,FALSE,18033,DeKalb
+1803376598,Troy,Troy,IN,Indiana,township,FALSE,18033,DeKalb
+1803377228,Union,Union,IN,Indiana,township,FALSE,18033,DeKalb
+1803384590,Wilmington,Wilmington,IN,Indiana,township,FALSE,18033,DeKalb
+1803511296,Center,Center,IN,Indiana,township,FALSE,18035,Delaware
+1803517470,Delaware,Delaware,IN,Indiana,township,FALSE,18035,Delaware
+1803530600,Hamilton,Hamilton,IN,Indiana,township,FALSE,18035,Delaware
+1803531756,Harrison,Harrison,IN,Indiana,township,FALSE,18035,Delaware
+1803543236,Liberty,Liberty,IN,Indiana,township,FALSE,18035,Delaware
+1803550292,Monroe,Monroe,IN,Indiana,township,FALSE,18035,Delaware
+1803553928,Niles,Niles,IN,Indiana,township,FALSE,18035,Delaware
+1803559022,Perry,Perry,IN,Indiana,township,FALSE,18035,Delaware
+1803567356,Salem,Salem,IN,Indiana,township,FALSE,18035,Delaware
+1803577246,Union,Union,IN,Indiana,township,FALSE,18035,Delaware
+1803580576,Washington,Washington,IN,Indiana,township,FALSE,18035,Delaware
+1803703124,Bainbridge,Bainbridge,IN,Indiana,township,FALSE,18037,Dubois
+1803706526,Boone,Boone,IN,Indiana,township,FALSE,18037,Dubois
+1803710684,Cass,Cass,IN,Indiana,township,FALSE,18037,Dubois
+1803714608,Columbia,Columbia,IN,Indiana,township,FALSE,18037,Dubois
+1803723008,Ferdinand,Ferdinand,IN,Indiana,township,FALSE,18037,Dubois
+1803730456,Hall,Hall,IN,Indiana,township,FALSE,18037,Dubois
+1803731324,Harbison,Harbison,IN,Indiana,township,FALSE,18037,Dubois
+1803736954,Jackson,Jackson,IN,Indiana,township,FALSE,18037,Dubois
+1803737926,Jefferson,Jefferson,IN,Indiana,township,FALSE,18037,Dubois
+1803745954,Madison,Madison,IN,Indiana,township,FALSE,18037,Dubois
+1803746890,Marion,Marion,IN,Indiana,township,FALSE,18037,Dubois
+1803758302,Patoka,Patoka,IN,Indiana,township,FALSE,18037,Dubois
+1803903754,Baugo,Baugo,IN,Indiana,township,FALSE,18039,Elkhart
+1803904798,Benton,Benton,IN,Indiana,township,FALSE,18039,Elkhart
+1803913528,Cleveland,Cleveland,IN,Indiana,township,FALSE,18039,Elkhart
+1803913726,Clinton,Clinton,IN,Indiana,township,FALSE,18039,Elkhart
+1803914842,Concord,Concord,IN,Indiana,township,FALSE,18039,Elkhart
+1803920746,Elkhart,Elkhart,IN,Indiana,township,FALSE,18039,Elkhart
+1803931774,Harrison,Harrison,IN,Indiana,township,FALSE,18039,Elkhart
+1803936972,Jackson,Jackson,IN,Indiana,township,FALSE,18039,Elkhart
+1803937944,Jefferson,Jefferson,IN,Indiana,township,FALSE,18039,Elkhart
+1803944514,Locke,Locke,IN,Indiana,township,FALSE,18039,Elkhart
+1803948942,Middlebury,Middlebury,IN,Indiana,township,FALSE,18039,Elkhart
+1803956520,Olive,Olive,IN,Indiana,township,FALSE,18039,Elkhart
+1803957150,Osolo,Osolo,IN,Indiana,township,FALSE,18039,Elkhart
+1803977264,Union,Union,IN,Indiana,township,FALSE,18039,Elkhart
+1803980594,Washington,Washington,IN,Indiana,township,FALSE,18039,Elkhart
+1803985976,York,York,IN,Indiana,township,FALSE,18039,Elkhart
+1804114644,Columbia,Columbia,IN,Indiana,township,FALSE,18041,Fayette
+1804114950,Connersville,Connersville,IN,Indiana,township,FALSE,18041,Fayette
+1804122522,Fairview,Fairview,IN,Indiana,township,FALSE,18041,Fayette
+1804131792,Harrison,Harrison,IN,Indiana,township,FALSE,18041,Fayette
+1804136990,Jackson,Jackson,IN,Indiana,township,FALSE,18041,Fayette
+1804138412,Jennings,Jennings,IN,Indiana,township,FALSE,18041,Fayette
+1804156736,Orange,Orange,IN,Indiana,township,FALSE,18041,Fayette
+1804161308,Posey,Posey,IN,Indiana,township,FALSE,18041,Fayette
+1804181314,Waterloo,Waterloo,IN,Indiana,township,FALSE,18041,Fayette
+1804325360,Franklin,Franklin,IN,Indiana,township,FALSE,18043,Floyd
+1804327342,Georgetown,Georgetown,IN,Indiana,township,FALSE,18043,Floyd
+1804329862,Greenville,Greenville,IN,Indiana,township,FALSE,18043,Floyd
+1804340734,Lafayette,Lafayette,IN,Indiana,township,FALSE,18043,Floyd
+1804352344,New Albany,New Albany,IN,Indiana,township,FALSE,18043,Floyd
+1804509748,Cain,Cain,IN,Indiana,township,FALSE,18045,Fountain
+1804516912,Davis,Davis,IN,Indiana,township,FALSE,18045,Fountain
+1804526134,Fulton,Fulton,IN,Indiana,township,FALSE,18045,Fountain
+1804537008,Jackson,Jackson,IN,Indiana,township,FALSE,18045,Fountain
+1804544622,Logan,Logan,IN,Indiana,township,FALSE,18045,Fountain
+1804549392,Millcreek,Millcreek,IN,Indiana,township,FALSE,18045,Fountain
+1804564026,Richland,Richland,IN,Indiana,township,FALSE,18045,Fountain
+1804569084,Shawnee,Shawnee,IN,Indiana,township,FALSE,18045,Fountain
+1804576616,Troy,Troy,IN,Indiana,township,FALSE,18045,Fountain
+1804578452,Van Buren,Van Buren,IN,Indiana,township,FALSE,18045,Fountain
+1804579280,Wabash,Wabash,IN,Indiana,township,FALSE,18045,Fountain
+1804703700,Bath,Bath,IN,Indiana,township,FALSE,18047,Franklin
+1804705824,Blooming Grove,Blooming Grove,IN,Indiana,township,FALSE,18047,Franklin
+1804708200,Brookville,Brookville,IN,Indiana,township,FALSE,18047,Franklin
+1804709568,Butler,Butler,IN,Indiana,township,FALSE,18047,Franklin
+1804722306,Fairfield,Fairfield,IN,Indiana,township,FALSE,18047,Franklin
+1804733448,Highland,Highland,IN,Indiana,township,FALSE,18047,Franklin
+1804742390,Laurel,Laurel,IN,Indiana,township,FALSE,18047,Franklin
+1804748564,Metamora,Metamora,IN,Indiana,township,FALSE,18047,Franklin
+1804761326,Posey,Posey,IN,Indiana,township,FALSE,18047,Franklin
+1804763126,Ray,Ray,IN,Indiana,township,FALSE,18047,Franklin
+1804767554,Salt Creek,Salt Creek,IN,Indiana,township,FALSE,18047,Franklin
+1804772134,Springfield,Springfield,IN,Indiana,township,FALSE,18047,Franklin
+1804784068,Whitewater,Whitewater,IN,Indiana,township,FALSE,18047,Franklin
+1804902656,Aubbeenaubbee,Aubbeenaubbee,IN,Indiana,township,FALSE,18049,Fulton
+1804933106,Henry,Henry,IN,Indiana,township,FALSE,18049,Fulton
+1804943254,Liberty,Liberty,IN,Indiana,township,FALSE,18049,Fulton
+1804952722,Newcastle,Newcastle,IN,Indiana,township,FALSE,18049,Fulton
+1804964044,Richland,Richland,IN,Indiana,township,FALSE,18049,Fulton
+1804965232,Rochester,Rochester,IN,Indiana,township,FALSE,18049,Fulton
+1804977282,Union,Union,IN,Indiana,township,FALSE,18049,Fulton
+1804981692,Wayne,Wayne,IN,Indiana,township,FALSE,18049,Fulton
+1805103556,Barton,Barton,IN,Indiana,township,FALSE,18051,Gibson
+1805111314,Center,Center,IN,Indiana,township,FALSE,18051,Gibson
+1805114662,Columbia,Columbia,IN,Indiana,township,FALSE,18051,Gibson
+1805138682,Johnson,Johnson,IN,Indiana,township,FALSE,18051,Gibson
+1805150706,Montgomery,Montgomery,IN,Indiana,township,FALSE,18051,Gibson
+1805158338,Patoka,Patoka,IN,Indiana,township,FALSE,18051,Gibson
+1805177300,Union,Union,IN,Indiana,township,FALSE,18051,Gibson
+1805179298,Wabash,Wabash,IN,Indiana,township,FALSE,18051,Gibson
+1805180612,Washington,Washington,IN,Indiana,township,FALSE,18051,Gibson
+1805183888,White River,White River,IN,Indiana,township,FALSE,18051,Gibson
+1805311332,Center,Center,IN,Indiana,township,FALSE,18053,Grant
+1805322441,Fairmount,Fairmount,IN,Indiana,township,FALSE,18053,Grant
+1805325378,Franklin,Franklin,IN,Indiana,township,FALSE,18053,Grant
+1805329124,Green,Green,IN,Indiana,township,FALSE,18053,Grant
+1805337962,Jefferson,Jefferson,IN,Indiana,township,FALSE,18053,Grant
+1805343272,Liberty,Liberty,IN,Indiana,township,FALSE,18053,Grant
+1805349374,Mill,Mill,IN,Indiana,township,FALSE,18053,Grant
+1805350310,Monroe,Monroe,IN,Indiana,township,FALSE,18053,Grant
+1805360372,Pleasant,Pleasant,IN,Indiana,township,FALSE,18053,Grant
+1805364062,Richland,Richland,IN,Indiana,township,FALSE,18053,Grant
+1805369912,Sims,Sims,IN,Indiana,township,FALSE,18053,Grant
+1805378479,Van Buren,Van Buren,IN,Indiana,township,FALSE,18053,Grant
+1805380630,Washington,Washington,IN,Indiana,township,FALSE,18053,Grant
+1805504186,Beech Creek,Beech Creek,IN,Indiana,township,FALSE,18055,Greene
+1805510702,Cass,Cass,IN,Indiana,township,FALSE,18055,Greene
+1805511350,Center,Center,IN,Indiana,township,FALSE,18055,Greene
+1805522486,Fairplay,Fairplay,IN,Indiana,township,FALSE,18055,Greene
+1805528854,Grant,Grant,IN,Indiana,township,FALSE,18055,Greene
+1805533457,Highland,Highland,IN,Indiana,township,FALSE,18055,Greene
+1805537026,Jackson,Jackson,IN,Indiana,township,FALSE,18055,Greene
+1805537980,Jefferson,Jefferson,IN,Indiana,township,FALSE,18055,Greene
+1805564080,Richland,Richland,IN,Indiana,township,FALSE,18055,Greene
+1805570128,Smith,Smith,IN,Indiana,township,FALSE,18055,Greene
+1805572530,Stafford,Stafford,IN,Indiana,township,FALSE,18055,Greene
+1805573304,Stockton,Stockton,IN,Indiana,township,FALSE,18055,Greene
+1805574996,Taylor,Taylor,IN,Indiana,township,FALSE,18055,Greene
+1805580648,Washington,Washington,IN,Indiana,township,FALSE,18055,Greene
+1805585634,Wright,Wright,IN,Indiana,township,FALSE,18055,Greene
+1805700388,Adams,Adams,IN,Indiana,township,FALSE,18057,Hamilton
+1805713060,Clay,Clay,IN,Indiana,township,FALSE,18057,Hamilton
+1805717488,Delaware,Delaware,IN,Indiana,township,FALSE,18057,Hamilton
+1805722612,Fall Creek,Fall Creek,IN,Indiana,township,FALSE,18057,Hamilton
+1805737044,Jackson,Jackson,IN,Indiana,township,FALSE,18057,Hamilton
+1805754198,Noblesville,Noblesville,IN,Indiana,township,FALSE,18057,Hamilton
+1805781710,Wayne,Wayne,IN,Indiana,township,FALSE,18057,Hamilton
+1805782714,Westfield Washington,Westfield Washington,IN,Indiana,township,FALSE,18057,Hamilton
+1805783906,White River,White River,IN,Indiana,township,FALSE,18057,Hamilton
+1805906040,Blue River,Blue River,IN,Indiana,township,FALSE,18059,Hancock
+1805907084,Brandywine,Brandywine,IN,Indiana,township,FALSE,18059,Hancock
+1805908290,Brown,Brown,IN,Indiana,township,FALSE,18059,Hancock
+1805908794,Buck Creek,Buck Creek,IN,Indiana,township,FALSE,18059,Hancock
+1805911368,Center,Center,IN,Indiana,township,FALSE,18059,Hancock
+1805929142,Green,Green,IN,Indiana,township,FALSE,18059,Hancock
+1805937062,Jackson,Jackson,IN,Indiana,township,FALSE,18059,Hancock
+1805973880,Sugar Creek,Sugar Creek,IN,Indiana,township,FALSE,18059,Hancock
+1805978866,Vernon,Vernon,IN,Indiana,township,FALSE,18059,Hancock
+1806106058,Blue River,Blue River,IN,Indiana,township,FALSE,18061,Harrison
+1806106544,Boone,Boone,IN,Indiana,township,FALSE,18061,Harrison
+1806125396,Franklin,Franklin,IN,Indiana,township,FALSE,18061,Harrison
+1806131810,Harrison,Harrison,IN,Indiana,township,FALSE,18061,Harrison
+1806133268,Heth,Heth,IN,Indiana,township,FALSE,18061,Harrison
+1806137080,Jackson,Jackson,IN,Indiana,township,FALSE,18061,Harrison
+1806151030,Morgan,Morgan,IN,Indiana,township,FALSE,18061,Harrison
+1806161344,Posey,Posey,IN,Indiana,township,FALSE,18061,Harrison
+1806171936,Spencer,Spencer,IN,Indiana,township,FALSE,18061,Harrison
+1806175014,Taylor,Taylor,IN,Indiana,township,FALSE,18061,Harrison
+1806180684,Washington,Washington,IN,Indiana,township,FALSE,18061,Harrison
+1806182106,Webster,Webster,IN,Indiana,township,FALSE,18061,Harrison
+1806308308,Brown,Brown,IN,Indiana,township,FALSE,18063,Hendricks
+1806311386,Center,Center,IN,Indiana,township,FALSE,18063,Hendricks
+1806313078,Clay,Clay,IN,Indiana,township,FALSE,18063,Hendricks
+1806320530,Eel River,Eel River,IN,Indiana,township,FALSE,18063,Hendricks
+1806325414,Franklin,Franklin,IN,Indiana,township,FALSE,18063,Hendricks
+1806330204,Guilford,Guilford,IN,Indiana,township,FALSE,18063,Hendricks
+1806343290,Liberty,Liberty,IN,Indiana,township,FALSE,18063,Hendricks
+1806343794,Lincoln,Lincoln,IN,Indiana,township,FALSE,18063,Hendricks
+1806346926,Marion,Marion,IN,Indiana,township,FALSE,18063,Hendricks
+1806348852,Middle,Middle,IN,Indiana,township,FALSE,18063,Hendricks
+1806377318,Union,Union,IN,Indiana,township,FALSE,18063,Hendricks
+1806380702,Washington,Washington,IN,Indiana,township,FALSE,18063,Hendricks
+1806506076,Blue River,Blue River,IN,Indiana,township,FALSE,18065,Henry
+1806518838,Dudley,Dudley,IN,Indiana,township,FALSE,18065,Henry
+1806522630,Fall Creek,Fall Creek,IN,Indiana,township,FALSE,18065,Henry
+1806525432,Franklin,Franklin,IN,Indiana,township,FALSE,18065,Henry
+1806529700,Greensboro,Greensboro,IN,Indiana,township,FALSE,18065,Henry
+1806531828,Harrison,Harrison,IN,Indiana,township,FALSE,18065,Henry
+1806533124,Henry,Henry,IN,Indiana,township,FALSE,18065,Henry
+1806537998,Jefferson,Jefferson,IN,Indiana,township,FALSE,18065,Henry
+1806543308,Liberty,Liberty,IN,Indiana,township,FALSE,18065,Henry
+1806561560,Prairie,Prairie,IN,Indiana,township,FALSE,18065,Henry
+1806572026,Spiceland,Spiceland,IN,Indiana,township,FALSE,18065,Henry
+1806573472,Stoney Creek,Stoney Creek,IN,Indiana,township,FALSE,18065,Henry
+1806581728,Wayne,Wayne,IN,Indiana,township,FALSE,18065,Henry
+1806711422,Center,Center,IN,Indiana,township,FALSE,18067,Howard
+1806713096,Clay,Clay,IN,Indiana,township,FALSE,18067,Howard
+1806721430,Ervin,Ervin,IN,Indiana,township,FALSE,18067,Howard
+1806731846,Harrison,Harrison,IN,Indiana,township,FALSE,18067,Howard
+1806734528,Honey Creek,Honey Creek,IN,Indiana,township,FALSE,18067,Howard
+1806734906,Howard,Howard,IN,Indiana,township,FALSE,18067,Howard
+1806737098,Jackson,Jackson,IN,Indiana,township,FALSE,18067,Howard
+1806743326,Liberty,Liberty,IN,Indiana,township,FALSE,18067,Howard
+1806750328,Monroe,Monroe,IN,Indiana,township,FALSE,18067,Howard
+1806775032,Taylor,Taylor,IN,Indiana,township,FALSE,18067,Howard
+1806777336,Union,Union,IN,Indiana,township,FALSE,18067,Howard
+1806913384,Clear Creek,Clear Creek,IN,Indiana,township,FALSE,18069,Huntington
+1806916678,Dallas,Dallas,IN,Indiana,township,FALSE,18069,Huntington
+1806935311,Huntington,Huntington,IN,Indiana,township,FALSE,18069,Huntington
+1806937116,Jackson,Jackson,IN,Indiana,township,FALSE,18069,Huntington
+1806938016,Jefferson,Jefferson,IN,Indiana,township,FALSE,18069,Huntington
+1806941904,Lancaster,Lancaster,IN,Indiana,township,FALSE,18069,Huntington
+1806960948,Polk,Polk,IN,Indiana,township,FALSE,18069,Huntington
+1806965304,Rock Creek,Rock Creek,IN,Indiana,township,FALSE,18069,Huntington
+1806967320,Salamonie,Salamonie,IN,Indiana,township,FALSE,18069,Huntington
+1806977354,Union,Union,IN,Indiana,township,FALSE,18069,Huntington
+1806980126,Warren,Warren,IN,Indiana,township,FALSE,18069,Huntington
+1806981746,Wayne,Wayne,IN,Indiana,township,FALSE,18069,Huntington
+1807108488,Brownstown,Brownstown,IN,Indiana,township,FALSE,18071,Jackson
+1807110450,Carr,Carr,IN,Indiana,township,FALSE,18071,Jackson
+1807118712,Driftwood,Driftwood,IN,Indiana,township,FALSE,18071,Jackson
+1807129016,Grassy Fork,Grassy Fork,IN,Indiana,township,FALSE,18071,Jackson
+1807130618,Hamilton,Hamilton,IN,Indiana,township,FALSE,18071,Jackson
+1807137134,Jackson,Jackson,IN,Indiana,township,FALSE,18071,Jackson
+1807157474,Owen,Owen,IN,Indiana,township,FALSE,18071,Jackson
+1807159274,Pershing,Pershing,IN,Indiana,township,FALSE,18071,Jackson
+1807163414,Redding,Redding,IN,Indiana,township,FALSE,18071,Jackson
+1807167572,Salt Creek,Salt Creek,IN,Indiana,township,FALSE,18071,Jackson
+1807178884,Vernon,Vernon,IN,Indiana,township,FALSE,18071,Jackson
+1807180720,Washington,Washington,IN,Indiana,township,FALSE,18071,Jackson
+1807303412,Barkley,Barkley,IN,Indiana,township,FALSE,18073,Jasper
+1807310396,Carpenter,Carpenter,IN,Indiana,township,FALSE,18073,Jasper
+1807327684,Gillam,Gillam,IN,Indiana,township,FALSE,18073,Jasper
+1807331144,Hanging Grove,Hanging Grove,IN,Indiana,township,FALSE,18073,Jasper
+1807338970,Jordan,Jordan,IN,Indiana,township,FALSE,18073,Jasper
+1807339168,Kankakee,Kankakee,IN,Indiana,township,FALSE,18073,Jasper
+1807339222,Keener,Keener,IN,Indiana,township,FALSE,18073,Jasper
+1807346944,Marion,Marion,IN,Indiana,township,FALSE,18073,Jasper
+1807349788,Milroy,Milroy,IN,Indiana,township,FALSE,18073,Jasper
+1807353622,Newton,Newton,IN,Indiana,township,FALSE,18073,Jasper
+1807377372,Union,Union,IN,Indiana,township,FALSE,18073,Jasper
+1807379640,Walker,Walker,IN,Indiana,township,FALSE,18073,Jasper
+1807383546,Wheatfield,Wheatfield,IN,Indiana,township,FALSE,18073,Jasper
+1807503844,Bearcreek,Bearcreek,IN,Indiana,township,FALSE,18075,Jay
+1807529466,Greene,Greene,IN,Indiana,township,FALSE,18075,Jay
+1807537152,Jackson,Jackson,IN,Indiana,township,FALSE,18075,Jay
+1807538034,Jefferson,Jefferson,IN,Indiana,township,FALSE,18075,Jay
+1807540356,Knox,Knox,IN,Indiana,township,FALSE,18075,Jay
+1807545972,Madison,Madison,IN,Indiana,township,FALSE,18075,Jay
+1807554072,Noble,Noble,IN,Indiana,township,FALSE,18075,Jay
+1807558680,Penn,Penn,IN,Indiana,township,FALSE,18075,Jay
+1807559724,Pike,Pike,IN,Indiana,township,FALSE,18075,Jay
+1807564098,Richland,Richland,IN,Indiana,township,FALSE,18075,Jay
+1807579316,Wabash,Wabash,IN,Indiana,township,FALSE,18075,Jay
+1807581764,Wayne,Wayne,IN,Indiana,township,FALSE,18075,Jay
+1807728566,Graham,Graham,IN,Indiana,township,FALSE,18077,Jefferson
+1807731234,Hanover,Hanover,IN,Indiana,township,FALSE,18077,Jefferson
+1807741940,Lancaster,Lancaster,IN,Indiana,township,FALSE,18077,Jefferson
+1807746008,Madison,Madison,IN,Indiana,township,FALSE,18077,Jefferson
+1807749824,Milton,Milton,IN,Indiana,township,FALSE,18077,Jefferson
+1807750346,Monroe,Monroe,IN,Indiana,township,FALSE,18077,Jefferson
+1807763828,Republican,Republican,IN,Indiana,township,FALSE,18077,Jefferson
+1807767662,Saluda,Saluda,IN,Indiana,township,FALSE,18077,Jefferson
+1807769228,Shelby,Shelby,IN,Indiana,township,FALSE,18077,Jefferson
+1807770398,Smyrna,Smyrna,IN,Indiana,township,FALSE,18077,Jefferson
+1807905212,Bigger,Bigger,IN,Indiana,township,FALSE,18079,Jennings
+1807909946,Campbell,Campbell,IN,Indiana,township,FALSE,18079,Jennings
+1807911458,Center,Center,IN,Indiana,township,FALSE,18079,Jennings
+1807914680,Columbia,Columbia,IN,Indiana,township,FALSE,18079,Jennings
+1807927234,Geneva,Geneva,IN,Indiana,township,FALSE,18079,Jennings
+1807945108,Lovett,Lovett,IN,Indiana,township,FALSE,18079,Jennings
+1807946962,Marion,Marion,IN,Indiana,township,FALSE,18079,Jennings
+1807950724,Montgomery,Montgomery,IN,Indiana,township,FALSE,18079,Jennings
+1807967752,Sand Creek,Sand Creek,IN,Indiana,township,FALSE,18079,Jennings
+1807971954,Spencer,Spencer,IN,Indiana,township,FALSE,18079,Jennings
+1807978920,Vernon,Vernon,IN,Indiana,township,FALSE,18079,Jennings
+1808106094,Blue River,Blue River,IN,Indiana,township,FALSE,18081,Johnson
+1808112781,Clark,Clark,IN,Indiana,township,FALSE,18081,Johnson
+1808125468,Franklin,Franklin,IN,Indiana,township,FALSE,18081,Johnson
+1808133160,Hensley,Hensley,IN,Indiana,township,FALSE,18081,Johnson
+1808152164,Needham,Needham,IN,Indiana,township,FALSE,18081,Johnson
+1808154000,Nineveh,Nineveh,IN,Indiana,township,FALSE,18081,Johnson
+1808160390,Pleasant,Pleasant,IN,Indiana,township,FALSE,18081,Johnson
+1808177390,Union,Union,IN,Indiana,township,FALSE,18081,Johnson
+1808183924,White River,White River,IN,Indiana,township,FALSE,18081,Johnson
+1808309514,Busseron,Busseron,IN,Indiana,township,FALSE,18083,Knox
+1808317128,Decker,Decker,IN,Indiana,township,FALSE,18083,Knox
+1808331864,Harrison,Harrison,IN,Indiana,township,FALSE,18083,Knox
+1808338700,Johnson,Johnson,IN,Indiana,township,FALSE,18083,Knox
+1808357744,Palmyra,Palmyra,IN,Indiana,township,FALSE,18083,Knox
+1808372908,Steen,Steen,IN,Indiana,township,FALSE,18083,Knox
+1808379118,Vigo,Vigo,IN,Indiana,township,FALSE,18083,Knox
+1808379217,Vincennes,Vincennes,IN,Indiana,township,FALSE,18083,Knox
+1808380738,Washington,Washington,IN,Indiana,township,FALSE,18083,Knox
+1808384158,Widner,Widner,IN,Indiana,township,FALSE,18083,Knox
+1808513114,Clay,Clay,IN,Indiana,township,FALSE,18085,Kosciusko
+1808521466,Etna,Etna,IN,Indiana,township,FALSE,18085,Kosciusko
+1808525486,Franklin,Franklin,IN,Indiana,township,FALSE,18085,Kosciusko
+1808531882,Harrison,Harrison,IN,Indiana,township,FALSE,18085,Kosciusko
+1808537170,Jackson,Jackson,IN,Indiana,township,FALSE,18085,Kosciusko
+1808538052,Jefferson,Jefferson,IN,Indiana,township,FALSE,18085,Kosciusko
+1808540950,Lake,Lake,IN,Indiana,township,FALSE,18085,Kosciusko
+1808550364,Monroe,Monroe,IN,Indiana,township,FALSE,18085,Kosciusko
+1808560228,Plain,Plain,IN,Indiana,township,FALSE,18085,Kosciusko
+1808561578,Prairie,Prairie,IN,Indiana,township,FALSE,18085,Kosciusko
+1808568400,Scott,Scott,IN,Indiana,township,FALSE,18085,Kosciusko
+1808568796,Seward,Seward,IN,Indiana,township,FALSE,18085,Kosciusko
+1808575842,Tippecanoe,Tippecanoe,IN,Indiana,township,FALSE,18085,Kosciusko
+1808576760,Turkey Creek,Turkey Creek,IN,Indiana,township,FALSE,18085,Kosciusko
+1808578488,Van Buren,Van Buren,IN,Indiana,township,FALSE,18085,Kosciusko
+1808580756,Washington,Washington,IN,Indiana,township,FALSE,18085,Kosciusko
+1808581782,Wayne,Wayne,IN,Indiana,township,FALSE,18085,Kosciusko
+1808705752,Bloomfield,Bloomfield,IN,Indiana,township,FALSE,18087,LaGrange
+1808713132,Clay,Clay,IN,Indiana,township,FALSE,18087,LaGrange
+1808713456,Clearspring,Clearspring,IN,Indiana,township,FALSE,18087,LaGrange
+1808720206,Eden,Eden,IN,Indiana,township,FALSE,18087,LaGrange
+1808729538,Greenfield,Greenfield,IN,Indiana,township,FALSE,18087,LaGrange
+1808738718,Johnson,Johnson,IN,Indiana,township,FALSE,18087,LaGrange
+1808743722,Lima,Lima,IN,Indiana,township,FALSE,18087,LaGrange
+1808749338,Milford,Milford,IN,Indiana,township,FALSE,18087,LaGrange
+1808752686,Newbury,Newbury,IN,Indiana,township,FALSE,18087,LaGrange
+1808772152,Springfield,Springfield,IN,Indiana,township,FALSE,18087,LaGrange
+1808778506,Van Buren,Van Buren,IN,Indiana,township,FALSE,18087,LaGrange
+1808909820,Calumet,Calumet,IN,Indiana,township,FALSE,18089,Lake
+1808911026,Cedar Creek,Cedar Creek,IN,Indiana,township,FALSE,18089,Lake
+1808911476,Center,Center,IN,Indiana,township,FALSE,18089,Lake
+1808919306,Eagle Creek,Eagle Creek,IN,Indiana,township,FALSE,18089,Lake
+1808931252,Hanover,Hanover,IN,Indiana,township,FALSE,18089,Lake
+1808934132,Hobart,Hobart,IN,Indiana,township,FALSE,18089,Lake
+1808954414,North,North,IN,Indiana,township,FALSE,18089,Lake
+1808966096,Ross,Ross,IN,Indiana,township,FALSE,18089,Lake
+1808966870,St. John,St. John,IN,Indiana,township,FALSE,18089,Lake
+1808982574,West Creek,West Creek,IN,Indiana,township,FALSE,18089,Lake
+1808984896,Winfield,Winfield,IN,Indiana,township,FALSE,18089,Lake
+1809110720,Cass,Cass,IN,Indiana,township,FALSE,18091,LaPorte
+1809111494,Center,Center,IN,Indiana,township,FALSE,18091,LaPorte
+1809113744,Clinton,Clinton,IN,Indiana,township,FALSE,18091,LaPorte
+1809115040,Coolspring,Coolspring,IN,Indiana,township,FALSE,18091,LaPorte
+1809117974,Dewey,Dewey,IN,Indiana,township,FALSE,18091,LaPorte
+1809126224,Galena,Galena,IN,Indiana,township,FALSE,18091,LaPorte
+1809131198,Hanna,Hanna,IN,Indiana,township,FALSE,18091,LaPorte
+1809135068,Hudson,Hudson,IN,Indiana,township,FALSE,18091,LaPorte
+1809138736,Johnson,Johnson,IN,Indiana,township,FALSE,18091,LaPorte
+1809139186,Kankakee,Kankakee,IN,Indiana,township,FALSE,18091,LaPorte
+1809143812,Lincoln,Lincoln,IN,Indiana,township,FALSE,18091,LaPorte
+1809148780,Michigan,Michigan,IN,Indiana,township,FALSE,18091,LaPorte
+1809152830,New Durham,New Durham,IN,Indiana,township,FALSE,18091,LaPorte
+1809154090,Noble,Noble,IN,Indiana,township,FALSE,18091,LaPorte
+1809160408,Pleasant,Pleasant,IN,Indiana,township,FALSE,18091,LaPorte
+1809161596,Prairie,Prairie,IN,Indiana,township,FALSE,18091,LaPorte
+1809168346,Scipio,Scipio,IN,Indiana,township,FALSE,18091,LaPorte
+1809172170,Springfield,Springfield,IN,Indiana,township,FALSE,18091,LaPorte
+1809177408,Union,Union,IN,Indiana,township,FALSE,18091,LaPorte
+1809180774,Washington,Washington,IN,Indiana,township,FALSE,18091,LaPorte
+1809184554,Wills,Wills,IN,Indiana,township,FALSE,18091,LaPorte
+1809306436,Bono,Bono,IN,Indiana,township,FALSE,18093,Lawrence
+1809330258,Guthrie,Guthrie,IN,Indiana,township,FALSE,18093,Lawrence
+1809336054,Indian Creek,Indian Creek,IN,Indiana,township,FALSE,18093,Lawrence
+1809346980,Marion,Marion,IN,Indiana,township,FALSE,18093,Lawrence
+1809347304,Marshall,Marshall,IN,Indiana,township,FALSE,18093,Lawrence
+1809359040,Perry,Perry,IN,Indiana,township,FALSE,18093,Lawrence
+1809360624,Pleasant Run,Pleasant Run,IN,Indiana,township,FALSE,18093,Lawrence
+1809369102,Shawswick,Shawswick,IN,Indiana,township,FALSE,18093,Lawrence
+1809372044,Spice Valley,Spice Valley,IN,Indiana,township,FALSE,18093,Lawrence
+1809500406,Adams,Adams,IN,Indiana,township,FALSE,18095,Madison
+1809501486,Anderson,Anderson,IN,Indiana,township,FALSE,18095,Madison
+1809506562,Boone,Boone,IN,Indiana,township,FALSE,18095,Madison
+1809518820,Duck Creek,Duck Creek,IN,Indiana,township,FALSE,18095,Madison
+1809522648,Fall Creek,Fall Creek,IN,Indiana,township,FALSE,18095,Madison
+1809529160,Green,Green,IN,Indiana,township,FALSE,18095,Madison
+1809537188,Jackson,Jackson,IN,Indiana,township,FALSE,18095,Madison
+1809540752,Lafayette,Lafayette,IN,Indiana,township,FALSE,18095,Madison
+1809550382,Monroe,Monroe,IN,Indiana,township,FALSE,18095,Madison
+1809560156,Pipe Creek,Pipe Creek,IN,Indiana,township,FALSE,18095,Madison
+1809564116,Richland,Richland,IN,Indiana,township,FALSE,18095,Madison
+1809573556,Stony Creek,Stony Creek,IN,Indiana,township,FALSE,18095,Madison
+1809577426,Union,Union,IN,Indiana,township,FALSE,18095,Madison
+1809578524,Van Buren,Van Buren,IN,Indiana,township,FALSE,18095,Madison
+1809711512,Center,Center,IN,Indiana,township,FALSE,18097,Marion
+1809717092,Decatur,Decatur,IN,Indiana,township,FALSE,18097,Marion
+1809725504,Franklin,Franklin,IN,Indiana,township,FALSE,18097,Marion
+1809742444,Lawrence,Lawrence,IN,Indiana,township,FALSE,18097,Marion
+1809759058,Perry,Perry,IN,Indiana,township,FALSE,18097,Marion
+1809759742,Pike,Pike,IN,Indiana,township,FALSE,18097,Marion
+1809780144,Warren,Warren,IN,Indiana,township,FALSE,18097,Marion
+1809780792,Washington,Washington,IN,Indiana,township,FALSE,18097,Marion
+1809781800,Wayne,Wayne,IN,Indiana,township,FALSE,18097,Marion
+1809906778,Bourbon,Bourbon,IN,Indiana,township,FALSE,18099,Marshall
+1809911530,Center,Center,IN,Indiana,township,FALSE,18099,Marshall
+1809927450,German,German,IN,Indiana,township,FALSE,18099,Marshall
+1809929178,Green,Green,IN,Indiana,township,FALSE,18099,Marshall
+1809954432,North,North,IN,Indiana,township,FALSE,18099,Marshall
+1809960966,Polk,Polk,IN,Indiana,township,FALSE,18099,Marshall
+1809975878,Tippecanoe,Tippecanoe,IN,Indiana,township,FALSE,18099,Marshall
+1809977444,Union,Union,IN,Indiana,township,FALSE,18099,Marshall
+1809979820,Walnut,Walnut,IN,Indiana,township,FALSE,18099,Marshall
+1809982304,West,West,IN,Indiana,township,FALSE,18099,Marshall
+1810111548,Center,Center,IN,Indiana,township,FALSE,18101,Martin
+1810130420,Halbert,Halbert,IN,Indiana,township,FALSE,18101,Martin
+1810145036,Lost River,Lost River,IN,Indiana,township,FALSE,18101,Martin
+1810149995,Mitcheltree,Mitcheltree,IN,Indiana,township,FALSE,18101,Martin
+1810159076,Perry,Perry,IN,Indiana,township,FALSE,18101,Martin
+1810166582,Rutherford,Rutherford,IN,Indiana,township,FALSE,18101,Martin
+1810301018,Allen,Allen,IN,Indiana,township,FALSE,18103,Miami
+1810309586,Butler,Butler,IN,Indiana,township,FALSE,18103,Miami
+1810313150,Clay,Clay,IN,Indiana,township,FALSE,18103,Miami
+1810317272,Deer Creek,Deer Creek,IN,Indiana,township,FALSE,18103,Miami
+1810321412,Erie,Erie,IN,Indiana,township,FALSE,18103,Miami
+1810331918,Harrison,Harrison,IN,Indiana,township,FALSE,18103,Miami
+1810337206,Jackson,Jackson,IN,Indiana,township,FALSE,18103,Miami
+1810338070,Jefferson,Jefferson,IN,Indiana,township,FALSE,18103,Miami
+1810359094,Perry,Perry,IN,Indiana,township,FALSE,18103,Miami
+1810359346,Peru,Peru,IN,Indiana,township,FALSE,18103,Miami
+1810360174,Pipe Creek,Pipe Creek,IN,Indiana,township,FALSE,18103,Miami
+1810364134,Richland,Richland,IN,Indiana,township,FALSE,18103,Miami
+1810377462,Union,Union,IN,Indiana,township,FALSE,18103,Miami
+1810380810,Washington,Washington,IN,Indiana,township,FALSE,18103,Miami
+1810503808,Bean Blossom,Bean Blossom,IN,Indiana,township,FALSE,18105,Monroe
+1810504816,Benton,Benton,IN,Indiana,township,FALSE,18105,Monroe
+1810505878,Bloomington,Bloomington,IN,Indiana,township,FALSE,18105,Monroe
+1810513420,Clear Creek,Clear Creek,IN,Indiana,township,FALSE,18105,Monroe
+1810536072,Indian Creek,Indian Creek,IN,Indiana,township,FALSE,18105,Monroe
+1810559112,Perry,Perry,IN,Indiana,township,FALSE,18105,Monroe
+1810560984,Polk,Polk,IN,Indiana,township,FALSE,18105,Monroe
+1810564152,Richland,Richland,IN,Indiana,township,FALSE,18105,Monroe
+1810567590,Salt Creek,Salt Creek,IN,Indiana,township,FALSE,18105,Monroe
+1810578542,Van Buren,Van Buren,IN,Indiana,township,FALSE,18105,Monroe
+1810580828,Washington,Washington,IN,Indiana,township,FALSE,18105,Monroe
+1810708326,Brown,Brown,IN,Indiana,township,FALSE,18107,Montgomery
+1810712790,Clark,Clark,IN,Indiana,township,FALSE,18107,Montgomery
+1810714014,Coal Creek,Coal Creek,IN,Indiana,township,FALSE,18107,Montgomery
+1810725522,Franklin,Franklin,IN,Indiana,township,FALSE,18107,Montgomery
+1810746026,Madison,Madison,IN,Indiana,township,FALSE,18107,Montgomery
+1810764620,Ripley,Ripley,IN,Indiana,township,FALSE,18107,Montgomery
+1810768436,Scott,Scott,IN,Indiana,township,FALSE,18107,Montgomery
+1810773898,Sugar Creek,Sugar Creek,IN,Indiana,township,FALSE,18107,Montgomery
+1810777480,Union,Union,IN,Indiana,township,FALSE,18107,Montgomery
+1810779838,Walnut,Walnut,IN,Indiana,township,FALSE,18107,Montgomery
+1810781818,Wayne,Wayne,IN,Indiana,township,FALSE,18107,Montgomery
+1810900442,Adams,Adams,IN,Indiana,township,FALSE,18109,Morgan
+1810902440,Ashland,Ashland,IN,Indiana,township,FALSE,18109,Morgan
+1810903178,Baker,Baker,IN,Indiana,township,FALSE,18109,Morgan
+1810908344,Brown,Brown,IN,Indiana,township,FALSE,18109,Morgan
+1810913168,Clay,Clay,IN,Indiana,township,FALSE,18109,Morgan
+1810929196,Green,Green,IN,Indiana,township,FALSE,18109,Morgan
+1810929988,Gregg,Gregg,IN,Indiana,township,FALSE,18109,Morgan
+1810931936,Harrison,Harrison,IN,Indiana,township,FALSE,18109,Morgan
+1810937224,Jackson,Jackson,IN,Indiana,township,FALSE,18109,Morgan
+1810938088,Jefferson,Jefferson,IN,Indiana,township,FALSE,18109,Morgan
+1810946044,Madison,Madison,IN,Indiana,township,FALSE,18109,Morgan
+1810950400,Monroe,Monroe,IN,Indiana,township,FALSE,18109,Morgan
+1810963144,Ray,Ray,IN,Indiana,township,FALSE,18109,Morgan
+1810980846,Washington,Washington,IN,Indiana,township,FALSE,18109,Morgan
+1811103970,Beaver,Beaver,IN,Indiana,township,FALSE,18111,Newton
+1811114302,Colfax,Colfax,IN,Indiana,township,FALSE,18111,Newton
+1811128872,Grant,Grant,IN,Indiana,township,FALSE,18111,Newton
+1811136522,Iroquois,Iroquois,IN,Indiana,township,FALSE,18111,Newton
+1811137242,Jackson,Jackson,IN,Indiana,township,FALSE,18111,Newton
+1811138106,Jefferson,Jefferson,IN,Indiana,township,FALSE,18111,Newton
+1811140968,Lake,Lake,IN,Indiana,township,FALSE,18111,Newton
+1811143830,Lincoln,Lincoln,IN,Indiana,township,FALSE,18111,Newton
+1811145594,McClellan,McClellan,IN,Indiana,township,FALSE,18111,Newton
+1811180864,Washington,Washington,IN,Indiana,township,FALSE,18111,Newton
+1811300838,Albion,Albion,IN,Indiana,township,FALSE,18113,Noble
+1811301036,Allen,Allen,IN,Indiana,township,FALSE,18113,Noble
+1811320764,Elkhart,Elkhart,IN,Indiana,township,FALSE,18113,Noble
+1811329214,Green,Green,IN,Indiana,township,FALSE,18113,Noble
+1811338124,Jefferson,Jefferson,IN,Indiana,township,FALSE,18113,Noble
+1811354108,Noble,Noble,IN,Indiana,township,FALSE,18113,Noble
+1811356754,Orange,Orange,IN,Indiana,township,FALSE,18113,Noble
+1811359130,Perry,Perry,IN,Indiana,township,FALSE,18113,Noble
+1811371756,Sparta,Sparta,IN,Indiana,township,FALSE,18113,Noble
+1811374474,Swan,Swan,IN,Indiana,township,FALSE,18113,Noble
+1811380882,Washington,Washington,IN,Indiana,township,FALSE,18113,Noble
+1811381836,Wayne,Wayne,IN,Indiana,township,FALSE,18113,Noble
+1811385994,York,York,IN,Indiana,township,FALSE,18113,Noble
+1811510738,Cass,Cass,IN,Indiana,township,FALSE,18115,Ohio
+1811559760,Pike,Pike,IN,Indiana,township,FALSE,18115,Ohio
+1811562928,Randolph,Randolph,IN,Indiana,township,FALSE,18115,Ohio
+1811577498,Union,Union,IN,Indiana,township,FALSE,18115,Ohio
+1811725990,French Lick,French Lick,IN,Indiana,township,FALSE,18117,Orange
+1811729556,Greenfield,Greenfield,IN,Indiana,township,FALSE,18117,Orange
+1811737260,Jackson,Jackson,IN,Indiana,township,FALSE,18117,Orange
+1811754648,Northeast,Northeast,IN,Indiana,township,FALSE,18117,Orange
+1811755152,Northwest,Northwest,IN,Indiana,township,FALSE,18117,Orange
+1811756826,Orangeville,Orangeville,IN,Indiana,township,FALSE,18117,Orange
+1811757042,Orleans,Orleans,IN,Indiana,township,FALSE,18117,Orange
+1811757798,Paoli,Paoli,IN,Indiana,township,FALSE,18117,Orange
+1811771090,Southeast,Southeast,IN,Indiana,township,FALSE,18117,Orange
+1811772548,Stampers Creek,Stampers Creek,IN,Indiana,township,FALSE,18117,Orange
+1811913186,Clay,Clay,IN,Indiana,township,FALSE,18119,Owen
+1811925540,Franklin,Franklin,IN,Indiana,township,FALSE,18119,Owen
+1811931954,Harrison,Harrison,IN,Indiana,township,FALSE,18119,Owen
+1811937278,Jackson,Jackson,IN,Indiana,township,FALSE,18119,Owen
+1811938142,Jefferson,Jefferson,IN,Indiana,township,FALSE,18119,Owen
+1811938430,Jennings,Jennings,IN,Indiana,township,FALSE,18119,Owen
+1811940770,Lafayette,Lafayette,IN,Indiana,township,FALSE,18119,Owen
+1811946998,Marion,Marion,IN,Indiana,township,FALSE,18119,Owen
+1811950742,Montgomery,Montgomery,IN,Indiana,township,FALSE,18119,Owen
+1811951048,Morgan,Morgan,IN,Indiana,township,FALSE,18119,Owen
+1811975050,Taylor,Taylor,IN,Indiana,township,FALSE,18119,Owen
+1811980900,Washington,Washington,IN,Indiana,township,FALSE,18119,Owen
+1811981872,Wayne,Wayne,IN,Indiana,township,FALSE,18119,Owen
+1812100460,Adams,Adams,IN,Indiana,township,FALSE,18121,Parke
+1812123764,Florida,Florida,IN,Indiana,township,FALSE,18121,Parke
+1812129484,Greene,Greene,IN,Indiana,township,FALSE,18121,Parke
+1812134942,Howard,Howard,IN,Indiana,township,FALSE,18121,Parke
+1812137296,Jackson,Jackson,IN,Indiana,township,FALSE,18121,Parke
+1812143344,Liberty,Liberty,IN,Indiana,township,FALSE,18121,Parke
+1812158698,Penn,Penn,IN,Indiana,township,FALSE,18121,Parke
+1812162622,Raccoon,Raccoon,IN,Indiana,township,FALSE,18121,Parke
+1812163846,Reserve,Reserve,IN,Indiana,township,FALSE,18121,Parke
+1812173916,Sugar Creek,Sugar Creek,IN,Indiana,township,FALSE,18121,Parke
+1812177516,Union,Union,IN,Indiana,township,FALSE,18121,Parke
+1812179334,Wabash,Wabash,IN,Indiana,township,FALSE,18121,Parke
+1812180918,Washington,Washington,IN,Indiana,township,FALSE,18121,Parke
+1812301504,Anderson,Anderson,IN,Indiana,township,FALSE,18123,Perry
+1812312808,Clark,Clark,IN,Indiana,township,FALSE,18123,Perry
+1812342894,Leopold,Leopold,IN,Indiana,township,FALSE,18123,Perry
+1812356214,Oil,Oil,IN,Indiana,township,FALSE,18123,Perry
+1812376040,Tobin,Tobin,IN,Indiana,township,FALSE,18123,Perry
+1812376652,Troy,Troy,IN,Indiana,township,FALSE,18123,Perry
+1812377534,Union,Union,IN,Indiana,township,FALSE,18123,Perry
+1812513204,Clay,Clay,IN,Indiana,township,FALSE,18125,Pike
+1812538160,Jefferson,Jefferson,IN,Indiana,township,FALSE,18125,Pike
+1812544532,Lockhart,Lockhart,IN,Indiana,township,FALSE,18125,Pike
+1812544640,Logan,Logan,IN,Indiana,township,FALSE,18125,Pike
+1812546062,Madison,Madison,IN,Indiana,township,FALSE,18125,Pike
+1812547016,Marion,Marion,IN,Indiana,township,FALSE,18125,Pike
+1812550418,Monroe,Monroe,IN,Indiana,township,FALSE,18125,Pike
+1812558356,Patoka,Patoka,IN,Indiana,township,FALSE,18125,Pike
+1812580936,Washington,Washington,IN,Indiana,township,FALSE,18125,Pike
+1812706580,Boone,Boone,IN,Indiana,township,FALSE,18127,Porter
+1812711566,Center,Center,IN,Indiana,township,FALSE,18127,Porter
+1812737314,Jackson,Jackson,IN,Indiana,township,FALSE,18127,Porter
+1812743362,Liberty,Liberty,IN,Indiana,township,FALSE,18127,Porter
+1812751066,Morgan,Morgan,IN,Indiana,township,FALSE,18127,Porter
+1812759922,Pine,Pine,IN,Indiana,township,FALSE,18127,Porter
+1812760426,Pleasant,Pleasant,IN,Indiana,township,FALSE,18127,Porter
+1812761110,Portage,Portage,IN,Indiana,township,FALSE,18127,Porter
+1812761182,Porter,Porter,IN,Indiana,township,FALSE,18127,Porter
+1812777570,Union,Union,IN,Indiana,township,FALSE,18127,Porter
+1812780954,Washington,Washington,IN,Indiana,township,FALSE,18127,Porter
+1812782484,Westchester,Westchester,IN,Indiana,township,FALSE,18127,Porter
+1812905014,Bethel,Bethel,IN,Indiana,township,FALSE,18129,Posey
+1812905428,Black,Black,IN,Indiana,township,FALSE,18129,Posey
+1812911584,Center,Center,IN,Indiana,township,FALSE,18129,Posey
+1812931504,Harmony,Harmony,IN,Indiana,township,FALSE,18129,Posey
+1812945450,Lynn,Lynn,IN,Indiana,township,FALSE,18129,Posey
+1812947250,Marrs,Marrs,IN,Indiana,township,FALSE,18129,Posey
+1812960858,Point,Point,IN,Indiana,township,FALSE,18129,Posey
+1812965052,Robb,Robb,IN,Indiana,township,FALSE,18129,Posey
+1812965124,Robinson,Robinson,IN,Indiana,township,FALSE,18129,Posey
+1812970164,Smith,Smith,IN,Indiana,township,FALSE,18129,Posey
+1813103988,Beaver,Beaver,IN,Indiana,township,FALSE,18131,Pulaski
+1813110756,Cass,Cass,IN,Indiana,township,FALSE,18131,Pulaski
+1813125558,Franklin,Franklin,IN,Indiana,township,FALSE,18131,Pulaski
+1813131972,Harrison,Harrison,IN,Indiana,township,FALSE,18131,Pulaski
+1813136090,Indian Creek,Indian Creek,IN,Indiana,township,FALSE,18131,Pulaski
+1813138178,Jefferson,Jefferson,IN,Indiana,township,FALSE,18131,Pulaski
+1813150436,Monroe,Monroe,IN,Indiana,township,FALSE,18131,Pulaski
+1813163972,Rich Grove,Rich Grove,IN,Indiana,township,FALSE,18131,Pulaski
+1813167392,Salem,Salem,IN,Indiana,township,FALSE,18131,Pulaski
+1813175896,Tippecanoe,Tippecanoe,IN,Indiana,township,FALSE,18131,Pulaski
+1813178560,Van Buren,Van Buren,IN,Indiana,township,FALSE,18131,Pulaski
+1813183852,White Post,White Post,IN,Indiana,township,FALSE,18131,Pulaski
+1813313762,Clinton,Clinton,IN,Indiana,township,FALSE,18133,Putnam
+1813313870,Cloverdale,Cloverdale,IN,Indiana,township,FALSE,18133,Putnam
+1813323782,Floyd,Floyd,IN,Indiana,township,FALSE,18133,Putnam
+1813325576,Franklin,Franklin,IN,Indiana,township,FALSE,18133,Putnam
+1813329376,Greencastle,Greencastle,IN,Indiana,township,FALSE,18133,Putnam
+1813337332,Jackson,Jackson,IN,Indiana,township,FALSE,18133,Putnam
+1813338196,Jefferson,Jefferson,IN,Indiana,township,FALSE,18133,Putnam
+1813346080,Madison,Madison,IN,Indiana,township,FALSE,18133,Putnam
+1813347034,Marion,Marion,IN,Indiana,township,FALSE,18133,Putnam
+1813350454,Monroe,Monroe,IN,Indiana,township,FALSE,18133,Putnam
+1813366474,Russell,Russell,IN,Indiana,township,FALSE,18133,Putnam
+1813380162,Warren,Warren,IN,Indiana,township,FALSE,18133,Putnam
+1813380972,Washington,Washington,IN,Indiana,township,FALSE,18133,Putnam
+1813525594,Franklin,Franklin,IN,Indiana,township,FALSE,18135,Randolph
+1813529232,Green,Green,IN,Indiana,township,FALSE,18135,Randolph
+1813529736,Greensfork,Greensfork,IN,Indiana,township,FALSE,18135,Randolph
+1813537350,Jackson,Jackson,IN,Indiana,township,FALSE,18135,Randolph
+1813550472,Monroe,Monroe,IN,Indiana,township,FALSE,18135,Randolph
+1813573478,Stoney Creek,Stoney Creek,IN,Indiana,township,FALSE,18135,Randolph
+1813577588,Union,Union,IN,Indiana,township,FALSE,18135,Randolph
+1813580072,Ward,Ward,IN,Indiana,township,FALSE,18135,Randolph
+1813580990,Washington,Washington,IN,Indiana,township,FALSE,18135,Randolph
+1813581890,Wayne,Wayne,IN,Indiana,township,FALSE,18135,Randolph
+1813583942,White River,White River,IN,Indiana,township,FALSE,18135,Randolph
+1813700478,Adams,Adams,IN,Indiana,township,FALSE,18137,Ripley
+1813708362,Brown,Brown,IN,Indiana,township,FALSE,18137,Ripley
+1813711602,Center,Center,IN,Indiana,township,FALSE,18137,Ripley
+1813717524,Delaware,Delaware,IN,Indiana,township,FALSE,18137,Ripley
+1813725612,Franklin,Franklin,IN,Indiana,township,FALSE,18137,Ripley
+1813737368,Jackson,Jackson,IN,Indiana,township,FALSE,18137,Ripley
+1813738754,Johnson,Johnson,IN,Indiana,township,FALSE,18137,Ripley
+1813742336,Laughery,Laughery,IN,Indiana,township,FALSE,18137,Ripley
+1813757276,Otter Creek,Otter Creek,IN,Indiana,township,FALSE,18137,Ripley
+1813769264,Shelby,Shelby,IN,Indiana,township,FALSE,18137,Ripley
+1813781008,Washington,Washington,IN,Indiana,township,FALSE,18137,Ripley
+1813901522,Anderson,Anderson,IN,Indiana,township,FALSE,18139,Rush
+1813911620,Center,Center,IN,Indiana,township,FALSE,18139,Rush
+1813937386,Jackson,Jackson,IN,Indiana,township,FALSE,18139,Rush
+1813954126,Noble,Noble,IN,Indiana,township,FALSE,18139,Rush
+1813956772,Orange,Orange,IN,Indiana,township,FALSE,18139,Rush
+1813961362,Posey,Posey,IN,Indiana,township,FALSE,18139,Rush
+1813964188,Richland,Richland,IN,Indiana,township,FALSE,18139,Rush
+1813964656,Ripley,Ripley,IN,Indiana,township,FALSE,18139,Rush
+1813966456,Rushville,Rushville,IN,Indiana,township,FALSE,18139,Rush
+1813977606,Union,Union,IN,Indiana,township,FALSE,18139,Rush
+1813979658,Walker,Walker,IN,Indiana,township,FALSE,18139,Rush
+1813981026,Washington,Washington,IN,Indiana,township,FALSE,18139,Rush
+1814111890,Centre,Centre,IN,Indiana,township,FALSE,18141,St. Joseph
+1814113222,Clay,Clay,IN,Indiana,township,FALSE,18141,St. Joseph
+1814127468,German,German,IN,Indiana,township,FALSE,18141,St. Joseph
+1814129502,Greene,Greene,IN,Indiana,township,FALSE,18141,St. Joseph
+1814131558,Harris,Harris,IN,Indiana,township,FALSE,18141,St. Joseph
+1814143380,Liberty,Liberty,IN,Indiana,township,FALSE,18141,St. Joseph
+1814143848,Lincoln,Lincoln,IN,Indiana,township,FALSE,18141,St. Joseph
+1814146098,Madison,Madison,IN,Indiana,township,FALSE,18141,St. Joseph
+1814156556,Olive,Olive,IN,Indiana,township,FALSE,18141,St. Joseph
+1814158734,Penn,Penn,IN,Indiana,township,FALSE,18141,St. Joseph
+1814161128,Portage,Portage,IN,Indiana,township,FALSE,18141,St. Joseph
+1814177624,Union,Union,IN,Indiana,township,FALSE,18141,St. Joseph
+1814180180,Warren,Warren,IN,Indiana,township,FALSE,18141,St. Joseph
+1814323224,Finley,Finley,IN,Indiana,township,FALSE,18143,Scott
+1814338448,Jennings,Jennings,IN,Indiana,township,FALSE,18143,Scott
+1814338772,Johnson,Johnson,IN,Indiana,township,FALSE,18143,Scott
+1814343164,Lexington,Lexington,IN,Indiana,township,FALSE,18143,Scott
+1814379100,Vienna,Vienna,IN,Indiana,township,FALSE,18143,Scott
+1814500568,Addison,Addison,IN,Indiana,township,FALSE,18145,Shelby
+1814507102,Brandywine,Brandywine,IN,Indiana,township,FALSE,18145,Shelby
+1814531270,Hanover,Hanover,IN,Indiana,township,FALSE,18145,Shelby
+1814533070,Hendricks,Hendricks,IN,Indiana,township,FALSE,18145,Shelby
+1814537404,Jackson,Jackson,IN,Indiana,township,FALSE,18145,Shelby
+1814543398,Liberty,Liberty,IN,Indiana,township,FALSE,18145,Shelby
+1814547052,Marion,Marion,IN,Indiana,township,FALSE,18145,Shelby
+1814550994,Moral,Moral,IN,Indiana,township,FALSE,18145,Shelby
+1814554144,Noble,Noble,IN,Indiana,township,FALSE,18145,Shelby
+1814569282,Shelby,Shelby,IN,Indiana,township,FALSE,18145,Shelby
+1814573952,Sugar Creek,Sugar Creek,IN,Indiana,township,FALSE,18145,Shelby
+1814577642,Union,Union,IN,Indiana,township,FALSE,18145,Shelby
+1814578578,Van Buren,Van Buren,IN,Indiana,township,FALSE,18145,Shelby
+1814581044,Washington,Washington,IN,Indiana,township,FALSE,18145,Shelby
+1814710576,Carter,Carter,IN,Indiana,township,FALSE,18147,Spencer
+1814713240,Clay,Clay,IN,Indiana,township,FALSE,18147,Spencer
+1814728944,Grass,Grass,IN,Indiana,township,FALSE,18147,Spencer
+1814731018,Hammond,Hammond,IN,Indiana,township,FALSE,18147,Spencer
+1814731990,Harrison,Harrison,IN,Indiana,township,FALSE,18147,Spencer
+1814735140,Huff,Huff,IN,Indiana,township,FALSE,18147,Spencer
+1814737422,Jackson,Jackson,IN,Indiana,township,FALSE,18147,Spencer
+1814745216,Luce,Luce,IN,Indiana,township,FALSE,18147,Spencer
+1814756160,Ohio,Ohio,IN,Indiana,township,FALSE,18147,Spencer
+1814909802,California,California,IN,Indiana,township,FALSE,18149,Starke
+1814911638,Center,Center,IN,Indiana,township,FALSE,18149,Starke
+1814916948,Davis,Davis,IN,Indiana,township,FALSE,18149,Starke
+1814937440,Jackson,Jackson,IN,Indiana,township,FALSE,18149,Starke
+1814954504,North Bend,North Bend,IN,Indiana,township,FALSE,18149,Starke
+1814956916,Oregon,Oregon,IN,Indiana,township,FALSE,18149,Starke
+1814962748,Railroad,Railroad,IN,Indiana,township,FALSE,18149,Starke
+1814981062,Washington,Washington,IN,Indiana,township,FALSE,18149,Starke
+1814981908,Wayne,Wayne,IN,Indiana,township,FALSE,18149,Starke
+1815113447,Clear Lake,Clear Lake,IN,Indiana,township,FALSE,18151,Steuben
+1815125891,Fremont,Fremont,IN,Indiana,township,FALSE,18151,Steuben
+1815137458,Jackson,Jackson,IN,Indiana,township,FALSE,18151,Steuben
+1815137746,Jamestown,Jamestown,IN,Indiana,township,FALSE,18151,Steuben
+1815149644,Millgrove,Millgrove,IN,Indiana,township,FALSE,18151,Steuben
+1815157240,Otsego,Otsego,IN,Indiana,township,FALSE,18151,Steuben
+1815160444,Pleasant,Pleasant,IN,Indiana,township,FALSE,18151,Steuben
+1815164224,Richland,Richland,IN,Indiana,township,FALSE,18151,Steuben
+1815167428,Salem,Salem,IN,Indiana,township,FALSE,18151,Steuben
+1815168454,Scott,Scott,IN,Indiana,township,FALSE,18151,Steuben
+1815173070,Steuben,Steuben,IN,Indiana,township,FALSE,18151,Steuben
+1815186030,York,York,IN,Indiana,township,FALSE,18151,Steuben
+1815310792,Cass,Cass,IN,Indiana,township,FALSE,18153,Sullivan
+1815316390,Curry,Curry,IN,Indiana,township,FALSE,18153,Sullivan
+1815322162,Fairbanks,Fairbanks,IN,Indiana,township,FALSE,18153,Sullivan
+1815327666,Gill,Gill,IN,Indiana,township,FALSE,18153,Sullivan
+1815330348,Haddon,Haddon,IN,Indiana,township,FALSE,18153,Sullivan
+1815330672,Hamilton,Hamilton,IN,Indiana,township,FALSE,18153,Sullivan
+1815337476,Jackson,Jackson,IN,Indiana,township,FALSE,18153,Sullivan
+1815338214,Jefferson,Jefferson,IN,Indiana,township,FALSE,18153,Sullivan
+1815376814,Turman,Turman,IN,Indiana,township,FALSE,18153,Sullivan
+1815515328,Cotton,Cotton,IN,Indiana,township,FALSE,18155,Switzerland
+1815515580,Craig,Craig,IN,Indiana,township,FALSE,18155,Switzerland
+1815538232,Jefferson,Jefferson,IN,Indiana,township,FALSE,18155,Switzerland
+1815560480,Pleasant,Pleasant,IN,Indiana,township,FALSE,18155,Switzerland
+1815561380,Posey,Posey,IN,Indiana,township,FALSE,18155,Switzerland
+1815586048,York,York,IN,Indiana,township,FALSE,18155,Switzerland
+1815722342,Fairfield,Fairfield,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815737494,Jackson,Jackson,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815742354,Lauramie,Lauramie,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815759148,Perry,Perry,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815762964,Randolph,Randolph,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815769174,Sheffield,Sheffield,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815769300,Shelby,Shelby,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815775914,Tippecanoe,Tippecanoe,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815777660,Union,Union,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815779352,Wabash,Wabash,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815781080,Washington,Washington,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815781926,Wayne,Wayne,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815782070,Wea,Wea,IN,Indiana,township,FALSE,18157,Tippecanoe
+1815912646,Cicero,Cicero,IN,Indiana,township,FALSE,18159,Tipton
+1815938250,Jefferson,Jefferson,IN,Indiana,township,FALSE,18159,Tipton
+1815943416,Liberty,Liberty,IN,Indiana,township,FALSE,18159,Tipton
+1815946116,Madison,Madison,IN,Indiana,township,FALSE,18159,Tipton
+1815961614,Prairie,Prairie,IN,Indiana,township,FALSE,18159,Tipton
+1815984194,Wildcat,Wildcat,IN,Indiana,township,FALSE,18159,Tipton
+1816108542,Brownsville,Brownsville,IN,Indiana,township,FALSE,18161,Union
+1816111656,Center,Center,IN,Indiana,township,FALSE,18161,Union
+1816131522,Harmony,Harmony,IN,Indiana,township,FALSE,18161,Union
+1816132008,Harrison,Harrison,IN,Indiana,township,FALSE,18161,Union
+1816143452,Liberty,Liberty,IN,Indiana,township,FALSE,18161,Union
+1816177678,Union,Union,IN,Indiana,township,FALSE,18161,Union
+1816302188,Armstrong,Armstrong,IN,Indiana,township,FALSE,18163,Vanderburgh
+1816311674,Center,Center,IN,Indiana,township,FALSE,18163,Vanderburgh
+1816327486,German,German,IN,Indiana,township,FALSE,18163,Vanderburgh
+1816340212,Knight,Knight,IN,Indiana,township,FALSE,18163,Vanderburgh
+1816359166,Perry,Perry,IN,Indiana,township,FALSE,18163,Vanderburgh
+1816359670,Pigeon,Pigeon,IN,Indiana,township,FALSE,18163,Vanderburgh
+1816368472,Scott,Scott,IN,Indiana,township,FALSE,18163,Vanderburgh
+1816377696,Union,Union,IN,Indiana,township,FALSE,18163,Vanderburgh
+1816513798,Clinton,Clinton,IN,Indiana,township,FALSE,18165,Vermillion
+1816521556,Eugene,Eugene,IN,Indiana,township,FALSE,18165,Vermillion
+1816532962,Helt,Helt,IN,Indiana,township,FALSE,18165,Vermillion
+1816533520,Highland,Highland,IN,Indiana,township,FALSE,18165,Vermillion
+1816578794,Vermillion,Vermillion,IN,Indiana,township,FALSE,18165,Vermillion
+1816722882,Fayette,Fayette,IN,Indiana,township,FALSE,18167,Vigo
+1816732026,Harrison,Harrison,IN,Indiana,township,FALSE,18167,Vigo
+1816734546,Honey Creek,Honey Creek,IN,Indiana,township,FALSE,18167,Vigo
+1816744208,Linton,Linton,IN,Indiana,township,FALSE,18167,Vigo
+1816745018,Lost Creek,Lost Creek,IN,Indiana,township,FALSE,18167,Vigo
+1816752308,Nevins,Nevins,IN,Indiana,township,FALSE,18167,Vigo
+1816757294,Otter Creek,Otter Creek,IN,Indiana,township,FALSE,18167,Vigo
+1816759652,Pierson,Pierson,IN,Indiana,township,FALSE,18167,Vigo
+1816761704,Prairie Creek,Prairie Creek,IN,Indiana,township,FALSE,18167,Vigo
+1816761776,Prairieton,Prairieton,IN,Indiana,township,FALSE,18167,Vigo
+1816764530,Riley,Riley,IN,Indiana,township,FALSE,18167,Vigo
+1816773970,Sugar Creek,Sugar Creek,IN,Indiana,township,FALSE,18167,Vigo
+1816912322,Chester,Chester,IN,Indiana,township,FALSE,18169,Wabash
+1816940914,Lagro,Lagro,IN,Indiana,township,FALSE,18169,Wabash
+1816943470,Liberty,Liberty,IN,Indiana,township,FALSE,18169,Wabash
+1816954162,Noble,Noble,IN,Indiana,township,FALSE,18169,Wabash
+1816958482,Paw Paw,Paw Paw,IN,Indiana,township,FALSE,18169,Wabash
+1816960498,Pleasant,Pleasant,IN,Indiana,township,FALSE,18169,Wabash
+1816979982,Waltz,Waltz,IN,Indiana,township,FALSE,18169,Wabash
+1817100496,Adams,Adams,IN,Indiana,township,FALSE,18171,Warren
+1817139024,Jordan,Jordan,IN,Indiana,township,FALSE,18171,Warren
+1817139528,Kent,Kent,IN,Indiana,township,FALSE,18171,Warren
+1817143488,Liberty,Liberty,IN,Indiana,township,FALSE,18171,Warren
+1817148222,Medina,Medina,IN,Indiana,township,FALSE,18171,Warren
+1817151264,Mound,Mound,IN,Indiana,township,FALSE,18171,Warren
+1817159778,Pike,Pike,IN,Indiana,township,FALSE,18171,Warren
+1817159958,Pine,Pine,IN,Indiana,township,FALSE,18171,Warren
+1817161632,Prairie,Prairie,IN,Indiana,township,FALSE,18171,Warren
+1817173088,Steuben,Steuben,IN,Indiana,township,FALSE,18171,Warren
+1817180198,Warren,Warren,IN,Indiana,township,FALSE,18171,Warren
+1817181098,Washington,Washington,IN,Indiana,township,FALSE,18171,Warren
+1817301540,Anderson,Anderson,IN,Indiana,township,FALSE,18173,Warrick
+1817306472,Boon,Boon,IN,Indiana,township,FALSE,18173,Warrick
+1817309964,Campbell,Campbell,IN,Indiana,township,FALSE,18173,Warrick
+1817329970,Greer,Greer,IN,Indiana,township,FALSE,18173,Warrick
+1817332188,Hart,Hart,IN,Indiana,township,FALSE,18173,Warrick
+1817342012,Lane,Lane,IN,Indiana,township,FALSE,18173,Warrick
+1817356178,Ohio,Ohio,IN,Indiana,township,FALSE,18173,Warrick
+1817357492,Owen,Owen,IN,Indiana,township,FALSE,18173,Warrick
+1817359688,Pigeon,Pigeon,IN,Indiana,township,FALSE,18173,Warrick
+1817370002,Skelton,Skelton,IN,Indiana,township,FALSE,18173,Warrick
+1817508380,Brown,Brown,IN,Indiana,township,FALSE,18175,Washington
+1817525630,Franklin,Franklin,IN,Indiana,township,FALSE,18175,Washington
+1817527594,Gibson,Gibson,IN,Indiana,township,FALSE,18175,Washington
+1817534960,Howard,Howard,IN,Indiana,township,FALSE,18175,Washington
+1817537512,Jackson,Jackson,IN,Indiana,township,FALSE,18175,Washington
+1817538268,Jefferson,Jefferson,IN,Indiana,township,FALSE,18175,Washington
+1817546134,Madison,Madison,IN,Indiana,township,FALSE,18175,Washington
+1817550508,Monroe,Monroe,IN,Indiana,township,FALSE,18175,Washington
+1817559580,Pierce,Pierce,IN,Indiana,township,FALSE,18175,Washington
+1817561002,Polk,Polk,IN,Indiana,township,FALSE,18175,Washington
+1817561398,Posey,Posey,IN,Indiana,township,FALSE,18175,Washington
+1817578956,Vernon,Vernon,IN,Indiana,township,FALSE,18175,Washington
+1817581116,Washington,Washington,IN,Indiana,township,FALSE,18175,Washington
+1817700172,Abington,Abington,IN,Indiana,township,FALSE,18177,Wayne
+1817706670,Boston,Boston,IN,Indiana,township,FALSE,18177,Wayne
+1817711710,Center,Center,IN,Indiana,township,FALSE,18177,Wayne
+1817713258,Clay,Clay,IN,Indiana,township,FALSE,18177,Wayne
+1817716714,Dalton,Dalton,IN,Indiana,township,FALSE,18177,Wayne
+1817725666,Franklin,Franklin,IN,Indiana,township,FALSE,18177,Wayne
+1817729250,Green,Green,IN,Indiana,township,FALSE,18177,Wayne
+1817732044,Harrison,Harrison,IN,Indiana,township,FALSE,18177,Wayne
+1817737530,Jackson,Jackson,IN,Indiana,township,FALSE,18177,Wayne
+1817738286,Jefferson,Jefferson,IN,Indiana,township,FALSE,18177,Wayne
+1817752938,New Garden,New Garden,IN,Indiana,township,FALSE,18177,Wayne
+1817759184,Perry,Perry,IN,Indiana,township,FALSE,18177,Wayne
+1817781134,Washington,Washington,IN,Indiana,township,FALSE,18177,Wayne
+1817781944,Wayne,Wayne,IN,Indiana,township,FALSE,18177,Wayne
+1817782160,Webster,Webster,IN,Indiana,township,FALSE,18177,Wayne
+1817912358,Chester,Chester,IN,Indiana,township,FALSE,18179,Wells
+1817932062,Harrison,Harrison,IN,Indiana,township,FALSE,18179,Wells
+1817937548,Jackson,Jackson,IN,Indiana,township,FALSE,18179,Wells
+1817938304,Jefferson,Jefferson,IN,Indiana,township,FALSE,18179,Wells
+1817941958,Lancaster,Lancaster,IN,Indiana,township,FALSE,18179,Wells
+1817943506,Liberty,Liberty,IN,Indiana,township,FALSE,18179,Wells
+1817955422,Nottingham,Nottingham,IN,Indiana,township,FALSE,18179,Wells
+1817965322,Rockcreek,Rockcreek,IN,Indiana,township,FALSE,18179,Wells
+1817977714,Union,Union,IN,Indiana,township,FALSE,18179,Wells
+1818105194,Big Creek,Big Creek,IN,Indiana,township,FALSE,18181,White
+1818110810,Cass,Cass,IN,Indiana,township,FALSE,18181,White
+1818134564,Honey Creek,Honey Creek,IN,Indiana,township,FALSE,18181,White
+1818137566,Jackson,Jackson,IN,Indiana,township,FALSE,18181,White
+1818143524,Liberty,Liberty,IN,Indiana,township,FALSE,18181,White
+1818143866,Lincoln,Lincoln,IN,Indiana,township,FALSE,18181,White
+1818150166,Monon,Monon,IN,Indiana,township,FALSE,18181,White
+1818161650,Prairie,Prairie,IN,Indiana,township,FALSE,18181,White
+1818162064,Princeton,Princeton,IN,Indiana,township,FALSE,18181,White
+1818166186,Round Grove,Round Grove,IN,Indiana,township,FALSE,18181,White
+1818177732,Union,Union,IN,Indiana,township,FALSE,18181,White
+1818183258,West Point,West Point,IN,Indiana,township,FALSE,18181,White
+1818313564,Cleveland,Cleveland,IN,Indiana,township,FALSE,18183,Whitley
+1818314698,Columbia,Columbia,IN,Indiana,township,FALSE,18183,Whitley
+1818321520,Etna-Troy,Etna-Troy,IN,Indiana,township,FALSE,18183,Whitley
+1818338322,Jefferson,Jefferson,IN,Indiana,township,FALSE,18183,Whitley
+1818364242,Richland,Richland,IN,Indiana,township,FALSE,18183,Whitley
+1818370182,Smith,Smith,IN,Indiana,township,FALSE,18183,Whitley
+1818375590,Thorncreek,Thorncreek,IN,Indiana,township,FALSE,18183,Whitley
+1818377750,Union,Union,IN,Indiana,township,FALSE,18183,Whitley
+1818381152,Washington,Washington,IN,Indiana,township,FALSE,18183,Whitley

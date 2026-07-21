@@ -1,0 +1,68 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+4403520,Ashaway,Ashaway,RI,Rhode Island,cdp,FALSE,44009,Washington
+4408020,Bradford,Bradford,RI,Rhode Island,cdp,FALSE,44009,Washington
+4412340,Carolina,Carolina,RI,Rhode Island,cdp,FALSE,44009,Washington
+4414140,Central Falls,Central Falls,RI,Rhode Island,city,TRUE,44007,Providence
+4414320,Charlestown,Charlestown,RI,Rhode Island,cdp,FALSE,44009,Washington
+4414860,Chepachet,Chepachet,RI,Rhode Island,cdp,FALSE,44007,Providence
+4415940,Clayville,Clayville,RI,Rhode Island,cdp,FALSE,44007,Providence
+4419180,Cranston,Cranston,RI,Rhode Island,city,TRUE,44007,Providence
+4420260,Cumberland Hill,Cumberland Hill,RI,Rhode Island,cdp,FALSE,44007,Providence
+4422960,East Providence,East Providence,RI,Rhode Island,city,TRUE,44007,Providence
+4427640,Foster Center,Foster Center,RI,Rhode Island,cdp,FALSE,44007,Providence
+4431240,Greene,Greene,RI,Rhode Island,cdp,FALSE,44003,Kent
+4431600,Greenville,Greenville,RI,Rhode Island,cdp,FALSE,44007,Providence
+4433040,Harmony,Harmony,RI,Rhode Island,cdp,FALSE,44007,Providence
+4433400,Harrisville,Harrisville,RI,Rhode Island,cdp,FALSE,44007,Providence
+4434660,Hope Valley,Hope Valley,RI,Rhode Island,cdp,FALSE,44009,Washington
+4435200,Hopkinton,Hopkinton,RI,Rhode Island,cdp,FALSE,44009,Washington
+4438980,Kingston,Kingston,RI,Rhode Island,cdp,FALSE,44009,Washington
+4445010,Melville,Melville,RI,Rhode Island,cdp,FALSE,44005,Newport
+4446000,Misquamicut,Misquamicut,RI,Rhode Island,cdp,FALSE,44009,Washington
+4448700,Narragansett Pier,Narragansett Pier,RI,Rhode Island,cdp,FALSE,44009,Washington
+4449960,Newport,Newport,RI,Rhode Island,city,TRUE,44005,Newport
+4450140,Newport East,Newport East,RI,Rhode Island,cdp,FALSE,44005,Newport
+4454460,Pascoag,Pascoag,RI,Rhode Island,cdp,FALSE,44007,Providence
+4454640,Pawtucket,Pawtucket,RI,Rhode Island,city,TRUE,44007,Providence
+4459000,Providence,Providence,RI,Rhode Island,city,TRUE,44007,Providence
+4460260,Quonochontaug,Quonochontaug,RI,Rhode Island,cdp,FALSE,44009,Washington
+4470700,Tiverton,Tiverton,RI,Rhode Island,cdp,FALSE,44005,Newport
+4472500,Valley Falls,Valley Falls,RI,Rhode Island,cdp,FALSE,44007,Providence
+4473132,Wakefield-Peace Dale,Wakefield-Peace Dale,RI,Rhode Island,cdp,FALSE,44009,Washington
+4474300,Warwick,Warwick,RI,Rhode Island,city,TRUE,44003,Kent
+4475200,Watch Hill,Watch Hill,RI,Rhode Island,cdp,FALSE,44009,Washington
+4475920,Weekapaug,Weekapaug,RI,Rhode Island,cdp,FALSE,44009,Washington
+4476820,Westerly,Westerly,RI,Rhode Island,cdp,FALSE,44009,Washington
+4480780,Woonsocket,Woonsocket,RI,Rhode Island,city,TRUE,44007,Providence
+4480960,Wyoming,Wyoming,RI,Rhode Island,cdp,FALSE,44009,Washington
+4400105140,Barrington,Barrington,RI,Rhode Island,township,FALSE,44001,Bristol
+4400109280,Bristol,Bristol,RI,Rhode Island,township,FALSE,44001,Bristol
+4400173760,Warren,Warren,RI,Rhode Island,township,FALSE,44001,Bristol
+4400318640,Coventry,Coventry,RI,Rhode Island,township,FALSE,44003,Kent
+4400322240,East Greenwich,East Greenwich,RI,Rhode Island,township,FALSE,44003,Kent
+4400377720,West Greenwich,West Greenwich,RI,Rhode Island,township,FALSE,44003,Kent
+4400378440,West Warwick,West Warwick,RI,Rhode Island,township,FALSE,44003,Kent
+4400536820,Jamestown,Jamestown,RI,Rhode Island,township,FALSE,44005,Newport
+4400542400,Little Compton,Little Compton,RI,Rhode Island,township,FALSE,44005,Newport
+4400545460,Middletown,Middletown,RI,Rhode Island,township,FALSE,44005,Newport
+4400557880,Portsmouth,Portsmouth,RI,Rhode Island,township,FALSE,44005,Newport
+4400570880,Tiverton,Tiverton,RI,Rhode Island,township,FALSE,44005,Newport
+4400711800,Burrillville,Burrillville,RI,Rhode Island,township,FALSE,44007,Providence
+4400720080,Cumberland,Cumberland,RI,Rhode Island,township,FALSE,44007,Providence
+4400727460,Foster,Foster,RI,Rhode Island,township,FALSE,44007,Providence
+4400730340,Glocester,Glocester,RI,Rhode Island,township,FALSE,44007,Providence
+4400737720,Johnston,Johnston,RI,Rhode Island,township,FALSE,44007,Providence
+4400741500,Lincoln,Lincoln,RI,Rhode Island,township,FALSE,44007,Providence
+4400751760,North Providence,North Providence,RI,Rhode Island,township,FALSE,44007,Providence
+4400752480,North Smithfield,North Smithfield,RI,Rhode Island,township,FALSE,44007,Providence
+4400764220,Scituate,Scituate,RI,Rhode Island,township,FALSE,44007,Providence
+4400766200,Smithfield,Smithfield,RI,Rhode Island,township,FALSE,44007,Providence
+4400914500,Charlestown,Charlestown,RI,Rhode Island,township,FALSE,44009,Washington
+4400925300,Exeter,Exeter,RI,Rhode Island,township,FALSE,44009,Washington
+4400935380,Hopkinton,Hopkinton,RI,Rhode Island,township,FALSE,44009,Washington
+4400948340,Narragansett,Narragansett,RI,Rhode Island,township,FALSE,44009,Washington
+4400950500,New Shoreham,New Shoreham,RI,Rhode Island,township,FALSE,44009,Washington
+4400951580,North Kingstown,North Kingstown,RI,Rhode Island,township,FALSE,44009,Washington
+4400961160,Richmond,Richmond,RI,Rhode Island,township,FALSE,44009,Washington
+4400967460,South Kingstown,South Kingstown,RI,Rhode Island,township,FALSE,44009,Washington
+4400977000,Westerly,Westerly,RI,Rhode Island,township,FALSE,44009,Washington

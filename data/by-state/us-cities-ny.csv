@@ -1,0 +1,2222 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3600155,Accord,Accord,NY,New York,cdp,FALSE,36111,Ulster
+3600199,Adams,Adams,NY,New York,village,TRUE,36045,Jefferson
+3600232,Adams Center,Adams Center,NY,New York,cdp,FALSE,36045,Jefferson
+3600276,Addison,Addison,NY,New York,village,TRUE,36101,Steuben
+3600342,Afton,Afton,NY,New York,village,TRUE,36017,Chenango
+3600408,Airmont,Airmont,NY,New York,village,TRUE,36087,Rockland
+3600441,Akron,Akron,NY,New York,village,TRUE,36029,Erie
+3600457,Akwesasne,Akwesasne,NY,New York,cdp,FALSE,36033,Franklin
+3601000,Albany,Albany,NY,New York,city,TRUE,36001,Albany
+3601011,Albertson,Albertson,NY,New York,cdp,FALSE,36059,Nassau
+3601033,Albion,Albion,NY,New York,village,TRUE,36073,Orleans
+3601088,Alden,Alden,NY,New York,village,TRUE,36029,Erie
+3601154,Alexander,Alexander,NY,New York,village,TRUE,36037,Genesee
+3601187,Alexandria Bay,Alexandria Bay,NY,New York,village,TRUE,36045,Jefferson
+3601198,Alfred,Alfred,NY,New York,village,TRUE,36003,Allegany
+3601286,Allegany,Allegany,NY,New York,village,TRUE,36009,Cattaraugus
+3601440,Almond,Almond,NY,New York,village,TRUE,36003,Allegany
+3601517,Altamont,Altamont,NY,New York,village,TRUE,36001,Albany
+3601550,Altmar,Altmar,NY,New York,cdp,FALSE,36075,Oswego
+3601572,Altona,Altona,NY,New York,cdp,FALSE,36019,Clinton
+3601594,Amagansett,Amagansett,NY,New York,cdp,FALSE,36103,Suffolk
+3601682,Amenia,Amenia,NY,New York,cdp,FALSE,36027,Dutchess
+3601737,Ames,Ames,NY,New York,village,TRUE,36057,Montgomery
+3602044,Amityville,Amityville,NY,New York,village,TRUE,36103,Suffolk
+3602066,Amsterdam,Amsterdam,NY,New York,city,TRUE,36057,Montgomery
+3602121,Andes,Andes,NY,New York,cdp,FALSE,36025,Delaware
+3602143,Andover,Andover,NY,New York,village,TRUE,36003,Allegany
+3602176,Angelica,Angelica,NY,New York,village,TRUE,36003,Allegany
+3602198,Angola,Angola,NY,New York,village,TRUE,36029,Erie
+3602220,Angola on the Lake,Angola on the Lake,NY,New York,cdp,FALSE,36029,Erie
+3602286,Antwerp,Antwerp,NY,New York,village,TRUE,36045,Jefferson
+3602308,Apalachin,Apalachin,NY,New York,cdp,FALSE,36107,Tioga
+3602374,Aquebogue,Aquebogue,NY,New York,cdp,FALSE,36103,Suffolk
+3602407,Arcade,Arcade,NY,New York,village,TRUE,36121,Wyoming
+3602506,Ardsley,Ardsley,NY,New York,village,TRUE,36119,Westchester
+3602550,Argyle,Argyle,NY,New York,village,TRUE,36115,Washington
+3602583,Arkport,Arkport,NY,New York,village,TRUE,36101,Steuben
+3602616,Arlington,Arlington,NY,New York,cdp,FALSE,36027,Dutchess
+3602649,Armonk,Armonk,NY,New York,cdp,FALSE,36119,Westchester
+3602737,Asharoken,Asharoken,NY,New York,village,TRUE,36103,Suffolk
+3602902,Athens,Athens,NY,New York,village,TRUE,36039,Greene
+3602968,Atlantic Beach,Atlantic Beach,NY,New York,village,TRUE,36059,Nassau
+3603001,Attica,Attica,NY,New York,village,TRUE,36121,Wyoming
+3603078,Auburn,Auburn,NY,New York,city,TRUE,36011,Cayuga
+3603188,Aurora,Aurora,NY,New York,village,TRUE,36011,Cayuga
+3603254,Au Sable Forks,Au Sable Forks,NY,New York,cdp,FALSE,36019,Clinton
+3603320,Averill Park,Averill Park,NY,New York,cdp,FALSE,36083,Rensselaer
+3603331,Avoca,Avoca,NY,New York,village,TRUE,36101,Steuben
+3603353,Avon,Avon,NY,New York,village,TRUE,36051,Livingston
+3603408,Babylon,Babylon,NY,New York,village,TRUE,36103,Suffolk
+3604033,Bainbridge,Bainbridge,NY,New York,village,TRUE,36017,Chenango
+3604055,Baiting Hollow,Baiting Hollow,NY,New York,cdp,FALSE,36103,Suffolk
+3604143,Baldwin,Baldwin,NY,New York,cdp,FALSE,36059,Nassau
+3604198,Baldwinsville,Baldwinsville,NY,New York,village,TRUE,36067,Onondaga
+3604253,Ballston Spa,Ballston Spa,NY,New York,village,TRUE,36091,Saratoga
+3604286,Balmville,Balmville,NY,New York,cdp,FALSE,36071,Orange
+3604388,Bard College,Bard College,NY,New York,cdp,FALSE,36027,Dutchess
+3604396,Bardonia,Bardonia,NY,New York,cdp,FALSE,36087,Rockland
+3604440,Barker,Barker,NY,New York,village,TRUE,36063,Niagara
+3604528,Barneveld,Barneveld,NY,New York,cdp,FALSE,36065,Oneida
+3604550,Barnum Island,Barnum Island,NY,New York,cdp,FALSE,36059,Nassau
+3604605,Barrytown,Barrytown,NY,New York,cdp,FALSE,36027,Dutchess
+3604616,Barryville,Barryville,NY,New York,cdp,FALSE,36105,Sullivan
+3604715,Batavia,Batavia,NY,New York,city,TRUE,36037,Genesee
+3604759,Bath,Bath,NY,New York,village,TRUE,36101,Steuben
+3604803,Baxter Estates,Baxter Estates,NY,New York,village,TRUE,36059,Nassau
+3604891,Bay Park,Bay Park,NY,New York,cdp,FALSE,36059,Nassau
+3604913,Bayport,Bayport,NY,New York,cdp,FALSE,36103,Suffolk
+3604935,Bay Shore,Bay Shore,NY,New York,cdp,FALSE,36103,Suffolk
+3605034,Bayville,Bayville,NY,New York,village,TRUE,36059,Nassau
+3605039,Baywood,Baywood,NY,New York,cdp,FALSE,36103,Suffolk
+3605100,Beacon,Beacon,NY,New York,city,TRUE,36027,Dutchess
+3605188,Beaver Dam Lake,Beaver Dam Lake,NY,New York,cdp,FALSE,36071,Orange
+3605309,Bedford,Bedford,NY,New York,cdp,FALSE,36119,Westchester
+3605342,Bedford Hills,Bedford Hills,NY,New York,cdp,FALSE,36119,Westchester
+3605562,Belfast,Belfast,NY,New York,cdp,FALSE,36003,Allegany
+3605639,Bellerose,Bellerose,NY,New York,village,TRUE,36059,Nassau
+3605661,Bellerose Terrace,Bellerose Terrace,NY,New York,cdp,FALSE,36059,Nassau
+3605672,Belle Terre,Belle Terre,NY,New York,village,TRUE,36103,Suffolk
+3605683,Belleville,Belleville,NY,New York,cdp,FALSE,36045,Jefferson
+3605738,Bellmore,Bellmore,NY,New York,cdp,FALSE,36059,Nassau
+3605771,Bellport,Bellport,NY,New York,village,TRUE,36103,Suffolk
+3605815,Belmont,Belmont,NY,New York,village,TRUE,36003,Allegany
+3605848,Bemus Point,Bemus Point,NY,New York,village,TRUE,36013,Chautauqua
+3606046,Bergen,Bergen,NY,New York,village,TRUE,36037,Genesee
+3606387,Bethpage,Bethpage,NY,New York,cdp,FALSE,36059,Nassau
+3606464,Big Flats,Big Flats,NY,New York,cdp,FALSE,36015,Chemung
+3606574,Billington Heights,Billington Heights,NY,New York,cdp,FALSE,36029,Erie
+3606607,Binghamton,Binghamton,NY,New York,city,TRUE,36007,Broome
+3606644,Binghamton University,Binghamton University,NY,New York,cdp,FALSE,36007,Broome
+3606794,Black River,Black River,NY,New York,village,TRUE,36045,Jefferson
+3606849,Blasdell,Blasdell,NY,New York,village,TRUE,36029,Erie
+3606860,Blauvelt,Blauvelt,NY,New York,cdp,FALSE,36087,Rockland
+3606904,Bliss,Bliss,NY,New York,cdp,FALSE,36121,Wyoming
+3606937,Blodgett Mills,Blodgett Mills,NY,New York,cdp,FALSE,36023,Cortland
+3606945,Bloomfield,Bloomfield,NY,New York,village,TRUE,36069,Ontario
+3606959,Bloomingburg,Bloomingburg,NY,New York,village,TRUE,36105,Sullivan
+3607025,Bloomville,Bloomville,NY,New York,cdp,FALSE,36025,Delaware
+3607069,Blue Point,Blue Point,NY,New York,cdp,FALSE,36103,Suffolk
+3607157,Bohemia,Bohemia,NY,New York,cdp,FALSE,36103,Suffolk
+3607190,Bolivar,Bolivar,NY,New York,village,TRUE,36003,Allegany
+3607245,Bolton Landing,Bolton Landing,NY,New York,cdp,FALSE,36113,Warren
+3607355,Boonville,Boonville,NY,New York,village,TRUE,36065,Oneida
+3607960,Brasher Falls,Brasher Falls,NY,New York,cdp,FALSE,36089,St. Lawrence
+3608004,Breesport,Breesport,NY,New York,cdp,FALSE,36015,Chemung
+3608026,Brentwood,Brentwood,NY,New York,cdp,FALSE,36103,Suffolk
+3608059,Brewerton,Brewerton,NY,New York,cdp,FALSE,36067,Onondaga
+3608070,Brewster,Brewster,NY,New York,village,TRUE,36079,Putnam
+3608081,Brewster Heights,Brewster Heights,NY,New York,cdp,FALSE,36079,Putnam
+3608092,Brewster Hill,Brewster Hill,NY,New York,cdp,FALSE,36079,Putnam
+3608103,Briarcliff Manor,Briarcliff Manor,NY,New York,village,TRUE,36119,Westchester
+3608136,Bridgehampton,Bridgehampton,NY,New York,cdp,FALSE,36103,Suffolk
+3608147,Bridgeport,Bridgeport,NY,New York,cdp,FALSE,36053,Madison
+3608158,Bridgeville,Bridgeville,NY,New York,cdp,FALSE,36105,Sullivan
+3608169,Bridgewater,Bridgewater,NY,New York,cdp,FALSE,36065,Oneida
+3608257,Brighton,Brighton,NY,New York,cdp,FALSE,36055,Monroe
+3608323,Brightwaters,Brightwaters,NY,New York,village,TRUE,36103,Suffolk
+3608334,Brinckerhoff,Brinckerhoff,NY,New York,cdp,FALSE,36027,Dutchess
+3608422,Broadalbin,Broadalbin,NY,New York,village,TRUE,36035,Fulton
+3608466,Brockport,Brockport,NY,New York,village,TRUE,36055,Monroe
+3608488,Brocton,Brocton,NY,New York,village,TRUE,36013,Chautauqua
+3608532,Bronxville,Bronxville,NY,New York,village,TRUE,36119,Westchester
+3609000,Brookhaven,Brookhaven,NY,New York,cdp,FALSE,36103,Suffolk
+3610077,Brooktondale,Brooktondale,NY,New York,cdp,FALSE,36109,Tompkins
+3610132,Brookville,Brookville,NY,New York,village,TRUE,36059,Nassau
+3610231,Brownville,Brownville,NY,New York,village,TRUE,36045,Jefferson
+3610286,Brushton,Brushton,NY,New York,village,TRUE,36033,Franklin
+3610341,Buchanan,Buchanan,NY,New York,village,TRUE,36119,Westchester
+3611000,Buffalo,Buffalo,NY,New York,city,TRUE,36029,Erie
+3611132,Burdett,Burdett,NY,New York,village,TRUE,36097,Schuyler
+3611154,Burke,Burke,NY,New York,village,TRUE,36033,Franklin
+3611220,Burlington Flats,Burlington Flats,NY,New York,cdp,FALSE,36077,Otsego
+3611440,Busti,Busti,NY,New York,cdp,FALSE,36013,Chautauqua
+3611550,Byersville,Byersville,NY,New York,cdp,FALSE,36051,Livingston
+3611616,Cadyville,Cadyville,NY,New York,cdp,FALSE,36019,Clinton
+3611638,Cairo,Cairo,NY,New York,cdp,FALSE,36039,Greene
+3611671,Calcium,Calcium,NY,New York,cdp,FALSE,36045,Jefferson
+3611704,Caledonia,Caledonia,NY,New York,village,TRUE,36051,Livingston
+3611748,Callicoon,Callicoon,NY,New York,cdp,FALSE,36105,Sullivan
+3611781,Calverton,Calverton,NY,New York,cdp,FALSE,36103,Suffolk
+3611825,Cambridge,Cambridge,NY,New York,village,TRUE,36115,Washington
+3611847,Camden,Camden,NY,New York,village,TRUE,36065,Oneida
+3611902,Camillus,Camillus,NY,New York,village,TRUE,36067,Onondaga
+3611935,Campbell,Campbell,NY,New York,cdp,FALSE,36101,Steuben
+3612111,Canajoharie,Canajoharie,NY,New York,village,TRUE,36057,Montgomery
+3612144,Canandaigua,Canandaigua,NY,New York,city,TRUE,36069,Ontario
+3612177,Canaseraga,Canaseraga,NY,New York,village,TRUE,36003,Allegany
+3612188,Canastota,Canastota,NY,New York,village,TRUE,36053,Madison
+3612210,Candor,Candor,NY,New York,village,TRUE,36107,Tioga
+3612254,Canisteo,Canisteo,NY,New York,village,TRUE,36101,Steuben
+3612331,Canton,Canton,NY,New York,village,TRUE,36089,St. Lawrence
+3612353,Cape Vincent,Cape Vincent,NY,New York,village,TRUE,36045,Jefferson
+3612402,Captree,Captree,NY,New York,cdp,FALSE,36103,Suffolk
+3612419,Carle Place,Carle Place,NY,New York,cdp,FALSE,36059,Nassau
+3612518,Carmel,Carmel,NY,New York,cdp,FALSE,36079,Putnam
+3612584,Caroga Lake,Caroga Lake,NY,New York,cdp,FALSE,36035,Fulton
+3612683,Carthage,Carthage,NY,New York,village,TRUE,36045,Jefferson
+3612749,Cassadaga,Cassadaga,NY,New York,village,TRUE,36013,Chautauqua
+3612771,Castile,Castile,NY,New York,village,TRUE,36121,Wyoming
+3612870,Castleton-on-Hudson,Castleton-on-Hudson,NY,New York,village,TRUE,36083,Rensselaer
+3612881,Castorland,Castorland,NY,New York,village,TRUE,36049,Lewis
+3612958,Cato,Cato,NY,New York,village,TRUE,36011,Cayuga
+3613002,Catskill,Catskill,NY,New York,village,TRUE,36039,Greene
+3613024,Cattaraugus,Cattaraugus,NY,New York,village,TRUE,36009,Cattaraugus
+3613068,Cayuga,Cayuga,NY,New York,village,TRUE,36011,Cayuga
+3613079,Cayuga Heights,Cayuga Heights,NY,New York,village,TRUE,36109,Tompkins
+3613145,Cazenovia,Cazenovia,NY,New York,village,TRUE,36053,Madison
+3613233,Cedarhurst,Cedarhurst,NY,New York,village,TRUE,36059,Nassau
+3613288,Celoron,Celoron,NY,New York,village,TRUE,36013,Chautauqua
+3613299,Cementon,Cementon,NY,New York,cdp,FALSE,36039,Greene
+3613376,Centereach,Centereach,NY,New York,cdp,FALSE,36103,Suffolk
+3613420,Center Moriches,Center Moriches,NY,New York,cdp,FALSE,36103,Suffolk
+3613442,Centerport,Centerport,NY,New York,cdp,FALSE,36103,Suffolk
+3613530,Central Bridge,Central Bridge,NY,New York,cdp,FALSE,36095,Schoharie
+3613552,Central Islip,Central Islip,NY,New York,cdp,FALSE,36103,Suffolk
+3613585,Central Square,Central Square,NY,New York,village,TRUE,36075,Oswego
+3613618,Centre Island,Centre Island,NY,New York,village,TRUE,36059,Nassau
+3613662,Chadwicks,Chadwicks,NY,New York,cdp,FALSE,36065,Oneida
+3613739,Champlain,Champlain,NY,New York,village,TRUE,36019,Clinton
+3613805,Chappaqua,Chappaqua,NY,New York,cdp,FALSE,36119,Westchester
+3613981,Chateaugay,Chateaugay,NY,New York,village,TRUE,36033,Franklin
+3614003,Chatham,Chatham,NY,New York,village,TRUE,36021,Columbia
+3614036,Chaumont,Chaumont,NY,New York,village,TRUE,36045,Jefferson
+3614058,Chautauqua,Chautauqua,NY,New York,cdp,FALSE,36013,Chautauqua
+3614102,Chazy,Chazy,NY,New York,cdp,FALSE,36019,Clinton
+3615000,Cheektowaga,Cheektowaga,NY,New York,cdp,FALSE,36029,Erie
+3615060,Chelsea Cove,Chelsea Cove,NY,New York,cdp,FALSE,36027,Dutchess
+3615121,Chenango Bridge,Chenango Bridge,NY,New York,cdp,FALSE,36007,Broome
+3615187,Cherry Creek,Cherry Creek,NY,New York,cdp,FALSE,36013,Chautauqua
+3615242,Cherry Valley,Cherry Valley,NY,New York,village,TRUE,36077,Otsego
+3615297,Chester,Chester,NY,New York,village,TRUE,36071,Orange
+3615363,Chestertown,Chestertown,NY,New York,cdp,FALSE,36113,Warren
+3615400,Chestnut Ridge,Chestnut Ridge,NY,New York,village,TRUE,36087,Rockland
+3615561,Chittenango,Chittenango,NY,New York,village,TRUE,36053,Madison
+3615638,Churchville,Churchville,NY,New York,village,TRUE,36055,Monroe
+3615814,Clarence,Clarence,NY,New York,cdp,FALSE,36029,Erie
+3615836,Clarence Center,Clarence Center,NY,New York,cdp,FALSE,36029,Erie
+3615902,Clark Mills,Clark Mills,NY,New York,cdp,FALSE,36065,Oneida
+3615946,Clarkson,Clarkson,NY,New York,cdp,FALSE,36055,Monroe
+3616050,Claverack-Red Mills,Claverack-Red Mills,NY,New York,cdp,FALSE,36021,Columbia
+3616089,Clayton,Clayton,NY,New York,village,TRUE,36045,Jefferson
+3616111,Clayville,Clayville,NY,New York,village,TRUE,36065,Oneida
+3616188,Cleveland,Cleveland,NY,New York,village,TRUE,36075,Oswego
+3616298,Clifton Gardens,Clifton Gardens,NY,New York,cdp,FALSE,36091,Saratoga
+3616322,Clifton Knolls-Mill Creek,Clifton Knolls-Mill Creek,NY,New York,cdp,FALSE,36091,Saratoga
+3616375,Clifton Springs,Clifton Springs,NY,New York,village,TRUE,36069,Ontario
+3616419,Clinton,Clinton,NY,New York,village,TRUE,36065,Oneida
+3616452,Clintondale,Clintondale,NY,New York,cdp,FALSE,36111,Ulster
+3616573,Clyde,Clyde,NY,New York,village,TRUE,36117,Wayne
+3616628,Cobleskill,Cobleskill,NY,New York,village,TRUE,36095,Schoharie
+3616727,Cohocton,Cohocton,NY,New York,village,TRUE,36101,Steuben
+3616749,Cohoes,Cohoes,NY,New York,city,TRUE,36001,Albany
+3616815,Cold Brook,Cold Brook,NY,New York,village,TRUE,36043,Herkimer
+3616936,Cold Spring,Cold Spring,NY,New York,village,TRUE,36079,Putnam
+3616958,Cold Spring Harbor,Cold Spring Harbor,NY,New York,cdp,FALSE,36103,Suffolk
+3617332,Colonie,Colonie,NY,New York,village,TRUE,36001,Albany
+3617398,Colton,Colton,NY,New York,cdp,FALSE,36089,St. Lawrence
+3617530,Commack,Commack,NY,New York,cdp,FALSE,36103,Suffolk
+3617607,Conesus,Conesus,NY,New York,cdp,FALSE,36051,Livingston
+3617622,Conesus Lake,Conesus Lake,NY,New York,cdp,FALSE,36051,Livingston
+3617739,Congers,Congers,NY,New York,cdp,FALSE,36087,Rockland
+3617882,Constableville,Constableville,NY,New York,village,TRUE,36049,Lewis
+3617893,Constantia,Constantia,NY,New York,cdp,FALSE,36075,Oswego
+3618036,Coopers Plains,Coopers Plains,NY,New York,cdp,FALSE,36101,Steuben
+3618047,Cooperstown,Cooperstown,NY,New York,village,TRUE,36077,Otsego
+3618091,Copake,Copake,NY,New York,cdp,FALSE,36021,Columbia
+3618113,Copake Falls,Copake Falls,NY,New York,cdp,FALSE,36021,Columbia
+3618124,Copake Lake,Copake Lake,NY,New York,cdp,FALSE,36021,Columbia
+3618135,Copenhagen,Copenhagen,NY,New York,village,TRUE,36049,Lewis
+3618146,Copiague,Copiague,NY,New York,cdp,FALSE,36103,Suffolk
+3618157,Coram,Coram,NY,New York,cdp,FALSE,36103,Suffolk
+3618201,Corfu,Corfu,NY,New York,village,TRUE,36037,Genesee
+3618212,Corinth,Corinth,NY,New York,village,TRUE,36091,Saratoga
+3618256,Corning,Corning,NY,New York,city,TRUE,36101,Steuben
+3618333,Cornwall-on-Hudson,Cornwall-on-Hudson,NY,New York,village,TRUE,36071,Orange
+3618388,Cortland,Cortland,NY,New York,city,TRUE,36023,Cortland
+3618443,Cortland West,Cortland West,NY,New York,cdp,FALSE,36023,Cortland
+3618542,Country Knolls,Country Knolls,NY,New York,cdp,FALSE,36091,Saratoga
+3618597,Cove Neck,Cove Neck,NY,New York,village,TRUE,36059,Nassau
+3618718,Coxsackie,Coxsackie,NY,New York,village,TRUE,36039,Greene
+3618762,Cragsmoor,Cragsmoor,NY,New York,cdp,FALSE,36111,Ulster
+3618817,Cranberry Lake,Cranberry Lake,NY,New York,cdp,FALSE,36089,St. Lawrence
+3618993,Crest View Heights,Crest View Heights,NY,New York,cdp,FALSE,36107,Tioga
+3619070,Croghan,Croghan,NY,New York,village,TRUE,36049,Lewis
+3619092,Crompond,Crompond,NY,New York,cdp,FALSE,36119,Westchester
+3619213,Croton-on-Hudson,Croton-on-Hudson,NY,New York,village,TRUE,36119,Westchester
+3619229,Crown Heights,Crown Heights,NY,New York,cdp,FALSE,36027,Dutchess
+3619290,Crugers,Crugers,NY,New York,cdp,FALSE,36119,Westchester
+3619308,Crystal Beach,Crystal Beach,NY,New York,cdp,FALSE,36069,Ontario
+3619356,Cuba,Cuba,NY,New York,village,TRUE,36003,Allegany
+3619408,Cumberland Head,Cumberland Head,NY,New York,cdp,FALSE,36019,Clinton
+3619411,Cumminsville,Cumminsville,NY,New York,cdp,FALSE,36051,Livingston
+3619466,Cutchogue,Cutchogue,NY,New York,cdp,FALSE,36103,Suffolk
+3619510,Cuylerville,Cuylerville,NY,New York,cdp,FALSE,36051,Livingston
+3619587,Dalton,Dalton,NY,New York,cdp,FALSE,36051,Livingston
+3619609,Danby,Danby,NY,New York,cdp,FALSE,36109,Tompkins
+3619642,Dannemora,Dannemora,NY,New York,village,TRUE,36019,Clinton
+3619664,Dansville,Dansville,NY,New York,village,TRUE,36051,Livingston
+3619774,Davenport Center,Davenport Center,NY,New York,cdp,FALSE,36025,Delaware
+3619972,Deer Park,Deer Park,NY,New York,cdp,FALSE,36103,Suffolk
+3619994,Deferiet,Deferiet,NY,New York,village,TRUE,36045,Jefferson
+3620049,DeKalb Junction,DeKalb Junction,NY,New York,cdp,FALSE,36089,St. Lawrence
+3620082,Delanson,Delanson,NY,New York,village,TRUE,36093,Schenectady
+3620115,Delevan,Delevan,NY,New York,village,TRUE,36009,Cattaraugus
+3620126,Delhi,Delhi,NY,New York,village,TRUE,36025,Delaware
+3620302,Depauville,Depauville,NY,New York,cdp,FALSE,36045,Jefferson
+3620313,Depew,Depew,NY,New York,village,TRUE,36029,Erie
+3620346,Deposit,Deposit,NY,New York,village,TRUE,36007,Broome
+3620379,Dering Harbor,Dering Harbor,NY,New York,village,TRUE,36103,Suffolk
+3620390,DeRuyter,DeRuyter,NY,New York,village,TRUE,36053,Madison
+3620467,De Witt,De Witt,NY,New York,cdp,FALSE,36067,Onondaga
+3620500,Dexter,Dexter,NY,New York,village,TRUE,36045,Jefferson
+3620687,Dix Hills,Dix Hills,NY,New York,cdp,FALSE,36103,Suffolk
+3620698,Dobbs Ferry,Dobbs Ferry,NY,New York,village,TRUE,36119,Westchester
+3620731,Dolgeville,Dolgeville,NY,New York,village,TRUE,36043,Herkimer
+3620841,Dover Plains,Dover Plains,NY,New York,cdp,FALSE,36027,Dutchess
+3620852,Downsville,Downsville,NY,New York,cdp,FALSE,36025,Delaware
+3620896,Dresden,Dresden,NY,New York,village,TRUE,36123,Yates
+3620951,Dryden,Dryden,NY,New York,village,TRUE,36109,Tompkins
+3620989,Duane Lake,Duane Lake,NY,New York,cdp,FALSE,36093,Schenectady
+3620995,Duanesburg,Duanesburg,NY,New York,cdp,FALSE,36093,Schenectady
+3621050,Dundee,Dundee,NY,New York,village,TRUE,36123,Yates
+3621105,Dunkirk,Dunkirk,NY,New York,city,TRUE,36013,Chautauqua
+3621226,Durhamville,Durhamville,NY,New York,cdp,FALSE,36065,Oneida
+3621380,Eagle Bay,Eagle Bay,NY,New York,cdp,FALSE,36043,Herkimer
+3621523,Earlville,Earlville,NY,New York,village,TRUE,36053,Madison
+3621578,East Atlantic Beach,East Atlantic Beach,NY,New York,cdp,FALSE,36059,Nassau
+3621589,East Aurora,East Aurora,NY,New York,village,TRUE,36029,Erie
+3621600,East Avon,East Avon,NY,New York,cdp,FALSE,36051,Livingston
+3621809,Eastchester,Eastchester,NY,New York,cdp,FALSE,36119,Westchester
+3621919,East Durham,East Durham,NY,New York,cdp,FALSE,36039,Greene
+3621985,East Farmingdale,East Farmingdale,NY,New York,cdp,FALSE,36103,Suffolk
+3622029,East Frankfort,East Frankfort,NY,New York,cdp,FALSE,36043,Herkimer
+3622084,East Glenville,East Glenville,NY,New York,cdp,FALSE,36093,Schenectady
+3622106,East Greenbush,East Greenbush,NY,New York,cdp,FALSE,36083,Rensselaer
+3622183,East Hampton,East Hampton,NY,New York,village,TRUE,36103,Suffolk
+3622200,East Hampton North,East Hampton North,NY,New York,cdp,FALSE,36103,Suffolk
+3622238,East Herkimer,East Herkimer,NY,New York,cdp,FALSE,36043,Herkimer
+3622260,East Hills,East Hills,NY,New York,village,TRUE,36059,Nassau
+3622315,East Islip,East Islip,NY,New York,cdp,FALSE,36103,Suffolk
+3622326,East Ithaca,East Ithaca,NY,New York,cdp,FALSE,36109,Tompkins
+3622370,East Kingston,East Kingston,NY,New York,cdp,FALSE,36111,Ulster
+3622447,East Marion,East Marion,NY,New York,cdp,FALSE,36103,Suffolk
+3622480,East Massapequa,East Massapequa,NY,New York,cdp,FALSE,36059,Nassau
+3622502,East Meadow,East Meadow,NY,New York,cdp,FALSE,36059,Nassau
+3622546,East Moriches,East Moriches,NY,New York,cdp,FALSE,36103,Suffolk
+3622557,East Nassau,East Nassau,NY,New York,village,TRUE,36083,Rensselaer
+3622612,East Northport,East Northport,NY,New York,cdp,FALSE,36103,Suffolk
+3622623,East Norwich,East Norwich,NY,New York,cdp,FALSE,36059,Nassau
+3622733,East Patchogue,East Patchogue,NY,New York,cdp,FALSE,36103,Suffolk
+3622810,Eastport,Eastport,NY,New York,cdp,FALSE,36103,Suffolk
+3622832,East Quogue,East Quogue,NY,New York,cdp,FALSE,36103,Suffolk
+3622843,East Randolph,East Randolph,NY,New York,cdp,FALSE,36009,Cattaraugus
+3622865,East Rochester,East Rochester,NY,New York,village,TRUE,36055,Monroe
+3622876,East Rockaway,East Rockaway,NY,New York,village,TRUE,36059,Nassau
+3622964,East Setauket,East Setauket,NY,New York,cdp,FALSE,36103,Suffolk
+3622980,East Shoreham,East Shoreham,NY,New York,cdp,FALSE,36103,Suffolk
+3623052,East Syracuse,East Syracuse,NY,New York,village,TRUE,36067,Onondaga
+3623217,East Williston,East Williston,NY,New York,village,TRUE,36059,Nassau
+3623283,East Worcester,East Worcester,NY,New York,cdp,FALSE,36077,Otsego
+3623316,Eatons Neck,Eatons Neck,NY,New York,cdp,FALSE,36103,Suffolk
+3623404,Eden,Eden,NY,New York,cdp,FALSE,36029,Erie
+3623602,Edmeston,Edmeston,NY,New York,cdp,FALSE,36077,Otsego
+3623635,Edwards,Edwards,NY,New York,cdp,FALSE,36089,St. Lawrence
+3623701,Eggertsville,Eggertsville,NY,New York,cdp,FALSE,36029,Erie
+3623745,Elba,Elba,NY,New York,village,TRUE,36037,Genesee
+3623789,Elbridge,Elbridge,NY,New York,village,TRUE,36067,Onondaga
+3623811,Eldred,Eldred,NY,New York,cdp,FALSE,36105,Sullivan
+3623822,Elizabethtown,Elizabethtown,NY,New York,cdp,FALSE,36031,Essex
+3623965,Ellenville,Ellenville,NY,New York,village,TRUE,36111,Ulster
+3624020,Ellicottville,Ellicottville,NY,New York,village,TRUE,36009,Cattaraugus
+3624075,Ellisburg,Ellisburg,NY,New York,village,TRUE,36045,Jefferson
+3624141,Elma Center,Elma Center,NY,New York,cdp,FALSE,36029,Erie
+3624229,Elmira,Elmira,NY,New York,city,TRUE,36015,Chemung
+3624251,Elmira Heights,Elmira Heights,NY,New York,village,TRUE,36015,Chemung
+3624273,Elmont,Elmont,NY,New York,cdp,FALSE,36059,Nassau
+3624295,Elmsford,Elmsford,NY,New York,village,TRUE,36119,Westchester
+3624405,Elwood,Elwood,NY,New York,cdp,FALSE,36103,Suffolk
+3624515,Endicott,Endicott,NY,New York,village,TRUE,36007,Broome
+3624526,Endwell,Endwell,NY,New York,cdp,FALSE,36007,Broome
+3624625,Erin,Erin,NY,New York,cdp,FALSE,36015,Chemung
+3624713,Esperance,Esperance,NY,New York,village,TRUE,36095,Schoharie
+3624823,Evans Mills,Evans Mills,NY,New York,village,TRUE,36045,Jefferson
+3624867,Fabius,Fabius,NY,New York,village,TRUE,36067,Onondaga
+3624988,Fair Haven,Fair Haven,NY,New York,village,TRUE,36011,Cayuga
+3625043,Fairmount,Fairmount,NY,New York,cdp,FALSE,36067,Onondaga
+3625076,Fairport,Fairport,NY,New York,village,TRUE,36055,Monroe
+3625109,Fairview,Fairview,NY,New York,cdp,FALSE,36027,Dutchess
+3625120,Fairview,Fairview,NY,New York,cdp,FALSE,36119,Westchester
+3625164,Falconer,Falconer,NY,New York,village,TRUE,36013,Chautauqua
+3625230,Fallsburg,Fallsburg,NY,New York,cdp,FALSE,36105,Sullivan
+3625384,Farmingdale,Farmingdale,NY,New York,village,TRUE,36059,Nassau
+3625417,Farmingville,Farmingville,NY,New York,cdp,FALSE,36103,Suffolk
+3625428,Farnham,Farnham,NY,New York,village,TRUE,36029,Erie
+3625527,Fayetteville,Fayetteville,NY,New York,village,TRUE,36067,Onondaga
+3625571,Felts Mills,Felts Mills,NY,New York,cdp,FALSE,36045,Jefferson
+3625747,Fillmore,Fillmore,NY,New York,cdp,FALSE,36003,Allegany
+3625839,Fire Island,Fire Island,NY,New York,cdp,FALSE,36103,Suffolk
+3625857,Firthcliffe,Firthcliffe,NY,New York,cdp,FALSE,36071,Orange
+3625923,Fishers Island,Fishers Island,NY,New York,cdp,FALSE,36103,Suffolk
+3625934,Fishers Landing,Fishers Landing,NY,New York,cdp,FALSE,36045,Jefferson
+3625967,Fishkill,Fishkill,NY,New York,village,TRUE,36027,Dutchess
+3626121,Flanders,Flanders,NY,New York,cdp,FALSE,36103,Suffolk
+3626209,Fleischmanns,Fleischmanns,NY,New York,village,TRUE,36025,Delaware
+3626264,Floral Park,Floral Park,NY,New York,village,TRUE,36059,Nassau
+3626319,Florida,Florida,NY,New York,village,TRUE,36071,Orange
+3626352,Flower Hill,Flower Hill,NY,New York,village,TRUE,36059,Nassau
+3626418,Fly Creek,Fly Creek,NY,New York,cdp,FALSE,36077,Otsego
+3626462,Fonda,Fonda,NY,New York,village,TRUE,36057,Montgomery
+3626561,Forest Home,Forest Home,NY,New York,cdp,FALSE,36109,Tompkins
+3626649,Forestville,Forestville,NY,New York,cdp,FALSE,36013,Chautauqua
+3626704,Fort Ann,Fort Ann,NY,New York,village,TRUE,36115,Washington
+3626726,Fort Covington,Fort Covington,NY,New York,cdp,FALSE,36033,Franklin
+3626759,Fort Drum,Fort Drum,NY,New York,cdp,FALSE,36045,Jefferson
+3626770,Fort Edward,Fort Edward,NY,New York,village,TRUE,36115,Washington
+3626880,Fort Johnson,Fort Johnson,NY,New York,village,TRUE,36057,Montgomery
+3626902,Fort Montgomery,Fort Montgomery,NY,New York,cdp,FALSE,36071,Orange
+3626924,Fort Plain,Fort Plain,NY,New York,village,TRUE,36057,Montgomery
+3626946,Fort Salonga,Fort Salonga,NY,New York,cdp,FALSE,36103,Suffolk
+3627133,Fowlerville,Fowlerville,NY,New York,cdp,FALSE,36051,Livingston
+3627188,Frankfort,Frankfort,NY,New York,village,TRUE,36043,Herkimer
+3627221,Franklin,Franklin,NY,New York,village,TRUE,36025,Delaware
+3627309,Franklin Square,Franklin Square,NY,New York,cdp,FALSE,36059,Nassau
+3627331,Franklinville,Franklinville,NY,New York,village,TRUE,36009,Cattaraugus
+3627419,Fredonia,Fredonia,NY,New York,village,TRUE,36013,Chautauqua
+3627452,Freedom Plains,Freedom Plains,NY,New York,cdp,FALSE,36027,Dutchess
+3627485,Freeport,Freeport,NY,New York,village,TRUE,36059,Nassau
+3627529,Freeville,Freeville,NY,New York,village,TRUE,36109,Tompkins
+3627672,Frewsburg,Frewsburg,NY,New York,cdp,FALSE,36013,Chautauqua
+3627694,Friendship,Friendship,NY,New York,cdp,FALSE,36003,Allegany
+3627815,Fulton,Fulton,NY,New York,city,TRUE,36075,Oswego
+3627859,Fultonville,Fultonville,NY,New York,village,TRUE,36057,Montgomery
+3627969,Gainesville,Gainesville,NY,New York,village,TRUE,36121,Wyoming
+3628035,Galeville,Galeville,NY,New York,cdp,FALSE,36067,Onondaga
+3628101,Galway,Galway,NY,New York,village,TRUE,36091,Saratoga
+3628138,Gananda,Gananda,NY,New York,cdp,FALSE,36117,Wayne
+3628145,Gang Mills,Gang Mills,NY,New York,cdp,FALSE,36101,Steuben
+3628178,Garden City,Garden City,NY,New York,village,TRUE,36059,Nassau
+3628189,Garden City Park,Garden City Park,NY,New York,cdp,FALSE,36059,Nassau
+3628200,Garden City South,Garden City South,NY,New York,cdp,FALSE,36059,Nassau
+3628244,Gardiner,Gardiner,NY,New York,cdp,FALSE,36111,Ulster
+3628310,Gardnertown,Gardnertown,NY,New York,cdp,FALSE,36071,Orange
+3628376,Garrattsville,Garrattsville,NY,New York,cdp,FALSE,36077,Otsego
+3628431,Gasport,Gasport,NY,New York,cdp,FALSE,36063,Niagara
+3628453,Gates,Gates,NY,New York,cdp,FALSE,36055,Monroe
+3628618,Geneseo,Geneseo,NY,New York,village,TRUE,36051,Livingston
+3628640,Geneva,Geneva,NY,New York,city,TRUE,36069,Ontario
+3628761,Germantown,Germantown,NY,New York,cdp,FALSE,36021,Columbia
+3628860,Ghent,Ghent,NY,New York,cdp,FALSE,36021,Columbia
+3628959,Gilbertsville,Gilbertsville,NY,New York,village,TRUE,36077,Otsego
+3628990,Gilgo,Gilgo,NY,New York,cdp,FALSE,36103,Suffolk
+3629014,Glasco,Glasco,NY,New York,cdp,FALSE,36111,Ulster
+3629058,Glen Aubrey,Glen Aubrey,NY,New York,cdp,FALSE,36007,Broome
+3629113,Glen Cove,Glen Cove,NY,New York,city,TRUE,36059,Nassau
+3629245,Glen Head,Glen Head,NY,New York,cdp,FALSE,36059,Nassau
+3629322,Glen Park,Glen Park,NY,New York,village,TRUE,36045,Jefferson
+3629333,Glens Falls,Glens Falls,NY,New York,city,TRUE,36113,Warren
+3629338,Glens Falls North,Glens Falls North,NY,New York,cdp,FALSE,36113,Warren
+3629421,Glenwood Landing,Glenwood Landing,NY,New York,cdp,FALSE,36059,Nassau
+3629443,Gloversville,Gloversville,NY,New York,city,TRUE,36035,Fulton
+3629476,Golden's Bridge,Golden's Bridge,NY,New York,cdp,FALSE,36119,Westchester
+3629509,Gordon Heights,Gordon Heights,NY,New York,cdp,FALSE,36103,Suffolk
+3629520,Gorham,Gorham,NY,New York,cdp,FALSE,36069,Ontario
+3629542,Goshen,Goshen,NY,New York,village,TRUE,36071,Orange
+3629597,Gouverneur,Gouverneur,NY,New York,village,TRUE,36089,St. Lawrence
+3629630,Gowanda,Gowanda,NY,New York,village,TRUE,36009,Cattaraugus
+3629707,Grahamsville,Grahamsville,NY,New York,cdp,FALSE,36105,Sullivan
+3629872,Grand View-on-Hudson,Grand View-on-Hudson,NY,New York,village,TRUE,36087,Rockland
+3629894,Grandyle Village,Grandyle Village,NY,New York,cdp,FALSE,36029,Erie
+3630026,Granville,Granville,NY,New York,village,TRUE,36115,Washington
+3630136,Great Bend,Great Bend,NY,New York,cdp,FALSE,36045,Jefferson
+3630169,Great Neck,Great Neck,NY,New York,village,TRUE,36059,Nassau
+3630191,Great Neck Estates,Great Neck Estates,NY,New York,village,TRUE,36059,Nassau
+3630202,Great Neck Gardens,Great Neck Gardens,NY,New York,cdp,FALSE,36059,Nassau
+3630213,Great Neck Plaza,Great Neck Plaza,NY,New York,village,TRUE,36059,Nassau
+3630235,Great River,Great River,NY,New York,cdp,FALSE,36103,Suffolk
+3630279,Greece,Greece,NY,New York,cdp,FALSE,36055,Monroe
+3630411,Greene,Greene,NY,New York,village,TRUE,36017,Chenango
+3630521,Green Island,Green Island,NY,New York,village,TRUE,36001,Albany
+3630543,Greenlawn,Greenlawn,NY,New York,cdp,FALSE,36103,Suffolk
+3630576,Greenport,Greenport,NY,New York,village,TRUE,36103,Suffolk
+3630581,Greenport West,Greenport West,NY,New York,cdp,FALSE,36103,Suffolk
+3630598,Greenvale,Greenvale,NY,New York,cdp,FALSE,36059,Nassau
+3630609,Greenville,Greenville,NY,New York,cdp,FALSE,36039,Greene
+3630642,Greenville,Greenville,NY,New York,cdp,FALSE,36119,Westchester
+3630675,Greenwich,Greenwich,NY,New York,village,TRUE,36115,Washington
+3630752,Greenwood Lake,Greenwood Lake,NY,New York,village,TRUE,36071,Orange
+3630807,Greigsville,Greigsville,NY,New York,cdp,FALSE,36051,Livingston
+3630961,Groton,Groton,NY,New York,village,TRUE,36109,Tompkins
+3631022,Groveland Station,Groveland Station,NY,New York,cdp,FALSE,36051,Livingston
+3631137,Guilford,Guilford,NY,New York,cdp,FALSE,36017,Chenango
+3631258,Hadley,Hadley,NY,New York,cdp,FALSE,36091,Saratoga
+3631291,Hagaman,Hagaman,NY,New York,village,TRUE,36057,Montgomery
+3631346,Hailesboro,Hailesboro,NY,New York,cdp,FALSE,36089,St. Lawrence
+3631357,Haines Falls,Haines Falls,NY,New York,cdp,FALSE,36039,Greene
+3631445,Halesite,Halesite,NY,New York,cdp,FALSE,36103,Suffolk
+3631533,Hall,Hall,NY,New York,cdp,FALSE,36069,Ontario
+3631643,Hamburg,Hamburg,NY,New York,village,TRUE,36029,Erie
+3631709,Hamilton,Hamilton,NY,New York,village,TRUE,36053,Madison
+3631746,Hamilton College,Hamilton College,NY,New York,cdp,FALSE,36065,Oneida
+3631786,Hamlin,Hamlin,NY,New York,cdp,FALSE,36055,Monroe
+3631830,Hammond,Hammond,NY,New York,village,TRUE,36089,St. Lawrence
+3631852,Hammondsport,Hammondsport,NY,New York,village,TRUE,36101,Steuben
+3631896,Hampton Bays,Hampton Bays,NY,New York,cdp,FALSE,36103,Suffolk
+3631918,Hampton Manor,Hampton Manor,NY,New York,cdp,FALSE,36083,Rensselaer
+3631940,Hancock,Hancock,NY,New York,village,TRUE,36025,Delaware
+3631973,Hankins,Hankins,NY,New York,cdp,FALSE,36105,Sullivan
+3632006,Hannawa Falls,Hannawa Falls,NY,New York,cdp,FALSE,36089,St. Lawrence
+3632017,Hannibal,Hannibal,NY,New York,village,TRUE,36075,Oswego
+3632094,Harbor Hills,Harbor Hills,NY,New York,cdp,FALSE,36059,Nassau
+3632105,Harbor Isle,Harbor Isle,NY,New York,cdp,FALSE,36059,Nassau
+3632325,Harriman,Harriman,NY,New York,village,TRUE,36071,Orange
+3632391,Harris Hill,Harris Hill,NY,New York,cdp,FALSE,36029,Erie
+3632402,Harrison,Harrison,NY,New York,village,TRUE,36119,Westchester
+3632523,Hartsdale,Hartsdale,NY,New York,cdp,FALSE,36119,Westchester
+3632578,Hartwick,Hartwick,NY,New York,cdp,FALSE,36077,Otsego
+3632597,Hartwick Seminary,Hartwick Seminary,NY,New York,cdp,FALSE,36077,Otsego
+3632710,Hastings-on-Hudson,Hastings-on-Hudson,NY,New York,village,TRUE,36119,Westchester
+3632732,Hauppauge,Hauppauge,NY,New York,cdp,FALSE,36103,Suffolk
+3632754,Haverstraw,Haverstraw,NY,New York,village,TRUE,36087,Rockland
+3632776,Haviland,Haviland,NY,New York,cdp,FALSE,36027,Dutchess
+3632842,Hawthorne,Hawthorne,NY,New York,cdp,FALSE,36119,Westchester
+3632963,Head of the Harbor,Head of the Harbor,NY,New York,village,TRUE,36103,Suffolk
+3633128,Hemlock,Hemlock,NY,New York,cdp,FALSE,36051,Livingston
+3633139,Hempstead,Hempstead,NY,New York,village,TRUE,36059,Nassau
+3634044,Henderson,Henderson,NY,New York,cdp,FALSE,36045,Jefferson
+3634118,Heritage Hills,Heritage Hills,NY,New York,cdp,FALSE,36119,Westchester
+3634121,Herkimer,Herkimer,NY,New York,village,TRUE,36043,Herkimer
+3634165,Hermon,Hermon,NY,New York,cdp,FALSE,36089,St. Lawrence
+3634198,Herricks,Herricks,NY,New York,cdp,FALSE,36059,Nassau
+3634220,Herrings,Herrings,NY,New York,cdp,FALSE,36045,Jefferson
+3634264,Heuvelton,Heuvelton,NY,New York,village,TRUE,36089,St. Lawrence
+3634286,Hewlett,Hewlett,NY,New York,cdp,FALSE,36059,Nassau
+3634297,Hewlett Bay Park,Hewlett Bay Park,NY,New York,village,TRUE,36059,Nassau
+3634308,Hewlett Harbor,Hewlett Harbor,NY,New York,village,TRUE,36059,Nassau
+3634319,Hewlett Neck,Hewlett Neck,NY,New York,village,TRUE,36059,Nassau
+3634374,Hicksville,Hicksville,NY,New York,cdp,FALSE,36059,Nassau
+3634451,High Falls,High Falls,NY,New York,cdp,FALSE,36111,Ulster
+3634484,Highland,Highland,NY,New York,cdp,FALSE,36111,Ulster
+3634495,Highland Falls,Highland Falls,NY,New York,village,TRUE,36071,Orange
+3634528,Highland-on-the-Lake,Highland-on-the-Lake,NY,New York,cdp,FALSE,36029,Erie
+3634660,Hillburn,Hillburn,NY,New York,village,TRUE,36087,Rockland
+3634693,Hillcrest,Hillcrest,NY,New York,cdp,FALSE,36087,Rockland
+3634786,Hillside,Hillside,NY,New York,cdp,FALSE,36111,Ulster
+3634803,Hillside Lake,Hillside Lake,NY,New York,cdp,FALSE,36027,Dutchess
+3634847,Hilton,Hilton,NY,New York,village,TRUE,36055,Monroe
+3634979,Hobart,Hobart,NY,New York,village,TRUE,36025,Delaware
+3635056,Holbrook,Holbrook,NY,New York,cdp,FALSE,36103,Suffolk
+3635111,Holland,Holland,NY,New York,cdp,FALSE,36029,Erie
+3635144,Holland Patent,Holland Patent,NY,New York,village,TRUE,36065,Oneida
+3635155,Holley,Holley,NY,New York,village,TRUE,36073,Orleans
+3635254,Holtsville,Holtsville,NY,New York,cdp,FALSE,36103,Suffolk
+3635276,Homer,Homer,NY,New York,village,TRUE,36023,Cortland
+3635353,Honeoye,Honeoye,NY,New York,cdp,FALSE,36069,Ontario
+3635364,Honeoye Falls,Honeoye Falls,NY,New York,village,TRUE,36055,Monroe
+3635474,Hoosick Falls,Hoosick Falls,NY,New York,village,TRUE,36083,Rensselaer
+3635573,Hopewell Junction,Hopewell Junction,NY,New York,cdp,FALSE,36027,Dutchess
+3635672,Hornell,Hornell,NY,New York,city,TRUE,36101,Steuben
+3635694,Horseheads,Horseheads,NY,New York,village,TRUE,36015,Chemung
+3635710,Horseheads North,Horseheads North,NY,New York,cdp,FALSE,36015,Chemung
+3635738,Hortonville,Hortonville,NY,New York,cdp,FALSE,36105,Sullivan
+3635771,Houghton,Houghton,NY,New York,cdp,FALSE,36003,Allegany
+3635969,Hudson,Hudson,NY,New York,city,TRUE,36021,Columbia
+3635980,Hudson Falls,Hudson Falls,NY,New York,village,TRUE,36115,Washington
+3636156,Hunt,Hunt,NY,New York,cdp,FALSE,36051,Livingston
+3636167,Hunter,Hunter,NY,New York,village,TRUE,36039,Greene
+3636233,Huntington,Huntington,NY,New York,cdp,FALSE,36103,Suffolk
+3637022,Huntington Bay,Huntington Bay,NY,New York,village,TRUE,36103,Suffolk
+3637044,Huntington Station,Huntington Station,NY,New York,cdp,FALSE,36103,Suffolk
+3637132,Hurley,Hurley,NY,New York,cdp,FALSE,36111,Ulster
+3637154,Hurleyville,Hurleyville,NY,New York,cdp,FALSE,36105,Sullivan
+3637198,Hyde Park,Hyde Park,NY,New York,cdp,FALSE,36027,Dutchess
+3637275,Ilion,Ilion,NY,New York,village,TRUE,36043,Herkimer
+3637528,Interlaken,Interlaken,NY,New York,village,TRUE,36099,Seneca
+3637583,Inwood,Inwood,NY,New York,cdp,FALSE,36059,Nassau
+3637737,Irondequoit,Irondequoit,NY,New York,cdp,FALSE,36055,Monroe
+3637803,Irvington,Irvington,NY,New York,village,TRUE,36119,Westchester
+3637840,Islandia,Islandia,NY,New York,village,TRUE,36103,Suffolk
+3637847,Island Park,Island Park,NY,New York,village,TRUE,36059,Nassau
+3637869,Islip,Islip,NY,New York,cdp,FALSE,36103,Suffolk
+3638022,Islip Terrace,Islip Terrace,NY,New York,cdp,FALSE,36103,Suffolk
+3638077,Ithaca,Ithaca,NY,New York,city,TRUE,36109,Tompkins
+3638209,Jacksonville,Jacksonville,NY,New York,cdp,FALSE,36109,Tompkins
+3638253,Jamesport,Jamesport,NY,New York,cdp,FALSE,36103,Suffolk
+3638264,Jamestown,Jamestown,NY,New York,city,TRUE,36013,Chautauqua
+3638275,Jamestown West,Jamestown West,NY,New York,cdp,FALSE,36013,Chautauqua
+3638429,Jefferson,Jefferson,NY,New York,cdp,FALSE,36095,Schoharie
+3638451,Jefferson Heights,Jefferson Heights,NY,New York,cdp,FALSE,36039,Greene
+3638500,Jefferson Valley-Yorktown,Jefferson Valley-Yorktown,NY,New York,cdp,FALSE,36119,Westchester
+3638506,Jeffersonville,Jeffersonville,NY,New York,village,TRUE,36105,Sullivan
+3638539,Jericho,Jericho,NY,New York,cdp,FALSE,36059,Nassau
+3638748,Johnson City,Johnson City,NY,New York,village,TRUE,36007,Broome
+3638781,Johnstown,Johnstown,NY,New York,city,TRUE,36035,Fulton
+3638825,Jordan,Jordan,NY,New York,village,TRUE,36067,Onondaga
+3638934,Kaser,Kaser,NY,New York,village,TRUE,36087,Rockland
+3638946,Katonah,Katonah,NY,New York,cdp,FALSE,36119,Westchester
+3638985,Kauneonga Lake,Kauneonga Lake,NY,New York,cdp,FALSE,36105,Sullivan
+3639089,Keeseville,Keeseville,NY,New York,cdp,FALSE,36031,Essex
+3639232,Kenmore,Kenmore,NY,New York,village,TRUE,36029,Erie
+3639243,Kennedy,Kennedy,NY,New York,cdp,FALSE,36013,Chautauqua
+3639309,Kensington,Kensington,NY,New York,village,TRUE,36059,Nassau
+3639397,Kerhonkson,Kerhonkson,NY,New York,cdp,FALSE,36111,Ulster
+3639463,Keuka Park,Keuka Park,NY,New York,cdp,FALSE,36123,Yates
+3639485,Kiamesha Lake,Kiamesha Lake,NY,New York,cdp,FALSE,36105,Sullivan
+3639562,Kinderhook,Kinderhook,NY,New York,village,TRUE,36021,Columbia
+3639672,Kings Park,Kings Park,NY,New York,cdp,FALSE,36103,Suffolk
+3639694,Kings Point,Kings Point,NY,New York,village,TRUE,36059,Nassau
+3639727,Kingston,Kingston,NY,New York,city,TRUE,36111,Ulster
+3639853,Kiryas Joel,Kiryas Joel,NY,New York,village,TRUE,36071,Orange
+3640175,Kysorville,Kysorville,NY,New York,cdp,FALSE,36051,Livingston
+3640189,Lackawanna,Lackawanna,NY,New York,city,TRUE,36029,Erie
+3640200,Lacona,Lacona,NY,New York,village,TRUE,36075,Oswego
+3640233,La Fargeville,La Fargeville,NY,New York,cdp,FALSE,36045,Jefferson
+3640398,Lake Carmel,Lake Carmel,NY,New York,cdp,FALSE,36079,Putnam
+3640475,Lake Delta,Lake Delta,NY,New York,cdp,FALSE,36065,Oneida
+3640486,Lake Erie Beach,Lake Erie Beach,NY,New York,cdp,FALSE,36029,Erie
+3640508,Lake George,Lake George,NY,New York,village,TRUE,36113,Warren
+3640530,Lake Grove,Lake Grove,NY,New York,village,TRUE,36103,Suffolk
+3640552,Lake Huntington,Lake Huntington,NY,New York,cdp,FALSE,36105,Sullivan
+3640585,Lake Katrine,Lake Katrine,NY,New York,cdp,FALSE,36111,Ulster
+3640607,Lakeland,Lakeland,NY,New York,cdp,FALSE,36067,Onondaga
+3640651,Lake Luzerne,Lake Luzerne,NY,New York,cdp,FALSE,36113,Warren
+3640689,Lake Mohegan,Lake Mohegan,NY,New York,cdp,FALSE,36119,Westchester
+3640761,Lake Placid,Lake Placid,NY,New York,village,TRUE,36031,Essex
+3640838,Lake Ronkonkoma,Lake Ronkonkoma,NY,New York,cdp,FALSE,36103,Suffolk
+3640937,Lake Success,Lake Success,NY,New York,village,TRUE,36059,Nassau
+3641003,Lakeview,Lakeview,NY,New York,cdp,FALSE,36059,Nassau
+3641036,Lakeville,Lakeville,NY,New York,cdp,FALSE,36051,Livingston
+3641069,Lakewood,Lakewood,NY,New York,village,TRUE,36013,Chautauqua
+3641135,Lancaster,Lancaster,NY,New York,village,TRUE,36029,Erie
+3641223,Lansing,Lansing,NY,New York,village,TRUE,36109,Tompkins
+3641333,Larchmont,Larchmont,NY,New York,village,TRUE,36119,Westchester
+3641399,Latham,Latham,NY,New York,cdp,FALSE,36001,Albany
+3641432,Lattingtown,Lattingtown,NY,New York,village,TRUE,36059,Nassau
+3641465,Laurel,Laurel,NY,New York,cdp,FALSE,36103,Suffolk
+3641487,Laurel Hollow,Laurel Hollow,NY,New York,village,TRUE,36059,Nassau
+3641520,Laurens,Laurens,NY,New York,village,TRUE,36077,Otsego
+3641553,Lawrence,Lawrence,NY,New York,village,TRUE,36059,Nassau
+3641784,Leeds,Leeds,NY,New York,cdp,FALSE,36039,Greene
+3641872,Leicester,Leicester,NY,New York,village,TRUE,36051,Livingston
+3642026,Le Roy,Le Roy,NY,New York,village,TRUE,36037,Genesee
+3642081,Levittown,Levittown,NY,New York,cdp,FALSE,36059,Nassau
+3642147,Lewiston,Lewiston,NY,New York,village,TRUE,36063,Niagara
+3642224,Liberty,Liberty,NY,New York,village,TRUE,36105,Sullivan
+3642279,Lido Beach,Lido Beach,NY,New York,cdp,FALSE,36059,Nassau
+3642323,Lima,Lima,NY,New York,village,TRUE,36051,Livingston
+3642345,Lime Lake,Lime Lake,NY,New York,cdp,FALSE,36009,Cattaraugus
+3642378,Limestone,Limestone,NY,New York,cdp,FALSE,36009,Cattaraugus
+3642455,Lincolndale,Lincolndale,NY,New York,cdp,FALSE,36119,Westchester
+3642488,Lincoln Park,Lincoln Park,NY,New York,cdp,FALSE,36111,Ulster
+3642554,Lindenhurst,Lindenhurst,NY,New York,village,TRUE,36103,Suffolk
+3642609,Linwood,Linwood,NY,New York,cdp,FALSE,36051,Livingston
+3642642,Lisle,Lisle,NY,New York,village,TRUE,36007,Broome
+3642741,Little Falls,Little Falls,NY,New York,city,TRUE,36043,Herkimer
+3642829,Little Valley,Little Valley,NY,New York,village,TRUE,36009,Cattaraugus
+3642884,Liverpool,Liverpool,NY,New York,village,TRUE,36067,Onondaga
+3642928,Livingston Manor,Livingston Manor,NY,New York,cdp,FALSE,36105,Sullivan
+3642950,Livonia,Livonia,NY,New York,village,TRUE,36051,Livingston
+3642972,Livonia Center,Livonia Center,NY,New York,cdp,FALSE,36051,Livingston
+3643005,Lloyd Harbor,Lloyd Harbor,NY,New York,village,TRUE,36103,Suffolk
+3643038,Loch Sheldrake,Loch Sheldrake,NY,New York,cdp,FALSE,36105,Sullivan
+3643082,Lockport,Lockport,NY,New York,city,TRUE,36063,Niagara
+3643192,Locust Valley,Locust Valley,NY,New York,cdp,FALSE,36059,Nassau
+3643214,Lodi,Lodi,NY,New York,village,TRUE,36099,Seneca
+3643335,Long Beach,Long Beach,NY,New York,city,TRUE,36059,Nassau
+3643401,Long Lake,Long Lake,NY,New York,cdp,FALSE,36041,Hamilton
+3643511,Lorenz Park,Lorenz Park,NY,New York,cdp,FALSE,36021,Columbia
+3643533,Lorraine,Lorraine,NY,New York,cdp,FALSE,36045,Jefferson
+3643566,Loudonville,Loudonville,NY,New York,cdp,FALSE,36001,Albany
+3643720,Lowville,Lowville,NY,New York,village,TRUE,36049,Lewis
+3643874,Lynbrook,Lynbrook,NY,New York,village,TRUE,36059,Nassau
+3643885,Lyncourt,Lyncourt,NY,New York,cdp,FALSE,36067,Onondaga
+3643918,Lyndonville,Lyndonville,NY,New York,village,TRUE,36073,Orleans
+3643951,Lyon Mountain,Lyon Mountain,NY,New York,cdp,FALSE,36019,Clinton
+3643962,Lyons,Lyons,NY,New York,cdp,FALSE,36117,Wayne
+3644006,Lyons Falls,Lyons Falls,NY,New York,village,TRUE,36049,Lewis
+3644105,MacDonnell Heights,MacDonnell Heights,NY,New York,cdp,FALSE,36027,Dutchess
+3644149,Macedon,Macedon,NY,New York,cdp,FALSE,36117,Wayne
+3644193,McGraw,McGraw,NY,New York,village,TRUE,36023,Cortland
+3644226,Machias,Machias,NY,New York,cdp,FALSE,36009,Cattaraugus
+3644358,McLean,McLean,NY,New York,cdp,FALSE,36109,Tompkins
+3644424,Madison,Madison,NY,New York,village,TRUE,36053,Madison
+3644479,Madrid,Madrid,NY,New York,cdp,FALSE,36089,St. Lawrence
+3644534,Mahopac,Mahopac,NY,New York,cdp,FALSE,36079,Putnam
+3644677,Malden-on-Hudson,Malden-on-Hudson,NY,New York,cdp,FALSE,36111,Ulster
+3644710,Malone,Malone,NY,New York,village,TRUE,36033,Franklin
+3644787,Malverne,Malverne,NY,New York,village,TRUE,36059,Nassau
+3644792,Malverne Park Oaks,Malverne Park Oaks,NY,New York,cdp,FALSE,36059,Nassau
+3644831,Mamaroneck,Mamaroneck,NY,New York,village,TRUE,36119,Westchester
+3644853,Manchester,Manchester,NY,New York,village,TRUE,36069,Ontario
+3644897,Manhasset,Manhasset,NY,New York,cdp,FALSE,36059,Nassau
+3644908,Manhasset Hills,Manhasset Hills,NY,New York,cdp,FALSE,36059,Nassau
+3645018,Manlius,Manlius,NY,New York,village,TRUE,36067,Onondaga
+3645073,Mannsville,Mannsville,NY,New York,village,TRUE,36045,Jefferson
+3645106,Manorhaven,Manorhaven,NY,New York,village,TRUE,36059,Nassau
+3645139,Manorville,Manorville,NY,New York,cdp,FALSE,36103,Suffolk
+3645392,Marathon,Marathon,NY,New York,village,TRUE,36023,Cortland
+3645480,Marcellus,Marcellus,NY,New York,village,TRUE,36067,Onondaga
+3645524,Marcy,Marcy,NY,New York,cdp,FALSE,36065,Oneida
+3645557,Margaretville,Margaretville,NY,New York,village,TRUE,36025,Delaware
+3645573,Mariaville Lake,Mariaville Lake,NY,New York,cdp,FALSE,36093,Schenectady
+3645634,Marion,Marion,NY,New York,cdp,FALSE,36117,Wayne
+3645659,Marist College,Marist College,NY,New York,cdp,FALSE,36027,Dutchess
+3645700,Marlboro,Marlboro,NY,New York,cdp,FALSE,36111,Ulster
+3645986,Massapequa,Massapequa,NY,New York,cdp,FALSE,36059,Nassau
+3645997,Massapequa Park,Massapequa Park,NY,New York,village,TRUE,36059,Nassau
+3646019,Massena,Massena,NY,New York,village,TRUE,36089,St. Lawrence
+3646074,Mastic,Mastic,NY,New York,cdp,FALSE,36103,Suffolk
+3646085,Mastic Beach,Mastic Beach,NY,New York,cdp,FALSE,36103,Suffolk
+3646107,Matinecock,Matinecock,NY,New York,village,TRUE,36059,Nassau
+3646140,Mattituck,Mattituck,NY,New York,cdp,FALSE,36103,Suffolk
+3646151,Mattydale,Mattydale,NY,New York,cdp,FALSE,36067,Onondaga
+3646162,Maybrook,Maybrook,NY,New York,village,TRUE,36071,Orange
+3646206,Mayfield,Mayfield,NY,New York,village,TRUE,36035,Fulton
+3646239,Mayville,Mayville,NY,New York,village,TRUE,36013,Chautauqua
+3646349,Mechanicstown,Mechanicstown,NY,New York,cdp,FALSE,36071,Orange
+3646360,Mechanicville,Mechanicville,NY,New York,city,TRUE,36091,Saratoga
+3646404,Medford,Medford,NY,New York,cdp,FALSE,36103,Suffolk
+3646415,Medina,Medina,NY,New York,village,TRUE,36073,Orleans
+3646503,Melrose Park,Melrose Park,NY,New York,cdp,FALSE,36011,Cayuga
+3646514,Melville,Melville,NY,New York,cdp,FALSE,36103,Suffolk
+3646536,Menands,Menands,NY,New York,village,TRUE,36001,Albany
+3646646,Meridian,Meridian,NY,New York,village,TRUE,36011,Cayuga
+3646668,Merrick,Merrick,NY,New York,cdp,FALSE,36059,Nassau
+3646750,Merritt Park,Merritt Park,NY,New York,cdp,FALSE,36027,Dutchess
+3646811,Mexico,Mexico,NY,New York,village,TRUE,36075,Oswego
+3646866,Middleburgh,Middleburgh,NY,New York,village,TRUE,36095,Schoharie
+3646976,Middle Island,Middle Island,NY,New York,cdp,FALSE,36103,Suffolk
+3646998,Middleport,Middleport,NY,New York,village,TRUE,36063,Niagara
+3647042,Middletown,Middletown,NY,New York,city,TRUE,36071,Orange
+3647108,Middleville,Middleville,NY,New York,village,TRUE,36043,Herkimer
+3647229,Milford,Milford,NY,New York,village,TRUE,36077,Otsego
+3647273,Millbrook,Millbrook,NY,New York,village,TRUE,36027,Dutchess
+3647306,Miller Place,Miller Place,NY,New York,cdp,FALSE,36103,Suffolk
+3647361,Millerton,Millerton,NY,New York,village,TRUE,36027,Dutchess
+3647405,Mill Neck,Mill Neck,NY,New York,village,TRUE,36059,Nassau
+3647427,Millport,Millport,NY,New York,village,TRUE,36015,Chemung
+3647482,Millwood,Millwood,NY,New York,cdp,FALSE,36119,Westchester
+3647548,Milton,Milton,NY,New York,cdp,FALSE,36091,Saratoga
+3647554,Milton,Milton,NY,New York,cdp,FALSE,36111,Ulster
+3647636,Mineola,Mineola,NY,New York,village,TRUE,36059,Nassau
+3647680,Minetto,Minetto,NY,New York,cdp,FALSE,36075,Oswego
+3647702,Mineville,Mineville,NY,New York,cdp,FALSE,36031,Essex
+3647757,Minoa,Minoa,NY,New York,village,TRUE,36067,Onondaga
+3647823,Mohawk,Mohawk,NY,New York,village,TRUE,36043,Herkimer
+3647977,Mongaup Valley,Mongaup Valley,NY,New York,cdp,FALSE,36105,Sullivan
+3647988,Monroe,Monroe,NY,New York,village,TRUE,36071,Orange
+3648010,Monsey,Monsey,NY,New York,cdp,FALSE,36087,Rockland
+3648054,Montauk,Montauk,NY,New York,cdp,FALSE,36103,Suffolk
+3648090,Montebello,Montebello,NY,New York,village,TRUE,36087,Rockland
+3648142,Montgomery,Montgomery,NY,New York,village,TRUE,36071,Orange
+3648175,Monticello,Monticello,NY,New York,village,TRUE,36105,Sullivan
+3648197,Montour Falls,Montour Falls,NY,New York,village,TRUE,36097,Schuyler
+3648208,Montrose,Montrose,NY,New York,cdp,FALSE,36119,Westchester
+3648241,Mooers,Mooers,NY,New York,cdp,FALSE,36019,Clinton
+3648296,Moravia,Moravia,NY,New York,village,TRUE,36011,Cayuga
+3648450,Moriches,Moriches,NY,New York,cdp,FALSE,36103,Suffolk
+3648483,Morris,Morris,NY,New York,village,TRUE,36077,Otsego
+3648538,Morrisonville,Morrisonville,NY,New York,cdp,FALSE,36019,Clinton
+3648571,Morristown,Morristown,NY,New York,cdp,FALSE,36089,St. Lawrence
+3648593,Morrisville,Morrisville,NY,New York,village,TRUE,36053,Madison
+3648736,Mountain Dale,Mountain Dale,NY,New York,cdp,FALSE,36105,Sullivan
+3648750,Mountain Lodge Park,Mountain Lodge Park,NY,New York,cdp,FALSE,36071,Orange
+3648879,Mount Ivy,Mount Ivy,NY,New York,cdp,FALSE,36087,Rockland
+3648890,Mount Kisco,Mount Kisco,NY,New York,village,TRUE,36119,Westchester
+3648945,Mount Morris,Mount Morris,NY,New York,village,TRUE,36051,Livingston
+3649066,Mount Sinai,Mount Sinai,NY,New York,cdp,FALSE,36103,Suffolk
+3649121,Mount Vernon,Mount Vernon,NY,New York,city,TRUE,36119,Westchester
+3649143,Mount Vision,Mount Vision,NY,New York,cdp,FALSE,36077,Otsego
+3649220,Munnsville,Munnsville,NY,New York,village,TRUE,36053,Madison
+3649231,Munsey Park,Munsey Park,NY,New York,village,TRUE,36059,Nassau
+3649242,Munsons Corners,Munsons Corners,NY,New York,cdp,FALSE,36023,Cortland
+3649330,Muttontown,Muttontown,NY,New York,village,TRUE,36059,Nassau
+3649363,Myers Corner,Myers Corner,NY,New York,cdp,FALSE,36027,Dutchess
+3649407,Nanuet,Nanuet,NY,New York,cdp,FALSE,36087,Rockland
+3649418,Napanoch,Napanoch,NY,New York,cdp,FALSE,36111,Ulster
+3649424,Napeague,Napeague,NY,New York,cdp,FALSE,36103,Suffolk
+3649429,Naples,Naples,NY,New York,village,TRUE,36069,Ontario
+3649473,Narrowsburg,Narrowsburg,NY,New York,cdp,FALSE,36105,Sullivan
+3649506,Nassau,Nassau,NY,New York,village,TRUE,36083,Rensselaer
+3649555,Nassau Lake,Nassau Lake,NY,New York,cdp,FALSE,36083,Rensselaer
+3649605,Natural Bridge,Natural Bridge,NY,New York,cdp,FALSE,36045,Jefferson
+3649715,Nazareth College,Nazareth College,NY,New York,cdp,FALSE,36055,Monroe
+3649726,Nedrow,Nedrow,NY,New York,cdp,FALSE,36067,Onondaga
+3649748,Nelliston,Nelliston,NY,New York,village,TRUE,36057,Montgomery
+3649781,Nelsonville,Nelsonville,NY,New York,village,TRUE,36079,Putnam
+3649825,Nesconset,Nesconset,NY,New York,cdp,FALSE,36103,Suffolk
+3649891,Newark,Newark,NY,New York,village,TRUE,36117,Wayne
+3649902,Newark Valley,Newark Valley,NY,New York,village,TRUE,36107,Tioga
+3649924,New Baltimore,New Baltimore,NY,New York,cdp,FALSE,36039,Greene
+3649946,New Berlin,New Berlin,NY,New York,village,TRUE,36017,Chenango
+3650034,Newburgh,Newburgh,NY,New York,city,TRUE,36071,Orange
+3650067,New Cassel,New Cassel,NY,New York,cdp,FALSE,36059,Nassau
+3650100,New City,New City,NY,New York,cdp,FALSE,36087,Rockland
+3650221,Newfane,Newfane,NY,New York,cdp,FALSE,36063,Niagara
+3650243,Newfield,Newfield,NY,New York,cdp,FALSE,36109,Tompkins
+3650265,New Hackensack,New Hackensack,NY,New York,cdp,FALSE,36027,Dutchess
+3650276,New Hamburg,New Hamburg,NY,New York,cdp,FALSE,36027,Dutchess
+3650298,New Hartford,New Hartford,NY,New York,village,TRUE,36065,Oneida
+3650353,New Hempstead,New Hempstead,NY,New York,village,TRUE,36087,Rockland
+3650397,New Hyde Park,New Hyde Park,NY,New York,village,TRUE,36059,Nassau
+3650551,New Paltz,New Paltz,NY,New York,village,TRUE,36111,Ulster
+3650573,Newport,Newport,NY,New York,village,TRUE,36043,Herkimer
+3650617,New Rochelle,New Rochelle,NY,New York,city,TRUE,36119,Westchester
+3650705,New Square,New Square,NY,New York,village,TRUE,36087,Rockland
+3650727,New Suffolk,New Suffolk,NY,New York,cdp,FALSE,36103,Suffolk
+3650837,New Windsor,New Windsor,NY,New York,cdp,FALSE,36071,Orange
+3651000,New York,New York,NY,New York,city,TRUE,36047,Kings
+3651011,New York Mills,New York Mills,NY,New York,village,TRUE,36065,Oneida
+3651055,Niagara Falls,Niagara Falls,NY,New York,city,TRUE,36063,Niagara
+3651088,Niagara University,Niagara University,NY,New York,cdp,FALSE,36063,Niagara
+3651110,Nichols,Nichols,NY,New York,village,TRUE,36107,Tioga
+3651262,Niskayuna,Niskayuna,NY,New York,cdp,FALSE,36093,Schenectady
+3651286,Nissequogue,Nissequogue,NY,New York,village,TRUE,36103,Suffolk
+3651297,Niverville,Niverville,NY,New York,cdp,FALSE,36021,Columbia
+3651319,Norfolk,Norfolk,NY,New York,cdp,FALSE,36089,St. Lawrence
+3651396,North Amityville,North Amityville,NY,New York,cdp,FALSE,36103,Suffolk
+3651418,Northampton,Northampton,NY,New York,cdp,FALSE,36103,Suffolk
+3651440,North Babylon,North Babylon,NY,New York,cdp,FALSE,36103,Suffolk
+3651467,North Ballston Spa,North Ballston Spa,NY,New York,cdp,FALSE,36091,Saratoga
+3651484,North Bay,North Bay,NY,New York,cdp,FALSE,36065,Oneida
+3651495,North Bay Shore,North Bay Shore,NY,New York,cdp,FALSE,36103,Suffolk
+3651517,North Bellmore,North Bellmore,NY,New York,cdp,FALSE,36059,Nassau
+3651528,North Bellport,North Bellport,NY,New York,cdp,FALSE,36103,Suffolk
+3651561,North Blenheim,North Blenheim,NY,New York,cdp,FALSE,36095,Schoharie
+3651583,North Boston,North Boston,NY,New York,cdp,FALSE,36029,Erie
+3651792,North Collins,North Collins,NY,New York,village,TRUE,36029,Erie
+3651847,North Creek,North Creek,NY,New York,cdp,FALSE,36113,Warren
+3651915,Northeast Ithaca,Northeast Ithaca,NY,New York,cdp,FALSE,36109,Tompkins
+3652040,North Gates,North Gates,NY,New York,cdp,FALSE,36055,Monroe
+3652067,North Granville,North Granville,NY,New York,cdp,FALSE,36115,Washington
+3652078,North Great River,North Great River,NY,New York,cdp,FALSE,36103,Suffolk
+3652188,North Haven,North Haven,NY,New York,village,TRUE,36103,Suffolk
+3653022,North Hills,North Hills,NY,New York,village,TRUE,36059,Nassau
+3653055,North Hornell,North Hornell,NY,New York,village,TRUE,36101,Steuben
+3653198,North Lindenhurst,North Lindenhurst,NY,New York,cdp,FALSE,36103,Suffolk
+3653231,North Lynbrook,North Lynbrook,NY,New York,cdp,FALSE,36059,Nassau
+3653253,North Massapequa,North Massapequa,NY,New York,cdp,FALSE,36059,Nassau
+3653264,North Merrick,North Merrick,NY,New York,cdp,FALSE,36059,Nassau
+3653275,North New Hyde Park,North New Hyde Park,NY,New York,cdp,FALSE,36059,Nassau
+3653319,North Patchogue,North Patchogue,NY,New York,cdp,FALSE,36103,Suffolk
+3653396,Northport,Northport,NY,New York,village,TRUE,36103,Suffolk
+3653462,North Rose,North Rose,NY,New York,cdp,FALSE,36117,Wayne
+3653561,North Sea,North Sea,NY,New York,cdp,FALSE,36103,Suffolk
+3653660,North Syracuse,North Syracuse,NY,New York,village,TRUE,36067,Onondaga
+3653682,North Tonawanda,North Tonawanda,NY,New York,city,TRUE,36063,Niagara
+3653748,North Valley Stream,North Valley Stream,NY,New York,cdp,FALSE,36059,Nassau
+3653770,Northville,Northville,NY,New York,village,TRUE,36035,Fulton
+3653775,Northville,Northville,NY,New York,cdp,FALSE,36103,Suffolk
+3653792,North Wantagh,North Wantagh,NY,New York,cdp,FALSE,36059,Nassau
+3653852,Northwest Harbor,Northwest Harbor,NY,New York,cdp,FALSE,36103,Suffolk
+3653853,Northwest Ithaca,Northwest Ithaca,NY,New York,cdp,FALSE,36109,Tompkins
+3653979,Norwich,Norwich,NY,New York,city,TRUE,36017,Chenango
+3654012,Norwood,Norwood,NY,New York,village,TRUE,36089,St. Lawrence
+3654056,Noyack,Noyack,NY,New York,cdp,FALSE,36103,Suffolk
+3654078,Nunda,Nunda,NY,New York,village,TRUE,36051,Livingston
+3654100,Nyack,Nyack,NY,New York,village,TRUE,36087,Rockland
+3654111,Oak Beach,Oak Beach,NY,New York,cdp,FALSE,36103,Suffolk
+3654144,Oakdale,Oakdale,NY,New York,cdp,FALSE,36103,Suffolk
+3654155,Oakfield,Oakfield,NY,New York,village,TRUE,36037,Genesee
+3654430,Ocean Beach,Ocean Beach,NY,New York,village,TRUE,36103,Suffolk
+3654441,Oceanside,Oceanside,NY,New York,cdp,FALSE,36059,Nassau
+3654452,Odessa,Odessa,NY,New York,village,TRUE,36097,Schuyler
+3654485,Ogdensburg,Ogdensburg,NY,New York,city,TRUE,36089,St. Lawrence
+3654540,Olcott,Olcott,NY,New York,cdp,FALSE,36063,Niagara
+3654551,Old Bethpage,Old Bethpage,NY,New York,cdp,FALSE,36059,Nassau
+3654562,Old Brookville,Old Brookville,NY,New York,village,TRUE,36059,Nassau
+3654617,Old Field,Old Field,NY,New York,village,TRUE,36103,Suffolk
+3654639,Old Forge,Old Forge,NY,New York,cdp,FALSE,36043,Herkimer
+3654705,Old Westbury,Old Westbury,NY,New York,village,TRUE,36059,Nassau
+3654716,Olean,Olean,NY,New York,city,TRUE,36009,Cattaraugus
+3654837,Oneida,Oneida,NY,New York,city,TRUE,36053,Madison
+3654848,Oneida Castle,Oneida Castle,NY,New York,village,TRUE,36065,Oneida
+3654881,Oneonta,Oneonta,NY,New York,city,TRUE,36077,Otsego
+3655002,Ontario,Ontario,NY,New York,cdp,FALSE,36117,Wayne
+3655167,Orangeburg,Orangeburg,NY,New York,cdp,FALSE,36087,Rockland
+3655189,Orange Lake,Orange Lake,NY,New York,cdp,FALSE,36071,Orange
+3655266,Orchard Park,Orchard Park,NY,New York,village,TRUE,36029,Erie
+3655321,Orient,Orient,NY,New York,cdp,FALSE,36103,Suffolk
+3655365,Oriskany,Oriskany,NY,New York,village,TRUE,36065,Oneida
+3655376,Oriskany Falls,Oriskany Falls,NY,New York,village,TRUE,36065,Oneida
+3655530,Ossining,Ossining,NY,New York,village,TRUE,36119,Westchester
+3655574,Oswego,Oswego,NY,New York,city,TRUE,36075,Oswego
+3655618,Otego,Otego,NY,New York,village,TRUE,36077,Otsego
+3655673,Otisville,Otisville,NY,New York,village,TRUE,36071,Orange
+3655750,Otter Lake,Otter Lake,NY,New York,cdp,FALSE,36065,Oneida
+3655816,Ovid,Ovid,NY,New York,village,TRUE,36099,Seneca
+3655882,Owego,Owego,NY,New York,village,TRUE,36107,Tioga
+3655937,Oxbow,Oxbow,NY,New York,cdp,FALSE,36045,Jefferson
+3655948,Oxford,Oxford,NY,New York,village,TRUE,36017,Chenango
+3655992,Oyster Bay,Oyster Bay,NY,New York,cdp,FALSE,36059,Nassau
+3656011,Oyster Bay Cove,Oyster Bay Cove,NY,New York,village,TRUE,36059,Nassau
+3656088,Painted Post,Painted Post,NY,New York,village,TRUE,36101,Steuben
+3656110,Palatine Bridge,Palatine Bridge,NY,New York,village,TRUE,36057,Montgomery
+3656132,Palenville,Palenville,NY,New York,cdp,FALSE,36039,Greene
+3656187,Palmyra,Palmyra,NY,New York,village,TRUE,36117,Wayne
+3656212,Pamelia Center,Pamelia Center,NY,New York,cdp,FALSE,36045,Jefferson
+3656231,Panama,Panama,NY,New York,village,TRUE,36013,Chautauqua
+3656291,Parc,Parc,NY,New York,cdp,FALSE,36019,Clinton
+3656341,Parish,Parish,NY,New York,village,TRUE,36075,Oswego
+3656363,Parishville,Parishville,NY,New York,cdp,FALSE,36089,St. Lawrence
+3656660,Patchogue,Patchogue,NY,New York,village,TRUE,36103,Suffolk
+3656770,Paul Smiths,Paul Smiths,NY,New York,cdp,FALSE,36033,Franklin
+3656781,Pavilion,Pavilion,NY,New York,cdp,FALSE,36037,Genesee
+3656814,Pawling,Pawling,NY,New York,village,TRUE,36027,Dutchess
+3656869,Peach Lake,Peach Lake,NY,New York,cdp,FALSE,36079,Putnam
+3656902,Pearl River,Pearl River,NY,New York,cdp,FALSE,36087,Rockland
+3656968,Peconic,Peconic,NY,New York,cdp,FALSE,36103,Suffolk
+3656979,Peekskill,Peekskill,NY,New York,city,TRUE,36119,Westchester
+3657001,Pelham,Pelham,NY,New York,village,TRUE,36119,Westchester
+3657023,Pelham Manor,Pelham Manor,NY,New York,village,TRUE,36119,Westchester
+3657177,Penn Yan,Penn Yan,NY,New York,village,TRUE,36123,Yates
+3657243,Perry,Perry,NY,New York,village,TRUE,36121,Wyoming
+3657287,Perrysburg,Perrysburg,NY,New York,cdp,FALSE,36009,Cattaraugus
+3657364,Peru,Peru,NY,New York,cdp,FALSE,36019,Clinton
+3657518,Phelps,Phelps,NY,New York,village,TRUE,36069,Ontario
+3657551,Philadelphia,Philadelphia,NY,New York,village,TRUE,36045,Jefferson
+3657639,Philmont,Philmont,NY,New York,village,TRUE,36021,Columbia
+3657650,Phoenicia,Phoenicia,NY,New York,cdp,FALSE,36111,Ulster
+3657661,Phoenix,Phoenix,NY,New York,village,TRUE,36075,Oswego
+3657749,Piermont,Piermont,NY,New York,village,TRUE,36087,Rockland
+3657782,Pierrepont Manor,Pierrepont Manor,NY,New York,cdp,FALSE,36045,Jefferson
+3657804,Piffard,Piffard,NY,New York,cdp,FALSE,36051,Livingston
+3657815,Pike,Pike,NY,New York,cdp,FALSE,36121,Wyoming
+3657980,Pine Bush,Pine Bush,NY,New York,cdp,FALSE,36071,Orange
+3658057,Pine Hill,Pine Hill,NY,New York,cdp,FALSE,36111,Ulster
+3658145,Pine Plains,Pine Plains,NY,New York,cdp,FALSE,36027,Dutchess
+3658189,Pine Valley,Pine Valley,NY,New York,cdp,FALSE,36015,Chemung
+3658354,Pittsford,Pittsford,NY,New York,village,TRUE,36055,Monroe
+3658409,Plainedge,Plainedge,NY,New York,cdp,FALSE,36059,Nassau
+3658442,Plainview,Plainview,NY,New York,cdp,FALSE,36059,Nassau
+3658475,Plandome,Plandome,NY,New York,village,TRUE,36059,Nassau
+3658486,Plandome Heights,Plandome Heights,NY,New York,village,TRUE,36059,Nassau
+3658497,Plandome Manor,Plandome Manor,NY,New York,village,TRUE,36059,Nassau
+3658541,Plattekill,Plattekill,NY,New York,cdp,FALSE,36111,Ulster
+3658574,Plattsburgh,Plattsburgh,NY,New York,city,TRUE,36019,Clinton
+3658601,Plattsburgh West,Plattsburgh West,NY,New York,cdp,FALSE,36019,Clinton
+3658684,Pleasant Valley,Pleasant Valley,NY,New York,cdp,FALSE,36027,Dutchess
+3658728,Pleasantville,Pleasantville,NY,New York,village,TRUE,36119,Westchester
+3658739,Plessis,Plessis,NY,New York,cdp,FALSE,36045,Jefferson
+3658794,Poestenkill,Poestenkill,NY,New York,cdp,FALSE,36083,Rensselaer
+3658849,Point Lookout,Point Lookout,NY,New York,cdp,FALSE,36059,Nassau
+3658937,Poland,Poland,NY,New York,village,TRUE,36043,Herkimer
+3658992,Pomona,Pomona,NY,New York,village,TRUE,36087,Rockland
+3659157,Poquott,Poquott,NY,New York,village,TRUE,36103,Suffolk
+3659212,Port Byron,Port Byron,NY,New York,village,TRUE,36011,Cayuga
+3659223,Port Chester,Port Chester,NY,New York,village,TRUE,36119,Westchester
+3659245,Port Dickinson,Port Dickinson,NY,New York,village,TRUE,36007,Broome
+3659311,Port Ewen,Port Ewen,NY,New York,cdp,FALSE,36111,Ulster
+3659322,Port Gibson,Port Gibson,NY,New York,cdp,FALSE,36069,Ontario
+3659333,Port Henry,Port Henry,NY,New York,cdp,FALSE,36031,Essex
+3659355,Port Jefferson,Port Jefferson,NY,New York,village,TRUE,36103,Suffolk
+3659377,Port Jefferson Station,Port Jefferson Station,NY,New York,cdp,FALSE,36103,Suffolk
+3659388,Port Jervis,Port Jervis,NY,New York,city,TRUE,36071,Orange
+3659443,Portlandville,Portlandville,NY,New York,cdp,FALSE,36077,Otsego
+3659454,Port Leyden,Port Leyden,NY,New York,village,TRUE,36049,Lewis
+3659498,Portville,Portville,NY,New York,village,TRUE,36009,Cattaraugus
+3659520,Port Washington,Port Washington,NY,New York,cdp,FALSE,36059,Nassau
+3659531,Port Washington North,Port Washington North,NY,New York,village,TRUE,36059,Nassau
+3659564,Potsdam,Potsdam,NY,New York,village,TRUE,36089,St. Lawrence
+3659619,Pottersville,Pottersville,NY,New York,cdp,FALSE,36113,Warren
+3659641,Poughkeepsie,Poughkeepsie,NY,New York,city,TRUE,36027,Dutchess
+3659708,Prattsburgh,Prattsburgh,NY,New York,cdp,FALSE,36101,Steuben
+3659740,Prattsville,Prattsville,NY,New York,cdp,FALSE,36039,Greene
+3659831,Preston-Potter Hollow,Preston-Potter Hollow,NY,New York,cdp,FALSE,36001,Albany
+3659883,Prospect,Prospect,NY,New York,cdp,FALSE,36065,Oneida
+3659960,Pulaski,Pulaski,NY,New York,village,TRUE,36075,Oswego
+3659993,Pultneyville,Pultneyville,NY,New York,cdp,FALSE,36117,Wayne
+3660103,Putnam Lake,Putnam Lake,NY,New York,cdp,FALSE,36079,Putnam
+3660408,Quiogue,Quiogue,NY,New York,cdp,FALSE,36103,Suffolk
+3660422,Quogue,Quogue,NY,New York,village,TRUE,36103,Suffolk
+3660455,Radisson,Radisson,NY,New York,cdp,FALSE,36067,Onondaga
+3660576,Randolph,Randolph,NY,New York,cdp,FALSE,36009,Cattaraugus
+3660598,Ransomville,Ransomville,NY,New York,cdp,FALSE,36063,Niagara
+3660609,Rapids,Rapids,NY,New York,cdp,FALSE,36063,Niagara
+3660675,Ravena,Ravena,NY,New York,village,TRUE,36001,Albany
+3660829,Red Creek,Red Creek,NY,New York,village,TRUE,36117,Wayne
+3660884,Redford,Redford,NY,New York,cdp,FALSE,36019,Clinton
+3660895,Red Hook,Red Hook,NY,New York,village,TRUE,36027,Dutchess
+3660983,Red Oaks Mill,Red Oaks Mill,NY,New York,cdp,FALSE,36027,Dutchess
+3661016,Redwood,Redwood,NY,New York,cdp,FALSE,36045,Jefferson
+3661115,Remsen,Remsen,NY,New York,village,TRUE,36065,Oneida
+3661142,Remsenburg-Speonk,Remsenburg-Speonk,NY,New York,cdp,FALSE,36103,Suffolk
+3661148,Rensselaer,Rensselaer,NY,New York,city,TRUE,36083,Rensselaer
+3661159,Rensselaer Falls,Rensselaer Falls,NY,New York,village,TRUE,36089,St. Lawrence
+3661236,Retsof,Retsof,NY,New York,cdp,FALSE,36051,Livingston
+3661346,Rhinebeck,Rhinebeck,NY,New York,village,TRUE,36027,Dutchess
+3661368,Rhinecliff,Rhinecliff,NY,New York,cdp,FALSE,36027,Dutchess
+3661434,Richburg,Richburg,NY,New York,village,TRUE,36003,Allegany
+3661489,Richfield Springs,Richfield Springs,NY,New York,village,TRUE,36077,Otsego
+3661588,Richmondville,Richmondville,NY,New York,village,TRUE,36095,Schoharie
+3661621,Richville,Richville,NY,New York,village,TRUE,36089,St. Lawrence
+3661665,Ridge,Ridge,NY,New York,cdp,FALSE,36103,Suffolk
+3661797,Rifton,Rifton,NY,New York,cdp,FALSE,36111,Ulster
+3661874,Ripley,Ripley,NY,New York,cdp,FALSE,36013,Chautauqua
+3661973,Riverhead,Riverhead,NY,New York,cdp,FALSE,36103,Suffolk
+3662061,Riverside,Riverside,NY,New York,village,TRUE,36101,Steuben
+3662066,Riverside,Riverside,NY,New York,cdp,FALSE,36103,Suffolk
+3663000,Rochester,Rochester,NY,New York,city,TRUE,36055,Monroe
+3663014,Rochester Institute of Technology,Rochester Institute of Technology,NY,New York,cdp,FALSE,36055,Monroe
+3663132,Rock Hill,Rock Hill,NY,New York,cdp,FALSE,36105,Sullivan
+3663264,Rockville Centre,Rockville Centre,NY,New York,village,TRUE,36059,Nassau
+3663319,Rocky Point,Rocky Point,NY,New York,cdp,FALSE,36103,Suffolk
+3663330,Rodman,Rodman,NY,New York,cdp,FALSE,36045,Jefferson
+3663363,Roessleville,Roessleville,NY,New York,cdp,FALSE,36001,Albany
+3663418,Rome,Rome,NY,New York,city,TRUE,36065,Oneida
+3663429,Romulus,Romulus,NY,New York,cdp,FALSE,36099,Seneca
+3663473,Ronkonkoma,Ronkonkoma,NY,New York,cdp,FALSE,36103,Suffolk
+3663506,Roosevelt,Roosevelt,NY,New York,cdp,FALSE,36059,Nassau
+3663583,Roscoe,Roscoe,NY,New York,cdp,FALSE,36105,Sullivan
+3663725,Rosendale,Rosendale,NY,New York,cdp,FALSE,36111,Ulster
+3663770,Roslyn,Roslyn,NY,New York,village,TRUE,36059,Nassau
+3663792,Roslyn Estates,Roslyn Estates,NY,New York,village,TRUE,36059,Nassau
+3663803,Roslyn Harbor,Roslyn Harbor,NY,New York,village,TRUE,36059,Nassau
+3663814,Roslyn Heights,Roslyn Heights,NY,New York,cdp,FALSE,36059,Nassau
+3663924,Rotterdam,Rotterdam,NY,New York,cdp,FALSE,36093,Schenectady
+3663957,Round Lake,Round Lake,NY,New York,village,TRUE,36091,Saratoga
+3663968,Round Top,Round Top,NY,New York,cdp,FALSE,36039,Greene
+3663979,Rouses Point,Rouses Point,NY,New York,village,TRUE,36019,Clinton
+3664056,Ruby,Ruby,NY,New York,cdp,FALSE,36111,Ulster
+3664155,Rushford,Rushford,NY,New York,cdp,FALSE,36003,Allegany
+3664199,Rushville,Rushville,NY,New York,village,TRUE,36123,Yates
+3664232,Russell Gardens,Russell Gardens,NY,New York,village,TRUE,36059,Nassau
+3664309,Rye,Rye,NY,New York,city,TRUE,36119,Westchester
+3664325,Rye Brook,Rye Brook,NY,New York,village,TRUE,36119,Westchester
+3664408,Sackets Harbor,Sackets Harbor,NY,New York,village,TRUE,36045,Jefferson
+3664430,Saddle Rock,Saddle Rock,NY,New York,village,TRUE,36059,Nassau
+3664441,Saddle Rock Estates,Saddle Rock Estates,NY,New York,cdp,FALSE,36059,Nassau
+3664452,Sagaponack,Sagaponack,NY,New York,village,TRUE,36103,Suffolk
+3664485,Sag Harbor,Sag Harbor,NY,New York,village,TRUE,36103,Suffolk
+3664551,St. Bonaventure,St. Bonaventure,NY,New York,cdp,FALSE,36009,Cattaraugus
+3664584,St. James,St. James,NY,New York,cdp,FALSE,36103,Suffolk
+3664606,St. John Fisher College,St. John Fisher College,NY,New York,cdp,FALSE,36055,Monroe
+3664639,St. Johnsville,St. Johnsville,NY,New York,village,TRUE,36057,Montgomery
+3664716,St. Regis Falls,St. Regis Falls,NY,New York,cdp,FALSE,36033,Franklin
+3664749,Salamanca,Salamanca,NY,New York,city,TRUE,36009,Cattaraugus
+3664771,Salem,Salem,NY,New York,cdp,FALSE,36115,Washington
+3664842,Salisbury,Salisbury,NY,New York,cdp,FALSE,36059,Nassau
+3664848,Salisbury Center,Salisbury Center,NY,New York,cdp,FALSE,36043,Herkimer
+3664859,Salisbury Mills,Salisbury Mills,NY,New York,cdp,FALSE,36071,Orange
+3664881,Saltaire,Saltaire,NY,New York,village,TRUE,36103,Suffolk
+3664892,Salt Point,Salt Point,NY,New York,cdp,FALSE,36027,Dutchess
+3664958,Sanborn,Sanborn,NY,New York,cdp,FALSE,36063,Niagara
+3665024,Sand Ridge,Sand Ridge,NY,New York,cdp,FALSE,36075,Oswego
+3665035,Sands Point,Sands Point,NY,New York,village,TRUE,36059,Nassau
+3665068,Sandy Creek,Sandy Creek,NY,New York,village,TRUE,36075,Oswego
+3665233,Saranac Lake,Saranac Lake,NY,New York,village,TRUE,36033,Franklin
+3665255,Saratoga Springs,Saratoga Springs,NY,New York,city,TRUE,36091,Saratoga
+3665288,Saugerties,Saugerties,NY,New York,village,TRUE,36111,Ulster
+3665310,Saugerties South,Saugerties South,NY,New York,cdp,FALSE,36111,Ulster
+3665332,Savannah,Savannah,NY,New York,cdp,FALSE,36117,Wayne
+3665354,Savona,Savona,NY,New York,village,TRUE,36101,Steuben
+3665409,Sayville,Sayville,NY,New York,cdp,FALSE,36103,Suffolk
+3665431,Scarsdale,Scarsdale,NY,New York,village,TRUE,36119,Westchester
+3665475,Schaghticoke,Schaghticoke,NY,New York,village,TRUE,36083,Rensselaer
+3665508,Schenectady,Schenectady,NY,New York,city,TRUE,36093,Schenectady
+3665519,Schenevus,Schenevus,NY,New York,cdp,FALSE,36077,Otsego
+3665585,Schoharie,Schoharie,NY,New York,village,TRUE,36095,Schoharie
+3665640,Schroon Lake,Schroon Lake,NY,New York,cdp,FALSE,36031,Essex
+3665739,Schuyler Lake,Schuyler Lake,NY,New York,cdp,FALSE,36077,Otsego
+3665750,Schuylerville,Schuylerville,NY,New York,village,TRUE,36091,Saratoga
+3665761,Scio,Scio,NY,New York,cdp,FALSE,36003,Allegany
+3665882,Scotchtown,Scotchtown,NY,New York,cdp,FALSE,36071,Orange
+3665893,Scotia,Scotia,NY,New York,village,TRUE,36093,Schenectady
+3665926,Scottsburg,Scottsburg,NY,New York,cdp,FALSE,36051,Livingston
+3665948,Scotts Corners,Scotts Corners,NY,New York,cdp,FALSE,36119,Westchester
+3665959,Scottsville,Scottsville,NY,New York,village,TRUE,36055,Monroe
+3666047,Sea Cliff,Sea Cliff,NY,New York,village,TRUE,36059,Nassau
+3666058,Seaford,Seaford,NY,New York,cdp,FALSE,36059,Nassau
+3666102,Searingtown,Searingtown,NY,New York,cdp,FALSE,36059,Nassau
+3666212,Selden,Selden,NY,New York,cdp,FALSE,36103,Suffolk
+3666322,Seneca Falls,Seneca Falls,NY,New York,cdp,FALSE,36099,Seneca
+3666366,Seneca Knolls,Seneca Knolls,NY,New York,cdp,FALSE,36067,Onondaga
+3666465,Setauket,Setauket,NY,New York,cdp,FALSE,36103,Suffolk
+3666663,Sharon Springs,Sharon Springs,NY,New York,village,TRUE,36095,Schoharie
+3666828,Shelter Island,Shelter Island,NY,New York,cdp,FALSE,36103,Suffolk
+3666850,Shelter Island Heights,Shelter Island Heights,NY,New York,cdp,FALSE,36103,Suffolk
+3666872,Shenorock,Shenorock,NY,New York,cdp,FALSE,36119,Westchester
+3666883,Sherburne,Sherburne,NY,New York,village,TRUE,36017,Chenango
+3666949,Sherman,Sherman,NY,New York,village,TRUE,36013,Chautauqua
+3666993,Sherrill,Sherrill,NY,New York,city,TRUE,36065,Oneida
+3667048,Shinnecock Hills,Shinnecock Hills,NY,New York,cdp,FALSE,36103,Suffolk
+3667070,Shirley,Shirley,NY,New York,cdp,FALSE,36103,Suffolk
+3667081,Shokan,Shokan,NY,New York,cdp,FALSE,36111,Ulster
+3667191,Shoreham,Shoreham,NY,New York,village,TRUE,36103,Suffolk
+3667207,Shorehaven,Shorehaven,NY,New York,cdp,FALSE,36027,Dutchess
+3667257,Shortsville,Shortsville,NY,New York,village,TRUE,36069,Ontario
+3667279,Shrub Oak,Shrub Oak,NY,New York,cdp,FALSE,36119,Westchester
+3667334,Sidney,Sidney,NY,New York,village,TRUE,36025,Delaware
+3667367,Siena College,Siena College,NY,New York,cdp,FALSE,36001,Albany
+3667411,Silver Creek,Silver Creek,NY,New York,village,TRUE,36013,Chautauqua
+3667466,Silver Springs,Silver Springs,NY,New York,village,TRUE,36121,Wyoming
+3667488,Sinclairville,Sinclairville,NY,New York,village,TRUE,36013,Chautauqua
+3667510,Skaneateles,Skaneateles,NY,New York,village,TRUE,36067,Onondaga
+3667631,Slaterville Springs,Slaterville Springs,NY,New York,cdp,FALSE,36109,Tompkins
+3667638,Sleepy Hollow,Sleepy Hollow,NY,New York,village,TRUE,36119,Westchester
+3667640,Sleepy Hollow Lake,Sleepy Hollow Lake,NY,New York,cdp,FALSE,36039,Greene
+3667686,Sloan,Sloan,NY,New York,village,TRUE,36029,Erie
+3667708,Sloatsburg,Sloatsburg,NY,New York,village,TRUE,36087,Rockland
+3667730,Smallwood,Smallwood,NY,New York,cdp,FALSE,36105,Sullivan
+3667851,Smithtown,Smithtown,NY,New York,cdp,FALSE,36103,Suffolk
+3668088,Smithville Flats,Smithville Flats,NY,New York,cdp,FALSE,36017,Chenango
+3668099,Smyrna,Smyrna,NY,New York,village,TRUE,36017,Chenango
+3668209,Sodus,Sodus,NY,New York,village,TRUE,36117,Wayne
+3668242,Sodus Point,Sodus Point,NY,New York,village,TRUE,36117,Wayne
+3668286,Solvay,Solvay,NY,New York,village,TRUE,36067,Onondaga
+3668374,Sound Beach,Sound Beach,NY,New York,cdp,FALSE,36103,Suffolk
+3668462,Southampton,Southampton,NY,New York,village,TRUE,36103,Suffolk
+3668610,South Blooming Grove,South Blooming Grove,NY,New York,village,TRUE,36071,Orange
+3668737,South Cairo,South Cairo,NY,New York,cdp,FALSE,36039,Greene
+3668847,South Corning,South Corning,NY,New York,village,TRUE,36101,Steuben
+3668891,South Dayton,South Dayton,NY,New York,village,TRUE,36009,Cattaraugus
+3668946,South Edmeston,South Edmeston,NY,New York,cdp,FALSE,36077,Otsego
+3668968,South Fallsburg,South Fallsburg,NY,New York,cdp,FALSE,36105,Sullivan
+3669001,South Farmingdale,South Farmingdale,NY,New York,cdp,FALSE,36059,Nassau
+3669023,South Floral Park,South Floral Park,NY,New York,village,TRUE,36059,Nassau
+3669078,South Glens Falls,South Glens Falls,NY,New York,village,TRUE,36091,Saratoga
+3669188,South Hempstead,South Hempstead,NY,New York,cdp,FALSE,36059,Nassau
+3669199,South Hill,South Hill,NY,New York,cdp,FALSE,36109,Tompkins
+3669254,South Huntington,South Huntington,NY,New York,cdp,FALSE,36103,Suffolk
+3669265,South Ilion,South Ilion,NY,New York,cdp,FALSE,36043,Herkimer
+3669342,South Lansing,South Lansing,NY,New York,cdp,FALSE,36109,Tompkins
+3669364,South Lima,South Lima,NY,New York,cdp,FALSE,36051,Livingston
+3669386,South Lockport,South Lockport,NY,New York,cdp,FALSE,36063,Niagara
+3669452,Southold,Southold,NY,New York,cdp,FALSE,36103,Suffolk
+3669606,Southport,Southport,NY,New York,cdp,FALSE,36015,Chemung
+3669892,South Valley Stream,South Valley Stream,NY,New York,cdp,FALSE,36059,Nassau
+3670035,Spackenkill,Spackenkill,NY,New York,cdp,FALSE,36027,Dutchess
+3670068,Sparkill,Sparkill,NY,New York,cdp,FALSE,36087,Rockland
+3670090,Sparrow Bush,Sparrow Bush,NY,New York,cdp,FALSE,36071,Orange
+3670123,Speculator,Speculator,NY,New York,village,TRUE,36041,Hamilton
+3670167,Spencer,Spencer,NY,New York,village,TRUE,36107,Tioga
+3670189,Spencerport,Spencerport,NY,New York,village,TRUE,36055,Monroe
+3670321,Springfield Center,Springfield Center,NY,New York,cdp,FALSE,36077,Otsego
+3670387,Springs,Springs,NY,New York,cdp,FALSE,36103,Suffolk
+3670420,Spring Valley,Spring Valley,NY,New York,village,TRUE,36087,Rockland
+3670442,Springville,Springville,NY,New York,village,TRUE,36029,Erie
+3670464,Springwater,Springwater,NY,New York,cdp,FALSE,36051,Livingston
+3670552,Staatsburg,Staatsburg,NY,New York,cdp,FALSE,36027,Dutchess
+3670618,Stamford,Stamford,NY,New York,village,TRUE,36025,Delaware
+3670717,Stannards,Stannards,NY,New York,cdp,FALSE,36003,Allegany
+3670849,Star Lake,Star Lake,NY,New York,cdp,FALSE,36089,St. Lawrence
+3671267,Stewart Manor,Stewart Manor,NY,New York,village,TRUE,36059,Nassau
+3671322,Stillwater,Stillwater,NY,New York,village,TRUE,36091,Saratoga
+3671377,Stittville,Stittville,NY,New York,cdp,FALSE,36065,Oneida
+3671597,Stone Ridge,Stone Ridge,NY,New York,cdp,FALSE,36111,Ulster
+3671608,Stony Brook,Stony Brook,NY,New York,cdp,FALSE,36103,Suffolk
+3671620,Stony Brook University,Stony Brook University,NY,New York,cdp,FALSE,36103,Suffolk
+3671663,Stony Point,Stony Point,NY,New York,cdp,FALSE,36087,Rockland
+3671718,Stottville,Stottville,NY,New York,cdp,FALSE,36021,Columbia
+3671817,Strykersville,Strykersville,NY,New York,cdp,FALSE,36121,Wyoming
+3671894,Suffern,Suffern,NY,New York,village,TRUE,36087,Rockland
+3672246,Sunset Bay,Sunset Bay,NY,New York,cdp,FALSE,36013,Chautauqua
+3672327,SUNY Oswego,SUNY Oswego,NY,New York,cdp,FALSE,36075,Oswego
+3672400,Swan Lake,Swan Lake,NY,New York,cdp,FALSE,36105,Sullivan
+3672521,Sylvan Beach,Sylvan Beach,NY,New York,village,TRUE,36065,Oneida
+3672554,Syosset,Syosset,NY,New York,cdp,FALSE,36059,Nassau
+3673000,Syracuse,Syracuse,NY,New York,city,TRUE,36067,Onondaga
+3673057,Taconic Shores,Taconic Shores,NY,New York,cdp,FALSE,36021,Columbia
+3673143,Tannersville,Tannersville,NY,New York,village,TRUE,36039,Greene
+3673154,Tappan,Tappan,NY,New York,cdp,FALSE,36087,Rockland
+3673176,Tarrytown,Tarrytown,NY,New York,village,TRUE,36119,Westchester
+3673352,Terryville,Terryville,NY,New York,cdp,FALSE,36103,Suffolk
+3673495,Thendara,Thendara,NY,New York,cdp,FALSE,36043,Herkimer
+3673517,Theresa,Theresa,NY,New York,village,TRUE,36045,Jefferson
+3673583,Thiells,Thiells,NY,New York,cdp,FALSE,36087,Rockland
+3673605,Thomaston,Thomaston,NY,New York,village,TRUE,36059,Nassau
+3673715,Thornwood,Thornwood,NY,New York,cdp,FALSE,36119,Westchester
+3673726,Thousand Island Park,Thousand Island Park,NY,New York,cdp,FALSE,36045,Jefferson
+3673737,Three Mile Bay,Three Mile Bay,NY,New York,cdp,FALSE,36045,Jefferson
+3673880,Ticonderoga,Ticonderoga,NY,New York,cdp,FALSE,36031,Essex
+3673902,Tillson,Tillson,NY,New York,cdp,FALSE,36111,Ulster
+3673990,Tioga Terrace,Tioga Terrace,NY,New York,cdp,FALSE,36107,Tioga
+3674017,Titusville,Titusville,NY,New York,cdp,FALSE,36027,Dutchess
+3674023,Tivoli,Tivoli,NY,New York,village,TRUE,36027,Dutchess
+3674166,Tonawanda,Tonawanda,NY,New York,city,TRUE,36029,Erie
+3675021,Tonawanda Town,Tonawanda Town,NY,New York,cdp,FALSE,36029,Erie
+3675121,Town Line,Town Line,NY,New York,cdp,FALSE,36029,Erie
+3675341,Tribes Hill,Tribes Hill,NY,New York,cdp,FALSE,36057,Montgomery
+3675484,Troy,Troy,NY,New York,city,TRUE,36083,Rensselaer
+3675506,Trumansburg,Trumansburg,NY,New York,village,TRUE,36109,Tompkins
+3675572,Tuckahoe,Tuckahoe,NY,New York,cdp,FALSE,36103,Suffolk
+3675583,Tuckahoe,Tuckahoe,NY,New York,village,TRUE,36119,Westchester
+3675627,Tully,Tully,NY,New York,village,TRUE,36067,Onondaga
+3675671,Tupper Lake,Tupper Lake,NY,New York,village,TRUE,36033,Franklin
+3675682,Turin,Turin,NY,New York,village,TRUE,36049,Lewis
+3675726,Tuscarora,Tuscarora,NY,New York,cdp,FALSE,36051,Livingston
+3675779,Tuxedo,Tuxedo,NY,New York,village,TRUE,36071,Orange
+3675803,Tuxedo Park,Tuxedo Park,NY,New York,village,TRUE,36071,Orange
+3676001,Unadilla,Unadilla,NY,New York,village,TRUE,36077,Otsego
+3676023,Unadilla Forks,Unadilla Forks,NY,New York,cdp,FALSE,36077,Otsego
+3676089,Uniondale,Uniondale,NY,New York,cdp,FALSE,36059,Nassau
+3676155,Union Springs,Union Springs,NY,New York,village,TRUE,36011,Cayuga
+3676210,Unionville,Unionville,NY,New York,village,TRUE,36071,Orange
+3676280,University at Buffalo,University at Buffalo,NY,New York,cdp,FALSE,36029,Erie
+3676287,University Gardens,University Gardens,NY,New York,cdp,FALSE,36059,Nassau
+3676331,Upper Brookville,Upper Brookville,NY,New York,village,TRUE,36059,Nassau
+3676386,Upper Nyack,Upper Nyack,NY,New York,village,TRUE,36087,Rockland
+3676397,Upper Red Hook,Upper Red Hook,NY,New York,cdp,FALSE,36027,Dutchess
+3676540,Utica,Utica,NY,New York,city,TRUE,36065,Oneida
+3676584,Vails Gate,Vails Gate,NY,New York,cdp,FALSE,36071,Orange
+3676617,Valatie,Valatie,NY,New York,village,TRUE,36021,Columbia
+3676639,Valhalla,Valhalla,NY,New York,cdp,FALSE,36119,Westchester
+3676661,Valley Cottage,Valley Cottage,NY,New York,cdp,FALSE,36087,Rockland
+3676672,Valley Falls,Valley Falls,NY,New York,village,TRUE,36083,Rensselaer
+3676705,Valley Stream,Valley Stream,NY,New York,village,TRUE,36059,Nassau
+3676881,Van Etten,Van Etten,NY,New York,cdp,FALSE,36015,Chemung
+3676969,Varna,Varna,NY,New York,cdp,FALSE,36109,Tompkins
+3676985,Vassar College,Vassar College,NY,New York,cdp,FALSE,36027,Dutchess
+3677112,Vernon,Vernon,NY,New York,village,TRUE,36065,Oneida
+3677167,Verona,Verona,NY,New York,cdp,FALSE,36065,Oneida
+3677211,Verplanck,Verplanck,NY,New York,cdp,FALSE,36119,Westchester
+3677376,Victor,Victor,NY,New York,village,TRUE,36069,Ontario
+3677431,Victory,Victory,NY,New York,village,TRUE,36091,Saratoga
+3677513,Village Green,Village Green,NY,New York,cdp,FALSE,36067,Onondaga
+3677519,Village of the Branch,Village of the Branch,NY,New York,village,TRUE,36103,Suffolk
+3677574,Viola,Viola,NY,New York,cdp,FALSE,36087,Rockland
+3677585,Virgil,Virgil,NY,New York,cdp,FALSE,36023,Cortland
+3677684,Voorheesville,Voorheesville,NY,New York,village,TRUE,36001,Albany
+3677728,Waddington,Waddington,NY,New York,village,TRUE,36089,St. Lawrence
+3677772,Wading River,Wading River,NY,New York,cdp,FALSE,36103,Suffolk
+3677783,Wadsworth,Wadsworth,NY,New York,cdp,FALSE,36051,Livingston
+3677805,Wainscott,Wainscott,NY,New York,cdp,FALSE,36103,Suffolk
+3677849,Walden,Walden,NY,New York,village,TRUE,36071,Orange
+3677948,Walker Valley,Walker Valley,NY,New York,cdp,FALSE,36111,Ulster
+3678003,Wallkill,Wallkill,NY,New York,cdp,FALSE,36111,Ulster
+3678036,Walton,Walton,NY,New York,village,TRUE,36025,Delaware
+3678063,Walton Park,Walton Park,NY,New York,cdp,FALSE,36071,Orange
+3678091,Walworth,Walworth,NY,New York,cdp,FALSE,36117,Wayne
+3678113,Wampsville,Wampsville,NY,New York,village,TRUE,36053,Madison
+3678124,Wanakah,Wanakah,NY,New York,cdp,FALSE,36029,Erie
+3678146,Wantagh,Wantagh,NY,New York,cdp,FALSE,36059,Nassau
+3678168,Wappingers Falls,Wappingers Falls,NY,New York,village,TRUE,36027,Dutchess
+3678289,Warrensburg,Warrensburg,NY,New York,cdp,FALSE,36113,Warren
+3678333,Warsaw,Warsaw,NY,New York,village,TRUE,36121,Wyoming
+3678355,Warwick,Warwick,NY,New York,village,TRUE,36071,Orange
+3678421,Washington Heights,Washington Heights,NY,New York,cdp,FALSE,36071,Orange
+3678454,Washington Mills,Washington Mills,NY,New York,cdp,FALSE,36065,Oneida
+3678465,Washingtonville,Washingtonville,NY,New York,village,TRUE,36071,Orange
+3678476,Wassaic,Wassaic,NY,New York,cdp,FALSE,36027,Dutchess
+3678487,Watchtower,Watchtower,NY,New York,cdp,FALSE,36111,Ulster
+3678520,Waterford,Waterford,NY,New York,village,TRUE,36091,Saratoga
+3678553,Waterloo,Waterloo,NY,New York,village,TRUE,36099,Seneca
+3678575,Water Mill,Water Mill,NY,New York,cdp,FALSE,36103,Suffolk
+3678608,Watertown,Watertown,NY,New York,city,TRUE,36045,Jefferson
+3678663,Waterville,Waterville,NY,New York,village,TRUE,36065,Oneida
+3678674,Watervliet,Watervliet,NY,New York,city,TRUE,36001,Albany
+3678696,Watkins Glen,Watkins Glen,NY,New York,village,TRUE,36097,Schuyler
+3678806,Waverly,Waverly,NY,New York,village,TRUE,36107,Tioga
+3678850,Wayland,Wayland,NY,New York,village,TRUE,36101,Steuben
+3678960,Webster,Webster,NY,New York,village,TRUE,36055,Monroe
+3678982,Websters Crossing,Websters Crossing,NY,New York,cdp,FALSE,36051,Livingston
+3679015,Weedsport,Weedsport,NY,New York,village,TRUE,36011,Cayuga
+3679048,Wells,Wells,NY,New York,cdp,FALSE,36041,Hamilton
+3679070,Wells Bridge,Wells Bridge,NY,New York,cdp,FALSE,36077,Otsego
+3679081,Wellsburg,Wellsburg,NY,New York,village,TRUE,36015,Chemung
+3679092,Wellsville,Wellsville,NY,New York,village,TRUE,36003,Allegany
+3679174,Wesley Hills,Wesley Hills,NY,New York,village,TRUE,36087,Rockland
+3679246,West Babylon,West Babylon,NY,New York,cdp,FALSE,36103,Suffolk
+3679301,West Bay Shore,West Bay Shore,NY,New York,cdp,FALSE,36103,Suffolk
+3679444,Westbury,Westbury,NY,New York,village,TRUE,36059,Nassau
+3679499,West Carthage,West Carthage,NY,New York,village,TRUE,36045,Jefferson
+3679543,West Chazy,West Chazy,NY,New York,cdp,FALSE,36019,Clinton
+3679697,West Danby,West Danby,NY,New York,cdp,FALSE,36109,Tompkins
+3679785,West Elmira,West Elmira,NY,New York,cdp,FALSE,36015,Chemung
+3679796,West End,West End,NY,New York,cdp,FALSE,36077,Otsego
+3679895,Westernville,Westernville,NY,New York,cdp,FALSE,36065,Oneida
+3679939,Westfield,Westfield,NY,New York,village,TRUE,36013,Chautauqua
+3679961,Westford,Westford,NY,New York,cdp,FALSE,36077,Otsego
+3680082,West Glens Falls,West Glens Falls,NY,New York,cdp,FALSE,36113,Warren
+3680170,Westhampton,Westhampton,NY,New York,cdp,FALSE,36103,Suffolk
+3680181,Westhampton Beach,Westhampton Beach,NY,New York,village,TRUE,36103,Suffolk
+3680186,West Hampton Dunes,West Hampton Dunes,NY,New York,village,TRUE,36103,Suffolk
+3680203,West Haverstraw,West Haverstraw,NY,New York,village,TRUE,36087,Rockland
+3680225,West Hempstead,West Hempstead,NY,New York,cdp,FALSE,36059,Nassau
+3680258,West Hills,West Hills,NY,New York,cdp,FALSE,36103,Suffolk
+3680291,West Hurley,West Hurley,NY,New York,cdp,FALSE,36111,Ulster
+3680302,West Islip,West Islip,NY,New York,cdp,FALSE,36103,Suffolk
+3680324,West Kill,West Kill,NY,New York,cdp,FALSE,36039,Greene
+3680423,Westmere,Westmere,NY,New York,cdp,FALSE,36001,Albany
+3680522,Westmoreland,Westmoreland,NY,New York,cdp,FALSE,36065,Oneida
+3680599,West Nyack,West Nyack,NY,New York,cdp,FALSE,36087,Rockland
+3680632,Weston Mills,Weston Mills,NY,New York,cdp,FALSE,36009,Cattaraugus
+3680747,West Point,West Point,NY,New York,cdp,FALSE,36071,Orange
+3680764,Westport,Westport,NY,New York,cdp,FALSE,36031,Essex
+3680863,West Sand Lake,West Sand Lake,NY,New York,cdp,FALSE,36083,Rensselaer
+3680885,West Sayville,West Sayville,NY,New York,cdp,FALSE,36103,Suffolk
+3680907,West Seneca,West Seneca,NY,New York,cdp,FALSE,36029,Erie
+3681127,Westvale,Westvale,NY,New York,cdp,FALSE,36067,Onondaga
+3681138,West Valley,West Valley,NY,New York,cdp,FALSE,36009,Cattaraugus
+3681292,West Winfield,West Winfield,NY,New York,village,TRUE,36043,Herkimer
+3681419,Wheatley Heights,Wheatley Heights,NY,New York,cdp,FALSE,36103,Suffolk
+3681622,Whitehall,Whitehall,NY,New York,village,TRUE,36115,Washington
+3681644,White Lake,White Lake,NY,New York,cdp,FALSE,36065,Oneida
+3681655,White Lake,White Lake,NY,New York,cdp,FALSE,36105,Sullivan
+3681677,White Plains,White Plains,NY,New York,city,TRUE,36119,Westchester
+3681710,Whitesboro,Whitesboro,NY,New York,village,TRUE,36065,Oneida
+3681831,Whitney Point,Whitney Point,NY,New York,village,TRUE,36007,Broome
+3682029,Williamson,Williamson,NY,New York,cdp,FALSE,36117,Wayne
+3682084,Williamsville,Williamsville,NY,New York,village,TRUE,36029,Erie
+3682117,Williston Park,Williston Park,NY,New York,village,TRUE,36059,Nassau
+3682260,Willsboro,Willsboro,NY,New York,cdp,FALSE,36031,Essex
+3682282,Willsboro Point,Willsboro Point,NY,New York,cdp,FALSE,36031,Essex
+3682304,Wilmington,Wilmington,NY,New York,cdp,FALSE,36031,Essex
+3682359,Wilson,Wilson,NY,New York,village,TRUE,36063,Niagara
+3682469,Windham,Windham,NY,New York,cdp,FALSE,36039,Greene
+3682524,Windsor,Windsor,NY,New York,village,TRUE,36007,Broome
+3682579,Wingdale,Wingdale,NY,New York,cdp,FALSE,36027,Dutchess
+3682612,Winthrop,Winthrop,NY,New York,cdp,FALSE,36089,St. Lawrence
+3682656,Witherbee,Witherbee,NY,New York,cdp,FALSE,36031,Essex
+3682678,Wolcott,Wolcott,NY,New York,village,TRUE,36117,Wayne
+3682733,Woodbourne,Woodbourne,NY,New York,cdp,FALSE,36105,Sullivan
+3682744,Woodbury,Woodbury,NY,New York,cdp,FALSE,36059,Nassau
+3682750,Woodbury,Woodbury,NY,New York,village,TRUE,36071,Orange
+3682942,Woodmere,Woodmere,NY,New York,cdp,FALSE,36059,Nassau
+3682953,Woodridge,Woodridge,NY,New York,village,TRUE,36105,Sullivan
+3682986,Woodsburgh,Woodsburgh,NY,New York,village,TRUE,36059,Nassau
+3683041,Woodstock,Woodstock,NY,New York,cdp,FALSE,36111,Ulster
+3683063,Woodsville,Woodsville,NY,New York,cdp,FALSE,36051,Livingston
+3683118,Worcester,Worcester,NY,New York,cdp,FALSE,36077,Otsego
+3683272,Wurtsboro,Wurtsboro,NY,New York,village,TRUE,36105,Sullivan
+3683283,Wurtsboro Hills,Wurtsboro Hills,NY,New York,cdp,FALSE,36105,Sullivan
+3683294,Wyandanch,Wyandanch,NY,New York,cdp,FALSE,36103,Suffolk
+3683349,Wynantskill,Wynantskill,NY,New York,cdp,FALSE,36083,Rensselaer
+3683371,Wyoming,Wyoming,NY,New York,village,TRUE,36121,Wyoming
+3683426,Yaphank,Yaphank,NY,New York,cdp,FALSE,36103,Suffolk
+3684000,Yonkers,Yonkers,NY,New York,city,TRUE,36119,Westchester
+3684011,York,York,NY,New York,cdp,FALSE,36051,Livingston
+3684044,Yorkshire,Yorkshire,NY,New York,cdp,FALSE,36009,Cattaraugus
+3684088,Yorktown Heights,Yorktown Heights,NY,New York,cdp,FALSE,36119,Westchester
+3684099,Yorkville,Yorkville,NY,New York,village,TRUE,36065,Oneida
+3684143,Youngstown,Youngstown,NY,New York,village,TRUE,36063,Niagara
+3684187,Zena,Zena,NY,New York,cdp,FALSE,36111,Ulster
+3600106211,Berne,Berne,NY,New York,township,FALSE,36001,Albany
+3600106354,Bethlehem,Bethlehem,NY,New York,township,FALSE,36001,Albany
+3600116694,Coeymans,Coeymans,NY,New York,township,FALSE,36001,Albany
+3600117343,Colonie,Colonie,NY,New York,township,FALSE,36001,Albany
+3600131104,Guilderland,Guilderland,NY,New York,township,FALSE,36001,Albany
+3600140002,Knox,Knox,NY,New York,township,FALSE,36001,Albany
+3600150672,New Scotland,New Scotland,NY,New York,township,FALSE,36001,Albany
+3600161181,Rensselaerville,Rensselaerville,NY,New York,township,FALSE,36001,Albany
+3600179851,Westerlo,Westerlo,NY,New York,township,FALSE,36001,Albany
+3600301209,Alfred,Alfred,NY,New York,township,FALSE,36003,Allegany
+3600301319,Allen,Allen,NY,New York,township,FALSE,36003,Allegany
+3600301429,Alma,Alma,NY,New York,township,FALSE,36003,Allegany
+3600301451,Almond,Almond,NY,New York,township,FALSE,36003,Allegany
+3600302011,Amity,Amity,NY,New York,township,FALSE,36003,Allegany
+3600302154,Andover,Andover,NY,New York,township,FALSE,36003,Allegany
+3600302187,Angelica,Angelica,NY,New York,township,FALSE,36003,Allegany
+3600305573,Belfast,Belfast,NY,New York,township,FALSE,36003,Allegany
+3600306717,Birdsall,Birdsall,NY,New York,township,FALSE,36003,Allegany
+3600307201,Bolivar,Bolivar,NY,New York,township,FALSE,36003,Allegany
+3600311253,Burns,Burns,NY,New York,township,FALSE,36003,Allegany
+3600312243,Caneadea,Caneadea,NY,New York,township,FALSE,36003,Allegany
+3600313475,Centerville,Centerville,NY,New York,township,FALSE,36003,Allegany
+3600315990,Clarksville,Clarksville,NY,New York,township,FALSE,36003,Allegany
+3600319367,Cuba,Cuba,NY,New York,township,FALSE,36003,Allegany
+3600327705,Friendship,Friendship,NY,New York,township,FALSE,36003,Allegany
+3600328563,Genesee,Genesee,NY,New York,township,FALSE,36003,Allegany
+3600329905,Granger,Granger,NY,New York,township,FALSE,36003,Allegany
+3600330994,Grove,Grove,NY,New York,township,FALSE,36003,Allegany
+3600336112,Hume,Hume,NY,New York,township,FALSE,36003,Allegany
+3600337297,Independence,Independence,NY,New York,township,FALSE,36003,Allegany
+3600350375,New Hudson,New Hudson,NY,New York,township,FALSE,36003,Allegany
+3600364166,Rushford,Rushford,NY,New York,township,FALSE,36003,Allegany
+3600365772,Scio,Scio,NY,New York,township,FALSE,36003,Allegany
+3600378201,Ward,Ward,NY,New York,township,FALSE,36003,Allegany
+3600379103,Wellsville,Wellsville,NY,New York,township,FALSE,36003,Allegany
+3600379202,West Almond,West Almond,NY,New York,township,FALSE,36003,Allegany
+3600382095,Willing,Willing,NY,New York,township,FALSE,36003,Allegany
+3600382623,Wirt,Wirt,NY,New York,township,FALSE,36003,Allegany
+3600704429,Barker,Barker,NY,New York,township,FALSE,36007,Broome
+3600706618,Binghamton,Binghamton,NY,New York,township,FALSE,36007,Broome
+3600715110,Chenango,Chenango,NY,New York,township,FALSE,36007,Broome
+3600717046,Colesville,Colesville,NY,New York,township,FALSE,36007,Broome
+3600717772,Conklin,Conklin,NY,New York,township,FALSE,36007,Broome
+3600720588,Dickinson,Dickinson,NY,New York,township,FALSE,36007,Broome
+3600725604,Fenton,Fenton,NY,New York,township,FALSE,36007,Broome
+3600739837,Kirkwood,Kirkwood,NY,New York,township,FALSE,36007,Broome
+3600742653,Lisle,Lisle,NY,New York,township,FALSE,36007,Broome
+3600744611,Maine,Maine,NY,New York,township,FALSE,36007,Broome
+3600749396,Nanticoke,Nanticoke,NY,New York,township,FALSE,36007,Broome
+3600765112,Sanford,Sanford,NY,New York,township,FALSE,36007,Broome
+3600775319,Triangle,Triangle,NY,New York,township,FALSE,36007,Broome
+3600776056,Union,Union,NY,New York,township,FALSE,36007,Broome
+3600777255,Vestal,Vestal,NY,New York,township,FALSE,36007,Broome
+3600782535,Windsor,Windsor,NY,New York,township,FALSE,36007,Broome
+3600901297,Allegany,Allegany,NY,New York,township,FALSE,36009,Cattaraugus
+3600902759,Ashford,Ashford,NY,New York,township,FALSE,36009,Cattaraugus
+3600912661,Carrollton,Carrollton,NY,New York,township,FALSE,36009,Cattaraugus
+3600916903,Coldspring,Coldspring,NY,New York,township,FALSE,36009,Cattaraugus
+3600917684,Conewango,Conewango,NY,New York,township,FALSE,36009,Cattaraugus
+3600919840,Dayton,Dayton,NY,New York,township,FALSE,36009,Cattaraugus
+3600922678,East Otto,East Otto,NY,New York,township,FALSE,36009,Cattaraugus
+3600924031,Ellicottville,Ellicottville,NY,New York,township,FALSE,36009,Cattaraugus
+3600925340,Farmersville,Farmersville,NY,New York,township,FALSE,36009,Cattaraugus
+3600927342,Franklinville,Franklinville,NY,New York,township,FALSE,36009,Cattaraugus
+3600927441,Freedom,Freedom,NY,New York,township,FALSE,36009,Cattaraugus
+3600930257,Great Valley,Great Valley,NY,New York,township,FALSE,36009,Cattaraugus
+3600934946,Hinsdale,Hinsdale,NY,New York,township,FALSE,36009,Cattaraugus
+3600936123,Humphrey,Humphrey,NY,New York,township,FALSE,36009,Cattaraugus
+3600937825,Ischua,Ischua,NY,New York,township,FALSE,36009,Cattaraugus
+3600941982,Leon,Leon,NY,New York,township,FALSE,36009,Cattaraugus
+3600942840,Little Valley,Little Valley,NY,New York,township,FALSE,36009,Cattaraugus
+3600943896,Lyndon,Lyndon,NY,New York,township,FALSE,36009,Cattaraugus
+3600944237,Machias,Machias,NY,New York,township,FALSE,36009,Cattaraugus
+3600945161,Mansfield,Mansfield,NY,New York,township,FALSE,36009,Cattaraugus
+3600949462,Napoli,Napoli,NY,New York,township,FALSE,36009,Cattaraugus
+3600949880,New Albion,New Albion,NY,New York,township,FALSE,36009,Cattaraugus
+3600954727,Olean,Olean,NY,New York,township,FALSE,36009,Cattaraugus
+3600955783,Otto,Otto,NY,New York,township,FALSE,36009,Cattaraugus
+3600957298,Perrysburg,Perrysburg,NY,New York,township,FALSE,36009,Cattaraugus
+3600957331,Persia,Persia,NY,New York,township,FALSE,36009,Cattaraugus
+3600959509,Portville,Portville,NY,New York,township,FALSE,36009,Cattaraugus
+3600960587,Randolph,Randolph,NY,New York,township,FALSE,36009,Cattaraugus
+3600960950,Red House,Red House,NY,New York,township,FALSE,36009,Cattaraugus
+3600964760,Salamanca,Salamanca,NY,New York,township,FALSE,36009,Cattaraugus
+3600969870,South Valley,South Valley,NY,New York,township,FALSE,36009,Cattaraugus
+3600984055,Yorkshire,Yorkshire,NY,New York,township,FALSE,36009,Cattaraugus
+3601103166,Aurelius,Aurelius,NY,New York,township,FALSE,36011,Cayuga
+3601110297,Brutus,Brutus,NY,New York,township,FALSE,36011,Cayuga
+3601112969,Cato,Cato,NY,New York,township,FALSE,36011,Cayuga
+3601117849,Conquest,Conquest,NY,New York,township,FALSE,36011,Cayuga
+3601126231,Fleming,Fleming,NY,New York,township,FALSE,36011,Cayuga
+3601128673,Genoa,Genoa,NY,New York,township,FALSE,36011,Cayuga
+3601137660,Ira,Ira,NY,New York,township,FALSE,36011,Cayuga
+3601141740,Ledyard,Ledyard,NY,New York,township,FALSE,36011,Cayuga
+3601143071,Locke,Locke,NY,New York,township,FALSE,36011,Cayuga
+3601146602,Mentz,Mentz,NY,New York,township,FALSE,36011,Cayuga
+3601148131,Montezuma,Montezuma,NY,New York,township,FALSE,36011,Cayuga
+3601148307,Moravia,Moravia,NY,New York,township,FALSE,36011,Cayuga
+3601151198,Niles,Niles,NY,New York,township,FALSE,36011,Cayuga
+3601155871,Owasco,Owasco,NY,New York,township,FALSE,36011,Cayuga
+3601165816,Scipio,Scipio,NY,New York,township,FALSE,36011,Cayuga
+3601166278,Sempronius,Sempronius,NY,New York,township,FALSE,36011,Cayuga
+3601166443,Sennett,Sennett,NY,New York,township,FALSE,36011,Cayuga
+3601170376,Springport,Springport,NY,New York,township,FALSE,36011,Cayuga
+3601171146,Sterling,Sterling,NY,New York,township,FALSE,36011,Cayuga
+3601172037,Summerhill,Summerhill,NY,New York,township,FALSE,36011,Cayuga
+3601173770,Throop,Throop,NY,New York,township,FALSE,36011,Cayuga
+3601177024,Venice,Venice,NY,New York,township,FALSE,36011,Cayuga
+3601177420,Victory,Victory,NY,New York,township,FALSE,36011,Cayuga
+3601302605,Arkwright,Arkwright,NY,New York,township,FALSE,36013,Chautauqua
+3601311451,Busti,Busti,NY,New York,township,FALSE,36013,Chautauqua
+3601312639,Carroll,Carroll,NY,New York,township,FALSE,36013,Chautauqua
+3601313860,Charlotte,Charlotte,NY,New York,township,FALSE,36013,Chautauqua
+3601314069,Chautauqua,Chautauqua,NY,New York,township,FALSE,36013,Chautauqua
+3601315198,Cherry Creek,Cherry Creek,NY,New York,township,FALSE,36013,Chautauqua
+3601316595,Clymer,Clymer,NY,New York,township,FALSE,36013,Chautauqua
+3601321116,Dunkirk,Dunkirk,NY,New York,township,FALSE,36013,Chautauqua
+3601323976,Ellery,Ellery,NY,New York,township,FALSE,36013,Chautauqua
+3601323998,Ellicott,Ellicott,NY,New York,township,FALSE,36013,Chautauqua
+3601324053,Ellington,Ellington,NY,New York,township,FALSE,36013,Chautauqua
+3601327606,French Creek,French Creek,NY,New York,township,FALSE,36013,Chautauqua
+3601328838,Gerry,Gerry,NY,New York,township,FALSE,36013,Chautauqua
+3601332050,Hanover,Hanover,NY,New York,township,FALSE,36013,Chautauqua
+3601332248,Harmony,Harmony,NY,New York,township,FALSE,36013,Chautauqua
+3601339507,Kiantone,Kiantone,NY,New York,township,FALSE,36013,Chautauqua
+3601347592,Mina,Mina,NY,New York,township,FALSE,36013,Chautauqua
+3601352155,North Harmony,North Harmony,NY,New York,township,FALSE,36013,Chautauqua
+3601358926,Poland,Poland,NY,New York,township,FALSE,36013,Chautauqua
+3601358981,Pomfret,Pomfret,NY,New York,township,FALSE,36013,Chautauqua
+3601359421,Portland,Portland,NY,New York,township,FALSE,36013,Chautauqua
+3601361885,Ripley,Ripley,NY,New York,township,FALSE,36013,Chautauqua
+3601366916,Sheridan,Sheridan,NY,New York,township,FALSE,36013,Chautauqua
+3601366960,Sherman,Sherman,NY,New York,township,FALSE,36013,Chautauqua
+3601371476,Stockton,Stockton,NY,New York,township,FALSE,36013,Chautauqua
+3601377530,Villenova,Villenova,NY,New York,township,FALSE,36013,Chautauqua
+3601379950,Westfield,Westfield,NY,New York,township,FALSE,36013,Chautauqua
+3601502781,Ashland,Ashland,NY,New York,township,FALSE,36015,Chemung
+3601504132,Baldwin,Baldwin,NY,New York,township,FALSE,36015,Chemung
+3601506475,Big Flats,Big Flats,NY,New York,township,FALSE,36015,Chemung
+3601512947,Catlin,Catlin,NY,New York,township,FALSE,36015,Chemung
+3601515077,Chemung,Chemung,NY,New York,township,FALSE,36015,Chemung
+3601524240,Elmira,Elmira,NY,New York,township,FALSE,36015,Chemung
+3601524636,Erin,Erin,NY,New York,township,FALSE,36015,Chemung
+3601535705,Horseheads,Horseheads,NY,New York,township,FALSE,36015,Chemung
+3601569617,Southport,Southport,NY,New York,township,FALSE,36015,Chemung
+3601576892,Van Etten,Van Etten,NY,New York,township,FALSE,36015,Chemung
+3601577310,Veteran,Veteran,NY,New York,township,FALSE,36015,Chemung
+3601700353,Afton,Afton,NY,New York,township,FALSE,36017,Chenango
+3601704044,Bainbridge,Bainbridge,NY,New York,township,FALSE,36017,Chenango
+3601717486,Columbus,Columbus,NY,New York,township,FALSE,36017,Chenango
+3601718619,Coventry,Coventry,NY,New York,township,FALSE,36017,Chenango
+3601728739,German,German,NY,New York,township,FALSE,36017,Chenango
+3601730422,Greene,Greene,NY,New York,township,FALSE,36017,Chenango
+3601731148,Guilford,Guilford,NY,New York,township,FALSE,36017,Chenango
+3601742411,Lincklaen,Lincklaen,NY,New York,township,FALSE,36017,Chenango
+3601744127,McDonough,McDonough,NY,New York,township,FALSE,36017,Chenango
+3601749957,New Berlin,New Berlin,NY,New York,township,FALSE,36017,Chenango
+3601753297,North Norwich,North Norwich,NY,New York,township,FALSE,36017,Chenango
+3601753990,Norwich,Norwich,NY,New York,township,FALSE,36017,Chenango
+3601755717,Otselic,Otselic,NY,New York,township,FALSE,36017,Chenango
+3601755959,Oxford,Oxford,NY,New York,township,FALSE,36017,Chenango
+3601757507,Pharsalia,Pharsalia,NY,New York,township,FALSE,36017,Chenango
+3601758288,Pitcher,Pitcher,NY,New York,township,FALSE,36017,Chenango
+3601758772,Plymouth,Plymouth,NY,New York,township,FALSE,36017,Chenango
+3601759817,Preston,Preston,NY,New York,township,FALSE,36017,Chenango
+3601766894,Sherburne,Sherburne,NY,New York,township,FALSE,36017,Chenango
+3601768055,Smithville,Smithville,NY,New York,township,FALSE,36017,Chenango
+3601768110,Smyrna,Smyrna,NY,New York,township,FALSE,36017,Chenango
+3601901583,Altona,Altona,NY,New York,township,FALSE,36019,Clinton
+3601903221,Au Sable,Au Sable,NY,New York,township,FALSE,36019,Clinton
+3601905485,Beekmantown,Beekmantown,NY,New York,township,FALSE,36019,Clinton
+3601906761,Black Brook,Black Brook,NY,New York,township,FALSE,36019,Clinton
+3601913750,Champlain,Champlain,NY,New York,township,FALSE,36019,Clinton
+3601914113,Chazy,Chazy,NY,New York,township,FALSE,36019,Clinton
+3601916397,Clinton,Clinton,NY,New York,township,FALSE,36019,Clinton
+3601919653,Dannemora,Dannemora,NY,New York,township,FALSE,36019,Clinton
+3601923921,Ellenburg,Ellenburg,NY,New York,township,FALSE,36019,Clinton
+3601948252,Mooers,Mooers,NY,New York,township,FALSE,36019,Clinton
+3601957375,Peru,Peru,NY,New York,township,FALSE,36019,Clinton
+3601958585,Plattsburgh,Plattsburgh,NY,New York,township,FALSE,36019,Clinton
+3601965211,Saranac,Saranac,NY,New York,township,FALSE,36019,Clinton
+3601965717,Schuyler Falls,Schuyler Falls,NY,New York,township,FALSE,36019,Clinton
+3602102099,Ancram,Ancram,NY,New York,township,FALSE,36021,Columbia
+3602103287,Austerlitz,Austerlitz,NY,New York,township,FALSE,36021,Columbia
+3602112056,Canaan,Canaan,NY,New York,township,FALSE,36021,Columbia
+3602114014,Chatham,Chatham,NY,New York,township,FALSE,36021,Columbia
+3602116045,Claverack,Claverack,NY,New York,township,FALSE,36021,Columbia
+3602116177,Clermont,Clermont,NY,New York,township,FALSE,36021,Columbia
+3602118102,Copake,Copake,NY,New York,township,FALSE,36021,Columbia
+3602128068,Gallatin,Gallatin,NY,New York,township,FALSE,36021,Columbia
+3602128772,Germantown,Germantown,NY,New York,township,FALSE,36021,Columbia
+3602128871,Ghent,Ghent,NY,New York,township,FALSE,36021,Columbia
+3602130565,Greenport,Greenport,NY,New York,township,FALSE,36021,Columbia
+3602134748,Hillsdale,Hillsdale,NY,New York,township,FALSE,36021,Columbia
+3602139573,Kinderhook,Kinderhook,NY,New York,township,FALSE,36021,Columbia
+3602142917,Livingston,Livingston,NY,New York,township,FALSE,36021,Columbia
+3602150452,New Lebanon,New Lebanon,NY,New York,township,FALSE,36021,Columbia
+3602171443,Stockport,Stockport,NY,New York,township,FALSE,36021,Columbia
+3602171850,Stuyvesant,Stuyvesant,NY,New York,township,FALSE,36021,Columbia
+3602173077,Taghkanic,Taghkanic,NY,New York,township,FALSE,36021,Columbia
+3602315748,Cincinnatus,Cincinnatus,NY,New York,township,FALSE,36023,Cortland
+3602318421,Cortlandville,Cortlandville,NY,New York,township,FALSE,36023,Cortland
+3602319499,Cuyler,Cuyler,NY,New York,township,FALSE,36023,Cortland
+3602327496,Freetown,Freetown,NY,New York,township,FALSE,36023,Cortland
+3602332160,Harford,Harford,NY,New York,township,FALSE,36023,Cortland
+3602335287,Homer,Homer,NY,New York,township,FALSE,36023,Cortland
+3602341300,Lapeer,Lapeer,NY,New York,township,FALSE,36023,Cortland
+3602345403,Marathon,Marathon,NY,New York,township,FALSE,36023,Cortland
+3602359773,Preble,Preble,NY,New York,township,FALSE,36023,Cortland
+3602365915,Scott,Scott,NY,New York,township,FALSE,36023,Cortland
+3602368264,Solon,Solon,NY,New York,township,FALSE,36023,Cortland
+3602373220,Taylor,Taylor,NY,New York,township,FALSE,36023,Cortland
+3602375550,Truxton,Truxton,NY,New York,township,FALSE,36023,Cortland
+3602377596,Virgil,Virgil,NY,New York,township,FALSE,36023,Cortland
+3602381963,Willet,Willet,NY,New York,township,FALSE,36023,Cortland
+3602502132,Andes,Andes,NY,New York,township,FALSE,36025,Delaware
+3602507597,Bovina,Bovina,NY,New York,township,FALSE,36025,Delaware
+3602516793,Colchester,Colchester,NY,New York,township,FALSE,36025,Delaware
+3602519763,Davenport,Davenport,NY,New York,township,FALSE,36025,Delaware
+3602520137,Delhi,Delhi,NY,New York,township,FALSE,36025,Delaware
+3602520357,Deposit,Deposit,NY,New York,township,FALSE,36025,Delaware
+3602527232,Franklin,Franklin,NY,New York,township,FALSE,36025,Delaware
+3602531698,Hamden,Hamden,NY,New York,township,FALSE,36025,Delaware
+3602531951,Hancock,Hancock,NY,New York,township,FALSE,36025,Delaware
+3602532281,Harpersfield,Harpersfield,NY,New York,township,FALSE,36025,Delaware
+3602540068,Kortright,Kortright,NY,New York,township,FALSE,36025,Delaware
+3602545964,Masonville,Masonville,NY,New York,township,FALSE,36025,Delaware
+3602546624,Meredith,Meredith,NY,New York,township,FALSE,36025,Delaware
+3602547031,Middletown,Middletown,NY,New York,township,FALSE,36025,Delaware
+3602564001,Roxbury,Roxbury,NY,New York,township,FALSE,36025,Delaware
+3602567345,Sidney,Sidney,NY,New York,township,FALSE,36025,Delaware
+3602570629,Stamford,Stamford,NY,New York,township,FALSE,36025,Delaware
+3602574111,Tompkins,Tompkins,NY,New York,township,FALSE,36025,Delaware
+3602578047,Walton,Walton,NY,New York,township,FALSE,36025,Delaware
+3602701693,Amenia,Amenia,NY,New York,township,FALSE,36027,Dutchess
+3602705452,Beekman,Beekman,NY,New York,township,FALSE,36027,Dutchess
+3602716408,Clinton,Clinton,NY,New York,township,FALSE,36027,Dutchess
+3602720819,Dover,Dover,NY,New York,township,FALSE,36027,Dutchess
+3602721996,East Fishkill,East Fishkill,NY,New York,township,FALSE,36027,Dutchess
+3602725978,Fishkill,Fishkill,NY,New York,township,FALSE,36027,Dutchess
+3602737209,Hyde Park,Hyde Park,NY,New York,township,FALSE,36027,Dutchess
+3602740299,LaGrange,LaGrange,NY,New York,township,FALSE,36027,Dutchess
+3602747207,Milan,Milan,NY,New York,township,FALSE,36027,Dutchess
+3602751891,North East,North East,NY,New York,township,FALSE,36027,Dutchess
+3602756825,Pawling,Pawling,NY,New York,township,FALSE,36027,Dutchess
+3602758156,Pine Plains,Pine Plains,NY,New York,township,FALSE,36027,Dutchess
+3602758695,Pleasant Valley,Pleasant Valley,NY,New York,township,FALSE,36027,Dutchess
+3602759652,Poughkeepsie,Poughkeepsie,NY,New York,township,FALSE,36027,Dutchess
+3602760905,Red Hook,Red Hook,NY,New York,township,FALSE,36027,Dutchess
+3602761357,Rhinebeck,Rhinebeck,NY,New York,township,FALSE,36027,Dutchess
+3602770662,Stanford,Stanford,NY,New York,township,FALSE,36027,Dutchess
+3602776166,Union Vale,Union Vale,NY,New York,township,FALSE,36027,Dutchess
+3602778157,Wappinger,Wappinger,NY,New York,township,FALSE,36027,Dutchess
+3602778388,Washington,Washington,NY,New York,township,FALSE,36027,Dutchess
+3602901099,Alden,Alden,NY,New York,township,FALSE,36029,Erie
+3602902000,Amherst,Amherst,NY,New York,township,FALSE,36029,Erie
+3602903199,Aurora,Aurora,NY,New York,township,FALSE,36029,Erie
+3602907454,Boston,Boston,NY,New York,township,FALSE,36029,Erie
+3602907894,Brant,Brant,NY,New York,township,FALSE,36029,Erie
+3602915011,Cheektowaga,Cheektowaga,NY,New York,township,FALSE,36029,Erie
+3602915825,Clarence,Clarence,NY,New York,township,FALSE,36029,Erie
+3602916870,Colden,Colden,NY,New York,township,FALSE,36029,Erie
+3602917200,Collins,Collins,NY,New York,township,FALSE,36029,Erie
+3602917585,Concord,Concord,NY,New York,township,FALSE,36029,Erie
+3602923415,Eden,Eden,NY,New York,township,FALSE,36029,Erie
+3602924130,Elma,Elma,NY,New York,township,FALSE,36029,Erie
+3602924801,Evans,Evans,NY,New York,township,FALSE,36029,Erie
+3602929828,Grand Island,Grand Island,NY,New York,township,FALSE,36029,Erie
+3602931654,Hamburg,Hamburg,NY,New York,township,FALSE,36029,Erie
+3602935122,Holland,Holland,NY,New York,township,FALSE,36029,Erie
+3602941146,Lancaster,Lancaster,NY,New York,township,FALSE,36029,Erie
+3602945601,Marilla,Marilla,NY,New York,township,FALSE,36029,Erie
+3602950716,Newstead,Newstead,NY,New York,township,FALSE,36029,Erie
+3602951803,North Collins,North Collins,NY,New York,township,FALSE,36029,Erie
+3602955277,Orchard Park,Orchard Park,NY,New York,township,FALSE,36029,Erie
+3602965277,Sardinia,Sardinia,NY,New York,township,FALSE,36029,Erie
+3602975000,Tonawanda,Tonawanda,NY,New York,township,FALSE,36029,Erie
+3602977871,Wales,Wales,NY,New York,township,FALSE,36029,Erie
+3602980918,West Seneca,West Seneca,NY,New York,township,FALSE,36029,Erie
+3603115330,Chesterfield,Chesterfield,NY,New York,township,FALSE,36031,Essex
+3603119246,Crown Point,Crown Point,NY,New York,township,FALSE,36031,Essex
+3603123833,Elizabethtown,Elizabethtown,NY,New York,township,FALSE,36031,Essex
+3603124768,Essex,Essex,NY,New York,township,FALSE,36031,Essex
+3603138396,Jay,Jay,NY,New York,township,FALSE,36031,Essex
+3603139067,Keene,Keene,NY,New York,township,FALSE,36031,Essex
+3603142114,Lewis,Lewis,NY,New York,township,FALSE,36031,Essex
+3603147669,Minerva,Minerva,NY,New York,township,FALSE,36031,Essex
+3603148428,Moriah,Moriah,NY,New York,township,FALSE,36031,Essex
+3603150144,Newcomb,Newcomb,NY,New York,township,FALSE,36031,Essex
+3603151935,North Elba,North Elba,NY,New York,township,FALSE,36031,Essex
+3603153077,North Hudson,North Hudson,NY,New York,township,FALSE,36031,Essex
+3603164529,St. Armand,St. Armand,NY,New York,township,FALSE,36031,Essex
+3603165629,Schroon,Schroon,NY,New York,township,FALSE,36031,Essex
+3603173891,Ticonderoga,Ticonderoga,NY,New York,township,FALSE,36031,Essex
+3603180775,Westport,Westport,NY,New York,township,FALSE,36031,Essex
+3603182271,Willsboro,Willsboro,NY,New York,township,FALSE,36031,Essex
+3603182315,Wilmington,Wilmington,NY,New York,township,FALSE,36031,Essex
+3603304319,Bangor,Bangor,NY,New York,township,FALSE,36033,Franklin
+3603305716,Bellmont,Bellmont,NY,New York,township,FALSE,36033,Franklin
+3603307278,Bombay,Bombay,NY,New York,township,FALSE,36033,Franklin
+3603307839,Brandon,Brandon,NY,New York,township,FALSE,36033,Franklin
+3603308213,Brighton,Brighton,NY,New York,township,FALSE,36033,Franklin
+3603311165,Burke,Burke,NY,New York,township,FALSE,36033,Franklin
+3603313992,Chateaugay,Chateaugay,NY,New York,township,FALSE,36033,Franklin
+3603317871,Constable,Constable,NY,New York,township,FALSE,36033,Franklin
+3603320610,Dickinson,Dickinson,NY,New York,township,FALSE,36033,Franklin
+3603320973,Duane,Duane,NY,New York,township,FALSE,36033,Franklin
+3603326737,Fort Covington,Fort Covington,NY,New York,township,FALSE,36033,Franklin
+3603327243,Franklin,Franklin,NY,New York,township,FALSE,36033,Franklin
+3603332314,Harrietstown,Harrietstown,NY,New York,township,FALSE,36033,Franklin
+3603344721,Malone,Malone,NY,New York,township,FALSE,36033,Franklin
+3603347933,Moira,Moira,NY,New York,township,FALSE,36033,Franklin
+3603365178,Santa Clara,Santa Clara,NY,New York,township,FALSE,36033,Franklin
+3603375676,Tupper Lake,Tupper Lake,NY,New York,township,FALSE,36033,Franklin
+3603378795,Waverly,Waverly,NY,New York,township,FALSE,36033,Franklin
+3603381215,Westville,Westville,NY,New York,township,FALSE,36033,Franklin
+3603506882,Bleecker,Bleecker,NY,New York,township,FALSE,36035,Fulton
+3603508433,Broadalbin,Broadalbin,NY,New York,township,FALSE,36035,Fulton
+3603512573,Caroga,Caroga,NY,New York,township,FALSE,36035,Fulton
+3603524603,Ephratah,Ephratah,NY,New York,township,FALSE,36035,Fulton
+3603538792,Johnstown,Johnstown,NY,New York,township,FALSE,36035,Fulton
+3603546217,Mayfield,Mayfield,NY,New York,township,FALSE,36035,Fulton
+3603551407,Northampton,Northampton,NY,New York,township,FALSE,36035,Fulton
+3603555101,Oppenheim,Oppenheim,NY,New York,township,FALSE,36035,Fulton
+3603557353,Perth,Perth,NY,New York,township,FALSE,36035,Fulton
+3603571784,Stratford,Stratford,NY,New York,township,FALSE,36035,Fulton
+3603700474,Alabama,Alabama,NY,New York,township,FALSE,36037,Genesee
+3603701165,Alexander,Alexander,NY,New York,township,FALSE,36037,Genesee
+3603704726,Batavia,Batavia,NY,New York,township,FALSE,36037,Genesee
+3603706057,Bergen,Bergen,NY,New York,township,FALSE,36037,Genesee
+3603706266,Bethany,Bethany,NY,New York,township,FALSE,36037,Genesee
+3603711572,Byron,Byron,NY,New York,township,FALSE,36037,Genesee
+3603719719,Darien,Darien,NY,New York,township,FALSE,36037,Genesee
+3603723756,Elba,Elba,NY,New York,township,FALSE,36037,Genesee
+3603742037,Le Roy,Le Roy,NY,New York,township,FALSE,36037,Genesee
+3603754166,Oakfield,Oakfield,NY,New York,township,FALSE,36037,Genesee
+3603756792,Pavilion,Pavilion,NY,New York,township,FALSE,36037,Genesee
+3603757078,Pembroke,Pembroke,NY,New York,township,FALSE,36037,Genesee
+3603770607,Stafford,Stafford,NY,New York,township,FALSE,36037,Genesee
+3603902803,Ashland,Ashland,NY,New York,township,FALSE,36039,Greene
+3603902913,Athens,Athens,NY,New York,township,FALSE,36039,Greene
+3603911649,Cairo,Cairo,NY,New York,township,FALSE,36039,Greene
+3603913013,Catskill,Catskill,NY,New York,township,FALSE,36039,Greene
+3603918729,Coxsackie,Coxsackie,NY,New York,township,FALSE,36039,Greene
+3603921204,Durham,Durham,NY,New York,township,FALSE,36039,Greene
+3603930620,Greenville,Greenville,NY,New York,township,FALSE,36039,Greene
+3603931379,Halcott,Halcott,NY,New York,township,FALSE,36039,Greene
+3603936178,Hunter,Hunter,NY,New York,township,FALSE,36039,Greene
+3603938638,Jewett,Jewett,NY,New York,township,FALSE,36039,Greene
+3603942202,Lexington,Lexington,NY,New York,township,FALSE,36039,Greene
+3603949935,New Baltimore,New Baltimore,NY,New York,township,FALSE,36039,Greene
+3603959751,Prattsville,Prattsville,NY,New York,township,FALSE,36039,Greene
+3603982480,Windham,Windham,NY,New York,township,FALSE,36039,Greene
+3604102572,Arietta,Arietta,NY,New York,township,FALSE,36041,Hamilton
+3604105958,Benson,Benson,NY,New York,township,FALSE,36041,Hamilton
+3604135496,Hope,Hope,NY,New York,township,FALSE,36041,Hamilton
+3604137374,Indian Lake,Indian Lake,NY,New York,township,FALSE,36041,Hamilton
+3604137495,Inlet,Inlet,NY,New York,township,FALSE,36041,Hamilton
+3604140794,Lake Pleasant,Lake Pleasant,NY,New York,township,FALSE,36041,Hamilton
+3604143412,Long Lake,Long Lake,NY,New York,township,FALSE,36041,Hamilton
+3604148340,Morehouse,Morehouse,NY,New York,township,FALSE,36041,Hamilton
+3604179059,Wells,Wells,NY,New York,township,FALSE,36041,Hamilton
+3604317431,Columbia,Columbia,NY,New York,township,FALSE,36043,Herkimer
+3604319686,Danube,Danube,NY,New York,township,FALSE,36043,Herkimer
+3604324933,Fairfield,Fairfield,NY,New York,township,FALSE,36043,Herkimer
+3604327199,Frankfort,Frankfort,NY,New York,township,FALSE,36043,Herkimer
+3604328750,German Flatts,German Flatts,NY,New York,township,FALSE,36043,Herkimer
+3604334132,Herkimer,Herkimer,NY,New York,township,FALSE,36043,Herkimer
+3604342664,Litchfield,Litchfield,NY,New York,township,FALSE,36043,Herkimer
+3604342752,Little Falls,Little Falls,NY,New York,township,FALSE,36043,Herkimer
+3604344974,Manheim,Manheim,NY,New York,township,FALSE,36043,Herkimer
+3604350584,Newport,Newport,NY,New York,township,FALSE,36043,Herkimer
+3604353968,Norway,Norway,NY,New York,township,FALSE,36043,Herkimer
+3604354507,Ohio,Ohio,NY,New York,township,FALSE,36043,Herkimer
+3604364254,Russia,Russia,NY,New York,township,FALSE,36043,Herkimer
+3604364837,Salisbury,Salisbury,NY,New York,township,FALSE,36043,Herkimer
+3604365695,Schuyler,Schuyler,NY,New York,township,FALSE,36043,Herkimer
+3604370794,Stark,Stark,NY,New York,township,FALSE,36043,Herkimer
+3604378278,Warren,Warren,NY,New York,township,FALSE,36043,Herkimer
+3604378927,Webb,Webb,NY,New York,township,FALSE,36043,Herkimer
+3604382568,Winfield,Winfield,NY,New York,township,FALSE,36043,Herkimer
+3604500210,Adams,Adams,NY,New York,township,FALSE,36045,Jefferson
+3604501176,Alexandria,Alexandria,NY,New York,township,FALSE,36045,Jefferson
+3604502297,Antwerp,Antwerp,NY,New York,township,FALSE,36045,Jefferson
+3604510242,Brownville,Brownville,NY,New York,township,FALSE,36045,Jefferson
+3604512364,Cape Vincent,Cape Vincent,NY,New York,township,FALSE,36045,Jefferson
+3604513717,Champion,Champion,NY,New York,township,FALSE,36045,Jefferson
+3604516100,Clayton,Clayton,NY,New York,township,FALSE,36045,Jefferson
+3604524086,Ellisburg,Ellisburg,NY,New York,township,FALSE,36045,Jefferson
+3604534055,Henderson,Henderson,NY,New York,township,FALSE,36045,Jefferson
+3604535782,Hounsfield,Hounsfield,NY,New York,township,FALSE,36045,Jefferson
+3604542015,Le Ray,Le Ray,NY,New York,township,FALSE,36045,Jefferson
+3604543544,Lorraine,Lorraine,NY,New York,township,FALSE,36045,Jefferson
+3604543863,Lyme,Lyme,NY,New York,township,FALSE,36045,Jefferson
+3604555398,Orleans,Orleans,NY,New York,township,FALSE,36045,Jefferson
+3604556209,Pamelia,Pamelia,NY,New York,township,FALSE,36045,Jefferson
+3604557562,Philadelphia,Philadelphia,NY,New York,township,FALSE,36045,Jefferson
+3604563341,Rodman,Rodman,NY,New York,township,FALSE,36045,Jefferson
+3604564265,Rutland,Rutland,NY,New York,township,FALSE,36045,Jefferson
+3604573528,Theresa,Theresa,NY,New York,township,FALSE,36045,Jefferson
+3604578619,Watertown,Watertown,NY,New York,township,FALSE,36045,Jefferson
+3604582348,Wilna,Wilna,NY,New York,township,FALSE,36045,Jefferson
+3604583162,Worth,Worth,NY,New York,township,FALSE,36045,Jefferson
+3604919081,Croghan,Croghan,NY,New York,township,FALSE,36049,Lewis
+3604920214,Denmark,Denmark,NY,New York,township,FALSE,36049,Lewis
+3604920555,Diana,Diana,NY,New York,township,FALSE,36049,Lewis
+3604930796,Greig,Greig,NY,New York,township,FALSE,36049,Lewis
+3604932358,Harrisburg,Harrisburg,NY,New York,township,FALSE,36049,Lewis
+3604942125,Lewis,Lewis,NY,New York,township,FALSE,36049,Lewis
+3604942213,Leyden,Leyden,NY,New York,township,FALSE,36049,Lewis
+3604943731,Lowville,Lowville,NY,New York,township,FALSE,36049,Lewis
+3604943995,Lyonsdale,Lyonsdale,NY,New York,township,FALSE,36049,Lewis
+3604945854,Martinsburg,Martinsburg,NY,New York,township,FALSE,36049,Lewis
+3604948032,Montague,Montague,NY,New York,township,FALSE,36049,Lewis
+3604950001,New Bremen,New Bremen,NY,New York,township,FALSE,36049,Lewis
+3604955497,Osceola,Osceola,NY,New York,township,FALSE,36049,Lewis
+3604957925,Pinckney,Pinckney,NY,New York,township,FALSE,36049,Lewis
+3604975693,Turin,Turin,NY,New York,township,FALSE,36049,Lewis
+3604978729,Watson,Watson,NY,New York,township,FALSE,36049,Lewis
+3604981094,West Turin,West Turin,NY,New York,township,FALSE,36049,Lewis
+3605103364,Avon,Avon,NY,New York,township,FALSE,36051,Livingston
+3605111715,Caledonia,Caledonia,NY,New York,township,FALSE,36051,Livingston
+3605117618,Conesus,Conesus,NY,New York,township,FALSE,36051,Livingston
+3605128629,Geneseo,Geneseo,NY,New York,township,FALSE,36051,Livingston
+3605131016,Groveland,Groveland,NY,New York,township,FALSE,36051,Livingston
+3605141883,Leicester,Leicester,NY,New York,township,FALSE,36051,Livingston
+3605142334,Lima,Lima,NY,New York,township,FALSE,36051,Livingston
+3605142961,Livonia,Livonia,NY,New York,township,FALSE,36051,Livingston
+3605148956,Mount Morris,Mount Morris,NY,New York,township,FALSE,36051,Livingston
+3605151869,North Dansville,North Dansville,NY,New York,township,FALSE,36051,Livingston
+3605154089,Nunda,Nunda,NY,New York,township,FALSE,36051,Livingston
+3605155508,Ossian,Ossian,NY,New York,township,FALSE,36051,Livingston
+3605159179,Portage,Portage,NY,New York,township,FALSE,36051,Livingston
+3605170101,Sparta,Sparta,NY,New York,township,FALSE,36051,Livingston
+3605170475,Springwater,Springwater,NY,New York,township,FALSE,36051,Livingston
+3605181006,West Sparta,West Sparta,NY,New York,township,FALSE,36051,Livingston
+3605184022,York,York,NY,New York,township,FALSE,36051,Livingston
+3605308587,Brookfield,Brookfield,NY,New York,township,FALSE,36053,Madison
+3605313156,Cazenovia,Cazenovia,NY,New York,township,FALSE,36053,Madison
+3605320401,DeRuyter,DeRuyter,NY,New York,township,FALSE,36053,Madison
+3605323305,Eaton,Eaton,NY,New York,township,FALSE,36053,Madison
+3605325593,Fenner,Fenner,NY,New York,township,FALSE,36053,Madison
+3605328695,Georgetown,Georgetown,NY,New York,township,FALSE,36053,Madison
+3605331720,Hamilton,Hamilton,NY,New York,township,FALSE,36053,Madison
+3605341674,Lebanon,Lebanon,NY,New York,township,FALSE,36053,Madison
+3605341905,Lenox,Lenox,NY,New York,township,FALSE,36053,Madison
+3605342422,Lincoln,Lincoln,NY,New York,township,FALSE,36053,Madison
+3605344435,Madison,Madison,NY,New York,township,FALSE,36053,Madison
+3605349770,Nelson,Nelson,NY,New York,township,FALSE,36053,Madison
+3605367785,Smithfield,Smithfield,NY,New York,township,FALSE,36053,Madison
+3605371399,Stockbridge,Stockbridge,NY,New York,township,FALSE,36053,Madison
+3605371993,Sullivan,Sullivan,NY,New York,township,FALSE,36053,Madison
+3605508246,Brighton,Brighton,NY,New York,township,FALSE,36055,Monroe
+3605515462,Chili,Chili,NY,New York,township,FALSE,36055,Monroe
+3605515957,Clarkson,Clarkson,NY,New York,township,FALSE,36055,Monroe
+3605528442,Gates,Gates,NY,New York,township,FALSE,36055,Monroe
+3605530290,Greece,Greece,NY,New York,township,FALSE,36055,Monroe
+3605531797,Hamlin,Hamlin,NY,New York,township,FALSE,36055,Monroe
+3605534099,Henrietta,Henrietta,NY,New York,township,FALSE,36055,Monroe
+3605537726,Irondequoit,Irondequoit,NY,New York,township,FALSE,36055,Monroe
+3605546558,Mendon,Mendon,NY,New York,township,FALSE,36055,Monroe
+3605554474,Ogden,Ogden,NY,New York,township,FALSE,36055,Monroe
+3605556561,Parma,Parma,NY,New York,township,FALSE,36055,Monroe
+3605557144,Penfield,Penfield,NY,New York,township,FALSE,36055,Monroe
+3605557221,Perinton,Perinton,NY,New York,township,FALSE,36055,Monroe
+3605558365,Pittsford,Pittsford,NY,New York,township,FALSE,36055,Monroe
+3605561808,Riga,Riga,NY,New York,township,FALSE,36055,Monroe
+3605564144,Rush,Rush,NY,New York,township,FALSE,36055,Monroe
+3605572455,Sweden,Sweden,NY,New York,township,FALSE,36055,Monroe
+3605578971,Webster,Webster,NY,New York,township,FALSE,36055,Monroe
+3605581402,Wheatland,Wheatland,NY,New York,township,FALSE,36055,Monroe
+3605702077,Amsterdam,Amsterdam,NY,New York,township,FALSE,36057,Montgomery
+3605712122,Canajoharie,Canajoharie,NY,New York,township,FALSE,36057,Montgomery
+3605713816,Charleston,Charleston,NY,New York,township,FALSE,36057,Montgomery
+3605726308,Florida,Florida,NY,New York,township,FALSE,36057,Montgomery
+3605729047,Glen,Glen,NY,New York,township,FALSE,36057,Montgomery
+3605747614,Minden,Minden,NY,New York,township,FALSE,36057,Montgomery
+3605747834,Mohawk,Mohawk,NY,New York,township,FALSE,36057,Montgomery
+3605756099,Palatine,Palatine,NY,New York,township,FALSE,36057,Montgomery
+3605763561,Root,Root,NY,New York,township,FALSE,36057,Montgomery
+3605764650,St. Johnsville,St. Johnsville,NY,New York,township,FALSE,36057,Montgomery
+3605934000,Hempstead,Hempstead,NY,New York,township,FALSE,36059,Nassau
+3605953000,North Hempstead,North Hempstead,NY,New York,township,FALSE,36059,Nassau
+3605956000,Oyster Bay,Oyster Bay,NY,New York,township,FALSE,36059,Nassau
+3606311803,Cambria,Cambria,NY,New York,township,FALSE,36063,Niagara
+3606332490,Hartland,Hartland,NY,New York,township,FALSE,36063,Niagara
+3606342158,Lewiston,Lewiston,NY,New York,township,FALSE,36063,Niagara
+3606343093,Lockport,Lockport,NY,New York,township,FALSE,36063,Niagara
+3606350232,Newfane,Newfane,NY,New York,township,FALSE,36063,Niagara
+3606351033,Niagara,Niagara,NY,New York,township,FALSE,36063,Niagara
+3606357111,Pendleton,Pendleton,NY,New York,township,FALSE,36063,Niagara
+3606359267,Porter,Porter,NY,New York,township,FALSE,36063,Niagara
+3606364034,Royalton,Royalton,NY,New York,township,FALSE,36063,Niagara
+3606368330,Somerset,Somerset,NY,New York,township,FALSE,36063,Niagara
+3606381380,Wheatfield,Wheatfield,NY,New York,township,FALSE,36063,Niagara
+3606382370,Wilson,Wilson,NY,New York,township,FALSE,36063,Niagara
+3606502253,Annsville,Annsville,NY,New York,township,FALSE,36065,Oneida
+3606503155,Augusta,Augusta,NY,New York,township,FALSE,36065,Oneida
+3606503309,Ava,Ava,NY,New York,township,FALSE,36065,Oneida
+3606507366,Boonville,Boonville,NY,New York,township,FALSE,36065,Oneida
+3606508180,Bridgewater,Bridgewater,NY,New York,township,FALSE,36065,Oneida
+3606511858,Camden,Camden,NY,New York,township,FALSE,36065,Oneida
+3606519928,Deerfield,Deerfield,NY,New York,township,FALSE,36065,Oneida
+3606526297,Florence,Florence,NY,New York,township,FALSE,36065,Oneida
+3606526385,Floyd,Floyd,NY,New York,township,FALSE,36065,Oneida
+3606526627,Forestport,Forestport,NY,New York,township,FALSE,36065,Oneida
+3606539804,Kirkland,Kirkland,NY,New York,township,FALSE,36065,Oneida
+3606541762,Lee,Lee,NY,New York,township,FALSE,36065,Oneida
+3606545535,Marcy,Marcy,NY,New York,township,FALSE,36065,Oneida
+3606545755,Marshall,Marshall,NY,New York,township,FALSE,36065,Oneida
+3606550309,New Hartford,New Hartford,NY,New York,township,FALSE,36065,Oneida
+3606556330,Paris,Paris,NY,New York,township,FALSE,36065,Oneida
+3606561126,Remsen,Remsen,NY,New York,township,FALSE,36065,Oneida
+3606565134,Sangerfield,Sangerfield,NY,New York,township,FALSE,36065,Oneida
+3606571212,Steuben,Steuben,NY,New York,township,FALSE,36065,Oneida
+3606575280,Trenton,Trenton,NY,New York,township,FALSE,36065,Oneida
+3606577123,Vernon,Vernon,NY,New York,township,FALSE,36065,Oneida
+3606577178,Verona,Verona,NY,New York,township,FALSE,36065,Oneida
+3606577486,Vienna,Vienna,NY,New York,township,FALSE,36065,Oneida
+3606579862,Western,Western,NY,New York,township,FALSE,36065,Oneida
+3606580533,Westmoreland,Westmoreland,NY,New York,township,FALSE,36065,Oneida
+3606581754,Whitestown,Whitestown,NY,New York,township,FALSE,36065,Oneida
+3606711913,Camillus,Camillus,NY,New York,township,FALSE,36067,Onondaga
+3606715704,Cicero,Cicero,NY,New York,township,FALSE,36067,Onondaga
+3606716067,Clay,Clay,NY,New York,township,FALSE,36067,Onondaga
+3606720478,De Witt,De Witt,NY,New York,township,FALSE,36067,Onondaga
+3606723800,Elbridge,Elbridge,NY,New York,township,FALSE,36067,Onondaga
+3606724878,Fabius,Fabius,NY,New York,township,FALSE,36067,Onondaga
+3606728519,Geddes,Geddes,NY,New York,township,FALSE,36067,Onondaga
+3606740266,LaFayette,LaFayette,NY,New York,township,FALSE,36067,Onondaga
+3606744039,Lysander,Lysander,NY,New York,township,FALSE,36067,Onondaga
+3606745029,Manlius,Manlius,NY,New York,township,FALSE,36067,Onondaga
+3606745491,Marcellus,Marcellus,NY,New York,township,FALSE,36067,Onondaga
+3606754958,Onondaga,Onondaga,NY,New York,township,FALSE,36067,Onondaga
+3606755651,Otisco,Otisco,NY,New York,township,FALSE,36067,Onondaga
+3606759036,Pompey,Pompey,NY,New York,township,FALSE,36067,Onondaga
+3606764815,Salina,Salina,NY,New York,township,FALSE,36067,Onondaga
+3606767521,Skaneateles,Skaneateles,NY,New York,township,FALSE,36067,Onondaga
+3606770057,Spafford,Spafford,NY,New York,township,FALSE,36067,Onondaga
+3606775638,Tully,Tully,NY,New York,township,FALSE,36067,Onondaga
+3606776760,Van Buren,Van Buren,NY,New York,township,FALSE,36067,Onondaga
+3606908378,Bristol,Bristol,NY,New York,township,FALSE,36069,Ontario
+3606912100,Canadice,Canadice,NY,New York,township,FALSE,36069,Ontario
+3606912155,Canandaigua,Canandaigua,NY,New York,township,FALSE,36069,Ontario
+3606921699,East Bloomfield,East Bloomfield,NY,New York,township,FALSE,36069,Ontario
+3606925406,Farmington,Farmington,NY,New York,township,FALSE,36069,Ontario
+3606928651,Geneva,Geneva,NY,New York,township,FALSE,36069,Ontario
+3606929531,Gorham,Gorham,NY,New York,township,FALSE,36069,Ontario
+3606935551,Hopewell,Hopewell,NY,New York,township,FALSE,36069,Ontario
+3606944864,Manchester,Manchester,NY,New York,township,FALSE,36069,Ontario
+3606949440,Naples,Naples,NY,New York,township,FALSE,36069,Ontario
+3606957529,Phelps,Phelps,NY,New York,township,FALSE,36069,Ontario
+3606961544,Richmond,Richmond,NY,New York,township,FALSE,36069,Ontario
+3606966289,Seneca,Seneca,NY,New York,township,FALSE,36069,Ontario
+3606968660,South Bristol,South Bristol,NY,New York,township,FALSE,36069,Ontario
+3606977387,Victor,Victor,NY,New York,township,FALSE,36069,Ontario
+3606979356,West Bloomfield,West Bloomfield,NY,New York,township,FALSE,36069,Ontario
+3607107003,Blooming Grove,Blooming Grove,NY,New York,township,FALSE,36071,Orange
+3607115308,Chester,Chester,NY,New York,township,FALSE,36071,Orange
+3607118300,Cornwall,Cornwall,NY,New York,township,FALSE,36071,Orange
+3607118916,Crawford,Crawford,NY,New York,township,FALSE,36071,Orange
+3607119961,Deerpark,Deerpark,NY,New York,township,FALSE,36071,Orange
+3607129553,Goshen,Goshen,NY,New York,township,FALSE,36071,Orange
+3607130631,Greenville,Greenville,NY,New York,township,FALSE,36071,Orange
+3607131907,Hamptonburgh,Hamptonburgh,NY,New York,township,FALSE,36071,Orange
+3607134550,Highlands,Highlands,NY,New York,township,FALSE,36071,Orange
+3607147713,Minisink,Minisink,NY,New York,township,FALSE,36071,Orange
+3607147999,Monroe,Monroe,NY,New York,township,FALSE,36071,Orange
+3607148153,Montgomery,Montgomery,NY,New York,township,FALSE,36071,Orange
+3607148857,Mount Hope,Mount Hope,NY,New York,township,FALSE,36071,Orange
+3607150045,Newburgh,Newburgh,NY,New York,township,FALSE,36071,Orange
+3607150848,New Windsor,New Windsor,NY,New York,township,FALSE,36071,Orange
+3607156185,Palm Tree,Palm Tree,NY,New York,township,FALSE,36071,Orange
+3607175781,Tuxedo,Tuxedo,NY,New York,township,FALSE,36071,Orange
+3607177992,Wallkill,Wallkill,NY,New York,township,FALSE,36071,Orange
+3607178366,Warwick,Warwick,NY,New York,township,FALSE,36071,Orange
+3607178839,Wawayanda,Wawayanda,NY,New York,township,FALSE,36071,Orange
+3607182755,Woodbury,Woodbury,NY,New York,township,FALSE,36071,Orange
+3607301044,Albion,Albion,NY,New York,township,FALSE,36073,Orleans
+3607304572,Barre,Barre,NY,New York,township,FALSE,36073,Orleans
+3607312496,Carlton,Carlton,NY,New York,township,FALSE,36073,Orleans
+3607315880,Clarendon,Clarendon,NY,New York,township,FALSE,36073,Orleans
+3607327958,Gaines,Gaines,NY,New York,township,FALSE,36073,Orleans
+3607339188,Kendall,Kendall,NY,New York,township,FALSE,36073,Orleans
+3607349286,Murray,Murray,NY,New York,township,FALSE,36073,Orleans
+3607361742,Ridgeway,Ridgeway,NY,New York,township,FALSE,36073,Orleans
+3607366751,Shelby,Shelby,NY,New York,township,FALSE,36073,Orleans
+3607383448,Yates,Yates,NY,New York,township,FALSE,36073,Orleans
+3607501055,Albion,Albion,NY,New York,township,FALSE,36075,Oswego
+3607501649,Amboy,Amboy,NY,New York,township,FALSE,36075,Oswego
+3607507674,Boylston,Boylston,NY,New York,township,FALSE,36075,Oswego
+3607517904,Constantia,Constantia,NY,New York,township,FALSE,36075,Oswego
+3607529729,Granby,Granby,NY,New York,township,FALSE,36075,Oswego
+3607532028,Hannibal,Hannibal,NY,New York,township,FALSE,36075,Oswego
+3607532688,Hastings,Hastings,NY,New York,township,FALSE,36075,Oswego
+3607546822,Mexico,Mexico,NY,New York,township,FALSE,36075,Oswego
+3607547691,Minetto,Minetto,NY,New York,township,FALSE,36075,Oswego
+3607550342,New Haven,New Haven,NY,New York,township,FALSE,36075,Oswego
+3607555453,Orwell,Orwell,NY,New York,township,FALSE,36075,Oswego
+3607555585,Oswego,Oswego,NY,New York,township,FALSE,36075,Oswego
+3607556154,Palermo,Palermo,NY,New York,township,FALSE,36075,Oswego
+3607556352,Parish,Parish,NY,New York,township,FALSE,36075,Oswego
+3607560873,Redfield,Redfield,NY,New York,township,FALSE,36075,Oswego
+3607561533,Richland,Richland,NY,New York,township,FALSE,36075,Oswego
+3607565079,Sandy Creek,Sandy Creek,NY,New York,township,FALSE,36075,Oswego
+3607565618,Schroeppel,Schroeppel,NY,New York,township,FALSE,36075,Oswego
+3607565992,Scriba,Scriba,NY,New York,township,FALSE,36075,Oswego
+3607577662,Volney,Volney,NY,New York,township,FALSE,36075,Oswego
+3607580500,West Monroe,West Monroe,NY,New York,township,FALSE,36075,Oswego
+3607582073,Williamstown,Williamstown,NY,New York,township,FALSE,36075,Oswego
+3607711209,Burlington,Burlington,NY,New York,township,FALSE,36077,Otsego
+3607711528,Butternuts,Butternuts,NY,New York,township,FALSE,36077,Otsego
+3607715253,Cherry Valley,Cherry Valley,NY,New York,township,FALSE,36077,Otsego
+3607719895,Decatur,Decatur,NY,New York,township,FALSE,36077,Otsego
+3607723613,Edmeston,Edmeston,NY,New York,township,FALSE,36077,Otsego
+3607724845,Exeter,Exeter,NY,New York,township,FALSE,36077,Otsego
+3607732589,Hartwick,Hartwick,NY,New York,township,FALSE,36077,Otsego
+3607741531,Laurens,Laurens,NY,New York,township,FALSE,36077,Otsego
+3607745920,Maryland,Maryland,NY,New York,township,FALSE,36077,Otsego
+3607746910,Middlefield,Middlefield,NY,New York,township,FALSE,36077,Otsego
+3607747240,Milford,Milford,NY,New York,township,FALSE,36077,Otsego
+3607748494,Morris,Morris,NY,New York,township,FALSE,36077,Otsego
+3607750485,New Lisbon,New Lisbon,NY,New York,township,FALSE,36077,Otsego
+3607754892,Oneonta,Oneonta,NY,New York,township,FALSE,36077,Otsego
+3607755629,Otego,Otego,NY,New York,township,FALSE,36077,Otsego
+3607755695,Otsego,Otsego,NY,New York,township,FALSE,36077,Otsego
+3607758343,Pittsfield,Pittsfield,NY,New York,township,FALSE,36077,Otsego
+3607758420,Plainfield,Plainfield,NY,New York,township,FALSE,36077,Otsego
+3607761467,Richfield,Richfield,NY,New York,township,FALSE,36077,Otsego
+3607763638,Roseboom,Roseboom,NY,New York,township,FALSE,36077,Otsego
+3607770310,Springfield,Springfield,NY,New York,township,FALSE,36077,Otsego
+3607776012,Unadilla,Unadilla,NY,New York,township,FALSE,36077,Otsego
+3607779972,Westford,Westford,NY,New York,township,FALSE,36077,Otsego
+3607783129,Worcester,Worcester,NY,New York,township,FALSE,36077,Otsego
+3607912529,Carmel,Carmel,NY,New York,township,FALSE,36079,Putnam
+3607939331,Kent,Kent,NY,New York,township,FALSE,36079,Putnam
+3607956748,Patterson,Patterson,NY,New York,township,FALSE,36079,Putnam
+3607957584,Philipstown,Philipstown,NY,New York,township,FALSE,36079,Putnam
+3607960147,Putnam Valley,Putnam Valley,NY,New York,township,FALSE,36079,Putnam
+3607968924,Southeast,Southeast,NY,New York,township,FALSE,36079,Putnam
+3608306189,Berlin,Berlin,NY,New York,township,FALSE,36083,Rensselaer
+3608310275,Brunswick,Brunswick,NY,New York,township,FALSE,36083,Rensselaer
+3608322117,East Greenbush,East Greenbush,NY,New York,township,FALSE,36083,Rensselaer
+3608329674,Grafton,Grafton,NY,New York,township,FALSE,36083,Rensselaer
+3608335463,Hoosick,Hoosick,NY,New York,township,FALSE,36083,Rensselaer
+3608349517,Nassau,Nassau,NY,New York,township,FALSE,36083,Rensselaer
+3608352100,North Greenbush,North Greenbush,NY,New York,township,FALSE,36083,Rensselaer
+3608357441,Petersburgh,Petersburgh,NY,New York,township,FALSE,36083,Rensselaer
+3608358398,Pittstown,Pittstown,NY,New York,township,FALSE,36083,Rensselaer
+3608358805,Poestenkill,Poestenkill,NY,New York,township,FALSE,36083,Rensselaer
+3608365013,Sand Lake,Sand Lake,NY,New York,township,FALSE,36083,Rensselaer
+3608365486,Schaghticoke,Schaghticoke,NY,New York,township,FALSE,36083,Rensselaer
+3608365541,Schodack,Schodack,NY,New York,township,FALSE,36083,Rensselaer
+3608371102,Stephentown,Stephentown,NY,New York,township,FALSE,36083,Rensselaer
+3608715968,Clarkstown,Clarkstown,NY,New York,township,FALSE,36087,Rockland
+3608732765,Haverstraw,Haverstraw,NY,New York,township,FALSE,36087,Rockland
+3608755211,Orangetown,Orangetown,NY,New York,township,FALSE,36087,Rockland
+3608760510,Ramapo,Ramapo,NY,New York,township,FALSE,36087,Rockland
+3608771674,Stony Point,Stony Point,NY,New York,township,FALSE,36087,Rockland
+3608907938,Brasher,Brasher,NY,New York,township,FALSE,36089,St. Lawrence
+3608912342,Canton,Canton,NY,New York,township,FALSE,36089,St. Lawrence
+3608915792,Clare,Clare,NY,New York,township,FALSE,36089,St. Lawrence
+3608916287,Clifton,Clifton,NY,New York,township,FALSE,36089,St. Lawrence
+3608917409,Colton,Colton,NY,New York,township,FALSE,36089,St. Lawrence
+3608920038,De Kalb,De Kalb,NY,New York,township,FALSE,36089,St. Lawrence
+3608920335,De Peyster,De Peyster,NY,New York,township,FALSE,36089,St. Lawrence
+3608923646,Edwards,Edwards,NY,New York,township,FALSE,36089,St. Lawrence
+3608925791,Fine,Fine,NY,New York,township,FALSE,36089,St. Lawrence
+3608927100,Fowler,Fowler,NY,New York,township,FALSE,36089,St. Lawrence
+3608929608,Gouverneur,Gouverneur,NY,New York,township,FALSE,36089,St. Lawrence
+3608931841,Hammond,Hammond,NY,New York,township,FALSE,36089,St. Lawrence
+3608934176,Hermon,Hermon,NY,New York,township,FALSE,36089,St. Lawrence
+3608935595,Hopkinton,Hopkinton,NY,New York,township,FALSE,36089,St. Lawrence
+3608941564,Lawrence,Lawrence,NY,New York,township,FALSE,36089,St. Lawrence
+3608942631,Lisbon,Lisbon,NY,New York,township,FALSE,36089,St. Lawrence
+3608943588,Louisville,Louisville,NY,New York,township,FALSE,36089,St. Lawrence
+3608944391,Macomb,Macomb,NY,New York,township,FALSE,36089,St. Lawrence
+3608944490,Madrid,Madrid,NY,New York,township,FALSE,36089,St. Lawrence
+3608946030,Massena,Massena,NY,New York,township,FALSE,36089,St. Lawrence
+3608948582,Morristown,Morristown,NY,New York,township,FALSE,36089,St. Lawrence
+3608951330,Norfolk,Norfolk,NY,New York,township,FALSE,36089,St. Lawrence
+3608955563,Oswegatchie,Oswegatchie,NY,New York,township,FALSE,36089,St. Lawrence
+3608956374,Parishville,Parishville,NY,New York,township,FALSE,36089,St. Lawrence
+3608957716,Piercefield,Piercefield,NY,New York,township,FALSE,36089,St. Lawrence
+3608957771,Pierrepont,Pierrepont,NY,New York,township,FALSE,36089,St. Lawrence
+3608958266,Pitcairn,Pitcairn,NY,New York,township,FALSE,36089,St. Lawrence
+3608959575,Potsdam,Potsdam,NY,New York,township,FALSE,36089,St. Lawrence
+3608963858,Rossie,Rossie,NY,New York,township,FALSE,36089,St. Lawrence
+3608964221,Russell,Russell,NY,New York,township,FALSE,36089,St. Lawrence
+3608971410,Stockholm,Stockholm,NY,New York,township,FALSE,36089,St. Lawrence
+3608977739,Waddington,Waddington,NY,New York,township,FALSE,36089,St. Lawrence
+3609104220,Ballston,Ballston,NY,New York,township,FALSE,36091,Saratoga
+3609113926,Charlton,Charlton,NY,New York,township,FALSE,36091,Saratoga
+3609116353,Clifton Park,Clifton Park,NY,New York,township,FALSE,36091,Saratoga
+3609118223,Corinth,Corinth,NY,New York,township,FALSE,36091,Saratoga
+3609119807,Day,Day,NY,New York,township,FALSE,36091,Saratoga
+3609123591,Edinburg,Edinburg,NY,New York,township,FALSE,36091,Saratoga
+3609128112,Galway,Galway,NY,New York,township,FALSE,36091,Saratoga
+3609130444,Greenfield,Greenfield,NY,New York,township,FALSE,36091,Saratoga
+3609131269,Hadley,Hadley,NY,New York,township,FALSE,36091,Saratoga
+3609131489,Halfmoon,Halfmoon,NY,New York,township,FALSE,36091,Saratoga
+3609144743,Malta,Malta,NY,New York,township,FALSE,36091,Saratoga
+3609147537,Milton,Milton,NY,New York,township,FALSE,36091,Saratoga
+3609148318,Moreau,Moreau,NY,New York,township,FALSE,36091,Saratoga
+3609153737,Northumberland,Northumberland,NY,New York,township,FALSE,36091,Saratoga
+3609159949,Providence,Providence,NY,New York,township,FALSE,36091,Saratoga
+3609165244,Saratoga,Saratoga,NY,New York,township,FALSE,36091,Saratoga
+3609171333,Stillwater,Stillwater,NY,New York,township,FALSE,36091,Saratoga
+3609178531,Waterford,Waterford,NY,New York,township,FALSE,36091,Saratoga
+3609182403,Wilton,Wilton,NY,New York,township,FALSE,36091,Saratoga
+3609321006,Duanesburg,Duanesburg,NY,New York,township,FALSE,36093,Schenectady
+3609329366,Glenville,Glenville,NY,New York,township,FALSE,36093,Schenectady
+3609351264,Niskayuna,Niskayuna,NY,New York,township,FALSE,36093,Schenectady
+3609359861,Princetown,Princetown,NY,New York,township,FALSE,36093,Schenectady
+3609363935,Rotterdam,Rotterdam,NY,New York,township,FALSE,36093,Schenectady
+3609506893,Blenheim,Blenheim,NY,New York,township,FALSE,36095,Schoharie
+3609510154,Broome,Broome,NY,New York,township,FALSE,36095,Schoharie
+3609512452,Carlisle,Carlisle,NY,New York,township,FALSE,36095,Schoharie
+3609516639,Cobleskill,Cobleskill,NY,New York,township,FALSE,36095,Schoharie
+3609517651,Conesville,Conesville,NY,New York,township,FALSE,36095,Schoharie
+3609524724,Esperance,Esperance,NY,New York,township,FALSE,36095,Schoharie
+3609527826,Fulton,Fulton,NY,New York,township,FALSE,36095,Schoharie
+3609528981,Gilboa,Gilboa,NY,New York,township,FALSE,36095,Schoharie
+3609538440,Jefferson,Jefferson,NY,New York,township,FALSE,36095,Schoharie
+3609546855,Middleburgh,Middleburgh,NY,New York,township,FALSE,36095,Schoharie
+3609561599,Richmondville,Richmondville,NY,New York,township,FALSE,36095,Schoharie
+3609565596,Schoharie,Schoharie,NY,New York,township,FALSE,36095,Schoharie
+3609566542,Seward,Seward,NY,New York,township,FALSE,36095,Schoharie
+3609566641,Sharon,Sharon,NY,New York,township,FALSE,36095,Schoharie
+3609572070,Summit,Summit,NY,New York,township,FALSE,36095,Schoharie
+3609583195,Wright,Wright,NY,New York,township,FALSE,36095,Schoharie
+3609712914,Catharine,Catharine,NY,New York,township,FALSE,36097,Schuyler
+3609713112,Cayuta,Cayuta,NY,New York,township,FALSE,36097,Schuyler
+3609720676,Dix,Dix,NY,New York,township,FALSE,36097,Schuyler
+3609733073,Hector,Hector,NY,New York,township,FALSE,36097,Schuyler
+3609748186,Montour,Montour,NY,New York,township,FALSE,36097,Schuyler
+3609755156,Orange,Orange,NY,New York,township,FALSE,36097,Schuyler
+3609760763,Reading,Reading,NY,New York,township,FALSE,36097,Schuyler
+3609775924,Tyrone,Tyrone,NY,New York,township,FALSE,36097,Schuyler
+3609918663,Covert,Covert,NY,New York,township,FALSE,36099,Seneca
+3609925505,Fayette,Fayette,NY,New York,township,FALSE,36099,Seneca
+3609938858,Junius,Junius,NY,New York,township,FALSE,36099,Seneca
+3609943225,Lodi,Lodi,NY,New York,township,FALSE,36099,Seneca
+3609955827,Ovid,Ovid,NY,New York,township,FALSE,36099,Seneca
+3609963440,Romulus,Romulus,NY,New York,township,FALSE,36099,Seneca
+3609966333,Seneca Falls,Seneca Falls,NY,New York,township,FALSE,36099,Seneca
+3609975902,Tyre,Tyre,NY,New York,township,FALSE,36099,Seneca
+3609976958,Varick,Varick,NY,New York,township,FALSE,36099,Seneca
+3609978564,Waterloo,Waterloo,NY,New York,township,FALSE,36099,Seneca
+3610100287,Addison,Addison,NY,New York,township,FALSE,36101,Steuben
+3610103342,Avoca,Avoca,NY,New York,township,FALSE,36101,Steuben
+3610104770,Bath,Bath,NY,New York,township,FALSE,36101,Steuben
+3610107740,Bradford,Bradford,NY,New York,township,FALSE,36101,Steuben
+3610111880,Cameron,Cameron,NY,New York,township,FALSE,36101,Steuben
+3610111946,Campbell,Campbell,NY,New York,township,FALSE,36101,Steuben
+3610112265,Canisteo,Canisteo,NY,New York,township,FALSE,36101,Steuben
+3610112991,Caton,Caton,NY,New York,township,FALSE,36101,Steuben
+3610116738,Cohocton,Cohocton,NY,New York,township,FALSE,36101,Steuben
+3610118267,Corning,Corning,NY,New York,township,FALSE,36101,Steuben
+3610119675,Dansville,Dansville,NY,New York,township,FALSE,36101,Steuben
+3610124647,Erwin,Erwin,NY,New York,township,FALSE,36101,Steuben
+3610127551,Fremont,Fremont,NY,New York,township,FALSE,36101,Steuben
+3610130741,Greenwood,Greenwood,NY,New York,township,FALSE,36101,Steuben
+3610132567,Hartsville,Hartsville,NY,New York,township,FALSE,36101,Steuben
+3610135661,Hornby,Hornby,NY,New York,township,FALSE,36101,Steuben
+3610135683,Hornellsville,Hornellsville,NY,New York,township,FALSE,36101,Steuben
+3610135837,Howard,Howard,NY,New York,township,FALSE,36101,Steuben
+3610138319,Jasper,Jasper,NY,New York,township,FALSE,36101,Steuben
+3610142576,Lindley,Lindley,NY,New York,township,FALSE,36101,Steuben
+3610159718,Prattsburgh,Prattsburgh,NY,New York,township,FALSE,36101,Steuben
+3610159982,Pulteney,Pulteney,NY,New York,township,FALSE,36101,Steuben
+3610160653,Rathbone,Rathbone,NY,New York,township,FALSE,36101,Steuben
+3610173836,Thurston,Thurston,NY,New York,township,FALSE,36101,Steuben
+3610175440,Troupsburg,Troupsburg,NY,New York,township,FALSE,36101,Steuben
+3610175737,Tuscarora,Tuscarora,NY,New York,township,FALSE,36101,Steuben
+3610176496,Urbana,Urbana,NY,New York,township,FALSE,36101,Steuben
+3610178861,Wayland,Wayland,NY,New York,township,FALSE,36101,Steuben
+3610178883,Wayne,Wayne,NY,New York,township,FALSE,36101,Steuben
+3610181105,West Union,West Union,NY,New York,township,FALSE,36101,Steuben
+3610181457,Wheeler,Wheeler,NY,New York,township,FALSE,36101,Steuben
+3610182843,Woodhull,Woodhull,NY,New York,township,FALSE,36101,Steuben
+3610304000,Babylon,Babylon,NY,New York,township,FALSE,36103,Suffolk
+3610310000,Brookhaven,Brookhaven,NY,New York,township,FALSE,36103,Suffolk
+3610322194,East Hampton,East Hampton,NY,New York,township,FALSE,36103,Suffolk
+3610337000,Huntington,Huntington,NY,New York,township,FALSE,36103,Suffolk
+3610338000,Islip,Islip,NY,New York,township,FALSE,36103,Suffolk
+3610361984,Riverhead,Riverhead,NY,New York,township,FALSE,36103,Suffolk
+3610366839,Shelter Island,Shelter Island,NY,New York,township,FALSE,36103,Suffolk
+3610368000,Smithtown,Smithtown,NY,New York,township,FALSE,36103,Suffolk
+3610368473,Southampton,Southampton,NY,New York,township,FALSE,36103,Suffolk
+3610369463,Southold,Southold,NY,New York,township,FALSE,36103,Suffolk
+3610506310,Bethel,Bethel,NY,New York,township,FALSE,36105,Sullivan
+3610511759,Callicoon,Callicoon,NY,New York,township,FALSE,36105,Sullivan
+3610516661,Cochecton,Cochecton,NY,New York,township,FALSE,36105,Sullivan
+3610520104,Delaware,Delaware,NY,New York,township,FALSE,36105,Sullivan
+3610525241,Fallsburg,Fallsburg,NY,New York,township,FALSE,36105,Sullivan
+3610526528,Forestburgh,Forestburgh,NY,New York,township,FALSE,36105,Sullivan
+3610527573,Fremont,Fremont,NY,New York,township,FALSE,36105,Sullivan
+3610534473,Highland,Highland,NY,New York,township,FALSE,36105,Sullivan
+3610542235,Liberty,Liberty,NY,New York,township,FALSE,36105,Sullivan
+3610543786,Lumberland,Lumberland,NY,New York,township,FALSE,36105,Sullivan
+3610544809,Mamakating,Mamakating,NY,New York,township,FALSE,36105,Sullivan
+3610549847,Neversink,Neversink,NY,New York,township,FALSE,36105,Sullivan
+3610563176,Rockland,Rockland,NY,New York,township,FALSE,36105,Sullivan
+3610573627,Thompson,Thompson,NY,New York,township,FALSE,36105,Sullivan
+3610575759,Tusten,Tusten,NY,New York,township,FALSE,36105,Sullivan
+3610704671,Barton,Barton,NY,New York,township,FALSE,36107,Tioga
+3610706145,Berkshire,Berkshire,NY,New York,township,FALSE,36107,Tioga
+3610712221,Candor,Candor,NY,New York,township,FALSE,36107,Tioga
+3610749913,Newark Valley,Newark Valley,NY,New York,township,FALSE,36107,Tioga
+3610751121,Nichols,Nichols,NY,New York,township,FALSE,36107,Tioga
+3610755893,Owego,Owego,NY,New York,township,FALSE,36107,Tioga
+3610761511,Richford,Richford,NY,New York,township,FALSE,36107,Tioga
+3610770178,Spencer,Spencer,NY,New York,township,FALSE,36107,Tioga
+3610773968,Tioga,Tioga,NY,New York,township,FALSE,36107,Tioga
+3610912606,Caroline,Caroline,NY,New York,township,FALSE,36109,Tompkins
+3610919620,Danby,Danby,NY,New York,township,FALSE,36109,Tompkins
+3610920962,Dryden,Dryden,NY,New York,township,FALSE,36109,Tompkins
+3610924548,Enfield,Enfield,NY,New York,township,FALSE,36109,Tompkins
+3610930972,Groton,Groton,NY,New York,township,FALSE,36109,Tompkins
+3610938088,Ithaca,Ithaca,NY,New York,township,FALSE,36109,Tompkins
+3610941234,Lansing,Lansing,NY,New York,township,FALSE,36109,Tompkins
+3610950254,Newfield,Newfield,NY,New York,township,FALSE,36109,Tompkins
+3610975990,Ulysses,Ulysses,NY,New York,township,FALSE,36109,Tompkins
+3611120247,Denning,Denning,NY,New York,township,FALSE,36111,Ulster
+3611124691,Esopus,Esopus,NY,New York,township,FALSE,36111,Ulster
+3611128255,Gardiner,Gardiner,NY,New York,township,FALSE,36111,Ulster
+3611132116,Hardenburgh,Hardenburgh,NY,New York,township,FALSE,36111,Ulster
+3611137143,Hurley,Hurley,NY,New York,township,FALSE,36111,Ulster
+3611139738,Kingston,Kingston,NY,New York,township,FALSE,36111,Ulster
+3611142994,Lloyd,Lloyd,NY,New York,township,FALSE,36111,Ulster
+3611145458,Marbletown,Marbletown,NY,New York,township,FALSE,36111,Ulster
+3611145722,Marlborough,Marlborough,NY,New York,township,FALSE,36111,Ulster
+3611150562,New Paltz,New Paltz,NY,New York,township,FALSE,36111,Ulster
+3611154749,Olive,Olive,NY,New York,township,FALSE,36111,Ulster
+3611158552,Plattekill,Plattekill,NY,New York,township,FALSE,36111,Ulster
+3611163011,Rochester,Rochester,NY,New York,township,FALSE,36111,Ulster
+3611163737,Rosendale,Rosendale,NY,New York,township,FALSE,36111,Ulster
+3611165299,Saugerties,Saugerties,NY,New York,township,FALSE,36111,Ulster
+3611166597,Shandaken,Shandaken,NY,New York,township,FALSE,36111,Ulster
+3611166674,Shawangunk,Shawangunk,NY,New York,township,FALSE,36111,Ulster
+3611175935,Ulster,Ulster,NY,New York,township,FALSE,36111,Ulster
+3611178828,Wawarsing,Wawarsing,NY,New York,township,FALSE,36111,Ulster
+3611183052,Woodstock,Woodstock,NY,New York,township,FALSE,36111,Ulster
+3611307234,Bolton,Bolton,NY,New York,township,FALSE,36113,Warren
+3611315319,Chester,Chester,NY,New York,township,FALSE,36113,Warren
+3611331335,Hague,Hague,NY,New York,township,FALSE,36113,Warren
+3611335639,Horicon,Horicon,NY,New York,township,FALSE,36113,Warren
+3611338715,Johnsburg,Johnsburg,NY,New York,township,FALSE,36113,Warren
+3611340519,Lake George,Lake George,NY,New York,township,FALSE,36113,Warren
+3611340662,Lake Luzerne,Lake Luzerne,NY,New York,township,FALSE,36113,Warren
+3611360356,Queensbury,Queensbury,NY,New York,township,FALSE,36113,Warren
+3611371641,Stony Creek,Stony Creek,NY,New York,township,FALSE,36113,Warren
+3611373814,Thurman,Thurman,NY,New York,township,FALSE,36113,Warren
+3611378300,Warrensburg,Warrensburg,NY,New York,township,FALSE,36113,Warren
+3611502561,Argyle,Argyle,NY,New York,township,FALSE,36115,Washington
+3611511836,Cambridge,Cambridge,NY,New York,township,FALSE,36115,Washington
+3611520885,Dresden,Dresden,NY,New York,township,FALSE,36115,Washington
+3611522656,Easton,Easton,NY,New York,township,FALSE,36115,Washington
+3611526715,Fort Ann,Fort Ann,NY,New York,township,FALSE,36115,Washington
+3611526781,Fort Edward,Fort Edward,NY,New York,township,FALSE,36115,Washington
+3611530037,Granville,Granville,NY,New York,township,FALSE,36115,Washington
+3611530686,Greenwich,Greenwich,NY,New York,township,FALSE,36115,Washington
+3611531885,Hampton,Hampton,NY,New York,township,FALSE,36115,Washington
+3611532457,Hartford,Hartford,NY,New York,township,FALSE,36115,Washington
+3611533040,Hebron,Hebron,NY,New York,township,FALSE,36115,Washington
+3611538143,Jackson,Jackson,NY,New York,township,FALSE,36115,Washington
+3611539650,Kingsbury,Kingsbury,NY,New York,township,FALSE,36115,Washington
+3611560092,Putnam,Putnam,NY,New York,township,FALSE,36115,Washington
+3611564782,Salem,Salem,NY,New York,township,FALSE,36115,Washington
+3611581578,White Creek,White Creek,NY,New York,township,FALSE,36115,Washington
+3611581633,Whitehall,Whitehall,NY,New York,township,FALSE,36115,Washington
+3611702440,Arcadia,Arcadia,NY,New York,township,FALSE,36117,Wayne
+3611711473,Butler,Butler,NY,New York,township,FALSE,36117,Wayne
+3611728013,Galen,Galen,NY,New York,township,FALSE,36117,Wayne
+3611737165,Huron,Huron,NY,New York,township,FALSE,36117,Wayne
+3611743973,Lyons,Lyons,NY,New York,township,FALSE,36117,Wayne
+3611744160,Macedon,Macedon,NY,New York,township,FALSE,36117,Wayne
+3611745645,Marion,Marion,NY,New York,township,FALSE,36117,Wayne
+3611755013,Ontario,Ontario,NY,New York,township,FALSE,36117,Wayne
+3611756198,Palmyra,Palmyra,NY,New York,township,FALSE,36117,Wayne
+3611763605,Rose,Rose,NY,New York,township,FALSE,36117,Wayne
+3611765343,Savannah,Savannah,NY,New York,township,FALSE,36117,Wayne
+3611768220,Sodus,Sodus,NY,New York,township,FALSE,36117,Wayne
+3611778102,Walworth,Walworth,NY,New York,township,FALSE,36117,Wayne
+3611782040,Williamson,Williamson,NY,New York,township,FALSE,36117,Wayne
+3611782689,Wolcott,Wolcott,NY,New York,township,FALSE,36117,Wayne
+3611905320,Bedford,Bedford,NY,New York,township,FALSE,36119,Westchester
+3611918410,Cortlandt,Cortlandt,NY,New York,township,FALSE,36119,Westchester
+3611921820,Eastchester,Eastchester,NY,New York,township,FALSE,36119,Westchester
+3611930367,Greenburgh,Greenburgh,NY,New York,township,FALSE,36119,Westchester
+3611942136,Lewisboro,Lewisboro,NY,New York,township,FALSE,36119,Westchester
+3611944842,Mamaroneck,Mamaroneck,NY,New York,township,FALSE,36119,Westchester
+3611949011,Mount Pleasant,Mount Pleasant,NY,New York,township,FALSE,36119,Westchester
+3611950078,New Castle,New Castle,NY,New York,township,FALSE,36119,Westchester
+3611951693,North Castle,North Castle,NY,New York,township,FALSE,36119,Westchester
+3611953517,North Salem,North Salem,NY,New York,township,FALSE,36119,Westchester
+3611955541,Ossining,Ossining,NY,New York,township,FALSE,36119,Westchester
+3611957012,Pelham,Pelham,NY,New York,township,FALSE,36119,Westchester
+3611959685,Pound Ridge,Pound Ridge,NY,New York,township,FALSE,36119,Westchester
+3611964320,Rye,Rye,NY,New York,township,FALSE,36119,Westchester
+3611968308,Somers,Somers,NY,New York,township,FALSE,36119,Westchester
+3611984077,Yorktown,Yorktown,NY,New York,township,FALSE,36119,Westchester
+3612102418,Arcade,Arcade,NY,New York,township,FALSE,36121,Wyoming
+3612103012,Attica,Attica,NY,New York,township,FALSE,36121,Wyoming
+3612105936,Bennington,Bennington,NY,New York,township,FALSE,36121,Wyoming
+3612112782,Castile,Castile,NY,New York,township,FALSE,36121,Wyoming
+3612118696,Covington,Covington,NY,New York,township,FALSE,36121,Wyoming
+3612121369,Eagle,Eagle,NY,New York,township,FALSE,36121,Wyoming
+3612127980,Gainesville,Gainesville,NY,New York,township,FALSE,36121,Wyoming
+3612128596,Genesee Falls,Genesee Falls,NY,New York,township,FALSE,36121,Wyoming
+3612138341,Java,Java,NY,New York,township,FALSE,36121,Wyoming
+3612146877,Middlebury,Middlebury,NY,New York,township,FALSE,36121,Wyoming
+3612155222,Orangeville,Orangeville,NY,New York,township,FALSE,36121,Wyoming
+3612157254,Perry,Perry,NY,New York,township,FALSE,36121,Wyoming
+3612157826,Pike,Pike,NY,New York,township,FALSE,36121,Wyoming
+3612166773,Sheldon,Sheldon,NY,New York,township,FALSE,36121,Wyoming
+3612178344,Warsaw,Warsaw,NY,New York,township,FALSE,36121,Wyoming
+3612181325,Wethersfield,Wethersfield,NY,New York,township,FALSE,36121,Wyoming
+3612304594,Barrington,Barrington,NY,New York,township,FALSE,36123,Yates
+3612306002,Benton,Benton,NY,New York,township,FALSE,36123,Yates
+3612338044,Italy,Italy,NY,New York,township,FALSE,36123,Yates
+3612338583,Jerusalem,Jerusalem,NY,New York,township,FALSE,36123,Yates
+3612347020,Middlesex,Middlesex,NY,New York,township,FALSE,36123,Yates
+3612347504,Milo,Milo,NY,New York,township,FALSE,36123,Yates
+3612359597,Potter,Potter,NY,New York,township,FALSE,36123,Yates
+3612370816,Starkey,Starkey,NY,New York,township,FALSE,36123,Yates
+3612375055,Torrey,Torrey,NY,New York,township,FALSE,36123,Yates

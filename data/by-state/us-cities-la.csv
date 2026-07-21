@@ -1,0 +1,490 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2200100,Abbeville,Abbeville,LA,Louisiana,city,TRUE,22113,Vermilion
+2200240,Abita Springs,Abita Springs,LA,Louisiana,town,TRUE,22103,St. Tammany
+2200415,Addis,Addis,LA,Louisiana,town,TRUE,22121,West Baton Rouge
+2200835,Albany,Albany,LA,Louisiana,town,TRUE,22063,Livingston
+2200975,Alexandria,Alexandria,LA,Louisiana,city,TRUE,22079,Rapides
+2201780,Ama,Ama,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2201815,Amelia,Amelia,LA,Louisiana,cdp,FALSE,22101,St. Mary
+2201885,Amite City,Amite City,LA,Louisiana,town,TRUE,22105,Tangipahoa
+2201920,Anacoco,Anacoco,LA,Louisiana,village,TRUE,22115,Vernon
+2202165,Angie,Angie,LA,Louisiana,village,TRUE,22117,Washington
+2202550,Arabi,Arabi,LA,Louisiana,cdp,FALSE,22087,St. Bernard
+2202655,Arcadia,Arcadia,LA,Louisiana,town,TRUE,22013,Bienville
+2203110,Arnaudville,Arnaudville,LA,Louisiana,town,TRUE,22097,St. Landry
+2203145,Ashland,Ashland,LA,Louisiana,village,TRUE,22069,Natchitoches
+2203320,Athens,Athens,LA,Louisiana,village,TRUE,22027,Claiborne
+2203390,Atlanta,Atlanta,LA,Louisiana,village,TRUE,22127,Winn
+2203810,Avondale,Avondale,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2203985,Baker,Baker,LA,Louisiana,city,TRUE,22033,East Baton Rouge
+2204020,Baldwin,Baldwin,LA,Louisiana,town,TRUE,22101,St. Mary
+2204055,Ball,Ball,LA,Louisiana,town,TRUE,22079,Rapides
+2204230,Banks Springs,Banks Springs,LA,Louisiana,cdp,FALSE,22021,Caldwell
+2204300,Barataria,Barataria,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2204580,Basile,Basile,LA,Louisiana,town,TRUE,22039,Evangeline
+2204615,Baskin,Baskin,LA,Louisiana,village,TRUE,22041,Franklin
+2204685,Bastrop,Bastrop,LA,Louisiana,city,TRUE,22067,Morehouse
+2205000,Baton Rouge,Baton Rouge,LA,Louisiana,city,TRUE,22033,East Baton Rouge
+2205105,Bawcomville,Bawcomville,LA,Louisiana,cdp,FALSE,22073,Ouachita
+2205175,Bayou Blue,Bayou Blue,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2205210,Bayou Cane,Bayou Cane,LA,Louisiana,cdp,FALSE,22109,Terrebonne
+2205255,Bayou Corne,Bayou Corne,LA,Louisiana,cdp,FALSE,22007,Assumption
+2205260,Bayou Country Club,Bayou Country Club,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2205315,Bayou Gauche,Bayou Gauche,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2205350,Bayou Goula,Bayou Goula,LA,Louisiana,cdp,FALSE,22047,Iberville
+2205378,Bayou L'Ourse,Bayou L'Ourse,LA,Louisiana,cdp,FALSE,22007,Assumption
+2205525,Bayou Vista,Bayou Vista,LA,Louisiana,cdp,FALSE,22101,St. Mary
+2205945,Belcher,Belcher,LA,Louisiana,village,TRUE,22017,Caddo
+2206120,Belle Chasse,Belle Chasse,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2206260,Belle Rose,Belle Rose,LA,Louisiana,cdp,FALSE,22007,Assumption
+2206750,Belmont,Belmont,LA,Louisiana,cdp,FALSE,22085,Sabine
+2206925,Benton,Benton,LA,Louisiana,town,TRUE,22015,Bossier
+2207030,Bernice,Bernice,LA,Louisiana,town,TRUE,22111,Union
+2207100,Berwick,Berwick,LA,Louisiana,town,TRUE,22101,St. Mary
+2207205,Bienville,Bienville,LA,Louisiana,village,TRUE,22013,Bienville
+2207730,Blanchard,Blanchard,LA,Louisiana,town,TRUE,22017,Caddo
+2208150,Bogalusa,Bogalusa,LA,Louisiana,city,TRUE,22117,Washington
+2208535,Bonita,Bonita,LA,Louisiana,village,TRUE,22067,Morehouse
+2208710,Boothville,Boothville,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2208745,Bordelonville,Bordelonville,LA,Louisiana,cdp,FALSE,22009,Avoyelles
+2208920,Bossier City,Bossier City,LA,Louisiana,city,TRUE,22015,Bossier
+2209095,Bourg,Bourg,LA,Louisiana,cdp,FALSE,22109,Terrebonne
+2209130,Boutte,Boutte,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2209165,Boyce,Boyce,LA,Louisiana,town,TRUE,22079,Rapides
+2209235,Branch,Branch,LA,Louisiana,cdp,FALSE,22001,Acadia
+2209340,Breaux Bridge,Breaux Bridge,LA,Louisiana,city,TRUE,22099,St. Martin
+2209480,Bridge City,Bridge City,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2210075,Broussard,Broussard,LA,Louisiana,city,TRUE,22055,Lafayette
+2210145,Brownfields,Brownfields,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2210225,Brownsville,Brownsville,LA,Louisiana,cdp,FALSE,22073,Ouachita
+2210600,Brusly,Brusly,LA,Louisiana,town,TRUE,22121,West Baton Rouge
+2210705,Bryceland,Bryceland,LA,Louisiana,village,TRUE,22013,Bienville
+2210950,Bunkie,Bunkie,LA,Louisiana,city,TRUE,22009,Avoyelles
+2210985,Buras,Buras,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2211580,Cade,Cade,LA,Louisiana,cdp,FALSE,22099,St. Martin
+2211825,Calhoun,Calhoun,LA,Louisiana,cdp,FALSE,22073,Ouachita
+2211930,Calvin,Calvin,LA,Louisiana,village,TRUE,22127,Winn
+2212000,Cameron,Cameron,LA,Louisiana,cdp,FALSE,22023,Cameron
+2212280,Campti,Campti,LA,Louisiana,town,TRUE,22069,Natchitoches
+2212420,Cankton,Cankton,LA,Louisiana,village,TRUE,22097,St. Landry
+2212665,Carencro,Carencro,LA,Louisiana,city,TRUE,22055,Lafayette
+2212840,Carlyss,Carlyss,LA,Louisiana,cdp,FALSE,22019,Calcasieu
+2213260,Castor,Castor,LA,Louisiana,village,TRUE,22013,Bienville
+2213330,Catahoula,Catahoula,LA,Louisiana,cdp,FALSE,22099,St. Martin
+2213575,Cecilia,Cecilia,LA,Louisiana,cdp,FALSE,22099,St. Martin
+2213855,Center Point,Center Point,LA,Louisiana,cdp,FALSE,22009,Avoyelles
+2213925,Centerville,Centerville,LA,Louisiana,cdp,FALSE,22101,St. Mary
+2213960,Central,Central,LA,Louisiana,city,TRUE,22033,East Baton Rouge
+2214100,Chackbay,Chackbay,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2214135,Chalmette,Chalmette,LA,Louisiana,cdp,FALSE,22087,St. Bernard
+2214310,Charenton,Charenton,LA,Louisiana,cdp,FALSE,22101,St. Mary
+2214450,Chataignier,Chataignier,LA,Louisiana,village,TRUE,22039,Evangeline
+2214485,Chatham,Chatham,LA,Louisiana,town,TRUE,22049,Jackson
+2214520,Chauvin,Chauvin,LA,Louisiana,cdp,FALSE,22109,Terrebonne
+2214660,Cheneyville,Cheneyville,LA,Louisiana,town,TRUE,22079,Rapides
+2215150,Choctaw,Choctaw,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2215290,Choudrant,Choudrant,LA,Louisiana,village,TRUE,22061,Lincoln
+2215465,Church Point,Church Point,LA,Louisiana,town,TRUE,22001,Acadia
+2215605,Claiborne,Claiborne,LA,Louisiana,cdp,FALSE,22073,Ouachita
+2215745,Clarence,Clarence,LA,Louisiana,village,TRUE,22069,Natchitoches
+2215780,Clarks,Clarks,LA,Louisiana,village,TRUE,22021,Caldwell
+2215850,Clayton,Clayton,LA,Louisiana,town,TRUE,22029,Concordia
+2215990,Clinton,Clinton,LA,Louisiana,town,TRUE,22037,East Feliciana
+2216375,Colfax,Colfax,LA,Louisiana,town,TRUE,22043,Grant
+2216655,Collinston,Collinston,LA,Louisiana,village,TRUE,22067,Morehouse
+2216830,Columbia,Columbia,LA,Louisiana,town,TRUE,22021,Caldwell
+2217180,Convent,Convent,LA,Louisiana,cdp,FALSE,22093,St. James
+2217215,Converse,Converse,LA,Louisiana,village,TRUE,22085,Sabine
+2217880,Cottonport,Cottonport,LA,Louisiana,town,TRUE,22009,Avoyelles
+2217915,Cotton Valley,Cotton Valley,LA,Louisiana,town,TRUE,22119,Webster
+2218055,Coushatta,Coushatta,LA,Louisiana,town,TRUE,22081,Red River
+2218125,Covington,Covington,LA,Louisiana,city,TRUE,22103,St. Tammany
+2218295,Creola,Creola,LA,Louisiana,village,TRUE,22043,Grant
+2218335,Crescent,Crescent,LA,Louisiana,cdp,FALSE,22047,Iberville
+2218650,Crowley,Crowley,LA,Louisiana,city,TRUE,22001,Acadia
+2218790,Cullen,Cullen,LA,Louisiana,town,TRUE,22119,Webster
+2218930,Cut Off,Cut Off,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2219490,Darrow,Darrow,LA,Louisiana,cdp,FALSE,22005,Ascension
+2220050,Delacroix,Delacroix,LA,Louisiana,cdp,FALSE,22087,St. Bernard
+2220155,Delcambre,Delcambre,LA,Louisiana,town,TRUE,22113,Vermilion
+2220190,Delhi,Delhi,LA,Louisiana,town,TRUE,22083,Richland
+2220330,Delta,Delta,LA,Louisiana,village,TRUE,22065,Madison
+2220435,Denham Springs,Denham Springs,LA,Louisiana,city,TRUE,22063,Livingston
+2220575,DeQuincy,DeQuincy,LA,Louisiana,city,TRUE,22019,Calcasieu
+2220610,DeRidder,DeRidder,LA,Louisiana,city,TRUE,22011,Beauregard
+2220680,Des Allemands,Des Allemands,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2220820,Destrehan,Destrehan,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2220890,Deville,Deville,LA,Louisiana,cdp,FALSE,22079,Rapides
+2221135,Dixie Inn,Dixie Inn,LA,Louisiana,village,TRUE,22119,Webster
+2221170,Dodson,Dodson,LA,Louisiana,village,TRUE,22127,Winn
+2221240,Donaldsonville,Donaldsonville,LA,Louisiana,city,TRUE,22005,Ascension
+2221388,Dorseyville,Dorseyville,LA,Louisiana,cdp,FALSE,22047,Iberville
+2221450,Downsville,Downsville,LA,Louisiana,village,TRUE,22111,Union
+2221590,Doyline,Doyline,LA,Louisiana,village,TRUE,22119,Webster
+2221765,Dry Prong,Dry Prong,LA,Louisiana,village,TRUE,22043,Grant
+2221800,Dubach,Dubach,LA,Louisiana,town,TRUE,22061,Lincoln
+2221835,Dubberly,Dubberly,LA,Louisiana,village,TRUE,22119,Webster
+2221940,Dulac,Dulac,LA,Louisiana,cdp,FALSE,22109,Terrebonne
+2222255,Duson,Duson,LA,Louisiana,town,TRUE,22055,Lafayette
+2222465,East Hodge,East Hodge,LA,Louisiana,village,TRUE,22049,Jackson
+2222610,Eastwood,Eastwood,LA,Louisiana,cdp,FALSE,22015,Bossier
+2222640,Echo,Echo,LA,Louisiana,cdp,FALSE,22079,Rapides
+2222722,Eden Isle,Eden Isle,LA,Louisiana,cdp,FALSE,22103,St. Tammany
+2222815,Edgard,Edgard,LA,Louisiana,cdp,FALSE,22095,St. John the Baptist
+2222850,Edgefield,Edgefield,LA,Louisiana,village,TRUE,22081,Red River
+2223025,Egan,Egan,LA,Louisiana,cdp,FALSE,22001,Acadia
+2223235,Elizabeth,Elizabeth,LA,Louisiana,village,TRUE,22003,Allen
+2223567,Elmwood,Elmwood,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2223620,Elton,Elton,LA,Louisiana,town,TRUE,22053,Jefferson Davis
+2223725,Empire,Empire,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2224145,Epps,Epps,LA,Louisiana,village,TRUE,22123,West Carroll
+2224180,Erath,Erath,LA,Louisiana,town,TRUE,22113,Vermilion
+2224215,Eros,Eros,LA,Louisiana,town,TRUE,22049,Jackson
+2224250,Erwinville,Erwinville,LA,Louisiana,cdp,FALSE,22121,West Baton Rouge
+2224390,Estelle,Estelle,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2224460,Estherwood,Estherwood,LA,Louisiana,village,TRUE,22001,Acadia
+2224565,Eunice,Eunice,LA,Louisiana,city,TRUE,22097,St. Landry
+2224775,Evergreen,Evergreen,LA,Louisiana,town,TRUE,22009,Avoyelles
+2225160,Farmerville,Farmerville,LA,Louisiana,town,TRUE,22111,Union
+2225335,Fenton,Fenton,LA,Louisiana,village,TRUE,22053,Jefferson Davis
+2225440,Ferriday,Ferriday,LA,Louisiana,town,TRUE,22029,Concordia
+2225545,Fifth Ward,Fifth Ward,LA,Louisiana,cdp,FALSE,22009,Avoyelles
+2225615,Fisher,Fisher,LA,Louisiana,village,TRUE,22085,Sabine
+2225860,Florien,Florien,LA,Louisiana,village,TRUE,22085,Sabine
+2226140,Folsom,Folsom,LA,Louisiana,village,TRUE,22103,St. Tammany
+2226280,Fordoche,Fordoche,LA,Louisiana,town,TRUE,22077,Pointe Coupee
+2226350,Forest,Forest,LA,Louisiana,village,TRUE,22123,West Carroll
+2226420,Forest Hill,Forest Hill,LA,Louisiana,village,TRUE,22079,Rapides
+2226665,Fort Jesup,Fort Jesup,LA,Louisiana,cdp,FALSE,22085,Sabine
+2226746,Fort Polk North,Fort Polk North,LA,Louisiana,cdp,FALSE,22115,Vernon
+2226757,Fort Polk South,Fort Polk South,LA,Louisiana,cdp,FALSE,22115,Vernon
+2227155,Franklin,Franklin,LA,Louisiana,city,TRUE,22101,St. Mary
+2227190,Franklinton,Franklinton,LA,Louisiana,town,TRUE,22117,Washington
+2227435,French Settlement,French Settlement,LA,Louisiana,village,TRUE,22063,Livingston
+2227540,Frierson,Frierson,LA,Louisiana,cdp,FALSE,22031,De Soto
+2228065,Galliano,Galliano,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2228275,Gardere,Gardere,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2228345,Garyville,Garyville,LA,Louisiana,cdp,FALSE,22095,St. John the Baptist
+2228660,Georgetown,Georgetown,LA,Louisiana,village,TRUE,22043,Grant
+2228835,Gibsland,Gibsland,LA,Louisiana,town,TRUE,22013,Bienville
+2228940,Gilbert,Gilbert,LA,Louisiana,village,TRUE,22041,Franklin
+2229010,Gilliam,Gilliam,LA,Louisiana,village,TRUE,22017,Caddo
+2229045,Gillis,Gillis,LA,Louisiana,cdp,FALSE,22019,Calcasieu
+2229150,Glencoe,Glencoe,LA,Louisiana,cdp,FALSE,22101,St. Mary
+2229220,Glenmora,Glenmora,LA,Louisiana,town,TRUE,22079,Rapides
+2229395,Gloster,Gloster,LA,Louisiana,cdp,FALSE,22031,De Soto
+2229640,Golden Meadow,Golden Meadow,LA,Louisiana,town,TRUE,22057,Lafourche
+2229745,Goldonna,Goldonna,LA,Louisiana,village,TRUE,22069,Natchitoches
+2229850,Gonzales,Gonzales,LA,Louisiana,city,TRUE,22005,Ascension
+2229990,Good Pine,Good Pine,LA,Louisiana,cdp,FALSE,22059,LaSalle
+2230515,Grambling,Grambling,LA,Louisiana,city,TRUE,22061,Lincoln
+2230550,Gramercy,Gramercy,LA,Louisiana,town,TRUE,22093,St. James
+2230690,Grand Cane,Grand Cane,LA,Louisiana,village,TRUE,22031,De Soto
+2230760,Grand Coteau,Grand Coteau,LA,Louisiana,town,TRUE,22097,St. Landry
+2230830,Grand Isle,Grand Isle,LA,Louisiana,town,TRUE,22051,Jefferson
+2230900,Grand Point,Grand Point,LA,Louisiana,cdp,FALSE,22093,St. James
+2231180,Gray,Gray,LA,Louisiana,cdp,FALSE,22109,Terrebonne
+2231250,Grayson,Grayson,LA,Louisiana,village,TRUE,22021,Caldwell
+2231565,Greensburg,Greensburg,LA,Louisiana,town,TRUE,22091,St. Helena
+2231705,Greenwood,Greenwood,LA,Louisiana,town,TRUE,22017,Caddo
+2231915,Gretna,Gretna,LA,Louisiana,city,TRUE,22051,Jefferson
+2232020,Grosse Tete,Grosse Tete,LA,Louisiana,village,TRUE,22047,Iberville
+2232055,Gueydan,Gueydan,LA,Louisiana,town,TRUE,22113,Vermilion
+2232405,Hackberry,Hackberry,LA,Louisiana,cdp,FALSE,22023,Cameron
+2232510,Hahnville,Hahnville,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2232650,Hall Summit,Hall Summit,LA,Louisiana,village,TRUE,22081,Red River
+2232755,Hammond,Hammond,LA,Louisiana,city,TRUE,22105,Tangipahoa
+2232930,Harahan,Harahan,LA,Louisiana,city,TRUE,22051,Jefferson
+2233210,Harrisonburg,Harrisonburg,LA,Louisiana,village,TRUE,22025,Catahoula
+2233245,Harvey,Harvey,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2233420,Haughton,Haughton,LA,Louisiana,town,TRUE,22015,Bossier
+2233490,Hayes,Hayes,LA,Louisiana,cdp,FALSE,22019,Calcasieu
+2233525,Haynesville,Haynesville,LA,Louisiana,town,TRUE,22027,Claiborne
+2233735,Heflin,Heflin,LA,Louisiana,village,TRUE,22119,Webster
+2233875,Henderson,Henderson,LA,Louisiana,town,TRUE,22099,St. Martin
+2234015,Hessmer,Hessmer,LA,Louisiana,village,TRUE,22009,Avoyelles
+2234085,Hester,Hester,LA,Louisiana,cdp,FALSE,22093,St. James
+2235100,Hodge,Hodge,LA,Louisiana,village,TRUE,22049,Jackson
+2235870,Homer,Homer,LA,Louisiana,town,TRUE,22027,Claiborne
+2236045,Hornbeck,Hornbeck,LA,Louisiana,town,TRUE,22115,Vernon
+2236150,Hosston,Hosston,LA,Louisiana,village,TRUE,22017,Caddo
+2236255,Houma,Houma,LA,Louisiana,city,TRUE,22109,Terrebonne
+2236885,Ida,Ida,LA,Louisiana,village,TRUE,22017,Caddo
+2237025,Independence,Independence,LA,Louisiana,town,TRUE,22105,Tangipahoa
+2237270,Inniswold,Inniswold,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2237410,Iota,Iota,LA,Louisiana,town,TRUE,22001,Acadia
+2237445,Iowa,Iowa,LA,Louisiana,town,TRUE,22019,Calcasieu
+2237830,Jackson,Jackson,LA,Louisiana,town,TRUE,22037,East Feliciana
+2237935,Jamestown,Jamestown,LA,Louisiana,village,TRUE,22013,Bienville
+2238075,Jeanerette,Jeanerette,LA,Louisiana,city,TRUE,22045,Iberia
+2238092,Jean Lafitte,Jean Lafitte,LA,Louisiana,town,TRUE,22051,Jefferson
+2238145,Jefferson,Jefferson,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2238285,Jena,Jena,LA,Louisiana,town,TRUE,22059,LaSalle
+2238355,Jennings,Jennings,LA,Louisiana,city,TRUE,22053,Jefferson Davis
+2238670,Jonesboro,Jonesboro,LA,Louisiana,town,TRUE,22049,Jackson
+2238775,Jonesville,Jonesville,LA,Louisiana,town,TRUE,22025,Catahoula
+2238845,Jordan Hill,Jordan Hill,LA,Louisiana,cdp,FALSE,22127,Winn
+2238880,Joyce,Joyce,LA,Louisiana,cdp,FALSE,22127,Winn
+2238985,Junction City,Junction City,LA,Louisiana,village,TRUE,22111,Union
+2239055,Kaplan,Kaplan,LA,Louisiana,city,TRUE,22113,Vermilion
+2239085,Keachi,Keachi,LA,Louisiana,town,TRUE,22031,De Soto
+2239475,Kenner,Kenner,LA,Louisiana,city,TRUE,22051,Jefferson
+2239545,Kentwood,Kentwood,LA,Louisiana,town,TRUE,22105,Tangipahoa
+2239650,Kilbourne,Kilbourne,LA,Louisiana,village,TRUE,22123,West Carroll
+2239685,Killian,Killian,LA,Louisiana,town,TRUE,22063,Livingston
+2239720,Killona,Killona,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2239755,Kinder,Kinder,LA,Louisiana,town,TRUE,22003,Allen
+2240210,Kraemer,Kraemer,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2240280,Krotz Springs,Krotz Springs,LA,Louisiana,town,TRUE,22097,St. Landry
+2240420,Labadieville,Labadieville,LA,Louisiana,cdp,FALSE,22007,Assumption
+2240595,Lacassine,Lacassine,LA,Louisiana,cdp,FALSE,22053,Jefferson Davis
+2240665,Lacombe,Lacombe,LA,Louisiana,cdp,FALSE,22103,St. Tammany
+2240735,Lafayette,Lafayette,LA,Louisiana,city,TRUE,22055,Lafayette
+2240840,Lafitte,Lafitte,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2240878,Lafourche Crossing,Lafourche Crossing,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2241050,Lake Arthur,Lake Arthur,LA,Louisiana,town,TRUE,22053,Jefferson Davis
+2241155,Lake Charles,Lake Charles,LA,Louisiana,city,TRUE,22019,Calcasieu
+2241400,Lake Providence,Lake Providence,LA,Louisiana,town,TRUE,22035,East Carroll
+2241470,Lakeshore,Lakeshore,LA,Louisiana,cdp,FALSE,22073,Ouachita
+2241645,Lakeview,Lakeview,LA,Louisiana,cdp,FALSE,22017,Caddo
+2242030,Laplace,Laplace,LA,Louisiana,cdp,FALSE,22095,St. John the Baptist
+2242135,Larose,Larose,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2242520,Lawtell,Lawtell,LA,Louisiana,cdp,FALSE,22097,St. Landry
+2242695,Lebeau,Lebeau,LA,Louisiana,cdp,FALSE,22097,St. Landry
+2242800,Lecompte,Lecompte,LA,Louisiana,town,TRUE,22079,Rapides
+2243010,Leesville,Leesville,LA,Louisiana,city,TRUE,22115,Vernon
+2243255,Lemannville,Lemannville,LA,Louisiana,cdp,FALSE,22005,Ascension
+2243395,Leonville,Leonville,LA,Louisiana,town,TRUE,22097,St. Landry
+2243640,Lewisburg,Lewisburg,LA,Louisiana,cdp,FALSE,22103,St. Tammany
+2243920,Lillie,Lillie,LA,Louisiana,village,TRUE,22111,Union
+2244235,Lisbon,Lisbon,LA,Louisiana,village,TRUE,22027,Claiborne
+2244655,Livingston,Livingston,LA,Louisiana,town,TRUE,22063,Livingston
+2244690,Livonia,Livonia,LA,Louisiana,town,TRUE,22077,Pointe Coupee
+2244900,Lockport,Lockport,LA,Louisiana,town,TRUE,22057,Lafourche
+2244970,Lockport Heights,Lockport Heights,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2245040,Logansport,Logansport,LA,Louisiana,town,TRUE,22031,De Soto
+2245460,Longstreet,Longstreet,LA,Louisiana,village,TRUE,22031,De Soto
+2245530,Longville,Longville,LA,Louisiana,cdp,FALSE,22011,Beauregard
+2245670,Loreauville,Loreauville,LA,Louisiana,village,TRUE,22045,Iberia
+2246370,Lucky,Lucky,LA,Louisiana,village,TRUE,22013,Bienville
+2246615,Luling,Luling,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2246720,Lutcher,Lutcher,LA,Louisiana,town,TRUE,22093,St. James
+2246755,Lydia,Lydia,LA,Louisiana,cdp,FALSE,22045,Iberia
+2247315,McNary,McNary,LA,Louisiana,village,TRUE,22079,Rapides
+2247560,Madisonville,Madisonville,LA,Louisiana,town,TRUE,22103,St. Tammany
+2248085,Mamou,Mamou,LA,Louisiana,town,TRUE,22039,Evangeline
+2248225,Mandeville,Mandeville,LA,Louisiana,city,TRUE,22103,St. Tammany
+2248260,Mangham,Mangham,LA,Louisiana,town,TRUE,22083,Richland
+2248365,Mansfield,Mansfield,LA,Louisiana,city,TRUE,22031,De Soto
+2248400,Mansura,Mansura,LA,Louisiana,town,TRUE,22009,Avoyelles
+2248470,Many,Many,LA,Louisiana,town,TRUE,22085,Sabine
+2248610,Maringouin,Maringouin,LA,Louisiana,town,TRUE,22047,Iberville
+2248645,Marion,Marion,LA,Louisiana,town,TRUE,22111,Union
+2248750,Marksville,Marksville,LA,Louisiana,city,TRUE,22009,Avoyelles
+2248785,Marrero,Marrero,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2248890,Marthaville,Marthaville,LA,Louisiana,cdp,FALSE,22069,Natchitoches
+2248925,Martin,Martin,LA,Louisiana,village,TRUE,22081,Red River
+2249170,Mathews,Mathews,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2249240,Maurice,Maurice,LA,Louisiana,village,TRUE,22113,Vermilion
+2249730,Melville,Melville,LA,Louisiana,town,TRUE,22097,St. Landry
+2249800,Meraux,Meraux,LA,Louisiana,cdp,FALSE,22087,St. Bernard
+2249870,Mermentau,Mermentau,LA,Louisiana,village,TRUE,22001,Acadia
+2249905,Mer Rouge,Mer Rouge,LA,Louisiana,village,TRUE,22067,Morehouse
+2249940,Merrydale,Merrydale,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2250010,Merryville,Merryville,LA,Louisiana,town,TRUE,22011,Beauregard
+2250115,Metairie,Metairie,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2250325,Midland,Midland,LA,Louisiana,cdp,FALSE,22001,Acadia
+2250395,Midway,Midway,LA,Louisiana,cdp,FALSE,22059,LaSalle
+2250815,Milton,Milton,LA,Louisiana,cdp,FALSE,22055,Lafayette
+2250885,Minden,Minden,LA,Louisiana,city,TRUE,22119,Webster
+2250990,Minorca,Minorca,LA,Louisiana,cdp,FALSE,22029,Concordia
+2251410,Monroe,Monroe,LA,Louisiana,city,TRUE,22073,Ouachita
+2251550,Montegut,Montegut,LA,Louisiana,cdp,FALSE,22109,Terrebonne
+2251585,Monterey,Monterey,LA,Louisiana,cdp,FALSE,22029,Concordia
+2251620,Montgomery,Montgomery,LA,Louisiana,town,TRUE,22043,Grant
+2251645,Monticello,Monticello,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2251690,Montpelier,Montpelier,LA,Louisiana,village,TRUE,22091,St. Helena
+2251795,Montz,Montz,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2251800,Moonshine,Moonshine,LA,Louisiana,cdp,FALSE,22093,St. James
+2251830,Mooringsport,Mooringsport,LA,Louisiana,town,TRUE,22017,Caddo
+2251970,Moreauville,Moreauville,LA,Louisiana,village,TRUE,22009,Avoyelles
+2252040,Morgan City,Morgan City,LA,Louisiana,city,TRUE,22101,St. Mary
+2252075,Morganza,Morganza,LA,Louisiana,village,TRUE,22077,Pointe Coupee
+2252250,Morrow,Morrow,LA,Louisiana,cdp,FALSE,22097,St. Landry
+2252320,Morse,Morse,LA,Louisiana,village,TRUE,22001,Acadia
+2252425,Moss Bluff,Moss Bluff,LA,Louisiana,cdp,FALSE,22019,Calcasieu
+2252565,Mound,Mound,LA,Louisiana,village,TRUE,22065,Madison
+2252740,Mount Lebanon,Mount Lebanon,LA,Louisiana,town,TRUE,22013,Bienville
+2253370,Napoleonville,Napoleonville,LA,Louisiana,village,TRUE,22007,Assumption
+2253475,Natalbany,Natalbany,LA,Louisiana,cdp,FALSE,22105,Tangipahoa
+2253510,Natchez,Natchez,LA,Louisiana,village,TRUE,22069,Natchitoches
+2253545,Natchitoches,Natchitoches,LA,Louisiana,city,TRUE,22069,Natchitoches
+2253930,Newellton,Newellton,LA,Louisiana,town,TRUE,22107,Tensas
+2254035,New Iberia,New Iberia,LA,Louisiana,city,TRUE,22045,Iberia
+2254175,New Llano,New Llano,LA,Louisiana,town,TRUE,22115,Vernon
+2255000,New Orleans,New Orleans,LA,Louisiana,city,TRUE,22071,Orleans
+2255074,New Orleans Station,New Orleans Station,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2255105,New Roads,New Roads,LA,Louisiana,city,TRUE,22077,Pointe Coupee
+2255140,New Sarpy,New Sarpy,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2255420,Noble,Noble,LA,Louisiana,village,TRUE,22085,Sabine
+2255525,Norco,Norco,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2255910,North Hodge,North Hodge,LA,Louisiana,village,TRUE,22049,Jackson
+2256170,North Vacherie,North Vacherie,LA,Louisiana,cdp,FALSE,22093,St. James
+2256295,Norwood,Norwood,LA,Louisiana,village,TRUE,22037,East Feliciana
+2256540,Oakdale,Oakdale,LA,Louisiana,city,TRUE,22003,Allen
+2256820,Oak Grove,Oak Grove,LA,Louisiana,town,TRUE,22123,West Carroll
+2256855,Oak Hills Place,Oak Hills Place,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2257205,Oak Ridge,Oak Ridge,LA,Louisiana,village,TRUE,22067,Morehouse
+2257450,Oberlin,Oberlin,LA,Louisiana,town,TRUE,22003,Allen
+2257590,Oil City,Oil City,LA,Louisiana,town,TRUE,22017,Caddo
+2257705,Old Jefferson,Old Jefferson,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2257905,Olla,Olla,LA,Louisiana,town,TRUE,22059,LaSalle
+2258045,Opelousas,Opelousas,LA,Louisiana,city,TRUE,22097,St. Landry
+2258150,Oretta,Oretta,LA,Louisiana,cdp,FALSE,22011,Beauregard
+2258360,Ossun,Ossun,LA,Louisiana,cdp,FALSE,22055,Lafayette
+2258745,Paincourtville,Paincourtville,LA,Louisiana,cdp,FALSE,22007,Assumption
+2258780,Palmetto,Palmetto,LA,Louisiana,village,TRUE,22097,St. Landry
+2258920,Paradis,Paradis,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2259165,Parks,Parks,LA,Louisiana,village,TRUE,22099,St. Martin
+2259340,Patterson,Patterson,LA,Louisiana,city,TRUE,22101,St. Mary
+2259375,Paulina,Paulina,LA,Louisiana,cdp,FALSE,22093,St. James
+2259445,Pearl River,Pearl River,LA,Louisiana,town,TRUE,22103,St. Tammany
+2259795,Perry,Perry,LA,Louisiana,cdp,FALSE,22113,Vermilion
+2260075,Pierre Part,Pierre Part,LA,Louisiana,cdp,FALSE,22007,Assumption
+2260495,Pine Prairie,Pine Prairie,LA,Louisiana,village,TRUE,22039,Evangeline
+2260530,Pineville,Pineville,LA,Louisiana,city,TRUE,22079,Rapides
+2260565,Pioneer,Pioneer,LA,Louisiana,village,TRUE,22123,West Carroll
+2260600,Pitkin,Pitkin,LA,Louisiana,cdp,FALSE,22115,Vernon
+2260670,Plain Dealing,Plain Dealing,LA,Louisiana,town,TRUE,22015,Bossier
+2260880,Plaquemine,Plaquemine,LA,Louisiana,city,TRUE,22047,Iberville
+2260985,Plaucheville,Plaucheville,LA,Louisiana,village,TRUE,22009,Avoyelles
+2261055,Pleasant Hill,Pleasant Hill,LA,Louisiana,village,TRUE,22085,Sabine
+2261160,Pleasure Bend,Pleasure Bend,LA,Louisiana,cdp,FALSE,22095,St. John the Baptist
+2261440,Pointe a la Hache,Pointe a la Hache,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2261473,Point Place,Point Place,LA,Louisiana,cdp,FALSE,22069,Natchitoches
+2261580,Pollock,Pollock,LA,Louisiana,town,TRUE,22043,Grant
+2261615,Ponchatoula,Ponchatoula,LA,Louisiana,city,TRUE,22105,Tangipahoa
+2261790,Port Allen,Port Allen,LA,Louisiana,city,TRUE,22121,West Baton Rouge
+2261825,Port Barre,Port Barre,LA,Louisiana,town,TRUE,22097,St. Landry
+2262070,Port Sulphur,Port Sulphur,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2262105,Port Vincent,Port Vincent,LA,Louisiana,village,TRUE,22063,Livingston
+2262245,Powhatan,Powhatan,LA,Louisiana,village,TRUE,22069,Natchitoches
+2262280,Poydras,Poydras,LA,Louisiana,cdp,FALSE,22087,St. Bernard
+2262385,Prairieville,Prairieville,LA,Louisiana,cdp,FALSE,22005,Ascension
+2262510,Presquille,Presquille,LA,Louisiana,cdp,FALSE,22109,Terrebonne
+2262647,Prien,Prien,LA,Louisiana,cdp,FALSE,22019,Calcasieu
+2262733,Prospect,Prospect,LA,Louisiana,cdp,FALSE,22043,Grant
+2262770,Provencal,Provencal,LA,Louisiana,village,TRUE,22069,Natchitoches
+2263120,Quitman,Quitman,LA,Louisiana,village,TRUE,22049,Jackson
+2263155,Raceland,Raceland,LA,Louisiana,cdp,FALSE,22057,Lafourche
+2263645,Rayne,Rayne,LA,Louisiana,city,TRUE,22001,Acadia
+2263680,Rayville,Rayville,LA,Louisiana,town,TRUE,22083,Richland
+2263855,Red Chute,Red Chute,LA,Louisiana,cdp,FALSE,22015,Bossier
+2263890,Reddell,Reddell,LA,Louisiana,cdp,FALSE,22039,Evangeline
+2264100,Reeves,Reeves,LA,Louisiana,village,TRUE,22003,Allen
+2264310,Reserve,Reserve,LA,Louisiana,cdp,FALSE,22095,St. John the Baptist
+2264590,Richmond,Richmond,LA,Louisiana,village,TRUE,22065,Madison
+2264660,Richwood,Richwood,LA,Louisiana,town,TRUE,22073,Ouachita
+2264765,Ridgecrest,Ridgecrest,LA,Louisiana,town,TRUE,22029,Concordia
+2264905,Ringgold,Ringgold,LA,Louisiana,town,TRUE,22013,Bienville
+2264975,Rio,Rio,LA,Louisiana,cdp,FALSE,22117,Washington
+2265150,River Ridge,River Ridge,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2265290,Roanoke,Roanoke,LA,Louisiana,cdp,FALSE,22053,Jefferson Davis
+2265325,Robeline,Robeline,LA,Louisiana,village,TRUE,22069,Natchitoches
+2265535,Rock Hill,Rock Hill,LA,Louisiana,cdp,FALSE,22043,Grant
+2265710,Rodessa,Rodessa,LA,Louisiana,village,TRUE,22017,Caddo
+2265850,Romeville,Romeville,LA,Louisiana,cdp,FALSE,22093,St. James
+2266060,Rosedale,Rosedale,LA,Louisiana,village,TRUE,22047,Iberville
+2266165,Roseland,Roseland,LA,Louisiana,town,TRUE,22105,Tangipahoa
+2266200,Rosepine,Rosepine,LA,Louisiana,town,TRUE,22115,Vernon
+2266655,Ruston,Ruston,LA,Louisiana,city,TRUE,22061,Lincoln
+2267215,St. Francisville,St. Francisville,LA,Louisiana,town,TRUE,22125,West Feliciana
+2267250,St. Gabriel,St. Gabriel,LA,Louisiana,city,TRUE,22047,Iberville
+2267355,St. James,St. James,LA,Louisiana,cdp,FALSE,22093,St. James
+2267495,St. Joseph,St. Joseph,LA,Louisiana,town,TRUE,22107,Tensas
+2267600,St. Martinville,St. Martinville,LA,Louisiana,city,TRUE,22099,St. Martin
+2267635,St. Maurice,St. Maurice,LA,Louisiana,cdp,FALSE,22127,Winn
+2267740,St. Rose,St. Rose,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2267880,Saline,Saline,LA,Louisiana,village,TRUE,22013,Bienville
+2268125,Sarepta,Sarepta,LA,Louisiana,town,TRUE,22119,Webster
+2268300,Schriever,Schriever,LA,Louisiana,cdp,FALSE,22109,Terrebonne
+2268475,Scott,Scott,LA,Louisiana,city,TRUE,22055,Lafayette
+2269225,Shenandoah,Shenandoah,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2269455,Shongaloo,Shongaloo,LA,Louisiana,village,TRUE,22119,Webster
+2270000,Shreveport,Shreveport,LA,Louisiana,city,TRUE,22017,Caddo
+2270175,Sibley,Sibley,LA,Louisiana,town,TRUE,22119,Webster
+2270245,Sicily Island,Sicily Island,LA,Louisiana,village,TRUE,22025,Catahoula
+2270385,Sikes,Sikes,LA,Louisiana,village,TRUE,22127,Winn
+2270525,Simmesport,Simmesport,LA,Louisiana,town,TRUE,22009,Avoyelles
+2270595,Simpson,Simpson,LA,Louisiana,village,TRUE,22115,Vernon
+2270630,Simsboro,Simsboro,LA,Louisiana,village,TRUE,22061,Lincoln
+2270665,Singer,Singer,LA,Louisiana,cdp,FALSE,22011,Beauregard
+2270675,Siracusaville,Siracusaville,LA,Louisiana,cdp,FALSE,22101,St. Mary
+2270770,Slaughter,Slaughter,LA,Louisiana,town,TRUE,22037,East Feliciana
+2270805,Slidell,Slidell,LA,Louisiana,city,TRUE,22103,St. Tammany
+2271190,Sorrel,Sorrel,LA,Louisiana,cdp,FALSE,22101,St. Mary
+2271225,Sorrento,Sorrento,LA,Louisiana,town,TRUE,22005,Ascension
+2271820,South Mansfield,South Mansfield,LA,Louisiana,village,TRUE,22031,De Soto
+2272092,South Vacherie,South Vacherie,LA,Louisiana,cdp,FALSE,22093,St. James
+2272170,Spearsville,Spearsville,LA,Louisiana,village,TRUE,22111,Union
+2272310,Spokane,Spokane,LA,Louisiana,cdp,FALSE,22029,Concordia
+2272415,Springfield,Springfield,LA,Louisiana,town,TRUE,22063,Livingston
+2272485,Springhill,Springhill,LA,Louisiana,city,TRUE,22119,Webster
+2272800,Stanley,Stanley,LA,Louisiana,village,TRUE,22031,De Soto
+2272975,Starks,Starks,LA,Louisiana,cdp,FALSE,22019,Calcasieu
+2273010,Start,Start,LA,Louisiana,cdp,FALSE,22083,Richland
+2273255,Sterlington,Sterlington,LA,Louisiana,town,TRUE,22073,Ouachita
+2273395,Stonewall,Stonewall,LA,Louisiana,town,TRUE,22031,De Soto
+2273570,Sugartown,Sugartown,LA,Louisiana,cdp,FALSE,22011,Beauregard
+2273640,Sulphur,Sulphur,LA,Louisiana,city,TRUE,22019,Calcasieu
+2273955,Sun,Sun,LA,Louisiana,village,TRUE,22103,St. Tammany
+2274060,Sunset,Sunset,LA,Louisiana,town,TRUE,22097,St. Landry
+2274235,Supreme,Supreme,LA,Louisiana,cdp,FALSE,22007,Assumption
+2274340,Swartz,Swartz,LA,Louisiana,cdp,FALSE,22073,Ouachita
+2274550,Taft,Taft,LA,Louisiana,cdp,FALSE,22089,St. Charles
+2274690,Tallulah,Tallulah,LA,Louisiana,city,TRUE,22065,Madison
+2274760,Tangipahoa,Tangipahoa,LA,Louisiana,village,TRUE,22105,Tangipahoa
+2275180,Terrytown,Terrytown,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2275425,Thibodaux,Thibodaux,LA,Louisiana,city,TRUE,22057,Lafourche
+2275670,Tickfaw,Tickfaw,LA,Louisiana,village,TRUE,22105,Tangipahoa
+2275740,Timberlane,Timberlane,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2276440,Triumph,Triumph,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2276475,Trout,Trout,LA,Louisiana,cdp,FALSE,22059,LaSalle
+2276615,Tullos,Tullos,LA,Louisiana,town,TRUE,22059,LaSalle
+2276685,Turkey Creek,Turkey Creek,LA,Louisiana,village,TRUE,22039,Evangeline
+2277035,Union,Union,LA,Louisiana,cdp,FALSE,22093,St. James
+2277490,Urania,Urania,LA,Louisiana,town,TRUE,22059,LaSalle
+2277910,Varnado,Varnado,LA,Louisiana,village,TRUE,22117,Washington
+2278015,Venice,Venice,LA,Louisiana,cdp,FALSE,22075,Plaquemines
+2278050,Ventress,Ventress,LA,Louisiana,cdp,FALSE,22077,Pointe Coupee
+2278470,Vidalia,Vidalia,LA,Louisiana,town,TRUE,22029,Concordia
+2278540,Vienna,Vienna,LA,Louisiana,town,TRUE,22061,Lincoln
+2278545,Vienna Bend,Vienna Bend,LA,Louisiana,cdp,FALSE,22069,Natchitoches
+2278680,Village St. George,Village St. George,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2278715,Ville Platte,Ville Platte,LA,Louisiana,city,TRUE,22039,Evangeline
+2278820,Vinton,Vinton,LA,Louisiana,town,TRUE,22019,Calcasieu
+2278855,Violet,Violet,LA,Louisiana,cdp,FALSE,22087,St. Bernard
+2278890,Vivian,Vivian,LA,Louisiana,town,TRUE,22017,Caddo
+2279100,Waggaman,Waggaman,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2279240,Walker,Walker,LA,Louisiana,town,TRUE,22063,Livingston
+2279275,Wallace,Wallace,LA,Louisiana,cdp,FALSE,22095,St. John the Baptist
+2279310,Wallace Ridge,Wallace Ridge,LA,Louisiana,cdp,FALSE,22025,Catahoula
+2279870,Washington,Washington,LA,Louisiana,town,TRUE,22097,St. Landry
+2279940,Waterproof,Waterproof,LA,Louisiana,town,TRUE,22107,Tensas
+2280010,Watson,Watson,LA,Louisiana,cdp,FALSE,22063,Livingston
+2280360,Welcome,Welcome,LA,Louisiana,cdp,FALSE,22093,St. James
+2280430,Welsh,Welsh,LA,Louisiana,town,TRUE,22053,Jefferson Davis
+2280815,Westlake,Westlake,LA,Louisiana,city,TRUE,22019,Calcasieu
+2280920,Westminster,Westminster,LA,Louisiana,cdp,FALSE,22033,East Baton Rouge
+2280955,West Monroe,West Monroe,LA,Louisiana,city,TRUE,22073,Ouachita
+2281165,Westwego,Westwego,LA,Louisiana,city,TRUE,22051,Jefferson
+2281375,White Castle,White Castle,LA,Louisiana,town,TRUE,22047,Iberville
+2282215,Wilson,Wilson,LA,Louisiana,village,TRUE,22037,East Feliciana
+2282460,Winnfield,Winnfield,LA,Louisiana,city,TRUE,22127,Winn
+2282495,Winnsboro,Winnsboro,LA,Louisiana,city,TRUE,22041,Franklin
+2282565,Wisner,Wisner,LA,Louisiana,town,TRUE,22041,Franklin
+2283002,Woodmere,Woodmere,LA,Louisiana,cdp,FALSE,22051,Jefferson
+2283125,Woodworth,Woodworth,LA,Louisiana,town,TRUE,22079,Rapides
+2283335,Youngsville,Youngsville,LA,Louisiana,city,TRUE,22055,Lafayette
+2283405,Zachary,Zachary,LA,Louisiana,city,TRUE,22033,East Baton Rouge
+2283685,Zwolle,Zwolle,LA,Louisiana,town,TRUE,22085,Sabine

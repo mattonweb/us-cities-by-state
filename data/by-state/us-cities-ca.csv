@@ -1,0 +1,1619 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+0600135,Acalanes Ridge,Acalanes Ridge,CA,California,cdp,FALSE,06013,Contra Costa
+0600156,Acampo,Acampo,CA,California,cdp,FALSE,06077,San Joaquin
+0600212,Acton,Acton,CA,California,cdp,FALSE,06037,Los Angeles
+0600296,Adelanto,Adelanto,CA,California,city,TRUE,06071,San Bernardino
+0600310,Adin,Adin,CA,California,cdp,FALSE,06049,Modoc
+0600394,Agoura Hills,Agoura Hills,CA,California,city,TRUE,06037,Los Angeles
+0600450,Agua Dulce,Agua Dulce,CA,California,cdp,FALSE,06037,Los Angeles
+0600464,Aguanga,Aguanga,CA,California,cdp,FALSE,06065,Riverside
+0600478,Ahwahnee,Ahwahnee,CA,California,cdp,FALSE,06039,Madera
+0600535,Airport,Airport,CA,California,cdp,FALSE,06099,Stanislaus
+0600562,Alameda,Alameda,CA,California,city,TRUE,06001,Alameda
+0600618,Alamo,Alamo,CA,California,cdp,FALSE,06013,Contra Costa
+0600674,Albany,Albany,CA,California,city,TRUE,06001,Alameda
+0600716,Albion,Albion,CA,California,cdp,FALSE,06045,Mendocino
+0600786,Alderpoint,Alderpoint,CA,California,cdp,FALSE,06023,Humboldt
+0600884,Alhambra,Alhambra,CA,California,city,TRUE,06037,Los Angeles
+0600898,Alhambra Valley,Alhambra Valley,CA,California,cdp,FALSE,06013,Contra Costa
+0600947,Aliso Viejo,Aliso Viejo,CA,California,city,TRUE,06059,Orange
+0600982,Alleghany,Alleghany,CA,California,cdp,FALSE,06091,Sierra
+0600996,Allendale,Allendale,CA,California,cdp,FALSE,06095,Solano
+0601010,Allensworth,Allensworth,CA,California,cdp,FALSE,06107,Tulare
+0601094,Almanor,Almanor,CA,California,cdp,FALSE,06063,Plumas
+0601150,Alondra Park,Alondra Park,CA,California,cdp,FALSE,06037,Los Angeles
+0601164,Alpaugh,Alpaugh,CA,California,cdp,FALSE,06107,Tulare
+0601192,Alpine,Alpine,CA,California,cdp,FALSE,06073,San Diego
+0601228,Alpine Village,Alpine Village,CA,California,cdp,FALSE,06003,Alpine
+0601276,Alta,Alta,CA,California,cdp,FALSE,06061,Placer
+0601290,Altadena,Altadena,CA,California,cdp,FALSE,06037,Los Angeles
+0601358,Alta Sierra,Alta Sierra,CA,California,cdp,FALSE,06029,Kern
+0601360,Alta Sierra,Alta Sierra,CA,California,cdp,FALSE,06057,Nevada
+0601416,Alto,Alto,CA,California,cdp,FALSE,06041,Marin
+0601444,Alturas,Alturas,CA,California,city,TRUE,06049,Modoc
+0601458,Alum Rock,Alum Rock,CA,California,cdp,FALSE,06085,Santa Clara
+0601514,Amador City,Amador City,CA,California,city,TRUE,06005,Amador
+0601518,Amador Pines,Amador Pines,CA,California,cdp,FALSE,06005,Amador
+0601640,American Canyon,American Canyon,CA,California,city,TRUE,06055,Napa
+0601651,Amesti,Amesti,CA,California,cdp,FALSE,06087,Santa Cruz
+0602000,Anaheim,Anaheim,CA,California,city,TRUE,06059,Orange
+0602028,Anchor Bay,Anchor Bay,CA,California,cdp,FALSE,06045,Mendocino
+0602042,Anderson,Anderson,CA,California,city,TRUE,06089,Shasta
+0602112,Angels,Angels,CA,California,city,TRUE,06009,Calaveras
+0602168,Angwin,Angwin,CA,California,cdp,FALSE,06055,Napa
+0602210,Antelope,Antelope,CA,California,cdp,FALSE,06067,Sacramento
+0602252,Antioch,Antioch,CA,California,city,TRUE,06013,Contra Costa
+0602294,Anza,Anza,CA,California,cdp,FALSE,06065,Riverside
+0602364,Apple Valley,Apple Valley,CA,California,town,TRUE,06071,San Bernardino
+0602378,Aptos,Aptos,CA,California,cdp,FALSE,06087,Santa Cruz
+0602382,Aptos Hills-Larkin Valley,Aptos Hills-Larkin Valley,CA,California,cdp,FALSE,06087,Santa Cruz
+0602420,Arbuckle,Arbuckle,CA,California,cdp,FALSE,06011,Colusa
+0602462,Arcadia,Arcadia,CA,California,city,TRUE,06037,Los Angeles
+0602476,Arcata,Arcata,CA,California,city,TRUE,06023,Humboldt
+0602553,Arden-Arcade,Arden-Arcade,CA,California,cdp,FALSE,06067,Sacramento
+0602700,Armona,Armona,CA,California,cdp,FALSE,06031,Kings
+0602770,Arnold,Arnold,CA,California,cdp,FALSE,06009,Calaveras
+0602812,Aromas,Aromas,CA,California,cdp,FALSE,06069,San Benito
+0602868,Arroyo Grande,Arroyo Grande,CA,California,city,TRUE,06079,San Luis Obispo
+0602896,Artesia,Artesia,CA,California,city,TRUE,06037,Los Angeles
+0602910,Artois,Artois,CA,California,cdp,FALSE,06021,Glenn
+0602924,Arvin,Arvin,CA,California,city,TRUE,06029,Kern
+0602980,Ashland,Ashland,CA,California,cdp,FALSE,06001,Alameda
+0603026,Aspen Springs,Aspen Springs,CA,California,cdp,FALSE,06051,Mono
+0603064,Atascadero,Atascadero,CA,California,city,TRUE,06079,San Luis Obispo
+0603092,Atherton,Atherton,CA,California,town,TRUE,06081,San Mateo
+0603162,Atwater,Atwater,CA,California,city,TRUE,06047,Merced
+0603190,Auberry,Auberry,CA,California,cdp,FALSE,06019,Fresno
+0603204,Auburn,Auburn,CA,California,city,TRUE,06061,Placer
+0603205,Auburn Lake Trails,Auburn Lake Trails,CA,California,cdp,FALSE,06017,El Dorado
+0603209,August,August,CA,California,cdp,FALSE,06077,San Joaquin
+0603274,Avalon,Avalon,CA,California,city,TRUE,06037,Los Angeles
+0603302,Avenal,Avenal,CA,California,city,TRUE,06031,Kings
+0603316,Avery,Avery,CA,California,cdp,FALSE,06009,Calaveras
+0603330,Avila Beach,Avila Beach,CA,California,cdp,FALSE,06079,San Luis Obispo
+0603344,Avocado Heights,Avocado Heights,CA,California,cdp,FALSE,06037,Los Angeles
+0603386,Azusa,Azusa,CA,California,city,TRUE,06037,Los Angeles
+0603512,Baker,Baker,CA,California,cdp,FALSE,06071,San Bernardino
+0603526,Bakersfield,Bakersfield,CA,California,city,TRUE,06029,Kern
+0603546,Bakersfield Country Club,Bakersfield Country Club,CA,California,cdp,FALSE,06029,Kern
+0603666,Baldwin Park,Baldwin Park,CA,California,city,TRUE,06037,Los Angeles
+0603694,Ballard,Ballard,CA,California,cdp,FALSE,06083,Santa Barbara
+0603708,Ballico,Ballico,CA,California,cdp,FALSE,06047,Merced
+0603792,Bangor,Bangor,CA,California,cdp,FALSE,06007,Butte
+0603820,Banning,Banning,CA,California,city,TRUE,06065,Riverside
+0604030,Barstow,Barstow,CA,California,city,TRUE,06071,San Bernardino
+0604198,Bass Lake,Bass Lake,CA,California,cdp,FALSE,06039,Madera
+0604415,Bay Point,Bay Point,CA,California,cdp,FALSE,06013,Contra Costa
+0604470,Bayview,Bayview,CA,California,cdp,FALSE,06013,Contra Costa
+0604478,Bayview,Bayview,CA,California,cdp,FALSE,06023,Humboldt
+0604549,Baywood Park,Baywood Park,CA,California,cdp,FALSE,06081,San Mateo
+0604576,Beale AFB,Beale AFB,CA,California,cdp,FALSE,06115,Yuba
+0604632,Bear Creek,Bear Creek,CA,California,cdp,FALSE,06047,Merced
+0604716,Bear Valley,Bear Valley,CA,California,cdp,FALSE,06003,Alpine
+0604730,Bear Valley,Bear Valley,CA,California,cdp,FALSE,06043,Mariposa
+0604734,Bear Valley Springs,Bear Valley Springs,CA,California,cdp,FALSE,06029,Kern
+0604758,Beaumont,Beaumont,CA,California,city,TRUE,06065,Riverside
+0604772,Beckwourth,Beckwourth,CA,California,cdp,FALSE,06063,Plumas
+0604856,Belden,Belden,CA,California,cdp,FALSE,06063,Plumas
+0604870,Bell,Bell,CA,California,city,TRUE,06037,Los Angeles
+0604926,Bella Vista,Bella Vista,CA,California,cdp,FALSE,06089,Shasta
+0604938,Bell Canyon,Bell Canyon,CA,California,cdp,FALSE,06111,Ventura
+0604982,Bellflower,Bellflower,CA,California,city,TRUE,06037,Los Angeles
+0604996,Bell Gardens,Bell Gardens,CA,California,city,TRUE,06037,Los Angeles
+0605108,Belmont,Belmont,CA,California,city,TRUE,06081,San Mateo
+0605164,Belvedere,Belvedere,CA,California,city,TRUE,06041,Marin
+0605262,Benbow,Benbow,CA,California,cdp,FALSE,06023,Humboldt
+0605276,Bend,Bend,CA,California,cdp,FALSE,06103,Tehama
+0605290,Benicia,Benicia,CA,California,city,TRUE,06095,Solano
+0605332,Ben Lomond,Ben Lomond,CA,California,cdp,FALSE,06087,Santa Cruz
+0605346,Benton,Benton,CA,California,cdp,FALSE,06051,Mono
+0605356,Benton Park,Benton Park,CA,California,cdp,FALSE,06029,Kern
+0606000,Berkeley,Berkeley,CA,California,city,TRUE,06001,Alameda
+0606028,Bermuda Dunes,Bermuda Dunes,CA,California,cdp,FALSE,06065,Riverside
+0606070,Berry Creek,Berry Creek,CA,California,cdp,FALSE,06007,Butte
+0606150,Bertsch-Oceanview,Bertsch-Oceanview,CA,California,cdp,FALSE,06015,Del Norte
+0606210,Bethel Island,Bethel Island,CA,California,cdp,FALSE,06013,Contra Costa
+0606308,Beverly Hills,Beverly Hills,CA,California,city,TRUE,06037,Los Angeles
+0606336,Bieber,Bieber,CA,California,cdp,FALSE,06035,Lassen
+0606406,Big Bear City,Big Bear City,CA,California,cdp,FALSE,06071,San Bernardino
+0606434,Big Bear Lake,Big Bear Lake,CA,California,city,TRUE,06071,San Bernardino
+0606475,Big Bend,Big Bend,CA,California,cdp,FALSE,06089,Shasta
+0606518,Big Creek,Big Creek,CA,California,cdp,FALSE,06019,Fresno
+0606560,Biggs,Biggs,CA,California,city,TRUE,06007,Butte
+0606567,Big Lagoon,Big Lagoon,CA,California,cdp,FALSE,06023,Humboldt
+0606616,Big Pine,Big Pine,CA,California,cdp,FALSE,06027,Inyo
+0606635,Big River,Big River,CA,California,cdp,FALSE,06071,San Bernardino
+0606728,Biola,Biola,CA,California,cdp,FALSE,06019,Fresno
+0606798,Bishop,Bishop,CA,California,city,TRUE,06027,Inyo
+0606928,Blackhawk,Blackhawk,CA,California,cdp,FALSE,06013,Contra Costa
+0606935,Blacklake,Blacklake,CA,California,cdp,FALSE,06079,San Luis Obispo
+0606982,Black Point-Green Point,Black Point-Green Point,CA,California,cdp,FALSE,06041,Marin
+0606994,Blairsden,Blairsden,CA,California,cdp,FALSE,06063,Plumas
+0607036,Bloomfield,Bloomfield,CA,California,cdp,FALSE,06097,Sonoma
+0607064,Bloomington,Bloomington,CA,California,cdp,FALSE,06071,San Bernardino
+0607162,Blue Lake,Blue Lake,CA,California,city,TRUE,06023,Humboldt
+0607172,Bluewater,Bluewater,CA,California,cdp,FALSE,06071,San Bernardino
+0607218,Blythe,Blythe,CA,California,city,TRUE,06065,Riverside
+0607246,Bodega,Bodega,CA,California,cdp,FALSE,06097,Sonoma
+0607260,Bodega Bay,Bodega Bay,CA,California,cdp,FALSE,06097,Sonoma
+0607274,Bodfish,Bodfish,CA,California,cdp,FALSE,06029,Kern
+0607316,Bolinas,Bolinas,CA,California,cdp,FALSE,06041,Marin
+0607372,Bombay Beach,Bombay Beach,CA,California,cdp,FALSE,06025,Imperial
+0607378,Bonadelle Ranchos,Bonadelle Ranchos,CA,California,cdp,FALSE,06039,Madera
+0607414,Bonita,Bonita,CA,California,cdp,FALSE,06073,San Diego
+0607470,Bonny Doon,Bonny Doon,CA,California,cdp,FALSE,06087,Santa Cruz
+0607498,Bonsall,Bonsall,CA,California,cdp,FALSE,06073,San Diego
+0607512,Boonville,Boonville,CA,California,cdp,FALSE,06045,Mendocino
+0607525,Bootjack,Bootjack,CA,California,cdp,FALSE,06043,Mariposa
+0607568,Boron,Boron,CA,California,cdp,FALSE,06029,Kern
+0607578,Boronda,Boronda,CA,California,cdp,FALSE,06053,Monterey
+0607596,Borrego Springs,Borrego Springs,CA,California,cdp,FALSE,06073,San Diego
+0607624,Bostonia,Bostonia,CA,California,cdp,FALSE,06073,San Diego
+0607652,Boulder Creek,Boulder Creek,CA,California,cdp,FALSE,06087,Santa Cruz
+0607694,Boulevard,Boulevard,CA,California,cdp,FALSE,06073,San Diego
+0607750,Bowles,Bowles,CA,California,cdp,FALSE,06019,Fresno
+0607848,Boyes Hot Springs,Boyes Hot Springs,CA,California,cdp,FALSE,06097,Sonoma
+0607946,Bradbury,Bradbury,CA,California,city,TRUE,06037,Los Angeles
+0607974,Bradley,Bradley,CA,California,cdp,FALSE,06053,Monterey
+0608058,Brawley,Brawley,CA,California,city,TRUE,06025,Imperial
+0608100,Brea,Brea,CA,California,city,TRUE,06059,Orange
+0608142,Brentwood,Brentwood,CA,California,city,TRUE,06013,Contra Costa
+0608172,Bret Harte,Bret Harte,CA,California,cdp,FALSE,06099,Stanislaus
+0608240,Bridgeport,Bridgeport,CA,California,cdp,FALSE,06051,Mono
+0608310,Brisbane,Brisbane,CA,California,city,TRUE,06081,San Mateo
+0608338,Broadmoor,Broadmoor,CA,California,cdp,FALSE,06081,San Mateo
+0608478,Brookdale,Brookdale,CA,California,cdp,FALSE,06087,Santa Cruz
+0608506,Brooks,Brooks,CA,California,cdp,FALSE,06113,Yolo
+0608530,Brooktrails,Brooktrails,CA,California,cdp,FALSE,06045,Mendocino
+0608680,Buckhorn,Buckhorn,CA,California,cdp,FALSE,06005,Amador
+0608716,Buck Meadows,Buck Meadows,CA,California,cdp,FALSE,06043,Mariposa
+0608744,Bucks Lake,Bucks Lake,CA,California,cdp,FALSE,06063,Plumas
+0608758,Buellton,Buellton,CA,California,city,TRUE,06083,Santa Barbara
+0608786,Buena Park,Buena Park,CA,California,city,TRUE,06059,Orange
+0608828,Buena Vista,Buena Vista,CA,California,cdp,FALSE,06005,Amador
+0608954,Burbank,Burbank,CA,California,city,TRUE,06037,Los Angeles
+0608968,Burbank,Burbank,CA,California,cdp,FALSE,06085,Santa Clara
+0609066,Burlingame,Burlingame,CA,California,city,TRUE,06081,San Mateo
+0609122,Burney,Burney,CA,California,cdp,FALSE,06089,Shasta
+0609150,Burnt Ranch,Burnt Ranch,CA,California,cdp,FALSE,06105,Trinity
+0609310,Butte Creek Canyon,Butte Creek Canyon,CA,California,cdp,FALSE,06007,Butte
+0609318,Butte Meadows,Butte Meadows,CA,California,cdp,FALSE,06007,Butte
+0609324,Butte Valley,Butte Valley,CA,California,cdp,FALSE,06007,Butte
+0609332,Buttonwillow,Buttonwillow,CA,California,cdp,FALSE,06029,Kern
+0609346,Byron,Byron,CA,California,cdp,FALSE,06013,Contra Costa
+0609353,Bystrom,Bystrom,CA,California,cdp,FALSE,06099,Stanislaus
+0609360,Cabazon,Cabazon,CA,California,cdp,FALSE,06065,Riverside
+0609598,Calabasas,Calabasas,CA,California,city,TRUE,06037,Los Angeles
+0609710,Calexico,Calexico,CA,California,city,TRUE,06025,Imperial
+0609780,California City,California City,CA,California,city,TRUE,06029,Kern
+0609822,California Hot Springs,California Hot Springs,CA,California,cdp,FALSE,06107,Tulare
+0609834,California Pines,California Pines,CA,California,cdp,FALSE,06049,Modoc
+0609835,California Polytechnic State University,California Polytechnic State University,CA,California,cdp,FALSE,06079,San Luis Obispo
+0609864,Calimesa,Calimesa,CA,California,city,TRUE,06065,Riverside
+0609878,Calipatria,Calipatria,CA,California,city,TRUE,06025,Imperial
+0609892,Calistoga,Calistoga,CA,California,city,TRUE,06055,Napa
+0609948,Callender,Callender,CA,California,cdp,FALSE,06079,San Luis Obispo
+0609990,Calpella,Calpella,CA,California,cdp,FALSE,06045,Mendocino
+0610004,Calpine,Calpine,CA,California,cdp,FALSE,06091,Sierra
+0610032,Calwa,Calwa,CA,California,cdp,FALSE,06019,Fresno
+0610042,Camanche North Shore,Camanche North Shore,CA,California,cdp,FALSE,06005,Amador
+0610044,Camanche Village,Camanche Village,CA,California,cdp,FALSE,06005,Amador
+0610046,Camarillo,Camarillo,CA,California,city,TRUE,06111,Ventura
+0610074,Cambria,Cambria,CA,California,cdp,FALSE,06079,San Luis Obispo
+0610088,Cambrian Park,Cambrian Park,CA,California,cdp,FALSE,06085,Santa Clara
+0610256,Cameron Park,Cameron Park,CA,California,cdp,FALSE,06017,El Dorado
+0610270,Camino,Camino,CA,California,cdp,FALSE,06017,El Dorado
+0610301,Camino Tassajara,Camino Tassajara,CA,California,cdp,FALSE,06013,Contra Costa
+0610345,Campbell,Campbell,CA,California,city,TRUE,06085,Santa Clara
+0610494,Camp Nelson,Camp Nelson,CA,California,cdp,FALSE,06107,Tulare
+0610508,Campo,Campo,CA,California,cdp,FALSE,06073,San Diego
+0610536,Campo Seco,Campo Seco,CA,California,cdp,FALSE,06009,Calaveras
+0610554,Camp Pendleton Mainside,Camp Pendleton Mainside,CA,California,cdp,FALSE,06073,San Diego
+0610561,Camp Pendleton South,Camp Pendleton South,CA,California,cdp,FALSE,06073,San Diego
+0610676,Camptonville,Camptonville,CA,California,cdp,FALSE,06115,Yuba
+0610732,Canby,Canby,CA,California,cdp,FALSE,06049,Modoc
+0610816,Cantua Creek,Cantua Creek,CA,California,cdp,FALSE,06019,Fresno
+0610914,Canyondam,Canyondam,CA,California,cdp,FALSE,06063,Plumas
+0610928,Canyon Lake,Canyon Lake,CA,California,city,TRUE,06065,Riverside
+0611040,Capitola,Capitola,CA,California,city,TRUE,06087,Santa Cruz
+0611166,Caribou,Caribou,CA,California,cdp,FALSE,06063,Plumas
+0611194,Carlsbad,Carlsbad,CA,California,city,TRUE,06073,San Diego
+0611250,Carmel-by-the-Sea,Carmel-by-the-Sea,CA,California,city,TRUE,06053,Monterey
+0611324,Carmel Valley Village,Carmel Valley Village,CA,California,cdp,FALSE,06053,Monterey
+0611376,Carmet,Carmet,CA,California,cdp,FALSE,06097,Sonoma
+0611390,Carmichael,Carmichael,CA,California,cdp,FALSE,06067,Sacramento
+0611418,Carnelian Bay,Carnelian Bay,CA,California,cdp,FALSE,06061,Placer
+0611446,Carpinteria,Carpinteria,CA,California,city,TRUE,06083,Santa Barbara
+0611481,Carrick,Carrick,CA,California,cdp,FALSE,06093,Siskiyou
+0611530,Carson,Carson,CA,California,city,TRUE,06037,Los Angeles
+0611600,Cartago,Cartago,CA,California,cdp,FALSE,06027,Inyo
+0611614,Caruthers,Caruthers,CA,California,cdp,FALSE,06019,Fresno
+0611656,Casa Conejo,Casa Conejo,CA,California,cdp,FALSE,06111,Ventura
+0611691,Casa de Oro-Mount Helix,Casa de Oro-Mount Helix,CA,California,cdp,FALSE,06073,San Diego
+0611696,Casa Loma,Casa Loma,CA,California,cdp,FALSE,06029,Kern
+0611754,Casmalia,Casmalia,CA,California,cdp,FALSE,06083,Santa Barbara
+0611768,Caspar,Caspar,CA,California,cdp,FALSE,06045,Mendocino
+0611782,Cassel,Cassel,CA,California,cdp,FALSE,06089,Shasta
+0611796,Castaic,Castaic,CA,California,cdp,FALSE,06037,Los Angeles
+0611824,Castella,Castella,CA,California,cdp,FALSE,06089,Shasta
+0611915,Castle Hill,Castle Hill,CA,California,cdp,FALSE,06013,Contra Costa
+0611964,Castro Valley,Castro Valley,CA,California,cdp,FALSE,06001,Alameda
+0611978,Castroville,Castroville,CA,California,cdp,FALSE,06053,Monterey
+0612048,Cathedral City,Cathedral City,CA,California,city,TRUE,06065,Riverside
+0612062,Catheys Valley,Catheys Valley,CA,California,cdp,FALSE,06043,Mariposa
+0612132,Cayucos,Cayucos,CA,California,cdp,FALSE,06079,San Luis Obispo
+0612146,Cazadero,Cazadero,CA,California,cdp,FALSE,06097,Sonoma
+0612216,Cedar Flat,Cedar Flat,CA,California,cdp,FALSE,06061,Placer
+0612300,Cedar Ridge,Cedar Ridge,CA,California,cdp,FALSE,06109,Tuolumne
+0612314,Cedar Slope,Cedar Slope,CA,California,cdp,FALSE,06107,Tulare
+0612328,Cedarville,Cedarville,CA,California,cdp,FALSE,06049,Modoc
+0612412,Centerville,Centerville,CA,California,cdp,FALSE,06019,Fresno
+0612415,Centerville,Centerville,CA,California,cdp,FALSE,06089,Shasta
+0612524,Ceres,Ceres,CA,California,city,TRUE,06099,Stanislaus
+0612552,Cerritos,Cerritos,CA,California,city,TRUE,06037,Los Angeles
+0612594,Chalfant,Chalfant,CA,California,cdp,FALSE,06051,Mono
+0612612,Challenge-Brownsville,Challenge-Brownsville,CA,California,cdp,FALSE,06115,Yuba
+0612669,Channel Islands Beach,Channel Islands Beach,CA,California,cdp,FALSE,06111,Ventura
+0612730,Charleston View,Charleston View,CA,California,cdp,FALSE,06027,Inyo
+0612734,Charter Oak,Charter Oak,CA,California,cdp,FALSE,06037,Los Angeles
+0612818,Cherokee,Cherokee,CA,California,cdp,FALSE,06007,Butte
+0612860,Cherokee Strip,Cherokee Strip,CA,California,cdp,FALSE,06029,Kern
+0612902,Cherryland,Cherryland,CA,California,cdp,FALSE,06001,Alameda
+0612916,Cherry Valley,Cherry Valley,CA,California,cdp,FALSE,06065,Riverside
+0612930,Chester,Chester,CA,California,cdp,FALSE,06063,Plumas
+0613014,Chico,Chico,CA,California,city,TRUE,06007,Butte
+0613077,Chilcoot-Vinton,Chilcoot-Vinton,CA,California,cdp,FALSE,06063,Plumas
+0613157,China Lake Acres,China Lake Acres,CA,California,cdp,FALSE,06029,Kern
+0613182,Chinese Camp,Chinese Camp,CA,California,cdp,FALSE,06109,Tuolumne
+0613210,Chino,Chino,CA,California,city,TRUE,06071,San Bernardino
+0613214,Chino Hills,Chino Hills,CA,California,city,TRUE,06071,San Bernardino
+0613278,Choctaw Valley,Choctaw Valley,CA,California,cdp,FALSE,06029,Kern
+0613294,Chowchilla,Chowchilla,CA,California,city,TRUE,06039,Madera
+0613364,Chualar,Chualar,CA,California,cdp,FALSE,06053,Monterey
+0613392,Chula Vista,Chula Vista,CA,California,city,TRUE,06073,San Diego
+0613560,Citrus,Citrus,CA,California,cdp,FALSE,06037,Los Angeles
+0613588,Citrus Heights,Citrus Heights,CA,California,city,TRUE,06067,Sacramento
+0613756,Claremont,Claremont,CA,California,city,TRUE,06037,Los Angeles
+0613784,Clarksburg,Clarksburg,CA,California,cdp,FALSE,06113,Yolo
+0613854,Clay,Clay,CA,California,cdp,FALSE,06067,Sacramento
+0613882,Clayton,Clayton,CA,California,city,TRUE,06013,Contra Costa
+0613910,Clear Creek,Clear Creek,CA,California,cdp,FALSE,06035,Lassen
+0613945,Clearlake,Clearlake,CA,California,city,TRUE,06033,Lake
+0613966,Clearlake Oaks,Clearlake Oaks,CA,California,cdp,FALSE,06033,Lake
+0613985,Clearlake Riviera,Clearlake Riviera,CA,California,cdp,FALSE,06033,Lake
+0614008,Cleone,Cleone,CA,California,cdp,FALSE,06045,Mendocino
+0614106,Clio,Clio,CA,California,cdp,FALSE,06063,Plumas
+0614148,Clipper Mills,Clipper Mills,CA,California,cdp,FALSE,06007,Butte
+0614190,Cloverdale,Cloverdale,CA,California,city,TRUE,06097,Sonoma
+0614218,Clovis,Clovis,CA,California,city,TRUE,06019,Fresno
+0614232,Clyde,Clyde,CA,California,cdp,FALSE,06013,Contra Costa
+0614260,Coachella,Coachella,CA,California,city,TRUE,06065,Riverside
+0614274,Coalinga,Coalinga,CA,California,city,TRUE,06019,Fresno
+0614288,Coarsegold,Coarsegold,CA,California,cdp,FALSE,06039,Madera
+0614302,Cobb,Cobb,CA,California,cdp,FALSE,06033,Lake
+0614406,Coffee Creek,Coffee Creek,CA,California,cdp,FALSE,06105,Trinity
+0614442,Cohasset,Cohasset,CA,California,cdp,FALSE,06007,Butte
+0614450,Cold Springs,Cold Springs,CA,California,cdp,FALSE,06017,El Dorado
+0614454,Cold Springs,Cold Springs,CA,California,cdp,FALSE,06109,Tuolumne
+0614484,Coleville,Coleville,CA,California,cdp,FALSE,06051,Mono
+0614498,Colfax,Colfax,CA,California,city,TRUE,06061,Placer
+0614554,College City,College City,CA,California,cdp,FALSE,06011,Colusa
+0614708,Collierville,Collierville,CA,California,cdp,FALSE,06077,San Joaquin
+0614736,Colma,Colma,CA,California,town,TRUE,06081,San Mateo
+0614764,Coloma,Coloma,CA,California,cdp,FALSE,06017,El Dorado
+0614890,Colton,Colton,CA,California,city,TRUE,06071,San Bernardino
+0614904,Columbia,Columbia,CA,California,cdp,FALSE,06109,Tuolumne
+0614946,Colusa,Colusa,CA,California,city,TRUE,06011,Colusa
+0614974,Commerce,Commerce,CA,California,city,TRUE,06037,Los Angeles
+0615030,Comptche,Comptche,CA,California,cdp,FALSE,06045,Mendocino
+0615044,Compton,Compton,CA,California,city,TRUE,06037,Los Angeles
+0616000,Concord,Concord,CA,California,city,TRUE,06013,Contra Costa
+0616035,Concow,Concow,CA,California,cdp,FALSE,06007,Butte
+0616090,Contra Costa Centre,Contra Costa Centre,CA,California,cdp,FALSE,06013,Contra Costa
+0616210,Copperopolis,Copperopolis,CA,California,cdp,FALSE,06009,Calaveras
+0616224,Corcoran,Corcoran,CA,California,city,TRUE,06031,Kings
+0616322,Corning,Corning,CA,California,city,TRUE,06103,Tehama
+0616350,Corona,Corona,CA,California,city,TRUE,06065,Riverside
+0616378,Coronado,Coronado,CA,California,city,TRUE,06073,San Diego
+0616420,Coronita,Coronita,CA,California,cdp,FALSE,06065,Riverside
+0616434,Corralitos,Corralitos,CA,California,cdp,FALSE,06087,Santa Cruz
+0616462,Corte Madera,Corte Madera,CA,California,town,TRUE,06041,Marin
+0616532,Costa Mesa,Costa Mesa,CA,California,city,TRUE,06059,Orange
+0616560,Cotati,Cotati,CA,California,city,TRUE,06097,Sonoma
+0616580,Coto de Caza,Coto de Caza,CA,California,cdp,FALSE,06059,Orange
+0616623,Cottonwood,Cottonwood,CA,California,cdp,FALSE,06029,Kern
+0616630,Cottonwood,Cottonwood,CA,California,cdp,FALSE,06089,Shasta
+0616644,Coulterville,Coulterville,CA,California,cdp,FALSE,06043,Mariposa
+0616651,Country Club,Country Club,CA,California,cdp,FALSE,06077,San Joaquin
+0616714,Courtland,Courtland,CA,California,cdp,FALSE,06067,Sacramento
+0616728,Covelo,Covelo,CA,California,cdp,FALSE,06045,Mendocino
+0616742,Covina,Covina,CA,California,city,TRUE,06037,Los Angeles
+0616762,Cowan,Cowan,CA,California,cdp,FALSE,06099,Stanislaus
+0617022,Crescent City,Crescent City,CA,California,city,TRUE,06015,Del Norte
+0617050,Crescent Mills,Crescent Mills,CA,California,cdp,FALSE,06063,Plumas
+0617078,Cressey,Cressey,CA,California,cdp,FALSE,06047,Merced
+0617106,Crest,Crest,CA,California,cdp,FALSE,06073,San Diego
+0617162,Crestline,Crestline,CA,California,cdp,FALSE,06071,San Bernardino
+0617232,Creston,Creston,CA,California,cdp,FALSE,06079,San Luis Obispo
+0617267,C-Road,C-Road,CA,California,cdp,FALSE,06063,Plumas
+0617274,Crockett,Crockett,CA,California,cdp,FALSE,06013,Contra Costa
+0617288,Cromberg,Cromberg,CA,California,cdp,FALSE,06063,Plumas
+0617372,Crowley Lake,Crowley Lake,CA,California,cdp,FALSE,06051,Mono
+0617428,Crows Landing,Crows Landing,CA,California,cdp,FALSE,06099,Stanislaus
+0617498,Cudahy,Cudahy,CA,California,city,TRUE,06037,Los Angeles
+0617568,Culver City,Culver City,CA,California,city,TRUE,06037,Los Angeles
+0617610,Cupertino,Cupertino,CA,California,city,TRUE,06085,Santa Clara
+0617708,Cutler,Cutler,CA,California,cdp,FALSE,06107,Tulare
+0617722,Cutten,Cutten,CA,California,cdp,FALSE,06023,Humboldt
+0617727,Cuyama,Cuyama,CA,California,cdp,FALSE,06083,Santa Barbara
+0617750,Cypress,Cypress,CA,California,city,TRUE,06059,Orange
+0617876,Dales,Dales,CA,California,cdp,FALSE,06103,Tehama
+0617918,Daly City,Daly City,CA,California,city,TRUE,06081,San Mateo
+0617946,Dana Point,Dana Point,CA,California,city,TRUE,06059,Orange
+0617988,Danville,Danville,CA,California,town,TRUE,06013,Contra Costa
+0617995,Daphnedale Park,Daphnedale Park,CA,California,cdp,FALSE,06049,Modoc
+0618030,Darwin,Darwin,CA,California,cdp,FALSE,06027,Inyo
+0618086,Davenport,Davenport,CA,California,cdp,FALSE,06087,Santa Cruz
+0618100,Davis,Davis,CA,California,city,TRUE,06113,Yolo
+0618153,Day Valley,Day Valley,CA,California,cdp,FALSE,06087,Santa Cruz
+0618324,Deer Park,Deer Park,CA,California,cdp,FALSE,06055,Napa
+0618352,Del Aire,Del Aire,CA,California,cdp,FALSE,06037,Los Angeles
+0618394,Delano,Delano,CA,California,city,TRUE,06029,Kern
+0618422,Del Dios,Del Dios,CA,California,cdp,FALSE,06073,San Diego
+0618450,Delft Colony,Delft Colony,CA,California,cdp,FALSE,06107,Tulare
+0618464,Delhi,Delhi,CA,California,cdp,FALSE,06047,Merced
+0618485,Delleker,Delleker,CA,California,cdp,FALSE,06063,Plumas
+0618506,Del Mar,Del Mar,CA,California,city,TRUE,06073,San Diego
+0618590,Del Monte Forest,Del Monte Forest,CA,California,cdp,FALSE,06053,Monterey
+0618674,Del Rey,Del Rey,CA,California,cdp,FALSE,06019,Fresno
+0618688,Del Rey Oaks,Del Rey Oaks,CA,California,city,TRUE,06053,Monterey
+0618695,Del Rio,Del Rio,CA,California,cdp,FALSE,06099,Stanislaus
+0618856,Denair,Denair,CA,California,cdp,FALSE,06099,Stanislaus
+0618926,Derby Acres,Derby Acres,CA,California,cdp,FALSE,06029,Kern
+0618940,Descanso,Descanso,CA,California,cdp,FALSE,06073,San Diego
+0618982,Desert Center,Desert Center,CA,California,cdp,FALSE,06065,Riverside
+0618986,Desert Edge,Desert Edge,CA,California,cdp,FALSE,06065,Riverside
+0618996,Desert Hot Springs,Desert Hot Springs,CA,California,city,TRUE,06065,Riverside
+0619022,Desert Palms,Desert Palms,CA,California,cdp,FALSE,06065,Riverside
+0619024,Desert Shores,Desert Shores,CA,California,cdp,FALSE,06025,Imperial
+0619052,Desert View Highlands,Desert View Highlands,CA,California,cdp,FALSE,06037,Los Angeles
+0619150,Diablo,Diablo,CA,California,cdp,FALSE,06013,Contra Costa
+0619155,Diablo Grande,Diablo Grande,CA,California,cdp,FALSE,06099,Stanislaus
+0619192,Diamond Bar,Diamond Bar,CA,California,city,TRUE,06037,Los Angeles
+0619220,Diamond Springs,Diamond Springs,CA,California,cdp,FALSE,06017,El Dorado
+0619248,Di Giorgio,Di Giorgio,CA,California,cdp,FALSE,06029,Kern
+0619262,Dillon Beach,Dillon Beach,CA,California,cdp,FALSE,06041,Marin
+0619318,Dinuba,Dinuba,CA,California,city,TRUE,06107,Tulare
+0619339,Discovery Bay,Discovery Bay,CA,California,cdp,FALSE,06013,Contra Costa
+0619402,Dixon,Dixon,CA,California,city,TRUE,06095,Solano
+0619406,Dixon Lane-MeadowCreek,Dixon Lane-MeadowCreek,CA,California,cdp,FALSE,06027,Inyo
+0619416,Dobbins,Dobbins,CA,California,cdp,FALSE,06115,Yuba
+0619440,Dogtown,Dogtown,CA,California,cdp,FALSE,06077,San Joaquin
+0619455,Dollar Point,Dollar Point,CA,California,cdp,FALSE,06061,Placer
+0619570,Dorrington,Dorrington,CA,California,cdp,FALSE,06009,Calaveras
+0619584,Dorris,Dorris,CA,California,city,TRUE,06093,Siskiyou
+0619612,Dos Palos,Dos Palos,CA,California,city,TRUE,06047,Merced
+0619654,Dos Palos Y,Dos Palos Y,CA,California,cdp,FALSE,06047,Merced
+0619724,Douglas City,Douglas City,CA,California,cdp,FALSE,06105,Trinity
+0619738,Douglas Flat,Douglas Flat,CA,California,cdp,FALSE,06009,Calaveras
+0619766,Downey,Downey,CA,California,city,TRUE,06037,Los Angeles
+0619794,Downieville,Downieville,CA,California,cdp,FALSE,06091,Sierra
+0619878,Doyle,Doyle,CA,California,cdp,FALSE,06035,Lassen
+0619976,Drytown,Drytown,CA,California,cdp,FALSE,06005,Amador
+0619990,Duarte,Duarte,CA,California,city,TRUE,06037,Los Angeles
+0620018,Dublin,Dublin,CA,California,city,TRUE,06001,Alameda
+0620032,Ducor,Ducor,CA,California,cdp,FALSE,06107,Tulare
+0620228,Dunnigan,Dunnigan,CA,California,cdp,FALSE,06113,Yolo
+0620242,Dunsmuir,Dunsmuir,CA,California,city,TRUE,06093,Siskiyou
+0620270,Durham,Durham,CA,California,cdp,FALSE,06007,Butte
+0620284,Dustin Acres,Dustin Acres,CA,California,cdp,FALSE,06029,Kern
+0620298,Dutch Flat,Dutch Flat,CA,California,cdp,FALSE,06061,Placer
+0620424,Eagleville,Eagleville,CA,California,cdp,FALSE,06049,Modoc
+0620438,Earlimart,Earlimart,CA,California,cdp,FALSE,06107,Tulare
+0620515,East Bakersfield,East Bakersfield,CA,California,cdp,FALSE,06029,Kern
+0620574,Eastern Goleta Valley,Eastern Goleta Valley,CA,California,cdp,FALSE,06083,Santa Barbara
+0620598,East Foothills,East Foothills,CA,California,cdp,FALSE,06085,Santa Clara
+0620697,East Hemet,East Hemet,CA,California,cdp,FALSE,06065,Riverside
+0620802,East Los Angeles,East Los Angeles,CA,California,cdp,FALSE,06037,Los Angeles
+0620900,East Nicolaus,East Nicolaus,CA,California,cdp,FALSE,06101,Sutter
+0620903,East Niles,East Niles,CA,California,cdp,FALSE,06029,Kern
+0620907,East Oakdale,East Oakdale,CA,California,cdp,FALSE,06099,Stanislaus
+0620928,Easton,Easton,CA,California,cdp,FALSE,06019,Fresno
+0620942,East Orosi,East Orosi,CA,California,cdp,FALSE,06107,Tulare
+0620956,East Palo Alto,East Palo Alto,CA,California,city,TRUE,06081,San Mateo
+0620984,East Pasadena,East Pasadena,CA,California,cdp,FALSE,06037,Los Angeles
+0621012,East Porterville,East Porterville,CA,California,cdp,FALSE,06107,Tulare
+0621026,East Quincy,East Quincy,CA,California,cdp,FALSE,06063,Plumas
+0621034,East Rancho Dominguez,East Rancho Dominguez,CA,California,cdp,FALSE,06037,Los Angeles
+0621061,East Richmond Heights,East Richmond Heights,CA,California,cdp,FALSE,06013,Contra Costa
+0621096,East San Gabriel,East San Gabriel,CA,California,cdp,FALSE,06037,Los Angeles
+0621138,East Shore,East Shore,CA,California,cdp,FALSE,06063,Plumas
+0621188,East Sonora,East Sonora,CA,California,cdp,FALSE,06109,Tuolumne
+0621210,East Tulare Villa,East Tulare Villa,CA,California,cdp,FALSE,06107,Tulare
+0621230,Eastvale,Eastvale,CA,California,city,TRUE,06065,Riverside
+0621292,East Whittier,East Whittier,CA,California,cdp,FALSE,06037,Los Angeles
+0621530,Edgewood,Edgewood,CA,California,cdp,FALSE,06093,Siskiyou
+0621544,Edison,Edison,CA,California,cdp,FALSE,06029,Kern
+0621558,Edmundson Acres,Edmundson Acres,CA,California,cdp,FALSE,06029,Kern
+0621565,Edna,Edna,CA,California,cdp,FALSE,06079,San Luis Obispo
+0621600,Edwards AFB,Edwards AFB,CA,California,cdp,FALSE,06029,Kern
+0621691,El Adobe,El Adobe,CA,California,cdp,FALSE,06029,Kern
+0621712,El Cajon,El Cajon,CA,California,city,TRUE,06073,San Diego
+0621782,El Centro,El Centro,CA,California,city,TRUE,06025,Imperial
+0621788,El Centro Naval Air Facility,El Centro Naval Air Facility,CA,California,cdp,FALSE,06025,Imperial
+0621796,El Cerrito,El Cerrito,CA,California,city,TRUE,06013,Contra Costa
+0621810,El Cerrito,El Cerrito,CA,California,cdp,FALSE,06065,Riverside
+0621880,El Dorado Hills,El Dorado Hills,CA,California,cdp,FALSE,06017,El Dorado
+0621894,Eldridge,Eldridge,CA,California,cdp,FALSE,06097,Sonoma
+0621916,Elfin Forest,Elfin Forest,CA,California,cdp,FALSE,06073,San Diego
+0621936,El Granada,El Granada,CA,California,cdp,FALSE,06081,San Mateo
+0621964,Elizabeth Lake,Elizabeth Lake,CA,California,cdp,FALSE,06037,Los Angeles
+0622006,Elk Creek,Elk Creek,CA,California,cdp,FALSE,06021,Glenn
+0622020,Elk Grove,Elk Grove,CA,California,city,TRUE,06067,Sacramento
+0622034,Elkhorn,Elkhorn,CA,California,cdp,FALSE,06053,Monterey
+0622104,El Macero,El Macero,CA,California,cdp,FALSE,06113,Yolo
+0622146,Elmira,Elmira,CA,California,cdp,FALSE,06095,Solano
+0622230,El Monte,El Monte,CA,California,city,TRUE,06037,Los Angeles
+0622235,El Monte Mobile Village,El Monte Mobile Village,CA,California,cdp,FALSE,06107,Tulare
+0622286,El Nido,El Nido,CA,California,cdp,FALSE,06047,Merced
+0622300,El Paso de Robles (Paso Robles),El Paso de Robles (Paso Robles),CA,California,city,TRUE,06079,San Luis Obispo
+0622328,El Portal,El Portal,CA,California,cdp,FALSE,06043,Mariposa
+0622360,El Rancho,El Rancho,CA,California,cdp,FALSE,06107,Tulare
+0622370,El Rio,El Rio,CA,California,cdp,FALSE,06111,Ventura
+0622412,El Segundo,El Segundo,CA,California,city,TRUE,06037,Los Angeles
+0622454,El Sobrante,El Sobrante,CA,California,cdp,FALSE,06013,Contra Costa
+0622457,El Sobrante,El Sobrante,CA,California,cdp,FALSE,06065,Riverside
+0622510,El Verano,El Verano,CA,California,cdp,FALSE,06097,Sonoma
+0622524,Elverta,Elverta,CA,California,cdp,FALSE,06067,Sacramento
+0622587,Emerald Lake Hills,Emerald Lake Hills,CA,California,cdp,FALSE,06081,San Mateo
+0622594,Emeryville,Emeryville,CA,California,city,TRUE,06001,Alameda
+0622622,Empire,Empire,CA,California,cdp,FALSE,06099,Stanislaus
+0622678,Encinitas,Encinitas,CA,California,city,TRUE,06073,San Diego
+0622790,Escalon,Escalon,CA,California,city,TRUE,06077,San Joaquin
+0622804,Escondido,Escondido,CA,California,city,TRUE,06073,San Diego
+0622846,Esparto,Esparto,CA,California,cdp,FALSE,06113,Yolo
+0622972,Etna,Etna,CA,California,city,TRUE,06093,Siskiyou
+0623000,Eucalyptus Hills,Eucalyptus Hills,CA,California,cdp,FALSE,06073,San Diego
+0623042,Eureka,Eureka,CA,California,city,TRUE,06023,Humboldt
+0623126,Exeter,Exeter,CA,California,city,TRUE,06107,Tulare
+0623150,Fairbanks Ranch,Fairbanks Ranch,CA,California,cdp,FALSE,06073,San Diego
+0623158,Fairfax,Fairfax,CA,California,cdp,FALSE,06029,Kern
+0623168,Fairfax,Fairfax,CA,California,town,TRUE,06041,Marin
+0623182,Fairfield,Fairfield,CA,California,city,TRUE,06095,Solano
+0623196,Fairhaven,Fairhaven,CA,California,cdp,FALSE,06023,Humboldt
+0623210,Fairmead,Fairmead,CA,California,cdp,FALSE,06039,Madera
+0623294,Fair Oaks,Fair Oaks,CA,California,cdp,FALSE,06067,Sacramento
+0623350,Fairview,Fairview,CA,California,cdp,FALSE,06001,Alameda
+0623462,Fallbrook,Fallbrook,CA,California,cdp,FALSE,06073,San Diego
+0623532,Fall River Mills,Fall River Mills,CA,California,cdp,FALSE,06089,Shasta
+0623616,Farmersville,Farmersville,CA,California,city,TRUE,06107,Tulare
+0623630,Farmington,Farmington,CA,California,cdp,FALSE,06077,San Joaquin
+0623812,Fellows,Fellows,CA,California,cdp,FALSE,06029,Kern
+0623826,Felton,Felton,CA,California,cdp,FALSE,06087,Santa Cruz
+0623910,Ferndale,Ferndale,CA,California,city,TRUE,06023,Humboldt
+0623973,Fetters Hot Springs-Agua Caliente,Fetters Hot Springs-Agua Caliente,CA,California,cdp,FALSE,06097,Sonoma
+0623980,Fiddletown,Fiddletown,CA,California,cdp,FALSE,06005,Amador
+0624008,Fieldbrook,Fieldbrook,CA,California,cdp,FALSE,06023,Humboldt
+0624022,Fields Landing,Fields Landing,CA,California,cdp,FALSE,06023,Humboldt
+0624092,Fillmore,Fillmore,CA,California,city,TRUE,06111,Ventura
+0624134,Firebaugh,Firebaugh,CA,California,city,TRUE,06019,Fresno
+0624218,Fish Camp,Fish Camp,CA,California,cdp,FALSE,06043,Mariposa
+0624477,Florence-Graham,Florence-Graham,CA,California,cdp,FALSE,06037,Los Angeles
+0624498,Florin,Florin,CA,California,cdp,FALSE,06067,Sacramento
+0624526,Floriston,Floriston,CA,California,cdp,FALSE,06057,Nevada
+0624568,Flournoy,Flournoy,CA,California,cdp,FALSE,06103,Tehama
+0624638,Folsom,Folsom,CA,California,city,TRUE,06067,Sacramento
+0624680,Fontana,Fontana,CA,California,city,TRUE,06071,San Bernardino
+0624722,Foothill Farms,Foothill Farms,CA,California,cdp,FALSE,06067,Sacramento
+0624750,Forbestown,Forbestown,CA,California,cdp,FALSE,06007,Butte
+0624764,Ford City,Ford City,CA,California,cdp,FALSE,06029,Kern
+0624792,Foresta,Foresta,CA,California,cdp,FALSE,06043,Mariposa
+0624834,Foresthill,Foresthill,CA,California,cdp,FALSE,06061,Placer
+0624897,Forest Meadows,Forest Meadows,CA,California,cdp,FALSE,06009,Calaveras
+0624918,Forest Ranch,Forest Ranch,CA,California,cdp,FALSE,06007,Butte
+0624960,Forestville,Forestville,CA,California,cdp,FALSE,06097,Sonoma
+0625030,Fort Bidwell,Fort Bidwell,CA,California,cdp,FALSE,06049,Modoc
+0625058,Fort Bragg,Fort Bragg,CA,California,city,TRUE,06045,Mendocino
+0625086,Fort Dick,Fort Dick,CA,California,cdp,FALSE,06015,Del Norte
+0625093,Fort Hunter Liggett,Fort Hunter Liggett,CA,California,cdp,FALSE,06053,Monterey
+0625114,Fort Irwin,Fort Irwin,CA,California,cdp,FALSE,06071,San Bernardino
+0625128,Fort Jones,Fort Jones,CA,California,city,TRUE,06093,Siskiyou
+0625296,Fortuna,Fortuna,CA,California,city,TRUE,06023,Humboldt
+0625300,Fort Washington,Fort Washington,CA,California,cdp,FALSE,06019,Fresno
+0625338,Foster City,Foster City,CA,California,city,TRUE,06081,San Mateo
+0625380,Fountain Valley,Fountain Valley,CA,California,city,TRUE,06059,Orange
+0625436,Fowler,Fowler,CA,California,city,TRUE,06019,Fresno
+0625488,Franklin,Franklin,CA,California,cdp,FALSE,06047,Merced
+0625506,Franklin,Franklin,CA,California,cdp,FALSE,06067,Sacramento
+0625534,Frazier Park,Frazier Park,CA,California,cdp,FALSE,06029,Kern
+0625576,Freedom,Freedom,CA,California,cdp,FALSE,06087,Santa Cruz
+0625590,Freeport,Freeport,CA,California,cdp,FALSE,06067,Sacramento
+0626000,Fremont,Fremont,CA,California,city,TRUE,06001,Alameda
+0626028,French Camp,French Camp,CA,California,cdp,FALSE,06077,San Joaquin
+0626056,French Gulch,French Gulch,CA,California,cdp,FALSE,06089,Shasta
+0626067,French Valley,French Valley,CA,California,cdp,FALSE,06065,Riverside
+0627000,Fresno,Fresno,CA,California,city,TRUE,06019,Fresno
+0627014,Friant,Friant,CA,California,cdp,FALSE,06019,Fresno
+0627080,Fruitdale,Fruitdale,CA,California,cdp,FALSE,06085,Santa Clara
+0627130,Fruitridge Pocket,Fruitridge Pocket,CA,California,cdp,FALSE,06067,Sacramento
+0627190,Fuller Acres,Fuller Acres,CA,California,cdp,FALSE,06029,Kern
+0628000,Fullerton,Fullerton,CA,California,city,TRUE,06059,Orange
+0628014,Fulton,Fulton,CA,California,cdp,FALSE,06097,Sonoma
+0628021,Furnace Creek,Furnace Creek,CA,California,cdp,FALSE,06027,Inyo
+0628112,Galt,Galt,CA,California,city,TRUE,06067,Sacramento
+0628154,Garberville,Garberville,CA,California,cdp,FALSE,06023,Humboldt
+0628168,Gardena,Gardena,CA,California,city,TRUE,06037,Los Angeles
+0628182,Garden Acres,Garden Acres,CA,California,cdp,FALSE,06077,San Joaquin
+0628210,Garden Farms,Garden Farms,CA,California,cdp,FALSE,06079,San Luis Obispo
+0629000,Garden Grove,Garden Grove,CA,California,city,TRUE,06059,Orange
+0629070,Garey,Garey,CA,California,cdp,FALSE,06083,Santa Barbara
+0629112,Garnet,Garnet,CA,California,cdp,FALSE,06065,Riverside
+0629154,Gasquet,Gasquet,CA,California,cdp,FALSE,06015,Del Norte
+0629252,Gazelle,Gazelle,CA,California,cdp,FALSE,06093,Siskiyou
+0629350,Georgetown,Georgetown,CA,California,cdp,FALSE,06017,El Dorado
+0629392,Gerber,Gerber,CA,California,cdp,FALSE,06103,Tehama
+0629420,Geyserville,Geyserville,CA,California,cdp,FALSE,06097,Sonoma
+0629504,Gilroy,Gilroy,CA,California,city,TRUE,06085,Santa Clara
+0629714,Glencoe,Glencoe,CA,California,cdp,FALSE,06009,Calaveras
+0630000,Glendale,Glendale,CA,California,city,TRUE,06037,Los Angeles
+0630014,Glendora,Glendora,CA,California,city,TRUE,06037,Los Angeles
+0630028,Glen Ellen,Glen Ellen,CA,California,cdp,FALSE,06097,Sonoma
+0630126,Glennville,Glennville,CA,California,cdp,FALSE,06029,Kern
+0630282,Golden Hills,Golden Hills,CA,California,cdp,FALSE,06029,Kern
+0630339,Gold Mountain,Gold Mountain,CA,California,cdp,FALSE,06063,Plumas
+0630345,Gold River,Gold River,CA,California,cdp,FALSE,06067,Sacramento
+0630378,Goleta,Goleta,CA,California,city,TRUE,06083,Santa Barbara
+0630392,Gonzales,Gonzales,CA,California,city,TRUE,06053,Monterey
+0630410,Good Hope,Good Hope,CA,California,cdp,FALSE,06065,Riverside
+0630412,Goodmanville,Goodmanville,CA,California,cdp,FALSE,06029,Kern
+0630420,Goodyears Bar,Goodyears Bar,CA,California,cdp,FALSE,06091,Sierra
+0630476,Goshen,Goshen,CA,California,cdp,FALSE,06107,Tulare
+0630560,Graeagle,Graeagle,CA,California,cdp,FALSE,06063,Plumas
+0630658,Grand Terrace,Grand Terrace,CA,California,city,TRUE,06071,San Bernardino
+0630686,Grangeville,Grangeville,CA,California,cdp,FALSE,06031,Kings
+0630693,Granite Bay,Granite Bay,CA,California,cdp,FALSE,06061,Placer
+0630703,Granite Hills,Granite Hills,CA,California,cdp,FALSE,06073,San Diego
+0630714,Graniteville,Graniteville,CA,California,cdp,FALSE,06057,Nevada
+0630798,Grass Valley,Grass Valley,CA,California,city,TRUE,06057,Nevada
+0630812,Graton,Graton,CA,California,cdp,FALSE,06097,Sonoma
+0630882,Grayson,Grayson,CA,California,cdp,FALSE,06099,Stanislaus
+0630900,Greeley Hill,Greeley Hill,CA,California,cdp,FALSE,06043,Mariposa
+0630938,Greenacres,Greenacres,CA,California,cdp,FALSE,06029,Kern
+0630944,Green Acres,Green Acres,CA,California,cdp,FALSE,06065,Riverside
+0630987,Greenfield,Greenfield,CA,California,cdp,FALSE,06029,Kern
+0630994,Greenfield,Greenfield,CA,California,city,TRUE,06053,Monterey
+0631029,Greenhorn,Greenhorn,CA,California,cdp,FALSE,06063,Plumas
+0631092,Green Valley,Green Valley,CA,California,cdp,FALSE,06037,Los Angeles
+0631099,Green Valley,Green Valley,CA,California,cdp,FALSE,06095,Solano
+0631134,Greenview,Greenview,CA,California,cdp,FALSE,06093,Siskiyou
+0631162,Greenville,Greenville,CA,California,cdp,FALSE,06063,Plumas
+0631246,Grenada,Grenada,CA,California,cdp,FALSE,06093,Siskiyou
+0631260,Gridley,Gridley,CA,California,city,TRUE,06007,Butte
+0631288,Grimes,Grimes,CA,California,cdp,FALSE,06011,Colusa
+0631302,Grizzly Flats,Grizzly Flats,CA,California,cdp,FALSE,06017,El Dorado
+0631372,Groveland,Groveland,CA,California,cdp,FALSE,06109,Tuolumne
+0631393,Grover Beach,Grover Beach,CA,California,city,TRUE,06079,San Luis Obispo
+0631414,Guadalupe,Guadalupe,CA,California,city,TRUE,06083,Santa Barbara
+0631470,Guerneville,Guerneville,CA,California,cdp,FALSE,06097,Sonoma
+0631540,Guinda,Guinda,CA,California,cdp,FALSE,06113,Yolo
+0631568,Gustine,Gustine,CA,California,city,TRUE,06047,Merced
+0631596,Hacienda Heights,Hacienda Heights,CA,California,cdp,FALSE,06037,Los Angeles
+0631708,Half Moon Bay,Half Moon Bay,CA,California,city,TRUE,06081,San Mateo
+0631883,Hamilton Branch,Hamilton Branch,CA,California,cdp,FALSE,06063,Plumas
+0631890,Hamilton City,Hamilton City,CA,California,cdp,FALSE,06021,Glenn
+0631960,Hanford,Hanford,CA,California,city,TRUE,06031,Kings
+0632030,Happy Camp,Happy Camp,CA,California,cdp,FALSE,06093,Siskiyou
+0632036,Happy Valley,Happy Valley,CA,California,cdp,FALSE,06089,Shasta
+0632044,Harbison Canyon,Harbison Canyon,CA,California,cdp,FALSE,06073,San Diego
+0632156,Hardwick,Hardwick,CA,California,cdp,FALSE,06031,Kings
+0632212,Harmony Grove,Harmony Grove,CA,California,cdp,FALSE,06073,San Diego
+0632324,Hartland,Hartland,CA,California,cdp,FALSE,06107,Tulare
+0632340,Hartley,Hartley,CA,California,cdp,FALSE,06095,Solano
+0632385,Hasley Canyon,Hasley Canyon,CA,California,cdp,FALSE,06037,Los Angeles
+0632408,Hat Creek,Hat Creek,CA,California,cdp,FALSE,06089,Shasta
+0632436,Hathaway Pines,Hathaway Pines,CA,California,cdp,FALSE,06009,Calaveras
+0632506,Hawaiian Gardens,Hawaiian Gardens,CA,California,city,TRUE,06037,Los Angeles
+0632548,Hawthorne,Hawthorne,CA,California,city,TRUE,06037,Los Angeles
+0632562,Hayfork,Hayfork,CA,California,cdp,FALSE,06105,Trinity
+0633000,Hayward,Hayward,CA,California,city,TRUE,06001,Alameda
+0633056,Healdsburg,Healdsburg,CA,California,city,TRUE,06097,Sonoma
+0633084,Heber,Heber,CA,California,cdp,FALSE,06025,Imperial
+0633182,Hemet,Hemet,CA,California,city,TRUE,06065,Riverside
+0633294,Herald,Herald,CA,California,cdp,FALSE,06067,Sacramento
+0633308,Hercules,Hercules,CA,California,city,TRUE,06013,Contra Costa
+0633336,Herlong,Herlong,CA,California,cdp,FALSE,06035,Lassen
+0633364,Hermosa Beach,Hermosa Beach,CA,California,city,TRUE,06037,Los Angeles
+0633434,Hesperia,Hesperia,CA,California,city,TRUE,06071,San Bernardino
+0633504,Hickman,Hickman,CA,California,cdp,FALSE,06099,Stanislaus
+0633518,Hidden Hills,Hidden Hills,CA,California,city,TRUE,06037,Los Angeles
+0633532,Hidden Meadows,Hidden Meadows,CA,California,cdp,FALSE,06073,San Diego
+0633549,Hidden Valley Lake,Hidden Valley Lake,CA,California,cdp,FALSE,06033,Lake
+0633574,Highgrove,Highgrove,CA,California,cdp,FALSE,06065,Riverside
+0633588,Highland,Highland,CA,California,city,TRUE,06071,San Bernardino
+0633632,Highlands,Highlands,CA,California,cdp,FALSE,06081,San Mateo
+0633689,Hillcrest,Hillcrest,CA,California,cdp,FALSE,06029,Kern
+0633798,Hillsborough,Hillsborough,CA,California,town,TRUE,06081,San Mateo
+0633861,Hilmar-Irwin,Hilmar-Irwin,CA,California,cdp,FALSE,06047,Merced
+0633935,Hiouchi,Hiouchi,CA,California,cdp,FALSE,06015,Del Norte
+0634120,Hollister,Hollister,CA,California,city,TRUE,06069,San Benito
+0634246,Holtville,Holtville,CA,California,city,TRUE,06025,Imperial
+0634281,Home Garden,Home Garden,CA,California,cdp,FALSE,06031,Kings
+0634302,Home Gardens,Home Gardens,CA,California,cdp,FALSE,06065,Riverside
+0634316,Homeland,Homeland,CA,California,cdp,FALSE,06065,Riverside
+0634392,Homestead Valley,Homestead Valley,CA,California,cdp,FALSE,06071,San Bernardino
+0634405,Homewood Canyon,Homewood Canyon,CA,California,cdp,FALSE,06027,Inyo
+0634428,Honcut,Honcut,CA,California,cdp,FALSE,06007,Butte
+0634484,Hood,Hood,CA,California,cdp,FALSE,06067,Sacramento
+0634540,Hoopa,Hoopa,CA,California,cdp,FALSE,06023,Humboldt
+0634652,Hopland,Hopland,CA,California,cdp,FALSE,06045,Mendocino
+0634694,Hornbrook,Hornbrook,CA,California,cdp,FALSE,06093,Siskiyou
+0634708,Hornitos,Hornitos,CA,California,cdp,FALSE,06043,Mariposa
+0634904,Hughson,Hughson,CA,California,city,TRUE,06099,Stanislaus
+0634928,Humboldt Hill,Humboldt Hill,CA,California,cdp,FALSE,06023,Humboldt
+0636000,Huntington Beach,Huntington Beach,CA,California,city,TRUE,06059,Orange
+0636056,Huntington Park,Huntington Park,CA,California,city,TRUE,06037,Los Angeles
+0636084,Huron,Huron,CA,California,city,TRUE,06019,Fresno
+0636098,Hyampom,Hyampom,CA,California,cdp,FALSE,06105,Trinity
+0636126,Hydesville,Hydesville,CA,California,cdp,FALSE,06023,Humboldt
+0636135,Hypericum,Hypericum,CA,California,cdp,FALSE,06107,Tulare
+0636168,Idlewild,Idlewild,CA,California,cdp,FALSE,06107,Tulare
+0636203,Idyllwild-Pine Cove,Idyllwild-Pine Cove,CA,California,cdp,FALSE,06065,Riverside
+0636252,Igo,Igo,CA,California,cdp,FALSE,06089,Shasta
+0636280,Imperial,Imperial,CA,California,city,TRUE,06025,Imperial
+0636294,Imperial Beach,Imperial Beach,CA,California,city,TRUE,06073,San Diego
+0636350,Independence,Independence,CA,California,cdp,FALSE,06027,Inyo
+0636364,Indian Falls,Indian Falls,CA,California,cdp,FALSE,06063,Plumas
+0636420,Indianola,Indianola,CA,California,cdp,FALSE,06023,Humboldt
+0636434,Indian Wells,Indian Wells,CA,California,city,TRUE,06065,Riverside
+0636448,Indio,Indio,CA,California,city,TRUE,06065,Riverside
+0636452,Indio Hills,Indio Hills,CA,California,cdp,FALSE,06065,Riverside
+0636490,Industry,Industry,CA,California,city,TRUE,06037,Los Angeles
+0636546,Inglewood,Inglewood,CA,California,city,TRUE,06037,Los Angeles
+0636613,Interlaken,Interlaken,CA,California,cdp,FALSE,06087,Santa Cruz
+0636616,Inverness,Inverness,CA,California,cdp,FALSE,06041,Marin
+0636658,Inyokern,Inyokern,CA,California,cdp,FALSE,06029,Kern
+0636672,Ione,Ione,CA,California,city,TRUE,06005,Amador
+0636735,Iron Horse,Iron Horse,CA,California,cdp,FALSE,06063,Plumas
+0636770,Irvine,Irvine,CA,California,city,TRUE,06059,Orange
+0636826,Irwindale,Irwindale,CA,California,city,TRUE,06037,Los Angeles
+0636868,Isla Vista,Isla Vista,CA,California,cdp,FALSE,06083,Santa Barbara
+0636882,Isleton,Isleton,CA,California,city,TRUE,06067,Sacramento
+0636910,Ivanhoe,Ivanhoe,CA,California,cdp,FALSE,06107,Tulare
+0636980,Jackson,Jackson,CA,California,city,TRUE,06005,Amador
+0637022,Jacumba,Jacumba,CA,California,cdp,FALSE,06073,San Diego
+0637106,Jamestown,Jamestown,CA,California,cdp,FALSE,06109,Tuolumne
+0637120,Jamul,Jamul,CA,California,cdp,FALSE,06073,San Diego
+0637134,Janesville,Janesville,CA,California,cdp,FALSE,06035,Lassen
+0637274,Jenner,Jenner,CA,California,cdp,FALSE,06097,Sonoma
+0637400,Johannesburg,Johannesburg,CA,California,cdp,FALSE,06029,Kern
+0637442,Johnson Park,Johnson Park,CA,California,cdp,FALSE,06089,Shasta
+0637484,Johnstonville,Johnstonville,CA,California,cdp,FALSE,06035,Lassen
+0637512,Johnsville,Johnsville,CA,California,cdp,FALSE,06063,Plumas
+0637533,Jones Valley,Jones Valley,CA,California,cdp,FALSE,06089,Shasta
+0637554,Joshua Tree,Joshua Tree,CA,California,cdp,FALSE,06071,San Bernardino
+0637568,Jovista,Jovista,CA,California,cdp,FALSE,06107,Tulare
+0637582,Julian,Julian,CA,California,cdp,FALSE,06073,San Diego
+0637596,Junction City,Junction City,CA,California,cdp,FALSE,06105,Trinity
+0637624,June Lake,June Lake,CA,California,cdp,FALSE,06051,Mono
+0637692,Jurupa Valley,Jurupa Valley,CA,California,city,TRUE,06065,Riverside
+0637904,Keddie,Keddie,CA,California,cdp,FALSE,06063,Plumas
+0637918,Keeler,Keeler,CA,California,cdp,FALSE,06027,Inyo
+0637946,Keene,Keene,CA,California,cdp,FALSE,06029,Kern
+0638024,Kelly Ridge,Kelly Ridge,CA,California,cdp,FALSE,06007,Butte
+0638044,Kelseyville,Kelseyville,CA,California,cdp,FALSE,06033,Lake
+0638065,Kennedy,Kennedy,CA,California,cdp,FALSE,06077,San Joaquin
+0638076,Kennedy Meadows,Kennedy Meadows,CA,California,cdp,FALSE,06107,Tulare
+0638086,Kensington,Kensington,CA,California,cdp,FALSE,06013,Contra Costa
+0638114,Kentfield,Kentfield,CA,California,cdp,FALSE,06041,Marin
+0638156,Kenwood,Kenwood,CA,California,cdp,FALSE,06097,Sonoma
+0638177,Kep'el,Kep'el,CA,California,cdp,FALSE,06023,Humboldt
+0638226,Kerman,Kerman,CA,California,city,TRUE,06019,Fresno
+0638310,Kernville,Kernville,CA,California,cdp,FALSE,06029,Kern
+0638352,Keswick,Keswick,CA,California,cdp,FALSE,06089,Shasta
+0638394,Kettleman City,Kettleman City,CA,California,cdp,FALSE,06031,Kings
+0638422,Keyes,Keyes,CA,California,cdp,FALSE,06099,Stanislaus
+0638520,King City,King City,CA,California,city,TRUE,06053,Monterey
+0638548,Kings Beach,Kings Beach,CA,California,cdp,FALSE,06061,Placer
+0638562,Kingsburg,Kingsburg,CA,California,city,TRUE,06019,Fresno
+0638604,Kingvale,Kingvale,CA,California,cdp,FALSE,06057,Nevada
+0638646,Kirkwood,Kirkwood,CA,California,cdp,FALSE,06003,Alpine
+0638702,Klamath,Klamath,CA,California,cdp,FALSE,06015,Del Norte
+0638772,Knightsen,Knightsen,CA,California,cdp,FALSE,06013,Contra Costa
+0638786,Knights Ferry,Knights Ferry,CA,California,cdp,FALSE,06099,Stanislaus
+0638800,Knights Landing,Knights Landing,CA,California,cdp,FALSE,06113,Yolo
+0639003,La Cañada Flintridge,La Canada Flintridge,CA,California,city,TRUE,06037,Los Angeles
+0639045,La Crescenta-Montrose,La Crescenta-Montrose,CA,California,cdp,FALSE,06037,Los Angeles
+0639052,La Cresta,La Cresta,CA,California,cdp,FALSE,06029,Kern
+0639094,Ladera,Ladera,CA,California,cdp,FALSE,06081,San Mateo
+0639108,Ladera Heights,Ladera Heights,CA,California,cdp,FALSE,06037,Los Angeles
+0639114,Ladera Ranch,Ladera Ranch,CA,California,cdp,FALSE,06059,Orange
+0639122,Lafayette,Lafayette,CA,California,city,TRUE,06013,Contra Costa
+0639164,La Grange,La Grange,CA,California,cdp,FALSE,06099,Stanislaus
+0639178,Laguna Beach,Laguna Beach,CA,California,city,TRUE,06059,Orange
+0639220,Laguna Hills,Laguna Hills,CA,California,city,TRUE,06059,Orange
+0639248,Laguna Niguel,Laguna Niguel,CA,California,city,TRUE,06059,Orange
+0639259,Laguna Woods,Laguna Woods,CA,California,city,TRUE,06059,Orange
+0639283,Lagunitas-Forest Knolls,Lagunitas-Forest Knolls,CA,California,cdp,FALSE,06041,Marin
+0639290,La Habra,La Habra,CA,California,city,TRUE,06059,Orange
+0639304,La Habra Heights,La Habra Heights,CA,California,city,TRUE,06037,Los Angeles
+0639318,La Honda,La Honda,CA,California,cdp,FALSE,06081,San Mateo
+0639411,Lake Almanor Country Club,Lake Almanor Country Club,CA,California,cdp,FALSE,06063,Plumas
+0639420,Lake Almanor Peninsula,Lake Almanor Peninsula,CA,California,cdp,FALSE,06063,Plumas
+0639425,Lake Almanor West,Lake Almanor West,CA,California,cdp,FALSE,06063,Plumas
+0639444,Lake Arrowhead,Lake Arrowhead,CA,California,cdp,FALSE,06071,San Bernardino
+0639460,Lake California,Lake California,CA,California,cdp,FALSE,06103,Tehama
+0639472,Lake City,Lake City,CA,California,cdp,FALSE,06049,Modoc
+0639483,Lake Davis,Lake Davis,CA,California,cdp,FALSE,06063,Plumas
+0639484,Lake Don Pedro,Lake Don Pedro,CA,California,cdp,FALSE,06043,Mariposa
+0639486,Lake Elsinore,Lake Elsinore,CA,California,city,TRUE,06065,Riverside
+0639496,Lake Forest,Lake Forest,CA,California,city,TRUE,06059,Orange
+0639514,Lakehead,Lakehead,CA,California,cdp,FALSE,06089,Shasta
+0639556,Lake Hughes,Lake Hughes,CA,California,cdp,FALSE,06037,Los Angeles
+0639570,Lake Isabella,Lake Isabella,CA,California,cdp,FALSE,06029,Kern
+0639598,Lakeland Village,Lakeland Village,CA,California,cdp,FALSE,06065,Riverside
+0639612,Lake Los Angeles,Lake Los Angeles,CA,California,cdp,FALSE,06037,Los Angeles
+0639645,Lake Mathews,Lake Mathews,CA,California,cdp,FALSE,06065,Riverside
+0639670,Lake Nacimiento,Lake Nacimiento,CA,California,cdp,FALSE,06079,San Luis Obispo
+0639690,Lake of the Pines,Lake of the Pines,CA,California,cdp,FALSE,06057,Nevada
+0639696,Lake of the Woods,Lake of the Woods,CA,California,cdp,FALSE,06029,Kern
+0639710,Lakeport,Lakeport,CA,California,city,TRUE,06033,Lake
+0639715,Lake Riverside,Lake Riverside,CA,California,cdp,FALSE,06065,Riverside
+0639724,Lake San Marcos,Lake San Marcos,CA,California,cdp,FALSE,06073,San Diego
+0639728,Lake Shastina,Lake Shastina,CA,California,cdp,FALSE,06093,Siskiyou
+0639735,Lake Sherwood,Lake Sherwood,CA,California,cdp,FALSE,06111,Ventura
+0639759,Lakeside,Lakeside,CA,California,cdp,FALSE,06029,Kern
+0639766,Lakeside,Lakeside,CA,California,cdp,FALSE,06073,San Diego
+0639836,Lakeview,Lakeview,CA,California,cdp,FALSE,06065,Riverside
+0639885,Lake Wildwood,Lake Wildwood,CA,California,cdp,FALSE,06057,Nevada
+0639892,Lakewood,Lakewood,CA,California,city,TRUE,06037,Los Angeles
+0640004,La Mesa,La Mesa,CA,California,city,TRUE,06073,San Diego
+0640032,La Mirada,La Mirada,CA,California,city,TRUE,06037,Los Angeles
+0640088,Lamont,Lamont,CA,California,cdp,FALSE,06029,Kern
+0640116,Lanare,Lanare,CA,California,cdp,FALSE,06019,Fresno
+0640130,Lancaster,Lancaster,CA,California,city,TRUE,06037,Los Angeles
+0640256,La Palma,La Palma,CA,California,city,TRUE,06059,Orange
+0640312,La Porte,La Porte,CA,California,cdp,FALSE,06063,Plumas
+0640326,La Presa,La Presa,CA,California,cdp,FALSE,06073,San Diego
+0640340,La Puente,La Puente,CA,California,city,TRUE,06037,Los Angeles
+0640354,La Quinta,La Quinta,CA,California,city,TRUE,06065,Riverside
+0640410,La Riviera,La Riviera,CA,California,cdp,FALSE,06067,Sacramento
+0640426,Larkfield-Wikiup,Larkfield-Wikiup,CA,California,cdp,FALSE,06097,Sonoma
+0640438,Larkspur,Larkspur,CA,California,city,TRUE,06041,Marin
+0640508,La Selva Beach,La Selva Beach,CA,California,cdp,FALSE,06087,Santa Cruz
+0640526,Las Flores,Las Flores,CA,California,cdp,FALSE,06059,Orange
+0640536,Las Flores,Las Flores,CA,California,cdp,FALSE,06103,Tehama
+0640592,Las Lomas,Las Lomas,CA,California,cdp,FALSE,06053,Monterey
+0640704,Lathrop,Lathrop,CA,California,city,TRUE,06077,San Joaquin
+0640746,Laton,Laton,CA,California,cdp,FALSE,06019,Fresno
+0640830,La Verne,La Verne,CA,California,city,TRUE,06037,Los Angeles
+0640872,La Vina,La Vina,CA,California,cdp,FALSE,06039,Madera
+0640886,Lawndale,Lawndale,CA,California,city,TRUE,06037,Los Angeles
+0640928,Laytonville,Laytonville,CA,California,cdp,FALSE,06045,Mendocino
+0640956,Lebec,Lebec,CA,California,cdp,FALSE,06029,Kern
+0640998,Lee Vining,Lee Vining,CA,California,cdp,FALSE,06051,Mono
+0641026,Leggett,Leggett,CA,California,cdp,FALSE,06045,Mendocino
+0641040,Le Grand,Le Grand,CA,California,cdp,FALSE,06047,Merced
+0641110,Lemon Cove,Lemon Cove,CA,California,cdp,FALSE,06107,Tulare
+0641124,Lemon Grove,Lemon Grove,CA,California,city,TRUE,06073,San Diego
+0641142,Lemon Hill,Lemon Hill,CA,California,cdp,FALSE,06067,Sacramento
+0641152,Lemoore,Lemoore,CA,California,city,TRUE,06031,Kings
+0641166,Lemoore Station,Lemoore Station,CA,California,cdp,FALSE,06031,Kings
+0641180,Lennox,Lennox,CA,California,cdp,FALSE,06037,Los Angeles
+0641194,Lenwood,Lenwood,CA,California,cdp,FALSE,06071,San Bernardino
+0641208,Leona Valley,Leona Valley,CA,California,cdp,FALSE,06037,Los Angeles
+0641278,Lewiston,Lewiston,CA,California,cdp,FALSE,06105,Trinity
+0641282,Lexington Hills,Lexington Hills,CA,California,cdp,FALSE,06085,Santa Clara
+0641390,Likely,Likely,CA,California,cdp,FALSE,06049,Modoc
+0641474,Lincoln,Lincoln,CA,California,city,TRUE,06061,Placer
+0641558,Lincoln Village,Lincoln Village,CA,California,cdp,FALSE,06077,San Joaquin
+0641572,Linda,Linda,CA,California,cdp,FALSE,06115,Yuba
+0641656,Lindcove,Lindcove,CA,California,cdp,FALSE,06107,Tulare
+0641670,Linden,Linden,CA,California,cdp,FALSE,06077,San Joaquin
+0641712,Lindsay,Lindsay,CA,California,city,TRUE,06107,Tulare
+0641740,Linnell Camp,Linnell Camp,CA,California,cdp,FALSE,06107,Tulare
+0641782,Litchfield,Litchfield,CA,California,cdp,FALSE,06035,Lassen
+0641789,Little Grass Valley,Little Grass Valley,CA,California,cdp,FALSE,06063,Plumas
+0641866,Little River,Little River,CA,California,cdp,FALSE,06045,Mendocino
+0641880,Littlerock,Littlerock,CA,California,cdp,FALSE,06037,Los Angeles
+0641908,Little Valley,Little Valley,CA,California,cdp,FALSE,06035,Lassen
+0641922,Live Oak,Live Oak,CA,California,cdp,FALSE,06087,Santa Cruz
+0641936,Live Oak,Live Oak,CA,California,city,TRUE,06101,Sutter
+0641992,Livermore,Livermore,CA,California,city,TRUE,06001,Alameda
+0642006,Livingston,Livingston,CA,California,city,TRUE,06047,Merced
+0642104,Lockeford,Lockeford,CA,California,cdp,FALSE,06077,San Joaquin
+0642142,Lockwood,Lockwood,CA,California,cdp,FALSE,06005,Amador
+0642146,Lockwood,Lockwood,CA,California,cdp,FALSE,06053,Monterey
+0642202,Lodi,Lodi,CA,California,city,TRUE,06077,San Joaquin
+0642230,Lodoga,Lodoga,CA,California,cdp,FALSE,06011,Colusa
+0642328,Loleta,Loleta,CA,California,cdp,FALSE,06023,Humboldt
+0642370,Loma Linda,Loma Linda,CA,California,city,TRUE,06071,San Bernardino
+0642384,Loma Mar,Loma Mar,CA,California,cdp,FALSE,06081,San Mateo
+0642412,Loma Rica,Loma Rica,CA,California,cdp,FALSE,06115,Yuba
+0642468,Lomita,Lomita,CA,California,city,TRUE,06037,Los Angeles
+0642510,Lompico,Lompico,CA,California,cdp,FALSE,06087,Santa Cruz
+0642524,Lompoc,Lompoc,CA,California,city,TRUE,06083,Santa Barbara
+0642566,London,London,CA,California,cdp,FALSE,06107,Tulare
+0642580,Lone Pine,Lone Pine,CA,California,cdp,FALSE,06027,Inyo
+0642622,Long Barn,Long Barn,CA,California,cdp,FALSE,06109,Tuolumne
+0643000,Long Beach,Long Beach,CA,California,city,TRUE,06037,Los Angeles
+0643126,Lookout,Lookout,CA,California,cdp,FALSE,06049,Modoc
+0643140,Loomis,Loomis,CA,California,town,TRUE,06061,Placer
+0643224,Los Alamitos,Los Alamitos,CA,California,city,TRUE,06059,Orange
+0643252,Los Alamos,Los Alamos,CA,California,cdp,FALSE,06083,Santa Barbara
+0643280,Los Altos,Los Altos,CA,California,city,TRUE,06085,Santa Clara
+0643294,Los Altos Hills,Los Altos Hills,CA,California,town,TRUE,06085,Santa Clara
+0644000,Los Angeles,Los Angeles,CA,California,city,TRUE,06037,Los Angeles
+0644028,Los Banos,Los Banos,CA,California,city,TRUE,06047,Merced
+0644042,Los Berros,Los Berros,CA,California,cdp,FALSE,06079,San Luis Obispo
+0644112,Los Gatos,Los Gatos,CA,California,town,TRUE,06085,Santa Clara
+0644140,Los Molinos,Los Molinos,CA,California,cdp,FALSE,06103,Tehama
+0644168,Los Olivos,Los Olivos,CA,California,cdp,FALSE,06083,Santa Barbara
+0644182,Los Osos,Los Osos,CA,California,cdp,FALSE,06079,San Luis Obispo
+0644242,Los Ranchos,Los Ranchos,CA,California,cdp,FALSE,06079,San Luis Obispo
+0644280,Lost Hills,Lost Hills,CA,California,cdp,FALSE,06029,Kern
+0644350,Lower Lake,Lower Lake,CA,California,cdp,FALSE,06033,Lake
+0644364,Loyalton,Loyalton,CA,California,city,TRUE,06091,Sierra
+0644378,Loyola,Loyola,CA,California,cdp,FALSE,06085,Santa Clara
+0644399,Lucas Valley-Marinwood,Lucas Valley-Marinwood,CA,California,cdp,FALSE,06041,Marin
+0644406,Lucerne,Lucerne,CA,California,cdp,FALSE,06033,Lake
+0644420,Lucerne Valley,Lucerne Valley,CA,California,cdp,FALSE,06071,San Bernardino
+0644574,Lynwood,Lynwood,CA,California,city,TRUE,06037,Los Angeles
+0644644,Lytle Creek,Lytle Creek,CA,California,cdp,FALSE,06071,San Bernardino
+0644672,Mabie,Mabie,CA,California,cdp,FALSE,06063,Plumas
+0644700,McArthur,McArthur,CA,California,cdp,FALSE,06089,Shasta
+0644760,McClellan Park,McClellan Park,CA,California,cdp,FALSE,06067,Sacramento
+0644770,McClenney Tract,McClenney Tract,CA,California,cdp,FALSE,06107,Tulare
+0644784,McCloud,McCloud,CA,California,cdp,FALSE,06093,Siskiyou
+0644812,Macdoel,Macdoel,CA,California,cdp,FALSE,06093,Siskiyou
+0644826,McFarland,McFarland,CA,California,city,TRUE,06029,Kern
+0644830,McGee Creek,McGee Creek,CA,California,cdp,FALSE,06051,Mono
+0644910,McKinleyville,McKinleyville,CA,California,cdp,FALSE,06023,Humboldt
+0644924,McKittrick,McKittrick,CA,California,cdp,FALSE,06029,Kern
+0645006,McSwain,McSwain,CA,California,cdp,FALSE,06047,Merced
+0645008,Madeline,Madeline,CA,California,cdp,FALSE,06035,Lassen
+0645022,Madera,Madera,CA,California,city,TRUE,06039,Madera
+0645050,Madera Acres,Madera Acres,CA,California,cdp,FALSE,06039,Madera
+0645054,Madera Ranchos,Madera Ranchos,CA,California,cdp,FALSE,06039,Madera
+0645064,Madison,Madison,CA,California,cdp,FALSE,06113,Yolo
+0645092,Mad River,Mad River,CA,California,cdp,FALSE,06105,Trinity
+0645120,Magalia,Magalia,CA,California,cdp,FALSE,06007,Butte
+0645232,Malaga,Malaga,CA,California,cdp,FALSE,06019,Fresno
+0645246,Malibu,Malibu,CA,California,city,TRUE,06037,Los Angeles
+0645358,Mammoth Lakes,Mammoth Lakes,CA,California,town,TRUE,06051,Mono
+0645386,Manchester,Manchester,CA,California,cdp,FALSE,06045,Mendocino
+0645400,Manhattan Beach,Manhattan Beach,CA,California,city,TRUE,06037,Los Angeles
+0645414,Manila,Manila,CA,California,cdp,FALSE,06023,Humboldt
+0645484,Manteca,Manteca,CA,California,city,TRUE,06077,San Joaquin
+0645512,Manton,Manton,CA,California,cdp,FALSE,06103,Tehama
+0645680,March ARB,March ARB,CA,California,cdp,FALSE,06065,Riverside
+0645736,Maricopa,Maricopa,CA,California,city,TRUE,06029,Kern
+0645778,Marina,Marina,CA,California,city,TRUE,06053,Monterey
+0645806,Marina del Rey,Marina del Rey,CA,California,cdp,FALSE,06037,Los Angeles
+0645820,Marin City,Marin City,CA,California,cdp,FALSE,06041,Marin
+0645932,Mariposa,Mariposa,CA,California,cdp,FALSE,06043,Mariposa
+0645988,Markleeville,Markleeville,CA,California,cdp,FALSE,06003,Alpine
+0646100,Martell,Martell,CA,California,cdp,FALSE,06005,Amador
+0646114,Martinez,Martinez,CA,California,city,TRUE,06013,Contra Costa
+0646170,Marysville,Marysville,CA,California,city,TRUE,06115,Yuba
+0646223,Matheny,Matheny,CA,California,cdp,FALSE,06107,Tulare
+0646226,Mather,Mather,CA,California,cdp,FALSE,06067,Sacramento
+0646338,Maxwell,Maxwell,CA,California,cdp,FALSE,06011,Colusa
+0646400,Mayfair,Mayfair,CA,California,cdp,FALSE,06019,Fresno
+0646436,Mayflower Village,Mayflower Village,CA,California,cdp,FALSE,06037,Los Angeles
+0646492,Maywood,Maywood,CA,California,city,TRUE,06037,Los Angeles
+0646520,Meadowbrook,Meadowbrook,CA,California,cdp,FALSE,06065,Riverside
+0646618,Meadow Valley,Meadow Valley,CA,California,cdp,FALSE,06063,Plumas
+0646632,Meadow Vista,Meadow Vista,CA,California,cdp,FALSE,06061,Placer
+0646646,Mead Valley,Mead Valley,CA,California,cdp,FALSE,06065,Riverside
+0646660,Mecca,Mecca,CA,California,cdp,FALSE,06065,Riverside
+0646702,Meiners Oaks,Meiners Oaks,CA,California,cdp,FALSE,06111,Ventura
+0646814,Mendocino,Mendocino,CA,California,cdp,FALSE,06045,Mendocino
+0646828,Mendota,Mendota,CA,California,city,TRUE,06019,Fresno
+0646842,Menifee,Menifee,CA,California,city,TRUE,06065,Riverside
+0646870,Menlo Park,Menlo Park,CA,California,city,TRUE,06081,San Mateo
+0646884,Mentone,Mentone,CA,California,cdp,FALSE,06071,San Bernardino
+0646898,Merced,Merced,CA,California,city,TRUE,06047,Merced
+0646926,Meridian,Meridian,CA,California,cdp,FALSE,06101,Sutter
+0647013,Mesa,Mesa,CA,California,cdp,FALSE,06027,Inyo
+0647066,Mesa Verde,Mesa Verde,CA,California,cdp,FALSE,06065,Riverside
+0647086,Mesa Vista,Mesa Vista,CA,California,cdp,FALSE,06003,Alpine
+0647164,Mettler,Mettler,CA,California,cdp,FALSE,06029,Kern
+0647192,Mexican Colony,Mexican Colony,CA,California,cdp,FALSE,06029,Kern
+0647206,Meyers,Meyers,CA,California,cdp,FALSE,06017,El Dorado
+0647332,Middletown,Middletown,CA,California,cdp,FALSE,06033,Lake
+0647374,Midpines,Midpines,CA,California,cdp,FALSE,06043,Mariposa
+0647430,Midway City,Midway City,CA,California,cdp,FALSE,06059,Orange
+0647472,Milford,Milford,CA,California,cdp,FALSE,06035,Lassen
+0647486,Millbrae,Millbrae,CA,California,city,TRUE,06081,San Mateo
+0647592,Millerton,Millerton,CA,California,cdp,FALSE,06019,Fresno
+0647710,Mill Valley,Mill Valley,CA,California,city,TRUE,06041,Marin
+0647724,Millville,Millville,CA,California,cdp,FALSE,06089,Shasta
+0647766,Milpitas,Milpitas,CA,California,city,TRUE,06085,Santa Clara
+0647794,Mineral,Mineral,CA,California,cdp,FALSE,06103,Tehama
+0647822,Minkler,Minkler,CA,California,cdp,FALSE,06019,Fresno
+0648046,Mira Monte,Mira Monte,CA,California,cdp,FALSE,06111,Ventura
+0648060,Miranda,Miranda,CA,California,cdp,FALSE,06023,Humboldt
+0648147,Mission Canyon,Mission Canyon,CA,California,cdp,FALSE,06083,Santa Barbara
+0648186,Mission Hills,Mission Hills,CA,California,cdp,FALSE,06083,Santa Barbara
+0648256,Mission Viejo,Mission Viejo,CA,California,city,TRUE,06059,Orange
+0648298,Mi-Wuk Village,Mi-Wuk Village,CA,California,cdp,FALSE,06109,Tuolumne
+0648354,Modesto,Modesto,CA,California,city,TRUE,06099,Stanislaus
+0648410,Modjeska,Modjeska,CA,California,cdp,FALSE,06059,Orange
+0648448,Mohawk Vista,Mohawk Vista,CA,California,cdp,FALSE,06063,Plumas
+0648452,Mojave,Mojave,CA,California,cdp,FALSE,06029,Kern
+0648480,Mokelumne Hill,Mokelumne Hill,CA,California,cdp,FALSE,06009,Calaveras
+0648592,Monmouth,Monmouth,CA,California,cdp,FALSE,06019,Fresno
+0648602,Mono City,Mono City,CA,California,cdp,FALSE,06051,Mono
+0648641,Mono Vista,Mono Vista,CA,California,cdp,FALSE,06109,Tuolumne
+0648648,Monrovia,Monrovia,CA,California,city,TRUE,06037,Los Angeles
+0648676,Monson,Monson,CA,California,cdp,FALSE,06107,Tulare
+0648690,Montague,Montague,CA,California,city,TRUE,06093,Siskiyou
+0648718,Montalvin Manor,Montalvin Manor,CA,California,cdp,FALSE,06013,Contra Costa
+0648760,Montara,Montara,CA,California,cdp,FALSE,06081,San Mateo
+0648788,Montclair,Montclair,CA,California,city,TRUE,06071,San Bernardino
+0648816,Montebello,Montebello,CA,California,city,TRUE,06037,Los Angeles
+0648844,Montecito,Montecito,CA,California,cdp,FALSE,06083,Santa Barbara
+0648872,Monterey,Monterey,CA,California,city,TRUE,06053,Monterey
+0648914,Monterey Park,Monterey Park,CA,California,city,TRUE,06037,Los Angeles
+0648916,Monterey Park Tract,Monterey Park Tract,CA,California,cdp,FALSE,06099,Stanislaus
+0648928,Monte Rio,Monte Rio,CA,California,cdp,FALSE,06097,Sonoma
+0648956,Monte Sereno,Monte Sereno,CA,California,city,TRUE,06085,Santa Clara
+0648998,Montgomery Creek,Montgomery Creek,CA,California,cdp,FALSE,06089,Shasta
+0649045,Monument Hills,Monument Hills,CA,California,cdp,FALSE,06113,Yolo
+0649138,Moorpark,Moorpark,CA,California,city,TRUE,06111,Ventura
+0649180,Morada,Morada,CA,California,cdp,FALSE,06077,San Joaquin
+0649187,Moraga,Moraga,CA,California,town,TRUE,06013,Contra Costa
+0649270,Moreno Valley,Moreno Valley,CA,California,city,TRUE,06065,Riverside
+0649278,Morgan Hill,Morgan Hill,CA,California,city,TRUE,06085,Santa Clara
+0649348,Morongo Valley,Morongo Valley,CA,California,cdp,FALSE,06071,San Bernardino
+0649362,Morro Bay,Morro Bay,CA,California,city,TRUE,06079,San Luis Obispo
+0649432,Moskowite Corner,Moskowite Corner,CA,California,cdp,FALSE,06055,Napa
+0649446,Moss Beach,Moss Beach,CA,California,cdp,FALSE,06081,San Mateo
+0649488,Moss Landing,Moss Landing,CA,California,cdp,FALSE,06053,Monterey
+0649544,Mountain Center,Mountain Center,CA,California,cdp,FALSE,06065,Riverside
+0649558,Mountain Gate,Mountain Gate,CA,California,cdp,FALSE,06089,Shasta
+0649582,Mountain House,Mountain House,CA,California,cdp,FALSE,06077,San Joaquin
+0649592,Mountain Meadows,Mountain Meadows,CA,California,cdp,FALSE,06029,Kern
+0649600,Mountain Mesa,Mountain Mesa,CA,California,cdp,FALSE,06029,Kern
+0649628,Mountain Ranch,Mountain Ranch,CA,California,cdp,FALSE,06009,Calaveras
+0649651,Mountain View,Mountain View,CA,California,cdp,FALSE,06013,Contra Costa
+0649670,Mountain View,Mountain View,CA,California,city,TRUE,06085,Santa Clara
+0649684,Mountain View Acres,Mountain View Acres,CA,California,cdp,FALSE,06071,San Bernardino
+0649726,Mt. Bullion,Mt. Bullion,CA,California,cdp,FALSE,06043,Mariposa
+0649768,Mount Hebron,Mount Hebron,CA,California,cdp,FALSE,06093,Siskiyou
+0649796,Mount Hermon,Mount Hermon,CA,California,cdp,FALSE,06087,Santa Cruz
+0649810,Mount Laguna,Mount Laguna,CA,California,cdp,FALSE,06073,San Diego
+0649852,Mount Shasta,Mount Shasta,CA,California,city,TRUE,06093,Siskiyou
+0649950,Muir Beach,Muir Beach,CA,California,cdp,FALSE,06041,Marin
+0650034,Murphys,Murphys,CA,California,cdp,FALSE,06009,Calaveras
+0650076,Murrieta,Murrieta,CA,California,city,TRUE,06065,Riverside
+0650132,Muscoy,Muscoy,CA,California,cdp,FALSE,06071,San Bernardino
+0650146,Myers Flat,Myers Flat,CA,California,cdp,FALSE,06023,Humboldt
+0650188,Myrtletown,Myrtletown,CA,California,cdp,FALSE,06023,Humboldt
+0650258,Napa,Napa,CA,California,city,TRUE,06055,Napa
+0650398,National City,National City,CA,California,city,TRUE,06073,San Diego
+0650734,Needles,Needles,CA,California,city,TRUE,06071,San Bernardino
+0650874,Nevada City,Nevada City,CA,California,city,TRUE,06057,Nevada
+0650916,Newark,Newark,CA,California,city,TRUE,06001,Alameda
+0651000,Newcastle,Newcastle,CA,California,cdp,FALSE,06061,Placer
+0651028,New Cuyama,New Cuyama,CA,California,cdp,FALSE,06083,Santa Barbara
+0651042,Newell,Newell,CA,California,cdp,FALSE,06049,Modoc
+0651140,Newman,Newman,CA,California,city,TRUE,06099,Stanislaus
+0651168,New Pine Creek,New Pine Creek,CA,California,cdp,FALSE,06049,Modoc
+0651182,Newport Beach,Newport Beach,CA,California,city,TRUE,06059,Orange
+0651280,Nicasio,Nicasio,CA,California,cdp,FALSE,06041,Marin
+0651294,Nice,Nice,CA,California,cdp,FALSE,06033,Lake
+0651336,Nicolaus,Nicolaus,CA,California,cdp,FALSE,06101,Sutter
+0651392,Niland,Niland,CA,California,cdp,FALSE,06025,Imperial
+0651470,Nipinnawasee,Nipinnawasee,CA,California,cdp,FALSE,06039,Madera
+0651476,Nipomo,Nipomo,CA,California,cdp,FALSE,06079,San Luis Obispo
+0651560,Norco,Norco,CA,California,city,TRUE,06065,Riverside
+0651574,Nord,Nord,CA,California,cdp,FALSE,06007,Butte
+0651622,Norris Canyon,Norris Canyon,CA,California,cdp,FALSE,06013,Contra Costa
+0651637,North Auburn,North Auburn,CA,California,cdp,FALSE,06061,Placer
+0651812,North Edwards,North Edwards,CA,California,cdp,FALSE,06029,Kern
+0651820,North El Monte,North El Monte,CA,California,cdp,FALSE,06037,Los Angeles
+0651840,North Fair Oaks,North Fair Oaks,CA,California,cdp,FALSE,06081,San Mateo
+0651868,North Fork,North Fork,CA,California,cdp,FALSE,06039,Madera
+0651890,North Gate,North Gate,CA,California,cdp,FALSE,06013,Contra Costa
+0651924,North Highlands,North Highlands,CA,California,cdp,FALSE,06067,Sacramento
+0651990,North Lakeport,North Lakeport,CA,California,cdp,FALSE,06033,Lake
+0652162,North Richmond,North Richmond,CA,California,cdp,FALSE,06013,Contra Costa
+0652246,North San Juan,North San Juan,CA,California,cdp,FALSE,06057,Nevada
+0652302,North Shore,North Shore,CA,California,cdp,FALSE,06065,Riverside
+0652379,North Tustin,North Tustin,CA,California,cdp,FALSE,06059,Orange
+0652526,Norwalk,Norwalk,CA,California,city,TRUE,06037,Los Angeles
+0652582,Novato,Novato,CA,California,city,TRUE,06041,Marin
+0652610,Nubieber,Nubieber,CA,California,cdp,FALSE,06035,Lassen
+0652624,Nuevo,Nuevo,CA,California,cdp,FALSE,06065,Riverside
+0652694,Oakdale,Oakdale,CA,California,city,TRUE,06099,Stanislaus
+0652715,Oak Glen,Oak Glen,CA,California,cdp,FALSE,06071,San Bernardino
+0652760,Oak Hills,Oak Hills,CA,California,cdp,FALSE,06071,San Bernardino
+0652764,Oakhurst,Oakhurst,CA,California,cdp,FALSE,06039,Madera
+0653000,Oakland,Oakland,CA,California,city,TRUE,06001,Alameda
+0653070,Oakley,Oakley,CA,California,city,TRUE,06013,Contra Costa
+0653116,Oak Park,Oak Park,CA,California,cdp,FALSE,06111,Ventura
+0653140,Oak Run,Oak Run,CA,California,cdp,FALSE,06089,Shasta
+0653160,Oak Shores,Oak Shores,CA,California,cdp,FALSE,06079,San Luis Obispo
+0653182,Oak View,Oak View,CA,California,cdp,FALSE,06111,Ventura
+0653196,Oakville,Oakville,CA,California,cdp,FALSE,06055,Napa
+0653224,Oasis,Oasis,CA,California,cdp,FALSE,06065,Riverside
+0653266,Occidental,Occidental,CA,California,cdp,FALSE,06097,Sonoma
+0653294,Oceano,Oceano,CA,California,cdp,FALSE,06079,San Luis Obispo
+0653322,Oceanside,Oceanside,CA,California,city,TRUE,06073,San Diego
+0653378,Ocotillo,Ocotillo,CA,California,cdp,FALSE,06025,Imperial
+0653448,Oildale,Oildale,CA,California,cdp,FALSE,06029,Kern
+0653476,Ojai,Ojai,CA,California,city,TRUE,06111,Ventura
+0653490,Olancha,Olancha,CA,California,cdp,FALSE,06027,Inyo
+0653503,Olde Stockdale,Olde Stockdale,CA,California,cdp,FALSE,06029,Kern
+0653505,Old Fig Garden,Old Fig Garden,CA,California,cdp,FALSE,06019,Fresno
+0653574,Old River,Old River,CA,California,cdp,FALSE,06029,Kern
+0653602,Old Station,Old Station,CA,California,cdp,FALSE,06089,Shasta
+0653603,Old Stine,Old Stine,CA,California,cdp,FALSE,06029,Kern
+0653714,Olivehurst,Olivehurst,CA,California,cdp,FALSE,06115,Yuba
+0653882,Ono,Ono,CA,California,cdp,FALSE,06089,Shasta
+0653896,Ontario,Ontario,CA,California,city,TRUE,06071,San Bernardino
+0653910,Onyx,Onyx,CA,California,cdp,FALSE,06029,Kern
+0653980,Orange,Orange,CA,California,city,TRUE,06059,Orange
+0653987,Orange Blossom,Orange Blossom,CA,California,cdp,FALSE,06099,Stanislaus
+0654008,Orange Cove,Orange Cove,CA,California,city,TRUE,06019,Fresno
+0654092,Orangevale,Orangevale,CA,California,cdp,FALSE,06067,Sacramento
+0654120,Orcutt,Orcutt,CA,California,cdp,FALSE,06083,Santa Barbara
+0654218,Orick,Orick,CA,California,cdp,FALSE,06023,Humboldt
+0654232,Orinda,Orinda,CA,California,city,TRUE,06013,Contra Costa
+0654274,Orland,Orland,CA,California,city,TRUE,06021,Glenn
+0654372,Orosi,Orosi,CA,California,cdp,FALSE,06107,Tulare
+0654386,Oroville,Oroville,CA,California,city,TRUE,06007,Butte
+0654388,Oroville East,Oroville East,CA,California,cdp,FALSE,06007,Butte
+0654652,Oxnard,Oxnard,CA,California,city,TRUE,06111,Ventura
+0654764,Pacheco,Pacheco,CA,California,cdp,FALSE,06013,Contra Costa
+0654806,Pacifica,Pacifica,CA,California,city,TRUE,06081,San Mateo
+0654848,Pacific Grove,Pacific Grove,CA,California,city,TRUE,06053,Monterey
+0655044,Pajaro,Pajaro,CA,California,cdp,FALSE,06053,Monterey
+0655048,Pajaro Dunes,Pajaro Dunes,CA,California,cdp,FALSE,06087,Santa Cruz
+0655058,Pala,Pala,CA,California,cdp,FALSE,06073,San Diego
+0655086,Palermo,Palermo,CA,California,cdp,FALSE,06007,Butte
+0655156,Palmdale,Palmdale,CA,California,city,TRUE,06037,Los Angeles
+0655184,Palm Desert,Palm Desert,CA,California,city,TRUE,06065,Riverside
+0655254,Palm Springs,Palm Springs,CA,California,city,TRUE,06065,Riverside
+0655282,Palo Alto,Palo Alto,CA,California,city,TRUE,06085,Santa Clara
+0655296,Palo Cedro,Palo Cedro,CA,California,cdp,FALSE,06089,Shasta
+0655310,Paloma,Paloma,CA,California,cdp,FALSE,06009,Calaveras
+0655380,Palos Verdes Estates,Palos Verdes Estates,CA,California,city,TRUE,06037,Los Angeles
+0655422,Palo Verde,Palo Verde,CA,California,cdp,FALSE,06025,Imperial
+0655506,Panorama Heights,Panorama Heights,CA,California,cdp,FALSE,06107,Tulare
+0655520,Paradise,Paradise,CA,California,town,TRUE,06007,Butte
+0655528,Paradise,Paradise,CA,California,cdp,FALSE,06051,Mono
+0655604,Paradise Park,Paradise Park,CA,California,cdp,FALSE,06087,Santa Cruz
+0655618,Paramount,Paramount,CA,California,city,TRUE,06037,Los Angeles
+0655728,Parklawn,Parklawn,CA,California,cdp,FALSE,06099,Stanislaus
+0655751,Parksdale,Parksdale,CA,California,cdp,FALSE,06039,Madera
+0655800,Parkway,Parkway,CA,California,cdp,FALSE,06067,Sacramento
+0655842,Parkwood,Parkwood,CA,California,cdp,FALSE,06039,Madera
+0655856,Parlier,Parlier,CA,California,city,TRUE,06019,Fresno
+0656000,Pasadena,Pasadena,CA,California,city,TRUE,06037,Los Angeles
+0656028,Pasatiempo,Pasatiempo,CA,California,cdp,FALSE,06087,Santa Cruz
+0656042,Paskenta,Paskenta,CA,California,cdp,FALSE,06103,Tehama
+0656112,Patterson,Patterson,CA,California,city,TRUE,06099,Stanislaus
+0656120,Patterson Tract,Patterson Tract,CA,California,cdp,FALSE,06107,Tulare
+0656140,Patton Village,Patton Village,CA,California,cdp,FALSE,06035,Lassen
+0656182,Paxton,Paxton,CA,California,cdp,FALSE,06063,Plumas
+0656196,Paynes Creek,Paynes Creek,CA,California,cdp,FALSE,06103,Tehama
+0656294,Pearsonville,Pearsonville,CA,California,cdp,FALSE,06027,Inyo
+0656476,Penngrove,Penngrove,CA,California,cdp,FALSE,06097,Sonoma
+0656518,Penn Valley,Penn Valley,CA,California,cdp,FALSE,06057,Nevada
+0656546,Penryn,Penryn,CA,California,cdp,FALSE,06061,Placer
+0656598,Pepperdine University,Pepperdine University,CA,California,cdp,FALSE,06037,Los Angeles
+0656700,Perris,Perris,CA,California,city,TRUE,06065,Riverside
+0656756,Pescadero,Pescadero,CA,California,cdp,FALSE,06081,San Mateo
+0656784,Petaluma,Petaluma,CA,California,city,TRUE,06097,Sonoma
+0656786,Petaluma Center,Petaluma Center,CA,California,cdp,FALSE,06097,Sonoma
+0656798,Peters,Peters,CA,California,cdp,FALSE,06077,San Joaquin
+0656826,Phelan,Phelan,CA,California,cdp,FALSE,06071,San Bernardino
+0656854,Phillipsville,Phillipsville,CA,California,cdp,FALSE,06023,Humboldt
+0656868,Philo,Philo,CA,California,cdp,FALSE,06045,Mendocino
+0656870,Phoenix Lake,Phoenix Lake,CA,California,cdp,FALSE,06109,Tuolumne
+0656924,Pico Rivera,Pico Rivera,CA,California,city,TRUE,06037,Los Angeles
+0656938,Piedmont,Piedmont,CA,California,city,TRUE,06001,Alameda
+0657011,Pierpoint,Pierpoint,CA,California,cdp,FALSE,06107,Tulare
+0657036,Pike,Pike,CA,California,cdp,FALSE,06091,Sierra
+0657070,Pine Canyon,Pine Canyon,CA,California,cdp,FALSE,06053,Monterey
+0657134,Pine Flat,Pine Flat,CA,California,cdp,FALSE,06107,Tulare
+0657148,Pine Grove,Pine Grove,CA,California,cdp,FALSE,06005,Amador
+0657204,Pine Hills,Pine Hills,CA,California,cdp,FALSE,06023,Humboldt
+0657240,Pine Mountain Club,Pine Mountain Club,CA,California,cdp,FALSE,06029,Kern
+0657244,Pine Mountain Lake,Pine Mountain Lake,CA,California,cdp,FALSE,06109,Tuolumne
+0657260,Pine Valley,Pine Valley,CA,California,cdp,FALSE,06073,San Diego
+0657288,Pinole,Pinole,CA,California,city,TRUE,06013,Contra Costa
+0657302,Piñon Hills,Pinon Hills,CA,California,cdp,FALSE,06071,San Bernardino
+0657330,Pioneer,Pioneer,CA,California,cdp,FALSE,06005,Amador
+0657372,Piru,Piru,CA,California,cdp,FALSE,06111,Ventura
+0657414,Pismo Beach,Pismo Beach,CA,California,city,TRUE,06079,San Luis Obispo
+0657456,Pittsburg,Pittsburg,CA,California,city,TRUE,06013,Contra Costa
+0657512,Pixley,Pixley,CA,California,cdp,FALSE,06107,Tulare
+0657526,Placentia,Placentia,CA,California,city,TRUE,06059,Orange
+0657540,Placerville,Placerville,CA,California,city,TRUE,06017,El Dorado
+0657568,Plainview,Plainview,CA,California,cdp,FALSE,06107,Tulare
+0657582,Planada,Planada,CA,California,cdp,FALSE,06047,Merced
+0657666,Platina,Platina,CA,California,cdp,FALSE,06089,Shasta
+0657764,Pleasant Hill,Pleasant Hill,CA,California,city,TRUE,06013,Contra Costa
+0657792,Pleasanton,Pleasanton,CA,California,city,TRUE,06001,Alameda
+0657825,Pleasure Point,Pleasure Point,CA,California,cdp,FALSE,06087,Santa Cruz
+0657828,Plumas Eureka,Plumas Eureka,CA,California,cdp,FALSE,06063,Plumas
+0657829,Plumas Lake,Plumas Lake,CA,California,cdp,FALSE,06115,Yuba
+0657834,Plymouth,Plymouth,CA,California,city,TRUE,06005,Amador
+0657876,Point Arena,Point Arena,CA,California,city,TRUE,06045,Mendocino
+0657960,Point Reyes Station,Point Reyes Station,CA,California,cdp,FALSE,06041,Marin
+0658030,Pollock Pines,Pollock Pines,CA,California,cdp,FALSE,06017,El Dorado
+0658072,Pomona,Pomona,CA,California,city,TRUE,06037,Los Angeles
+0658134,Ponderosa,Ponderosa,CA,California,cdp,FALSE,06107,Tulare
+0658191,Poplar-Cotton Center,Poplar-Cotton Center,CA,California,cdp,FALSE,06107,Tulare
+0658226,Port Costa,Port Costa,CA,California,cdp,FALSE,06013,Contra Costa
+0658240,Porterville,Porterville,CA,California,city,TRUE,06107,Tulare
+0658296,Port Hueneme,Port Hueneme,CA,California,city,TRUE,06111,Ventura
+0658352,Portola,Portola,CA,California,city,TRUE,06063,Plumas
+0658380,Portola Valley,Portola Valley,CA,California,town,TRUE,06081,San Mateo
+0658422,Posey,Posey,CA,California,cdp,FALSE,06107,Tulare
+0658436,Poso Park,Poso Park,CA,California,cdp,FALSE,06107,Tulare
+0658456,Post Mountain,Post Mountain,CA,California,cdp,FALSE,06105,Trinity
+0658471,Potomac Park,Potomac Park,CA,California,cdp,FALSE,06029,Kern
+0658478,Potrero,Potrero,CA,California,cdp,FALSE,06073,San Diego
+0658506,Potter Valley,Potter Valley,CA,California,cdp,FALSE,06045,Mendocino
+0658520,Poway,Poway,CA,California,city,TRUE,06073,San Diego
+0658618,Prattville,Prattville,CA,California,cdp,FALSE,06063,Plumas
+0658758,Princeton,Princeton,CA,California,cdp,FALSE,06011,Colusa
+0658814,Proberta,Proberta,CA,California,cdp,FALSE,06103,Tehama
+0658870,Prunedale,Prunedale,CA,California,cdp,FALSE,06053,Monterey
+0658940,Pumpkin Center,Pumpkin Center,CA,California,cdp,FALSE,06029,Kern
+0659052,Quartz Hill,Quartz Hill,CA,California,cdp,FALSE,06037,Los Angeles
+0659080,Quincy,Quincy,CA,California,cdp,FALSE,06063,Plumas
+0659115,Rackerby,Rackerby,CA,California,cdp,FALSE,06007,Butte
+0659220,Rail Road Flat,Rail Road Flat,CA,California,cdp,FALSE,06009,Calaveras
+0659248,Rainbow,Rainbow,CA,California,cdp,FALSE,06073,San Diego
+0659290,Raisin City,Raisin City,CA,California,cdp,FALSE,06019,Fresno
+0659346,Ramona,Ramona,CA,California,cdp,FALSE,06073,San Diego
+0659426,Rancho Calaveras,Rancho Calaveras,CA,California,cdp,FALSE,06009,Calaveras
+0659444,Rancho Cordova,Rancho Cordova,CA,California,city,TRUE,06067,Sacramento
+0659451,Rancho Cucamonga,Rancho Cucamonga,CA,California,city,TRUE,06071,San Bernardino
+0659500,Rancho Mirage,Rancho Mirage,CA,California,city,TRUE,06065,Riverside
+0659503,Rancho Mission Viejo,Rancho Mission Viejo,CA,California,cdp,FALSE,06059,Orange
+0659506,Rancho Murieta,Rancho Murieta,CA,California,cdp,FALSE,06067,Sacramento
+0659514,Rancho Palos Verdes,Rancho Palos Verdes,CA,California,city,TRUE,06037,Los Angeles
+0659550,Rancho San Diego,Rancho San Diego,CA,California,cdp,FALSE,06073,San Diego
+0659584,Rancho Santa Fe,Rancho Santa Fe,CA,California,cdp,FALSE,06073,San Diego
+0659587,Rancho Santa Margarita,Rancho Santa Margarita,CA,California,city,TRUE,06059,Orange
+0659604,Rancho Tehama Reserve,Rancho Tehama Reserve,CA,California,cdp,FALSE,06103,Tehama
+0659668,Randsburg,Randsburg,CA,California,cdp,FALSE,06029,Kern
+0659892,Red Bluff,Red Bluff,CA,California,city,TRUE,06103,Tehama
+0659896,Red Corral,Red Corral,CA,California,cdp,FALSE,06005,Amador
+0659906,Redcrest,Redcrest,CA,California,cdp,FALSE,06023,Humboldt
+0659920,Redding,Redding,CA,California,city,TRUE,06089,Shasta
+0659962,Redlands,Redlands,CA,California,city,TRUE,06071,San Bernardino
+0660018,Redondo Beach,Redondo Beach,CA,California,city,TRUE,06037,Los Angeles
+0660088,Redway,Redway,CA,California,cdp,FALSE,06023,Humboldt
+0660102,Redwood City,Redwood City,CA,California,city,TRUE,06081,San Mateo
+0660214,Redwood Valley,Redwood Valley,CA,California,cdp,FALSE,06045,Mendocino
+0660242,Reedley,Reedley,CA,California,city,TRUE,06019,Fresno
+0660279,Reliez Valley,Reliez Valley,CA,California,cdp,FALSE,06013,Contra Costa
+0660370,Rexland Acres,Rexland Acres,CA,California,cdp,FALSE,06029,Kern
+0660466,Rialto,Rialto,CA,California,city,TRUE,06071,San Bernardino
+0660592,Richfield,Richfield,CA,California,cdp,FALSE,06103,Tehama
+0660606,Richgrove,Richgrove,CA,California,cdp,FALSE,06107,Tulare
+0660620,Richmond,Richmond,CA,California,city,TRUE,06013,Contra Costa
+0660662,Richvale,Richvale,CA,California,cdp,FALSE,06007,Butte
+0660704,Ridgecrest,Ridgecrest,CA,California,city,TRUE,06029,Kern
+0660705,Ridgecrest Heights,Ridgecrest Heights,CA,California,cdp,FALSE,06029,Kern
+0660706,Ridgemark,Ridgemark,CA,California,cdp,FALSE,06069,San Benito
+0660900,Rio Dell,Rio Dell,CA,California,city,TRUE,06023,Humboldt
+0660928,Rio del Mar,Rio del Mar,CA,California,cdp,FALSE,06087,Santa Cruz
+0660942,Rio Linda,Rio Linda,CA,California,cdp,FALSE,06067,Sacramento
+0660970,Rio Oso,Rio Oso,CA,California,cdp,FALSE,06101,Sutter
+0660984,Rio Vista,Rio Vista,CA,California,city,TRUE,06095,Solano
+0661012,Ripley,Ripley,CA,California,cdp,FALSE,06065,Riverside
+0661026,Ripon,Ripon,CA,California,city,TRUE,06077,San Joaquin
+0661068,Riverbank,Riverbank,CA,California,city,TRUE,06099,Stanislaus
+0661096,Riverdale,Riverdale,CA,California,cdp,FALSE,06019,Fresno
+0661106,Riverdale Park,Riverdale Park,CA,California,cdp,FALSE,06099,Stanislaus
+0661108,Rivergrove,Rivergrove,CA,California,cdp,FALSE,06029,Kern
+0661124,River Pines,River Pines,CA,California,cdp,FALSE,06005,Amador
+0662000,Riverside,Riverside,CA,California,city,TRUE,06065,Riverside
+0662168,Robbins,Robbins,CA,California,cdp,FALSE,06101,Sutter
+0662200,Robinson Mill,Robinson Mill,CA,California,cdp,FALSE,06007,Butte
+0662364,Rocklin,Rocklin,CA,California,city,TRUE,06061,Placer
+0662490,Rodeo,Rodeo,CA,California,cdp,FALSE,06013,Contra Costa
+0662496,Rodriguez Camp,Rodriguez Camp,CA,California,cdp,FALSE,06107,Tulare
+0662546,Rohnert Park,Rohnert Park,CA,California,city,TRUE,06097,Sonoma
+0662602,Rolling Hills,Rolling Hills,CA,California,city,TRUE,06037,Los Angeles
+0662625,Rolling Hills,Rolling Hills,CA,California,cdp,FALSE,06039,Madera
+0662644,Rolling Hills Estates,Rolling Hills Estates,CA,California,city,TRUE,06037,Los Angeles
+0662700,Rollingwood,Rollingwood,CA,California,cdp,FALSE,06013,Contra Costa
+0662756,Romoland,Romoland,CA,California,cdp,FALSE,06065,Riverside
+0662826,Rosamond,Rosamond,CA,California,cdp,FALSE,06029,Kern
+0662854,Rosedale,Rosedale,CA,California,cdp,FALSE,06029,Kern
+0662860,Rose Hills,Rose Hills,CA,California,cdp,FALSE,06037,Los Angeles
+0662896,Rosemead,Rosemead,CA,California,city,TRUE,06037,Los Angeles
+0662910,Rosemont,Rosemont,CA,California,cdp,FALSE,06067,Sacramento
+0662938,Roseville,Roseville,CA,California,city,TRUE,06061,Placer
+0662980,Ross,Ross,CA,California,town,TRUE,06041,Marin
+0663050,Rossmoor,Rossmoor,CA,California,cdp,FALSE,06059,Orange
+0663106,Rough and Ready,Rough and Ready,CA,California,cdp,FALSE,06057,Nevada
+0663134,Round Mountain,Round Mountain,CA,California,cdp,FALSE,06089,Shasta
+0663148,Round Valley,Round Valley,CA,California,cdp,FALSE,06027,Inyo
+0663168,Rouse,Rouse,CA,California,cdp,FALSE,06099,Stanislaus
+0663218,Rowland Heights,Rowland Heights,CA,California,cdp,FALSE,06037,Los Angeles
+0663302,Rumsey,Rumsey,CA,California,cdp,FALSE,06113,Yolo
+0663316,Running Springs,Running Springs,CA,California,cdp,FALSE,06071,San Bernardino
+0663386,Ruth,Ruth,CA,California,cdp,FALSE,06105,Trinity
+0663400,Rutherford,Rutherford,CA,California,cdp,FALSE,06055,Napa
+0664000,Sacramento,Sacramento,CA,California,city,TRUE,06067,Sacramento
+0664056,Sage,Sage,CA,California,cdp,FALSE,06065,Riverside
+0664140,St. Helena,St. Helena,CA,California,city,TRUE,06055,Napa
+0664210,Salida,Salida,CA,California,cdp,FALSE,06099,Stanislaus
+0664224,Salinas,Salinas,CA,California,city,TRUE,06053,Monterey
+0664252,Salmon Creek,Salmon Creek,CA,California,cdp,FALSE,06097,Sonoma
+0664294,Salton City,Salton City,CA,California,cdp,FALSE,06025,Imperial
+0664308,Salton Sea Beach,Salton Sea Beach,CA,California,cdp,FALSE,06025,Imperial
+0664378,Salyer,Salyer,CA,California,cdp,FALSE,06105,Trinity
+0664392,Samoa,Samoa,CA,California,cdp,FALSE,06023,Humboldt
+0664420,San Andreas,San Andreas,CA,California,cdp,FALSE,06009,Calaveras
+0664434,San Anselmo,San Anselmo,CA,California,town,TRUE,06041,Marin
+0664462,San Antonio Heights,San Antonio Heights,CA,California,cdp,FALSE,06071,San Bernardino
+0664476,San Ardo,San Ardo,CA,California,cdp,FALSE,06053,Monterey
+0665000,San Bernardino,San Bernardino,CA,California,city,TRUE,06071,San Bernardino
+0665028,San Bruno,San Bruno,CA,California,city,TRUE,06081,San Mateo
+0665042,San Buenaventura (Ventura),San Buenaventura (Ventura),CA,California,city,TRUE,06111,Ventura
+0665070,San Carlos,San Carlos,CA,California,city,TRUE,06081,San Mateo
+0665084,San Clemente,San Clemente,CA,California,city,TRUE,06059,Orange
+0665112,Sand City,Sand City,CA,California,city,TRUE,06053,Monterey
+0666000,San Diego,San Diego,CA,California,city,TRUE,06073,San Diego
+0666004,San Diego Country Estates,San Diego Country Estates,CA,California,cdp,FALSE,06073,San Diego
+0666070,San Dimas,San Dimas,CA,California,city,TRUE,06037,Los Angeles
+0666140,San Fernando,San Fernando,CA,California,city,TRUE,06037,Los Angeles
+0667000,San Francisco,San Francisco,CA,California,city,TRUE,06075,San Francisco
+0667042,San Gabriel,San Gabriel,CA,California,city,TRUE,06037,Los Angeles
+0667056,Sanger,Sanger,CA,California,city,TRUE,06019,Fresno
+0667070,San Geronimo,San Geronimo,CA,California,cdp,FALSE,06041,Marin
+0667112,San Jacinto,San Jacinto,CA,California,city,TRUE,06065,Riverside
+0667126,San Joaquin,San Joaquin,CA,California,city,TRUE,06019,Fresno
+0668000,San Jose,San Jose,CA,California,city,TRUE,06085,Santa Clara
+0668014,San Juan Bautista,San Juan Bautista,CA,California,city,TRUE,06069,San Benito
+0668028,San Juan Capistrano,San Juan Capistrano,CA,California,city,TRUE,06059,Orange
+0668084,San Leandro,San Leandro,CA,California,city,TRUE,06001,Alameda
+0668112,San Lorenzo,San Lorenzo,CA,California,cdp,FALSE,06001,Alameda
+0668140,San Lucas,San Lucas,CA,California,cdp,FALSE,06053,Monterey
+0668154,San Luis Obispo,San Luis Obispo,CA,California,city,TRUE,06079,San Luis Obispo
+0668196,San Marcos,San Marcos,CA,California,city,TRUE,06073,San Diego
+0668224,San Marino,San Marino,CA,California,city,TRUE,06037,Los Angeles
+0668238,San Martin,San Martin,CA,California,cdp,FALSE,06085,Santa Clara
+0668252,San Mateo,San Mateo,CA,California,city,TRUE,06081,San Mateo
+0668263,San Miguel,San Miguel,CA,California,cdp,FALSE,06013,Contra Costa
+0668266,San Miguel,San Miguel,CA,California,cdp,FALSE,06079,San Luis Obispo
+0668294,San Pablo,San Pablo,CA,California,city,TRUE,06013,Contra Costa
+0668308,San Pasqual,San Pasqual,CA,California,cdp,FALSE,06037,Los Angeles
+0668364,San Rafael,San Rafael,CA,California,city,TRUE,06041,Marin
+0668378,San Ramon,San Ramon,CA,California,city,TRUE,06013,Contra Costa
+0668434,San Simeon,San Simeon,CA,California,cdp,FALSE,06079,San Luis Obispo
+0669000,Santa Ana,Santa Ana,CA,California,city,TRUE,06059,Orange
+0669070,Santa Barbara,Santa Barbara,CA,California,city,TRUE,06083,Santa Barbara
+0669084,Santa Clara,Santa Clara,CA,California,city,TRUE,06085,Santa Clara
+0669088,Santa Clarita,Santa Clarita,CA,California,city,TRUE,06037,Los Angeles
+0669112,Santa Cruz,Santa Cruz,CA,California,city,TRUE,06087,Santa Cruz
+0669154,Santa Fe Springs,Santa Fe Springs,CA,California,city,TRUE,06037,Los Angeles
+0669182,Santa Margarita,Santa Margarita,CA,California,cdp,FALSE,06079,San Luis Obispo
+0669196,Santa Maria,Santa Maria,CA,California,city,TRUE,06083,Santa Barbara
+0670000,Santa Monica,Santa Monica,CA,California,city,TRUE,06037,Los Angeles
+0670028,Santa Nella,Santa Nella,CA,California,cdp,FALSE,06047,Merced
+0670042,Santa Paula,Santa Paula,CA,California,city,TRUE,06111,Ventura
+0670098,Santa Rosa,Santa Rosa,CA,California,city,TRUE,06097,Sonoma
+0670130,Santa Rosa Valley,Santa Rosa Valley,CA,California,cdp,FALSE,06111,Ventura
+0670140,Santa Susana,Santa Susana,CA,California,cdp,FALSE,06111,Ventura
+0670154,Santa Venetia,Santa Venetia,CA,California,cdp,FALSE,06041,Marin
+0670182,Santa Ynez,Santa Ynez,CA,California,cdp,FALSE,06083,Santa Barbara
+0670224,Santee,Santee,CA,California,city,TRUE,06073,San Diego
+0670266,Saranap,Saranap,CA,California,cdp,FALSE,06013,Contra Costa
+0670280,Saratoga,Saratoga,CA,California,city,TRUE,06085,Santa Clara
+0670322,Saticoy,Saticoy,CA,California,cdp,FALSE,06111,Ventura
+0670336,Sattley,Sattley,CA,California,cdp,FALSE,06091,Sierra
+0670364,Sausalito,Sausalito,CA,California,city,TRUE,06041,Marin
+0670518,Scotia,Scotia,CA,California,cdp,FALSE,06023,Humboldt
+0670588,Scotts Valley,Scotts Valley,CA,California,city,TRUE,06087,Santa Cruz
+0670644,Seacliff,Seacliff,CA,California,cdp,FALSE,06087,Santa Cruz
+0670686,Seal Beach,Seal Beach,CA,California,city,TRUE,06059,Orange
+0670712,Sea Ranch,Sea Ranch,CA,California,cdp,FALSE,06097,Sonoma
+0670728,Searles Valley,Searles Valley,CA,California,cdp,FALSE,06071,San Bernardino
+0670742,Seaside,Seaside,CA,California,city,TRUE,06053,Monterey
+0670770,Sebastopol,Sebastopol,CA,California,city,TRUE,06097,Sonoma
+0670798,Seeley,Seeley,CA,California,cdp,FALSE,06025,Imperial
+0670882,Selma,Selma,CA,California,city,TRUE,06019,Fresno
+0670966,Sequoia Crest,Sequoia Crest,CA,California,cdp,FALSE,06107,Tulare
+0671000,Sereno del Mar,Sereno del Mar,CA,California,cdp,FALSE,06097,Sonoma
+0671078,Seville,Seville,CA,California,cdp,FALSE,06107,Tulare
+0671106,Shafter,Shafter,CA,California,city,TRUE,06029,Kern
+0671134,Shandon,Shandon,CA,California,cdp,FALSE,06079,San Luis Obispo
+0671218,Shasta,Shasta,CA,California,cdp,FALSE,06089,Shasta
+0671225,Shasta Lake,Shasta Lake,CA,California,city,TRUE,06089,Shasta
+0671246,Shaver Lake,Shaver Lake,CA,California,cdp,FALSE,06019,Fresno
+0671302,Sheep Ranch,Sheep Ranch,CA,California,cdp,FALSE,06009,Calaveras
+0671362,Shell Ridge,Shell Ridge,CA,California,cdp,FALSE,06013,Contra Costa
+0671372,Shelter Cove,Shelter Cove,CA,California,cdp,FALSE,06023,Humboldt
+0671414,Sheridan,Sheridan,CA,California,cdp,FALSE,06061,Placer
+0671554,Shingle Springs,Shingle Springs,CA,California,cdp,FALSE,06017,El Dorado
+0671568,Shingletown,Shingletown,CA,California,cdp,FALSE,06089,Shasta
+0671680,Shoshone,Shoshone,CA,California,cdp,FALSE,06027,Inyo
+0671774,Sierra Brooks,Sierra Brooks,CA,California,cdp,FALSE,06091,Sierra
+0671778,Sierra City,Sierra City,CA,California,cdp,FALSE,06091,Sierra
+0671806,Sierra Madre,Sierra Madre,CA,California,city,TRUE,06037,Los Angeles
+0671834,Sierra Village,Sierra Village,CA,California,cdp,FALSE,06109,Tuolumne
+0671848,Sierraville,Sierraville,CA,California,cdp,FALSE,06091,Sierra
+0671876,Signal Hill,Signal Hill,CA,California,city,TRUE,06037,Los Angeles
+0671918,Silverado,Silverado,CA,California,cdp,FALSE,06059,Orange
+0671927,Silverado Resort,Silverado Resort,CA,California,cdp,FALSE,06055,Napa
+0671932,Silver City,Silver City,CA,California,cdp,FALSE,06107,Tulare
+0671964,Silver Lakes,Silver Lakes,CA,California,cdp,FALSE,06071,San Bernardino
+0672016,Simi Valley,Simi Valley,CA,California,city,TRUE,06111,Ventura
+0672086,Sisquoc,Sisquoc,CA,California,cdp,FALSE,06083,Santa Barbara
+0672156,Sky Valley,Sky Valley,CA,California,cdp,FALSE,06065,Riverside
+0672184,Sleepy Hollow,Sleepy Hollow,CA,California,cdp,FALSE,06041,Marin
+0672282,Smartsville,Smartsville,CA,California,cdp,FALSE,06115,Yuba
+0672338,Smith Corner,Smith Corner,CA,California,cdp,FALSE,06029,Kern
+0672380,Smith River,Smith River,CA,California,cdp,FALSE,06015,Del Norte
+0672408,Snelling,Snelling,CA,California,cdp,FALSE,06047,Merced
+0672478,Soda Bay,Soda Bay,CA,California,cdp,FALSE,06033,Lake
+0672492,Soda Springs,Soda Springs,CA,California,cdp,FALSE,06057,Nevada
+0672506,Solana Beach,Solana Beach,CA,California,city,TRUE,06073,San Diego
+0672520,Soledad,Soledad,CA,California,city,TRUE,06053,Monterey
+0672576,Solvang,Solvang,CA,California,city,TRUE,06083,Santa Barbara
+0672632,Somis,Somis,CA,California,cdp,FALSE,06111,Ventura
+0672646,Sonoma,Sonoma,CA,California,city,TRUE,06097,Sonoma
+0672654,Sonoma State University,Sonoma State University,CA,California,cdp,FALSE,06097,Sonoma
+0672674,Sonora,Sonora,CA,California,city,TRUE,06109,Tuolumne
+0672688,Soquel,Soquel,CA,California,cdp,FALSE,06087,Santa Cruz
+0672772,Soulsbyville,Soulsbyville,CA,California,cdp,FALSE,06109,Tuolumne
+0672954,South Dos Palos,South Dos Palos,CA,California,cdp,FALSE,06047,Merced
+0672996,South El Monte,South El Monte,CA,California,city,TRUE,06037,Los Angeles
+0673080,South Gate,South Gate,CA,California,city,TRUE,06037,Los Angeles
+0673108,South Lake Tahoe,South Lake Tahoe,CA,California,city,TRUE,06017,El Dorado
+0673167,South Monrovia Island,South Monrovia Island,CA,California,cdp,FALSE,06037,Los Angeles
+0673178,South Oroville,South Oroville,CA,California,cdp,FALSE,06007,Butte
+0673220,South Pasadena,South Pasadena,CA,California,city,TRUE,06037,Los Angeles
+0673262,South San Francisco,South San Francisco,CA,California,city,TRUE,06081,San Mateo
+0673276,South San Gabriel,South San Gabriel,CA,California,cdp,FALSE,06037,Los Angeles
+0673290,South San Jose Hills,South San Jose Hills,CA,California,cdp,FALSE,06037,Los Angeles
+0673388,South Taft,South Taft,CA,California,cdp,FALSE,06029,Kern
+0673430,South Whittier,South Whittier,CA,California,cdp,FALSE,06037,Los Angeles
+0673554,Spaulding,Spaulding,CA,California,cdp,FALSE,06035,Lassen
+0673612,Spreckels,Spreckels,CA,California,cdp,FALSE,06053,Monterey
+0673654,Spring Garden,Spring Garden,CA,California,cdp,FALSE,06063,Plumas
+0673690,Spring Valley,Spring Valley,CA,California,cdp,FALSE,06033,Lake
+0673696,Spring Valley,Spring Valley,CA,California,cdp,FALSE,06073,San Diego
+0673700,Spring Valley Lake,Spring Valley Lake,CA,California,cdp,FALSE,06071,San Bernardino
+0673710,Springville,Springville,CA,California,cdp,FALSE,06107,Tulare
+0673794,Squaw Valley,Squaw Valley,CA,California,cdp,FALSE,06019,Fresno
+0673815,Squirrel Mountain Valley,Squirrel Mountain Valley,CA,California,cdp,FALSE,06029,Kern
+0673868,Stallion Springs,Stallion Springs,CA,California,cdp,FALSE,06029,Kern
+0673906,Stanford,Stanford,CA,California,cdp,FALSE,06085,Santa Clara
+0673962,Stanton,Stanton,CA,California,city,TRUE,06059,Orange
+0674021,Stebbins,Stebbins,CA,California,cdp,FALSE,06029,Kern
+0674130,Stevenson Ranch,Stevenson Ranch,CA,California,cdp,FALSE,06037,Los Angeles
+0674144,Stevinson,Stevinson,CA,California,cdp,FALSE,06047,Merced
+0674172,Stinson Beach,Stinson Beach,CA,California,cdp,FALSE,06041,Marin
+0674186,Stirling City,Stirling City,CA,California,cdp,FALSE,06007,Butte
+0675000,Stockton,Stockton,CA,California,city,TRUE,06077,San Joaquin
+0675122,Stones Landing,Stones Landing,CA,California,cdp,FALSE,06035,Lassen
+0675154,Stonyford,Stonyford,CA,California,cdp,FALSE,06011,Colusa
+0675252,Stratford,Stratford,CA,California,cdp,FALSE,06031,Kings
+0675280,Strathmore,Strathmore,CA,California,cdp,FALSE,06107,Tulare
+0675315,Strawberry,Strawberry,CA,California,cdp,FALSE,06041,Marin
+0675322,Strawberry,Strawberry,CA,California,cdp,FALSE,06109,Tuolumne
+0675592,Sugarloaf Saw Mill,Sugarloaf Saw Mill,CA,California,cdp,FALSE,06107,Tulare
+0675596,Sugarloaf Village,Sugarloaf Village,CA,California,cdp,FALSE,06107,Tulare
+0675630,Suisun City,Suisun City,CA,California,city,TRUE,06095,Solano
+0675672,Sultana,Sultana,CA,California,cdp,FALSE,06107,Tulare
+0675714,Summerland,Summerland,CA,California,cdp,FALSE,06083,Santa Barbara
+0675994,Sunnyside,Sunnyside,CA,California,cdp,FALSE,06019,Fresno
+0676015,Sunnyside-Tahoe City,Sunnyside-Tahoe City,CA,California,cdp,FALSE,06061,Placer
+0676040,Sunny Slopes,Sunny Slopes,CA,California,cdp,FALSE,06051,Mono
+0677000,Sunnyvale,Sunnyvale,CA,California,city,TRUE,06085,Santa Clara
+0677042,Sunol,Sunol,CA,California,cdp,FALSE,06001,Alameda
+0677308,Sun Village,Sun Village,CA,California,cdp,FALSE,06037,Los Angeles
+0677364,Susanville,Susanville,CA,California,city,TRUE,06035,Lassen
+0677378,Sutter,Sutter,CA,California,cdp,FALSE,06101,Sutter
+0677392,Sutter Creek,Sutter Creek,CA,California,city,TRUE,06005,Amador
+0677430,Swall Meadows,Swall Meadows,CA,California,cdp,FALSE,06051,Mono
+0677574,Taft,Taft,CA,California,city,TRUE,06029,Kern
+0677588,Taft Heights,Taft Heights,CA,California,cdp,FALSE,06029,Kern
+0677595,Taft Mosswood,Taft Mosswood,CA,California,cdp,FALSE,06077,San Joaquin
+0677700,Tahoe Vista,Tahoe Vista,CA,California,cdp,FALSE,06061,Placer
+0677728,Tahoma,Tahoma,CA,California,cdp,FALSE,06017,El Dorado
+0677784,Talmage,Talmage,CA,California,cdp,FALSE,06045,Mendocino
+0677805,Tamalpais-Homestead Valley,Tamalpais-Homestead Valley,CA,California,cdp,FALSE,06041,Marin
+0677860,Tancred,Tancred,CA,California,cdp,FALSE,06113,Yolo
+0677924,Tara Hills,Tara Hills,CA,California,cdp,FALSE,06013,Contra Costa
+0677934,Tarina,Tarina,CA,California,cdp,FALSE,06029,Kern
+0677960,Tarpey Village,Tarpey Village,CA,California,cdp,FALSE,06019,Fresno
+0678008,Taylorsville,Taylorsville,CA,California,cdp,FALSE,06063,Plumas
+0678050,Tecopa,Tecopa,CA,California,cdp,FALSE,06027,Inyo
+0678092,Tehachapi,Tehachapi,CA,California,city,TRUE,06029,Kern
+0678106,Tehama,Tehama,CA,California,city,TRUE,06103,Tehama
+0678120,Temecula,Temecula,CA,California,city,TRUE,06065,Riverside
+0678126,Temelec,Temelec,CA,California,cdp,FALSE,06097,Sonoma
+0678138,Temescal Valley,Temescal Valley,CA,California,cdp,FALSE,06065,Riverside
+0678148,Temple City,Temple City,CA,California,city,TRUE,06037,Los Angeles
+0678162,Templeton,Templeton,CA,California,cdp,FALSE,06079,San Luis Obispo
+0678176,Tennant,Tennant,CA,California,cdp,FALSE,06093,Siskiyou
+0678232,Terminous,Terminous,CA,California,cdp,FALSE,06077,San Joaquin
+0678288,Terra Bella,Terra Bella,CA,California,cdp,FALSE,06107,Tulare
+0678336,Teviston,Teviston,CA,California,cdp,FALSE,06107,Tulare
+0678456,Thermal,Thermal,CA,California,cdp,FALSE,06065,Riverside
+0678470,Thermalito,Thermalito,CA,California,cdp,FALSE,06007,Butte
+0678568,Thornton,Thornton,CA,California,cdp,FALSE,06077,San Joaquin
+0678582,Thousand Oaks,Thousand Oaks,CA,California,city,TRUE,06111,Ventura
+0678596,Thousand Palms,Thousand Palms,CA,California,cdp,FALSE,06065,Riverside
+0678638,Three Rivers,Three Rivers,CA,California,cdp,FALSE,06107,Tulare
+0678652,Three Rocks,Three Rocks,CA,California,cdp,FALSE,06019,Fresno
+0678666,Tiburon,Tiburon,CA,California,town,TRUE,06041,Marin
+0678715,Timber Cove,Timber Cove,CA,California,cdp,FALSE,06097,Sonoma
+0678750,Tipton,Tipton,CA,California,cdp,FALSE,06107,Tulare
+0678792,Tobin,Tobin,CA,California,cdp,FALSE,06063,Plumas
+0678890,Tomales,Tomales,CA,California,cdp,FALSE,06041,Marin
+0678932,Tonyville,Tonyville,CA,California,cdp,FALSE,06107,Tulare
+0678949,Tooleville,Tooleville,CA,California,cdp,FALSE,06107,Tulare
+0678960,Topanga,Topanga,CA,California,cdp,FALSE,06037,Los Angeles
+0679030,Topaz,Topaz,CA,California,cdp,FALSE,06051,Mono
+0679529,Toro Canyon,Toro Canyon,CA,California,cdp,FALSE,06083,Santa Barbara
+0680000,Torrance,Torrance,CA,California,city,TRUE,06037,Los Angeles
+0680210,Trabuco Canyon,Trabuco Canyon,CA,California,cdp,FALSE,06059,Orange
+0680238,Tracy,Tracy,CA,California,city,TRUE,06077,San Joaquin
+0680266,Tranquillity,Tranquillity,CA,California,cdp,FALSE,06019,Fresno
+0680280,Traver,Traver,CA,California,cdp,FALSE,06107,Tulare
+0680364,Tres Pinos,Tres Pinos,CA,California,cdp,FALSE,06069,San Benito
+0680448,Trinidad,Trinidad,CA,California,city,TRUE,06023,Humboldt
+0680476,Trinity Center,Trinity Center,CA,California,cdp,FALSE,06105,Trinity
+0680483,Trinity Village,Trinity Village,CA,California,cdp,FALSE,06105,Trinity
+0680515,Trona,Trona,CA,California,cdp,FALSE,06027,Inyo
+0680560,Trowbridge,Trowbridge,CA,California,cdp,FALSE,06101,Sutter
+0680588,Truckee,Truckee,CA,California,town,TRUE,06057,Nevada
+0680644,Tulare,Tulare,CA,California,city,TRUE,06107,Tulare
+0680686,Tulelake,Tulelake,CA,California,city,TRUE,06093,Siskiyou
+0680763,Tuolumne City,Tuolumne City,CA,California,cdp,FALSE,06109,Tuolumne
+0680784,Tupman,Tupman,CA,California,cdp,FALSE,06029,Kern
+0680812,Turlock,Turlock,CA,California,city,TRUE,06099,Stanislaus
+0680854,Tustin,Tustin,CA,California,city,TRUE,06059,Orange
+0680882,Tuttle,Tuttle,CA,California,cdp,FALSE,06047,Merced
+0680896,Tuttletown,Tuttletown,CA,California,cdp,FALSE,06109,Tuolumne
+0680952,Twain,Twain,CA,California,cdp,FALSE,06063,Plumas
+0680966,Twain Harte,Twain Harte,CA,California,cdp,FALSE,06109,Tuolumne
+0680994,Twentynine Palms,Twentynine Palms,CA,California,city,TRUE,06071,San Bernardino
+0681048,Twin Lakes,Twin Lakes,CA,California,cdp,FALSE,06051,Mono
+0681050,Twin Lakes,Twin Lakes,CA,California,cdp,FALSE,06087,Santa Cruz
+0681134,Ukiah,Ukiah,CA,California,city,TRUE,06045,Mendocino
+0681204,Union City,Union City,CA,California,city,TRUE,06001,Alameda
+0681302,University of California-Davis,University of California-Davis,CA,California,cdp,FALSE,06113,Yolo
+0681312,University of California-Merced,University of California-Merced,CA,California,cdp,FALSE,06047,Merced
+0681316,University of California-Santa Barbara,University of California-Santa Barbara,CA,California,cdp,FALSE,06083,Santa Barbara
+0681344,Upland,Upland,CA,California,city,TRUE,06071,San Bernardino
+0681358,Upper Lake,Upper Lake,CA,California,cdp,FALSE,06033,Lake
+0681554,Vacaville,Vacaville,CA,California,city,TRUE,06095,Solano
+0681638,Valinda,Valinda,CA,California,cdp,FALSE,06037,Los Angeles
+0681652,Vallecito,Vallecito,CA,California,cdp,FALSE,06009,Calaveras
+0681666,Vallejo,Vallejo,CA,California,city,TRUE,06095,Solano
+0681708,Valle Vista,Valle Vista,CA,California,cdp,FALSE,06065,Riverside
+0681722,Valley Acres,Valley Acres,CA,California,cdp,FALSE,06029,Kern
+0681736,Valley Center,Valley Center,CA,California,cdp,FALSE,06073,San Diego
+0681778,Valley Ford,Valley Ford,CA,California,cdp,FALSE,06097,Sonoma
+0681792,Valley Home,Valley Home,CA,California,cdp,FALSE,06099,Stanislaus
+0681869,Valley Ranch,Valley Ranch,CA,California,cdp,FALSE,06063,Plumas
+0681890,Valley Springs,Valley Springs,CA,California,cdp,FALSE,06009,Calaveras
+0681925,Valley Wells,Valley Wells,CA,California,cdp,FALSE,06027,Inyo
+0681967,Val Verde,Val Verde,CA,California,cdp,FALSE,06037,Los Angeles
+0682072,Vandenberg AFB,Vandenberg AFB,CA,California,cdp,FALSE,06083,Santa Barbara
+0682086,Vandenberg Village,Vandenberg Village,CA,California,cdp,FALSE,06083,Santa Barbara
+0682334,Verdi,Verdi,CA,California,cdp,FALSE,06091,Sierra
+0682422,Vernon,Vernon,CA,California,city,TRUE,06037,Los Angeles
+0682562,Victor,Victor,CA,California,cdp,FALSE,06077,San Joaquin
+0682590,Victorville,Victorville,CA,California,city,TRUE,06071,San Bernardino
+0682667,View Park-Windsor Hills,View Park-Windsor Hills,CA,California,cdp,FALSE,06037,Los Angeles
+0682744,Villa Park,Villa Park,CA,California,city,TRUE,06059,Orange
+0682786,Vina,Vina,CA,California,cdp,FALSE,06103,Tehama
+0682815,Vincent,Vincent,CA,California,cdp,FALSE,06037,Los Angeles
+0682842,Vine Hill,Vine Hill,CA,California,cdp,FALSE,06013,Contra Costa
+0682852,Vineyard,Vineyard,CA,California,cdp,FALSE,06067,Sacramento
+0682929,Virginia Lakes,Virginia Lakes,CA,California,cdp,FALSE,06051,Mono
+0682954,Visalia,Visalia,CA,California,city,TRUE,06107,Tulare
+0682996,Vista,Vista,CA,California,city,TRUE,06073,San Diego
+0683085,Vista Santa Rosa,Vista Santa Rosa,CA,California,cdp,FALSE,06065,Riverside
+0683094,Volcano,Volcano,CA,California,cdp,FALSE,06005,Amador
+0683108,Volta,Volta,CA,California,cdp,FALSE,06047,Merced
+0683262,Walker,Walker,CA,California,cdp,FALSE,06051,Mono
+0683304,Wallace,Wallace,CA,California,cdp,FALSE,06009,Calaveras
+0683332,Walnut,Walnut,CA,California,city,TRUE,06037,Los Angeles
+0683346,Walnut Creek,Walnut Creek,CA,California,city,TRUE,06013,Contra Costa
+0683374,Walnut Grove,Walnut Grove,CA,California,cdp,FALSE,06067,Sacramento
+0683402,Walnut Park,Walnut Park,CA,California,cdp,FALSE,06037,Los Angeles
+0683460,Warm Springs,Warm Springs,CA,California,cdp,FALSE,06065,Riverside
+0683494,Warner Valley,Warner Valley,CA,California,cdp,FALSE,06063,Plumas
+0683542,Wasco,Wasco,CA,California,city,TRUE,06029,Kern
+0683570,Washington,Washington,CA,California,cdp,FALSE,06057,Nevada
+0683612,Waterford,Waterford,CA,California,city,TRUE,06099,Stanislaus
+0683626,Waterloo,Waterloo,CA,California,cdp,FALSE,06077,San Joaquin
+0683668,Watsonville,Watsonville,CA,California,city,TRUE,06087,Santa Cruz
+0683724,Waukena,Waukena,CA,California,cdp,FALSE,06107,Tulare
+0683730,Wautec,Wautec,CA,California,cdp,FALSE,06023,Humboldt
+0683766,Wawona,Wawona,CA,California,cdp,FALSE,06043,Mariposa
+0683794,Weaverville,Weaverville,CA,California,cdp,FALSE,06105,Trinity
+0683850,Weed,Weed,CA,California,city,TRUE,06093,Siskiyou
+0683863,Weedpatch,Weedpatch,CA,California,cdp,FALSE,06029,Kern
+0683906,Weitchpec,Weitchpec,CA,California,cdp,FALSE,06023,Humboldt
+0683948,Weldon,Weldon,CA,California,cdp,FALSE,06029,Kern
+0684004,Weott,Weott,CA,California,cdp,FALSE,06023,Humboldt
+0684116,West Athens,West Athens,CA,California,cdp,FALSE,06037,Los Angeles
+0684120,West Bishop,West Bishop,CA,California,cdp,FALSE,06027,Inyo
+0684144,West Carson,West Carson,CA,California,cdp,FALSE,06037,Los Angeles
+0684200,West Covina,West Covina,CA,California,city,TRUE,06037,Los Angeles
+0684345,West Goshen,West Goshen,CA,California,cdp,FALSE,06107,Tulare
+0684385,Westhaven-Moonstone,Westhaven-Moonstone,CA,California,cdp,FALSE,06023,Humboldt
+0684410,West Hollywood,West Hollywood,CA,California,city,TRUE,06037,Los Angeles
+0684438,Westlake Village,Westlake Village,CA,California,city,TRUE,06037,Los Angeles
+0684480,Westley,Westley,CA,California,cdp,FALSE,06099,Stanislaus
+0684536,West Menlo Park,West Menlo Park,CA,California,cdp,FALSE,06081,San Mateo
+0684550,Westminster,Westminster,CA,California,city,TRUE,06059,Orange
+0684578,West Modesto,West Modesto,CA,California,cdp,FALSE,06099,Stanislaus
+0684592,Westmont,Westmont,CA,California,cdp,FALSE,06037,Los Angeles
+0684606,Westmorland,Westmorland,CA,California,city,TRUE,06025,Imperial
+0684680,West Park,West Park,CA,California,cdp,FALSE,06019,Fresno
+0684732,West Point,West Point,CA,California,cdp,FALSE,06009,Calaveras
+0684774,West Puente Valley,West Puente Valley,CA,California,cdp,FALSE,06037,Los Angeles
+0684780,West Rancho Dominguez,West Rancho Dominguez,CA,California,cdp,FALSE,06037,Los Angeles
+0684816,West Sacramento,West Sacramento,CA,California,city,TRUE,06113,Yolo
+0684863,Westside,Westside,CA,California,cdp,FALSE,06019,Fresno
+0684921,West Whittier-Los Nietos,West Whittier-Los Nietos,CA,California,cdp,FALSE,06037,Los Angeles
+0684928,Westwood,Westwood,CA,California,cdp,FALSE,06035,Lassen
+0685012,Wheatland,Wheatland,CA,California,city,TRUE,06115,Yuba
+0685086,Whitehawk,Whitehawk,CA,California,cdp,FALSE,06063,Plumas
+0685208,Whitewater,Whitewater,CA,California,cdp,FALSE,06065,Riverside
+0685222,Whitley Gardens,Whitley Gardens,CA,California,cdp,FALSE,06079,San Luis Obispo
+0685250,Whitmore,Whitmore,CA,California,cdp,FALSE,06089,Shasta
+0685292,Whittier,Whittier,CA,California,city,TRUE,06037,Los Angeles
+0685446,Wildomar,Wildomar,CA,California,city,TRUE,06065,Riverside
+0685551,Wilkerson,Wilkerson,CA,California,cdp,FALSE,06027,Inyo
+0685586,Williams,Williams,CA,California,city,TRUE,06011,Colusa
+0685587,Williams Canyon,Williams Canyon,CA,California,cdp,FALSE,06059,Orange
+0685600,Willits,Willits,CA,California,city,TRUE,06045,Mendocino
+0685614,Willowbrook,Willowbrook,CA,California,cdp,FALSE,06037,Los Angeles
+0685642,Willow Creek,Willow Creek,CA,California,cdp,FALSE,06023,Humboldt
+0685684,Willows,Willows,CA,California,city,TRUE,06021,Glenn
+0685810,Wilseyville,Wilseyville,CA,California,cdp,FALSE,06009,Calaveras
+0685866,Wilsonia,Wilsonia,CA,California,cdp,FALSE,06107,Tulare
+0685880,Wilton,Wilton,CA,California,cdp,FALSE,06067,Sacramento
+0685894,Winchester,Winchester,CA,California,cdp,FALSE,06065,Riverside
+0685922,Windsor,Windsor,CA,California,town,TRUE,06097,Sonoma
+0685992,Winter Gardens,Winter Gardens,CA,California,cdp,FALSE,06073,San Diego
+0686020,Winterhaven,Winterhaven,CA,California,cdp,FALSE,06025,Imperial
+0686034,Winters,Winters,CA,California,city,TRUE,06113,Yolo
+0686076,Winton,Winton,CA,California,cdp,FALSE,06047,Merced
+0686174,Wofford Heights,Wofford Heights,CA,California,cdp,FALSE,06029,Kern
+0686216,Woodacre,Woodacre,CA,California,cdp,FALSE,06041,Marin
+0686230,Woodbridge,Woodbridge,CA,California,cdp,FALSE,06077,San Joaquin
+0686244,Woodcrest,Woodcrest,CA,California,cdp,FALSE,06065,Riverside
+0686300,Woodlake,Woodlake,CA,California,city,TRUE,06107,Tulare
+0686328,Woodland,Woodland,CA,California,city,TRUE,06113,Yolo
+0686380,Woodlands,Woodlands,CA,California,cdp,FALSE,06079,San Luis Obispo
+0686440,Woodside,Woodside,CA,California,town,TRUE,06081,San Mateo
+0686482,Woodville,Woodville,CA,California,cdp,FALSE,06107,Tulare
+0686489,Woodville Farm Labor Camp,Woodville Farm Labor Camp,CA,California,cdp,FALSE,06107,Tulare
+0686496,Woody,Woody,CA,California,cdp,FALSE,06029,Kern
+0686594,Wrightwood,Wrightwood,CA,California,cdp,FALSE,06071,San Bernardino
+0686678,Yankee Hill,Yankee Hill,CA,California,cdp,FALSE,06007,Butte
+0686720,Yermo,Yermo,CA,California,cdp,FALSE,06071,San Bernardino
+0686734,Yettem,Yettem,CA,California,cdp,FALSE,06107,Tulare
+0686804,Yolo,Yolo,CA,California,cdp,FALSE,06113,Yolo
+0686832,Yorba Linda,Yorba Linda,CA,California,city,TRUE,06059,Orange
+0686878,Yosemite Lakes,Yosemite Lakes,CA,California,cdp,FALSE,06039,Madera
+0686912,Yosemite Valley,Yosemite Valley,CA,California,cdp,FALSE,06043,Mariposa
+0686916,Yosemite West,Yosemite West,CA,California,cdp,FALSE,06043,Mariposa
+0686930,Yountville,Yountville,CA,California,city,TRUE,06055,Napa
+0686944,Yreka,Yreka,CA,California,city,TRUE,06093,Siskiyou
+0686972,Yuba City,Yuba City,CA,California,city,TRUE,06101,Sutter
+0687042,Yucaipa,Yucaipa,CA,California,city,TRUE,06071,San Bernardino
+0687056,Yucca Valley,Yucca Valley,CA,California,town,TRUE,06071,San Bernardino
+0687090,Zayante,Zayante,CA,California,cdp,FALSE,06087,Santa Cruz

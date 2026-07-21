@@ -1,0 +1,2873 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+1700113,Abingdon,Abingdon,IL,Illinois,city,TRUE,17095,Knox
+1700178,Adair,Adair,IL,Illinois,cdp,FALSE,17109,McDonough
+1700191,Adams,Adams,IL,Illinois,cdp,FALSE,17001,Adams
+1700230,Addieville,Addieville,IL,Illinois,village,TRUE,17189,Washington
+1700243,Addison,Addison,IL,Illinois,village,TRUE,17043,DuPage
+1700295,Adeline,Adeline,IL,Illinois,village,TRUE,17141,Ogle
+1700516,Albany,Albany,IL,Illinois,village,TRUE,17195,Whiteside
+1700555,Albers,Albers,IL,Illinois,village,TRUE,17027,Clinton
+1700568,Albion,Albion,IL,Illinois,city,TRUE,17047,Edwards
+1700594,Alden,Alden,IL,Illinois,cdp,FALSE,17111,McHenry
+1700646,Aledo,Aledo,IL,Illinois,city,TRUE,17131,Mercer
+1700659,Alexander,Alexander,IL,Illinois,cdp,FALSE,17137,Morgan
+1700672,Alexis,Alexis,IL,Illinois,village,TRUE,17187,Warren
+1700685,Algonquin,Algonquin,IL,Illinois,village,TRUE,17111,McHenry
+1700737,Alhambra,Alhambra,IL,Illinois,village,TRUE,17119,Madison
+1700815,Allendale,Allendale,IL,Illinois,village,TRUE,17185,Wabash
+1700867,Allenville,Allenville,IL,Illinois,village,TRUE,17139,Moultrie
+1700880,Allerton,Allerton,IL,Illinois,village,TRUE,17183,Vermilion
+1700919,Alma,Alma,IL,Illinois,village,TRUE,17121,Marion
+1700971,Alpha,Alpha,IL,Illinois,village,TRUE,17073,Henry
+1700997,Alsey,Alsey,IL,Illinois,village,TRUE,17171,Scott
+1701010,Alsip,Alsip,IL,Illinois,village,TRUE,17031,Cook
+1701049,Altamont,Altamont,IL,Illinois,city,TRUE,17049,Effingham
+1701114,Alton,Alton,IL,Illinois,city,TRUE,17119,Madison
+1701140,Altona,Altona,IL,Illinois,village,TRUE,17095,Knox
+1701205,Alto Pass,Alto Pass,IL,Illinois,village,TRUE,17181,Union
+1701242,Alvan (Alvin),Alvan (Alvin),IL,Illinois,village,TRUE,17183,Vermilion
+1701270,Amboy,Amboy,IL,Illinois,city,TRUE,17103,Lee
+1701361,Anchor,Anchor,IL,Illinois,village,TRUE,17113,McLean
+1701426,Andalusia,Andalusia,IL,Illinois,village,TRUE,17161,Rock Island
+1701491,Andover,Andover,IL,Illinois,village,TRUE,17073,Henry
+1701517,Andres,Andres,IL,Illinois,cdp,FALSE,17197,Will
+1701543,Anna,Anna,IL,Illinois,city,TRUE,17181,Union
+1701556,Annapolis,Annapolis,IL,Illinois,cdp,FALSE,17033,Crawford
+1701569,Annawan,Annawan,IL,Illinois,town,TRUE,17073,Henry
+1701595,Antioch,Antioch,IL,Illinois,village,TRUE,17097,Lake
+1701647,Apple Canyon Lake,Apple Canyon Lake,IL,Illinois,cdp,FALSE,17085,Jo Daviess
+1701673,Apple River,Apple River,IL,Illinois,village,TRUE,17085,Jo Daviess
+1701803,Arbury Hills,Arbury Hills,IL,Illinois,cdp,FALSE,17197,Will
+1701881,Arcola,Arcola,IL,Illinois,city,TRUE,17041,Douglas
+1701946,Arenzville,Arenzville,IL,Illinois,village,TRUE,17017,Cass
+1701972,Argenta,Argenta,IL,Illinois,village,TRUE,17115,Macon
+1702050,Argyle,Argyle,IL,Illinois,cdp,FALSE,17007,Boone
+1702102,Arlington,Arlington,IL,Illinois,village,TRUE,17011,Bureau
+1702154,Arlington Heights,Arlington Heights,IL,Illinois,village,TRUE,17031,Cook
+1702206,Armington,Armington,IL,Illinois,village,TRUE,17179,Tazewell
+1702258,Aroma Park,Aroma Park,IL,Illinois,village,TRUE,17091,Kankakee
+1702342,Arrowsmith,Arrowsmith,IL,Illinois,village,TRUE,17113,McLean
+1702414,Arthur,Arthur,IL,Illinois,village,TRUE,17041,Douglas
+1702479,Ashkum,Ashkum,IL,Illinois,village,TRUE,17075,Iroquois
+1702505,Ashland,Ashland,IL,Illinois,village,TRUE,17017,Cass
+1702531,Ashley,Ashley,IL,Illinois,city,TRUE,17189,Washington
+1702557,Ashmore,Ashmore,IL,Illinois,village,TRUE,17029,Coles
+1702583,Ashton,Ashton,IL,Illinois,village,TRUE,17103,Lee
+1702609,Assumption,Assumption,IL,Illinois,city,TRUE,17021,Christian
+1702635,Astoria,Astoria,IL,Illinois,town,TRUE,17057,Fulton
+1702674,Athens,Athens,IL,Illinois,city,TRUE,17129,Menard
+1702726,Atkinson,Atkinson,IL,Illinois,town,TRUE,17073,Henry
+1702752,Atlanta,Atlanta,IL,Illinois,city,TRUE,17107,Logan
+1702882,Atwood,Atwood,IL,Illinois,village,TRUE,17147,Piatt
+1702921,Auburn,Auburn,IL,Illinois,city,TRUE,17167,Sangamon
+1702986,Augusta,Augusta,IL,Illinois,village,TRUE,17067,Hancock
+1703012,Aurora,Aurora,IL,Illinois,city,TRUE,17089,Kane
+1703103,Ava,Ava,IL,Illinois,city,TRUE,17077,Jackson
+1703181,Aviston,Aviston,IL,Illinois,village,TRUE,17027,Clinton
+1703207,Avon,Avon,IL,Illinois,village,TRUE,17057,Fulton
+1703337,Baileyville,Baileyville,IL,Illinois,cdp,FALSE,17141,Ogle
+1703454,Baldwin,Baldwin,IL,Illinois,village,TRUE,17157,Randolph
+1703571,Banner,Banner,IL,Illinois,village,TRUE,17057,Fulton
+1703610,Bannockburn,Bannockburn,IL,Illinois,village,TRUE,17097,Lake
+1703675,Bardolph,Bardolph,IL,Illinois,village,TRUE,17109,McDonough
+1703844,Barrington,Barrington,IL,Illinois,village,TRUE,17031,Cook
+1703883,Barrington Hills,Barrington Hills,IL,Illinois,village,TRUE,17031,Cook
+1703948,Barry,Barry,IL,Illinois,city,TRUE,17149,Pike
+1703987,Barstow,Barstow,IL,Illinois,cdp,FALSE,17161,Rock Island
+1704000,Bartelso,Bartelso,IL,Illinois,village,TRUE,17027,Clinton
+1704013,Bartlett,Bartlett,IL,Illinois,village,TRUE,17043,DuPage
+1704039,Bartonville,Bartonville,IL,Illinois,village,TRUE,17143,Peoria
+1704052,Basco,Basco,IL,Illinois,village,TRUE,17067,Hancock
+1704078,Batavia,Batavia,IL,Illinois,city,TRUE,17089,Kane
+1704117,Batchtown,Batchtown,IL,Illinois,village,TRUE,17013,Calhoun
+1704156,Bath,Bath,IL,Illinois,village,TRUE,17125,Mason
+1704247,Baylis,Baylis,IL,Illinois,village,TRUE,17149,Pike
+1704273,Bay View Gardens,Bay View Gardens,IL,Illinois,village,TRUE,17203,Woodford
+1704303,Beach Park,Beach Park,IL,Illinois,village,TRUE,17097,Lake
+1704351,Beardstown,Beardstown,IL,Illinois,city,TRUE,17017,Cass
+1704403,Beason,Beason,IL,Illinois,cdp,FALSE,17107,Logan
+1704507,Beaverville,Beaverville,IL,Illinois,village,TRUE,17075,Iroquois
+1704533,Beckemeyer,Beckemeyer,IL,Illinois,village,TRUE,17027,Clinton
+1704572,Bedford Park,Bedford Park,IL,Illinois,village,TRUE,17031,Cook
+1704585,Beecher,Beecher,IL,Illinois,village,TRUE,17197,Will
+1704598,Beecher City,Beecher City,IL,Illinois,village,TRUE,17049,Effingham
+1704689,Belgium,Belgium,IL,Illinois,village,TRUE,17183,Vermilion
+1704715,Belknap,Belknap,IL,Illinois,village,TRUE,17087,Johnson
+1704793,Belle Prairie City,Belle Prairie City,IL,Illinois,town,TRUE,17065,Hamilton
+1704806,Belle Rive,Belle Rive,IL,Illinois,village,TRUE,17081,Jefferson
+1704845,Belleville,Belleville,IL,Illinois,city,TRUE,17163,St. Clair
+1704871,Bellevue,Bellevue,IL,Illinois,village,TRUE,17143,Peoria
+1704897,Bellflower,Bellflower,IL,Illinois,village,TRUE,17113,McLean
+1704936,Bellmont,Bellmont,IL,Illinois,village,TRUE,17185,Wabash
+1704975,Bellwood,Bellwood,IL,Illinois,village,TRUE,17031,Cook
+1705092,Belvidere,Belvidere,IL,Illinois,city,TRUE,17007,Boone
+1705144,Bement,Bement,IL,Illinois,village,TRUE,17147,Piatt
+1705209,Benld,Benld,IL,Illinois,city,TRUE,17117,Macoupin
+1705248,Bensenville,Bensenville,IL,Illinois,village,TRUE,17043,DuPage
+1705261,Benson,Benson,IL,Illinois,village,TRUE,17203,Woodford
+1705274,Bentley,Bentley,IL,Illinois,town,TRUE,17067,Hancock
+1705300,Benton,Benton,IL,Illinois,city,TRUE,17055,Franklin
+1705404,Berkeley,Berkeley,IL,Illinois,village,TRUE,17031,Cook
+1705443,Berlin,Berlin,IL,Illinois,village,TRUE,17167,Sangamon
+1705573,Berwyn,Berwyn,IL,Illinois,city,TRUE,17031,Cook
+1705599,Bethalto,Bethalto,IL,Illinois,village,TRUE,17119,Madison
+1705612,Bethany,Bethany,IL,Illinois,village,TRUE,17139,Moultrie
+1705729,Beverly,Beverly,IL,Illinois,cdp,FALSE,17001,Adams
+1705859,Big Foot Prairie,Big Foot Prairie,IL,Illinois,cdp,FALSE,17111,McHenry
+1705898,Biggsville,Biggsville,IL,Illinois,village,TRUE,17071,Henderson
+1705976,Big Rock,Big Rock,IL,Illinois,village,TRUE,17089,Kane
+1706028,Bingham,Bingham,IL,Illinois,village,TRUE,17051,Fayette
+1706171,Bishop Hill,Bishop Hill,IL,Illinois,village,TRUE,17073,Henry
+1706184,Bismarck,Bismarck,IL,Illinois,village,TRUE,17183,Vermilion
+1706444,Blairsville,Blairsville,IL,Illinois,cdp,FALSE,17199,Williamson
+1706470,Blandinsville,Blandinsville,IL,Illinois,village,TRUE,17109,McDonough
+1706565,Bloomfield,Bloomfield,IL,Illinois,cdp,FALSE,17001,Adams
+1706587,Bloomingdale,Bloomingdale,IL,Illinois,village,TRUE,17043,DuPage
+1706613,Bloomington,Bloomington,IL,Illinois,city,TRUE,17113,McLean
+1706704,Blue Island,Blue Island,IL,Illinois,city,TRUE,17031,Cook
+1706756,Blue Mound,Blue Mound,IL,Illinois,village,TRUE,17115,Macon
+1706899,Bluffs,Bluffs,IL,Illinois,village,TRUE,17171,Scott
+1706964,Bluford,Bluford,IL,Illinois,village,TRUE,17081,Jefferson
+1707133,Bolingbrook,Bolingbrook,IL,Illinois,village,TRUE,17197,Will
+1707211,Bondville,Bondville,IL,Illinois,village,TRUE,17019,Champaign
+1707224,Bone Gap,Bone Gap,IL,Illinois,village,TRUE,17047,Edwards
+1707237,Bonfield,Bonfield,IL,Illinois,village,TRUE,17091,Kankakee
+1707263,Bonnie,Bonnie,IL,Illinois,village,TRUE,17081,Jefferson
+1707276,Bonnie Brae,Bonnie Brae,IL,Illinois,cdp,FALSE,17197,Will
+1707315,Boody,Boody,IL,Illinois,cdp,FALSE,17115,Macon
+1707419,Boulder Hill,Boulder Hill,IL,Illinois,cdp,FALSE,17093,Kendall
+1707471,Bourbonnais,Bourbonnais,IL,Illinois,village,TRUE,17091,Kankakee
+1707510,Bowen,Bowen,IL,Illinois,village,TRUE,17067,Hancock
+1707640,Braceville,Braceville,IL,Illinois,village,TRUE,17197,Will
+1707692,Bradford,Bradford,IL,Illinois,village,TRUE,17175,Stark
+1707744,Bradley,Bradley,IL,Illinois,village,TRUE,17091,Kankakee
+1707770,Braidwood,Braidwood,IL,Illinois,city,TRUE,17197,Will
+1707913,Breese,Breese,IL,Illinois,city,TRUE,17027,Clinton
+1708186,Bridgeport,Bridgeport,IL,Illinois,city,TRUE,17101,Lawrence
+1708225,Bridgeview,Bridgeview,IL,Illinois,village,TRUE,17031,Cook
+1708264,Brighton,Brighton,IL,Illinois,village,TRUE,17117,Macoupin
+1708303,Brimfield,Brimfield,IL,Illinois,village,TRUE,17143,Peoria
+1708420,Broadlands,Broadlands,IL,Illinois,village,TRUE,17019,Champaign
+1708446,Broadview,Broadview,IL,Illinois,village,TRUE,17031,Cook
+1708472,Broadwell,Broadwell,IL,Illinois,village,TRUE,17107,Logan
+1708524,Brocton,Brocton,IL,Illinois,village,TRUE,17045,Edgar
+1708576,Brookfield,Brookfield,IL,Illinois,village,TRUE,17031,Cook
+1708667,Brooklyn,Brooklyn,IL,Illinois,village,TRUE,17163,St. Clair
+1708706,Brookport,Brookport,IL,Illinois,city,TRUE,17127,Massac
+1708875,Broughton,Broughton,IL,Illinois,village,TRUE,17065,Hamilton
+1708953,Browning,Browning,IL,Illinois,village,TRUE,17169,Schuyler
+1708979,Browns,Browns,IL,Illinois,village,TRUE,17047,Edwards
+1708992,Brownstown,Brownstown,IL,Illinois,village,TRUE,17051,Fayette
+1709148,Brussels,Brussels,IL,Illinois,village,TRUE,17013,Calhoun
+1709161,Bryant,Bryant,IL,Illinois,village,TRUE,17057,Fulton
+1709304,Buckingham,Buckingham,IL,Illinois,village,TRUE,17091,Kankakee
+1709317,Buckley,Buckley,IL,Illinois,village,TRUE,17075,Iroquois
+1709330,Buckner,Buckner,IL,Illinois,village,TRUE,17055,Franklin
+1709356,Buda,Buda,IL,Illinois,village,TRUE,17011,Bureau
+1709434,Buffalo,Buffalo,IL,Illinois,village,TRUE,17167,Sangamon
+1709447,Buffalo Grove,Buffalo Grove,IL,Illinois,village,TRUE,17097,Lake
+1709499,Buffalo Prairie,Buffalo Prairie,IL,Illinois,cdp,FALSE,17161,Rock Island
+1709531,Bull Valley,Bull Valley,IL,Illinois,village,TRUE,17111,McHenry
+1709538,Bulpitt,Bulpitt,IL,Illinois,village,TRUE,17021,Christian
+1709551,Buncombe,Buncombe,IL,Illinois,village,TRUE,17087,Johnson
+1709577,Bunker Hill,Bunker Hill,IL,Illinois,city,TRUE,17117,Macoupin
+1709642,Burbank,Burbank,IL,Illinois,city,TRUE,17031,Cook
+1709681,Bureau Junction,Bureau Junction,IL,Illinois,village,TRUE,17011,Bureau
+1709759,Burlington,Burlington,IL,Illinois,village,TRUE,17089,Kane
+1709798,Burnham,Burnham,IL,Illinois,village,TRUE,17031,Cook
+1709889,Burnt Prairie,Burnt Prairie,IL,Illinois,village,TRUE,17193,White
+1709980,Burr Ridge,Burr Ridge,IL,Illinois,village,TRUE,17043,DuPage
+1710006,Burton,Burton,IL,Illinois,cdp,FALSE,17001,Adams
+1710045,Burtons Bridge,Burtons Bridge,IL,Illinois,cdp,FALSE,17111,McHenry
+1710084,Bush,Bush,IL,Illinois,village,TRUE,17199,Williamson
+1710110,Bushnell,Bushnell,IL,Illinois,city,TRUE,17109,McDonough
+1710149,Butler,Butler,IL,Illinois,village,TRUE,17135,Montgomery
+1710240,Byron,Byron,IL,Illinois,city,TRUE,17141,Ogle
+1710292,Cabery,Cabery,IL,Illinois,village,TRUE,17091,Kankakee
+1710305,Cable,Cable,IL,Illinois,cdp,FALSE,17131,Mercer
+1710373,Cahokia Heights,Cahokia Heights,IL,Illinois,city,TRUE,17163,St. Clair
+1710383,Cairo,Cairo,IL,Illinois,city,TRUE,17003,Alexander
+1710422,Caledonia,Caledonia,IL,Illinois,village,TRUE,17007,Boone
+1710448,Calhoun,Calhoun,IL,Illinois,village,TRUE,17159,Richland
+1710487,Calumet City,Calumet City,IL,Illinois,city,TRUE,17031,Cook
+1710513,Calumet Park,Calumet Park,IL,Illinois,village,TRUE,17031,Cook
+1710591,Camargo,Camargo,IL,Illinois,village,TRUE,17041,Douglas
+1710630,Cambria,Cambria,IL,Illinois,village,TRUE,17199,Williamson
+1710643,Cambridge,Cambridge,IL,Illinois,village,TRUE,17073,Henry
+1710695,Camden,Camden,IL,Illinois,village,TRUE,17169,Schuyler
+1710747,Cameron,Cameron,IL,Illinois,cdp,FALSE,17187,Warren
+1710773,Campbell Hill,Campbell Hill,IL,Illinois,village,TRUE,17077,Jackson
+1710786,Campbell's Island,Campbell's Island,IL,Illinois,cdp,FALSE,17161,Rock Island
+1710877,Camp Point,Camp Point,IL,Illinois,village,TRUE,17001,Adams
+1710906,Campton Hills,Campton Hills,IL,Illinois,village,TRUE,17089,Kane
+1710916,Campus,Campus,IL,Illinois,village,TRUE,17105,Livingston
+1710936,Candlewick Lake,Candlewick Lake,IL,Illinois,cdp,FALSE,17007,Boone
+1711007,Canton,Canton,IL,Illinois,city,TRUE,17057,Fulton
+1711033,Cantrall,Cantrall,IL,Illinois,village,TRUE,17167,Sangamon
+1711124,Capron,Capron,IL,Illinois,village,TRUE,17007,Boone
+1711150,Carbon Cliff,Carbon Cliff,IL,Illinois,village,TRUE,17161,Rock Island
+1711163,Carbondale,Carbondale,IL,Illinois,city,TRUE,17077,Jackson
+1711176,Carbon Hill,Carbon Hill,IL,Illinois,village,TRUE,17063,Grundy
+1711202,Carlinville,Carlinville,IL,Illinois,city,TRUE,17117,Macoupin
+1711215,Carlock,Carlock,IL,Illinois,village,TRUE,17113,McLean
+1711228,Carlyle,Carlyle,IL,Illinois,city,TRUE,17027,Clinton
+1711267,Carman,Carman,IL,Illinois,cdp,FALSE,17071,Henderson
+1711293,Carmi,Carmi,IL,Illinois,city,TRUE,17193,White
+1711332,Carol Stream,Carol Stream,IL,Illinois,village,TRUE,17043,DuPage
+1711358,Carpentersville,Carpentersville,IL,Illinois,village,TRUE,17089,Kane
+1711397,Carrier Mills,Carrier Mills,IL,Illinois,village,TRUE,17165,Saline
+1711462,Carrollton,Carrollton,IL,Illinois,city,TRUE,17061,Greene
+1711514,Carterville,Carterville,IL,Illinois,city,TRUE,17199,Williamson
+1711527,Carthage,Carthage,IL,Illinois,city,TRUE,17067,Hancock
+1711592,Cary,Cary,IL,Illinois,village,TRUE,17111,McHenry
+1711618,Casey,Casey,IL,Illinois,city,TRUE,17023,Clark
+1711644,Caseyville,Caseyville,IL,Illinois,village,TRUE,17163,St. Clair
+1711774,Catlin,Catlin,IL,Illinois,village,TRUE,17183,Vermilion
+1711826,Cave-In-Rock,Cave-In-Rock,IL,Illinois,village,TRUE,17069,Hardin
+1711982,Cedar Point,Cedar Point,IL,Illinois,village,TRUE,17099,LaSalle
+1712008,Cedarville,Cedarville,IL,Illinois,village,TRUE,17177,Stephenson
+1712151,Central City,Central City,IL,Illinois,village,TRUE,17121,Marion
+1712164,Centralia,Centralia,IL,Illinois,city,TRUE,17121,Marion
+1712268,Cerro Gordo,Cerro Gordo,IL,Illinois,village,TRUE,17147,Piatt
+1712294,Chadwick,Chadwick,IL,Illinois,village,TRUE,17015,Carroll
+1712385,Champaign,Champaign,IL,Illinois,city,TRUE,17019,Champaign
+1712450,Chandlerville,Chandlerville,IL,Illinois,village,TRUE,17017,Cass
+1712476,Channahon,Channahon,IL,Illinois,village,TRUE,17063,Grundy
+1712489,Channel Lake,Channel Lake,IL,Illinois,cdp,FALSE,17097,Lake
+1712528,Chapin,Chapin,IL,Illinois,village,TRUE,17137,Morgan
+1712567,Charleston,Charleston,IL,Illinois,city,TRUE,17029,Coles
+1712684,Chatham,Chatham,IL,Illinois,village,TRUE,17167,Sangamon
+1712710,Chatsworth,Chatsworth,IL,Illinois,town,TRUE,17105,Livingston
+1712801,Chebanse,Chebanse,IL,Illinois,village,TRUE,17091,Kankakee
+1712879,Chemung,Chemung,IL,Illinois,cdp,FALSE,17111,McHenry
+1712931,Chenoa,Chenoa,IL,Illinois,city,TRUE,17113,McLean
+1712970,Cherry,Cherry,IL,Illinois,village,TRUE,17011,Bureau
+1713074,Cherry Valley,Cherry Valley,IL,Illinois,village,TRUE,17201,Winnebago
+1713139,Chester,Chester,IL,Illinois,city,TRUE,17157,Randolph
+1713165,Chesterfield,Chesterfield,IL,Illinois,village,TRUE,17117,Macoupin
+1713230,Chestnut,Chestnut,IL,Illinois,cdp,FALSE,17107,Logan
+1714000,Chicago,Chicago,IL,Illinois,city,TRUE,17031,Cook
+1714026,Chicago Heights,Chicago Heights,IL,Illinois,city,TRUE,17031,Cook
+1714065,Chicago Ridge,Chicago Ridge,IL,Illinois,village,TRUE,17031,Cook
+1714117,Chillicothe,Chillicothe,IL,Illinois,city,TRUE,17143,Peoria
+1714273,Chrisman,Chrisman,IL,Illinois,city,TRUE,17045,Edgar
+1714286,Christopher,Christopher,IL,Illinois,city,TRUE,17055,Franklin
+1714351,Cicero,Cicero,IL,Illinois,town,TRUE,17031,Cook
+1714442,Cisco,Cisco,IL,Illinois,village,TRUE,17147,Piatt
+1714455,Cisne,Cisne,IL,Illinois,village,TRUE,17191,Wayne
+1714468,Cissna Park,Cissna Park,IL,Illinois,village,TRUE,17075,Iroquois
+1714533,Claremont,Claremont,IL,Illinois,village,TRUE,17159,Richland
+1714572,Clarendon Hills,Clarendon Hills,IL,Illinois,village,TRUE,17043,DuPage
+1714715,Clay City,Clay City,IL,Illinois,village,TRUE,17025,Clay
+1714767,Clayton,Clayton,IL,Illinois,village,TRUE,17001,Adams
+1714923,Cleveland,Cleveland,IL,Illinois,village,TRUE,17073,Henry
+1714936,Clifton,Clifton,IL,Illinois,village,TRUE,17075,Iroquois
+1715001,Clinton,Clinton,IL,Illinois,city,TRUE,17039,De Witt
+1715170,Coal City,Coal City,IL,Illinois,village,TRUE,17063,Grundy
+1715209,Coalton,Coalton,IL,Illinois,village,TRUE,17135,Montgomery
+1715235,Coal Valley,Coal Valley,IL,Illinois,village,TRUE,17161,Rock Island
+1715261,Coatsburg,Coatsburg,IL,Illinois,village,TRUE,17001,Adams
+1715300,Cobden,Cobden,IL,Illinois,village,TRUE,17181,Union
+1715352,Coffeen,Coffeen,IL,Illinois,city,TRUE,17135,Montgomery
+1715378,Colchester,Colchester,IL,Illinois,city,TRUE,17109,McDonough
+1715469,Coleta,Coleta,IL,Illinois,village,TRUE,17195,Whiteside
+1715495,Colfax,Colfax,IL,Illinois,village,TRUE,17113,McLean
+1715599,Collinsville,Collinsville,IL,Illinois,city,TRUE,17119,Madison
+1715664,Colona,Colona,IL,Illinois,city,TRUE,17073,Henry
+1715807,Colp,Colp,IL,Illinois,village,TRUE,17199,Williamson
+1715833,Columbia,Columbia,IL,Illinois,city,TRUE,17133,Monroe
+1715846,Columbus,Columbus,IL,Illinois,village,TRUE,17001,Adams
+1715950,Como,Como,IL,Illinois,cdp,FALSE,17195,Whiteside
+1715989,Compton,Compton,IL,Illinois,village,TRUE,17103,Lee
+1716054,Concord,Concord,IL,Illinois,village,TRUE,17137,Morgan
+1716119,Congerville,Congerville,IL,Illinois,village,TRUE,17203,Woodford
+1716210,Cooksville,Cooksville,IL,Illinois,village,TRUE,17113,McLean
+1716301,Coral,Coral,IL,Illinois,cdp,FALSE,17111,McHenry
+1716366,Cordova,Cordova,IL,Illinois,village,TRUE,17161,Rock Island
+1716405,Cornell,Cornell,IL,Illinois,village,TRUE,17105,Livingston
+1716431,Cornland,Cornland,IL,Illinois,cdp,FALSE,17107,Logan
+1716470,Cortland,Cortland,IL,Illinois,town,TRUE,17037,DeKalb
+1716613,Coulterville,Coulterville,IL,Illinois,village,TRUE,17157,Randolph
+1716691,Country Club Hills,Country Club Hills,IL,Illinois,city,TRUE,17031,Cook
+1716873,Countryside,Countryside,IL,Illinois,city,TRUE,17031,Cook
+1717055,Cowden,Cowden,IL,Illinois,village,TRUE,17173,Shelby
+1717077,Coyne Center,Coyne Center,IL,Illinois,cdp,FALSE,17161,Rock Island
+1717094,Crab Orchard,Crab Orchard,IL,Illinois,cdp,FALSE,17199,Williamson
+1717185,Crainville,Crainville,IL,Illinois,village,TRUE,17199,Williamson
+1717289,Creal Springs,Creal Springs,IL,Illinois,city,TRUE,17199,Williamson
+1717406,Crescent City,Crescent City,IL,Illinois,village,TRUE,17075,Iroquois
+1717458,Crest Hill,Crest Hill,IL,Illinois,city,TRUE,17197,Will
+1717471,Creston,Creston,IL,Illinois,village,TRUE,17141,Ogle
+1717497,Crestwood,Crestwood,IL,Illinois,village,TRUE,17031,Cook
+1717523,Crete,Crete,IL,Illinois,village,TRUE,17197,Will
+1717549,Creve Coeur,Creve Coeur,IL,Illinois,village,TRUE,17179,Tazewell
+1717783,Crossville,Crossville,IL,Illinois,village,TRUE,17193,White
+1717887,Crystal Lake,Crystal Lake,IL,Illinois,city,TRUE,17111,McHenry
+1717939,Crystal Lawns,Crystal Lawns,IL,Illinois,cdp,FALSE,17197,Will
+1717991,Cuba,Cuba,IL,Illinois,city,TRUE,17057,Fulton
+1718030,Cullom,Cullom,IL,Illinois,village,TRUE,17105,Livingston
+1718147,Curran,Curran,IL,Illinois,village,TRUE,17167,Sangamon
+1718212,Custer Park,Custer Park,IL,Illinois,cdp,FALSE,17197,Will
+1718225,Cutler,Cutler,IL,Illinois,village,TRUE,17145,Perry
+1718251,Cypress,Cypress,IL,Illinois,village,TRUE,17087,Johnson
+1718303,Dahlgren,Dahlgren,IL,Illinois,village,TRUE,17065,Hamilton
+1718342,Dakota,Dakota,IL,Illinois,village,TRUE,17177,Stephenson
+1718420,Dallas City,Dallas City,IL,Illinois,city,TRUE,17067,Hancock
+1718446,Dalton City,Dalton City,IL,Illinois,village,TRUE,17139,Moultrie
+1718459,Dalzell,Dalzell,IL,Illinois,village,TRUE,17011,Bureau
+1718472,Damiansville,Damiansville,IL,Illinois,village,TRUE,17027,Clinton
+1718485,Dana,Dana,IL,Illinois,village,TRUE,17099,LaSalle
+1718498,Danforth,Danforth,IL,Illinois,village,TRUE,17075,Iroquois
+1718537,Danvers,Danvers,IL,Illinois,village,TRUE,17113,McLean
+1718563,Danville,Danville,IL,Illinois,city,TRUE,17183,Vermilion
+1718628,Darien,Darien,IL,Illinois,city,TRUE,17043,DuPage
+1718641,Darmstadt,Darmstadt,IL,Illinois,cdp,FALSE,17163,St. Clair
+1718706,Davis,Davis,IL,Illinois,village,TRUE,17177,Stephenson
+1718719,Davis Junction,Davis Junction,IL,Illinois,village,TRUE,17141,Ogle
+1718745,Dawson,Dawson,IL,Illinois,village,TRUE,17167,Sangamon
+1718771,Dayton,Dayton,IL,Illinois,cdp,FALSE,17099,LaSalle
+1718823,Decatur,Decatur,IL,Illinois,city,TRUE,17115,Macon
+1718940,Deer Creek,Deer Creek,IL,Illinois,village,TRUE,17179,Tazewell
+1718992,Deerfield,Deerfield,IL,Illinois,village,TRUE,17097,Lake
+1719031,Deer Grove,Deer Grove,IL,Illinois,village,TRUE,17195,Whiteside
+1719083,Deer Park,Deer Park,IL,Illinois,village,TRUE,17097,Lake
+1719161,DeKalb,DeKalb,IL,Illinois,city,TRUE,17037,DeKalb
+1719200,De Land,De Land,IL,Illinois,village,TRUE,17147,Piatt
+1719226,Delavan,Delavan,IL,Illinois,city,TRUE,17179,Tazewell
+1719499,De Pue,De Pue,IL,Illinois,village,TRUE,17011,Bureau
+1719616,De Soto,De Soto,IL,Illinois,village,TRUE,17077,Jackson
+1719642,Des Plaines,Des Plaines,IL,Illinois,city,TRUE,17031,Cook
+1719681,Detroit,Detroit,IL,Illinois,village,TRUE,17149,Pike
+1719746,Dewey,Dewey,IL,Illinois,cdp,FALSE,17019,Champaign
+1719798,De Witt,De Witt,IL,Illinois,village,TRUE,17039,De Witt
+1719837,Diamond,Diamond,IL,Illinois,village,TRUE,17063,Grundy
+1719915,Dieterich,Dieterich,IL,Illinois,village,TRUE,17049,Effingham
+1720045,Divernon,Divernon,IL,Illinois,village,TRUE,17167,Sangamon
+1720123,Dix,Dix,IL,Illinois,village,TRUE,17081,Jefferson
+1720149,Dixmoor,Dixmoor,IL,Illinois,village,TRUE,17031,Cook
+1720162,Dixon,Dixon,IL,Illinois,city,TRUE,17103,Lee
+1720292,Dolton,Dolton,IL,Illinois,village,TRUE,17031,Cook
+1720305,Dongola,Dongola,IL,Illinois,village,TRUE,17181,Union
+1720318,Donnellson,Donnellson,IL,Illinois,village,TRUE,17135,Montgomery
+1720331,Donovan,Donovan,IL,Illinois,village,TRUE,17075,Iroquois
+1720370,Dorchester,Dorchester,IL,Illinois,village,TRUE,17117,Macoupin
+1720526,Dover,Dover,IL,Illinois,village,TRUE,17011,Bureau
+1720565,Dowell,Dowell,IL,Illinois,village,TRUE,17077,Jackson
+1720591,Downers Grove,Downers Grove,IL,Illinois,village,TRUE,17043,DuPage
+1720643,Downs,Downs,IL,Illinois,village,TRUE,17113,McLean
+1720890,Du Bois,Du Bois,IL,Illinois,village,TRUE,17189,Washington
+1721020,Dundas,Dundas,IL,Illinois,cdp,FALSE,17159,Richland
+1721098,Dunfermline,Dunfermline,IL,Illinois,village,TRUE,17057,Fulton
+1721176,Dunlap,Dunlap,IL,Illinois,village,TRUE,17143,Peoria
+1721254,Dupo,Dupo,IL,Illinois,village,TRUE,17163,St. Clair
+1721267,Du Quoin,Du Quoin,IL,Illinois,city,TRUE,17145,Perry
+1721280,Durand,Durand,IL,Illinois,village,TRUE,17201,Winnebago
+1721358,Dwight,Dwight,IL,Illinois,village,TRUE,17105,Livingston
+1721410,Eagarville,Eagarville,IL,Illinois,village,TRUE,17117,Macoupin
+1721475,Eagle Lake,Eagle Lake,IL,Illinois,cdp,FALSE,17197,Will
+1721540,Earlville,Earlville,IL,Illinois,city,TRUE,17099,LaSalle
+1721553,East Alton,East Alton,IL,Illinois,village,TRUE,17119,Madison
+1721579,East Brooklyn,East Brooklyn,IL,Illinois,village,TRUE,17063,Grundy
+1721605,East Cape Girardeau,East Cape Girardeau,IL,Illinois,village,TRUE,17003,Alexander
+1721618,East Carondelet,East Carondelet,IL,Illinois,village,TRUE,17163,St. Clair
+1721683,East Dubuque,East Dubuque,IL,Illinois,city,TRUE,17085,Jo Daviess
+1721696,East Dundee,East Dundee,IL,Illinois,village,TRUE,17089,Kane
+1721826,East Galesburg,East Galesburg,IL,Illinois,village,TRUE,17095,Knox
+1721852,East Gillespie,East Gillespie,IL,Illinois,village,TRUE,17117,Macoupin
+1721904,East Hazel Crest,East Hazel Crest,IL,Illinois,village,TRUE,17031,Cook
+1722021,East Lynn,East Lynn,IL,Illinois,cdp,FALSE,17183,Vermilion
+1722073,East Moline,East Moline,IL,Illinois,city,TRUE,17161,Rock Island
+1722151,Easton,Easton,IL,Illinois,village,TRUE,17125,Mason
+1722164,East Peoria,East Peoria,IL,Illinois,city,TRUE,17179,Tazewell
+1722255,East St. Louis,East St. Louis,IL,Illinois,city,TRUE,17163,St. Clair
+1722398,Eddyville,Eddyville,IL,Illinois,village,TRUE,17151,Pope
+1722567,Edgewood,Edgewood,IL,Illinois,village,TRUE,17049,Effingham
+1722619,Edgington,Edgington,IL,Illinois,cdp,FALSE,17161,Rock Island
+1722645,Edinburg,Edinburg,IL,Illinois,village,TRUE,17021,Christian
+1722697,Edwardsville,Edwardsville,IL,Illinois,city,TRUE,17119,Madison
+1722736,Effingham,Effingham,IL,Illinois,city,TRUE,17049,Effingham
+1722931,Elburn,Elburn,IL,Illinois,village,TRUE,17089,Kane
+1722957,El Dara,El Dara,IL,Illinois,village,TRUE,17149,Pike
+1723009,Eldorado,Eldorado,IL,Illinois,city,TRUE,17165,Saline
+1723022,Eldred,Eldred,IL,Illinois,village,TRUE,17061,Greene
+1723074,Elgin,Elgin,IL,Illinois,city,TRUE,17089,Kane
+1723139,Eliza,Eliza,IL,Illinois,cdp,FALSE,17131,Mercer
+1723165,Elizabeth,Elizabeth,IL,Illinois,village,TRUE,17085,Jo Daviess
+1723191,Elizabethtown,Elizabethtown,IL,Illinois,village,TRUE,17069,Hardin
+1723256,Elk Grove Village,Elk Grove Village,IL,Illinois,village,TRUE,17031,Cook
+1723269,Elkhart,Elkhart,IL,Illinois,village,TRUE,17107,Logan
+1723373,Elkville,Elkville,IL,Illinois,village,TRUE,17077,Jackson
+1723425,Elliott,Elliott,IL,Illinois,village,TRUE,17053,Ford
+1723503,Ellis Grove,Ellis Grove,IL,Illinois,village,TRUE,17157,Randolph
+1723529,Ellisville,Ellisville,IL,Illinois,village,TRUE,17057,Fulton
+1723555,Ellsworth,Ellsworth,IL,Illinois,village,TRUE,17113,McLean
+1723620,Elmhurst,Elmhurst,IL,Illinois,city,TRUE,17043,DuPage
+1723698,Elmwood,Elmwood,IL,Illinois,city,TRUE,17143,Peoria
+1723724,Elmwood Park,Elmwood Park,IL,Illinois,village,TRUE,17031,Cook
+1723737,El Paso,El Paso,IL,Illinois,city,TRUE,17203,Woodford
+1723776,Elsah,Elsah,IL,Illinois,village,TRUE,17083,Jersey
+1723841,Elvaston,Elvaston,IL,Illinois,village,TRUE,17067,Hancock
+1723919,Elwin,Elwin,IL,Illinois,cdp,FALSE,17115,Macon
+1723945,Elwood,Elwood,IL,Illinois,village,TRUE,17197,Will
+1723971,Emden,Emden,IL,Illinois,village,TRUE,17107,Logan
+1724062,Emington,Emington,IL,Illinois,village,TRUE,17105,Livingston
+1724166,Energy,Energy,IL,Illinois,village,TRUE,17199,Williamson
+1724179,Enfield,Enfield,IL,Illinois,village,TRUE,17193,White
+1724348,Equality,Equality,IL,Illinois,village,TRUE,17059,Gallatin
+1724374,Erie,Erie,IL,Illinois,village,TRUE,17195,Whiteside
+1724452,Essex,Essex,IL,Illinois,village,TRUE,17091,Kankakee
+1724543,Eureka,Eureka,IL,Illinois,city,TRUE,17203,Woodford
+1724582,Evanston,Evanston,IL,Illinois,city,TRUE,17031,Cook
+1724608,Evansville,Evansville,IL,Illinois,village,TRUE,17157,Randolph
+1724634,Evergreen Park,Evergreen Park,IL,Illinois,village,TRUE,17031,Cook
+1724673,Ewing,Ewing,IL,Illinois,village,TRUE,17055,Franklin
+1724699,Exeter,Exeter,IL,Illinois,village,TRUE,17171,Scott
+1724764,Fairbury,Fairbury,IL,Illinois,city,TRUE,17105,Livingston
+1724816,Fairfield,Fairfield,IL,Illinois,city,TRUE,17191,Wayne
+1724920,Fairmont,Fairmont,IL,Illinois,cdp,FALSE,17197,Will
+1724933,Fairmont City,Fairmont City,IL,Illinois,village,TRUE,17163,St. Clair
+1724985,Fairmount,Fairmount,IL,Illinois,village,TRUE,17183,Vermilion
+1725063,Fairview,Fairview,IL,Illinois,village,TRUE,17057,Fulton
+1725141,Fairview Heights,Fairview Heights,IL,Illinois,city,TRUE,17163,St. Clair
+1725245,Fall Creek,Fall Creek,IL,Illinois,cdp,FALSE,17001,Adams
+1725375,Farina,Farina,IL,Illinois,village,TRUE,17051,Fayette
+1725414,Farmer City,Farmer City,IL,Illinois,city,TRUE,17039,De Witt
+1725440,Farmersville,Farmersville,IL,Illinois,village,TRUE,17135,Montgomery
+1725531,Farmington,Farmington,IL,Illinois,city,TRUE,17057,Fulton
+1725713,Fayetteville,Fayetteville,IL,Illinois,village,TRUE,17163,St. Clair
+1725895,Ferris,Ferris,IL,Illinois,village,TRUE,17067,Hancock
+1725960,Fidelity,Fidelity,IL,Illinois,village,TRUE,17083,Jersey
+1726012,Fieldon,Fieldon,IL,Illinois,village,TRUE,17083,Jersey
+1726077,Fillmore,Fillmore,IL,Illinois,village,TRUE,17135,Montgomery
+1726116,Findlay,Findlay,IL,Illinois,village,TRUE,17173,Shelby
+1726194,Fisher,Fisher,IL,Illinois,village,TRUE,17019,Champaign
+1726233,Fithian,Fithian,IL,Illinois,village,TRUE,17183,Vermilion
+1726311,Flanagan,Flanagan,IL,Illinois,village,TRUE,17105,Livingston
+1726350,Flat Rock,Flat Rock,IL,Illinois,village,TRUE,17033,Crawford
+1726454,Flora,Flora,IL,Illinois,city,TRUE,17025,Clay
+1726467,Floraville,Floraville,IL,Illinois,cdp,FALSE,17163,St. Clair
+1726480,Florence,Florence,IL,Illinois,village,TRUE,17149,Pike
+1726571,Flossmoor,Flossmoor,IL,Illinois,village,TRUE,17031,Cook
+1726662,Foosland,Foosland,IL,Illinois,village,TRUE,17019,Champaign
+1726710,Ford Heights,Ford Heights,IL,Illinois,village,TRUE,17031,Cook
+1726753,Forest City,Forest City,IL,Illinois,village,TRUE,17125,Mason
+1726896,Forest Lake,Forest Lake,IL,Illinois,cdp,FALSE,17097,Lake
+1726935,Forest Park,Forest Park,IL,Illinois,village,TRUE,17031,Cook
+1726987,Forest View,Forest View,IL,Illinois,village,TRUE,17031,Cook
+1727026,Forrest,Forrest,IL,Illinois,village,TRUE,17105,Livingston
+1727065,Forreston,Forreston,IL,Illinois,village,TRUE,17141,Ogle
+1727091,Forsyth,Forsyth,IL,Illinois,village,TRUE,17115,Macon
+1727377,Fowler,Fowler,IL,Illinois,cdp,FALSE,17001,Adams
+1727442,Fox Lake,Fox Lake,IL,Illinois,village,TRUE,17097,Lake
+1727455,Fox Lake Hills,Fox Lake Hills,IL,Illinois,cdp,FALSE,17097,Lake
+1727533,Fox River Grove,Fox River Grove,IL,Illinois,village,TRUE,17111,McHenry
+1727624,Frankfort,Frankfort,IL,Illinois,village,TRUE,17197,Will
+1727644,Frankfort Square,Frankfort Square,IL,Illinois,cdp,FALSE,17197,Will
+1727663,Franklin,Franklin,IL,Illinois,village,TRUE,17137,Morgan
+1727689,Franklin Grove,Franklin Grove,IL,Illinois,village,TRUE,17103,Lee
+1727702,Franklin Park,Franklin Park,IL,Illinois,village,TRUE,17031,Cook
+1727728,Franklinville,Franklinville,IL,Illinois,cdp,FALSE,17111,McHenry
+1727806,Freeburg,Freeburg,IL,Illinois,village,TRUE,17163,St. Clair
+1727858,Freeman Spur,Freeman Spur,IL,Illinois,village,TRUE,17199,Williamson
+1727884,Freeport,Freeport,IL,Illinois,city,TRUE,17177,Stephenson
+1728144,Fulton,Fulton,IL,Illinois,city,TRUE,17195,Whiteside
+1728170,Fults,Fults,IL,Illinois,village,TRUE,17133,Monroe
+1728248,Gages Lake,Gages Lake,IL,Illinois,cdp,FALSE,17097,Lake
+1728261,Galatia,Galatia,IL,Illinois,village,TRUE,17165,Saline
+1728300,Galena,Galena,IL,Illinois,city,TRUE,17085,Jo Daviess
+1728326,Galesburg,Galesburg,IL,Illinois,city,TRUE,17095,Knox
+1728404,Galt,Galt,IL,Illinois,cdp,FALSE,17195,Whiteside
+1728430,Galva,Galva,IL,Illinois,city,TRUE,17073,Henry
+1728612,Garden Prairie,Garden Prairie,IL,Illinois,cdp,FALSE,17007,Boone
+1728638,Gardner,Gardner,IL,Illinois,village,TRUE,17063,Grundy
+1728742,Garrett,Garrett,IL,Illinois,village,TRUE,17041,Douglas
+1728807,Gays,Gays,IL,Illinois,village,TRUE,17139,Moultrie
+1728846,Geneseo,Geneseo,IL,Illinois,city,TRUE,17073,Henry
+1728872,Geneva,Geneva,IL,Illinois,city,TRUE,17089,Kane
+1728898,Genoa,Genoa,IL,Illinois,city,TRUE,17037,DeKalb
+1728963,Georgetown,Georgetown,IL,Illinois,city,TRUE,17183,Vermilion
+1729041,Germantown,Germantown,IL,Illinois,village,TRUE,17027,Clinton
+1729080,Germantown Hills,Germantown Hills,IL,Illinois,village,TRUE,17203,Woodford
+1729093,German Valley,German Valley,IL,Illinois,village,TRUE,17177,Stephenson
+1729125,Gibson City,Gibson City,IL,Illinois,city,TRUE,17053,Ford
+1729145,Gifford,Gifford,IL,Illinois,village,TRUE,17019,Champaign
+1729171,Gilberts,Gilberts,IL,Illinois,village,TRUE,17089,Kane
+1729236,Gillespie,Gillespie,IL,Illinois,city,TRUE,17117,Macoupin
+1729275,Gilman,Gilman,IL,Illinois,city,TRUE,17075,Iroquois
+1729340,Gilson,Gilson,IL,Illinois,cdp,FALSE,17095,Knox
+1729392,Girard,Girard,IL,Illinois,city,TRUE,17117,Macoupin
+1729431,Gladstone,Gladstone,IL,Illinois,village,TRUE,17071,Henderson
+1729483,Glasford,Glasford,IL,Illinois,village,TRUE,17143,Peoria
+1729496,Glasgow,Glasgow,IL,Illinois,village,TRUE,17171,Scott
+1729639,Glen Carbon,Glen Carbon,IL,Illinois,village,TRUE,17119,Madison
+1729652,Glencoe,Glencoe,IL,Illinois,village,TRUE,17031,Cook
+1729730,Glendale Heights,Glendale Heights,IL,Illinois,village,TRUE,17043,DuPage
+1729756,Glen Ellyn,Glen Ellyn,IL,Illinois,village,TRUE,17043,DuPage
+1729938,Glenview,Glenview,IL,Illinois,village,TRUE,17031,Cook
+1730029,Glenwood,Glenwood,IL,Illinois,village,TRUE,17031,Cook
+1730094,Godfrey,Godfrey,IL,Illinois,village,TRUE,17119,Madison
+1730120,Godley,Godley,IL,Illinois,village,TRUE,17197,Will
+1730133,Golconda,Golconda,IL,Illinois,city,TRUE,17151,Pope
+1730159,Golden,Golden,IL,Illinois,village,TRUE,17001,Adams
+1730250,Golden Gate,Golden Gate,IL,Illinois,village,TRUE,17191,Wayne
+1730328,Golf,Golf,IL,Illinois,village,TRUE,17031,Cook
+1730419,Goodenow,Goodenow,IL,Illinois,cdp,FALSE,17197,Will
+1730445,Goodfield,Goodfield,IL,Illinois,village,TRUE,17203,Woodford
+1730458,Good Hope,Good Hope,IL,Illinois,village,TRUE,17109,McDonough
+1730510,Goofy Ridge,Goofy Ridge,IL,Illinois,cdp,FALSE,17125,Mason
+1730575,Goreville,Goreville,IL,Illinois,village,TRUE,17087,Johnson
+1730588,Gorham,Gorham,IL,Illinois,village,TRUE,17077,Jackson
+1730653,Grafton,Grafton,IL,Illinois,city,TRUE,17083,Jersey
+1730705,Grand Detour,Grand Detour,IL,Illinois,cdp,FALSE,17141,Ogle
+1730757,Grand Ridge,Grand Ridge,IL,Illinois,village,TRUE,17099,LaSalle
+1730770,Grand Tower,Grand Tower,IL,Illinois,city,TRUE,17077,Jackson
+1730835,Grandview,Grandview,IL,Illinois,village,TRUE,17167,Sangamon
+1730900,Grandwood Park,Grandwood Park,IL,Illinois,cdp,FALSE,17097,Lake
+1730926,Granite City,Granite City,IL,Illinois,city,TRUE,17119,Madison
+1730978,Grantfork,Grantfork,IL,Illinois,village,TRUE,17119,Madison
+1730991,Grant Park,Grant Park,IL,Illinois,village,TRUE,17091,Kankakee
+1731017,Granville,Granville,IL,Illinois,village,TRUE,17155,Putnam
+1731121,Grayslake,Grayslake,IL,Illinois,village,TRUE,17097,Lake
+1731165,Grayville,Grayville,IL,Illinois,city,TRUE,17193,White
+1731368,Greenfield,Greenfield,IL,Illinois,city,TRUE,17061,Greene
+1731446,Green Oaks,Green Oaks,IL,Illinois,village,TRUE,17097,Lake
+1731524,Greenup,Greenup,IL,Illinois,village,TRUE,17035,Cumberland
+1731563,Green Valley,Green Valley,IL,Illinois,village,TRUE,17179,Tazewell
+1731576,Greenview,Greenview,IL,Illinois,village,TRUE,17129,Menard
+1731589,Greenville,Greenville,IL,Illinois,city,TRUE,17005,Bond
+1731667,Greenwood,Greenwood,IL,Illinois,village,TRUE,17111,McHenry
+1731732,Gridley,Gridley,IL,Illinois,village,TRUE,17113,McLean
+1731771,Griggsville,Griggsville,IL,Illinois,city,TRUE,17149,Pike
+1731991,Gulfport,Gulfport,IL,Illinois,village,TRUE,17071,Henderson
+1732018,Gurnee,Gurnee,IL,Illinois,village,TRUE,17097,Lake
+1732200,Hainesville,Hainesville,IL,Illinois,village,TRUE,17097,Lake
+1732395,Hamburg,Hamburg,IL,Illinois,village,TRUE,17013,Calhoun
+1732408,Hamel,Hamel,IL,Illinois,village,TRUE,17119,Madison
+1732434,Hamilton,Hamilton,IL,Illinois,city,TRUE,17067,Hancock
+1732473,Hamlet,Hamlet,IL,Illinois,cdp,FALSE,17131,Mercer
+1732499,Hammond,Hammond,IL,Illinois,village,TRUE,17147,Piatt
+1732525,Hampshire,Hampshire,IL,Illinois,village,TRUE,17089,Kane
+1732564,Hampton,Hampton,IL,Illinois,village,TRUE,17161,Rock Island
+1732616,Hanaford,Hanaford,IL,Illinois,village,TRUE,17055,Franklin
+1732668,Hanna City,Hanna City,IL,Illinois,village,TRUE,17143,Peoria
+1732707,Hanover,Hanover,IL,Illinois,village,TRUE,17085,Jo Daviess
+1732746,Hanover Park,Hanover Park,IL,Illinois,village,TRUE,17043,DuPage
+1732850,Hardin,Hardin,IL,Illinois,village,TRUE,17013,Calhoun
+1732876,Harding,Harding,IL,Illinois,cdp,FALSE,17099,LaSalle
+1732967,Harmon,Harmon,IL,Illinois,village,TRUE,17103,Lee
+1733019,Harmony,Harmony,IL,Illinois,cdp,FALSE,17111,McHenry
+1733136,Harrisburg,Harrisburg,IL,Illinois,city,TRUE,17165,Saline
+1733162,Harrison,Harrison,IL,Illinois,cdp,FALSE,17077,Jackson
+1733227,Harristown,Harristown,IL,Illinois,village,TRUE,17115,Macon
+1733279,Hartford,Hartford,IL,Illinois,village,TRUE,17119,Madison
+1733292,Hartland,Hartland,IL,Illinois,cdp,FALSE,17111,McHenry
+1733318,Hartsburg,Hartsburg,IL,Illinois,village,TRUE,17107,Logan
+1733331,Harvard,Harvard,IL,Illinois,city,TRUE,17111,McHenry
+1733357,Harvel,Harvel,IL,Illinois,village,TRUE,17135,Montgomery
+1733383,Harvey,Harvey,IL,Illinois,city,TRUE,17031,Cook
+1733435,Harwood Heights,Harwood Heights,IL,Illinois,village,TRUE,17031,Cook
+1733513,Havana,Havana,IL,Illinois,city,TRUE,17125,Mason
+1733630,Hawthorn Woods,Hawthorn Woods,IL,Illinois,village,TRUE,17097,Lake
+1733695,Hazel Crest,Hazel Crest,IL,Illinois,village,TRUE,17031,Cook
+1733851,Hebron,Hebron,IL,Illinois,village,TRUE,17111,McHenry
+1733877,Hecker,Hecker,IL,Illinois,village,TRUE,17133,Monroe
+1734007,Henderson,Henderson,IL,Illinois,village,TRUE,17095,Knox
+1734098,Hennepin,Hennepin,IL,Illinois,village,TRUE,17155,Putnam
+1734137,Henning,Henning,IL,Illinois,village,TRUE,17183,Vermilion
+1734163,Henry,Henry,IL,Illinois,city,TRUE,17123,Marshall
+1734272,Heritage Lake,Heritage Lake,IL,Illinois,cdp,FALSE,17179,Tazewell
+1734332,Herrick,Herrick,IL,Illinois,village,TRUE,17173,Shelby
+1734358,Herrin,Herrin,IL,Illinois,city,TRUE,17199,Williamson
+1734384,Herscher,Herscher,IL,Illinois,village,TRUE,17091,Kankakee
+1734423,Hettick,Hettick,IL,Illinois,village,TRUE,17117,Macoupin
+1734449,Heyworth,Heyworth,IL,Illinois,village,TRUE,17113,McLean
+1734514,Hickory Hills,Hickory Hills,IL,Illinois,city,TRUE,17031,Cook
+1734553,Hidalgo,Hidalgo,IL,Illinois,village,TRUE,17079,Jasper
+1734670,Highland,Highland,IL,Illinois,city,TRUE,17119,Madison
+1734722,Highland Park,Highland Park,IL,Illinois,city,TRUE,17097,Lake
+1734865,Highwood,Highwood,IL,Illinois,city,TRUE,17097,Lake
+1734982,Hillcrest,Hillcrest,IL,Illinois,village,TRUE,17141,Ogle
+1735047,Hillsboro,Hillsboro,IL,Illinois,city,TRUE,17135,Montgomery
+1735073,Hillsdale,Hillsdale,IL,Illinois,village,TRUE,17161,Rock Island
+1735086,Hillside,Hillside,IL,Illinois,village,TRUE,17031,Cook
+1735203,Hillview,Hillview,IL,Illinois,village,TRUE,17061,Greene
+1735268,Hinckley,Hinckley,IL,Illinois,village,TRUE,17037,DeKalb
+1735281,Hindsboro,Hindsboro,IL,Illinois,village,TRUE,17041,Douglas
+1735307,Hinsdale,Hinsdale,IL,Illinois,village,TRUE,17043,DuPage
+1735385,Hodgkins,Hodgkins,IL,Illinois,village,TRUE,17031,Cook
+1735398,Hoffman,Hoffman,IL,Illinois,village,TRUE,17027,Clinton
+1735411,Hoffman Estates,Hoffman Estates,IL,Illinois,village,TRUE,17031,Cook
+1735463,Holcomb,Holcomb,IL,Illinois,cdp,FALSE,17141,Ogle
+1735515,Holiday Hills,Holiday Hills,IL,Illinois,village,TRUE,17111,McHenry
+1735541,Holiday Shores,Holiday Shores,IL,Illinois,cdp,FALSE,17119,Madison
+1735671,Hollowayville,Hollowayville,IL,Illinois,village,TRUE,17011,Bureau
+1735814,Homer,Homer,IL,Illinois,village,TRUE,17019,Champaign
+1735835,Homer Glen,Homer Glen,IL,Illinois,village,TRUE,17197,Will
+1735866,Hometown,Hometown,IL,Illinois,city,TRUE,17031,Cook
+1735879,Homewood,Homewood,IL,Illinois,village,TRUE,17031,Cook
+1736061,Hoopeston,Hoopeston,IL,Illinois,city,TRUE,17183,Vermilion
+1736074,Hooppole,Hooppole,IL,Illinois,village,TRUE,17073,Henry
+1736126,Hopedale,Hopedale,IL,Illinois,village,TRUE,17179,Tazewell
+1736150,Hopewell,Hopewell,IL,Illinois,village,TRUE,17123,Marshall
+1736190,Hopkins Park,Hopkins Park,IL,Illinois,village,TRUE,17091,Kankakee
+1736347,Hoyleton,Hoyleton,IL,Illinois,village,TRUE,17189,Washington
+1736438,Hudson,Hudson,IL,Illinois,village,TRUE,17113,McLean
+1736477,Huey,Huey,IL,Illinois,village,TRUE,17027,Clinton
+1736516,Hull,Hull,IL,Illinois,village,TRUE,17149,Pike
+1736542,Humboldt,Humboldt,IL,Illinois,village,TRUE,17029,Coles
+1736568,Hume,Hume,IL,Illinois,village,TRUE,17045,Edgar
+1736750,Huntley,Huntley,IL,Illinois,village,TRUE,17111,McHenry
+1736815,Hurst,Hurst,IL,Illinois,city,TRUE,17199,Williamson
+1736841,Hutsonville,Hutsonville,IL,Illinois,village,TRUE,17033,Crawford
+1737062,Illinois City,Illinois City,IL,Illinois,cdp,FALSE,17161,Rock Island
+1737127,Illiopolis,Illiopolis,IL,Illinois,village,TRUE,17167,Sangamon
+1737179,Ina,Ina,IL,Illinois,village,TRUE,17081,Jefferson
+1737218,Indian Creek,Indian Creek,IL,Illinois,village,TRUE,17097,Lake
+1737257,Indian Head Park,Indian Head Park,IL,Illinois,village,TRUE,17031,Cook
+1737348,Indianola,Indianola,IL,Illinois,village,TRUE,17183,Vermilion
+1737439,Industry,Industry,IL,Illinois,village,TRUE,17109,McDonough
+1737465,Ingalls Park,Ingalls Park,IL,Illinois,cdp,FALSE,17197,Will
+1737608,Inverness,Inverness,IL,Illinois,village,TRUE,17031,Cook
+1737621,Iola,Iola,IL,Illinois,village,TRUE,17025,Clay
+1737647,Ipava,Ipava,IL,Illinois,village,TRUE,17057,Fulton
+1737712,Iroquois,Iroquois,IL,Illinois,village,TRUE,17075,Iroquois
+1737738,Irving,Irving,IL,Illinois,village,TRUE,17135,Montgomery
+1737777,Irvington,Irvington,IL,Illinois,village,TRUE,17189,Washington
+1737803,Irwin,Irwin,IL,Illinois,village,TRUE,17091,Kankakee
+1737894,Island Lake,Island Lake,IL,Illinois,village,TRUE,17111,McHenry
+1737907,Itasca,Itasca,IL,Illinois,village,TRUE,17043,DuPage
+1737933,Iuka,Iuka,IL,Illinois,village,TRUE,17121,Marion
+1737998,Ivesdale,Ivesdale,IL,Illinois,village,TRUE,17019,Champaign
+1738115,Jacksonville,Jacksonville,IL,Illinois,city,TRUE,17137,Morgan
+1738232,Janesville,Janesville,IL,Illinois,cdp,FALSE,17029,Coles
+1738323,Jeffersonville,Jeffersonville,IL,Illinois,village,TRUE,17191,Wayne
+1738349,Jeisyville,Jeisyville,IL,Illinois,village,TRUE,17021,Christian
+1738375,Jerome,Jerome,IL,Illinois,village,TRUE,17167,Sangamon
+1738414,Jerseyville,Jerseyville,IL,Illinois,city,TRUE,17083,Jersey
+1738427,Jewett,Jewett,IL,Illinois,village,TRUE,17035,Cumberland
+1738479,Johnsburg,Johnsburg,IL,Illinois,village,TRUE,17111,McHenry
+1738531,Johnsonville,Johnsonville,IL,Illinois,village,TRUE,17191,Wayne
+1738544,Johnston City,Johnston City,IL,Illinois,city,TRUE,17199,Williamson
+1738570,Joliet,Joliet,IL,Illinois,city,TRUE,17197,Will
+1738635,Jonesboro,Jonesboro,IL,Illinois,city,TRUE,17181,Union
+1738674,Joppa,Joppa,IL,Illinois,village,TRUE,17127,Massac
+1738726,Joslin,Joslin,IL,Illinois,cdp,FALSE,17161,Rock Island
+1738739,Joy,Joy,IL,Illinois,village,TRUE,17131,Mercer
+1738778,Junction,Junction,IL,Illinois,village,TRUE,17059,Gallatin
+1738791,Junction City,Junction City,IL,Illinois,village,TRUE,17121,Marion
+1738830,Justice,Justice,IL,Illinois,village,TRUE,17031,Cook
+1738856,Kampsville,Kampsville,IL,Illinois,village,TRUE,17013,Calhoun
+1738869,Kane,Kane,IL,Illinois,village,TRUE,17061,Greene
+1738895,Kaneville,Kaneville,IL,Illinois,village,TRUE,17089,Kane
+1738921,Kangley,Kangley,IL,Illinois,village,TRUE,17099,LaSalle
+1738934,Kankakee,Kankakee,IL,Illinois,city,TRUE,17091,Kankakee
+1738986,Kansas,Kansas,IL,Illinois,village,TRUE,17045,Edgar
+1739038,Kappa,Kappa,IL,Illinois,village,TRUE,17203,Woodford
+1739077,Karnak,Karnak,IL,Illinois,village,TRUE,17153,Pulaski
+1739129,Kaskaskia,Kaskaskia,IL,Illinois,village,TRUE,17157,Randolph
+1739233,Keenes,Keenes,IL,Illinois,village,TRUE,17191,Wayne
+1739259,Keensburg,Keensburg,IL,Illinois,village,TRUE,17185,Wabash
+1739298,Keithsburg,Keithsburg,IL,Illinois,city,TRUE,17131,Mercer
+1739324,Kell,Kell,IL,Illinois,village,TRUE,17121,Marion
+1739441,Kempton,Kempton,IL,Illinois,village,TRUE,17053,Ford
+1739519,Kenilworth,Kenilworth,IL,Illinois,village,TRUE,17031,Cook
+1739532,Kenney,Kenney,IL,Illinois,village,TRUE,17039,De Witt
+1739727,Kewanee,Kewanee,IL,Illinois,city,TRUE,17073,Henry
+1739753,Keyesport,Keyesport,IL,Illinois,village,TRUE,17005,Bond
+1739857,Kilbourne,Kilbourne,IL,Illinois,village,TRUE,17125,Mason
+1739883,Kildeer,Kildeer,IL,Illinois,village,TRUE,17097,Lake
+1739909,Kincaid,Kincaid,IL,Illinois,village,TRUE,17021,Christian
+1739922,Kinderhook,Kinderhook,IL,Illinois,village,TRUE,17149,Pike
+1739987,Kings,Kings,IL,Illinois,cdp,FALSE,17141,Ogle
+1740052,Kingston,Kingston,IL,Illinois,cdp,FALSE,17001,Adams
+1740065,Kingston,Kingston,IL,Illinois,village,TRUE,17037,DeKalb
+1740091,Kingston Mines,Kingston Mines,IL,Illinois,village,TRUE,17143,Peoria
+1740117,Kinmundy,Kinmundy,IL,Illinois,city,TRUE,17121,Marion
+1740143,Kinsman,Kinsman,IL,Illinois,village,TRUE,17063,Grundy
+1740156,Kirkland,Kirkland,IL,Illinois,village,TRUE,17037,DeKalb
+1740182,Kirkwood,Kirkwood,IL,Illinois,village,TRUE,17187,Warren
+1740364,Knollwood,Knollwood,IL,Illinois,cdp,FALSE,17097,Lake
+1740416,Knoxville,Knoxville,IL,Illinois,city,TRUE,17095,Knox
+1740520,La Clede,La Clede,IL,Illinois,cdp,FALSE,17051,Fayette
+1740559,Lacon,Lacon,IL,Illinois,city,TRUE,17123,Marshall
+1740598,Ladd,Ladd,IL,Illinois,village,TRUE,17011,Bureau
+1740676,La Fayette,La Fayette,IL,Illinois,village,TRUE,17175,Stark
+1740767,La Grange,La Grange,IL,Illinois,village,TRUE,17031,Cook
+1740793,La Grange Park,La Grange Park,IL,Illinois,village,TRUE,17031,Cook
+1740832,La Harpe,La Harpe,IL,Illinois,city,TRUE,17067,Hancock
+1740884,Lake Barrington,Lake Barrington,IL,Illinois,village,TRUE,17097,Lake
+1740910,Lake Bluff,Lake Bluff,IL,Illinois,village,TRUE,17097,Lake
+1740962,Lake Camelot,Lake Camelot,IL,Illinois,cdp,FALSE,17143,Peoria
+1740980,Lake Carroll,Lake Carroll,IL,Illinois,cdp,FALSE,17015,Carroll
+1740988,Lake Catherine,Lake Catherine,IL,Illinois,cdp,FALSE,17097,Lake
+1741040,Lake City,Lake City,IL,Illinois,cdp,FALSE,17139,Moultrie
+1741105,Lake Forest,Lake Forest,IL,Illinois,city,TRUE,17097,Lake
+1741157,Lake Holiday,Lake Holiday,IL,Illinois,cdp,FALSE,17099,LaSalle
+1741183,Lake in the Hills,Lake in the Hills,IL,Illinois,village,TRUE,17111,McHenry
+1741214,Lake Ka-Ho,Lake Ka-Ho,IL,Illinois,village,TRUE,17117,Macoupin
+1741326,Lakemoor,Lakemoor,IL,Illinois,village,TRUE,17111,McHenry
+1741346,Lake of the Woods,Lake of the Woods,IL,Illinois,cdp,FALSE,17019,Champaign
+1741404,Lake Petersburg,Lake Petersburg,IL,Illinois,cdp,FALSE,17129,Menard
+1741456,Lake Summerset,Lake Summerset,IL,Illinois,cdp,FALSE,17201,Winnebago
+1741586,Lake Villa,Lake Villa,IL,Illinois,village,TRUE,17097,Lake
+1741651,Lakewood,Lakewood,IL,Illinois,village,TRUE,17111,McHenry
+1741677,Lakewood,Lakewood,IL,Illinois,cdp,FALSE,17173,Shelby
+1741716,Lakewood Shores,Lakewood Shores,IL,Illinois,cdp,FALSE,17197,Will
+1741742,Lake Zurich,Lake Zurich,IL,Illinois,village,TRUE,17097,Lake
+1741794,La Moille,La Moille,IL,Illinois,village,TRUE,17011,Bureau
+1741859,Lanark,Lanark,IL,Illinois,city,TRUE,17015,Carroll
+1741950,Lane,Lane,IL,Illinois,cdp,FALSE,17039,De Witt
+1742002,Langleyville,Langleyville,IL,Illinois,cdp,FALSE,17021,Christian
+1742028,Lansing,Lansing,IL,Illinois,village,TRUE,17031,Cook
+1742067,LaPlace,LaPlace,IL,Illinois,cdp,FALSE,17147,Piatt
+1742080,La Prairie,La Prairie,IL,Illinois,village,TRUE,17001,Adams
+1742171,La Rose,La Rose,IL,Illinois,village,TRUE,17123,Marshall
+1742184,LaSalle,LaSalle,IL,Illinois,city,TRUE,17099,LaSalle
+1742249,Latham,Latham,IL,Illinois,village,TRUE,17107,Logan
+1742392,Lawrence,Lawrence,IL,Illinois,cdp,FALSE,17111,McHenry
+1742405,Lawrenceville,Lawrenceville,IL,Illinois,city,TRUE,17101,Lawrence
+1742457,Leaf River,Leaf River,IL,Illinois,village,TRUE,17141,Ogle
+1742496,Lebanon,Lebanon,IL,Illinois,city,TRUE,17163,St. Clair
+1742587,Lee,Lee,IL,Illinois,village,TRUE,17103,Lee
+1742600,Lee Center,Lee Center,IL,Illinois,cdp,FALSE,17103,Lee
+1742756,Leland,Leland,IL,Illinois,village,TRUE,17099,LaSalle
+1742769,Leland Grove,Leland Grove,IL,Illinois,city,TRUE,17167,Sangamon
+1742795,Lemont,Lemont,IL,Illinois,village,TRUE,17031,Cook
+1742834,Lena,Lena,IL,Illinois,village,TRUE,17177,Stephenson
+1742860,Lenzburg,Lenzburg,IL,Illinois,village,TRUE,17163,St. Clair
+1742912,Leonore,Leonore,IL,Illinois,village,TRUE,17099,LaSalle
+1742938,Lerna,Lerna,IL,Illinois,village,TRUE,17029,Coles
+1742971,Le Roy,Le Roy,IL,Illinois,city,TRUE,17113,McLean
+1743055,Lewistown,Lewistown,IL,Illinois,city,TRUE,17057,Fulton
+1743094,Lexington,Lexington,IL,Illinois,city,TRUE,17113,McLean
+1743133,Liberty,Liberty,IL,Illinois,village,TRUE,17001,Adams
+1743250,Libertyville,Libertyville,IL,Illinois,village,TRUE,17097,Lake
+1743406,Lily Lake,Lily Lake,IL,Illinois,village,TRUE,17089,Kane
+1743445,Lima,Lima,IL,Illinois,village,TRUE,17001,Adams
+1743510,Limestone,Limestone,IL,Illinois,village,TRUE,17091,Kankakee
+1743536,Lincoln,Lincoln,IL,Illinois,city,TRUE,17107,Logan
+1743666,Lincolnshire,Lincolnshire,IL,Illinois,village,TRUE,17097,Lake
+1743744,Lincolnwood,Lincolnwood,IL,Illinois,village,TRUE,17031,Cook
+1743770,Lindenhurst,Lindenhurst,IL,Illinois,village,TRUE,17097,Lake
+1743900,Lisbon,Lisbon,IL,Illinois,village,TRUE,17093,Kendall
+1743939,Lisle,Lisle,IL,Illinois,village,TRUE,17043,DuPage
+1743965,Litchfield,Litchfield,IL,Illinois,city,TRUE,17135,Montgomery
+1743978,Literberry,Literberry,IL,Illinois,cdp,FALSE,17137,Morgan
+1744056,Littleton,Littleton,IL,Illinois,village,TRUE,17169,Schuyler
+1744082,Little York,Little York,IL,Illinois,village,TRUE,17187,Warren
+1744121,Liverpool,Liverpool,IL,Illinois,village,TRUE,17057,Fulton
+1744160,Livingston,Livingston,IL,Illinois,village,TRUE,17119,Madison
+1744173,Loami,Loami,IL,Illinois,village,TRUE,17167,Sangamon
+1744225,Lockport,Lockport,IL,Illinois,city,TRUE,17197,Will
+1744244,Lockport Heights,Lockport Heights,IL,Illinois,cdp,FALSE,17197,Will
+1744264,Loda,Loda,IL,Illinois,village,TRUE,17075,Iroquois
+1744381,Lomax,Lomax,IL,Illinois,village,TRUE,17071,Henderson
+1744407,Lombard,Lombard,IL,Illinois,village,TRUE,17043,DuPage
+1744446,London Mills,London Mills,IL,Illinois,village,TRUE,17057,Fulton
+1744498,Long Creek,Long Creek,IL,Illinois,village,TRUE,17115,Macon
+1744524,Long Grove,Long Grove,IL,Illinois,village,TRUE,17097,Lake
+1744550,Long Lake,Long Lake,IL,Illinois,cdp,FALSE,17097,Lake
+1744576,Long Point,Long Point,IL,Illinois,village,TRUE,17105,Livingston
+1744602,Longview,Longview,IL,Illinois,village,TRUE,17019,Champaign
+1744719,Loraine,Loraine,IL,Illinois,village,TRUE,17001,Adams
+1744784,Lorenzo,Lorenzo,IL,Illinois,cdp,FALSE,17197,Will
+1744823,Lostant,Lostant,IL,Illinois,village,TRUE,17099,LaSalle
+1744836,Lost Nation,Lost Nation,IL,Illinois,cdp,FALSE,17141,Ogle
+1744927,Louisville,Louisville,IL,Illinois,village,TRUE,17025,Clay
+1745031,Loves Park,Loves Park,IL,Illinois,city,TRUE,17201,Winnebago
+1745044,Lovington,Lovington,IL,Illinois,village,TRUE,17139,Moultrie
+1745109,Lowpoint,Lowpoint,IL,Illinois,cdp,FALSE,17203,Woodford
+1745174,Ludlow,Ludlow,IL,Illinois,village,TRUE,17019,Champaign
+1745278,Lyndon,Lyndon,IL,Illinois,village,TRUE,17195,Whiteside
+1745343,Lynn Center,Lynn Center,IL,Illinois,cdp,FALSE,17073,Henry
+1745369,Lynnville,Lynnville,IL,Illinois,village,TRUE,17137,Morgan
+1745421,Lynwood,Lynwood,IL,Illinois,village,TRUE,17031,Cook
+1745434,Lyons,Lyons,IL,Illinois,village,TRUE,17031,Cook
+1745525,McClure,McClure,IL,Illinois,village,TRUE,17003,Alexander
+1745564,McCook,McCook,IL,Illinois,village,TRUE,17031,Cook
+1745616,McCullom Lake,McCullom Lake,IL,Illinois,village,TRUE,17111,McHenry
+1745642,Macedonia,Macedonia,IL,Illinois,village,TRUE,17065,Hamilton
+1745694,McHenry,McHenry,IL,Illinois,city,TRUE,17111,McHenry
+1745726,Machesney Park,Machesney Park,IL,Illinois,village,TRUE,17201,Winnebago
+1745785,Mackinaw,Mackinaw,IL,Illinois,village,TRUE,17179,Tazewell
+1745811,McLean,McLean,IL,Illinois,village,TRUE,17113,McLean
+1745824,McLeansboro,McLeansboro,IL,Illinois,city,TRUE,17065,Hamilton
+1745850,McNabb,McNabb,IL,Illinois,village,TRUE,17155,Putnam
+1745889,Macomb,Macomb,IL,Illinois,city,TRUE,17109,McDonough
+1745941,Macon,Macon,IL,Illinois,city,TRUE,17115,Macon
+1745993,Madison,Madison,IL,Illinois,city,TRUE,17119,Madison
+1746058,Maeystown,Maeystown,IL,Illinois,village,TRUE,17133,Monroe
+1746110,Magnolia,Magnolia,IL,Illinois,village,TRUE,17155,Putnam
+1746136,Mahomet,Mahomet,IL,Illinois,village,TRUE,17019,Champaign
+1746214,Makanda,Makanda,IL,Illinois,village,TRUE,17077,Jackson
+1746240,Malden,Malden,IL,Illinois,village,TRUE,17011,Bureau
+1746279,Malta,Malta,IL,Illinois,village,TRUE,17037,DeKalb
+1746331,Manchester,Manchester,IL,Illinois,village,TRUE,17171,Scott
+1746357,Manhattan,Manhattan,IL,Illinois,village,TRUE,17197,Will
+1746383,Manito,Manito,IL,Illinois,village,TRUE,17125,Mason
+1746422,Manlius,Manlius,IL,Illinois,village,TRUE,17011,Bureau
+1746487,Mansfield,Mansfield,IL,Illinois,village,TRUE,17147,Piatt
+1746500,Manteno,Manteno,IL,Illinois,village,TRUE,17091,Kankakee
+1746604,Maple Park,Maple Park,IL,Illinois,village,TRUE,17037,DeKalb
+1746643,Mapleton,Mapleton,IL,Illinois,village,TRUE,17143,Peoria
+1746695,Maquon,Maquon,IL,Illinois,village,TRUE,17095,Knox
+1746734,Marcelline,Marcelline,IL,Illinois,cdp,FALSE,17001,Adams
+1746786,Marengo,Marengo,IL,Illinois,city,TRUE,17111,McHenry
+1746825,Marietta,Marietta,IL,Illinois,village,TRUE,17057,Fulton
+1746864,Marine,Marine,IL,Illinois,village,TRUE,17119,Madison
+1746916,Marion,Marion,IL,Illinois,city,TRUE,17199,Williamson
+1746955,Marissa,Marissa,IL,Illinois,village,TRUE,17163,St. Clair
+1746981,Mark,Mark,IL,Illinois,village,TRUE,17155,Putnam
+1747007,Markham,Markham,IL,Illinois,city,TRUE,17031,Cook
+1747046,Marley,Marley,IL,Illinois,cdp,FALSE,17197,Will
+1747072,Maroa,Maroa,IL,Illinois,city,TRUE,17115,Macon
+1747111,Marquette Heights,Marquette Heights,IL,Illinois,city,TRUE,17179,Tazewell
+1747150,Marseilles,Marseilles,IL,Illinois,city,TRUE,17099,LaSalle
+1747163,Marshall,Marshall,IL,Illinois,city,TRUE,17023,Clark
+1747254,Martinsville,Martinsville,IL,Illinois,city,TRUE,17023,Clark
+1747280,Martinton,Martinton,IL,Illinois,village,TRUE,17075,Iroquois
+1747397,Maryville,Maryville,IL,Illinois,village,TRUE,17119,Madison
+1747423,Mascoutah,Mascoutah,IL,Illinois,city,TRUE,17163,St. Clair
+1747449,Mason,Mason,IL,Illinois,town,TRUE,17049,Effingham
+1747475,Mason City,Mason City,IL,Illinois,city,TRUE,17125,Mason
+1747527,Matherville,Matherville,IL,Illinois,village,TRUE,17131,Mercer
+1747540,Matteson,Matteson,IL,Illinois,village,TRUE,17031,Cook
+1747553,Mattoon,Mattoon,IL,Illinois,city,TRUE,17029,Coles
+1747592,Maunie,Maunie,IL,Illinois,village,TRUE,17193,White
+1747774,Maywood,Maywood,IL,Illinois,village,TRUE,17031,Cook
+1747787,Mazon,Mazon,IL,Illinois,village,TRUE,17063,Grundy
+1748021,Mechanicsburg,Mechanicsburg,IL,Illinois,village,TRUE,17167,Sangamon
+1748073,Media,Media,IL,Illinois,village,TRUE,17071,Henderson
+1748138,Medora,Medora,IL,Illinois,village,TRUE,17117,Macoupin
+1748242,Melrose Park,Melrose Park,IL,Illinois,village,TRUE,17031,Cook
+1748268,Melvin,Melvin,IL,Illinois,village,TRUE,17053,Ford
+1748307,Mendon,Mendon,IL,Illinois,village,TRUE,17001,Adams
+1748333,Mendota,Mendota,IL,Illinois,city,TRUE,17099,LaSalle
+1748359,Menominee,Menominee,IL,Illinois,village,TRUE,17085,Jo Daviess
+1748424,Meredosia,Meredosia,IL,Illinois,village,TRUE,17137,Morgan
+1748554,Merrionette Park,Merrionette Park,IL,Illinois,village,TRUE,17031,Cook
+1748567,Merritt,Merritt,IL,Illinois,cdp,FALSE,17171,Scott
+1748606,Metamora,Metamora,IL,Illinois,village,TRUE,17203,Woodford
+1748632,Metcalf,Metcalf,IL,Illinois,village,TRUE,17045,Edgar
+1748645,Metropolis,Metropolis,IL,Illinois,city,TRUE,17127,Massac
+1748671,Mettawa,Mettawa,IL,Illinois,village,TRUE,17097,Lake
+1748684,Meyer,Meyer,IL,Illinois,cdp,FALSE,17001,Adams
+1748853,Middletown,Middletown,IL,Illinois,village,TRUE,17107,Logan
+1748892,Midlothian,Midlothian,IL,Illinois,village,TRUE,17031,Cook
+1749009,Milan,Milan,IL,Illinois,village,TRUE,17161,Rock Island
+1749048,Milford,Milford,IL,Illinois,village,TRUE,17075,Iroquois
+1749100,Millbrook,Millbrook,IL,Illinois,village,TRUE,17093,Kendall
+1749178,Mill Creek,Mill Creek,IL,Illinois,village,TRUE,17181,Union
+1749191,Milledgeville,Milledgeville,IL,Illinois,village,TRUE,17015,Carroll
+1749243,Millersburg,Millersburg,IL,Illinois,cdp,FALSE,17131,Mercer
+1749308,Millington,Millington,IL,Illinois,village,TRUE,17099,LaSalle
+1749347,Mill Shoals,Mill Shoals,IL,Illinois,village,TRUE,17193,White
+1749386,Millstadt,Millstadt,IL,Illinois,village,TRUE,17163,St. Clair
+1749477,Milton,Milton,IL,Illinois,village,TRUE,17149,Pike
+1749516,Mineral,Mineral,IL,Illinois,village,TRUE,17011,Bureau
+1749555,Minier,Minier,IL,Illinois,village,TRUE,17179,Tazewell
+1749568,Minonk,Minonk,IL,Illinois,city,TRUE,17203,Woodford
+1749607,Minooka,Minooka,IL,Illinois,village,TRUE,17063,Grundy
+1749698,Mitchell,Mitchell,IL,Illinois,cdp,FALSE,17119,Madison
+1749802,Modesto,Modesto,IL,Illinois,village,TRUE,17117,Macoupin
+1749854,Mokena,Mokena,IL,Illinois,village,TRUE,17197,Will
+1749867,Moline,Moline,IL,Illinois,city,TRUE,17161,Rock Island
+1749893,Momence,Momence,IL,Illinois,city,TRUE,17091,Kankakee
+1749945,Monee,Monee,IL,Illinois,village,TRUE,17197,Will
+1750010,Monmouth,Monmouth,IL,Illinois,city,TRUE,17187,Warren
+1750062,Monroe Center,Monroe Center,IL,Illinois,village,TRUE,17141,Ogle
+1750218,Montgomery,Montgomery,IL,Illinois,village,TRUE,17093,Kendall
+1750244,Monticello,Monticello,IL,Illinois,city,TRUE,17147,Piatt
+1750283,Montrose,Montrose,IL,Illinois,village,TRUE,17049,Effingham
+1750452,Moro,Moro,IL,Illinois,cdp,FALSE,17119,Madison
+1750491,Morris,Morris,IL,Illinois,city,TRUE,17063,Grundy
+1750530,Morrison,Morrison,IL,Illinois,city,TRUE,17195,Whiteside
+1750543,Morrisonville,Morrisonville,IL,Illinois,village,TRUE,17021,Christian
+1750621,Morton,Morton,IL,Illinois,village,TRUE,17179,Tazewell
+1750647,Morton Grove,Morton Grove,IL,Illinois,village,TRUE,17031,Cook
+1750699,Mossville,Mossville,IL,Illinois,cdp,FALSE,17143,Peoria
+1750751,Mound City,Mound City,IL,Illinois,city,TRUE,17153,Pulaski
+1750777,Mounds,Mounds,IL,Illinois,city,TRUE,17153,Pulaski
+1750790,Mound Station,Mound Station,IL,Illinois,village,TRUE,17009,Brown
+1750829,Mount Auburn,Mount Auburn,IL,Illinois,village,TRUE,17021,Christian
+1750868,Mount Carmel,Mount Carmel,IL,Illinois,city,TRUE,17185,Wabash
+1750881,Mount Carroll,Mount Carroll,IL,Illinois,city,TRUE,17015,Carroll
+1750920,Mount Clare,Mount Clare,IL,Illinois,village,TRUE,17117,Macoupin
+1750933,Mount Erie,Mount Erie,IL,Illinois,village,TRUE,17191,Wayne
+1750998,Mount Morris,Mount Morris,IL,Illinois,village,TRUE,17141,Ogle
+1751024,Mount Olive,Mount Olive,IL,Illinois,city,TRUE,17117,Macoupin
+1751089,Mount Prospect,Mount Prospect,IL,Illinois,village,TRUE,17031,Cook
+1751128,Mount Pulaski,Mount Pulaski,IL,Illinois,city,TRUE,17107,Logan
+1751154,Mount Sterling,Mount Sterling,IL,Illinois,city,TRUE,17009,Brown
+1751180,Mount Vernon,Mount Vernon,IL,Illinois,city,TRUE,17081,Jefferson
+1751206,Mount Zion,Mount Zion,IL,Illinois,village,TRUE,17115,Macon
+1751232,Moweaqua,Moweaqua,IL,Illinois,village,TRUE,17173,Shelby
+1751271,Muddy,Muddy,IL,Illinois,village,TRUE,17165,Saline
+1751284,Mulberry Grove,Mulberry Grove,IL,Illinois,village,TRUE,17005,Bond
+1751310,Mulkeytown,Mulkeytown,IL,Illinois,cdp,FALSE,17055,Franklin
+1751336,Muncie,Muncie,IL,Illinois,village,TRUE,17183,Vermilion
+1751349,Mundelein,Mundelein,IL,Illinois,village,TRUE,17097,Lake
+1751453,Murphysboro,Murphysboro,IL,Illinois,city,TRUE,17077,Jackson
+1751479,Murrayville,Murrayville,IL,Illinois,village,TRUE,17137,Morgan
+1751544,Nachusa,Nachusa,IL,Illinois,cdp,FALSE,17103,Lee
+1751622,Naperville,Naperville,IL,Illinois,city,TRUE,17043,DuPage
+1751648,Naplate,Naplate,IL,Illinois,village,TRUE,17099,LaSalle
+1751661,Naples,Naples,IL,Illinois,town,TRUE,17171,Scott
+1751700,Nashville,Nashville,IL,Illinois,city,TRUE,17189,Washington
+1751726,Nason,Nason,IL,Illinois,city,TRUE,17081,Jefferson
+1751791,Nauvoo,Nauvoo,IL,Illinois,city,TRUE,17067,Hancock
+1751882,Nebo,Nebo,IL,Illinois,village,TRUE,17149,Pike
+1751934,Nekoma,Nekoma,IL,Illinois,cdp,FALSE,17073,Henry
+1751947,Nelson,Nelson,IL,Illinois,village,TRUE,17103,Lee
+1751986,Neoga,Neoga,IL,Illinois,city,TRUE,17035,Cumberland
+1751999,Neponset,Neponset,IL,Illinois,village,TRUE,17011,Bureau
+1752103,Newark,Newark,IL,Illinois,village,TRUE,17093,Kendall
+1752116,New Athens,New Athens,IL,Illinois,village,TRUE,17163,St. Clair
+1752142,New Baden,New Baden,IL,Illinois,village,TRUE,17163,St. Clair
+1752155,New Bedford,New Bedford,IL,Illinois,village,TRUE,17011,Bureau
+1752168,New Berlin,New Berlin,IL,Illinois,village,TRUE,17167,Sangamon
+1752220,New Boston,New Boston,IL,Illinois,city,TRUE,17131,Mercer
+1752285,New Burnside,New Burnside,IL,Illinois,village,TRUE,17087,Johnson
+1752311,New Canton,New Canton,IL,Illinois,town,TRUE,17149,Pike
+1752415,New Douglas,New Douglas,IL,Illinois,village,TRUE,17119,Madison
+1752467,New Grand Chain,New Grand Chain,IL,Illinois,village,TRUE,17153,Pulaski
+1752506,New Haven,New Haven,IL,Illinois,village,TRUE,17059,Gallatin
+1752545,New Holland,New Holland,IL,Illinois,village,TRUE,17107,Logan
+1752584,New Lenox,New Lenox,IL,Illinois,village,TRUE,17197,Will
+1752623,Newman,Newman,IL,Illinois,city,TRUE,17041,Douglas
+1752701,New Milford,New Milford,IL,Illinois,village,TRUE,17201,Winnebago
+1752714,New Minden,New Minden,IL,Illinois,village,TRUE,17189,Washington
+1752805,New Salem,New Salem,IL,Illinois,village,TRUE,17149,Pike
+1752844,Newton,Newton,IL,Illinois,city,TRUE,17079,Jasper
+1752961,Niantic,Niantic,IL,Illinois,village,TRUE,17115,Macon
+1753000,Niles,Niles,IL,Illinois,village,TRUE,17031,Cook
+1753039,Nilwood,Nilwood,IL,Illinois,town,TRUE,17117,Macoupin
+1753078,Niota,Niota,IL,Illinois,cdp,FALSE,17067,Hancock
+1753143,Noble,Noble,IL,Illinois,village,TRUE,17159,Richland
+1753169,Nokomis,Nokomis,IL,Illinois,city,TRUE,17135,Montgomery
+1753195,Nora,Nora,IL,Illinois,village,TRUE,17085,Jo Daviess
+1753234,Normal,Normal,IL,Illinois,town,TRUE,17113,McLean
+1753377,Norridge,Norridge,IL,Illinois,village,TRUE,17031,Cook
+1753390,Norris,Norris,IL,Illinois,village,TRUE,17057,Fulton
+1753403,Norris City,Norris City,IL,Illinois,village,TRUE,17193,White
+1753442,North Aurora,North Aurora,IL,Illinois,village,TRUE,17089,Kane
+1753455,North Barrington,North Barrington,IL,Illinois,village,TRUE,17097,Lake
+1753481,Northbrook,Northbrook,IL,Illinois,village,TRUE,17031,Cook
+1753559,North Chicago,North Chicago,IL,Illinois,city,TRUE,17097,Lake
+1753585,North City,North City,IL,Illinois,village,TRUE,17055,Franklin
+1753663,Northfield,Northfield,IL,Illinois,village,TRUE,17031,Cook
+1753793,North Henderson,North Henderson,IL,Illinois,village,TRUE,17131,Mercer
+1753871,Northlake,Northlake,IL,Illinois,city,TRUE,17031,Cook
+1754092,North Pekin,North Pekin,IL,Illinois,village,TRUE,17179,Tazewell
+1754144,North Riverside,North Riverside,IL,Illinois,village,TRUE,17031,Cook
+1754222,North Utica,North Utica,IL,Illinois,village,TRUE,17099,LaSalle
+1754404,Norwood,Norwood,IL,Illinois,village,TRUE,17143,Peoria
+1754534,Oak Brook,Oak Brook,IL,Illinois,village,TRUE,17043,DuPage
+1754560,Oakbrook Terrace,Oakbrook Terrace,IL,Illinois,city,TRUE,17043,DuPage
+1754586,Oakdale,Oakdale,IL,Illinois,village,TRUE,17189,Washington
+1754625,Oakford,Oakford,IL,Illinois,village,TRUE,17129,Menard
+1754638,Oak Forest,Oak Forest,IL,Illinois,city,TRUE,17031,Cook
+1754703,Oak Grove,Oak Grove,IL,Illinois,village,TRUE,17161,Rock Island
+1754781,Oakland,Oakland,IL,Illinois,city,TRUE,17029,Coles
+1754820,Oak Lawn,Oak Lawn,IL,Illinois,village,TRUE,17031,Cook
+1754885,Oak Park,Oak Park,IL,Illinois,village,TRUE,17031,Cook
+1754924,Oak Run,Oak Run,IL,Illinois,cdp,FALSE,17095,Knox
+1755002,Oakwood,Oakwood,IL,Illinois,village,TRUE,17183,Vermilion
+1755041,Oakwood Hills,Oakwood Hills,IL,Illinois,village,TRUE,17111,McHenry
+1755106,Oblong,Oblong,IL,Illinois,village,TRUE,17033,Crawford
+1755132,Oconee,Oconee,IL,Illinois,village,TRUE,17173,Shelby
+1755171,Odell,Odell,IL,Illinois,village,TRUE,17105,Livingston
+1755210,Odin,Odin,IL,Illinois,village,TRUE,17121,Marion
+1755249,O'Fallon,O'Fallon,IL,Illinois,city,TRUE,17163,St. Clair
+1755275,Ogden,Ogden,IL,Illinois,village,TRUE,17019,Champaign
+1755353,Oglesby,Oglesby,IL,Illinois,city,TRUE,17099,LaSalle
+1755379,Ohio,Ohio,IL,Illinois,village,TRUE,17011,Bureau
+1755418,Ohlman,Ohlman,IL,Illinois,village,TRUE,17135,Montgomery
+1755470,Okawville,Okawville,IL,Illinois,village,TRUE,17189,Washington
+1755639,Old Mill Creek,Old Mill Creek,IL,Illinois,village,TRUE,17097,Lake
+1755717,Old Ripley,Old Ripley,IL,Illinois,village,TRUE,17005,Bond
+1755756,Old Shawneetown,Old Shawneetown,IL,Illinois,village,TRUE,17059,Gallatin
+1755847,Olive Branch,Olive Branch,IL,Illinois,cdp,FALSE,17003,Alexander
+1755886,Olivet,Olivet,IL,Illinois,cdp,FALSE,17183,Vermilion
+1755899,Olmsted,Olmsted,IL,Illinois,village,TRUE,17153,Pulaski
+1755912,Olney,Olney,IL,Illinois,city,TRUE,17159,Richland
+1755938,Olympia Fields,Olympia Fields,IL,Illinois,village,TRUE,17031,Cook
+1756003,Omaha,Omaha,IL,Illinois,village,TRUE,17059,Gallatin
+1756081,Onarga,Onarga,IL,Illinois,village,TRUE,17075,Iroquois
+1756159,Oneida,Oneida,IL,Illinois,city,TRUE,17095,Knox
+1756198,Opdyke,Opdyke,IL,Illinois,cdp,FALSE,17081,Jefferson
+1756211,Ophiem,Ophiem,IL,Illinois,cdp,FALSE,17073,Henry
+1756237,Oquawka,Oquawka,IL,Illinois,village,TRUE,17071,Henderson
+1756341,Orangeville,Orangeville,IL,Illinois,village,TRUE,17177,Stephenson
+1756471,Oreana,Oreana,IL,Illinois,village,TRUE,17115,Macon
+1756484,Oregon,Oregon,IL,Illinois,city,TRUE,17141,Ogle
+1756536,Orient,Orient,IL,Illinois,city,TRUE,17055,Franklin
+1756601,Orion,Orion,IL,Illinois,village,TRUE,17073,Henry
+1756627,Orland Hills,Orland Hills,IL,Illinois,village,TRUE,17031,Cook
+1756640,Orland Park,Orland Park,IL,Illinois,village,TRUE,17031,Cook
+1756796,Osco,Osco,IL,Illinois,cdp,FALSE,17073,Henry
+1756887,Oswego,Oswego,IL,Illinois,village,TRUE,17093,Kendall
+1756926,Ottawa,Ottawa,IL,Illinois,city,TRUE,17099,LaSalle
+1756978,Otterville,Otterville,IL,Illinois,town,TRUE,17083,Jersey
+1757043,Owaneco,Owaneco,IL,Illinois,village,TRUE,17021,Christian
+1757121,Oxville,Oxville,IL,Illinois,cdp,FALSE,17171,Scott
+1757160,Paderborn,Paderborn,IL,Illinois,cdp,FALSE,17163,St. Clair
+1757225,Palatine,Palatine,IL,Illinois,village,TRUE,17031,Cook
+1757277,Palestine,Palestine,IL,Illinois,village,TRUE,17033,Crawford
+1757303,Palmer,Palmer,IL,Illinois,village,TRUE,17021,Christian
+1757329,Palmyra,Palmyra,IL,Illinois,village,TRUE,17117,Macoupin
+1757342,Paloma,Paloma,IL,Illinois,cdp,FALSE,17001,Adams
+1757381,Palos Heights,Palos Heights,IL,Illinois,city,TRUE,17031,Cook
+1757394,Palos Hills,Palos Hills,IL,Illinois,city,TRUE,17031,Cook
+1757407,Palos Park,Palos Park,IL,Illinois,village,TRUE,17031,Cook
+1757472,Pana,Pana,IL,Illinois,city,TRUE,17021,Christian
+1757498,Panama,Panama,IL,Illinois,village,TRUE,17135,Montgomery
+1757524,Panola,Panola,IL,Illinois,village,TRUE,17203,Woodford
+1757576,Papineau,Papineau,IL,Illinois,village,TRUE,17075,Iroquois
+1757628,Paris,Paris,IL,Illinois,city,TRUE,17045,Edgar
+1757654,Park City,Park City,IL,Illinois,city,TRUE,17097,Lake
+1757693,Parkersburg,Parkersburg,IL,Illinois,village,TRUE,17159,Richland
+1757732,Park Forest,Park Forest,IL,Illinois,village,TRUE,17031,Cook
+1757875,Park Ridge,Park Ridge,IL,Illinois,city,TRUE,17031,Cook
+1758057,Patoka,Patoka,IL,Illinois,village,TRUE,17121,Marion
+1758174,Pawnee,Pawnee,IL,Illinois,village,TRUE,17167,Sangamon
+1758226,Paw Paw,Paw Paw,IL,Illinois,village,TRUE,17103,Lee
+1758239,Paxton,Paxton,IL,Illinois,city,TRUE,17053,Ford
+1758265,Payson,Payson,IL,Illinois,village,TRUE,17001,Adams
+1758343,Pearl,Pearl,IL,Illinois,village,TRUE,17149,Pike
+1758369,Pearl City,Pearl City,IL,Illinois,village,TRUE,17177,Stephenson
+1758408,Pecatonica,Pecatonica,IL,Illinois,village,TRUE,17201,Winnebago
+1758447,Pekin,Pekin,IL,Illinois,city,TRUE,17179,Tazewell
+1758577,Penfield,Penfield,IL,Illinois,cdp,FALSE,17019,Champaign
+1759000,Peoria,Peoria,IL,Illinois,city,TRUE,17143,Peoria
+1759026,Peoria Heights,Peoria Heights,IL,Illinois,village,TRUE,17143,Peoria
+1759052,Peotone,Peotone,IL,Illinois,village,TRUE,17197,Will
+1759104,Percy,Percy,IL,Illinois,village,TRUE,17157,Randolph
+1759156,Perry,Perry,IL,Illinois,village,TRUE,17149,Pike
+1759234,Peru,Peru,IL,Illinois,city,TRUE,17099,LaSalle
+1759273,Pesotum,Pesotum,IL,Illinois,village,TRUE,17019,Champaign
+1759312,Petersburg,Petersburg,IL,Illinois,city,TRUE,17129,Menard
+1759520,Phillipstown,Phillipstown,IL,Illinois,village,TRUE,17193,White
+1759533,Philo,Philo,IL,Illinois,village,TRUE,17019,Champaign
+1759572,Phoenix,Phoenix,IL,Illinois,village,TRUE,17031,Cook
+1759709,Pierron,Pierron,IL,Illinois,village,TRUE,17005,Bond
+1759884,Pinckneyville,Pinckneyville,IL,Illinois,city,TRUE,17145,Perry
+1759988,Pingree Grove,Pingree Grove,IL,Illinois,village,TRUE,17089,Kane
+1760079,Piper City,Piper City,IL,Illinois,village,TRUE,17053,Ford
+1760144,Pistakee Highlands,Pistakee Highlands,IL,Illinois,cdp,FALSE,17111,McHenry
+1760209,Pittsburg,Pittsburg,IL,Illinois,village,TRUE,17199,Williamson
+1760222,Pittsfield,Pittsfield,IL,Illinois,city,TRUE,17149,Pike
+1760287,Plainfield,Plainfield,IL,Illinois,village,TRUE,17197,Will
+1760339,Plainville,Plainville,IL,Illinois,village,TRUE,17001,Adams
+1760352,Plano,Plano,IL,Illinois,city,TRUE,17093,Kendall
+1760391,Plattville,Plattville,IL,Illinois,village,TRUE,17093,Kendall
+1760534,Pleasant Hill,Pleasant Hill,IL,Illinois,village,TRUE,17149,Pike
+1760599,Pleasant Plains,Pleasant Plains,IL,Illinois,village,TRUE,17167,Sangamon
+1760826,Plum Valley,Plum Valley,IL,Illinois,cdp,FALSE,17197,Will
+1760833,Plymouth,Plymouth,IL,Illinois,village,TRUE,17067,Hancock
+1760872,Pocahontas,Pocahontas,IL,Illinois,village,TRUE,17005,Bond
+1760937,Polo,Polo,IL,Illinois,city,TRUE,17141,Ogle
+1761015,Pontiac,Pontiac,IL,Illinois,city,TRUE,17105,Livingston
+1761067,Pontoon Beach,Pontoon Beach,IL,Illinois,village,TRUE,17119,Madison
+1761080,Pontoosuc,Pontoosuc,IL,Illinois,village,TRUE,17067,Hancock
+1761145,Poplar Grove,Poplar Grove,IL,Illinois,village,TRUE,17007,Boone
+1761216,Port Barrington,Port Barrington,IL,Illinois,village,TRUE,17097,Lake
+1761223,Port Byron,Port Byron,IL,Illinois,village,TRUE,17161,Rock Island
+1761314,Posen,Posen,IL,Illinois,village,TRUE,17031,Cook
+1761366,Potomac,Potomac,IL,Illinois,village,TRUE,17183,Vermilion
+1761548,Prairie City,Prairie City,IL,Illinois,village,TRUE,17109,McDonough
+1761639,Prairie du Rocher,Prairie du Rocher,IL,Illinois,village,TRUE,17157,Randolph
+1761678,Prairie Grove,Prairie Grove,IL,Illinois,village,TRUE,17111,McHenry
+1761743,Prairietown,Prairietown,IL,Illinois,cdp,FALSE,17119,Madison
+1761782,Preemption,Preemption,IL,Illinois,cdp,FALSE,17131,Mercer
+1761821,Prestbury,Prestbury,IL,Illinois,cdp,FALSE,17089,Kane
+1761860,Preston Heights,Preston Heights,IL,Illinois,cdp,FALSE,17197,Will
+1761899,Princeton,Princeton,IL,Illinois,city,TRUE,17011,Bureau
+1761925,Princeville,Princeville,IL,Illinois,village,TRUE,17143,Peoria
+1761977,Prophetstown,Prophetstown,IL,Illinois,city,TRUE,17195,Whiteside
+1762016,Prospect Heights,Prospect Heights,IL,Illinois,city,TRUE,17031,Cook
+1762211,Pulaski,Pulaski,IL,Illinois,village,TRUE,17153,Pulaski
+1762367,Quincy,Quincy,IL,Illinois,city,TRUE,17001,Adams
+1762523,Radom,Radom,IL,Illinois,village,TRUE,17189,Washington
+1762588,Raleigh,Raleigh,IL,Illinois,village,TRUE,17165,Saline
+1762627,Ramsey,Ramsey,IL,Illinois,village,TRUE,17051,Fayette
+1762744,Rankin,Rankin,IL,Illinois,village,TRUE,17183,Vermilion
+1762757,Ransom,Ransom,IL,Illinois,village,TRUE,17099,LaSalle
+1762783,Rantoul,Rantoul,IL,Illinois,village,TRUE,17019,Champaign
+1762822,Rapids City,Rapids City,IL,Illinois,village,TRUE,17161,Rock Island
+1762848,Raritan,Raritan,IL,Illinois,village,TRUE,17071,Henderson
+1762965,Raymond,Raymond,IL,Illinois,village,TRUE,17135,Montgomery
+1763043,Red Bud,Red Bud,IL,Illinois,city,TRUE,17157,Randolph
+1763056,Reddick,Reddick,IL,Illinois,village,TRUE,17091,Kankakee
+1763069,Redmon,Redmon,IL,Illinois,village,TRUE,17045,Edgar
+1763355,Rentchler,Rentchler,IL,Illinois,cdp,FALSE,17163,St. Clair
+1763382,Rest Haven,Rest Haven,IL,Illinois,cdp,FALSE,17197,Will
+1763420,Reynolds,Reynolds,IL,Illinois,village,TRUE,17161,Rock Island
+1763537,Richfield,Richfield,IL,Illinois,cdp,FALSE,17001,Adams
+1763641,Richmond,Richmond,IL,Illinois,village,TRUE,17111,McHenry
+1763706,Richton Park,Richton Park,IL,Illinois,village,TRUE,17031,Cook
+1763719,Richview,Richview,IL,Illinois,village,TRUE,17189,Washington
+1763862,Ridge Farm,Ridge Farm,IL,Illinois,village,TRUE,17183,Vermilion
+1763875,Ridgefield,Ridgefield,IL,Illinois,cdp,FALSE,17111,McHenry
+1764005,Ridgewood,Ridgewood,IL,Illinois,cdp,FALSE,17197,Will
+1764018,Ridgway,Ridgway,IL,Illinois,village,TRUE,17059,Gallatin
+1764044,Ridott,Ridott,IL,Illinois,village,TRUE,17177,Stephenson
+1764083,Riggston,Riggston,IL,Illinois,cdp,FALSE,17171,Scott
+1764094,Riley,Riley,IL,Illinois,cdp,FALSE,17111,McHenry
+1764135,Ringwood,Ringwood,IL,Illinois,village,TRUE,17111,McHenry
+1764148,Rio,Rio,IL,Illinois,village,TRUE,17095,Knox
+1764174,Ripley,Ripley,IL,Illinois,village,TRUE,17009,Brown
+1764239,Ritchie,Ritchie,IL,Illinois,cdp,FALSE,17197,Will
+1764278,Riverdale,Riverdale,IL,Illinois,village,TRUE,17031,Cook
+1764304,River Forest,River Forest,IL,Illinois,village,TRUE,17031,Cook
+1764343,River Grove,River Grove,IL,Illinois,village,TRUE,17031,Cook
+1764421,Riverside,Riverside,IL,Illinois,village,TRUE,17031,Cook
+1764486,Riverton,Riverton,IL,Illinois,village,TRUE,17167,Sangamon
+1764538,Riverwoods,Riverwoods,IL,Illinois,village,TRUE,17097,Lake
+1764590,Roanoke,Roanoke,IL,Illinois,village,TRUE,17203,Woodford
+1764616,Robbins,Robbins,IL,Illinois,village,TRUE,17031,Cook
+1764655,Roberts,Roberts,IL,Illinois,village,TRUE,17053,Ford
+1764707,Robinson,Robinson,IL,Illinois,city,TRUE,17033,Crawford
+1764746,Rochelle,Rochelle,IL,Illinois,city,TRUE,17141,Ogle
+1764759,Rochester,Rochester,IL,Illinois,village,TRUE,17167,Sangamon
+1764811,Rockbridge,Rockbridge,IL,Illinois,village,TRUE,17061,Greene
+1764837,Rock City,Rock City,IL,Illinois,village,TRUE,17177,Stephenson
+1764902,Rockdale,Rockdale,IL,Illinois,village,TRUE,17197,Will
+1764928,Rock Falls,Rock Falls,IL,Illinois,city,TRUE,17195,Whiteside
+1765000,Rockford,Rockford,IL,Illinois,city,TRUE,17201,Winnebago
+1765078,Rock Island,Rock Island,IL,Illinois,city,TRUE,17161,Rock Island
+1765104,Rock Island Arsenal,Rock Island Arsenal,IL,Illinois,cdp,FALSE,17161,Rock Island
+1765130,Rockport,Rockport,IL,Illinois,cdp,FALSE,17149,Pike
+1765156,Rockton,Rockton,IL,Illinois,village,TRUE,17201,Winnebago
+1765221,Rockwood,Rockwood,IL,Illinois,village,TRUE,17157,Randolph
+1765338,Rolling Meadows,Rolling Meadows,IL,Illinois,city,TRUE,17031,Cook
+1765403,Rome,Rome,IL,Illinois,cdp,FALSE,17143,Peoria
+1765442,Romeoville,Romeoville,IL,Illinois,village,TRUE,17197,Will
+1765481,Roodhouse,Roodhouse,IL,Illinois,city,TRUE,17061,Greene
+1765611,Roscoe,Roscoe,IL,Illinois,village,TRUE,17201,Winnebago
+1765754,Rose Hill,Rose Hill,IL,Illinois,village,TRUE,17079,Jasper
+1765806,Roselle,Roselle,IL,Illinois,village,TRUE,17043,DuPage
+1765819,Rosemont,Rosemont,IL,Illinois,village,TRUE,17031,Cook
+1765845,Roseville,Roseville,IL,Illinois,village,TRUE,17187,Warren
+1765884,Rosewood Heights,Rosewood Heights,IL,Illinois,cdp,FALSE,17119,Madison
+1765897,Rosiclare,Rosiclare,IL,Illinois,city,TRUE,17069,Hardin
+1765962,Rossville,Rossville,IL,Illinois,village,TRUE,17183,Vermilion
+1766027,Round Lake,Round Lake,IL,Illinois,village,TRUE,17097,Lake
+1766040,Round Lake Beach,Round Lake Beach,IL,Illinois,village,TRUE,17097,Lake
+1766053,Round Lake Heights,Round Lake Heights,IL,Illinois,village,TRUE,17097,Lake
+1766066,Round Lake Park,Round Lake Park,IL,Illinois,village,TRUE,17097,Lake
+1766131,Roxana,Roxana,IL,Illinois,village,TRUE,17119,Madison
+1766157,Royal,Royal,IL,Illinois,village,TRUE,17019,Champaign
+1766196,Royal Lakes,Royal Lakes,IL,Illinois,village,TRUE,17117,Macoupin
+1766209,Royalton,Royalton,IL,Illinois,village,TRUE,17055,Franklin
+1766287,Ruma,Ruma,IL,Illinois,village,TRUE,17157,Randolph
+1766339,Rushville,Rushville,IL,Illinois,city,TRUE,17169,Schuyler
+1766404,Russellville,Russellville,IL,Illinois,village,TRUE,17101,Lawrence
+1766443,Rutland,Rutland,IL,Illinois,village,TRUE,17099,LaSalle
+1766534,Sadorus,Sadorus,IL,Illinois,village,TRUE,17019,Champaign
+1766599,Sailor Springs,Sailor Springs,IL,Illinois,village,TRUE,17025,Clay
+1766638,St. Anne,St. Anne,IL,Illinois,village,TRUE,17091,Kankakee
+1766677,St. Augustine,St. Augustine,IL,Illinois,village,TRUE,17095,Knox
+1766703,St. Charles,St. Charles,IL,Illinois,city,TRUE,17089,Kane
+1766768,St. David,St. David,IL,Illinois,village,TRUE,17057,Fulton
+1766794,St. Elmo,St. Elmo,IL,Illinois,city,TRUE,17051,Fayette
+1766800,Ste. Marie,Ste. Marie,IL,Illinois,village,TRUE,17079,Jasper
+1766833,St. Francisville,St. Francisville,IL,Illinois,city,TRUE,17101,Lawrence
+1766859,St. Jacob,St. Jacob,IL,Illinois,village,TRUE,17119,Madison
+1766924,St. Johns,St. Johns,IL,Illinois,village,TRUE,17145,Perry
+1766950,St. Joseph,St. Joseph,IL,Illinois,village,TRUE,17019,Champaign
+1766989,St. Libory,St. Libory,IL,Illinois,village,TRUE,17163,St. Clair
+1767132,St. Peter,St. Peter,IL,Illinois,village,TRUE,17051,Fayette
+1767158,St. Rose,St. Rose,IL,Illinois,village,TRUE,17027,Clinton
+1767236,Salem,Salem,IL,Illinois,city,TRUE,17121,Marion
+1767372,Sammons Point,Sammons Point,IL,Illinois,village,TRUE,17091,Kankakee
+1767444,Sandoval,Sandoval,IL,Illinois,village,TRUE,17121,Marion
+1767548,Sandwich,Sandwich,IL,Illinois,city,TRUE,17037,DeKalb
+1767613,San Jose,San Jose,IL,Illinois,village,TRUE,17125,Mason
+1767756,Sauget,Sauget,IL,Illinois,village,TRUE,17163,St. Clair
+1767769,Sauk Village,Sauk Village,IL,Illinois,village,TRUE,17031,Cook
+1767795,Saunemin,Saunemin,IL,Illinois,village,TRUE,17105,Livingston
+1767821,Savanna,Savanna,IL,Illinois,city,TRUE,17015,Carroll
+1767860,Savoy,Savoy,IL,Illinois,village,TRUE,17019,Champaign
+1767873,Sawyerville,Sawyerville,IL,Illinois,village,TRUE,17117,Macoupin
+1767912,Saybrook,Saybrook,IL,Illinois,village,TRUE,17113,McLean
+1767925,Scales Mound,Scales Mound,IL,Illinois,village,TRUE,17085,Jo Daviess
+1768003,Schaumburg,Schaumburg,IL,Illinois,village,TRUE,17031,Cook
+1768081,Schiller Park,Schiller Park,IL,Illinois,village,TRUE,17031,Cook
+1768120,Schram City,Schram City,IL,Illinois,village,TRUE,17135,Montgomery
+1768198,Sciota,Sciota,IL,Illinois,village,TRUE,17109,McDonough
+1768328,Scott AFB,Scott AFB,IL,Illinois,cdp,FALSE,17163,St. Clair
+1768406,Scottville,Scottville,IL,Illinois,village,TRUE,17117,Macoupin
+1768458,Seaton,Seaton,IL,Illinois,village,TRUE,17131,Mercer
+1768471,Seatonville,Seatonville,IL,Illinois,village,TRUE,17011,Bureau
+1768510,Secor,Secor,IL,Illinois,village,TRUE,17203,Woodford
+1768640,Seneca,Seneca,IL,Illinois,village,TRUE,17063,Grundy
+1768679,Serena,Serena,IL,Illinois,cdp,FALSE,17099,LaSalle
+1768705,Sesser,Sesser,IL,Illinois,city,TRUE,17055,Franklin
+1768809,Seymour,Seymour,IL,Illinois,cdp,FALSE,17019,Champaign
+1768822,Shabbona,Shabbona,IL,Illinois,village,TRUE,17037,DeKalb
+1768991,Shannon,Shannon,IL,Illinois,village,TRUE,17015,Carroll
+1769082,Shawneetown,Shawneetown,IL,Illinois,city,TRUE,17059,Gallatin
+1769147,Sheffield,Sheffield,IL,Illinois,village,TRUE,17011,Bureau
+1769186,Shelbyville,Shelbyville,IL,Illinois,city,TRUE,17173,Shelby
+1769212,Sheldon,Sheldon,IL,Illinois,village,TRUE,17075,Iroquois
+1769277,Sheridan,Sheridan,IL,Illinois,village,TRUE,17099,LaSalle
+1769342,Sherman,Sherman,IL,Illinois,village,TRUE,17167,Sangamon
+1769368,Sherrard,Sherrard,IL,Illinois,village,TRUE,17131,Mercer
+1769524,Shiloh,Shiloh,IL,Illinois,village,TRUE,17163,St. Clair
+1769563,Shipman,Shipman,IL,Illinois,town,TRUE,17117,Macoupin
+1769628,Shirley,Shirley,IL,Illinois,cdp,FALSE,17113,McLean
+1769758,Shorewood,Shorewood,IL,Illinois,village,TRUE,17197,Will
+1769797,Shumway,Shumway,IL,Illinois,village,TRUE,17049,Effingham
+1769810,Sibley,Sibley,IL,Illinois,village,TRUE,17053,Ford
+1769836,Sidell,Sidell,IL,Illinois,village,TRUE,17183,Vermilion
+1769875,Sidney,Sidney,IL,Illinois,village,TRUE,17019,Champaign
+1769914,Sigel,Sigel,IL,Illinois,town,TRUE,17173,Shelby
+1769979,Silvis,Silvis,IL,Illinois,city,TRUE,17161,Rock Island
+1770005,Simpson,Simpson,IL,Illinois,village,TRUE,17087,Johnson
+1770031,Sims,Sims,IL,Illinois,village,TRUE,17191,Wayne
+1770122,Skokie,Skokie,IL,Illinois,village,TRUE,17031,Cook
+1770161,Sleepy Hollow,Sleepy Hollow,IL,Illinois,village,TRUE,17089,Kane
+1770213,Smithboro,Smithboro,IL,Illinois,village,TRUE,17005,Bond
+1770226,Smithfield,Smithfield,IL,Illinois,village,TRUE,17057,Fulton
+1770252,Smithton,Smithton,IL,Illinois,village,TRUE,17163,St. Clair
+1770278,Smithville,Smithville,IL,Illinois,cdp,FALSE,17143,Peoria
+1770356,Solon Mills,Solon Mills,IL,Illinois,cdp,FALSE,17111,McHenry
+1770460,Somonauk,Somonauk,IL,Illinois,village,TRUE,17037,DeKalb
+1770525,Sorento,Sorento,IL,Illinois,village,TRUE,17005,Bond
+1770564,South Barrington,South Barrington,IL,Illinois,village,TRUE,17031,Cook
+1770590,South Beloit,South Beloit,IL,Illinois,city,TRUE,17201,Winnebago
+1770629,South Chicago Heights,South Chicago Heights,IL,Illinois,village,TRUE,17031,Cook
+1770720,South Elgin,South Elgin,IL,Illinois,village,TRUE,17089,Kane
+1770759,Southern View,Southern View,IL,Illinois,village,TRUE,17167,Sangamon
+1770850,South Holland,South Holland,IL,Illinois,village,TRUE,17031,Cook
+1770889,South Jacksonville,South Jacksonville,IL,Illinois,village,TRUE,17137,Morgan
+1771175,South Pekin,South Pekin,IL,Illinois,village,TRUE,17179,Tazewell
+1771240,South Roxana,South Roxana,IL,Illinois,village,TRUE,17119,Madison
+1771370,South Wilmington,South Wilmington,IL,Illinois,village,TRUE,17063,Grundy
+1771422,Sparland,Sparland,IL,Illinois,village,TRUE,17123,Marshall
+1771448,Sparta,Sparta,IL,Illinois,city,TRUE,17157,Randolph
+1771474,Spaulding,Spaulding,IL,Illinois,village,TRUE,17167,Sangamon
+1771526,Spillertown,Spillertown,IL,Illinois,village,TRUE,17199,Williamson
+1771604,Spring Bay,Spring Bay,IL,Illinois,village,TRUE,17203,Woodford
+1771643,Springerton,Springerton,IL,Illinois,village,TRUE,17193,White
+1772000,Springfield,Springfield,IL,Illinois,city,TRUE,17167,Sangamon
+1772052,Spring Grove,Spring Grove,IL,Illinois,village,TRUE,17111,McHenry
+1772156,Spring Valley,Spring Valley,IL,Illinois,city,TRUE,17011,Bureau
+1772221,Standard,Standard,IL,Illinois,village,TRUE,17155,Putnam
+1772234,Standard City,Standard City,IL,Illinois,village,TRUE,17117,Macoupin
+1772260,Stanford,Stanford,IL,Illinois,village,TRUE,17113,McLean
+1772403,Staunton,Staunton,IL,Illinois,city,TRUE,17117,Macoupin
+1772468,Steeleville,Steeleville,IL,Illinois,village,TRUE,17157,Randolph
+1772520,Steger,Steger,IL,Illinois,village,TRUE,17031,Cook
+1772546,Sterling,Sterling,IL,Illinois,city,TRUE,17195,Whiteside
+1772624,Steward,Steward,IL,Illinois,village,TRUE,17103,Lee
+1772650,Stewardson,Stewardson,IL,Illinois,village,TRUE,17173,Shelby
+1772676,Stickney,Stickney,IL,Illinois,village,TRUE,17031,Cook
+1772702,Stillman Valley,Stillman Valley,IL,Illinois,village,TRUE,17141,Ogle
+1772780,Stockton,Stockton,IL,Illinois,village,TRUE,17085,Jo Daviess
+1772884,Stonefort,Stonefort,IL,Illinois,village,TRUE,17165,Saline
+1772923,Stone Park,Stone Park,IL,Illinois,village,TRUE,17031,Cook
+1772949,Stonington,Stonington,IL,Illinois,village,TRUE,17021,Christian
+1773027,Stoy,Stoy,IL,Illinois,village,TRUE,17033,Crawford
+1773040,Strasburg,Strasburg,IL,Illinois,village,TRUE,17173,Shelby
+1773131,Strawn,Strawn,IL,Illinois,village,TRUE,17105,Livingston
+1773157,Streamwood,Streamwood,IL,Illinois,village,TRUE,17031,Cook
+1773170,Streator,Streator,IL,Illinois,city,TRUE,17099,LaSalle
+1773261,Stronghurst,Stronghurst,IL,Illinois,village,TRUE,17071,Henderson
+1773287,Sublette,Sublette,IL,Illinois,village,TRUE,17103,Lee
+1773391,Sugar Grove,Sugar Grove,IL,Illinois,village,TRUE,17089,Kane
+1773495,Sullivan,Sullivan,IL,Illinois,city,TRUE,17139,Moultrie
+1773547,Summerfield,Summerfield,IL,Illinois,village,TRUE,17163,St. Clair
+1773638,Summit,Summit,IL,Illinois,village,TRUE,17031,Cook
+1773703,Sumner,Sumner,IL,Illinois,city,TRUE,17101,Lawrence
+1773872,Sunnyland,Sunnyland,IL,Illinois,cdp,FALSE,17197,Will
+1773943,Sun River Terrace,Sun River Terrace,IL,Illinois,village,TRUE,17091,Kankakee
+1774119,Swansea,Swansea,IL,Illinois,village,TRUE,17163,St. Clair
+1774145,Swedona,Swedona,IL,Illinois,cdp,FALSE,17131,Mercer
+1774223,Sycamore,Sycamore,IL,Illinois,city,TRUE,17037,DeKalb
+1774275,Symerton,Symerton,IL,Illinois,village,TRUE,17197,Will
+1774301,Table Grove,Table Grove,IL,Illinois,village,TRUE,17057,Fulton
+1774379,Tallula,Tallula,IL,Illinois,village,TRUE,17129,Menard
+1774444,Tamaroa,Tamaroa,IL,Illinois,village,TRUE,17145,Perry
+1774457,Tamms,Tamms,IL,Illinois,village,TRUE,17003,Alexander
+1774470,Tampico,Tampico,IL,Illinois,village,TRUE,17195,Whiteside
+1774548,Taylor Ridge,Taylor Ridge,IL,Illinois,cdp,FALSE,17161,Rock Island
+1774561,Taylor Springs,Taylor Springs,IL,Illinois,village,TRUE,17135,Montgomery
+1774574,Taylorville,Taylorville,IL,Illinois,city,TRUE,17021,Christian
+1774665,Tennessee,Tennessee,IL,Illinois,village,TRUE,17109,McDonough
+1774743,Teutopolis,Teutopolis,IL,Illinois,village,TRUE,17049,Effingham
+1774847,Thawville,Thawville,IL,Illinois,village,TRUE,17075,Iroquois
+1774860,Thayer,Thayer,IL,Illinois,village,TRUE,17167,Sangamon
+1774873,Thebes,Thebes,IL,Illinois,village,TRUE,17003,Alexander
+1774970,The Galena Territory,The Galena Territory,IL,Illinois,cdp,FALSE,17085,Jo Daviess
+1775081,Third Lake,Third Lake,IL,Illinois,village,TRUE,17097,Lake
+1775107,Thomasboro,Thomasboro,IL,Illinois,village,TRUE,17019,Champaign
+1775159,Thompsonville,Thompsonville,IL,Illinois,village,TRUE,17055,Franklin
+1775172,Thomson,Thomson,IL,Illinois,village,TRUE,17015,Carroll
+1775185,Thornton,Thornton,IL,Illinois,village,TRUE,17031,Cook
+1775263,Tilden,Tilden,IL,Illinois,village,TRUE,17157,Randolph
+1775276,Tilton,Tilton,IL,Illinois,village,TRUE,17183,Vermilion
+1775360,Timberlane,Timberlane,IL,Illinois,village,TRUE,17007,Boone
+1775484,Tinley Park,Tinley Park,IL,Illinois,village,TRUE,17031,Cook
+1775549,Tiskilwa,Tiskilwa,IL,Illinois,village,TRUE,17011,Bureau
+1775601,Toledo,Toledo,IL,Illinois,village,TRUE,17035,Cumberland
+1775614,Tolono,Tolono,IL,Illinois,village,TRUE,17019,Champaign
+1775653,Toluca,Toluca,IL,Illinois,city,TRUE,17123,Marshall
+1775718,Tonica,Tonica,IL,Illinois,village,TRUE,17099,LaSalle
+1775757,Topeka,Topeka,IL,Illinois,village,TRUE,17125,Mason
+1775783,Toulon,Toulon,IL,Illinois,city,TRUE,17175,Stark
+1775809,Tovey,Tovey,IL,Illinois,village,TRUE,17021,Christian
+1775822,Towanda,Towanda,IL,Illinois,village,TRUE,17113,McLean
+1775848,Tower Hill,Tower Hill,IL,Illinois,village,TRUE,17173,Shelby
+1775874,Tower Lakes,Tower Lakes,IL,Illinois,village,TRUE,17097,Lake
+1775965,Tremont,Tremont,IL,Illinois,village,TRUE,17179,Tazewell
+1775991,Trenton,Trenton,IL,Illinois,city,TRUE,17027,Clinton
+1776017,Trilla,Trilla,IL,Illinois,cdp,FALSE,17029,Coles
+1776082,Triumph,Triumph,IL,Illinois,cdp,FALSE,17099,LaSalle
+1776108,Trivoli,Trivoli,IL,Illinois,cdp,FALSE,17143,Peoria
+1776160,Trout Valley,Trout Valley,IL,Illinois,village,TRUE,17111,McHenry
+1776199,Troy,Troy,IL,Illinois,city,TRUE,17119,Madison
+1776225,Troy Grove,Troy Grove,IL,Illinois,village,TRUE,17099,LaSalle
+1776407,Tuscola,Tuscola,IL,Illinois,city,TRUE,17041,Douglas
+1776511,Twin Grove,Twin Grove,IL,Illinois,cdp,FALSE,17113,McLean
+1776615,Ullin,Ullin,IL,Illinois,village,TRUE,17153,Pulaski
+1776706,Union,Union,IL,Illinois,village,TRUE,17111,McHenry
+1776771,Union Hill,Union Hill,IL,Illinois,village,TRUE,17091,Kankakee
+1776875,Unity,Unity,IL,Illinois,cdp,FALSE,17003,Alexander
+1776935,University Park,University Park,IL,Illinois,village,TRUE,17197,Will
+1777005,Urbana,Urbana,IL,Illinois,city,TRUE,17019,Champaign
+1777044,Ursa,Ursa,IL,Illinois,village,TRUE,17001,Adams
+1777148,Valier,Valier,IL,Illinois,village,TRUE,17055,Franklin
+1777187,Valley City,Valley City,IL,Illinois,village,TRUE,17149,Pike
+1777265,Valmeyer,Valmeyer,IL,Illinois,village,TRUE,17133,Monroe
+1777317,Vandalia,Vandalia,IL,Illinois,city,TRUE,17051,Fayette
+1777395,Varna,Varna,IL,Illinois,village,TRUE,17123,Marshall
+1777408,Venedy,Venedy,IL,Illinois,village,TRUE,17189,Washington
+1777460,Venetian Village,Venetian Village,IL,Illinois,cdp,FALSE,17097,Lake
+1777473,Venice,Venice,IL,Illinois,city,TRUE,17119,Madison
+1777525,Vergennes,Vergennes,IL,Illinois,village,TRUE,17077,Jackson
+1777551,Vermilion,Vermilion,IL,Illinois,village,TRUE,17045,Edgar
+1777642,Vermont,Vermont,IL,Illinois,village,TRUE,17057,Fulton
+1777681,Vernon,Vernon,IL,Illinois,village,TRUE,17121,Marion
+1777694,Vernon Hills,Vernon Hills,IL,Illinois,village,TRUE,17097,Lake
+1777707,Verona,Verona,IL,Illinois,village,TRUE,17063,Grundy
+1777720,Versailles,Versailles,IL,Illinois,village,TRUE,17009,Brown
+1777811,Victoria,Victoria,IL,Illinois,village,TRUE,17095,Knox
+1777863,Vienna,Vienna,IL,Illinois,city,TRUE,17087,Johnson
+1777941,Villa Grove,Villa Grove,IL,Illinois,city,TRUE,17041,Douglas
+1777993,Villa Park,Villa Park,IL,Illinois,village,TRUE,17043,DuPage
+1778123,Viola,Viola,IL,Illinois,village,TRUE,17131,Mercer
+1778149,Virden,Virden,IL,Illinois,city,TRUE,17117,Macoupin
+1778175,Virgil,Virgil,IL,Illinois,village,TRUE,17089,Kane
+1778201,Virginia,Virginia,IL,Illinois,city,TRUE,17017,Cass
+1778227,Volo,Volo,IL,Illinois,village,TRUE,17097,Lake
+1778370,Wadsworth,Wadsworth,IL,Illinois,village,TRUE,17097,Lake
+1778383,Waggoner,Waggoner,IL,Illinois,village,TRUE,17135,Montgomery
+1778526,Walnut,Walnut,IL,Illinois,village,TRUE,17011,Bureau
+1778604,Walnut Hill,Walnut Hill,IL,Illinois,village,TRUE,17121,Marion
+1778656,Walshville,Walshville,IL,Illinois,village,TRUE,17135,Montgomery
+1778708,Waltonville,Waltonville,IL,Illinois,village,TRUE,17081,Jefferson
+1778721,Wamac,Wamac,IL,Illinois,city,TRUE,17189,Washington
+1778773,Wapella,Wapella,IL,Illinois,village,TRUE,17039,De Witt
+1778851,Warren,Warren,IL,Illinois,village,TRUE,17085,Jo Daviess
+1778916,Warrensburg,Warrensburg,IL,Illinois,village,TRUE,17115,Macon
+1778929,Warrenville,Warrenville,IL,Illinois,city,TRUE,17043,DuPage
+1778942,Warsaw,Warsaw,IL,Illinois,city,TRUE,17067,Hancock
+1779007,Washburn,Washburn,IL,Illinois,village,TRUE,17203,Woodford
+1779033,Washington,Washington,IL,Illinois,city,TRUE,17179,Tazewell
+1779085,Washington Park,Washington Park,IL,Illinois,village,TRUE,17163,St. Clair
+1779124,Wataga,Wataga,IL,Illinois,village,TRUE,17095,Knox
+1779150,Waterloo,Waterloo,IL,Illinois,city,TRUE,17133,Monroe
+1779163,Waterman,Waterman,IL,Illinois,village,TRUE,17037,DeKalb
+1779228,Watseka,Watseka,IL,Illinois,city,TRUE,17075,Iroquois
+1779241,Watson,Watson,IL,Illinois,village,TRUE,17049,Effingham
+1779267,Wauconda,Wauconda,IL,Illinois,village,TRUE,17097,Lake
+1779293,Waukegan,Waukegan,IL,Illinois,city,TRUE,17097,Lake
+1779358,Waverly,Waverly,IL,Illinois,city,TRUE,17137,Morgan
+1779397,Wayne,Wayne,IL,Illinois,village,TRUE,17043,DuPage
+1779436,Wayne City,Wayne City,IL,Illinois,village,TRUE,17191,Wayne
+1779449,Waynesville,Waynesville,IL,Illinois,village,TRUE,17039,De Witt
+1779618,Wedron,Wedron,IL,Illinois,cdp,FALSE,17099,LaSalle
+1779683,Weldon,Weldon,IL,Illinois,village,TRUE,17039,De Witt
+1779735,Wellington,Wellington,IL,Illinois,village,TRUE,17075,Iroquois
+1779813,Wenona,Wenona,IL,Illinois,city,TRUE,17123,Marshall
+1779826,Wenonah,Wenonah,IL,Illinois,village,TRUE,17135,Montgomery
+1780008,West Brooklyn,West Brooklyn,IL,Illinois,village,TRUE,17103,Lee
+1780047,Westchester,Westchester,IL,Illinois,village,TRUE,17031,Cook
+1780060,West Chicago,West Chicago,IL,Illinois,city,TRUE,17043,DuPage
+1780073,West City,West City,IL,Illinois,village,TRUE,17055,Franklin
+1780125,West Dundee,West Dundee,IL,Illinois,village,TRUE,17089,Kane
+1780242,Western Springs,Western Springs,IL,Illinois,village,TRUE,17031,Cook
+1780255,Westervelt,Westervelt,IL,Illinois,cdp,FALSE,17173,Shelby
+1780281,Westfield,Westfield,IL,Illinois,village,TRUE,17023,Clark
+1780333,West Frankfort,West Frankfort,IL,Illinois,city,TRUE,17055,Franklin
+1780570,Westlake Village,Westlake Village,IL,Illinois,cdp,FALSE,17201,Winnebago
+1780580,West Liberty,West Liberty,IL,Illinois,cdp,FALSE,17079,Jasper
+1780645,Westmont,Westmont,IL,Illinois,village,TRUE,17043,DuPage
+1780736,West Peoria,West Peoria,IL,Illinois,city,TRUE,17143,Peoria
+1780762,West Point,West Point,IL,Illinois,village,TRUE,17067,Hancock
+1780853,West Salem,West Salem,IL,Illinois,village,TRUE,17047,Edwards
+1780879,West Union,West Union,IL,Illinois,cdp,FALSE,17023,Clark
+1780931,Westville,Westville,IL,Illinois,village,TRUE,17183,Vermilion
+1780957,West York,West York,IL,Illinois,cdp,FALSE,17033,Crawford
+1781048,Wheaton,Wheaton,IL,Illinois,city,TRUE,17043,DuPage
+1781074,Wheeler,Wheeler,IL,Illinois,village,TRUE,17079,Jasper
+1781087,Wheeling,Wheeling,IL,Illinois,village,TRUE,17031,Cook
+1781165,Whiteash,Whiteash,IL,Illinois,cdp,FALSE,17199,Williamson
+1781191,White City,White City,IL,Illinois,village,TRUE,17117,Macoupin
+1781256,White Hall,White Hall,IL,Illinois,city,TRUE,17061,Greene
+1781295,White Heath,White Heath,IL,Illinois,cdp,FALSE,17147,Piatt
+1781802,Williamsfield,Williamsfield,IL,Illinois,village,TRUE,17095,Knox
+1781815,Williamson,Williamson,IL,Illinois,village,TRUE,17119,Madison
+1781854,Williamsville,Williamsville,IL,Illinois,village,TRUE,17167,Sangamon
+1781867,Willisville,Willisville,IL,Illinois,village,TRUE,17145,Perry
+1781919,Willowbrook,Willowbrook,IL,Illinois,village,TRUE,17043,DuPage
+1781938,Willowbrook,Willowbrook,IL,Illinois,cdp,FALSE,17197,Will
+1782010,Willow Hill,Willow Hill,IL,Illinois,village,TRUE,17079,Jasper
+1782029,Willow Lake,Willow Lake,IL,Illinois,cdp,FALSE,17177,Stephenson
+1782049,Willow Springs,Willow Springs,IL,Illinois,village,TRUE,17031,Cook
+1782075,Wilmette,Wilmette,IL,Illinois,village,TRUE,17031,Cook
+1782088,Wilmington,Wilmington,IL,Illinois,village,TRUE,17061,Greene
+1782101,Wilmington,Wilmington,IL,Illinois,city,TRUE,17197,Will
+1782218,Wilsonville,Wilsonville,IL,Illinois,village,TRUE,17117,Macoupin
+1782257,Wilton Center,Wilton Center,IL,Illinois,cdp,FALSE,17197,Will
+1782270,Winchester,Winchester,IL,Illinois,city,TRUE,17171,Scott
+1782309,Windsor,Windsor,IL,Illinois,village,TRUE,17131,Mercer
+1782322,Windsor,Windsor,IL,Illinois,city,TRUE,17173,Shelby
+1782400,Winfield,Winfield,IL,Illinois,village,TRUE,17043,DuPage
+1782491,Winnebago,Winnebago,IL,Illinois,village,TRUE,17201,Winnebago
+1782530,Winnetka,Winnetka,IL,Illinois,village,TRUE,17031,Cook
+1782543,Winslow,Winslow,IL,Illinois,village,TRUE,17177,Stephenson
+1782686,Winthrop Harbor,Winthrop Harbor,IL,Illinois,village,TRUE,17097,Lake
+1782725,Witt,Witt,IL,Illinois,city,TRUE,17135,Montgomery
+1782855,Wonder Lake,Wonder Lake,IL,Illinois,village,TRUE,17111,McHenry
+1782985,Wood Dale,Wood Dale,IL,Illinois,city,TRUE,17043,DuPage
+1783063,Woodhull,Woodhull,IL,Illinois,village,TRUE,17073,Henry
+1783102,Woodland,Woodland,IL,Illinois,village,TRUE,17075,Iroquois
+1783206,Woodlawn,Woodlawn,IL,Illinois,village,TRUE,17081,Jefferson
+1783245,Woodridge,Woodridge,IL,Illinois,village,TRUE,17043,DuPage
+1783271,Wood River,Wood River,IL,Illinois,city,TRUE,17119,Madison
+1783336,Woodson,Woodson,IL,Illinois,village,TRUE,17137,Morgan
+1783349,Woodstock,Woodstock,IL,Illinois,city,TRUE,17111,McHenry
+1783505,Worden,Worden,IL,Illinois,village,TRUE,17119,Madison
+1783518,Worth,Worth,IL,Illinois,village,TRUE,17031,Cook
+1783622,Wyanet,Wyanet,IL,Illinois,village,TRUE,17011,Bureau
+1783687,Wyoming,Wyoming,IL,Illinois,city,TRUE,17175,Stark
+1783739,Xenia,Xenia,IL,Illinois,village,TRUE,17025,Clay
+1783765,Yale,Yale,IL,Illinois,village,TRUE,17079,Jasper
+1783817,Yates City,Yates City,IL,Illinois,village,TRUE,17095,Knox
+1784038,Yorkville,Yorkville,IL,Illinois,city,TRUE,17093,Kendall
+1784155,Zeigler,Zeigler,IL,Illinois,city,TRUE,17055,Franklin
+1784220,Zion,Zion,IL,Illinois,city,TRUE,17097,Lake
+1700105742,Beverly,Beverly,IL,Illinois,township,FALSE,17001,Adams
+1700110019,Burton,Burton,IL,Illinois,township,FALSE,17001,Adams
+1700110890,Camp Point,Camp Point,IL,Illinois,township,FALSE,17001,Adams
+1700114780,Clayton,Clayton,IL,Illinois,township,FALSE,17001,Adams
+1700115859,Columbus,Columbus,IL,Illinois,township,FALSE,17001,Adams
+1700116015,Concord,Concord,IL,Illinois,township,FALSE,17001,Adams
+1700123412,Ellington,Ellington,IL,Illinois,township,FALSE,17001,Adams
+1700125258,Fall Creek,Fall Creek,IL,Illinois,township,FALSE,17001,Adams
+1700129288,Gilmer,Gilmer,IL,Illinois,township,FALSE,17001,Adams
+1700135957,Honey Creek,Honey Creek,IL,Illinois,township,FALSE,17001,Adams
+1700136295,Houston,Houston,IL,Illinois,township,FALSE,17001,Adams
+1700139220,Keene,Keene,IL,Illinois,township,FALSE,17001,Adams
+1700143146,Liberty,Liberty,IL,Illinois,township,FALSE,17001,Adams
+1700143458,Lima,Lima,IL,Illinois,township,FALSE,17001,Adams
+1700145746,McKee,McKee,IL,Illinois,township,FALSE,17001,Adams
+1700148203,Melrose,Melrose,IL,Illinois,township,FALSE,17001,Adams
+1700148320,Mendon,Mendon,IL,Illinois,township,FALSE,17001,Adams
+1700153624,Northeast,Northeast,IL,Illinois,township,FALSE,17001,Adams
+1700158278,Payson,Payson,IL,Illinois,township,FALSE,17001,Adams
+1700163550,Richfield,Richfield,IL,Illinois,township,FALSE,17001,Adams
+1700164408,Riverside,Riverside,IL,Illinois,township,FALSE,17001,Adams
+1700177057,Ursa,Ursa,IL,Illinois,township,FALSE,17001,Adams
+1700509694,Burgess,Burgess,IL,Illinois,township,FALSE,17005,Bond
+1700512112,Central,Central,IL,Illinois,township,FALSE,17005,Bond
+1700540741,Lagrange,Lagrange,IL,Illinois,township,FALSE,17005,Bond
+1700549321,Mills,Mills,IL,Illinois,township,FALSE,17005,Bond
+1700551297,Mulberry Grove,Mulberry Grove,IL,Illinois,township,FALSE,17005,Bond
+1700555730,Old Ripley,Old Ripley,IL,Illinois,township,FALSE,17005,Bond
+1700560586,Pleasant Mound,Pleasant Mound,IL,Illinois,township,FALSE,17005,Bond
+1700569641,Shoal Creek,Shoal Creek,IL,Illinois,township,FALSE,17005,Bond
+1700574418,Tamalco,Tamalco,IL,Illinois,township,FALSE,17005,Bond
+1700705105,Belvidere,Belvidere,IL,Illinois,township,FALSE,17007,Boone
+1700707302,Bonus,Bonus,IL,Illinois,township,FALSE,17007,Boone
+1700707328,Boone,Boone,IL,Illinois,township,FALSE,17007,Boone
+1700710435,Caledonia,Caledonia,IL,Illinois,township,FALSE,17007,Boone
+1700726441,Flora,Flora,IL,Illinois,township,FALSE,17007,Boone
+1700742951,LeRoy,LeRoy,IL,Illinois,township,FALSE,17007,Boone
+1700746318,Manchester,Manchester,IL,Illinois,township,FALSE,17007,Boone
+1700761158,Poplar Grove,Poplar Grove,IL,Illinois,township,FALSE,17007,Boone
+1700771578,Spring,Spring,IL,Illinois,township,FALSE,17007,Boone
+1700909291,Buckhorn,Buckhorn,IL,Illinois,township,FALSE,17009,Brown
+1700916262,Cooperstown,Cooperstown,IL,Illinois,township,FALSE,17009,Brown
+1700923308,Elkhorn,Elkhorn,IL,Illinois,township,FALSE,17009,Brown
+1700942561,Lee,Lee,IL,Illinois,township,FALSE,17009,Brown
+1700949685,Missouri,Missouri,IL,Illinois,township,FALSE,17009,Brown
+1700951167,Mount Sterling,Mount Sterling,IL,Illinois,township,FALSE,17009,Brown
+1700958330,Pea Ridge,Pea Ridge,IL,Illinois,township,FALSE,17009,Brown
+1700964187,Ripley,Ripley,IL,Illinois,township,FALSE,17009,Brown
+1700977733,Versailles,Versailles,IL,Illinois,township,FALSE,17009,Brown
+1701102076,Arispie,Arispie,IL,Illinois,township,FALSE,17011,Bureau
+1701105430,Berlin,Berlin,IL,Illinois,township,FALSE,17011,Bureau
+1701109668,Bureau,Bureau,IL,Illinois,township,FALSE,17011,Bureau
+1701114598,Clarion,Clarion,IL,Illinois,township,FALSE,17011,Bureau
+1701116028,Concord,Concord,IL,Illinois,township,FALSE,17011,Bureau
+1701120539,Dover,Dover,IL,Illinois,township,FALSE,17011,Bureau
+1701124790,Fairfield,Fairfield,IL,Illinois,township,FALSE,17011,Bureau
+1701130146,Gold,Gold,IL,Illinois,township,FALSE,17011,Bureau
+1701131602,Greenville,Greenville,IL,Illinois,township,FALSE,17011,Bureau
+1701132265,Hall,Hall,IL,Illinois,township,FALSE,17011,Bureau
+1701137413,Indiantown,Indiantown,IL,Illinois,township,FALSE,17011,Bureau
+1701141807,La Moille,La Moille,IL,Illinois,township,FALSE,17011,Bureau
+1701142665,Leepertown,Leepertown,IL,Illinois,township,FALSE,17011,Bureau
+1701145928,Macon,Macon,IL,Illinois,township,FALSE,17011,Bureau
+1701146435,Manlius,Manlius,IL,Illinois,township,FALSE,17011,Bureau
+1701149438,Milo,Milo,IL,Illinois,township,FALSE,17011,Bureau
+1701149529,Mineral,Mineral,IL,Illinois,township,FALSE,17011,Bureau
+1701152012,Neponset,Neponset,IL,Illinois,township,FALSE,17011,Bureau
+1701155392,Ohio,Ohio,IL,Illinois,township,FALSE,17011,Bureau
+1701161912,Princeton,Princeton,IL,Illinois,township,FALSE,17011,Bureau
+1701168562,Selby,Selby,IL,Illinois,township,FALSE,17011,Bureau
+1701178539,Walnut,Walnut,IL,Illinois,township,FALSE,17011,Bureau
+1701180268,Westfield,Westfield,IL,Illinois,township,FALSE,17011,Bureau
+1701181009,Wheatland,Wheatland,IL,Illinois,township,FALSE,17011,Bureau
+1701183635,Wyanet,Wyanet,IL,Illinois,township,FALSE,17011,Bureau
+1701512996,Cherry Grove-Shannon,Cherry Grove-Shannon,IL,Illinois,township,FALSE,17015,Carroll
+1701523321,Elkhorn Grove,Elkhorn Grove,IL,Illinois,township,FALSE,17015,Carroll
+1701524881,Fairhaven,Fairhaven,IL,Illinois,township,FALSE,17015,Carroll
+1701527832,Freedom,Freedom,IL,Illinois,township,FALSE,17015,Carroll
+1701550894,Mount Carroll,Mount Carroll,IL,Illinois,township,FALSE,17015,Carroll
+1701564892,Rock Creek-Lima,Rock Creek-Lima,IL,Illinois,township,FALSE,17015,Carroll
+1701567210,Salem,Salem,IL,Illinois,township,FALSE,17015,Carroll
+1701567834,Savanna,Savanna,IL,Illinois,township,FALSE,17015,Carroll
+1701579020,Washington,Washington,IL,Illinois,township,FALSE,17015,Carroll
+1701583076,Woodland,Woodland,IL,Illinois,township,FALSE,17015,Carroll
+1701583700,Wysox,Wysox,IL,Illinois,township,FALSE,17015,Carroll
+1701583908,York,York,IL,Illinois,township,FALSE,17015,Carroll
+1701701959,Arenzville,Arenzville,IL,Illinois,township,FALSE,17017,Cass
+1701702518,Ashland,Ashland,IL,Illinois,township,FALSE,17017,Cass
+1701704364,Beardstown,Beardstown,IL,Illinois,township,FALSE,17017,Cass
+1701706938,Bluff Springs,Bluff Springs,IL,Illinois,township,FALSE,17017,Cass
+1701712463,Chandlerville,Chandlerville,IL,Illinois,township,FALSE,17017,Cass
+1701732148,Hagener,Hagener,IL,Illinois,township,FALSE,17017,Cass
+1701752662,Newmansville,Newmansville,IL,Illinois,township,FALSE,17017,Cass
+1701757550,Panther Creek,Panther Creek,IL,Illinois,township,FALSE,17017,Cass
+1701759481,Philadelphia,Philadelphia,IL,Illinois,township,FALSE,17017,Cass
+1701767600,Sangamon Valley,Sangamon Valley,IL,Illinois,township,FALSE,17017,Cass
+1701778214,Virginia,Virginia,IL,Illinois,township,FALSE,17017,Cass
+1701903246,Ayers,Ayers,IL,Illinois,township,FALSE,17019,Champaign
+1701908914,Brown,Brown,IL,Illinois,township,FALSE,17019,Champaign
+1701912398,Champaign,Champaign,IL,Illinois,township,FALSE,17019,Champaign
+1701915482,Colfax,Colfax,IL,Illinois,township,FALSE,17019,Champaign
+1701915976,Compromise,Compromise,IL,Illinois,township,FALSE,17019,Champaign
+1701916080,Condit,Condit,IL,Illinois,township,FALSE,17019,Champaign
+1701917588,Crittenden,Crittenden,IL,Illinois,township,FALSE,17019,Champaign
+1701921566,East Bend,East Bend,IL,Illinois,township,FALSE,17019,Champaign
+1701933422,Harwood,Harwood,IL,Illinois,township,FALSE,17019,Champaign
+1701934189,Hensley,Hensley,IL,Illinois,township,FALSE,17019,Champaign
+1701939688,Kerr,Kerr,IL,Illinois,township,FALSE,17019,Champaign
+1701945187,Ludlow,Ludlow,IL,Illinois,township,FALSE,17019,Champaign
+1701946149,Mahomet,Mahomet,IL,Illinois,township,FALSE,17019,Champaign
+1701952376,Newcomb,Newcomb,IL,Illinois,township,FALSE,17019,Champaign
+1701955288,Ogden,Ogden,IL,Illinois,township,FALSE,17019,Champaign
+1701959286,Pesotum,Pesotum,IL,Illinois,township,FALSE,17019,Champaign
+1701959546,Philo,Philo,IL,Illinois,township,FALSE,17019,Champaign
+1701962796,Rantoul,Rantoul,IL,Illinois,township,FALSE,17019,Champaign
+1701962952,Raymond,Raymond,IL,Illinois,township,FALSE,17019,Champaign
+1701966547,Sadorus,Sadorus,IL,Illinois,township,FALSE,17019,Champaign
+1701966963,St. Joseph,St. Joseph,IL,Illinois,township,FALSE,17019,Champaign
+1701968289,Scott,Scott,IL,Illinois,township,FALSE,17019,Champaign
+1701969888,Sidney,Sidney,IL,Illinois,township,FALSE,17019,Champaign
+1701970382,Somer,Somer,IL,Illinois,township,FALSE,17019,Champaign
+1701970863,South Homer,South Homer,IL,Illinois,township,FALSE,17019,Champaign
+1701972273,Stanton,Stanton,IL,Illinois,township,FALSE,17019,Champaign
+1701975627,Tolono,Tolono,IL,Illinois,township,FALSE,17019,Champaign
+1701977018,Urbana,Urbana,IL,Illinois,township,FALSE,17019,Champaign
+1702102622,Assumption,Assumption,IL,Illinois,township,FALSE,17021,Christian
+1702104325,Bear Creek,Bear Creek,IL,Illinois,township,FALSE,17021,Christian
+1702109239,Buckhart,Buckhart,IL,Illinois,township,FALSE,17021,Christian
+1702131641,Greenwood,Greenwood,IL,Illinois,township,FALSE,17021,Christian
+1702138492,Johnson,Johnson,IL,Illinois,township,FALSE,17021,Christian
+1702139948,King,King,IL,Illinois,township,FALSE,17021,Christian
+1702144251,Locust,Locust,IL,Illinois,township,FALSE,17021,Christian
+1702147631,May,May,IL,Illinois,township,FALSE,17021,Christian
+1702150686,Mosquito,Mosquito,IL,Illinois,township,FALSE,17021,Christian
+1702150842,Mount Auburn,Mount Auburn,IL,Illinois,township,FALSE,17021,Christian
+1702157485,Pana,Pana,IL,Illinois,township,FALSE,17021,Christian
+1702161730,Prairieton,Prairieton,IL,Illinois,township,FALSE,17021,Christian
+1702163797,Ricks,Ricks,IL,Illinois,township,FALSE,17021,Christian
+1702165598,Rosamond,Rosamond,IL,Illinois,township,FALSE,17021,Christian
+1702170798,South Fork,South Fork,IL,Illinois,township,FALSE,17021,Christian
+1702172962,Stonington,Stonington,IL,Illinois,township,FALSE,17021,Christian
+1702174587,Taylorville,Taylorville,IL,Illinois,township,FALSE,17021,Christian
+1702301465,Anderson,Anderson,IL,Illinois,township,FALSE,17023,Clark
+1702302908,Auburn,Auburn,IL,Illinois,township,FALSE,17023,Clark
+1702311631,Casey,Casey,IL,Illinois,township,FALSE,17023,Clark
+1702318680,Darwin,Darwin,IL,Illinois,township,FALSE,17023,Clark
+1702320279,Dolson,Dolson,IL,Illinois,township,FALSE,17023,Clark
+1702320461,Douglas,Douglas,IL,Illinois,township,FALSE,17023,Clark
+1702338505,Johnson,Johnson,IL,Illinois,township,FALSE,17023,Clark
+1702347176,Marshall,Marshall,IL,Illinois,township,FALSE,17023,Clark
+1702347267,Martinsville,Martinsville,IL,Illinois,township,FALSE,17023,Clark
+1702348229,Melrose,Melrose,IL,Illinois,township,FALSE,17023,Clark
+1702356302,Orange,Orange,IL,Illinois,township,FALSE,17023,Clark
+1702357667,Parker,Parker,IL,Illinois,township,FALSE,17023,Clark
+1702378279,Wabash,Wabash,IL,Illinois,township,FALSE,17023,Clark
+1702380294,Westfield,Westfield,IL,Illinois,township,FALSE,17023,Clark
+1702383934,York,York,IL,Illinois,township,FALSE,17023,Clark
+1702505807,Bible Grove,Bible Grove,IL,Illinois,township,FALSE,17025,Clay
+1702506392,Blair,Blair,IL,Illinois,township,FALSE,17025,Clay
+1702514728,Clay City,Clay City,IL,Illinois,township,FALSE,17025,Clay
+1702533266,Harter,Harter,IL,Illinois,township,FALSE,17025,Clay
+1702536087,Hoosier,Hoosier,IL,Illinois,township,FALSE,17025,Clay
+1702542158,Larkinsburg,Larkinsburg,IL,Illinois,township,FALSE,17025,Clay
+1702544940,Louisville,Louisville,IL,Illinois,township,FALSE,17025,Clay
+1702556835,Oskaloosa,Oskaloosa,IL,Illinois,township,FALSE,17025,Clay
+1702560261,Pixley,Pixley,IL,Illinois,township,FALSE,17025,Clay
+1702570486,Songer,Songer,IL,Illinois,township,FALSE,17025,Clay
+1702572247,Stanford,Stanford,IL,Illinois,township,FALSE,17025,Clay
+1702583752,Xenia,Xenia,IL,Illinois,township,FALSE,17025,Clay
+1702707926,Breese,Breese,IL,Illinois,township,FALSE,17027,Clinton
+1702708732,Brookside,Brookside,IL,Illinois,township,FALSE,17027,Clinton
+1702711241,Carlyle,Carlyle,IL,Illinois,township,FALSE,17027,Clinton
+1702714884,Clement,Clement,IL,Illinois,township,FALSE,17027,Clinton
+1702721748,East Fork,East Fork,IL,Illinois,township,FALSE,17027,Clinton
+1702729054,Germantown,Germantown,IL,Illinois,township,FALSE,17027,Clinton
+1702737673,Irishtown,Irishtown,IL,Illinois,township,FALSE,17027,Clinton
+1702740871,Lake,Lake,IL,Illinois,township,FALSE,17027,Clinton
+1702744667,Looking Glass,Looking Glass,IL,Illinois,township,FALSE,17027,Clinton
+1702748476,Meridian,Meridian,IL,Illinois,township,FALSE,17027,Clinton
+1702767171,St. Rose,St. Rose,IL,Illinois,township,FALSE,17027,Clinton
+1702767652,Santa Fe,Santa Fe,IL,Illinois,township,FALSE,17027,Clinton
+1702773365,Sugar Creek,Sugar Creek,IL,Illinois,township,FALSE,17027,Clinton
+1702778344,Wade,Wade,IL,Illinois,township,FALSE,17027,Clinton
+1702780996,Wheatfield,Wheatfield,IL,Illinois,township,FALSE,17027,Clinton
+1702902570,Ashmore,Ashmore,IL,Illinois,township,FALSE,17029,Coles
+1702912580,Charleston,Charleston,IL,Illinois,township,FALSE,17029,Coles
+1702922138,East Oakland,East Oakland,IL,Illinois,township,FALSE,17029,Coles
+1702936555,Humboldt,Humboldt,IL,Illinois,township,FALSE,17029,Coles
+1702936880,Hutton,Hutton,IL,Illinois,township,FALSE,17029,Coles
+1702940637,Lafayette,Lafayette,IL,Illinois,township,FALSE,17029,Coles
+1702947566,Mattoon,Mattoon,IL,Illinois,township,FALSE,17029,Coles
+1702950400,Morgan,Morgan,IL,Illinois,township,FALSE,17029,Coles
+1702954014,North Okaw,North Okaw,IL,Illinois,township,FALSE,17029,Coles
+1702957615,Paradise,Paradise,IL,Illinois,township,FALSE,17029,Coles
+1702960469,Pleasant Grove,Pleasant Grove,IL,Illinois,township,FALSE,17029,Coles
+1702968718,Seven Hickory,Seven Hickory,IL,Illinois,township,FALSE,17029,Coles
+1703103831,Barrington,Barrington,IL,Illinois,township,FALSE,17031,Cook
+1703106561,Bloom,Bloom,IL,Illinois,township,FALSE,17031,Cook
+1703107939,Bremen,Bremen,IL,Illinois,township,FALSE,17031,Cook
+1703110474,Calumet,Calumet,IL,Illinois,township,FALSE,17031,Cook
+1703123243,Elk Grove,Elk Grove,IL,Illinois,township,FALSE,17031,Cook
+1703132694,Hanover,Hanover,IL,Illinois,township,FALSE,17031,Cook
+1703142808,Lemont,Lemont,IL,Illinois,township,FALSE,17031,Cook
+1703143120,Leyden,Leyden,IL,Illinois,township,FALSE,17031,Cook
+1703145447,Lyons,Lyons,IL,Illinois,township,FALSE,17031,Cook
+1703146162,Maine,Maine,IL,Illinois,township,FALSE,17031,Cook
+1703152909,New Trier,New Trier,IL,Illinois,township,FALSE,17031,Cook
+1703153013,Niles,Niles,IL,Illinois,township,FALSE,17031,Cook
+1703153676,Northfield,Northfield,IL,Illinois,township,FALSE,17031,Cook
+1703154430,Norwood Park,Norwood Park,IL,Illinois,township,FALSE,17031,Cook
+1703156614,Orland,Orland,IL,Illinois,township,FALSE,17031,Cook
+1703157238,Palatine,Palatine,IL,Illinois,township,FALSE,17031,Cook
+1703157355,Palos,Palos,IL,Illinois,township,FALSE,17031,Cook
+1703162133,Proviso,Proviso,IL,Illinois,township,FALSE,17031,Cook
+1703163498,Rich,Rich,IL,Illinois,township,FALSE,17031,Cook
+1703164434,Riverside,Riverside,IL,Illinois,township,FALSE,17031,Cook
+1703168016,Schaumburg,Schaumburg,IL,Illinois,township,FALSE,17031,Cook
+1703172689,Stickney,Stickney,IL,Illinois,township,FALSE,17031,Cook
+1703175198,Thornton,Thornton,IL,Illinois,township,FALSE,17031,Cook
+1703181100,Wheeling,Wheeling,IL,Illinois,township,FALSE,17031,Cook
+1703183531,Worth,Worth,IL,Illinois,township,FALSE,17031,Cook
+1703335970,Honey Creek,Honey Creek,IL,Illinois,township,FALSE,17033,Crawford
+1703336854,Hutsonville,Hutsonville,IL,Illinois,township,FALSE,17033,Crawford
+1703341833,Lamotte,Lamotte,IL,Illinois,township,FALSE,17033,Crawford
+1703343315,Licking,Licking,IL,Illinois,township,FALSE,17033,Crawford
+1703347202,Martin,Martin,IL,Illinois,township,FALSE,17033,Crawford
+1703350205,Montgomery,Montgomery,IL,Illinois,township,FALSE,17033,Crawford
+1703355119,Oblong,Oblong,IL,Illinois,township,FALSE,17033,Crawford
+1703361470,Prairie,Prairie,IL,Illinois,township,FALSE,17033,Crawford
+1703364720,Robinson,Robinson,IL,Illinois,township,FALSE,17033,Crawford
+1703371344,Southwest,Southwest,IL,Illinois,township,FALSE,17033,Crawford
+1703516587,Cottonwood,Cottonwood,IL,Illinois,township,FALSE,17035,Cumberland
+1703517640,Crooked Creek,Crooked Creek,IL,Illinois,township,FALSE,17035,Cumberland
+1703531537,Greenup,Greenup,IL,Illinois,township,FALSE,17035,Cumberland
+1703551993,Neoga,Neoga,IL,Illinois,township,FALSE,17035,Cumberland
+1703572143,Spring Point,Spring Point,IL,Illinois,township,FALSE,17035,Cumberland
+1703573729,Sumpter,Sumpter,IL,Illinois,township,FALSE,17035,Cumberland
+1703576641,Union,Union,IL,Illinois,township,FALSE,17035,Cumberland
+1703582959,Woodbury,Woodbury,IL,Illinois,township,FALSE,17035,Cumberland
+1703700386,Afton,Afton,IL,Illinois,township,FALSE,17037,DeKalb
+1703714988,Clinton,Clinton,IL,Illinois,township,FALSE,17037,DeKalb
+1703716483,Cortland,Cortland,IL,Illinois,township,FALSE,17037,DeKalb
+1703719174,DeKalb,DeKalb,IL,Illinois,township,FALSE,17037,DeKalb
+1703727650,Franklin,Franklin,IL,Illinois,township,FALSE,17037,DeKalb
+1703728911,Genoa,Genoa,IL,Illinois,township,FALSE,17037,DeKalb
+1703740078,Kingston,Kingston,IL,Illinois,township,FALSE,17037,DeKalb
+1703746292,Malta,Malta,IL,Illinois,township,FALSE,17037,DeKalb
+1703747696,Mayfield,Mayfield,IL,Illinois,township,FALSE,17037,DeKalb
+1703748983,Milan,Milan,IL,Illinois,township,FALSE,17037,DeKalb
+1703758200,Paw Paw,Paw Paw,IL,Illinois,township,FALSE,17037,DeKalb
+1703759676,Pierce,Pierce,IL,Illinois,township,FALSE,17037,DeKalb
+1703767561,Sandwich,Sandwich,IL,Illinois,township,FALSE,17037,DeKalb
+1703768835,Shabbona,Shabbona,IL,Illinois,township,FALSE,17037,DeKalb
+1703770473,Somonauk,Somonauk,IL,Illinois,township,FALSE,17037,DeKalb
+1703770837,South Grove,South Grove,IL,Illinois,township,FALSE,17037,DeKalb
+1703772182,Squaw Grove,Squaw Grove,IL,Illinois,township,FALSE,17037,DeKalb
+1703774236,Sycamore,Sycamore,IL,Illinois,township,FALSE,17037,DeKalb
+1703777798,Victor,Victor,IL,Illinois,township,FALSE,17037,DeKalb
+1703903714,Barnett,Barnett,IL,Illinois,township,FALSE,17039,De Witt
+1703915014,Clintonia,Clintonia,IL,Illinois,township,FALSE,17039,De Witt
+1703917302,Creek,Creek,IL,Illinois,township,FALSE,17039,De Witt
+1703919785,De Witt,De Witt,IL,Illinois,township,FALSE,17039,De Witt
+1703933058,Harp,Harp,IL,Illinois,township,FALSE,17039,De Witt
+1703953117,Nixon,Nixon,IL,Illinois,township,FALSE,17039,De Witt
+1703966469,Rutledge,Rutledge,IL,Illinois,township,FALSE,17039,De Witt
+1703967639,Santa Anna,Santa Anna,IL,Illinois,township,FALSE,17039,De Witt
+1703974769,Texas,Texas,IL,Illinois,township,FALSE,17039,De Witt
+1703976342,Tunbridge,Tunbridge,IL,Illinois,township,FALSE,17039,De Witt
+1703978786,Wapella,Wapella,IL,Illinois,township,FALSE,17039,De Witt
+1703979462,Waynesville,Waynesville,IL,Illinois,township,FALSE,17039,De Witt
+1703982140,Wilson,Wilson,IL,Illinois,township,FALSE,17039,De Witt
+1704101894,Arcola,Arcola,IL,Illinois,township,FALSE,17041,Douglas
+1704107458,Bourbon,Bourbon,IL,Illinois,township,FALSE,17041,Douglas
+1704107497,Bowdre,Bowdre,IL,Illinois,township,FALSE,17041,Douglas
+1704110604,Camargo,Camargo,IL,Illinois,township,FALSE,17041,Douglas
+1704128755,Garrett,Garrett,IL,Illinois,township,FALSE,17041,Douglas
+1704151427,Murdock,Murdock,IL,Illinois,township,FALSE,17041,Douglas
+1704152636,Newman,Newman,IL,Illinois,township,FALSE,17041,Douglas
+1704167730,Sargent,Sargent,IL,Illinois,township,FALSE,17041,Douglas
+1704176420,Tuscola,Tuscola,IL,Illinois,township,FALSE,17041,Douglas
+1704300250,Addison,Addison,IL,Illinois,township,FALSE,17043,DuPage
+1704306600,Bloomingdale,Bloomingdale,IL,Illinois,township,FALSE,17043,DuPage
+1704320604,Downers Grove,Downers Grove,IL,Illinois,township,FALSE,17043,DuPage
+1704343952,Lisle,Lisle,IL,Illinois,township,FALSE,17043,DuPage
+1704349451,Milton,Milton,IL,Illinois,township,FALSE,17043,DuPage
+1704351635,Naperville,Naperville,IL,Illinois,township,FALSE,17043,DuPage
+1704379410,Wayne,Wayne,IL,Illinois,township,FALSE,17043,DuPage
+1704382413,Winfield,Winfield,IL,Illinois,township,FALSE,17043,DuPage
+1704383947,York,York,IL,Illinois,township,FALSE,17043,DuPage
+1704508901,Brouilletts Creek,Brouilletts Creek,IL,Illinois,township,FALSE,17045,Edgar
+1704509213,Buck,Buck,IL,Illinois,township,FALSE,17045,Edgar
+1704522502,Edgar,Edgar,IL,Illinois,township,FALSE,17045,Edgar
+1704522912,Elbridge,Elbridge,IL,Illinois,township,FALSE,17045,Edgar
+1704523958,Embarrass,Embarrass,IL,Illinois,township,FALSE,17045,Edgar
+1704530822,Grandview,Grandview,IL,Illinois,township,FALSE,17045,Edgar
+1704536685,Hunter,Hunter,IL,Illinois,township,FALSE,17045,Edgar
+1704538999,Kansas,Kansas,IL,Illinois,township,FALSE,17045,Edgar
+1704557641,Paris,Paris,IL,Illinois,township,FALSE,17045,Edgar
+1704561483,Prairie,Prairie,IL,Illinois,township,FALSE,17045,Edgar
+1704565923,Ross,Ross,IL,Illinois,township,FALSE,17045,Edgar
+1704569498,Shiloh,Shiloh,IL,Illinois,township,FALSE,17045,Edgar
+1704573092,Stratton,Stratton,IL,Illinois,township,FALSE,17045,Edgar
+1704574288,Symmes,Symmes,IL,Illinois,township,FALSE,17045,Edgar
+1704584064,Young America,Young America,IL,Illinois,township,FALSE,17045,Edgar
+1704903558,Banner,Banner,IL,Illinois,township,FALSE,17049,Effingham
+1704906145,Bishop,Bishop,IL,Illinois,township,FALSE,17049,Effingham
+1704920474,Douglas,Douglas,IL,Illinois,township,FALSE,17049,Effingham
+1704938063,Jackson,Jackson,IL,Illinois,township,FALSE,17049,Effingham
+1704943159,Liberty,Liberty,IL,Illinois,township,FALSE,17049,Effingham
+1704945161,Lucas,Lucas,IL,Illinois,township,FALSE,17049,Effingham
+1704947462,Mason,Mason,IL,Illinois,township,FALSE,17049,Effingham
+1704949763,Moccasin,Moccasin,IL,Illinois,township,FALSE,17049,Effingham
+1704950725,Mound,Mound,IL,Illinois,township,FALSE,17049,Effingham
+1704966807,St. Francis,St. Francis,IL,Illinois,township,FALSE,17049,Effingham
+1704973651,Summit,Summit,IL,Illinois,township,FALSE,17049,Effingham
+1704974756,Teutopolis,Teutopolis,IL,Illinois,township,FALSE,17049,Effingham
+1704976654,Union,Union,IL,Illinois,township,FALSE,17049,Effingham
+1704979254,Watson,Watson,IL,Illinois,township,FALSE,17049,Effingham
+1704979891,West,West,IL,Illinois,township,FALSE,17049,Effingham
+1705103155,Avena,Avena,IL,Illinois,township,FALSE,17051,Fayette
+1705104377,Bear Grove,Bear Grove,IL,Illinois,township,FALSE,17051,Fayette
+1705107562,Bowling Green,Bowling Green,IL,Illinois,township,FALSE,17051,Fayette
+1705111501,Carson,Carson,IL,Illinois,township,FALSE,17051,Fayette
+1705136802,Hurricane,Hurricane,IL,Illinois,township,FALSE,17051,Fayette
+1705139116,Kaskaskia,Kaskaskia,IL,Illinois,township,FALSE,17051,Fayette
+1705140533,La Clede,La Clede,IL,Illinois,township,FALSE,17051,Fayette
+1705144459,Lone Grove,Lone Grove,IL,Illinois,township,FALSE,17051,Fayette
+1705144901,Loudon,Loudon,IL,Illinois,township,FALSE,17051,Fayette
+1705156913,Otego,Otego,IL,Illinois,township,FALSE,17051,Fayette
+1705161106,Pope,Pope,IL,Illinois,township,FALSE,17051,Fayette
+1705162640,Ramsey,Ramsey,IL,Illinois,township,FALSE,17051,Fayette
+1705168549,Sefton,Sefton,IL,Illinois,township,FALSE,17051,Fayette
+1705168601,Seminary,Seminary,IL,Illinois,township,FALSE,17051,Fayette
+1705168926,Shafter,Shafter,IL,Illinois,township,FALSE,17051,Fayette
+1705169017,Sharon,Sharon,IL,Illinois,township,FALSE,17051,Fayette
+1705170876,South Hurricane,South Hurricane,IL,Illinois,township,FALSE,17051,Fayette
+1705177330,Vandalia,Vandalia,IL,Illinois,township,FALSE,17051,Fayette
+1705181022,Wheatland,Wheatland,IL,Illinois,township,FALSE,17051,Fayette
+1705181568,Wilberton,Wilberton,IL,Illinois,township,FALSE,17051,Fayette
+1705307978,Brenton,Brenton,IL,Illinois,township,FALSE,17053,Ford
+1705310214,Button,Button,IL,Illinois,township,FALSE,17053,Ford
+1705320110,Dix,Dix,IL,Illinois,township,FALSE,17053,Ford
+1705320799,Drummer,Drummer,IL,Illinois,township,FALSE,17053,Ford
+1705345252,Lyman,Lyman,IL,Illinois,township,FALSE,17053,Ford
+1705349919,Mona,Mona,IL,Illinois,township,FALSE,17053,Ford
+1705358122,Patton,Patton,IL,Illinois,township,FALSE,17053,Ford
+1705358317,Peach Orchard,Peach Orchard,IL,Illinois,township,FALSE,17053,Ford
+1705358512,Pella,Pella,IL,Illinois,township,FALSE,17053,Ford
+1705365273,Rogers,Rogers,IL,Illinois,township,FALSE,17053,Ford
+1705373521,Sullivant,Sullivant,IL,Illinois,township,FALSE,17053,Ford
+1705378474,Wall,Wall,IL,Illinois,township,FALSE,17053,Ford
+1705503818,Barren,Barren,IL,Illinois,township,FALSE,17055,Franklin
+1705505313,Benton,Benton,IL,Illinois,township,FALSE,17055,Franklin
+1705508940,Browning,Browning,IL,Illinois,township,FALSE,17055,Franklin
+1705511813,Cave,Cave,IL,Illinois,township,FALSE,17055,Franklin
+1705519421,Denning,Denning,IL,Illinois,township,FALSE,17055,Franklin
+1705521735,Eastern,Eastern,IL,Illinois,township,FALSE,17055,Franklin
+1705524686,Ewing,Ewing,IL,Illinois,township,FALSE,17055,Franklin
+1705527611,Frankfort,Frankfort,IL,Illinois,township,FALSE,17055,Franklin
+1705530406,Goode,Goode,IL,Illinois,township,FALSE,17055,Franklin
+1705553637,Northern,Northern,IL,Illinois,township,FALSE,17055,Franklin
+1705570070,Six Mile,Six Mile,IL,Illinois,township,FALSE,17055,Franklin
+1705576576,Tyrone,Tyrone,IL,Illinois,township,FALSE,17055,Franklin
+1705702648,Astoria,Astoria,IL,Illinois,township,FALSE,17057,Fulton
+1705703584,Banner,Banner,IL,Illinois,township,FALSE,17057,Fulton
+1705705469,Bernadotte,Bernadotte,IL,Illinois,township,FALSE,17057,Fulton
+1705709265,Buckheart,Buckheart,IL,Illinois,township,FALSE,17057,Fulton
+1705711020,Canton,Canton,IL,Illinois,township,FALSE,17057,Fulton
+1705711696,Cass,Cass,IL,Illinois,township,FALSE,17057,Fulton
+1705718979,Deerfield,Deerfield,IL,Illinois,township,FALSE,17057,Fulton
+1705723542,Ellisville,Ellisville,IL,Illinois,township,FALSE,17057,Fulton
+1705725076,Fairview,Fairview,IL,Illinois,township,FALSE,17057,Fulton
+1705725427,Farmers,Farmers,IL,Illinois,township,FALSE,17057,Fulton
+1705725544,Farmington,Farmington,IL,Illinois,township,FALSE,17057,Fulton
+1705733110,Harris,Harris,IL,Illinois,township,FALSE,17057,Fulton
+1705737842,Isabel,Isabel,IL,Illinois,township,FALSE,17057,Fulton
+1705738713,Joshua,Joshua,IL,Illinois,township,FALSE,17057,Fulton
+1705739714,Kerton,Kerton,IL,Illinois,township,FALSE,17057,Fulton
+1705742574,Lee,Lee,IL,Illinois,township,FALSE,17057,Fulton
+1705743068,Lewistown,Lewistown,IL,Illinois,township,FALSE,17057,Fulton
+1705744134,Liverpool,Liverpool,IL,Illinois,township,FALSE,17057,Fulton
+1705756588,Orion,Orion,IL,Illinois,township,FALSE,17057,Fulton
+1705760430,Pleasant,Pleasant,IL,Illinois,township,FALSE,17057,Fulton
+1705762276,Putman,Putman,IL,Illinois,township,FALSE,17057,Fulton
+1705776667,Union,Union,IL,Illinois,township,FALSE,17057,Fulton
+1705777655,Vermont,Vermont,IL,Illinois,township,FALSE,17057,Fulton
+1705779137,Waterford,Waterford,IL,Illinois,township,FALSE,17057,Fulton
+1705783089,Woodland,Woodland,IL,Illinois,township,FALSE,17057,Fulton
+1705784077,Young Hickory,Young Hickory,IL,Illinois,township,FALSE,17057,Fulton
+1705902427,Asbury,Asbury,IL,Illinois,township,FALSE,17059,Gallatin
+1705907536,Bowlesville,Bowlesville,IL,Illinois,township,FALSE,17059,Gallatin
+1705921449,Eagle Creek,Eagle Creek,IL,Illinois,township,FALSE,17059,Gallatin
+1705924361,Equality,Equality,IL,Illinois,township,FALSE,17059,Gallatin
+1705930302,Gold Hill,Gold Hill,IL,Illinois,township,FALSE,17059,Gallatin
+1705952519,New Haven,New Haven,IL,Illinois,township,FALSE,17059,Gallatin
+1705953702,North Fork,North Fork,IL,Illinois,township,FALSE,17059,Gallatin
+1705956016,Omaha,Omaha,IL,Illinois,township,FALSE,17059,Gallatin
+1705964031,Ridgway,Ridgway,IL,Illinois,township,FALSE,17059,Gallatin
+1705969069,Shawnee,Shawnee,IL,Illinois,township,FALSE,17059,Gallatin
+1706102700,Athensville,Athensville,IL,Illinois,township,FALSE,17061,Greene
+1706106860,Bluffdale,Bluffdale,IL,Illinois,township,FALSE,17061,Greene
+1706111475,Carrollton,Carrollton,IL,Illinois,township,FALSE,17061,Greene
+1706138882,Kane,Kane,IL,Illinois,township,FALSE,17061,Greene
+1706143809,Linder,Linder,IL,Illinois,township,FALSE,17061,Greene
+1706158096,Patterson,Patterson,IL,Illinois,township,FALSE,17061,Greene
+1706164824,Rockbridge,Rockbridge,IL,Illinois,township,FALSE,17061,Greene
+1706165494,Roodhouse,Roodhouse,IL,Illinois,township,FALSE,17061,Greene
+1706166235,Rubicon,Rubicon,IL,Illinois,township,FALSE,17061,Greene
+1706178461,Walkerville,Walkerville,IL,Illinois,township,FALSE,17061,Greene
+1706181269,White Hall,White Hall,IL,Illinois,township,FALSE,17061,Greene
+1706183401,Woodville,Woodville,IL,Illinois,township,FALSE,17061,Greene
+1706183583,Wrights,Wrights,IL,Illinois,township,FALSE,17061,Greene
+1706303090,Aux Sable,Aux Sable,IL,Illinois,township,FALSE,17063,Grundy
+1706307653,Braceville,Braceville,IL,Illinois,township,FALSE,17063,Grundy
+1706324400,Erienna,Erienna,IL,Illinois,township,FALSE,17063,Grundy
+1706325778,Felix,Felix,IL,Illinois,township,FALSE,17063,Grundy
+1706328677,Garfield,Garfield,IL,Illinois,township,FALSE,17063,Grundy
+1706330432,Goodfarm,Goodfarm,IL,Illinois,township,FALSE,17063,Grundy
+1706330549,Goose Lake,Goose Lake,IL,Illinois,township,FALSE,17063,Grundy
+1706331381,Greenfield,Greenfield,IL,Illinois,township,FALSE,17063,Grundy
+1706334657,Highland,Highland,IL,Illinois,township,FALSE,17063,Grundy
+1706346175,Maine,Maine,IL,Illinois,township,FALSE,17063,Grundy
+1706347800,Mazon,Mazon,IL,Illinois,township,FALSE,17063,Grundy
+1706350504,Morris,Morris,IL,Illinois,township,FALSE,17063,Grundy
+1706352038,Nettle Creek,Nettle Creek,IL,Illinois,township,FALSE,17063,Grundy
+1706353286,Norman,Norman,IL,Illinois,township,FALSE,17063,Grundy
+1706367678,Saratoga,Saratoga,IL,Illinois,township,FALSE,17063,Grundy
+1706377850,Vienna,Vienna,IL,Illinois,township,FALSE,17063,Grundy
+1706379345,Wauponsee,Wauponsee,IL,Illinois,township,FALSE,17063,Grundy
+1706504481,Beaver Creek,Beaver Creek,IL,Illinois,township,FALSE,17065,Hamilton
+1706517627,Crook,Crook,IL,Illinois,township,FALSE,17065,Hamilton
+1706517809,Crouch,Crouch,IL,Illinois,township,FALSE,17065,Hamilton
+1706518316,Dahlgren,Dahlgren,IL,Illinois,township,FALSE,17065,Hamilton
+1706526324,Flannigan,Flannigan,IL,Illinois,township,FALSE,17065,Hamilton
+1706540299,Knight Prairie,Knight Prairie,IL,Illinois,township,FALSE,17065,Hamilton
+1706545837,McLeansboro,McLeansboro,IL,Illinois,township,FALSE,17065,Hamilton
+1706547657,Mayberry,Mayberry,IL,Illinois,township,FALSE,17065,Hamilton
+1706570655,South Crouch,South Crouch,IL,Illinois,township,FALSE,17065,Hamilton
+1706570785,South Flannigan,South Flannigan,IL,Illinois,township,FALSE,17065,Hamilton
+1706571305,South Twigg,South Twigg,IL,Illinois,township,FALSE,17065,Hamilton
+1706576472,Twigg,Twigg,IL,Illinois,township,FALSE,17065,Hamilton
+1706701621,Appanoose,Appanoose,IL,Illinois,township,FALSE,17067,Hancock
+1706702999,Augusta,Augusta,IL,Illinois,township,FALSE,17067,Hancock
+1706704338,Bear Creek,Bear Creek,IL,Illinois,township,FALSE,17067,Hancock
+1706711540,Carthage,Carthage,IL,Illinois,township,FALSE,17067,Hancock
+1706714104,Chili,Chili,IL,Illinois,township,FALSE,17067,Hancock
+1706718433,Dallas City,Dallas City,IL,Illinois,township,FALSE,17067,Hancock
+1706721306,Durham,Durham,IL,Illinois,township,FALSE,17067,Hancock
+1706727325,Fountain Green,Fountain Green,IL,Illinois,township,FALSE,17067,Hancock
+1706732629,Hancock,Hancock,IL,Illinois,township,FALSE,17067,Hancock
+1706732993,Harmony,Harmony,IL,Illinois,township,FALSE,17067,Hancock
+1706740845,La Harpe,La Harpe,IL,Illinois,township,FALSE,17067,Hancock
+1706750140,Montebello,Montebello,IL,Illinois,township,FALSE,17067,Hancock
+1706751804,Nauvoo,Nauvoo,IL,Illinois,township,FALSE,17067,Hancock
+1706759845,Pilot Grove,Pilot Grove,IL,Illinois,township,FALSE,17067,Hancock
+1706761093,Pontoosuc,Pontoosuc,IL,Illinois,township,FALSE,17067,Hancock
+1706761496,Prairie,Prairie,IL,Illinois,township,FALSE,17067,Hancock
+1706764876,Rock Creek,Rock Creek,IL,Illinois,township,FALSE,17067,Hancock
+1706765240,Rocky Run-Wilcox,Rocky Run-Wilcox,IL,Illinois,township,FALSE,17067,Hancock
+1706766612,St. Albans,St. Albans,IL,Illinois,township,FALSE,17067,Hancock
+1706767054,St. Mary,St. Mary,IL,Illinois,township,FALSE,17067,Hancock
+1706770499,Sonora,Sonora,IL,Illinois,township,FALSE,17067,Hancock
+1706778422,Walker,Walker,IL,Illinois,township,FALSE,17067,Hancock
+1706783713,Wythe,Wythe,IL,Illinois,township,FALSE,17067,Hancock
+1707103415,Bald Bluff,Bald Bluff,IL,Illinois,township,FALSE,17071,Henderson
+1707105911,Biggsville,Biggsville,IL,Illinois,township,FALSE,17071,Henderson
+1707111280,Carman,Carman,IL,Illinois,township,FALSE,17071,Henderson
+1707129444,Gladstone,Gladstone,IL,Illinois,township,FALSE,17071,Henderson
+1707144394,Lomax,Lomax,IL,Illinois,township,FALSE,17071,Henderson
+1707148086,Media,Media,IL,Illinois,township,FALSE,17071,Henderson
+1707156250,Oquawka,Oquawka,IL,Illinois,township,FALSE,17071,Henderson
+1707162861,Raritan,Raritan,IL,Illinois,township,FALSE,17071,Henderson
+1707166222,Rozetta,Rozetta,IL,Illinois,township,FALSE,17071,Henderson
+1707173274,Stronghurst,Stronghurst,IL,Illinois,township,FALSE,17071,Henderson
+1707174730,Terre Haute,Terre Haute,IL,Illinois,township,FALSE,17071,Henderson
+1707300503,Alba,Alba,IL,Illinois,township,FALSE,17073,Henry
+1707301504,Andover,Andover,IL,Illinois,township,FALSE,17073,Henry
+1707301582,Annawan,Annawan,IL,Illinois,township,FALSE,17073,Henry
+1707302739,Atkinson,Atkinson,IL,Illinois,township,FALSE,17073,Henry
+1707309824,Burns,Burns,IL,Illinois,township,FALSE,17073,Henry
+1707310656,Cambridge,Cambridge,IL,Illinois,township,FALSE,17073,Henry
+1707315040,Clover,Clover,IL,Illinois,township,FALSE,17073,Henry
+1707315677,Colona,Colona,IL,Illinois,township,FALSE,17073,Henry
+1707316444,Cornwall,Cornwall,IL,Illinois,township,FALSE,17073,Henry
+1707322476,Edford,Edford,IL,Illinois,township,FALSE,17073,Henry
+1707328443,Galva,Galva,IL,Illinois,township,FALSE,17073,Henry
+1707328859,Geneseo,Geneseo,IL,Illinois,township,FALSE,17073,Henry
+1707332642,Hanna,Hanna,IL,Illinois,township,FALSE,17073,Henry
+1707339740,Kewanee,Kewanee,IL,Illinois,township,FALSE,17073,Henry
+1707344732,Loraine,Loraine,IL,Illinois,township,FALSE,17073,Henry
+1707345304,Lynn,Lynn,IL,Illinois,township,FALSE,17073,Henry
+1707351388,Munson,Munson,IL,Illinois,township,FALSE,17073,Henry
+1707356809,Osco,Osco,IL,Illinois,township,FALSE,17073,Henry
+1707357108,Oxford,Oxford,IL,Illinois,township,FALSE,17073,Henry
+1707359462,Phenix,Phenix,IL,Illinois,township,FALSE,17073,Henry
+1707379722,Weller,Weller,IL,Illinois,township,FALSE,17073,Henry
+1707380190,Western,Western,IL,Illinois,township,FALSE,17073,Henry
+1707380983,Wethersfield,Wethersfield,IL,Illinois,township,FALSE,17073,Henry
+1707384012,Yorktown,Yorktown,IL,Illinois,township,FALSE,17073,Henry
+1707502401,Artesia,Artesia,IL,Illinois,township,FALSE,17075,Iroquois
+1707502453,Ash Grove,Ash Grove,IL,Illinois,township,FALSE,17075,Iroquois
+1707502492,Ashkum,Ashkum,IL,Illinois,township,FALSE,17075,Iroquois
+1707504455,Beaver,Beaver,IL,Illinois,township,FALSE,17075,Iroquois
+1707504520,Beaverville,Beaverville,IL,Illinois,township,FALSE,17075,Iroquois
+1707505014,Belmont,Belmont,IL,Illinois,township,FALSE,17075,Iroquois
+1707512814,Chebanse,Chebanse,IL,Illinois,township,FALSE,17075,Iroquois
+1707516041,Concord,Concord,IL,Illinois,township,FALSE,17075,Iroquois
+1707517367,Crescent,Crescent,IL,Illinois,township,FALSE,17075,Iroquois
+1707518511,Danforth,Danforth,IL,Illinois,township,FALSE,17075,Iroquois
+1707520487,Douglas,Douglas,IL,Illinois,township,FALSE,17075,Iroquois
+1707527286,Fountain Creek,Fountain Creek,IL,Illinois,township,FALSE,17075,Iroquois
+1707537725,Iroquois,Iroquois,IL,Illinois,township,FALSE,17075,Iroquois
+1707544277,Loda,Loda,IL,Illinois,township,FALSE,17075,Iroquois
+1707544979,Lovejoy,Lovejoy,IL,Illinois,township,FALSE,17075,Iroquois
+1707547293,Martinton,Martinton,IL,Illinois,township,FALSE,17075,Iroquois
+1707548814,Middleport,Middleport,IL,Illinois,township,FALSE,17075,Iroquois
+1707549061,Milford,Milford,IL,Illinois,township,FALSE,17075,Iroquois
+1707549074,Milks Grove,Milks Grove,IL,Illinois,township,FALSE,17075,Iroquois
+1707556094,Onarga,Onarga,IL,Illinois,township,FALSE,17075,Iroquois
+1707557589,Papineau,Papineau,IL,Illinois,township,FALSE,17075,Iroquois
+1707559767,Pigeon Grove,Pigeon Grove,IL,Illinois,township,FALSE,17075,Iroquois
+1707561665,Prairie Green,Prairie Green,IL,Illinois,township,FALSE,17075,Iroquois
+1707563901,Ridgeland,Ridgeland,IL,Illinois,township,FALSE,17075,Iroquois
+1707569225,Sheldon,Sheldon,IL,Illinois,township,FALSE,17075,Iroquois
+1707572773,Stockland,Stockland,IL,Illinois,township,FALSE,17075,Iroquois
+1707707731,Bradley,Bradley,IL,Illinois,township,FALSE,17077,Jackson
+1707711170,Carbondale,Carbondale,IL,Illinois,township,FALSE,17077,Jackson
+1707719148,Degognia,Degognia,IL,Illinois,township,FALSE,17077,Jackson
+1707719629,De Soto,De Soto,IL,Illinois,township,FALSE,17077,Jackson
+1707723217,Elk,Elk,IL,Illinois,township,FALSE,17077,Jackson
+1707727260,Fountain Bluff,Fountain Bluff,IL,Illinois,township,FALSE,17077,Jackson
+1707730783,Grand Tower,Grand Tower,IL,Illinois,township,FALSE,17077,Jackson
+1707740104,Kinkaid,Kinkaid,IL,Illinois,township,FALSE,17077,Jackson
+1707742990,Levan,Levan,IL,Illinois,township,FALSE,17077,Jackson
+1707746227,Makanda,Makanda,IL,Illinois,township,FALSE,17077,Jackson
+1707751466,Murphysboro,Murphysboro,IL,Illinois,township,FALSE,17077,Jackson
+1707756276,Ora,Ora,IL,Illinois,township,FALSE,17077,Jackson
+1707760963,Pomona,Pomona,IL,Illinois,township,FALSE,17077,Jackson
+1707767522,Sand Ridge,Sand Ridge,IL,Illinois,township,FALSE,17077,Jackson
+1707770408,Somerset,Somerset,IL,Illinois,township,FALSE,17077,Jackson
+1707777538,Vergennes,Vergennes,IL,Illinois,township,FALSE,17077,Jackson
+1707917653,Crooked Creek,Crooked Creek,IL,Illinois,township,FALSE,17079,Jasper
+1707927390,Fox,Fox,IL,Illinois,township,FALSE,17079,Jasper
+1707930887,Grandville,Grandville,IL,Illinois,township,FALSE,17079,Jasper
+1707931888,Grove,Grove,IL,Illinois,township,FALSE,17079,Jasper
+1707936659,Hunt City,Hunt City,IL,Illinois,township,FALSE,17079,Jasper
+1707954001,North Muddy,North Muddy,IL,Illinois,township,FALSE,17079,Jasper
+1707966803,Ste. Marie,Ste. Marie,IL,Illinois,township,FALSE,17079,Jasper
+1707970200,Smallwood,Smallwood,IL,Illinois,township,FALSE,17079,Jasper
+1707971084,South Muddy,South Muddy,IL,Illinois,township,FALSE,17079,Jasper
+1707978357,Wade,Wade,IL,Illinois,township,FALSE,17079,Jasper
+1707982023,Willow Hill,Willow Hill,IL,Illinois,township,FALSE,17079,Jasper
+1708103428,Bald Hill,Bald Hill,IL,Illinois,township,FALSE,17081,Jefferson
+1708106496,Blissville,Blissville,IL,Illinois,township,FALSE,17081,Jefferson
+1708111670,Casner,Casner,IL,Illinois,township,FALSE,17081,Jefferson
+1708120227,Dodds,Dodds,IL,Illinois,township,FALSE,17081,Jefferson
+1708123334,Elk Prairie,Elk Prairie,IL,Illinois,township,FALSE,17081,Jefferson
+1708125648,Farrington,Farrington,IL,Illinois,township,FALSE,17081,Jefferson
+1708125986,Field,Field,IL,Illinois,township,FALSE,17081,Jefferson
+1708130731,Grand Prairie,Grand Prairie,IL,Illinois,township,FALSE,17081,Jefferson
+1708145512,McClellan,McClellan,IL,Illinois,township,FALSE,17081,Jefferson
+1708150348,Moores Prairie,Moores Prairie,IL,Illinois,township,FALSE,17081,Jefferson
+1708151193,Mount Vernon,Mount Vernon,IL,Illinois,township,FALSE,17081,Jefferson
+1708158564,Pendleton,Pendleton,IL,Illinois,township,FALSE,17081,Jefferson
+1708165377,Rome,Rome,IL,Illinois,township,FALSE,17081,Jefferson
+1708169511,Shiloh,Shiloh,IL,Illinois,township,FALSE,17081,Jefferson
+1708172039,Spring Garden,Spring Garden,IL,Illinois,township,FALSE,17081,Jefferson
+1708179514,Webber,Webber,IL,Illinois,township,FALSE,17081,Jefferson
+1708323789,Elsah,Elsah,IL,Illinois,township,FALSE,17083,Jersey
+1708324231,English,English,IL,Illinois,township,FALSE,17083,Jersey
+1708325973,Fidelity,Fidelity,IL,Illinois,township,FALSE,17083,Jersey
+1708338401,Jersey,Jersey,IL,Illinois,township,FALSE,17083,Jersey
+1708349672,Mississippi,Mississippi,IL,Illinois,township,FALSE,17083,Jersey
+1708356952,Otter Creek,Otter Creek,IL,Illinois,township,FALSE,17083,Jersey
+1708359598,Piasa,Piasa,IL,Illinois,township,FALSE,17083,Jersey
+1708362354,Quarry,Quarry,IL,Illinois,township,FALSE,17083,Jersey
+1708363745,Richwood,Richwood,IL,Illinois,township,FALSE,17083,Jersey
+1708365689,Rosedale,Rosedale,IL,Illinois,township,FALSE,17083,Jersey
+1708366482,Ruyle,Ruyle,IL,Illinois,township,FALSE,17083,Jersey
+1708501686,Apple River,Apple River,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708505495,Berreman,Berreman,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708516639,Council Hill,Council Hill,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708519551,Derinda,Derinda,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708521202,Dunleith,Dunleith,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708521813,East Galena,East Galena,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708523178,Elizabeth,Elizabeth,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708531979,Guilford,Guilford,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708532720,Hanover,Hanover,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708548372,Menominee,Menominee,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708553208,Nora,Nora,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708560664,Pleasant Valley,Pleasant Valley,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708562926,Rawlins,Rawlins,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708563472,Rice,Rice,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708566326,Rush,Rush,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708567938,Scales Mound,Scales Mound,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708572793,Stockton,Stockton,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708575146,Thompson,Thompson,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708578084,Vinegar Hill,Vinegar Hill,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708578799,Wards Grove,Wards Grove,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708578864,Warren,Warren,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708580359,West Galena,West Galena,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708582907,Woodbine,Woodbine,IL,Illinois,township,FALSE,17085,Jo Daviess
+1708903025,Aurora,Aurora,IL,Illinois,township,FALSE,17089,Kane
+1708904091,Batavia,Batavia,IL,Illinois,township,FALSE,17089,Kane
+1708905989,Big Rock,Big Rock,IL,Illinois,township,FALSE,17089,Kane
+1708906262,Blackberry,Blackberry,IL,Illinois,township,FALSE,17089,Kane
+1708909772,Burlington,Burlington,IL,Illinois,township,FALSE,17089,Kane
+1708910903,Campton,Campton,IL,Illinois,township,FALSE,17089,Kane
+1708921046,Dundee,Dundee,IL,Illinois,township,FALSE,17089,Kane
+1708923087,Elgin,Elgin,IL,Illinois,township,FALSE,17089,Kane
+1708928885,Geneva,Geneva,IL,Illinois,township,FALSE,17089,Kane
+1708932538,Hampshire,Hampshire,IL,Illinois,township,FALSE,17089,Kane
+1708938908,Kaneville,Kaneville,IL,Illinois,township,FALSE,17089,Kane
+1708960365,Plato,Plato,IL,Illinois,township,FALSE,17089,Kane
+1708966430,Rutland,Rutland,IL,Illinois,township,FALSE,17089,Kane
+1708966716,St. Charles,St. Charles,IL,Illinois,township,FALSE,17089,Kane
+1708973404,Sugar Grove,Sugar Grove,IL,Illinois,township,FALSE,17089,Kane
+1708978188,Virgil,Virgil,IL,Illinois,township,FALSE,17089,Kane
+1709102245,Aroma,Aroma,IL,Illinois,township,FALSE,17091,Kankakee
+1709107484,Bourbonnais,Bourbonnais,IL,Illinois,township,FALSE,17091,Kankakee
+1709124465,Essex,Essex,IL,Illinois,township,FALSE,17091,Kankakee
+1709128456,Ganeer,Ganeer,IL,Illinois,township,FALSE,17091,Kankakee
+1709138947,Kankakee,Kankakee,IL,Illinois,township,FALSE,17091,Kankakee
+1709143497,Limestone,Limestone,IL,Illinois,township,FALSE,17091,Kankakee
+1709146513,Manteno,Manteno,IL,Illinois,township,FALSE,17091,Kankakee
+1709149906,Momence,Momence,IL,Illinois,township,FALSE,17091,Kankakee
+1709154352,Norton,Norton,IL,Illinois,township,FALSE,17091,Kankakee
+1709157017,Otto,Otto,IL,Illinois,township,FALSE,17091,Kankakee
+1709158538,Pembroke,Pembroke,IL,Illinois,township,FALSE,17091,Kankakee
+1709159819,Pilot,Pilot,IL,Illinois,township,FALSE,17091,Kankakee
+1709165195,Rockville,Rockville,IL,Illinois,township,FALSE,17091,Kankakee
+1709166651,St. Anne,St. Anne,IL,Illinois,township,FALSE,17091,Kankakee
+1709167262,Salina,Salina,IL,Illinois,township,FALSE,17091,Kankakee
+1709173690,Sumner,Sumner,IL,Illinois,township,FALSE,17091,Kankakee
+1709183856,Yellowhead,Yellowhead,IL,Illinois,township,FALSE,17091,Kankakee
+1709305872,Big Grove,Big Grove,IL,Illinois,township,FALSE,17093,Kendall
+1709308368,Bristol,Bristol,IL,Illinois,township,FALSE,17093,Kendall
+1709327416,Fox,Fox,IL,Illinois,township,FALSE,17093,Kendall
+1709339454,Kendall,Kendall,IL,Illinois,township,FALSE,17093,Kendall
+1709343913,Lisbon,Lisbon,IL,Illinois,township,FALSE,17093,Kendall
+1709344043,Little Rock,Little Rock,IL,Illinois,township,FALSE,17093,Kendall
+1709351531,Na-Au-Say,Na-Au-Say,IL,Illinois,township,FALSE,17093,Kendall
+1709356900,Oswego,Oswego,IL,Illinois,township,FALSE,17093,Kendall
+1709368757,Seward,Seward,IL,Illinois,township,FALSE,17093,Kendall
+1709511891,Cedar,Cedar,IL,Illinois,township,FALSE,17095,Knox
+1709513217,Chestnut,Chestnut,IL,Illinois,township,FALSE,17095,Knox
+1709516275,Copley,Copley,IL,Illinois,township,FALSE,17095,Knox
+1709522879,Elba,Elba,IL,Illinois,township,FALSE,17095,Knox
+1709528339,Galesburg,Galesburg,IL,Illinois,township,FALSE,17095,Knox
+1709533552,Haw Creek,Haw Creek,IL,Illinois,township,FALSE,17095,Knox
+1709534020,Henderson,Henderson,IL,Illinois,township,FALSE,17095,Knox
+1709537361,Indian Point,Indian Point,IL,Illinois,township,FALSE,17095,Knox
+1709540403,Knox,Knox,IL,Illinois,township,FALSE,17095,Knox
+1709545330,Lynn,Lynn,IL,Illinois,township,FALSE,17095,Knox
+1709546708,Maquon,Maquon,IL,Illinois,township,FALSE,17095,Knox
+1709556172,Ontario,Ontario,IL,Illinois,township,FALSE,17095,Knox
+1709556315,Orange,Orange,IL,Illinois,township,FALSE,17095,Knox
+1709559221,Persifer,Persifer,IL,Illinois,township,FALSE,17095,Knox
+1709564161,Rio,Rio,IL,Illinois,township,FALSE,17095,Knox
+1709567223,Salem,Salem,IL,Illinois,township,FALSE,17095,Knox
+1709571435,Sparta,Sparta,IL,Illinois,township,FALSE,17095,Knox
+1709576303,Truro,Truro,IL,Illinois,township,FALSE,17095,Knox
+1709577824,Victoria,Victoria,IL,Illinois,township,FALSE,17095,Knox
+1709578565,Walnut Grove,Walnut Grove,IL,Illinois,township,FALSE,17095,Knox
+1709701608,Antioch,Antioch,IL,Illinois,township,FALSE,17097,Lake
+1709703220,Avon,Avon,IL,Illinois,township,FALSE,17097,Lake
+1709705326,Benton,Benton,IL,Illinois,township,FALSE,17097,Lake
+1709718004,Cuba,Cuba,IL,Illinois,township,FALSE,17097,Lake
+1709722853,Ela,Ela,IL,Illinois,township,FALSE,17097,Lake
+1709727923,Fremont,Fremont,IL,Illinois,township,FALSE,17097,Lake
+1709730952,Grant,Grant,IL,Illinois,township,FALSE,17097,Lake
+1709741599,Lake Villa,Lake Villa,IL,Illinois,township,FALSE,17097,Lake
+1709743263,Libertyville,Libertyville,IL,Illinois,township,FALSE,17097,Lake
+1709750364,Moraine,Moraine,IL,Illinois,township,FALSE,17097,Lake
+1709752753,Newport,Newport,IL,Illinois,township,FALSE,17097,Lake
+1709769485,Shields,Shields,IL,Illinois,township,FALSE,17097,Lake
+1709777668,Vernon,Vernon,IL,Illinois,township,FALSE,17097,Lake
+1709778877,Warren,Warren,IL,Illinois,township,FALSE,17097,Lake
+1709779280,Wauconda,Wauconda,IL,Illinois,township,FALSE,17097,Lake
+1709779306,Waukegan,Waukegan,IL,Illinois,township,FALSE,17097,Lake
+1709780112,West Deerfield,West Deerfield,IL,Illinois,township,FALSE,17097,Lake
+1709900204,Adams,Adams,IL,Illinois,township,FALSE,17099,LaSalle
+1709900763,Allen,Allen,IL,Illinois,township,FALSE,17099,LaSalle
+1709908583,Brookfield,Brookfield,IL,Illinois,township,FALSE,17099,LaSalle
+1709909057,Bruce,Bruce,IL,Illinois,township,FALSE,17099,LaSalle
+1709918784,Dayton,Dayton,IL,Illinois,township,FALSE,17099,LaSalle
+1709919096,Deer Park,Deer Park,IL,Illinois,township,FALSE,17099,LaSalle
+1709919980,Dimmick,Dimmick,IL,Illinois,township,FALSE,17099,LaSalle
+1709921436,Eagle,Eagle,IL,Illinois,township,FALSE,17099,LaSalle
+1709921527,Earl,Earl,IL,Illinois,township,FALSE,17099,LaSalle
+1709922424,Eden,Eden,IL,Illinois,township,FALSE,17099,LaSalle
+1709925284,Fall River,Fall River,IL,Illinois,township,FALSE,17099,LaSalle
+1709925583,Farm Ridge,Farm Ridge,IL,Illinois,township,FALSE,17099,LaSalle
+1709927845,Freedom,Freedom,IL,Illinois,township,FALSE,17099,LaSalle
+1709930744,Grand Rapids,Grand Rapids,IL,Illinois,township,FALSE,17099,LaSalle
+1709931914,Groveland,Groveland,IL,Illinois,township,FALSE,17099,LaSalle
+1709936100,Hope,Hope,IL,Illinois,township,FALSE,17099,LaSalle
+1709942197,LaSalle,LaSalle,IL,Illinois,township,FALSE,17099,LaSalle
+1709946448,Manlius,Manlius,IL,Illinois,township,FALSE,17099,LaSalle
+1709948346,Mendota,Mendota,IL,Illinois,township,FALSE,17099,LaSalle
+1709948463,Meriden,Meriden,IL,Illinois,township,FALSE,17099,LaSalle
+1709949204,Miller,Miller,IL,Illinois,township,FALSE,17099,LaSalle
+1709949646,Mission,Mission,IL,Illinois,township,FALSE,17099,LaSalle
+1709954248,Northville,Northville,IL,Illinois,township,FALSE,17099,LaSalle
+1709956224,Ophir,Ophir,IL,Illinois,township,FALSE,17099,LaSalle
+1709956731,Osage,Osage,IL,Illinois,township,FALSE,17099,LaSalle
+1709956939,Ottawa,Ottawa,IL,Illinois,township,FALSE,17099,LaSalle
+1709956965,Otter Creek,Otter Creek,IL,Illinois,township,FALSE,17099,LaSalle
+1709959247,Peru,Peru,IL,Illinois,township,FALSE,17099,LaSalle
+1709963576,Richland,Richland,IL,Illinois,township,FALSE,17099,LaSalle
+1709966456,Rutland,Rutland,IL,Illinois,township,FALSE,17099,LaSalle
+1709968692,Serena,Serena,IL,Illinois,township,FALSE,17099,LaSalle
+1709971110,South Ottawa,South Ottawa,IL,Illinois,township,FALSE,17099,LaSalle
+1709976238,Troy Grove,Troy Grove,IL,Illinois,township,FALSE,17099,LaSalle
+1709977096,Utica,Utica,IL,Illinois,township,FALSE,17099,LaSalle
+1709977623,Vermillion,Vermillion,IL,Illinois,township,FALSE,17099,LaSalle
+1709978487,Wallace,Wallace,IL,Illinois,township,FALSE,17099,LaSalle
+1709978682,Waltham,Waltham,IL,Illinois,township,FALSE,17099,LaSalle
+1710100906,Allison,Allison,IL,Illinois,township,FALSE,17101,Lawrence
+1710107198,Bond,Bond,IL,Illinois,township,FALSE,17101,Lawrence
+1710108199,Bridgeport,Bridgeport,IL,Illinois,township,FALSE,17101,Lawrence
+1710114299,Christy,Christy,IL,Illinois,township,FALSE,17101,Lawrence
+1710119395,Denison,Denison,IL,Illinois,township,FALSE,17101,Lawrence
+1710142379,Lawrence,Lawrence,IL,Illinois,township,FALSE,17101,Lawrence
+1710145200,Lukin,Lukin,IL,Illinois,township,FALSE,17101,Lawrence
+1710159377,Petty,Petty,IL,Illinois,township,FALSE,17101,Lawrence
+1710166378,Russell,Russell,IL,Illinois,township,FALSE,17101,Lawrence
+1710301101,Alto,Alto,IL,Illinois,township,FALSE,17103,Lee
+1710301283,Amboy,Amboy,IL,Illinois,township,FALSE,17103,Lee
+1710302596,Ashton,Ashton,IL,Illinois,township,FALSE,17103,Lee
+1710307679,Bradford,Bradford,IL,Illinois,township,FALSE,17103,Lee
+1710308654,Brooklyn,Brooklyn,IL,Illinois,township,FALSE,17103,Lee
+1710320175,Dixon,Dixon,IL,Illinois,township,FALSE,17103,Lee
+1710321865,East Grove,East Grove,IL,Illinois,township,FALSE,17103,Lee
+1710327695,Franklin Grove,Franklin Grove,IL,Illinois,township,FALSE,17103,Lee
+1710332447,Hamilton,Hamilton,IL,Illinois,township,FALSE,17103,Lee
+1710332980,Harmon,Harmon,IL,Illinois,township,FALSE,17103,Lee
+1710342613,Lee Center,Lee Center,IL,Illinois,township,FALSE,17103,Lee
+1710346890,Marion,Marion,IL,Illinois,township,FALSE,17103,Lee
+1710347644,May,May,IL,Illinois,township,FALSE,17103,Lee
+1710351557,Nachusa,Nachusa,IL,Illinois,township,FALSE,17103,Lee
+1710351960,Nelson,Nelson,IL,Illinois,township,FALSE,17103,Lee
+1710357316,Palmyra,Palmyra,IL,Illinois,township,FALSE,17103,Lee
+1710363407,Reynolds,Reynolds,IL,Illinois,township,FALSE,17103,Lee
+1710370694,South Dixon,South Dixon,IL,Illinois,township,FALSE,17103,Lee
+1710373300,Sublette,Sublette,IL,Illinois,township,FALSE,17103,Lee
+1710378110,Viola,Viola,IL,Illinois,township,FALSE,17103,Lee
+1710381971,Willow Creek,Willow Creek,IL,Illinois,township,FALSE,17103,Lee
+1710383674,Wyoming,Wyoming,IL,Illinois,township,FALSE,17103,Lee
+1710501348,Amity,Amity,IL,Illinois,township,FALSE,17105,Livingston
+1710503194,Avoca,Avoca,IL,Illinois,township,FALSE,17105,Livingston
+1710504780,Belle Prairie,Belle Prairie,IL,Illinois,township,FALSE,17105,Livingston
+1710508888,Broughton,Broughton,IL,Illinois,township,FALSE,17105,Livingston
+1710512606,Charlotte,Charlotte,IL,Illinois,township,FALSE,17105,Livingston
+1710512723,Chatsworth,Chatsworth,IL,Illinois,township,FALSE,17105,Livingston
+1710521371,Dwight,Dwight,IL,Illinois,township,FALSE,17105,Livingston
+1710524309,Eppards Point,Eppards Point,IL,Illinois,township,FALSE,17105,Livingston
+1710524426,Esmen,Esmen,IL,Illinois,township,FALSE,17105,Livingston
+1710525700,Fayette,Fayette,IL,Illinois,township,FALSE,17105,Livingston
+1710527039,Forrest,Forrest,IL,Illinois,township,FALSE,17105,Livingston
+1710529106,Germanville,Germanville,IL,Illinois,township,FALSE,17105,Livingston
+1710537244,Indian Grove,Indian Grove,IL,Illinois,township,FALSE,17105,Livingston
+1710544589,Long Point,Long Point,IL,Illinois,township,FALSE,17105,Livingston
+1710551895,Nebraska,Nebraska,IL,Illinois,township,FALSE,17105,Livingston
+1710552077,Nevada,Nevada,IL,Illinois,township,FALSE,17105,Livingston
+1710552883,Newtown,Newtown,IL,Illinois,township,FALSE,17105,Livingston
+1710555184,Odell,Odell,IL,Illinois,township,FALSE,17105,Livingston
+1710557056,Owego,Owego,IL,Illinois,township,FALSE,17105,Livingston
+1710559780,Pike,Pike,IL,Illinois,township,FALSE,17105,Livingston
+1710560612,Pleasant Ridge,Pleasant Ridge,IL,Illinois,township,FALSE,17105,Livingston
+1710561028,Pontiac,Pontiac,IL,Illinois,township,FALSE,17105,Livingston
+1710563017,Reading,Reading,IL,Illinois,township,FALSE,17105,Livingston
+1710565520,Rooks Creek,Rooks Creek,IL,Illinois,township,FALSE,17105,Livingston
+1710565988,Round Grove,Round Grove,IL,Illinois,township,FALSE,17105,Livingston
+1710567808,Saunemin,Saunemin,IL,Illinois,township,FALSE,17105,Livingston
+1710573482,Sullivan,Sullivan,IL,Illinois,township,FALSE,17105,Livingston
+1710573781,Sunbury,Sunbury,IL,Illinois,township,FALSE,17105,Livingston
+1710576680,Union,Union,IL,Illinois,township,FALSE,17105,Livingston
+1710578409,Waldo,Waldo,IL,Illinois,township,FALSE,17105,Livingston
+1710700360,Aetna,Aetna,IL,Illinois,township,FALSE,17107,Logan
+1710702765,Atlanta,Atlanta,IL,Illinois,township,FALSE,17107,Logan
+1710708485,Broadwell,Broadwell,IL,Illinois,township,FALSE,17107,Logan
+1710713126,Chester,Chester,IL,Illinois,township,FALSE,17107,Logan
+1710716496,Corwin,Corwin,IL,Illinois,township,FALSE,17107,Logan
+1710721982,East Lincoln,East Lincoln,IL,Illinois,township,FALSE,17107,Logan
+1710723282,Elkhart,Elkhart,IL,Illinois,township,FALSE,17107,Logan
+1710724049,Eminence,Eminence,IL,Illinois,township,FALSE,17107,Logan
+1710736789,Hurlbut,Hurlbut,IL,Illinois,township,FALSE,17107,Logan
+1710740624,Laenna,Laenna,IL,Illinois,township,FALSE,17107,Logan
+1710741144,Lake Fork,Lake Fork,IL,Illinois,township,FALSE,17107,Logan
+1710751141,Mount Pulaski,Mount Pulaski,IL,Illinois,township,FALSE,17107,Logan
+1710756289,Oran,Oran,IL,Illinois,township,FALSE,17107,Logan
+1710756705,Orvil,Orvil,IL,Illinois,township,FALSE,17107,Logan
+1710761574,Prairie Creek,Prairie Creek,IL,Illinois,township,FALSE,17107,Logan
+1710769290,Sheridan,Sheridan,IL,Illinois,township,FALSE,17107,Logan
+1710780593,West Lincoln,West Lincoln,IL,Illinois,township,FALSE,17107,Logan
+1710905638,Bethel,Bethel,IL,Illinois,township,FALSE,17109,McDonough
+1710906483,Blandinsville,Blandinsville,IL,Illinois,township,FALSE,17109,McDonough
+1710910123,Bushnell,Bushnell,IL,Illinois,township,FALSE,17109,McDonough
+1710912333,Chalmers,Chalmers,IL,Illinois,township,FALSE,17109,McDonough
+1710915391,Colchester,Colchester,IL,Illinois,township,FALSE,17109,McDonough
+1710922996,Eldorado,Eldorado,IL,Illinois,township,FALSE,17109,McDonough
+1710924101,Emmet,Emmet,IL,Illinois,township,FALSE,17109,McDonough
+1710935333,Hire,Hire,IL,Illinois,township,FALSE,17109,McDonough
+1710937452,Industry,Industry,IL,Illinois,township,FALSE,17109,McDonough
+1710941820,Lamoine,Lamoine,IL,Illinois,township,FALSE,17109,McDonough
+1710945902,Macomb,Macomb,IL,Illinois,township,FALSE,17109,McDonough
+1710950738,Mound,Mound,IL,Illinois,township,FALSE,17109,McDonough
+1710952792,New Salem,New Salem,IL,Illinois,township,FALSE,17109,McDonough
+1710961561,Prairie City,Prairie City,IL,Illinois,township,FALSE,17109,McDonough
+1710968211,Sciota,Sciota,IL,Illinois,township,FALSE,17109,McDonough
+1710968250,Scotland,Scotland,IL,Illinois,township,FALSE,17109,McDonough
+1710974678,Tennessee,Tennessee,IL,Illinois,township,FALSE,17109,McDonough
+1710978591,Walnut Grove,Walnut Grove,IL,Illinois,township,FALSE,17109,McDonough
+1711100607,Alden,Alden,IL,Illinois,township,FALSE,17111,McHenry
+1711100698,Algonquin,Algonquin,IL,Illinois,township,FALSE,17111,McHenry
+1711110032,Burton,Burton,IL,Illinois,township,FALSE,17111,McHenry
+1711112892,Chemung,Chemung,IL,Illinois,township,FALSE,17111,McHenry
+1711116314,Coral,Coral,IL,Illinois,township,FALSE,17111,McHenry
+1711120396,Dorr,Dorr,IL,Illinois,township,FALSE,17111,McHenry
+1711121111,Dunham,Dunham,IL,Illinois,township,FALSE,17111,McHenry
+1711130666,Grafton,Grafton,IL,Illinois,township,FALSE,17111,McHenry
+1711131680,Greenwood,Greenwood,IL,Illinois,township,FALSE,17111,McHenry
+1711133305,Hartland,Hartland,IL,Illinois,township,FALSE,17111,McHenry
+1711133864,Hebron,Hebron,IL,Illinois,township,FALSE,17111,McHenry
+1711145707,McHenry,McHenry,IL,Illinois,township,FALSE,17111,McHenry
+1711146799,Marengo,Marengo,IL,Illinois,township,FALSE,17111,McHenry
+1711154495,Nunda,Nunda,IL,Illinois,township,FALSE,17111,McHenry
+1711163654,Richmond,Richmond,IL,Illinois,township,FALSE,17111,McHenry
+1711164096,Riley,Riley,IL,Illinois,township,FALSE,17111,McHenry
+1711168653,Seneca,Seneca,IL,Illinois,township,FALSE,17111,McHenry
+1711300893,Allin,Allin,IL,Illinois,township,FALSE,17113,McLean
+1711301374,Anchor,Anchor,IL,Illinois,township,FALSE,17113,McLean
+1711302369,Arrowsmith,Arrowsmith,IL,Illinois,township,FALSE,17113,McLean
+1711304910,Bellflower,Bellflower,IL,Illinois,township,FALSE,17113,McLean
+1711306626,Bloomington,Bloomington,IL,Illinois,township,FALSE,17113,McLean
+1711306743,Blue Mound,Blue Mound,IL,Illinois,township,FALSE,17113,McLean
+1711312905,Cheney's Grove,Cheney's Grove,IL,Illinois,township,FALSE,17113,McLean
+1711312944,Chenoa,Chenoa,IL,Illinois,township,FALSE,17113,McLean
+1711317705,Cropsey,Cropsey,IL,Illinois,township,FALSE,17113,McLean
+1711318381,Dale,Dale,IL,Illinois,township,FALSE,17113,McLean
+1711318550,Danvers,Danvers,IL,Illinois,township,FALSE,17113,McLean
+1711318732,Dawson,Dawson,IL,Illinois,township,FALSE,17113,McLean
+1711320656,Downs,Downs,IL,Illinois,township,FALSE,17113,McLean
+1711320838,Dry Grove,Dry Grove,IL,Illinois,township,FALSE,17113,McLean
+1711324140,Empire,Empire,IL,Illinois,township,FALSE,17113,McLean
+1711328209,Funks Grove,Funks Grove,IL,Illinois,township,FALSE,17113,McLean
+1711331745,Gridley,Gridley,IL,Illinois,township,FALSE,17113,McLean
+1711336451,Hudson,Hudson,IL,Illinois,township,FALSE,17113,McLean
+1711342353,Lawndale,Lawndale,IL,Illinois,township,FALSE,17113,McLean
+1711343107,Lexington,Lexington,IL,Illinois,township,FALSE,17113,McLean
+1711347215,Martin,Martin,IL,Illinois,township,FALSE,17113,McLean
+1711349971,Money Creek,Money Creek,IL,Illinois,township,FALSE,17113,McLean
+1711350972,Mount Hope,Mount Hope,IL,Illinois,township,FALSE,17113,McLean
+1711353247,Normal,Normal,IL,Illinois,township,FALSE,17113,McLean
+1711355782,Old Town,Old Town,IL,Illinois,township,FALSE,17113,McLean
+1711362692,Randolph,Randolph,IL,Illinois,township,FALSE,17113,McLean
+1711375835,Towanda,Towanda,IL,Illinois,township,FALSE,17113,McLean
+1711379904,West,West,IL,Illinois,township,FALSE,17113,McLean
+1711381321,White Oak,White Oak,IL,Illinois,township,FALSE,17113,McLean
+1711383804,Yates,Yates,IL,Illinois,township,FALSE,17113,McLean
+1711503051,Austin,Austin,IL,Illinois,township,FALSE,17115,Macon
+1711506769,Blue Mound,Blue Mound,IL,Illinois,township,FALSE,17115,Macon
+1711518836,Decatur,Decatur,IL,Illinois,township,FALSE,17115,Macon
+1711527988,Friends Creek,Friends Creek,IL,Illinois,township,FALSE,17115,Macon
+1711533240,Harristown,Harristown,IL,Illinois,township,FALSE,17115,Macon
+1711534527,Hickory Point,Hickory Point,IL,Illinois,township,FALSE,17115,Macon
+1711537023,Illini,Illini,IL,Illinois,township,FALSE,17115,Macon
+1711544511,Long Creek,Long Creek,IL,Illinois,township,FALSE,17115,Macon
+1711547085,Maroa,Maroa,IL,Illinois,township,FALSE,17115,Macon
+1711551219,Mount Zion,Mount Zion,IL,Illinois,township,FALSE,17115,Macon
+1711552974,Niantic,Niantic,IL,Illinois,township,FALSE,17115,Macon
+1711554859,Oakley,Oakley,IL,Illinois,township,FALSE,17115,Macon
+1711560677,Pleasant View,Pleasant View,IL,Illinois,township,FALSE,17115,Macon
+1711570967,South Macon,South Macon,IL,Illinois,township,FALSE,17115,Macon
+1711571357,South Wheatland,South Wheatland,IL,Illinois,township,FALSE,17115,Macon
+1711581464,Whitmore,Whitmore,IL,Illinois,township,FALSE,17115,Macon
+1711703792,Barr,Barr,IL,Illinois,township,FALSE,17117,Macoupin
+1711706067,Bird,Bird,IL,Illinois,township,FALSE,17117,Macoupin
+1711708277,Brighton,Brighton,IL,Illinois,township,FALSE,17117,Macoupin
+1711709135,Brushy Mound,Brushy Mound,IL,Illinois,township,FALSE,17117,Macoupin
+1711709590,Bunker Hill,Bunker Hill,IL,Illinois,township,FALSE,17117,Macoupin
+1711710357,Cahokia,Cahokia,IL,Illinois,township,FALSE,17117,Macoupin
+1711711209,Carlinville,Carlinville,IL,Illinois,township,FALSE,17117,Macoupin
+1711713178,Chesterfield,Chesterfield,IL,Illinois,township,FALSE,17117,Macoupin
+1711720383,Dorchester,Dorchester,IL,Illinois,township,FALSE,17117,Macoupin
+1711729249,Gillespie,Gillespie,IL,Illinois,township,FALSE,17117,Macoupin
+1711729405,Girard,Girard,IL,Illinois,township,FALSE,17117,Macoupin
+1711735242,Hillyard,Hillyard,IL,Illinois,township,FALSE,17117,Macoupin
+1711735996,Honey Point,Honey Point,IL,Illinois,township,FALSE,17117,Macoupin
+1711751037,Mount Olive,Mount Olive,IL,Illinois,township,FALSE,17117,Macoupin
+1711753052,Nilwood,Nilwood,IL,Illinois,township,FALSE,17117,Macoupin
+1711754040,North Otter,North Otter,IL,Illinois,township,FALSE,17117,Macoupin
+1711754053,North Palmyra,North Palmyra,IL,Illinois,township,FALSE,17117,Macoupin
+1711760924,Polk,Polk,IL,Illinois,township,FALSE,17117,Macoupin
+1711768419,Scottville,Scottville,IL,Illinois,township,FALSE,17117,Macoupin
+1711769121,Shaws Point,Shaws Point,IL,Illinois,township,FALSE,17117,Macoupin
+1711769576,Shipman,Shipman,IL,Illinois,township,FALSE,17117,Macoupin
+1711771123,South Otter,South Otter,IL,Illinois,township,FALSE,17117,Macoupin
+1711771136,South Palmyra,South Palmyra,IL,Illinois,township,FALSE,17117,Macoupin
+1711772416,Staunton,Staunton,IL,Illinois,township,FALSE,17117,Macoupin
+1711778162,Virden,Virden,IL,Illinois,township,FALSE,17117,Macoupin
+1711780229,Western Mound,Western Mound,IL,Illinois,township,FALSE,17117,Macoupin
+1711900750,Alhambra,Alhambra,IL,Illinois,township,FALSE,17119,Madison
+1711914260,Chouteau,Chouteau,IL,Illinois,township,FALSE,17119,Madison
+1711915612,Collinsville,Collinsville,IL,Illinois,township,FALSE,17119,Madison
+1711922710,Edwardsville,Edwardsville,IL,Illinois,township,FALSE,17119,Madison
+1711927130,Fort Russell,Fort Russell,IL,Illinois,township,FALSE,17119,Madison
+1711927182,Foster,Foster,IL,Illinois,township,FALSE,17119,Madison
+1711930939,Granite City,Granite City,IL,Illinois,township,FALSE,17119,Madison
+1711932421,Hamel,Hamel,IL,Illinois,township,FALSE,17119,Madison
+1711933981,Helvetia,Helvetia,IL,Illinois,township,FALSE,17119,Madison
+1711938245,Jarvis,Jarvis,IL,Illinois,township,FALSE,17119,Madison
+1711942652,Leef,Leef,IL,Illinois,township,FALSE,17119,Madison
+1711946877,Marine,Marine,IL,Illinois,township,FALSE,17119,Madison
+1711950465,Moro,Moro,IL,Illinois,township,FALSE,17119,Madison
+1711951583,Nameoki,Nameoki,IL,Illinois,township,FALSE,17119,Madison
+1711952428,New Douglas,New Douglas,IL,Illinois,township,FALSE,17119,Madison
+1711955834,Olive,Olive,IL,Illinois,township,FALSE,17119,Madison
+1711956068,Omphghent,Omphghent,IL,Illinois,township,FALSE,17119,Madison
+1711960014,Pin Oak,Pin Oak,IL,Illinois,township,FALSE,17119,Madison
+1711966872,St. Jacob,St. Jacob,IL,Illinois,township,FALSE,17119,Madison
+1711967275,Saline,Saline,IL,Illinois,township,FALSE,17119,Madison
+1711977486,Venice,Venice,IL,Illinois,township,FALSE,17119,Madison
+1711983284,Wood River,Wood River,IL,Illinois,township,FALSE,17119,Madison
+1712100932,Alma,Alma,IL,Illinois,township,FALSE,17121,Marion
+1712111436,Carrigan,Carrigan,IL,Illinois,township,FALSE,17121,Marion
+1712112177,Centralia,Centralia,IL,Illinois,township,FALSE,17121,Marion
+1712127195,Foster,Foster,IL,Illinois,township,FALSE,17121,Marion
+1712132187,Haines,Haines,IL,Illinois,township,FALSE,17121,Marion
+1712137946,Iuka,Iuka,IL,Illinois,township,FALSE,17121,Marion
+1712140130,Kinmundy,Kinmundy,IL,Illinois,township,FALSE,17121,Marion
+1712147826,Meacham,Meacham,IL,Illinois,township,FALSE,17121,Marion
+1712155223,Odin,Odin,IL,Illinois,township,FALSE,17121,Marion
+1712156055,Omega,Omega,IL,Illinois,township,FALSE,17121,Marion
+1712158070,Patoka,Patoka,IL,Illinois,township,FALSE,17121,Marion
+1712162445,Raccoon,Raccoon,IL,Illinois,township,FALSE,17121,Marion
+1712165455,Romine,Romine,IL,Illinois,township,FALSE,17121,Marion
+1712167249,Salem,Salem,IL,Illinois,township,FALSE,17121,Marion
+1712167457,Sandoval,Sandoval,IL,Illinois,township,FALSE,17121,Marion
+1712172598,Stevenson,Stevenson,IL,Illinois,township,FALSE,17121,Marion
+1712175744,Tonti,Tonti,IL,Illinois,township,FALSE,17121,Marion
+1712304949,Bell Plain,Bell Plain,IL,Illinois,township,FALSE,17123,Marshall
+1712305235,Bennington,Bennington,IL,Illinois,township,FALSE,17123,Marshall
+1712324569,Evans,Evans,IL,Illinois,township,FALSE,17123,Marshall
+1712334176,Henry,Henry,IL,Illinois,township,FALSE,17123,Marshall
+1712336152,Hopewell,Hopewell,IL,Illinois,township,FALSE,17123,Marshall
+1712340572,Lacon,Lacon,IL,Illinois,township,FALSE,17123,Marshall
+1712342093,La Prairie,La Prairie,IL,Illinois,township,FALSE,17123,Marshall
+1712363589,Richland,Richland,IL,Illinois,township,FALSE,17123,Marshall
+1712364668,Roberts,Roberts,IL,Illinois,township,FALSE,17123,Marshall
+1712367691,Saratoga,Saratoga,IL,Illinois,township,FALSE,17123,Marshall
+1712372585,Steuben,Steuben,IL,Illinois,township,FALSE,17123,Marshall
+1712381230,Whitefield,Whitefield,IL,Illinois,township,FALSE,17123,Marshall
+1712500844,Allens Grove,Allens Grove,IL,Illinois,township,FALSE,17125,Mason
+1712504169,Bath,Bath,IL,Illinois,township,FALSE,17125,Mason
+1712517250,Crane Creek,Crane Creek,IL,Illinois,township,FALSE,17125,Mason
+1712526766,Forest City,Forest City,IL,Illinois,township,FALSE,17125,Mason
+1712533526,Havana,Havana,IL,Illinois,township,FALSE,17125,Mason
+1712539870,Kilbourne,Kilbourne,IL,Illinois,township,FALSE,17125,Mason
+1712545265,Lynchburg,Lynchburg,IL,Illinois,township,FALSE,17125,Mason
+1712546396,Manito,Manito,IL,Illinois,township,FALSE,17125,Mason
+1712547482,Mason City,Mason City,IL,Illinois,township,FALSE,17125,Mason
+1712558629,Pennsylvania,Pennsylvania,IL,Illinois,township,FALSE,17125,Mason
+1712562419,Quiver,Quiver,IL,Illinois,township,FALSE,17125,Mason
+1712567353,Salt Creek,Salt Creek,IL,Illinois,township,FALSE,17125,Mason
+1712569329,Sherman,Sherman,IL,Illinois,township,FALSE,17125,Mason
+1713100126,Abington,Abington,IL,Illinois,township,FALSE,17131,Mercer
+1713120968,Duncan,Duncan,IL,Illinois,township,FALSE,17131,Mercer
+1713123152,Eliza,Eliza,IL,Illinois,township,FALSE,17131,Mercer
+1713131342,Greene,Greene,IL,Illinois,township,FALSE,17131,Mercer
+1713139311,Keithsburg,Keithsburg,IL,Illinois,township,FALSE,17131,Mercer
+1713148398,Mercer,Mercer,IL,Illinois,township,FALSE,17131,Mercer
+1713149256,Millersburg,Millersburg,IL,Illinois,township,FALSE,17131,Mercer
+1713152233,New Boston,New Boston,IL,Illinois,township,FALSE,17131,Mercer
+1713153806,North Henderson,North Henderson,IL,Illinois,township,FALSE,17131,Mercer
+1713155405,Ohio Grove,Ohio Grove,IL,Illinois,township,FALSE,17131,Mercer
+1713159182,Perryton,Perryton,IL,Illinois,township,FALSE,17131,Mercer
+1713161795,Preemption,Preemption,IL,Illinois,township,FALSE,17131,Mercer
+1713163628,Richland Grove,Richland Grove,IL,Illinois,township,FALSE,17131,Mercer
+1713164551,Rivoli,Rivoli,IL,Illinois,township,FALSE,17131,Mercer
+1713173339,Suez,Suez,IL,Illinois,township,FALSE,17131,Mercer
+1713502960,Audubon,Audubon,IL,Illinois,township,FALSE,17135,Montgomery
+1713507107,Bois D'Arc,Bois D'Arc,IL,Illinois,township,FALSE,17135,Montgomery
+1713510175,Butler Grove,Butler Grove,IL,Illinois,township,FALSE,17135,Montgomery
+1713521761,East Fork,East Fork,IL,Illinois,township,FALSE,17135,Montgomery
+1713526094,Fillmore Consolidated,Fillmore Consolidated,IL,Illinois,township,FALSE,17135,Montgomery
+1713531836,Grisham,Grisham,IL,Illinois,township,FALSE,17135,Montgomery
+1713533370,Harvel,Harvel,IL,Illinois,township,FALSE,17135,Montgomery
+1713535060,Hillsboro,Hillsboro,IL,Illinois,township,FALSE,17135,Montgomery
+1713537751,Irving,Irving,IL,Illinois,township,FALSE,17135,Montgomery
+1713553182,Nokomis,Nokomis,IL,Illinois,township,FALSE,17135,Montgomery
+1713553949,North Litchfield,North Litchfield,IL,Illinois,township,FALSE,17135,Montgomery
+1713560183,Pitman,Pitman,IL,Illinois,township,FALSE,17135,Montgomery
+1713562978,Raymond,Raymond,IL,Illinois,township,FALSE,17135,Montgomery
+1713566092,Rountree,Rountree,IL,Illinois,township,FALSE,17135,Montgomery
+1713570928,South Litchfield,South Litchfield,IL,Illinois,township,FALSE,17135,Montgomery
+1713578669,Walshville,Walshville,IL,Illinois,township,FALSE,17135,Montgomery
+1713582738,Witt,Witt,IL,Illinois,township,FALSE,17135,Montgomery
+1713584129,Zanesville,Zanesville,IL,Illinois,township,FALSE,17135,Montgomery
+1713920344,Dora,Dora,IL,Illinois,township,FALSE,17139,Moultrie
+1713922099,East Nelson,East Nelson,IL,Illinois,township,FALSE,17139,Moultrie
+1713938609,Jonathan Creek,Jonathan Creek,IL,Illinois,township,FALSE,17139,Moultrie
+1713945057,Lovington,Lovington,IL,Illinois,township,FALSE,17139,Moultrie
+1713945083,Lowe,Lowe,IL,Illinois,township,FALSE,17139,Moultrie
+1713947124,Marrowbone,Marrowbone,IL,Illinois,township,FALSE,17139,Moultrie
+1713973508,Sullivan,Sullivan,IL,Illinois,township,FALSE,17139,Moultrie
+1713981451,Whitley,Whitley,IL,Illinois,township,FALSE,17139,Moultrie
+1714108784,Brookville,Brookville,IL,Illinois,township,FALSE,17141,Ogle
+1714109421,Buffalo,Buffalo,IL,Illinois,township,FALSE,17141,Ogle
+1714110253,Byron,Byron,IL,Illinois,township,FALSE,17141,Ogle
+1714119382,Dement,Dement,IL,Illinois,township,FALSE,17141,Ogle
+1714121501,Eagle Point,Eagle Point,IL,Illinois,township,FALSE,17141,Ogle
+1714126298,Flagg,Flagg,IL,Illinois,township,FALSE,17141,Ogle
+1714127078,Forreston,Forreston,IL,Illinois,township,FALSE,17141,Ogle
+1714130718,Grand Detour,Grand Detour,IL,Illinois,township,FALSE,17141,Ogle
+1714140650,Lafayette,Lafayette,IL,Illinois,township,FALSE,17141,Ogle
+1714142470,Leaf River,Leaf River,IL,Illinois,township,FALSE,17141,Ogle
+1714143549,Lincoln,Lincoln,IL,Illinois,township,FALSE,17141,Ogle
+1714145382,Lynnville,Lynnville,IL,Illinois,township,FALSE,17141,Ogle
+1714146903,Marion,Marion,IL,Illinois,township,FALSE,17141,Ogle
+1714147358,Maryland,Maryland,IL,Illinois,township,FALSE,17141,Ogle
+1714150049,Monroe,Monroe,IL,Illinois,township,FALSE,17141,Ogle
+1714151011,Mount Morris,Mount Morris,IL,Illinois,township,FALSE,17141,Ogle
+1714156504,Oregon-Nashua,Oregon-Nashua,IL,Illinois,township,FALSE,17141,Ogle
+1714159897,Pine Creek,Pine Creek,IL,Illinois,township,FALSE,17141,Ogle
+1714159975,Pine Rock,Pine Rock,IL,Illinois,township,FALSE,17141,Ogle
+1714165182,Rockvale,Rockvale,IL,Illinois,township,FALSE,17141,Ogle
+1714168302,Scott,Scott,IL,Illinois,township,FALSE,17141,Ogle
+1714174535,Taylor,Taylor,IL,Illinois,township,FALSE,17141,Ogle
+1714181399,White Rock,White Rock,IL,Illinois,township,FALSE,17141,Ogle
+1714183492,Woosung,Woosung,IL,Illinois,township,FALSE,17141,Ogle
+1714300477,Akron,Akron,IL,Illinois,township,FALSE,17143,Peoria
+1714308316,Brimfield,Brimfield,IL,Illinois,township,FALSE,17143,Peoria
+1714314130,Chillicothe,Chillicothe,IL,Illinois,township,FALSE,17143,Peoria
+1714323711,Elmwood,Elmwood,IL,Illinois,township,FALSE,17143,Peoria
+1714332304,Hallock,Hallock,IL,Illinois,township,FALSE,17143,Peoria
+1714335645,Hollis,Hollis,IL,Illinois,township,FALSE,17143,Peoria
+1714338765,Jubilee,Jubilee,IL,Illinois,township,FALSE,17143,Peoria
+1714339818,Kickapoo,Kickapoo,IL,Illinois,township,FALSE,17143,Peoria
+1714343523,Limestone,Limestone,IL,Illinois,township,FALSE,17143,Peoria
+1714344342,Logan,Logan,IL,Illinois,township,FALSE,17143,Peoria
+1714348099,Medina,Medina,IL,Illinois,township,FALSE,17143,Peoria
+1714349113,Millbrook,Millbrook,IL,Illinois,township,FALSE,17143,Peoria
+1714359013,Peoria City,Peoria City,IL,Illinois,township,FALSE,17143,Peoria
+1714361938,Princeville,Princeville,IL,Illinois,township,FALSE,17143,Peoria
+1714362510,Radnor,Radnor,IL,Illinois,township,FALSE,17143,Peoria
+1714363771,Richwoods,Richwoods,IL,Illinois,township,FALSE,17143,Peoria
+1714365715,Rosefield,Rosefield,IL,Illinois,township,FALSE,17143,Peoria
+1714375289,Timber,Timber,IL,Illinois,township,FALSE,17143,Peoria
+1714376121,Trivoli,Trivoli,IL,Illinois,township,FALSE,17143,Peoria
+1714705157,Bement,Bement,IL,Illinois,township,FALSE,17147,Piatt
+1714706808,Blue Ridge,Blue Ridge,IL,Illinois,township,FALSE,17147,Piatt
+1714712275,Cerro Gordo,Cerro Gordo,IL,Illinois,township,FALSE,17147,Piatt
+1714730523,Goose Creek,Goose Creek,IL,Illinois,township,FALSE,17147,Piatt
+1714750257,Monticello,Monticello,IL,Illinois,township,FALSE,17147,Piatt
+1714767587,Sangamon,Sangamon,IL,Illinois,township,FALSE,17147,Piatt
+1714776888,Unity,Unity,IL,Illinois,township,FALSE,17147,Piatt
+1714781906,Willow Branch,Willow Branch,IL,Illinois,township,FALSE,17147,Piatt
+1714902791,Atlas,Atlas,IL,Illinois,township,FALSE,17149,Pike
+1714903974,Barry,Barry,IL,Illinois,township,FALSE,17149,Pike
+1714912359,Chambersburg,Chambersburg,IL,Illinois,township,FALSE,17149,Pike
+1714914390,Cincinnati,Cincinnati,IL,Illinois,township,FALSE,17149,Pike
+1714919577,Derry,Derry,IL,Illinois,township,FALSE,17149,Pike
+1714919694,Detroit,Detroit,IL,Illinois,township,FALSE,17149,Pike
+1714924972,Fairmount,Fairmount,IL,Illinois,township,FALSE,17149,Pike
+1714926415,Flint,Flint,IL,Illinois,township,FALSE,17149,Pike
+1714931784,Griggsville,Griggsville,IL,Illinois,township,FALSE,17149,Pike
+1714932070,Hadley,Hadley,IL,Illinois,township,FALSE,17149,Pike
+1714932863,Hardin,Hardin,IL,Illinois,township,FALSE,17149,Pike
+1714939935,Kinderhook,Kinderhook,IL,Illinois,township,FALSE,17149,Pike
+1714943003,Levee,Levee,IL,Illinois,township,FALSE,17149,Pike
+1714947241,Martinsburg,Martinsburg,IL,Illinois,township,FALSE,17149,Pike
+1714950192,Montezuma,Montezuma,IL,Illinois,township,FALSE,17149,Pike
+1714952259,Newburg,Newburg,IL,Illinois,township,FALSE,17149,Pike
+1714952818,New Salem,New Salem,IL,Illinois,township,FALSE,17149,Pike
+1714958356,Pearl,Pearl,IL,Illinois,township,FALSE,17149,Pike
+1714959169,Perry,Perry,IL,Illinois,township,FALSE,17149,Pike
+1714960235,Pittsfield,Pittsfield,IL,Illinois,township,FALSE,17149,Pike
+1714960547,Pleasant Hill,Pleasant Hill,IL,Illinois,township,FALSE,17149,Pike
+1714960651,Pleasant Vale,Pleasant Vale,IL,Illinois,township,FALSE,17149,Pike
+1714965936,Ross,Ross,IL,Illinois,township,FALSE,17149,Pike
+1714971617,Spring Creek,Spring Creek,IL,Illinois,township,FALSE,17149,Pike
+1715531030,Granville,Granville,IL,Illinois,township,FALSE,17155,Putnam
+1715534124,Hennepin,Hennepin,IL,Illinois,township,FALSE,17155,Putnam
+1715546123,Magnolia,Magnolia,IL,Illinois,township,FALSE,17155,Putnam
+1715568627,Senachwine,Senachwine,IL,Illinois,township,FALSE,17155,Putnam
+1715907289,Bonpas,Bonpas,IL,Illinois,township,FALSE,17159,Richland
+1715914546,Claremont,Claremont,IL,Illinois,township,FALSE,17159,Richland
+1715918862,Decker,Decker,IL,Illinois,township,FALSE,17159,Richland
+1715919486,Denver,Denver,IL,Illinois,township,FALSE,17159,Richland
+1715929028,German,German,IL,Illinois,township,FALSE,17159,Richland
+1715946006,Madison,Madison,IL,Illinois,township,FALSE,17159,Richland
+1715953156,Noble,Noble,IL,Illinois,township,FALSE,17159,Richland
+1715955925,Olney,Olney,IL,Illinois,township,FALSE,17159,Richland
+1715961847,Preston,Preston,IL,Illinois,township,FALSE,17159,Richland
+1716101439,Andalusia,Andalusia,IL,Illinois,township,FALSE,17161,Rock Island
+1716106301,Blackhawk,Blackhawk,IL,Illinois,township,FALSE,17161,Rock Island
+1716107549,Bowling,Bowling,IL,Illinois,township,FALSE,17161,Rock Island
+1716109512,Buffalo Prairie,Buffalo Prairie,IL,Illinois,township,FALSE,17161,Rock Island
+1716110955,Canoe Creek,Canoe Creek,IL,Illinois,township,FALSE,17161,Rock Island
+1716115248,Coal Valley,Coal Valley,IL,Illinois,township,FALSE,17161,Rock Island
+1716115326,Coe,Coe,IL,Illinois,township,FALSE,17161,Rock Island
+1716116379,Cordova,Cordova,IL,Illinois,township,FALSE,17161,Rock Island
+1716120825,Drury,Drury,IL,Illinois,township,FALSE,17161,Rock Island
+1716122632,Edgington,Edgington,IL,Illinois,township,FALSE,17161,Rock Island
+1716132577,Hampton,Hampton,IL,Illinois,township,FALSE,17161,Rock Island
+1716149880,Moline,Moline,IL,Illinois,township,FALSE,17161,Rock Island
+1716161236,Port Byron,Port Byron,IL,Illinois,township,FALSE,17161,Rock Island
+1716165091,Rock Island,Rock Island,IL,Illinois,township,FALSE,17161,Rock Island
+1716166300,Rural,Rural,IL,Illinois,township,FALSE,17161,Rock Island
+1716170993,South Moline,South Moline,IL,Illinois,township,FALSE,17161,Rock Island
+1716171201,South Rock Island,South Rock Island,IL,Illinois,township,FALSE,17161,Rock Island
+1716184246,Zuma,Zuma,IL,Illinois,township,FALSE,17161,Rock Island
+1716310968,Canteen,Canteen,IL,Illinois,township,FALSE,17163,St. Clair
+1716311657,Caseyville,Caseyville,IL,Illinois,township,FALSE,17163,St. Clair
+1716312210,Centreville,Centreville,IL,Illinois,township,FALSE,17163,St. Clair
+1716324205,Engelmann,Engelmann,IL,Illinois,township,FALSE,17163,St. Clair
+1716325726,Fayetteville,Fayetteville,IL,Illinois,township,FALSE,17163,St. Clair
+1716327819,Freeburg,Freeburg,IL,Illinois,township,FALSE,17163,St. Clair
+1716342509,Lebanon,Lebanon,IL,Illinois,township,FALSE,17163,St. Clair
+1716342873,Lenzburg,Lenzburg,IL,Illinois,township,FALSE,17163,St. Clair
+1716346968,Marissa,Marissa,IL,Illinois,township,FALSE,17163,St. Clair
+1716347436,Mascoutah,Mascoutah,IL,Illinois,township,FALSE,17163,St. Clair
+1716349399,Millstadt,Millstadt,IL,Illinois,township,FALSE,17163,St. Clair
+1716352129,New Athens,New Athens,IL,Illinois,township,FALSE,17163,St. Clair
+1716355262,O'Fallon,O'Fallon,IL,Illinois,township,FALSE,17163,St. Clair
+1716361600,Prairie Du Long,Prairie Du Long,IL,Illinois,township,FALSE,17163,St. Clair
+1716366729,St. Clair,St. Clair,IL,Illinois,township,FALSE,17163,St. Clair
+1716369550,Shiloh Valley,Shiloh Valley,IL,Illinois,township,FALSE,17163,St. Clair
+1716370265,Smithton,Smithton,IL,Illinois,township,FALSE,17163,St. Clair
+1716372741,Stites,Stites,IL,Illinois,township,FALSE,17163,St. Clair
+1716372988,Stookey,Stookey,IL,Illinois,township,FALSE,17163,St. Clair
+1716373456,Sugar Loaf,Sugar Loaf,IL,Illinois,township,FALSE,17163,St. Clair
+1716509122,Brushy,Brushy,IL,Illinois,township,FALSE,17165,Saline
+1716511404,Carrier Mills,Carrier Mills,IL,Illinois,township,FALSE,17165,Saline
+1716516535,Cottage,Cottage,IL,Illinois,township,FALSE,17165,Saline
+1716521709,East Eldorado,East Eldorado,IL,Illinois,township,FALSE,17165,Saline
+1716528274,Galatia,Galatia,IL,Illinois,township,FALSE,17165,Saline
+1716533149,Harrisburg,Harrisburg,IL,Illinois,township,FALSE,17165,Saline
+1716537205,Independence,Independence,IL,Illinois,township,FALSE,17165,Saline
+1716544485,Long Branch,Long Branch,IL,Illinois,township,FALSE,17165,Saline
+1716550803,Mountain,Mountain,IL,Illinois,township,FALSE,17165,Saline
+1716562601,Raleigh,Raleigh,IL,Illinois,township,FALSE,17165,Saline
+1716563030,Rector,Rector,IL,Illinois,township,FALSE,17165,Saline
+1716572897,Stonefort,Stonefort,IL,Illinois,township,FALSE,17165,Saline
+1716574509,Tate,Tate,IL,Illinois,township,FALSE,17165,Saline
+1716702928,Auburn,Auburn,IL,Illinois,township,FALSE,17167,Sangamon
+1716703506,Ball,Ball,IL,Illinois,township,FALSE,17167,Sangamon
+1716709486,Buffalo Hart,Buffalo Hart,IL,Illinois,township,FALSE,17167,Sangamon
+1716711046,Capital,Capital,IL,Illinois,township,FALSE,17167,Sangamon
+1716711579,Cartwright,Cartwright,IL,Illinois,township,FALSE,17167,Sangamon
+1716712697,Chatham,Chatham,IL,Illinois,township,FALSE,17167,Sangamon
+1716714858,Clear Lake,Clear Lake,IL,Illinois,township,FALSE,17167,Sangamon
+1716716223,Cooper,Cooper,IL,Illinois,township,FALSE,17167,Sangamon
+1716716574,Cotton Hill,Cotton Hill,IL,Illinois,township,FALSE,17167,Sangamon
+1716718160,Curran,Curran,IL,Illinois,township,FALSE,17167,Sangamon
+1716720058,Divernon,Divernon,IL,Illinois,township,FALSE,17167,Sangamon
+1716725323,Fancy Creek,Fancy Creek,IL,Illinois,township,FALSE,17167,Sangamon
+1716728651,Gardner,Gardner,IL,Illinois,township,FALSE,17167,Sangamon
+1716737140,Illiopolis,Illiopolis,IL,Illinois,township,FALSE,17167,Sangamon
+1716737881,Island Grove,Island Grove,IL,Illinois,township,FALSE,17167,Sangamon
+1716741976,Lanesville,Lanesville,IL,Illinois,township,FALSE,17167,Sangamon
+1716744186,Loami,Loami,IL,Illinois,township,FALSE,17167,Sangamon
+1716747618,Maxwell,Maxwell,IL,Illinois,township,FALSE,17167,Sangamon
+1716748034,Mechanicsburg,Mechanicsburg,IL,Illinois,township,FALSE,17167,Sangamon
+1716752181,New Berlin,New Berlin,IL,Illinois,township,FALSE,17167,Sangamon
+1716758187,Pawnee,Pawnee,IL,Illinois,township,FALSE,17167,Sangamon
+1716764772,Rochester,Rochester,IL,Illinois,township,FALSE,17167,Sangamon
+1716772013,Springfield,Springfield,IL,Illinois,township,FALSE,17167,Sangamon
+1716774340,Talkington,Talkington,IL,Illinois,township,FALSE,17167,Sangamon
+1716781776,Williams,Williams,IL,Illinois,township,FALSE,17167,Sangamon
+1716783310,Woodside,Woodside,IL,Illinois,township,FALSE,17167,Sangamon
+1716903350,Bainbridge,Bainbridge,IL,Illinois,township,FALSE,17169,Schuyler
+1716906132,Birmingham,Birmingham,IL,Illinois,township,FALSE,17169,Schuyler
+1716908693,Brooklyn,Brooklyn,IL,Illinois,township,FALSE,17169,Schuyler
+1716908966,Browning,Browning,IL,Illinois,township,FALSE,17169,Schuyler
+1716909395,Buena Vista,Buena Vista,IL,Illinois,township,FALSE,17169,Schuyler
+1716910708,Camden,Camden,IL,Illinois,township,FALSE,17169,Schuyler
+1716927793,Frederick,Frederick,IL,Illinois,township,FALSE,17169,Schuyler
+1716934462,Hickory,Hickory,IL,Illinois,township,FALSE,17169,Schuyler
+1716936776,Huntsville,Huntsville,IL,Illinois,township,FALSE,17169,Schuyler
+1716944069,Littleton,Littleton,IL,Illinois,township,FALSE,17169,Schuyler
+1716954794,Oakland,Oakland,IL,Illinois,township,FALSE,17169,Schuyler
+1716966352,Rushville,Rushville,IL,Illinois,township,FALSE,17169,Schuyler
+1716983362,Woodstock,Woodstock,IL,Illinois,township,FALSE,17169,Schuyler
+1717302466,Ash Grove,Ash Grove,IL,Illinois,township,FALSE,17173,Shelby
+1717306002,Big Spring,Big Spring,IL,Illinois,township,FALSE,17173,Shelby
+1717314637,Clarksburg,Clarksburg,IL,Illinois,township,FALSE,17173,Shelby
+1717315417,Cold Spring,Cold Spring,IL,Illinois,township,FALSE,17173,Shelby
+1717320851,Dry Point,Dry Point,IL,Illinois,township,FALSE,17173,Shelby
+1717326337,Flat Branch,Flat Branch,IL,Illinois,township,FALSE,17173,Shelby
+1717334345,Herrick,Herrick,IL,Illinois,township,FALSE,17173,Shelby
+1717335567,Holland,Holland,IL,Illinois,township,FALSE,17173,Shelby
+1717341690,Lakewood,Lakewood,IL,Illinois,township,FALSE,17173,Shelby
+1717351245,Moweaqua,Moweaqua,IL,Illinois,township,FALSE,17173,Shelby
+1717355145,Oconee,Oconee,IL,Illinois,township,FALSE,17173,Shelby
+1717355457,Okaw,Okaw,IL,Illinois,township,FALSE,17173,Shelby
+1717358590,Penn,Penn,IL,Illinois,township,FALSE,17173,Shelby
+1717359663,Pickaway,Pickaway,IL,Illinois,township,FALSE,17173,Shelby
+1717361522,Prairie,Prairie,IL,Illinois,township,FALSE,17173,Shelby
+1717363615,Richland,Richland,IL,Illinois,township,FALSE,17173,Shelby
+1717363836,Ridge,Ridge,IL,Illinois,township,FALSE,17173,Shelby
+1717365637,Rose,Rose,IL,Illinois,township,FALSE,17173,Shelby
+1717366313,Rural,Rural,IL,Illinois,township,FALSE,17173,Shelby
+1717369199,Shelbyville,Shelbyville,IL,Illinois,township,FALSE,17173,Shelby
+1717369927,Sigel,Sigel,IL,Illinois,township,FALSE,17173,Shelby
+1717375588,Todds Point,Todds Point,IL,Illinois,township,FALSE,17173,Shelby
+1717375861,Tower Hill,Tower Hill,IL,Illinois,township,FALSE,17173,Shelby
+1717382335,Windsor,Windsor,IL,Illinois,township,FALSE,17173,Shelby
+1717523646,Elmira,Elmira,IL,Illinois,township,FALSE,17175,Stark
+1717524478,Essex,Essex,IL,Illinois,township,FALSE,17175,Stark
+1717530627,Goshen,Goshen,IL,Illinois,township,FALSE,17175,Stark
+1717556783,Osceola,Osceola,IL,Illinois,township,FALSE,17175,Stark
+1717558603,Penn,Penn,IL,Illinois,township,FALSE,17175,Stark
+1717575796,Toulon,Toulon,IL,Illinois,township,FALSE,17175,Stark
+1717577174,Valley,Valley,IL,Illinois,township,FALSE,17175,Stark
+1717580489,West Jersey,West Jersey,IL,Illinois,township,FALSE,17175,Stark
+1717709226,Buckeye,Buckeye,IL,Illinois,township,FALSE,17177,Stephenson
+1717718355,Dakota,Dakota,IL,Illinois,township,FALSE,17177,Stephenson
+1717724413,Erin,Erin,IL,Illinois,township,FALSE,17177,Stephenson
+1717726506,Florence,Florence,IL,Illinois,township,FALSE,17177,Stephenson
+1717732902,Harlem,Harlem,IL,Illinois,township,FALSE,17177,Stephenson
+1717738284,Jefferson,Jefferson,IL,Illinois,township,FALSE,17177,Stephenson
+1717739610,Kent,Kent,IL,Illinois,township,FALSE,17177,Stephenson
+1717741885,Lancaster,Lancaster,IL,Illinois,township,FALSE,17177,Stephenson
+1717744758,Loran,Loran,IL,Illinois,township,FALSE,17177,Stephenson
+1717756120,Oneco,Oneco,IL,Illinois,township,FALSE,17177,Stephenson
+1717764057,Ridott,Ridott,IL,Illinois,township,FALSE,17177,Stephenson
+1717765065,Rock Grove,Rock Grove,IL,Illinois,township,FALSE,17177,Stephenson
+1717765143,Rock Run,Rock Run,IL,Illinois,township,FALSE,17177,Stephenson
+1717769953,Silver Creek,Silver Creek,IL,Illinois,township,FALSE,17177,Stephenson
+1717778318,Waddams,Waddams,IL,Illinois,township,FALSE,17177,Stephenson
+1717780788,West Point,West Point,IL,Illinois,township,FALSE,17177,Stephenson
+1717782556,Winslow,Winslow,IL,Illinois,township,FALSE,17177,Stephenson
+1717907627,Boynton,Boynton,IL,Illinois,township,FALSE,17179,Tazewell
+1717914403,Cincinnati,Cincinnati,IL,Illinois,township,FALSE,17179,Tazewell
+1717918953,Deer Creek,Deer Creek,IL,Illinois,township,FALSE,17179,Tazewell
+1717919239,Delavan,Delavan,IL,Illinois,township,FALSE,17179,Tazewell
+1717919941,Dillon,Dillon,IL,Illinois,township,FALSE,17179,Tazewell
+1717923607,Elm Grove,Elm Grove,IL,Illinois,township,FALSE,17179,Tazewell
+1717926636,Fondulac,Fondulac,IL,Illinois,township,FALSE,17179,Tazewell
+1717931940,Groveland,Groveland,IL,Illinois,township,FALSE,17179,Tazewell
+1717935359,Hittle,Hittle,IL,Illinois,township,FALSE,17179,Tazewell
+1717936139,Hopedale,Hopedale,IL,Illinois,township,FALSE,17179,Tazewell
+1717944017,Little Mackinaw,Little Mackinaw,IL,Illinois,township,FALSE,17179,Tazewell
+1717945792,Mackinaw,Mackinaw,IL,Illinois,township,FALSE,17179,Tazewell
+1717946266,Malone,Malone,IL,Illinois,township,FALSE,17179,Tazewell
+1717950634,Morton,Morton,IL,Illinois,township,FALSE,17179,Tazewell
+1717958460,Pekin,Pekin,IL,Illinois,township,FALSE,17179,Tazewell
+1717967483,Sand Prairie,Sand Prairie,IL,Illinois,township,FALSE,17179,Tazewell
+1717972130,Spring Lake,Spring Lake,IL,Illinois,township,FALSE,17179,Tazewell
+1717975978,Tremont,Tremont,IL,Illinois,township,FALSE,17179,Tazewell
+1717979046,Washington,Washington,IL,Illinois,township,FALSE,17179,Tazewell
+1718306678,Blount,Blount,IL,Illinois,township,FALSE,17183,Vermilion
+1718310162,Butler,Butler,IL,Illinois,township,FALSE,17183,Vermilion
+1718311449,Carroll,Carroll,IL,Illinois,township,FALSE,17183,Vermilion
+1718311787,Catlin,Catlin,IL,Illinois,township,FALSE,17183,Vermilion
+1718318576,Danville,Danville,IL,Illinois,township,FALSE,17183,Vermilion
+1718323932,Elwood,Elwood,IL,Illinois,township,FALSE,17183,Vermilion
+1718328976,Georgetown,Georgetown,IL,Illinois,township,FALSE,17183,Vermilion
+1718330965,Grant,Grant,IL,Illinois,township,FALSE,17183,Vermilion
+1718338180,Jamaica,Jamaica,IL,Illinois,township,FALSE,17183,Vermilion
+1718344953,Love,Love,IL,Illinois,township,FALSE,17183,Vermilion
+1718345772,McKendree,McKendree,IL,Illinois,township,FALSE,17183,Vermilion
+1718348775,Middlefork,Middlefork,IL,Illinois,township,FALSE,17183,Vermilion
+1718352454,Newell,Newell,IL,Illinois,township,FALSE,17183,Vermilion
+1718355015,Oakwood,Oakwood,IL,Illinois,township,FALSE,17183,Vermilion
+1718359832,Pilot,Pilot,IL,Illinois,township,FALSE,17183,Vermilion
+1718365949,Ross,Ross,IL,Illinois,township,FALSE,17183,Vermilion
+1718369849,Sidell,Sidell,IL,Illinois,township,FALSE,17183,Vermilion
+1718371227,South Ross,South Ross,IL,Illinois,township,FALSE,17183,Vermilion
+1718377304,Vance,Vance,IL,Illinois,township,FALSE,17183,Vermilion
+1718705560,Berwick,Berwick,IL,Illinois,township,FALSE,17187,Warren
+1718715404,Coldbrook,Coldbrook,IL,Illinois,township,FALSE,17187,Warren
+1718723516,Ellison,Ellison,IL,Illinois,township,FALSE,17187,Warren
+1718726610,Floyd,Floyd,IL,Illinois,township,FALSE,17187,Warren
+1718731277,Greenbush,Greenbush,IL,Illinois,township,FALSE,17187,Warren
+1718732226,Hale,Hale,IL,Illinois,township,FALSE,17187,Warren
+1718739396,Kelly,Kelly,IL,Illinois,township,FALSE,17187,Warren
+1718742847,Lenox,Lenox,IL,Illinois,township,FALSE,17187,Warren
+1718750023,Monmouth,Monmouth,IL,Illinois,township,FALSE,17187,Warren
+1718760898,Point Pleasant,Point Pleasant,IL,Illinois,township,FALSE,17187,Warren
+1718765858,Roseville,Roseville,IL,Illinois,township,FALSE,17187,Warren
+1718772065,Spring Grove,Spring Grove,IL,Illinois,township,FALSE,17187,Warren
+1718773716,Sumner,Sumner,IL,Illinois,township,FALSE,17187,Warren
+1718774093,Swan,Swan,IL,Illinois,township,FALSE,17187,Warren
+1718775692,Tompkins,Tompkins,IL,Illinois,township,FALSE,17187,Warren
+1718902544,Ashley,Ashley,IL,Illinois,township,FALSE,17189,Washington
+1718904442,Beaucoup,Beaucoup,IL,Illinois,township,FALSE,17189,Washington
+1718907172,Bolo,Bolo,IL,Illinois,township,FALSE,17189,Washington
+1718917042,Covington,Covington,IL,Illinois,township,FALSE,17189,Washington
+1718920877,Du Bois,Du Bois,IL,Illinois,township,FALSE,17189,Washington
+1718936360,Hoyleton,Hoyleton,IL,Illinois,township,FALSE,17189,Washington
+1718937790,Irvington,Irvington,IL,Illinois,township,FALSE,17189,Washington
+1718938453,Johannisburg,Johannisburg,IL,Illinois,township,FALSE,17189,Washington
+1718944108,Lively Grove,Lively Grove,IL,Illinois,township,FALSE,17189,Washington
+1718951713,Nashville,Nashville,IL,Illinois,township,FALSE,17189,Washington
+1718954599,Oakdale,Oakdale,IL,Illinois,township,FALSE,17189,Washington
+1718955483,Okawville,Okawville,IL,Illinois,township,FALSE,17189,Washington
+1718959858,Pilot Knob,Pilot Knob,IL,Illinois,township,FALSE,17189,Washington
+1718960807,Plum Hill,Plum Hill,IL,Illinois,township,FALSE,17189,Washington
+1718963732,Richview,Richview,IL,Illinois,township,FALSE,17189,Washington
+1718977434,Venedy,Venedy,IL,Illinois,township,FALSE,17189,Washington
+1719102297,Arrington,Arrington,IL,Illinois,township,FALSE,17191,Wayne
+1719103753,Barnhill,Barnhill,IL,Illinois,township,FALSE,17191,Wayne
+1719104559,Bedford,Bedford,IL,Illinois,township,FALSE,17191,Wayne
+1719105521,Berry,Berry,IL,Illinois,township,FALSE,17191,Wayne
+1719105950,Big Mound,Big Mound,IL,Illinois,township,FALSE,17191,Wayne
+1719123685,Elm River,Elm River,IL,Illinois,township,FALSE,17191,Wayne
+1719127364,Four Mile,Four Mile,IL,Illinois,township,FALSE,17191,Wayne
+1719128534,Garden Hill,Garden Hill,IL,Illinois,township,FALSE,17191,Wayne
+1719131953,Grover,Grover,IL,Illinois,township,FALSE,17191,Wayne
+1719134501,Hickory Hill,Hickory Hill,IL,Illinois,township,FALSE,17191,Wayne
+1719137387,Indian Prairie,Indian Prairie,IL,Illinois,township,FALSE,17191,Wayne
+1719138258,Jasper,Jasper,IL,Illinois,township,FALSE,17191,Wayne
+1719139285,Keith,Keith,IL,Illinois,township,FALSE,17191,Wayne
+1719141755,Lamard,Lamard,IL,Illinois,township,FALSE,17191,Wayne
+1719142626,Leech,Leech,IL,Illinois,township,FALSE,17191,Wayne
+1719147501,Massilon,Massilon,IL,Illinois,township,FALSE,17191,Wayne
+1719150946,Mount Erie,Mount Erie,IL,Illinois,township,FALSE,17191,Wayne
+1719156367,Orchard,Orchard,IL,Illinois,township,FALSE,17191,Wayne
+1719156510,Orel,Orel,IL,Illinois,township,FALSE,17191,Wayne
+1719184194,Zif,Zif,IL,Illinois,township,FALSE,17191,Wayne
+1719309902,Burnt Prairie,Burnt Prairie,IL,Illinois,township,FALSE,17193,White
+1719311306,Carmi,Carmi,IL,Illinois,township,FALSE,17193,White
+1719324088,Emma,Emma,IL,Illinois,township,FALSE,17193,White
+1719324192,Enfield,Enfield,IL,Illinois,township,FALSE,17193,White
+1719331069,Gray,Gray,IL,Illinois,township,FALSE,17193,White
+1719333591,Hawthorne,Hawthorne,IL,Illinois,township,FALSE,17193,White
+1719334228,Heralds Prairie,Heralds Prairie,IL,Illinois,township,FALSE,17193,White
+1719337231,Indian Creek,Indian Creek,IL,Illinois,township,FALSE,17193,White
+1719349360,Mill Shoals,Mill Shoals,IL,Illinois,township,FALSE,17193,White
+1719359507,Phillips,Phillips,IL,Illinois,township,FALSE,17193,White
+1719500529,Albany,Albany,IL,Illinois,township,FALSE,17195,Whiteside
+1719515144,Clyde,Clyde,IL,Illinois,township,FALSE,17195,Whiteside
+1719515651,Coloma,Coloma,IL,Illinois,township,FALSE,17195,Whiteside
+1719524387,Erie,Erie,IL,Illinois,township,FALSE,17195,Whiteside
+1719525817,Fenton,Fenton,IL,Illinois,township,FALSE,17195,Whiteside
+1719528157,Fulton,Fulton,IL,Illinois,township,FALSE,17195,Whiteside
+1719528586,Garden Plain,Garden Plain,IL,Illinois,township,FALSE,17195,Whiteside
+1719528833,Genesee,Genesee,IL,Illinois,township,FALSE,17195,Whiteside
+1719532174,Hahnaman,Hahnaman,IL,Illinois,township,FALSE,17195,Whiteside
+1719536178,Hopkins,Hopkins,IL,Illinois,township,FALSE,17195,Whiteside
+1719536581,Hume,Hume,IL,Illinois,township,FALSE,17195,Whiteside
+1719538700,Jordan,Jordan,IL,Illinois,township,FALSE,17195,Whiteside
+1719545291,Lyndon,Lyndon,IL,Illinois,township,FALSE,17195,Whiteside
+1719550270,Montmorency,Montmorency,IL,Illinois,township,FALSE,17195,Whiteside
+1719551076,Mount Pleasant,Mount Pleasant,IL,Illinois,township,FALSE,17195,Whiteside
+1719552857,Newton,Newton,IL,Illinois,township,FALSE,17195,Whiteside
+1719561262,Portland,Portland,IL,Illinois,township,FALSE,17195,Whiteside
+1719561990,Prophetstown,Prophetstown,IL,Illinois,township,FALSE,17195,Whiteside
+1719572553,Sterling,Sterling,IL,Illinois,township,FALSE,17195,Whiteside
+1719574483,Tampico,Tampico,IL,Illinois,township,FALSE,17195,Whiteside
+1719576758,Union Grove,Union Grove,IL,Illinois,township,FALSE,17195,Whiteside
+1719577070,Ustick,Ustick,IL,Illinois,township,FALSE,17195,Whiteside
+1719712483,Channahon,Channahon,IL,Illinois,township,FALSE,17197,Will
+1719717536,Crete,Crete,IL,Illinois,township,FALSE,17197,Will
+1719718199,Custer,Custer,IL,Illinois,township,FALSE,17197,Will
+1719721241,Du Page,Du Page,IL,Illinois,township,FALSE,17197,Will
+1719726519,Florence,Florence,IL,Illinois,township,FALSE,17197,Will
+1719727631,Frankfort,Frankfort,IL,Illinois,township,FALSE,17197,Will
+1719731394,Green Garden,Green Garden,IL,Illinois,township,FALSE,17197,Will
+1719735827,Homer,Homer,IL,Illinois,township,FALSE,17197,Will
+1719738076,Jackson,Jackson,IL,Illinois,township,FALSE,17197,Will
+1719738583,Joliet,Joliet,IL,Illinois,township,FALSE,17197,Will
+1719744238,Lockport,Lockport,IL,Illinois,township,FALSE,17197,Will
+1719746370,Manhattan,Manhattan,IL,Illinois,township,FALSE,17197,Will
+1719749958,Monee,Monee,IL,Illinois,township,FALSE,17197,Will
+1719752597,New Lenox,New Lenox,IL,Illinois,township,FALSE,17197,Will
+1719759065,Peotone,Peotone,IL,Illinois,township,FALSE,17197,Will
+1719760300,Plainfield,Plainfield,IL,Illinois,township,FALSE,17197,Will
+1719763108,Reed,Reed,IL,Illinois,township,FALSE,17197,Will
+1719776212,Troy,Troy,IL,Illinois,township,FALSE,17197,Will
+1719779059,Washington,Washington,IL,Illinois,township,FALSE,17197,Will
+1719779865,Wesley,Wesley,IL,Illinois,township,FALSE,17197,Will
+1719781035,Wheatland,Wheatland,IL,Illinois,township,FALSE,17197,Will
+1719781711,Will,Will,IL,Illinois,township,FALSE,17197,Will
+1719782114,Wilmington,Wilmington,IL,Illinois,township,FALSE,17197,Will
+1719782244,Wilton,Wilton,IL,Illinois,township,FALSE,17197,Will
+1720109915,Burritt,Burritt,IL,Illinois,township,FALSE,17201,Winnebago
+1720113087,Cherry Valley,Cherry Valley,IL,Illinois,township,FALSE,17201,Winnebago
+1720121293,Durand,Durand,IL,Illinois,township,FALSE,17201,Winnebago
+1720132928,Harlem,Harlem,IL,Illinois,township,FALSE,17201,Winnebago
+1720133188,Harrison,Harrison,IL,Illinois,township,FALSE,17201,Winnebago
+1720142054,Laona,Laona,IL,Illinois,township,FALSE,17201,Winnebago
+1720157069,Owen,Owen,IL,Illinois,township,FALSE,17201,Winnebago
+1720158421,Pecatonica,Pecatonica,IL,Illinois,township,FALSE,17201,Winnebago
+1720165013,Rockford,Rockford,IL,Illinois,township,FALSE,17201,Winnebago
+1720165169,Rockton,Rockton,IL,Illinois,township,FALSE,17201,Winnebago
+1720165624,Roscoe,Roscoe,IL,Illinois,township,FALSE,17201,Winnebago
+1720168783,Seward,Seward,IL,Illinois,township,FALSE,17201,Winnebago
+1720169615,Shirland,Shirland,IL,Illinois,township,FALSE,17201,Winnebago
+1720182504,Winnebago,Winnebago,IL,Illinois,township,FALSE,17201,Winnebago
+1720311878,Cazenovia,Cazenovia,IL,Illinois,township,FALSE,17203,Woodford
+1720314793,Clayton,Clayton,IL,Illinois,township,FALSE,17203,Woodford
+1720317861,Cruger,Cruger,IL,Illinois,township,FALSE,17203,Woodford
+1720323750,El Paso,El Paso,IL,Illinois,township,FALSE,17203,Woodford
+1720331355,Greene,Greene,IL,Illinois,township,FALSE,17203,Woodford
+1720339012,Kansas,Kansas,IL,Illinois,township,FALSE,17203,Woodford
+1720343835,Linn,Linn,IL,Illinois,township,FALSE,17203,Woodford
+1720348619,Metamora,Metamora,IL,Illinois,township,FALSE,17203,Woodford
+1720349581,Minonk,Minonk,IL,Illinois,township,FALSE,17203,Woodford
+1720350231,Montgomery,Montgomery,IL,Illinois,township,FALSE,17203,Woodford
+1720355821,Olio,Olio,IL,Illinois,township,FALSE,17203,Woodford
+1720357290,Palestine,Palestine,IL,Illinois,township,FALSE,17203,Woodford
+1720357537,Panola,Panola,IL,Illinois,township,FALSE,17203,Woodford
+1720358018,Partridge,Partridge,IL,Illinois,township,FALSE,17203,Woodford
+1720364603,Roanoke,Roanoke,IL,Illinois,township,FALSE,17203,Woodford
+1720371611,Spring Bay,Spring Bay,IL,Illinois,township,FALSE,17203,Woodford
+1720383544,Worth,Worth,IL,Illinois,township,FALSE,17203,Woodford

@@ -1,0 +1,777 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+3700160,Aberdeen,Aberdeen,NC,North Carolina,town,TRUE,37125,Moore
+3700440,Advance,Advance,NC,North Carolina,cdp,FALSE,37059,Davie
+3700500,Ahoskie,Ahoskie,NC,North Carolina,town,TRUE,37091,Hertford
+3700640,Alamance,Alamance,NC,North Carolina,village,TRUE,37001,Alamance
+3700680,Albemarle,Albemarle,NC,North Carolina,city,TRUE,37167,Stanly
+3700880,Alexis,Alexis,NC,North Carolina,cdp,FALSE,37071,Gaston
+3701000,Alliance,Alliance,NC,North Carolina,town,TRUE,37137,Pamlico
+3701140,Altamahaw,Altamahaw,NC,North Carolina,cdp,FALSE,37001,Alamance
+3701340,Anderson Creek,Anderson Creek,NC,North Carolina,cdp,FALSE,37085,Harnett
+3701380,Andrews,Andrews,NC,North Carolina,town,TRUE,37039,Cherokee
+3701400,Angier,Angier,NC,North Carolina,town,TRUE,37085,Harnett
+3701420,Ansonville,Ansonville,NC,North Carolina,town,TRUE,37007,Anson
+3701520,Apex,Apex,NC,North Carolina,town,TRUE,37183,Wake
+3701560,Aquadale,Aquadale,NC,North Carolina,cdp,FALSE,37167,Stanly
+3701640,Arapahoe,Arapahoe,NC,North Carolina,town,TRUE,37137,Pamlico
+3701720,Archdale,Archdale,NC,North Carolina,city,TRUE,37151,Randolph
+3701760,Archer Lodge,Archer Lodge,NC,North Carolina,town,TRUE,37101,Johnston
+3701972,Arrowhead Beach,Arrowhead Beach,NC,North Carolina,cdp,FALSE,37041,Chowan
+3702080,Asheboro,Asheboro,NC,North Carolina,city,TRUE,37151,Randolph
+3702140,Asheville,Asheville,NC,North Carolina,city,TRUE,37021,Buncombe
+3702240,Ashley Heights,Ashley Heights,NC,North Carolina,cdp,FALSE,37093,Hoke
+3702320,Askewville,Askewville,NC,North Carolina,town,TRUE,37015,Bertie
+3702460,Atkinson,Atkinson,NC,North Carolina,town,TRUE,37141,Pender
+3702480,Atlantic,Atlantic,NC,North Carolina,cdp,FALSE,37031,Carteret
+3702500,Atlantic Beach,Atlantic Beach,NC,North Carolina,town,TRUE,37031,Carteret
+3702580,Aulander,Aulander,NC,North Carolina,town,TRUE,37015,Bertie
+3702620,Aurora,Aurora,NC,North Carolina,town,TRUE,37013,Beaufort
+3702700,Autryville,Autryville,NC,North Carolina,town,TRUE,37163,Sampson
+3702760,Avery Creek,Avery Creek,NC,North Carolina,cdp,FALSE,37021,Buncombe
+3702780,Avon,Avon,NC,North Carolina,cdp,FALSE,37055,Dare
+3702840,Ayden,Ayden,NC,North Carolina,town,TRUE,37147,Pitt
+3702960,Badin,Badin,NC,North Carolina,town,TRUE,37167,Stanly
+3703020,Bailey,Bailey,NC,North Carolina,town,TRUE,37127,Nash
+3703100,Bakersville,Bakersville,NC,North Carolina,town,TRUE,37121,Mitchell
+3703150,Bald Head Island,Bald Head Island,NC,North Carolina,village,TRUE,37019,Brunswick
+3703220,Balfour,Balfour,NC,North Carolina,cdp,FALSE,37089,Henderson
+3703500,Banner Elk,Banner Elk,NC,North Carolina,town,TRUE,37011,Avery
+3703530,Barbecue,Barbecue,NC,North Carolina,cdp,FALSE,37085,Harnett
+3703640,Barker Heights,Barker Heights,NC,North Carolina,cdp,FALSE,37089,Henderson
+3703665,Barker Ten Mile,Barker Ten Mile,NC,North Carolina,cdp,FALSE,37155,Robeson
+3703720,Barnardsville,Barnardsville,NC,North Carolina,cdp,FALSE,37021,Buncombe
+3703840,Bath,Bath,NC,North Carolina,town,TRUE,37013,Beaufort
+3703960,Bayboro,Bayboro,NC,North Carolina,town,TRUE,37137,Pamlico
+3704015,Bayshore,Bayshore,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3704040,Bayview,Bayview,NC,North Carolina,cdp,FALSE,37013,Beaufort
+3704180,Bear Grass,Bear Grass,NC,North Carolina,town,TRUE,37117,Martin
+3704260,Beaufort,Beaufort,NC,North Carolina,town,TRUE,37031,Carteret
+3704510,Beech Mountain,Beech Mountain,NC,North Carolina,town,TRUE,37189,Watauga
+3704640,Belhaven,Belhaven,NC,North Carolina,town,TRUE,37013,Beaufort
+3704680,Bell Arthur,Bell Arthur,NC,North Carolina,cdp,FALSE,37147,Pitt
+3704840,Belmont,Belmont,NC,North Carolina,city,TRUE,37071,Gaston
+3704950,Belville,Belville,NC,North Carolina,town,TRUE,37019,Brunswick
+3704955,Belvoir,Belvoir,NC,North Carolina,cdp,FALSE,37147,Pitt
+3704960,Belwood,Belwood,NC,North Carolina,town,TRUE,37045,Cleveland
+3705020,Bennett,Bennett,NC,North Carolina,cdp,FALSE,37037,Chatham
+3705040,Benson,Benson,NC,North Carolina,town,TRUE,37101,Johnston
+3705049,Bent Creek,Bent Creek,NC,North Carolina,cdp,FALSE,37021,Buncombe
+3705135,Bermuda Run,Bermuda Run,NC,North Carolina,town,TRUE,37059,Davie
+3705220,Bessemer City,Bessemer City,NC,North Carolina,city,TRUE,37071,Gaston
+3705340,Bethania,Bethania,NC,North Carolina,town,TRUE,37067,Forsyth
+3705460,Bethel,Bethel,NC,North Carolina,town,TRUE,37147,Pitt
+3705530,Bethlehem,Bethlehem,NC,North Carolina,cdp,FALSE,37003,Alexander
+3705660,Beulaville,Beulaville,NC,North Carolina,town,TRUE,37061,Duplin
+3705880,Biltmore Forest,Biltmore Forest,NC,North Carolina,town,TRUE,37021,Buncombe
+3706000,Biscoe,Biscoe,NC,North Carolina,town,TRUE,37123,Montgomery
+3706080,Black Creek,Black Creek,NC,North Carolina,town,TRUE,37195,Wilson
+3706140,Black Mountain,Black Mountain,NC,North Carolina,town,TRUE,37021,Buncombe
+3706240,Bladenboro,Bladenboro,NC,North Carolina,town,TRUE,37017,Bladen
+3706500,Blowing Rock,Blowing Rock,NC,North Carolina,town,TRUE,37189,Watauga
+3706510,Blue Clay Farms,Blue Clay Farms,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3706660,Boardman,Boardman,NC,North Carolina,town,TRUE,37047,Columbus
+3706740,Bogue,Bogue,NC,North Carolina,town,TRUE,37031,Carteret
+3706760,Boiling Spring Lakes,Boiling Spring Lakes,NC,North Carolina,city,TRUE,37019,Brunswick
+3706800,Boiling Springs,Boiling Springs,NC,North Carolina,town,TRUE,37045,Cleveland
+3706820,Bolivia,Bolivia,NC,North Carolina,town,TRUE,37019,Brunswick
+3706860,Bolton,Bolton,NC,North Carolina,town,TRUE,37047,Columbus
+3706980,Bonnetsville,Bonnetsville,NC,North Carolina,cdp,FALSE,37163,Sampson
+3707080,Boone,Boone,NC,North Carolina,town,TRUE,37189,Watauga
+3707140,Boonville,Boonville,NC,North Carolina,town,TRUE,37197,Yadkin
+3707220,Bostic,Bostic,NC,North Carolina,town,TRUE,37161,Rutherford
+3707340,Bowdens,Bowdens,NC,North Carolina,cdp,FALSE,37061,Duplin
+3707400,Bowmore,Bowmore,NC,North Carolina,cdp,FALSE,37093,Hoke
+3707588,Brandywine Bay,Brandywine Bay,NC,North Carolina,cdp,FALSE,37031,Carteret
+3707720,Brevard,Brevard,NC,North Carolina,city,TRUE,37175,Transylvania
+3707748,Briar Chapel,Briar Chapel,NC,North Carolina,cdp,FALSE,37037,Chatham
+3707765,Brices Creek,Brices Creek,NC,North Carolina,cdp,FALSE,37049,Craven
+3707860,Bridgeton,Bridgeton,NC,North Carolina,town,TRUE,37049,Craven
+3708040,Broad Creek,Broad Creek,NC,North Carolina,cdp,FALSE,37031,Carteret
+3708080,Broadway,Broadway,NC,North Carolina,town,TRUE,37105,Lee
+3708110,Brogden,Brogden,NC,North Carolina,cdp,FALSE,37191,Wayne
+3708140,Brookford,Brookford,NC,North Carolina,town,TRUE,37035,Catawba
+3708420,Brunswick,Brunswick,NC,North Carolina,town,TRUE,37047,Columbus
+3708480,Bryson City,Bryson City,NC,North Carolina,town,TRUE,37173,Swain
+3708760,Buies Creek,Buies Creek,NC,North Carolina,cdp,FALSE,37085,Harnett
+3708860,Bunn,Bunn,NC,North Carolina,town,TRUE,37069,Franklin
+3708880,Bunnlevel,Bunnlevel,NC,North Carolina,cdp,FALSE,37085,Harnett
+3708960,Burgaw,Burgaw,NC,North Carolina,town,TRUE,37141,Pender
+3709060,Burlington,Burlington,NC,North Carolina,city,TRUE,37001,Alamance
+3709140,Burnsville,Burnsville,NC,North Carolina,town,TRUE,37199,Yancey
+3709360,Butner,Butner,NC,North Carolina,town,TRUE,37077,Granville
+3709380,Butters,Butters,NC,North Carolina,cdp,FALSE,37017,Bladen
+3709400,Buxton,Buxton,NC,North Carolina,cdp,FALSE,37055,Dare
+3709530,Cajah's Mountain,Cajah's Mountain,NC,North Carolina,town,TRUE,37027,Caldwell
+3709540,Calabash,Calabash,NC,North Carolina,town,TRUE,37019,Brunswick
+3709760,Calypso,Calypso,NC,North Carolina,town,TRUE,37061,Duplin
+3709780,Camden,Camden,NC,North Carolina,cdp,FALSE,37029,Camden
+3709800,Cameron,Cameron,NC,North Carolina,town,TRUE,37125,Moore
+3710120,Candor,Candor,NC,North Carolina,town,TRUE,37123,Montgomery
+3710240,Canton,Canton,NC,North Carolina,town,TRUE,37087,Haywood
+3710260,Cape Carteret,Cape Carteret,NC,North Carolina,town,TRUE,37031,Carteret
+3710264,Cape Colony,Cape Colony,NC,North Carolina,cdp,FALSE,37041,Chowan
+3710460,Caroleen,Caroleen,NC,North Carolina,cdp,FALSE,37161,Rutherford
+3710500,Carolina Beach,Carolina Beach,NC,North Carolina,town,TRUE,37129,New Hanover
+3710532,Carolina Meadows,Carolina Meadows,NC,North Carolina,cdp,FALSE,37037,Chatham
+3710550,Carolina Shores,Carolina Shores,NC,North Carolina,town,TRUE,37019,Brunswick
+3710620,Carrboro,Carrboro,NC,North Carolina,town,TRUE,37135,Orange
+3710680,Carthage,Carthage,NC,North Carolina,town,TRUE,37125,Moore
+3710740,Cary,Cary,NC,North Carolina,town,TRUE,37183,Wake
+3710760,Casar,Casar,NC,North Carolina,town,TRUE,37045,Cleveland
+3710800,Cashiers,Cashiers,NC,North Carolina,cdp,FALSE,37099,Jackson
+3710860,Castalia,Castalia,NC,North Carolina,town,TRUE,37127,Nash
+3710880,Castle Hayne,Castle Hayne,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3710960,Caswell Beach,Caswell Beach,NC,North Carolina,town,TRUE,37019,Brunswick
+3710980,Catawba,Catawba,NC,North Carolina,town,TRUE,37035,Catawba
+3711340,Cedar Point,Cedar Point,NC,North Carolina,town,TRUE,37031,Carteret
+3711352,Cedar Rock,Cedar Rock,NC,North Carolina,village,TRUE,37027,Caldwell
+3711560,Centerville,Centerville,NC,North Carolina,cdp,FALSE,37069,Franklin
+3711620,Cerro Gordo,Cerro Gordo,NC,North Carolina,town,TRUE,37047,Columbus
+3711640,Chadbourn,Chadbourn,NC,North Carolina,town,TRUE,37047,Columbus
+3711800,Chapel Hill,Chapel Hill,NC,North Carolina,town,TRUE,37135,Orange
+3712000,Charlotte,Charlotte,NC,North Carolina,city,TRUE,37119,Mecklenburg
+3712140,Cherokee,Cherokee,NC,North Carolina,cdp,FALSE,37173,Swain
+3712186,Cherry Branch,Cherry Branch,NC,North Carolina,cdp,FALSE,37049,Craven
+3712340,Cherryville,Cherryville,NC,North Carolina,city,TRUE,37071,Gaston
+3712460,Chimney Rock Village,Chimney Rock Village,NC,North Carolina,village,TRUE,37161,Rutherford
+3712480,China Grove,China Grove,NC,North Carolina,town,TRUE,37159,Rowan
+3712520,Chinquapin,Chinquapin,NC,North Carolina,cdp,FALSE,37061,Duplin
+3712580,Chocowinity,Chocowinity,NC,North Carolina,town,TRUE,37013,Beaufort
+3712590,Chowan Beach,Chowan Beach,NC,North Carolina,cdp,FALSE,37041,Chowan
+3712720,Claremont,Claremont,NC,North Carolina,city,TRUE,37035,Catawba
+3712780,Clarkton,Clarkton,NC,North Carolina,town,TRUE,37017,Bladen
+3712860,Clayton,Clayton,NC,North Carolina,town,TRUE,37101,Johnston
+3712960,Clemmons,Clemmons,NC,North Carolina,village,TRUE,37067,Forsyth
+3713000,Cleveland,Cleveland,NC,North Carolina,town,TRUE,37159,Rowan
+3713100,Cliffside,Cliffside,NC,North Carolina,cdp,FALSE,37161,Rutherford
+3713240,Clinton,Clinton,NC,North Carolina,city,TRUE,37163,Sampson
+3713280,Clyde,Clyde,NC,North Carolina,town,TRUE,37087,Haywood
+3713360,Coats,Coats,NC,North Carolina,town,TRUE,37085,Harnett
+3713460,Cofield,Cofield,NC,North Carolina,village,TRUE,37091,Hertford
+3713500,Coinjock,Coinjock,NC,North Carolina,cdp,FALSE,37053,Currituck
+3713560,Colerain,Colerain,NC,North Carolina,town,TRUE,37015,Bertie
+3713940,Columbia,Columbia,NC,North Carolina,town,TRUE,37177,Tyrrell
+3713980,Columbus,Columbus,NC,North Carolina,town,TRUE,37149,Polk
+3714060,Como,Como,NC,North Carolina,town,TRUE,37091,Hertford
+3714100,Concord,Concord,NC,North Carolina,city,TRUE,37025,Cabarrus
+3714200,Conetoe,Conetoe,NC,North Carolina,town,TRUE,37065,Edgecombe
+3714280,Connelly Springs,Connelly Springs,NC,North Carolina,town,TRUE,37023,Burke
+3714340,Conover,Conover,NC,North Carolina,city,TRUE,37035,Catawba
+3714400,Conway,Conway,NC,North Carolina,town,TRUE,37131,Northampton
+3714460,Cooleemee,Cooleemee,NC,North Carolina,town,TRUE,37059,Davie
+3714600,Cordova,Cordova,NC,North Carolina,cdp,FALSE,37153,Richmond
+3714700,Cornelius,Cornelius,NC,North Carolina,town,TRUE,37119,Mecklenburg
+3715020,Cove City,Cove City,NC,North Carolina,town,TRUE,37049,Craven
+3715040,Cove Creek,Cove Creek,NC,North Carolina,cdp,FALSE,37189,Watauga
+3715260,Cramerton,Cramerton,NC,North Carolina,town,TRUE,37071,Gaston
+3715320,Creedmoor,Creedmoor,NC,North Carolina,city,TRUE,37077,Granville
+3715420,Creswell,Creswell,NC,North Carolina,town,TRUE,37187,Washington
+3715440,Cricket,Cricket,NC,North Carolina,cdp,FALSE,37193,Wilkes
+3715580,Crossnore,Crossnore,NC,North Carolina,town,TRUE,37011,Avery
+3715640,Crouse,Crouse,NC,North Carolina,cdp,FALSE,37109,Lincoln
+3715880,Cullowhee,Cullowhee,NC,North Carolina,cdp,FALSE,37099,Jackson
+3716084,Cypress Landing,Cypress Landing,NC,North Carolina,cdp,FALSE,37013,Beaufort
+3716180,Dallas,Dallas,NC,North Carolina,town,TRUE,37071,Gaston
+3716220,Dana,Dana,NC,North Carolina,cdp,FALSE,37089,Henderson
+3716240,Danbury,Danbury,NC,North Carolina,town,TRUE,37169,Stokes
+3716400,Davidson,Davidson,NC,North Carolina,town,TRUE,37119,Mecklenburg
+3716480,Davis,Davis,NC,North Carolina,cdp,FALSE,37031,Carteret
+3716720,Deep Run,Deep Run,NC,North Carolina,cdp,FALSE,37107,Lenoir
+3716730,Deercroft,Deercroft,NC,North Carolina,cdp,FALSE,37165,Scotland
+3716780,Delco,Delco,NC,North Carolina,cdp,FALSE,37047,Columbus
+3716820,Dellview,Dellview,NC,North Carolina,town,TRUE,37071,Gaston
+3716860,Delway,Delway,NC,North Carolina,cdp,FALSE,37163,Sampson
+3716980,Denton,Denton,NC,North Carolina,town,TRUE,37057,Davidson
+3717000,Denver,Denver,NC,North Carolina,cdp,FALSE,37109,Lincoln
+3717180,Dillsboro,Dillsboro,NC,North Carolina,town,TRUE,37099,Jackson
+3717325,Dobbins Heights,Dobbins Heights,NC,North Carolina,town,TRUE,37153,Richmond
+3717340,Dobson,Dobson,NC,North Carolina,town,TRUE,37171,Surry
+3717520,Dortches,Dortches,NC,North Carolina,town,TRUE,37127,Nash
+3717660,Dover,Dover,NC,North Carolina,town,TRUE,37049,Craven
+3717860,Drexel,Drexel,NC,North Carolina,town,TRUE,37023,Burke
+3718040,Dublin,Dublin,NC,North Carolina,town,TRUE,37017,Bladen
+3718060,Duck,Duck,NC,North Carolina,town,TRUE,37055,Dare
+3718080,Dudley,Dudley,NC,North Carolina,cdp,FALSE,37191,Wayne
+3718300,Dundarrach,Dundarrach,NC,North Carolina,cdp,FALSE,37093,Hoke
+3718320,Dunn,Dunn,NC,North Carolina,city,TRUE,37085,Harnett
+3719000,Durham,Durham,NC,North Carolina,city,TRUE,37063,Durham
+3719140,Earl,Earl,NC,North Carolina,town,TRUE,37045,Cleveland
+3719300,East Arcadia,East Arcadia,NC,North Carolina,town,TRUE,37017,Bladen
+3719320,East Bend,East Bend,NC,North Carolina,town,TRUE,37197,Yadkin
+3719420,East Flat Rock,East Flat Rock,NC,North Carolina,cdp,FALSE,37089,Henderson
+3719740,Eastover,Eastover,NC,North Carolina,town,TRUE,37051,Cumberland
+3719800,East Rockingham,East Rockingham,NC,North Carolina,cdp,FALSE,37153,Richmond
+3719860,East Spencer,East Spencer,NC,North Carolina,town,TRUE,37159,Rowan
+3720080,Eden,Eden,NC,North Carolina,city,TRUE,37157,Rockingham
+3720120,Edenton,Edenton,NC,North Carolina,town,TRUE,37041,Chowan
+3720280,Edneyville,Edneyville,NC,North Carolina,cdp,FALSE,37089,Henderson
+3720420,Efland,Efland,NC,North Carolina,cdp,FALSE,37135,Orange
+3720580,Elizabeth City,Elizabeth City,NC,North Carolina,city,TRUE,37139,Pasquotank
+3720600,Elizabethtown,Elizabethtown,NC,North Carolina,town,TRUE,37017,Bladen
+3720620,Elkin,Elkin,NC,North Carolina,town,TRUE,37171,Surry
+3720700,Elk Park,Elk Park,NC,North Carolina,town,TRUE,37011,Avery
+3720780,Ellenboro,Ellenboro,NC,North Carolina,town,TRUE,37161,Rutherford
+3720840,Ellerbe,Ellerbe,NC,North Carolina,town,TRUE,37153,Richmond
+3720980,Elm City,Elm City,NC,North Carolina,town,TRUE,37195,Wilson
+3721095,Elon,Elon,NC,North Carolina,town,TRUE,37001,Alamance
+3721120,Elrod,Elrod,NC,North Carolina,cdp,FALSE,37155,Robeson
+3721130,Elroy,Elroy,NC,North Carolina,cdp,FALSE,37191,Wayne
+3721160,Emerald Isle,Emerald Isle,NC,North Carolina,town,TRUE,37031,Carteret
+3721260,Emma,Emma,NC,North Carolina,cdp,FALSE,37021,Buncombe
+3721360,Enfield,Enfield,NC,North Carolina,town,TRUE,37083,Halifax
+3721380,Engelhard,Engelhard,NC,North Carolina,cdp,FALSE,37095,Hyde
+3721500,Enochville,Enochville,NC,North Carolina,cdp,FALSE,37159,Rowan
+3721740,Erwin,Erwin,NC,North Carolina,town,TRUE,37085,Harnett
+3721880,Etowah,Etowah,NC,North Carolina,cdp,FALSE,37089,Henderson
+3721960,Eureka,Eureka,NC,North Carolina,town,TRUE,37191,Wayne
+3722040,Everetts,Everetts,NC,North Carolina,town,TRUE,37117,Martin
+3722080,Evergreen,Evergreen,NC,North Carolina,cdp,FALSE,37047,Columbus
+3722240,Fair Bluff,Fair Bluff,NC,North Carolina,town,TRUE,37047,Columbus
+3722280,Fairfield,Fairfield,NC,North Carolina,cdp,FALSE,37095,Hyde
+3722305,Fairfield Harbour,Fairfield Harbour,NC,North Carolina,cdp,FALSE,37049,Craven
+3722360,Fairmont,Fairmont,NC,North Carolina,town,TRUE,37155,Robeson
+3722380,Fairplains,Fairplains,NC,North Carolina,cdp,FALSE,37193,Wilkes
+3722440,Fairview,Fairview,NC,North Carolina,cdp,FALSE,37021,Buncombe
+3722500,Fairview,Fairview,NC,North Carolina,town,TRUE,37179,Union
+3722560,Faison,Faison,NC,North Carolina,town,TRUE,37061,Duplin
+3722600,Faith,Faith,NC,North Carolina,town,TRUE,37159,Rowan
+3722620,Falcon,Falcon,NC,North Carolina,town,TRUE,37051,Cumberland
+3722640,Falkland,Falkland,NC,North Carolina,town,TRUE,37147,Pitt
+3722720,Fallston,Fallston,NC,North Carolina,town,TRUE,37045,Cleveland
+3722800,Farmington,Farmington,NC,North Carolina,cdp,FALSE,37059,Davie
+3722820,Farmville,Farmville,NC,North Carolina,town,TRUE,37147,Pitt
+3722920,Fayetteville,Fayetteville,NC,North Carolina,city,TRUE,37051,Cumberland
+3722982,Fearrington Village,Fearrington Village,NC,North Carolina,cdp,FALSE,37037,Chatham
+3723520,Five Points,Five Points,NC,North Carolina,cdp,FALSE,37093,Hoke
+3723600,Flat Rock,Flat Rock,NC,North Carolina,village,TRUE,37089,Henderson
+3723640,Flat Rock,Flat Rock,NC,North Carolina,cdp,FALSE,37171,Surry
+3723760,Fletcher,Fletcher,NC,North Carolina,town,TRUE,37089,Henderson
+3723980,Fontana Dam,Fontana Dam,NC,North Carolina,town,TRUE,37075,Graham
+3724080,Forest City,Forest City,NC,North Carolina,town,TRUE,37161,Rutherford
+3724170,Forest Hills,Forest Hills,NC,North Carolina,village,TRUE,37099,Jackson
+3724198,Forest Oaks,Forest Oaks,NC,North Carolina,cdp,FALSE,37081,Guilford
+3724380,Foscoe,Foscoe,NC,North Carolina,cdp,FALSE,37189,Watauga
+3724440,Fountain,Fountain,NC,North Carolina,town,TRUE,37147,Pitt
+3724520,Four Oaks,Four Oaks,NC,North Carolina,town,TRUE,37101,Johnston
+3724570,Foxfire,Foxfire,NC,North Carolina,village,TRUE,37125,Moore
+3724640,Franklin,Franklin,NC,North Carolina,town,TRUE,37113,Macon
+3724720,Franklinton,Franklinton,NC,North Carolina,town,TRUE,37069,Franklin
+3724740,Franklinville,Franklinville,NC,North Carolina,town,TRUE,37151,Randolph
+3724900,Fremont,Fremont,NC,North Carolina,town,TRUE,37191,Wayne
+3725020,Frisco,Frisco,NC,North Carolina,cdp,FALSE,37055,Dare
+3725160,Fruitland,Fruitland,NC,North Carolina,cdp,FALSE,37089,Henderson
+3725300,Fuquay-Varina,Fuquay-Varina,NC,North Carolina,town,TRUE,37183,Wake
+3725380,Gamewell,Gamewell,NC,North Carolina,town,TRUE,37027,Caldwell
+3725460,Garland,Garland,NC,North Carolina,town,TRUE,37163,Sampson
+3725480,Garner,Garner,NC,North Carolina,town,TRUE,37183,Wake
+3725540,Garysburg,Garysburg,NC,North Carolina,town,TRUE,37131,Northampton
+3725560,Gaston,Gaston,NC,North Carolina,town,TRUE,37131,Northampton
+3725580,Gastonia,Gastonia,NC,North Carolina,city,TRUE,37071,Gaston
+3725680,Gatesville,Gatesville,NC,North Carolina,town,TRUE,37073,Gates
+3725880,Germanton,Germanton,NC,North Carolina,cdp,FALSE,37067,Forsyth
+3725900,Gerton,Gerton,NC,North Carolina,cdp,FALSE,37089,Henderson
+3725940,Gibson,Gibson,NC,North Carolina,town,TRUE,37165,Scotland
+3725980,Gibsonville,Gibsonville,NC,North Carolina,town,TRUE,37081,Guilford
+3726200,Glen Alpine,Glen Alpine,NC,North Carolina,town,TRUE,37023,Burke
+3726460,Glen Raven,Glen Raven,NC,North Carolina,cdp,FALSE,37001,Alamance
+3726520,Glenville,Glenville,NC,North Carolina,cdp,FALSE,37099,Jackson
+3726560,Glenwood,Glenwood,NC,North Carolina,cdp,FALSE,37111,McDowell
+3726680,Gloucester,Gloucester,NC,North Carolina,cdp,FALSE,37031,Carteret
+3726740,Godwin,Godwin,NC,North Carolina,town,TRUE,37051,Cumberland
+3726800,Gold Hill,Gold Hill,NC,North Carolina,cdp,FALSE,37159,Rowan
+3726880,Goldsboro,Goldsboro,NC,North Carolina,city,TRUE,37191,Wayne
+3726920,Goldston,Goldston,NC,North Carolina,town,TRUE,37037,Chatham
+3727120,Gorman,Gorman,NC,North Carolina,cdp,FALSE,37063,Durham
+3727180,Governors Club,Governors Club,NC,North Carolina,cdp,FALSE,37037,Chatham
+3727182,Governors Village,Governors Village,NC,North Carolina,cdp,FALSE,37037,Chatham
+3727280,Graham,Graham,NC,North Carolina,city,TRUE,37001,Alamance
+3727300,Graingers,Graingers,NC,North Carolina,cdp,FALSE,37107,Lenoir
+3727324,Grandfather Village,Grandfather Village,NC,North Carolina,village,TRUE,37011,Avery
+3727400,Grandy,Grandy,NC,North Carolina,cdp,FALSE,37053,Currituck
+3727420,Granite Falls,Granite Falls,NC,North Carolina,town,TRUE,37027,Caldwell
+3727440,Granite Quarry,Granite Quarry,NC,North Carolina,town,TRUE,37159,Rowan
+3727520,Grantsboro,Grantsboro,NC,North Carolina,town,TRUE,37137,Pamlico
+3727780,Greenevers,Greenevers,NC,North Carolina,town,TRUE,37061,Duplin
+3727870,Green Level,Green Level,NC,North Carolina,town,TRUE,37001,Alamance
+3728000,Greensboro,Greensboro,NC,North Carolina,city,TRUE,37081,Guilford
+3728080,Greenville,Greenville,NC,North Carolina,city,TRUE,37147,Pitt
+3728200,Grifton,Grifton,NC,North Carolina,town,TRUE,37147,Pitt
+3728240,Grimesland,Grimesland,NC,North Carolina,town,TRUE,37147,Pitt
+3728400,Grover,Grover,NC,North Carolina,town,TRUE,37045,Cleveland
+3728600,Gulf,Gulf,NC,North Carolina,cdp,FALSE,37037,Chatham
+3728900,Half Moon,Half Moon,NC,North Carolina,cdp,FALSE,37133,Onslow
+3728920,Halifax,Halifax,NC,North Carolina,town,TRUE,37083,Halifax
+3729000,Hallsboro,Hallsboro,NC,North Carolina,cdp,FALSE,37047,Columbus
+3729120,Hamilton,Hamilton,NC,North Carolina,town,TRUE,37117,Martin
+3729160,Hamlet,Hamlet,NC,North Carolina,city,TRUE,37153,Richmond
+3729180,Hampstead,Hampstead,NC,North Carolina,cdp,FALSE,37141,Pender
+3729560,Harkers Island,Harkers Island,NC,North Carolina,cdp,FALSE,37031,Carteret
+3729640,Harmony,Harmony,NC,North Carolina,town,TRUE,37097,Iredell
+3729680,Harrells,Harrells,NC,North Carolina,town,TRUE,37163,Sampson
+3729720,Harrellsville,Harrellsville,NC,North Carolina,town,TRUE,37091,Hertford
+3729800,Harrisburg,Harrisburg,NC,North Carolina,town,TRUE,37025,Cabarrus
+3730040,Hassell,Hassell,NC,North Carolina,town,TRUE,37117,Martin
+3730100,Hatteras,Hatteras,NC,North Carolina,cdp,FALSE,37055,Dare
+3730120,Havelock,Havelock,NC,North Carolina,city,TRUE,37049,Craven
+3730260,Haw River,Haw River,NC,North Carolina,town,TRUE,37001,Alamance
+3730280,Hayesville,Hayesville,NC,North Carolina,town,TRUE,37043,Clay
+3730340,Hays,Hays,NC,North Carolina,cdp,FALSE,37193,Wilkes
+3730620,Hemby Bridge,Hemby Bridge,NC,North Carolina,town,TRUE,37179,Union
+3730660,Henderson,Henderson,NC,North Carolina,city,TRUE,37181,Vance
+3730720,Hendersonville,Hendersonville,NC,North Carolina,city,TRUE,37089,Henderson
+3730800,Henrietta,Henrietta,NC,North Carolina,cdp,FALSE,37161,Rutherford
+3730900,Hertford,Hertford,NC,North Carolina,town,TRUE,37143,Perquimans
+3731060,Hickory,Hickory,NC,North Carolina,city,TRUE,37035,Catawba
+3731260,Hiddenite,Hiddenite,NC,North Carolina,cdp,FALSE,37003,Alexander
+3731360,Highlands,Highlands,NC,North Carolina,town,TRUE,37113,Macon
+3731400,High Point,High Point,NC,North Carolina,city,TRUE,37081,Guilford
+3731440,High Shoals,High Shoals,NC,North Carolina,city,TRUE,37071,Gaston
+3731490,Hightsville,Hightsville,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3731500,Hildebran,Hildebran,NC,North Carolina,town,TRUE,37023,Burke
+3731620,Hillsborough,Hillsborough,NC,North Carolina,town,TRUE,37135,Orange
+3731860,Hobgood,Hobgood,NC,North Carolina,town,TRUE,37083,Halifax
+3731880,Hobucken,Hobucken,NC,North Carolina,cdp,FALSE,37137,Pamlico
+3731920,Hoffman,Hoffman,NC,North Carolina,town,TRUE,37153,Richmond
+3731960,Holden Beach,Holden Beach,NC,North Carolina,town,TRUE,37019,Brunswick
+3732100,Hollister,Hollister,NC,North Carolina,cdp,FALSE,37083,Halifax
+3732180,Holly Ridge,Holly Ridge,NC,North Carolina,town,TRUE,37133,Onslow
+3732260,Holly Springs,Holly Springs,NC,North Carolina,town,TRUE,37183,Wake
+3732540,Hookerton,Hookerton,NC,North Carolina,town,TRUE,37079,Greene
+3732580,Hoopers Creek,Hoopers Creek,NC,North Carolina,cdp,FALSE,37089,Henderson
+3732640,Hope Mills,Hope Mills,NC,North Carolina,town,TRUE,37051,Cumberland
+3732740,Horse Shoe,Horse Shoe,NC,North Carolina,cdp,FALSE,37089,Henderson
+3732840,Hot Springs,Hot Springs,NC,North Carolina,town,TRUE,37115,Madison
+3732980,Hudson,Hudson,NC,North Carolina,town,TRUE,37027,Caldwell
+3733120,Huntersville,Huntersville,NC,North Carolina,town,TRUE,37119,Mecklenburg
+3733320,Icard,Icard,NC,North Carolina,cdp,FALSE,37023,Burke
+3733460,Indian Beach,Indian Beach,NC,North Carolina,town,TRUE,37031,Carteret
+3733560,Indian Trail,Indian Trail,NC,North Carolina,town,TRUE,37179,Union
+3733640,Ingold,Ingold,NC,North Carolina,cdp,FALSE,37163,Sampson
+3733820,Iron Station,Iron Station,NC,North Carolina,cdp,FALSE,37109,Lincoln
+3733940,Ivanhoe,Ivanhoe,NC,North Carolina,cdp,FALSE,37163,Sampson
+3733993,Jaars,Jaars,NC,North Carolina,cdp,FALSE,37179,Union
+3734000,Jackson,Jackson,NC,North Carolina,town,TRUE,37131,Northampton
+3734038,Jackson Heights,Jackson Heights,NC,North Carolina,cdp,FALSE,37107,Lenoir
+3734160,Jackson Springs,Jackson Springs,NC,North Carolina,cdp,FALSE,37125,Moore
+3734200,Jacksonville,Jacksonville,NC,North Carolina,city,TRUE,37133,Onslow
+3734260,James City,James City,NC,North Carolina,cdp,FALSE,37049,Craven
+3734300,Jamestown,Jamestown,NC,North Carolina,town,TRUE,37081,Guilford
+3734320,Jamesville,Jamesville,NC,North Carolina,town,TRUE,37117,Martin
+3734440,Jefferson,Jefferson,NC,North Carolina,town,TRUE,37009,Ashe
+3734840,Jonesville,Jonesville,NC,North Carolina,town,TRUE,37197,Yadkin
+3735200,Kannapolis,Kannapolis,NC,North Carolina,city,TRUE,37025,Cabarrus
+3735340,Keener,Keener,NC,North Carolina,cdp,FALSE,37163,Sampson
+3735360,Kelford,Kelford,NC,North Carolina,town,TRUE,37015,Bertie
+3735440,Kelly,Kelly,NC,North Carolina,cdp,FALSE,37017,Bladen
+3735460,Kenansville,Kenansville,NC,North Carolina,town,TRUE,37061,Duplin
+3735540,Kenly,Kenly,NC,North Carolina,town,TRUE,37101,Johnston
+3735600,Kernersville,Kernersville,NC,North Carolina,town,TRUE,37067,Forsyth
+3735720,Kill Devil Hills,Kill Devil Hills,NC,North Carolina,town,TRUE,37055,Dare
+3735760,King,King,NC,North Carolina,city,TRUE,37169,Stokes
+3735870,Kings Grant,Kings Grant,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3735880,Kings Mountain,Kings Mountain,NC,North Carolina,city,TRUE,37045,Cleveland
+3735890,Kingstown,Kingstown,NC,North Carolina,town,TRUE,37045,Cleveland
+3735920,Kinston,Kinston,NC,North Carolina,city,TRUE,37107,Lenoir
+3736020,Kittrell,Kittrell,NC,North Carolina,town,TRUE,37181,Vance
+3736060,Kitty Hawk,Kitty Hawk,NC,North Carolina,town,TRUE,37055,Dare
+3736080,Knightdale,Knightdale,NC,North Carolina,town,TRUE,37183,Wake
+3736220,Kure Beach,Kure Beach,NC,North Carolina,town,TRUE,37129,New Hanover
+3736400,La Grange,La Grange,NC,North Carolina,town,TRUE,37107,Lenoir
+3736480,Lake Junaluska,Lake Junaluska,NC,North Carolina,cdp,FALSE,37087,Haywood
+3736500,Lake Lure,Lake Lure,NC,North Carolina,town,TRUE,37161,Rutherford
+3736510,Lake Norman of Catawba,Lake Norman of Catawba,NC,North Carolina,cdp,FALSE,37035,Catawba
+3736511,Lake Norman of Iredell,Lake Norman of Iredell,NC,North Carolina,cdp,FALSE,37097,Iredell
+3736512,Lake Park,Lake Park,NC,North Carolina,village,TRUE,37179,Union
+3736513,Lake Royale,Lake Royale,NC,North Carolina,cdp,FALSE,37069,Franklin
+3736514,Lake Santeetlah,Lake Santeetlah,NC,North Carolina,town,TRUE,37075,Graham
+3736640,Lake Waccamaw,Lake Waccamaw,NC,North Carolina,town,TRUE,37047,Columbus
+3736860,Landis,Landis,NC,North Carolina,town,TRUE,37159,Rowan
+3736960,Lansing,Lansing,NC,North Carolina,town,TRUE,37009,Ashe
+3737000,Lasker,Lasker,NC,North Carolina,town,TRUE,37131,Northampton
+3737040,Lattimore,Lattimore,NC,North Carolina,town,TRUE,37045,Cleveland
+3737120,Laurel Hill,Laurel Hill,NC,North Carolina,cdp,FALSE,37165,Scotland
+3737160,Laurel Park,Laurel Park,NC,North Carolina,town,TRUE,37089,Henderson
+3737220,Laurinburg,Laurinburg,NC,North Carolina,city,TRUE,37165,Scotland
+3737260,Lawndale,Lawndale,NC,North Carolina,town,TRUE,37045,Cleveland
+3737640,Leggett,Leggett,NC,North Carolina,town,TRUE,37065,Edgecombe
+3737680,Leland,Leland,NC,North Carolina,town,TRUE,37019,Brunswick
+3737760,Lenoir,Lenoir,NC,North Carolina,city,TRUE,37027,Caldwell
+3738030,Lewiston Woodville,Lewiston Woodville,NC,North Carolina,town,TRUE,37015,Bertie
+3738040,Lewisville,Lewisville,NC,North Carolina,town,TRUE,37067,Forsyth
+3738060,Lexington,Lexington,NC,North Carolina,city,TRUE,37057,Davidson
+3738100,Liberty,Liberty,NC,North Carolina,town,TRUE,37151,Randolph
+3738170,Light Oak,Light Oak,NC,North Carolina,cdp,FALSE,37045,Cleveland
+3738200,Lilesville,Lilesville,NC,North Carolina,town,TRUE,37007,Anson
+3738220,Lillington,Lillington,NC,North Carolina,town,TRUE,37085,Harnett
+3738320,Lincolnton,Lincolnton,NC,North Carolina,city,TRUE,37109,Lincoln
+3738360,Linden,Linden,NC,North Carolina,town,TRUE,37051,Cumberland
+3738420,Linville,Linville,NC,North Carolina,cdp,FALSE,37011,Avery
+3738680,Littleton,Littleton,NC,North Carolina,town,TRUE,37083,Halifax
+3738860,Locust,Locust,NC,North Carolina,city,TRUE,37167,Stanly
+3739060,Long Creek,Long Creek,NC,North Carolina,cdp,FALSE,37141,Pender
+3739280,Long View,Long View,NC,North Carolina,town,TRUE,37035,Catawba
+3739360,Louisburg,Louisburg,NC,North Carolina,town,TRUE,37069,Franklin
+3739420,Love Valley,Love Valley,NC,North Carolina,town,TRUE,37097,Iredell
+3739480,Lowell,Lowell,NC,North Carolina,city,TRUE,37071,Gaston
+3739520,Lowesville,Lowesville,NC,North Carolina,cdp,FALSE,37109,Lincoln
+3739540,Lowgap,Lowgap,NC,North Carolina,cdp,FALSE,37171,Surry
+3739600,Lucama,Lucama,NC,North Carolina,town,TRUE,37195,Wilson
+3739680,Lumber Bridge,Lumber Bridge,NC,North Carolina,town,TRUE,37155,Robeson
+3739700,Lumberton,Lumberton,NC,North Carolina,city,TRUE,37155,Robeson
+3739880,McAdenville,McAdenville,NC,North Carolina,town,TRUE,37071,Gaston
+3739960,Macclesfield,Macclesfield,NC,North Carolina,town,TRUE,37065,Edgecombe
+3740140,McDonald,McDonald,NC,North Carolina,town,TRUE,37155,Robeson
+3740240,McFarlan,McFarlan,NC,North Carolina,town,TRUE,37007,Anson
+3740460,McLeansville,McLeansville,NC,North Carolina,cdp,FALSE,37081,Guilford
+3740540,Macon,Macon,NC,North Carolina,town,TRUE,37185,Warren
+3740560,Madison,Madison,NC,North Carolina,town,TRUE,37157,Rockingham
+3740600,Maggie Valley,Maggie Valley,NC,North Carolina,town,TRUE,37087,Haywood
+3740640,Magnolia,Magnolia,NC,North Carolina,town,TRUE,37061,Duplin
+3740660,Maiden,Maiden,NC,North Carolina,town,TRUE,37035,Catawba
+3740860,Mamers,Mamers,NC,North Carolina,cdp,FALSE,37085,Harnett
+3740980,Manns Harbor,Manns Harbor,NC,North Carolina,cdp,FALSE,37055,Dare
+3741060,Manteo,Manteo,NC,North Carolina,town,TRUE,37055,Dare
+3741220,Marble,Marble,NC,North Carolina,cdp,FALSE,37039,Cherokee
+3741380,Marietta,Marietta,NC,North Carolina,town,TRUE,37155,Robeson
+3741420,Marion,Marion,NC,North Carolina,city,TRUE,37111,McDowell
+3741540,Mar-Mac,Mar-Mac,NC,North Carolina,cdp,FALSE,37191,Wayne
+3741580,Marshall,Marshall,NC,North Carolina,town,TRUE,37115,Madison
+3741600,Marshallberg,Marshallberg,NC,North Carolina,cdp,FALSE,37031,Carteret
+3741620,Mars Hill,Mars Hill,NC,North Carolina,town,TRUE,37115,Madison
+3741640,Marshville,Marshville,NC,North Carolina,town,TRUE,37179,Union
+3741720,Marvin,Marvin,NC,North Carolina,village,TRUE,37179,Union
+3741960,Matthews,Matthews,NC,North Carolina,town,TRUE,37119,Mecklenburg
+3742000,Maury,Maury,NC,North Carolina,cdp,FALSE,37079,Greene
+3742020,Maxton,Maxton,NC,North Carolina,town,TRUE,37155,Robeson
+3742060,Mayodan,Mayodan,NC,North Carolina,town,TRUE,37157,Rockingham
+3742100,Maysville,Maysville,NC,North Carolina,town,TRUE,37103,Jones
+3742240,Mebane,Mebane,NC,North Carolina,city,TRUE,37001,Alamance
+3742480,Mesic,Mesic,NC,North Carolina,town,TRUE,37137,Pamlico
+3742620,Micro,Micro,NC,North Carolina,town,TRUE,37101,Johnston
+3742640,Middleburg,Middleburg,NC,North Carolina,town,TRUE,37181,Vance
+3742700,Middlesex,Middlesex,NC,North Carolina,town,TRUE,37127,Nash
+3742760,Midland,Midland,NC,North Carolina,town,TRUE,37025,Cabarrus
+3742860,Midway,Midway,NC,North Carolina,town,TRUE,37057,Davidson
+3743160,Millers Creek,Millers Creek,NC,North Carolina,cdp,FALSE,37193,Wilkes
+3743200,Millingport,Millingport,NC,North Carolina,cdp,FALSE,37167,Stanly
+3743260,Mills River,Mills River,NC,North Carolina,town,TRUE,37089,Henderson
+3743300,Milton,Milton,NC,North Carolina,town,TRUE,37033,Caswell
+3743320,Milwaukee,Milwaukee,NC,North Carolina,cdp,FALSE,37131,Northampton
+3743360,Mineral Springs,Mineral Springs,NC,North Carolina,town,TRUE,37179,Union
+3743440,Minnesott Beach,Minnesott Beach,NC,North Carolina,town,TRUE,37137,Pamlico
+3743480,Mint Hill,Mint Hill,NC,North Carolina,town,TRUE,37119,Mecklenburg
+3743580,Misenheimer,Misenheimer,NC,North Carolina,village,TRUE,37167,Stanly
+3743720,Mocksville,Mocksville,NC,North Carolina,town,TRUE,37059,Davie
+3743860,Momeyer,Momeyer,NC,North Carolina,town,TRUE,37127,Nash
+3743880,Moncure,Moncure,NC,North Carolina,cdp,FALSE,37037,Chatham
+3743920,Monroe,Monroe,NC,North Carolina,city,TRUE,37179,Union
+3744100,Montreat,Montreat,NC,North Carolina,town,TRUE,37021,Buncombe
+3744160,Mooresboro,Mooresboro,NC,North Carolina,town,TRUE,37045,Cleveland
+3744220,Mooresville,Mooresville,NC,North Carolina,town,TRUE,37097,Iredell
+3744280,Moravian Falls,Moravian Falls,NC,North Carolina,cdp,FALSE,37193,Wilkes
+3744320,Morehead City,Morehead City,NC,North Carolina,town,TRUE,37031,Carteret
+3744400,Morganton,Morganton,NC,North Carolina,city,TRUE,37023,Burke
+3744520,Morrisville,Morrisville,NC,North Carolina,town,TRUE,37183,Wake
+3744560,Morven,Morven,NC,North Carolina,town,TRUE,37007,Anson
+3744700,Mountain Home,Mountain Home,NC,North Carolina,cdp,FALSE,37089,Henderson
+3744770,Mountain View,Mountain View,NC,North Carolina,cdp,FALSE,37035,Catawba
+3744800,Mount Airy,Mount Airy,NC,North Carolina,city,TRUE,37171,Surry
+3744900,Mount Gilead,Mount Gilead,NC,North Carolina,town,TRUE,37123,Montgomery
+3744960,Mount Holly,Mount Holly,NC,North Carolina,city,TRUE,37071,Gaston
+3745100,Mount Olive,Mount Olive,NC,North Carolina,town,TRUE,37191,Wayne
+3745140,Mount Pleasant,Mount Pleasant,NC,North Carolina,town,TRUE,37025,Cabarrus
+3745460,Moyock,Moyock,NC,North Carolina,cdp,FALSE,37053,Currituck
+3745560,Mulberry,Mulberry,NC,North Carolina,cdp,FALSE,37193,Wilkes
+3745640,Murfreesboro,Murfreesboro,NC,North Carolina,town,TRUE,37091,Hertford
+3745660,Murphy,Murphy,NC,North Carolina,town,TRUE,37039,Cherokee
+3745720,Murraysville,Murraysville,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3745840,Myrtle Grove,Myrtle Grove,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3745880,Nags Head,Nags Head,NC,North Carolina,town,TRUE,37055,Dare
+3746000,Nashville,Nashville,NC,North Carolina,town,TRUE,37127,Nash
+3746060,Navassa,Navassa,NC,North Carolina,town,TRUE,37019,Brunswick
+3746100,Nebo,Nebo,NC,North Carolina,cdp,FALSE,37111,McDowell
+3746280,Neuse Forest,Neuse Forest,NC,North Carolina,cdp,FALSE,37049,Craven
+3746340,New Bern,New Bern,NC,North Carolina,city,TRUE,37049,Craven
+3746650,New Hope,New Hope,NC,North Carolina,cdp,FALSE,37191,Wayne
+3746740,Newland,Newland,NC,North Carolina,town,TRUE,37011,Avery
+3746820,New London,New London,NC,North Carolina,town,TRUE,37167,Stanly
+3746860,Newport,Newport,NC,North Carolina,town,TRUE,37031,Carteret
+3747000,Newton,Newton,NC,North Carolina,city,TRUE,37035,Catawba
+3747020,Newton Grove,Newton Grove,NC,North Carolina,town,TRUE,37163,Sampson
+3747240,Norlina,Norlina,NC,North Carolina,town,TRUE,37185,Warren
+3747260,Norman,Norman,NC,North Carolina,town,TRUE,37153,Richmond
+3747485,Northchase,Northchase,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3747695,Northlakes,Northlakes,NC,North Carolina,cdp,FALSE,37027,Caldwell
+3747845,North Topsail Beach,North Topsail Beach,NC,North Carolina,town,TRUE,37133,Onslow
+3747860,Northwest,Northwest,NC,North Carolina,city,TRUE,37019,Brunswick
+3747880,North Wilkesboro,North Wilkesboro,NC,North Carolina,town,TRUE,37193,Wilkes
+3747980,Norwood,Norwood,NC,North Carolina,town,TRUE,37167,Stanly
+3748040,Oakboro,Oakboro,NC,North Carolina,town,TRUE,37167,Stanly
+3748060,Oak City,Oak City,NC,North Carolina,town,TRUE,37117,Martin
+3748345,Oak Island,Oak Island,NC,North Carolina,town,TRUE,37019,Brunswick
+3748480,Oak Ridge,Oak Ridge,NC,North Carolina,town,TRUE,37081,Guilford
+3748700,Ocean Isle Beach,Ocean Isle Beach,NC,North Carolina,town,TRUE,37019,Brunswick
+3748740,Ocracoke,Ocracoke,NC,North Carolina,cdp,FALSE,37095,Hyde
+3748790,Ogden,Ogden,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3748920,Old Fort,Old Fort,NC,North Carolina,town,TRUE,37111,McDowell
+3748940,Old Hundred,Old Hundred,NC,North Carolina,cdp,FALSE,37165,Scotland
+3749380,Oriental,Oriental,NC,North Carolina,town,TRUE,37137,Pamlico
+3749460,Orrum,Orrum,NC,North Carolina,town,TRUE,37155,Robeson
+3749600,Ossipee,Ossipee,NC,North Carolina,town,TRUE,37001,Alamance
+3749800,Oxford,Oxford,NC,North Carolina,city,TRUE,37077,Granville
+3750080,Pantego,Pantego,NC,North Carolina,town,TRUE,37013,Beaufort
+3750340,Parkton,Parkton,NC,North Carolina,town,TRUE,37155,Robeson
+3750540,Parmele,Parmele,NC,North Carolina,town,TRUE,37117,Martin
+3750700,Patterson Springs,Patterson Springs,NC,North Carolina,town,TRUE,37045,Cleveland
+3750820,Peachland,Peachland,NC,North Carolina,town,TRUE,37007,Anson
+3751040,Peletier,Peletier,NC,North Carolina,town,TRUE,37031,Carteret
+3751080,Pembroke,Pembroke,NC,North Carolina,town,TRUE,37155,Robeson
+3751780,Pikeville,Pikeville,NC,North Carolina,town,TRUE,37191,Wayne
+3751820,Pilot Mountain,Pilot Mountain,NC,North Carolina,town,TRUE,37171,Surry
+3751840,Pinebluff,Pinebluff,NC,North Carolina,town,TRUE,37125,Moore
+3751940,Pinehurst,Pinehurst,NC,North Carolina,village,TRUE,37125,Moore
+3752000,Pine Knoll Shores,Pine Knoll Shores,NC,North Carolina,town,TRUE,37031,Carteret
+3752020,Pine Level,Pine Level,NC,North Carolina,town,TRUE,37101,Johnston
+3752140,Pinetops,Pinetops,NC,North Carolina,town,TRUE,37065,Edgecombe
+3752160,Pinetown,Pinetown,NC,North Carolina,cdp,FALSE,37013,Beaufort
+3752220,Pineville,Pineville,NC,North Carolina,town,TRUE,37119,Mecklenburg
+3752260,Piney Green,Piney Green,NC,North Carolina,cdp,FALSE,37133,Onslow
+3752400,Pink Hill,Pink Hill,NC,North Carolina,town,TRUE,37107,Lenoir
+3752500,Pinnacle,Pinnacle,NC,North Carolina,cdp,FALSE,37169,Stokes
+3752660,Pittsboro,Pittsboro,NC,North Carolina,town,TRUE,37037,Chatham
+3752685,Plain View,Plain View,NC,North Carolina,cdp,FALSE,37163,Sampson
+3752760,Pleasant Garden,Pleasant Garden,NC,North Carolina,town,TRUE,37081,Guilford
+3752920,Pleasant Hill,Pleasant Hill,NC,North Carolina,cdp,FALSE,37193,Wilkes
+3753040,Plymouth,Plymouth,NC,North Carolina,town,TRUE,37187,Washington
+3753140,Polkton,Polkton,NC,North Carolina,town,TRUE,37007,Anson
+3753160,Polkville,Polkville,NC,North Carolina,city,TRUE,37045,Cleveland
+3753200,Pollocksville,Pollocksville,NC,North Carolina,town,TRUE,37103,Jones
+3753475,Porters Neck,Porters Neck,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3753580,Potters Hill,Potters Hill,NC,North Carolina,cdp,FALSE,37061,Duplin
+3753680,Powellsville,Powellsville,NC,North Carolina,town,TRUE,37015,Bertie
+3753820,Princeton,Princeton,NC,North Carolina,town,TRUE,37101,Johnston
+3753840,Princeville,Princeville,NC,North Carolina,town,TRUE,37065,Edgecombe
+3753900,Proctorville,Proctorville,NC,North Carolina,town,TRUE,37155,Robeson
+3753950,Prospect,Prospect,NC,North Carolina,cdp,FALSE,37155,Robeson
+3754160,Pumpkin Center,Pumpkin Center,NC,North Carolina,cdp,FALSE,37133,Onslow
+3754580,Raeford,Raeford,NC,North Carolina,city,TRUE,37093,Hoke
+3754600,Raemon,Raemon,NC,North Carolina,cdp,FALSE,37155,Robeson
+3755000,Raleigh,Raleigh,NC,North Carolina,city,TRUE,37183,Wake
+3755040,Ramseur,Ramseur,NC,North Carolina,town,TRUE,37151,Randolph
+3755080,Randleman,Randleman,NC,North Carolina,city,TRUE,37151,Randolph
+3755260,Ranlo,Ranlo,NC,North Carolina,town,TRUE,37071,Gaston
+3755340,Raynham,Raynham,NC,North Carolina,town,TRUE,37155,Robeson
+3755460,Red Cross,Red Cross,NC,North Carolina,town,TRUE,37167,Stanly
+3755640,Red Oak,Red Oak,NC,North Carolina,town,TRUE,37127,Nash
+3755660,Red Springs,Red Springs,NC,North Carolina,town,TRUE,37155,Robeson
+3755900,Reidsville,Reidsville,NC,North Carolina,city,TRUE,37157,Rockingham
+3755940,Rennert,Rennert,NC,North Carolina,town,TRUE,37155,Robeson
+3756100,Rex,Rex,NC,North Carolina,cdp,FALSE,37155,Robeson
+3756240,Rhodhiss,Rhodhiss,NC,North Carolina,town,TRUE,37023,Burke
+3756340,Richfield,Richfield,NC,North Carolina,town,TRUE,37167,Stanly
+3756360,Richlands,Richlands,NC,North Carolina,town,TRUE,37133,Onslow
+3756440,Rich Square,Rich Square,NC,North Carolina,town,TRUE,37131,Northampton
+3756600,Riegelwood,Riegelwood,NC,North Carolina,cdp,FALSE,37047,Columbus
+3756710,River Bend,River Bend,NC,North Carolina,town,TRUE,37049,Craven
+3756815,River Road,River Road,NC,North Carolina,cdp,FALSE,37013,Beaufort
+3756900,Roanoke Rapids,Roanoke Rapids,NC,North Carolina,city,TRUE,37083,Halifax
+3757000,Robbins,Robbins,NC,North Carolina,town,TRUE,37125,Moore
+3757020,Robbinsville,Robbinsville,NC,North Carolina,town,TRUE,37075,Graham
+3757039,Roberdel,Roberdel,NC,North Carolina,cdp,FALSE,37153,Richmond
+3757100,Robersonville,Robersonville,NC,North Carolina,town,TRUE,37117,Martin
+3757200,Rockfish,Rockfish,NC,North Carolina,cdp,FALSE,37093,Hoke
+3757260,Rockingham,Rockingham,NC,North Carolina,city,TRUE,37153,Richmond
+3757340,Rockwell,Rockwell,NC,North Carolina,town,TRUE,37159,Rowan
+3757500,Rocky Mount,Rocky Mount,NC,North Carolina,city,TRUE,37127,Nash
+3757540,Rocky Point,Rocky Point,NC,North Carolina,cdp,FALSE,37141,Pender
+3757580,Rodanthe,Rodanthe,NC,North Carolina,cdp,FALSE,37055,Dare
+3757640,Rolesville,Rolesville,NC,North Carolina,town,TRUE,37183,Wake
+3757700,Ronda,Ronda,NC,North Carolina,town,TRUE,37193,Wilkes
+3757740,Roper,Roper,NC,North Carolina,town,TRUE,37187,Washington
+3757800,Roseboro,Roseboro,NC,North Carolina,town,TRUE,37163,Sampson
+3757860,Rose Hill,Rose Hill,NC,North Carolina,town,TRUE,37061,Duplin
+3758020,Rosman,Rosman,NC,North Carolina,town,TRUE,37175,Transylvania
+3758040,Rougemont,Rougemont,NC,North Carolina,cdp,FALSE,37063,Durham
+3758140,Rowland,Rowland,NC,North Carolina,town,TRUE,37155,Robeson
+3758160,Roxboro,Roxboro,NC,North Carolina,city,TRUE,37145,Person
+3758180,Roxobel,Roxobel,NC,North Carolina,town,TRUE,37015,Bertie
+3758260,Royal Pines,Royal Pines,NC,North Carolina,cdp,FALSE,37021,Buncombe
+3758340,Ruffin,Ruffin,NC,North Carolina,cdp,FALSE,37157,Rockingham
+3758360,Rural Hall,Rural Hall,NC,North Carolina,town,TRUE,37067,Forsyth
+3758420,Ruth,Ruth,NC,North Carolina,town,TRUE,37161,Rutherford
+3758440,Rutherford College,Rutherford College,NC,North Carolina,town,TRUE,37023,Burke
+3758460,Rutherfordton,Rutherfordton,NC,North Carolina,town,TRUE,37161,Rutherford
+3758620,St. Helena,St. Helena,NC,North Carolina,village,TRUE,37141,Pender
+3758630,St. James,St. James,NC,North Carolina,town,TRUE,37019,Brunswick
+3758720,St. Pauls,St. Pauls,NC,North Carolina,town,TRUE,37155,Robeson
+3758730,St. Stephens,St. Stephens,NC,North Carolina,cdp,FALSE,37035,Catawba
+3758740,Salem,Salem,NC,North Carolina,cdp,FALSE,37023,Burke
+3758840,Salemburg,Salemburg,NC,North Carolina,town,TRUE,37163,Sampson
+3758860,Salisbury,Salisbury,NC,North Carolina,city,TRUE,37159,Rowan
+3758920,Saluda,Saluda,NC,North Carolina,city,TRUE,37149,Polk
+3758940,Salvo,Salvo,NC,North Carolina,cdp,FALSE,37055,Dare
+3759090,Sandy Creek,Sandy Creek,NC,North Carolina,town,TRUE,37019,Brunswick
+3759135,Sandyfield,Sandyfield,NC,North Carolina,town,TRUE,37047,Columbus
+3759280,Sanford,Sanford,NC,North Carolina,city,TRUE,37105,Lee
+3759340,Saratoga,Saratoga,NC,North Carolina,town,TRUE,37195,Wilson
+3759540,Sawmills,Sawmills,NC,North Carolina,town,TRUE,37027,Caldwell
+3759580,Saxapahaw,Saxapahaw,NC,North Carolina,cdp,FALSE,37001,Alamance
+3759765,Scotch Meadows,Scotch Meadows,NC,North Carolina,cdp,FALSE,37165,Scotland
+3759780,Scotland Neck,Scotland Neck,NC,North Carolina,town,TRUE,37083,Halifax
+3759980,Seaboard,Seaboard,NC,North Carolina,town,TRUE,37131,Northampton
+3760000,Sea Breeze,Sea Breeze,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3760080,Seagrove,Seagrove,NC,North Carolina,town,TRUE,37151,Randolph
+3760180,Sedalia,Sedalia,NC,North Carolina,town,TRUE,37081,Guilford
+3760320,Selma,Selma,NC,North Carolina,town,TRUE,37101,Johnston
+3760505,Seven Devils,Seven Devils,NC,North Carolina,town,TRUE,37189,Watauga
+3760515,Seven Lakes,Seven Lakes,NC,North Carolina,cdp,FALSE,37125,Moore
+3760540,Seven Springs,Seven Springs,NC,North Carolina,town,TRUE,37191,Wayne
+3760560,Severn,Severn,NC,North Carolina,town,TRUE,37131,Northampton
+3760800,Shallotte,Shallotte,NC,North Carolina,town,TRUE,37019,Brunswick
+3760940,Shannon,Shannon,NC,North Carolina,cdp,FALSE,37155,Robeson
+3761060,Sharpsburg,Sharpsburg,NC,North Carolina,town,TRUE,37127,Nash
+3761200,Shelby,Shelby,NC,North Carolina,city,TRUE,37045,Cleveland
+3761860,Siler City,Siler City,NC,North Carolina,town,TRUE,37037,Chatham
+3761920,Silver City,Silver City,NC,North Carolina,cdp,FALSE,37093,Hoke
+3761950,Silver Lake,Silver Lake,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3762040,Simpson,Simpson,NC,North Carolina,village,TRUE,37147,Pitt
+3762060,Sims,Sims,NC,North Carolina,town,TRUE,37195,Wilson
+3762190,Skippers Corner,Skippers Corner,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3762520,Smithfield,Smithfield,NC,North Carolina,town,TRUE,37101,Johnston
+3762580,Smithtown,Smithtown,NC,North Carolina,cdp,FALSE,37197,Yadkin
+3762680,Sneads Ferry,Sneads Ferry,NC,North Carolina,cdp,FALSE,37133,Onslow
+3762760,Snow Hill,Snow Hill,NC,North Carolina,town,TRUE,37079,Greene
+3763120,Southern Pines,Southern Pines,NC,North Carolina,town,TRUE,37125,Moore
+3763130,Southern Shores,Southern Shores,NC,North Carolina,town,TRUE,37055,Dare
+3763240,South Henderson,South Henderson,NC,North Carolina,cdp,FALSE,37181,Vance
+3763340,South Mills,South Mills,NC,North Carolina,cdp,FALSE,37029,Camden
+3763360,Southmont,Southmont,NC,North Carolina,cdp,FALSE,37057,Davidson
+3763400,Southport,Southport,NC,North Carolina,city,TRUE,37019,Brunswick
+3763470,South Rosemary,South Rosemary,NC,North Carolina,cdp,FALSE,37083,Halifax
+3763560,South Weldon,South Weldon,NC,North Carolina,cdp,FALSE,37083,Halifax
+3763680,Sparta,Sparta,NC,North Carolina,town,TRUE,37005,Alleghany
+3763720,Speed,Speed,NC,North Carolina,town,TRUE,37065,Edgecombe
+3763760,Spencer,Spencer,NC,North Carolina,town,TRUE,37159,Rowan
+3763780,Spencer Mountain,Spencer Mountain,NC,North Carolina,town,TRUE,37071,Gaston
+3763880,Spindale,Spindale,NC,North Carolina,town,TRUE,37161,Rutherford
+3763920,Spivey's Corner,Spivey's Corner,NC,North Carolina,cdp,FALSE,37163,Sampson
+3764000,Spout Springs,Spout Springs,NC,North Carolina,cdp,FALSE,37085,Harnett
+3764050,Springdale,Springdale,NC,North Carolina,cdp,FALSE,37071,Gaston
+3764160,Spring Hope,Spring Hope,NC,North Carolina,town,TRUE,37127,Nash
+3764180,Spring Lake,Spring Lake,NC,North Carolina,town,TRUE,37051,Cumberland
+3764260,Spruce Pine,Spruce Pine,NC,North Carolina,town,TRUE,37121,Mitchell
+3764380,Staley,Staley,NC,North Carolina,town,TRUE,37151,Randolph
+3764420,Stallings,Stallings,NC,North Carolina,town,TRUE,37179,Union
+3764460,Stanfield,Stanfield,NC,North Carolina,town,TRUE,37167,Stanly
+3764500,Stanley,Stanley,NC,North Carolina,town,TRUE,37071,Gaston
+3764560,Stantonsburg,Stantonsburg,NC,North Carolina,town,TRUE,37195,Wilson
+3764580,Star,Star,NC,North Carolina,town,TRUE,37123,Montgomery
+3764740,Statesville,Statesville,NC,North Carolina,city,TRUE,37097,Iredell
+3764840,Stedman,Stedman,NC,North Carolina,town,TRUE,37051,Cumberland
+3764940,Stem,Stem,NC,North Carolina,town,TRUE,37077,Granville
+3765020,Stokes,Stokes,NC,North Carolina,cdp,FALSE,37147,Pitt
+3765040,Stokesdale,Stokesdale,NC,North Carolina,town,TRUE,37081,Guilford
+3765100,Stoneville,Stoneville,NC,North Carolina,town,TRUE,37157,Rockingham
+3765120,Stonewall,Stonewall,NC,North Carolina,town,TRUE,37137,Pamlico
+3765260,Stony Point,Stony Point,NC,North Carolina,cdp,FALSE,37003,Alexander
+3765320,Stovall,Stovall,NC,North Carolina,town,TRUE,37077,Granville
+3765530,Sugar Mountain,Sugar Mountain,NC,North Carolina,village,TRUE,37011,Avery
+3765580,Summerfield,Summerfield,NC,North Carolina,town,TRUE,37081,Guilford
+3765700,Sunbury,Sunbury,NC,North Carolina,cdp,FALSE,37073,Gates
+3765900,Sunset Beach,Sunset Beach,NC,North Carolina,town,TRUE,37019,Brunswick
+3766040,Surf City,Surf City,NC,North Carolina,town,TRUE,37141,Pender
+3766280,Swannanoa,Swannanoa,NC,North Carolina,cdp,FALSE,37021,Buncombe
+3766340,Swan Quarter,Swan Quarter,NC,North Carolina,cdp,FALSE,37095,Hyde
+3766360,Swansboro,Swansboro,NC,North Carolina,town,TRUE,37133,Onslow
+3766460,Swepsonville,Swepsonville,NC,North Carolina,town,TRUE,37001,Alamance
+3766500,Sylva,Sylva,NC,North Carolina,town,TRUE,37099,Jackson
+3766520,Tabor City,Tabor City,NC,North Carolina,town,TRUE,37047,Columbus
+3766700,Tarboro,Tarboro,NC,North Carolina,town,TRUE,37065,Edgecombe
+3766740,Tar Heel,Tar Heel,NC,North Carolina,town,TRUE,37017,Bladen
+3766960,Taylorsville,Taylorsville,NC,North Carolina,town,TRUE,37003,Alexander
+3766980,Taylortown,Taylortown,NC,North Carolina,town,TRUE,37125,Moore
+3767000,Teachey,Teachey,NC,North Carolina,town,TRUE,37061,Duplin
+3767420,Thomasville,Thomasville,NC,North Carolina,city,TRUE,37057,Davidson
+3767700,Toast,Toast,NC,North Carolina,cdp,FALSE,37171,Surry
+3767720,Tobaccoville,Tobaccoville,NC,North Carolina,village,TRUE,37067,Forsyth
+3768040,Topsail Beach,Topsail Beach,NC,North Carolina,town,TRUE,37141,Pender
+3768320,Trenton,Trenton,NC,North Carolina,town,TRUE,37103,Jones
+3768340,Trent Woods,Trent Woods,NC,North Carolina,town,TRUE,37049,Craven
+3768400,Trinity,Trinity,NC,North Carolina,city,TRUE,37151,Randolph
+3768500,Troutman,Troutman,NC,North Carolina,town,TRUE,37097,Iredell
+3768520,Troy,Troy,NC,North Carolina,town,TRUE,37123,Montgomery
+3768580,Tryon,Tryon,NC,North Carolina,town,TRUE,37149,Polk
+3768740,Turkey,Turkey,NC,North Carolina,town,TRUE,37163,Sampson
+3769020,Tyro,Tyro,NC,North Carolina,cdp,FALSE,37057,Davidson
+3769260,Unionville,Unionville,NC,North Carolina,town,TRUE,37179,Union
+3769520,Valdese,Valdese,NC,North Carolina,town,TRUE,37023,Burke
+3769600,Valle Crucis,Valle Crucis,NC,North Carolina,cdp,FALSE,37189,Watauga
+3769640,Valley Hill,Valley Hill,NC,North Carolina,cdp,FALSE,37089,Henderson
+3769680,Vanceboro,Vanceboro,NC,North Carolina,town,TRUE,37049,Craven
+3769720,Vandemere,Vandemere,NC,North Carolina,town,TRUE,37137,Pamlico
+3769740,Vander,Vander,NC,North Carolina,cdp,FALSE,37051,Cumberland
+3769755,Vann Crossroads,Vann Crossroads,NC,North Carolina,cdp,FALSE,37163,Sampson
+3769795,Varnamtown,Varnamtown,NC,North Carolina,town,TRUE,37019,Brunswick
+3769840,Vass,Vass,NC,North Carolina,town,TRUE,37125,Moore
+3770320,Waco,Waco,NC,North Carolina,town,TRUE,37045,Cleveland
+3770340,Wade,Wade,NC,North Carolina,town,TRUE,37051,Cumberland
+3770380,Wadesboro,Wadesboro,NC,North Carolina,town,TRUE,37007,Anson
+3770480,Wagram,Wagram,NC,North Carolina,town,TRUE,37165,Scotland
+3770540,Wake Forest,Wake Forest,NC,North Carolina,town,TRUE,37183,Wake
+3770580,Wakulla,Wakulla,NC,North Carolina,cdp,FALSE,37155,Robeson
+3770660,Walkertown,Walkertown,NC,North Carolina,town,TRUE,37067,Forsyth
+3770720,Wallace,Wallace,NC,North Carolina,town,TRUE,37061,Duplin
+3770740,Wallburg,Wallburg,NC,North Carolina,town,TRUE,37057,Davidson
+3770780,Walnut Cove,Walnut Cove,NC,North Carolina,town,TRUE,37169,Stokes
+3770820,Walnut Creek,Walnut Creek,NC,North Carolina,village,TRUE,37191,Wayne
+3770860,Walstonburg,Walstonburg,NC,North Carolina,town,TRUE,37079,Greene
+3770920,Wanchese,Wanchese,NC,North Carolina,cdp,FALSE,37055,Dare
+3771100,Warrenton,Warrenton,NC,North Carolina,town,TRUE,37185,Warren
+3771160,Warsaw,Warsaw,NC,North Carolina,town,TRUE,37061,Duplin
+3771220,Washington,Washington,NC,North Carolina,city,TRUE,37013,Beaufort
+3771240,Washington Park,Washington Park,NC,North Carolina,town,TRUE,37013,Beaufort
+3771320,Watha,Watha,NC,North Carolina,town,TRUE,37141,Pender
+3771440,Waves,Waves,NC,North Carolina,cdp,FALSE,37055,Dare
+3771460,Waxhaw,Waxhaw,NC,North Carolina,town,TRUE,37179,Union
+3771500,Waynesville,Waynesville,NC,North Carolina,town,TRUE,37087,Haywood
+3771560,Weaverville,Weaverville,NC,North Carolina,town,TRUE,37021,Buncombe
+3771600,Webster,Webster,NC,North Carolina,town,TRUE,37099,Jackson
+3771680,Weddington,Weddington,NC,North Carolina,town,TRUE,37179,Union
+3771760,Welcome,Welcome,NC,North Carolina,cdp,FALSE,37057,Davidson
+3771780,Weldon,Weldon,NC,North Carolina,town,TRUE,37083,Halifax
+3771860,Wendell,Wendell,NC,North Carolina,town,TRUE,37183,Wake
+3771900,Wentworth,Wentworth,NC,North Carolina,town,TRUE,37157,Rockingham
+3771940,Wesley Chapel,Wesley Chapel,NC,North Carolina,village,TRUE,37179,Union
+3772150,West Canton,West Canton,NC,North Carolina,cdp,FALSE,37087,Haywood
+3772540,West Jefferson,West Jefferson,NC,North Carolina,town,TRUE,37009,Ashe
+3772600,West Marion,West Marion,NC,North Carolina,cdp,FALSE,37111,McDowell
+3772755,Westport,Westport,NC,North Carolina,cdp,FALSE,37109,Lincoln
+3773140,Whispering Pines,Whispering Pines,NC,North Carolina,village,TRUE,37125,Moore
+3773160,Whitakers,Whitakers,NC,North Carolina,town,TRUE,37127,Nash
+3773300,White Lake,White Lake,NC,North Carolina,town,TRUE,37017,Bladen
+3773320,White Oak,White Oak,NC,North Carolina,cdp,FALSE,37017,Bladen
+3773460,White Plains,White Plains,NC,North Carolina,cdp,FALSE,37171,Surry
+3773660,Whiteville,Whiteville,NC,North Carolina,city,TRUE,37047,Columbus
+3773760,Whitsett,Whitsett,NC,North Carolina,town,TRUE,37081,Guilford
+3773780,Whittier,Whittier,NC,North Carolina,cdp,FALSE,37099,Jackson
+3774020,Wilkesboro,Wilkesboro,NC,North Carolina,town,TRUE,37193,Wilkes
+3774220,Williamston,Williamston,NC,North Carolina,town,TRUE,37117,Martin
+3774440,Wilmington,Wilmington,NC,North Carolina,city,TRUE,37129,New Hanover
+3774540,Wilson,Wilson,NC,North Carolina,city,TRUE,37195,Wilson
+3774580,Wilson's Mills,Wilson's Mills,NC,North Carolina,town,TRUE,37101,Johnston
+3774680,Windsor,Windsor,NC,North Carolina,town,TRUE,37015,Bertie
+3774720,Winfall,Winfall,NC,North Carolina,town,TRUE,37143,Perquimans
+3774760,Wingate,Wingate,NC,North Carolina,town,TRUE,37179,Union
+3775000,Winston-Salem,Winston-Salem,NC,North Carolina,city,TRUE,37067,Forsyth
+3775060,Winterville,Winterville,NC,North Carolina,town,TRUE,37147,Pitt
+3775080,Winton,Winton,NC,North Carolina,town,TRUE,37091,Hertford
+3775280,Woodfin,Woodfin,NC,North Carolina,town,TRUE,37021,Buncombe
+3775340,Woodland,Woodland,NC,North Carolina,town,TRUE,37131,Northampton
+3775375,Woodlawn,Woodlawn,NC,North Carolina,cdp,FALSE,37001,Alamance
+3775780,Wrightsboro,Wrightsboro,NC,North Carolina,cdp,FALSE,37129,New Hanover
+3775820,Wrightsville Beach,Wrightsville Beach,NC,North Carolina,town,TRUE,37129,New Hanover
+3775880,Yadkin College,Yadkin College,NC,North Carolina,cdp,FALSE,37057,Davidson
+3775960,Yadkinville,Yadkinville,NC,North Carolina,town,TRUE,37197,Yadkin
+3776000,Yanceyville,Yanceyville,NC,North Carolina,town,TRUE,37033,Caswell
+3776200,Youngsville,Youngsville,NC,North Carolina,town,TRUE,37069,Franklin
+3776220,Zebulon,Zebulon,NC,North Carolina,town,TRUE,37183,Wake

@@ -1,0 +1,1365 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+2900244,Adrian,Adrian,MO,Missouri,city,TRUE,29013,Bates
+2900262,Advance,Advance,MO,Missouri,city,TRUE,29207,Stoddard
+2900280,Affton,Affton,MO,Missouri,cdp,FALSE,29189,St. Louis
+2900298,Agency,Agency,MO,Missouri,village,TRUE,29021,Buchanan
+2900424,Airport Drive,Airport Drive,MO,Missouri,village,TRUE,29097,Jasper
+2900496,Alba,Alba,MO,Missouri,city,TRUE,29097,Jasper
+2900514,Albany,Albany,MO,Missouri,city,TRUE,29075,Gentry
+2900568,Aldrich,Aldrich,MO,Missouri,village,TRUE,29167,Polk
+2900604,Alexandria,Alexandria,MO,Missouri,city,TRUE,29045,Clark
+2900712,Allendale,Allendale,MO,Missouri,village,TRUE,29227,Worth
+2900748,Allenville,Allenville,MO,Missouri,village,TRUE,29031,Cape Girardeau
+2900802,Alma,Alma,MO,Missouri,city,TRUE,29107,Lafayette
+2900910,Altamont,Altamont,MO,Missouri,village,TRUE,29061,Daviess
+2900928,Altenburg,Altenburg,MO,Missouri,city,TRUE,29157,Perry
+2900964,Alton,Alton,MO,Missouri,city,TRUE,29149,Oregon
+2901018,Amazonia,Amazonia,MO,Missouri,village,TRUE,29003,Andrew
+2901054,Amity,Amity,MO,Missouri,town,TRUE,29063,DeKalb
+2901072,Amoret,Amoret,MO,Missouri,city,TRUE,29013,Bates
+2901090,Amsterdam,Amsterdam,MO,Missouri,city,TRUE,29013,Bates
+2901198,Anderson,Anderson,MO,Missouri,city,TRUE,29119,McDonald
+2901252,Annada,Annada,MO,Missouri,village,TRUE,29163,Pike
+2901270,Annapolis,Annapolis,MO,Missouri,city,TRUE,29093,Iron
+2901288,Anniston,Anniston,MO,Missouri,town,TRUE,29133,Mississippi
+2901522,Appleton City,Appleton City,MO,Missouri,city,TRUE,29185,St. Clair
+2901576,Arbela,Arbela,MO,Missouri,town,TRUE,29199,Scotland
+2901630,Arbyrd,Arbyrd,MO,Missouri,city,TRUE,29069,Dunklin
+2901648,Arcadia,Arcadia,MO,Missouri,city,TRUE,29093,Iron
+2901702,Archie,Archie,MO,Missouri,city,TRUE,29037,Cass
+2901720,Arcola,Arcola,MO,Missouri,village,TRUE,29057,Dade
+2901828,Argyle,Argyle,MO,Missouri,town,TRUE,29151,Osage
+2901864,Arkoe,Arkoe,MO,Missouri,town,TRUE,29147,Nodaway
+2901954,Armstrong,Armstrong,MO,Missouri,city,TRUE,29089,Howard
+2901972,Arnold,Arnold,MO,Missouri,city,TRUE,29099,Jefferson
+2902034,Arrow Point,Arrow Point,MO,Missouri,village,TRUE,29009,Barry
+2902044,Arrow Rock,Arrow Rock,MO,Missouri,town,TRUE,29195,Saline
+2902098,Asbury,Asbury,MO,Missouri,city,TRUE,29097,Jasper
+2902152,Ashburn,Ashburn,MO,Missouri,town,TRUE,29163,Pike
+2902188,Ash Grove,Ash Grove,MO,Missouri,city,TRUE,29077,Greene
+2902242,Ashland,Ashland,MO,Missouri,city,TRUE,29019,Boone
+2902260,Ashley,Ashley,MO,Missouri,cdp,FALSE,29163,Pike
+2902422,Atlanta,Atlanta,MO,Missouri,city,TRUE,29121,Macon
+2902512,Augusta,Augusta,MO,Missouri,town,TRUE,29183,St. Charles
+2902530,Aullville,Aullville,MO,Missouri,village,TRUE,29107,Lafayette
+2902548,Aurora,Aurora,MO,Missouri,city,TRUE,29109,Lawrence
+2902584,Aurora Springs,Aurora Springs,MO,Missouri,cdp,FALSE,29131,Miller
+2902638,Auxvasse,Auxvasse,MO,Missouri,city,TRUE,29027,Callaway
+2902674,Ava,Ava,MO,Missouri,city,TRUE,29067,Douglas
+2902692,Avalon,Avalon,MO,Missouri,cdp,FALSE,29117,Livingston
+2902746,Avilla,Avilla,MO,Missouri,town,TRUE,29097,Jasper
+2902800,Avondale,Avondale,MO,Missouri,city,TRUE,29047,Clay
+2902962,Bagnell,Bagnell,MO,Missouri,town,TRUE,29131,Miller
+2903034,Baker,Baker,MO,Missouri,village,TRUE,29207,Stoddard
+2903052,Bakersfield,Bakersfield,MO,Missouri,village,TRUE,29153,Ozark
+2903124,Baldwin Park,Baldwin Park,MO,Missouri,village,TRUE,29037,Cass
+2903160,Ballwin,Ballwin,MO,Missouri,city,TRUE,29189,St. Louis
+2903322,Baring,Baring,MO,Missouri,city,TRUE,29103,Knox
+2903340,Barnard,Barnard,MO,Missouri,city,TRUE,29147,Nodaway
+2903376,Barnett,Barnett,MO,Missouri,city,TRUE,29141,Morgan
+2903394,Barnhart,Barnhart,MO,Missouri,cdp,FALSE,29099,Jefferson
+2903556,Bates City,Bates City,MO,Missouri,city,TRUE,29107,Lafayette
+2903592,Battlefield,Battlefield,MO,Missouri,city,TRUE,29077,Greene
+2904114,Bella Villa,Bella Villa,MO,Missouri,city,TRUE,29189,St. Louis
+2904132,Bell City,Bell City,MO,Missouri,city,TRUE,29207,Stoddard
+2904150,Belle,Belle,MO,Missouri,city,TRUE,29125,Maries
+2904222,Bellefontaine Neighbors,Bellefontaine Neighbors,MO,Missouri,city,TRUE,29189,St. Louis
+2904248,Bellerive Acres,Bellerive Acres,MO,Missouri,city,TRUE,29189,St. Louis
+2904330,Bellflower,Bellflower,MO,Missouri,city,TRUE,29139,Montgomery
+2904348,Bel-Nor,Bel-Nor,MO,Missouri,village,TRUE,29189,St. Louis
+2904366,Bel-Ridge,Bel-Ridge,MO,Missouri,village,TRUE,29189,St. Louis
+2904384,Belton,Belton,MO,Missouri,city,TRUE,29037,Cass
+2904525,Bennett Springs,Bennett Springs,MO,Missouri,cdp,FALSE,29105,Laclede
+2904798,Benton,Benton,MO,Missouri,city,TRUE,29201,Scott
+2904834,Benton City,Benton City,MO,Missouri,village,TRUE,29007,Audrain
+2904864,Bent Tree Harbor,Bent Tree Harbor,MO,Missouri,cdp,FALSE,29015,Benton
+2904888,Berger,Berger,MO,Missouri,city,TRUE,29071,Franklin
+2904906,Berkeley,Berkeley,MO,Missouri,city,TRUE,29189,St. Louis
+2904960,Bernie,Bernie,MO,Missouri,city,TRUE,29207,Stoddard
+2904996,Bertrand,Bertrand,MO,Missouri,city,TRUE,29133,Mississippi
+2905068,Bethany,Bethany,MO,Missouri,city,TRUE,29081,Harrison
+2905104,Bethel,Bethel,MO,Missouri,village,TRUE,29205,Shelby
+2905248,Beverly Hills,Beverly Hills,MO,Missouri,city,TRUE,29189,St. Louis
+2905266,Bevier,Bevier,MO,Missouri,city,TRUE,29121,Macon
+2905320,Biehle,Biehle,MO,Missouri,cdp,FALSE,29157,Perry
+2905464,Bigelow,Bigelow,MO,Missouri,village,TRUE,29087,Holt
+2905495,Big Lake,Big Lake,MO,Missouri,village,TRUE,29087,Holt
+2905608,Big Spring,Big Spring,MO,Missouri,cdp,FALSE,29139,Montgomery
+2905626,Billings,Billings,MO,Missouri,city,TRUE,29043,Christian
+2905734,Birch Tree,Birch Tree,MO,Missouri,city,TRUE,29203,Shannon
+2905824,Birmingham,Birmingham,MO,Missouri,village,TRUE,29047,Clay
+2905878,Bismarck,Bismarck,MO,Missouri,city,TRUE,29187,St. Francois
+2905950,Blackburn,Blackburn,MO,Missouri,city,TRUE,29195,Saline
+2906004,Black Jack,Black Jack,MO,Missouri,city,TRUE,29189,St. Louis
+2906148,Blackwater,Blackwater,MO,Missouri,city,TRUE,29053,Cooper
+2906238,Blairstown,Blairstown,MO,Missouri,city,TRUE,29083,Henry
+2906247,Blanchard,Blanchard,MO,Missouri,cdp,FALSE,29005,Atchison
+2906256,Bland,Bland,MO,Missouri,city,TRUE,29073,Gasconade
+2906346,Blodgett,Blodgett,MO,Missouri,city,TRUE,29201,Scott
+2906382,Bloomfield,Bloomfield,MO,Missouri,city,TRUE,29207,Stoddard
+2906454,Bloomsdale,Bloomsdale,MO,Missouri,city,TRUE,29186,Ste. Genevieve
+2906526,Blue Eye,Blue Eye,MO,Missouri,town,TRUE,29209,Stone
+2906652,Blue Springs,Blue Springs,MO,Missouri,city,TRUE,29095,Jackson
+2906670,Blue Summit,Blue Summit,MO,Missouri,cdp,FALSE,29095,Jackson
+2906742,Blythedale,Blythedale,MO,Missouri,village,TRUE,29081,Harrison
+2906832,Bogard,Bogard,MO,Missouri,city,TRUE,29033,Carroll
+2906922,Bolckow,Bolckow,MO,Missouri,city,TRUE,29003,Andrew
+2906976,Bolivar,Bolivar,MO,Missouri,city,TRUE,29167,Polk
+2907102,Bonne Terre,Bonne Terre,MO,Missouri,city,TRUE,29187,St. Francois
+2907318,Boonville,Boonville,MO,Missouri,city,TRUE,29053,Cooper
+2907426,Bosworth,Bosworth,MO,Missouri,city,TRUE,29033,Carroll
+2907534,Bourbon,Bourbon,MO,Missouri,city,TRUE,29055,Crawford
+2907660,Bowling Green,Bowling Green,MO,Missouri,city,TRUE,29163,Pike
+2907876,Bragg City,Bragg City,MO,Missouri,town,TRUE,29155,Pemiscot
+2907948,Brandsville,Brandsville,MO,Missouri,city,TRUE,29091,Howell
+2907966,Branson,Branson,MO,Missouri,city,TRUE,29213,Taney
+2907989,Branson West,Branson West,MO,Missouri,city,TRUE,29209,Stone
+2908002,Brashear,Brashear,MO,Missouri,city,TRUE,29001,Adair
+2908038,Braymer,Braymer,MO,Missouri,city,TRUE,29025,Caldwell
+2908128,Breckenridge,Breckenridge,MO,Missouri,city,TRUE,29025,Caldwell
+2908164,Breckenridge Hills,Breckenridge Hills,MO,Missouri,city,TRUE,29189,St. Louis
+2908236,Brentwood,Brentwood,MO,Missouri,city,TRUE,29189,St. Louis
+2908272,Brewer,Brewer,MO,Missouri,cdp,FALSE,29157,Perry
+2908294,Briarwood Estates,Briarwood Estates,MO,Missouri,cdp,FALSE,29099,Jefferson
+2908398,Bridgeton,Bridgeton,MO,Missouri,city,TRUE,29189,St. Louis
+2908470,Brimson,Brimson,MO,Missouri,village,TRUE,29079,Grundy
+2908614,Bronaugh,Bronaugh,MO,Missouri,city,TRUE,29217,Vernon
+2908650,Brookfield,Brookfield,MO,Missouri,city,TRUE,29115,Linn
+2908776,Brooklyn Heights,Brooklyn Heights,MO,Missouri,town,TRUE,29097,Jasper
+2908812,Broseley,Broseley,MO,Missouri,cdp,FALSE,29023,Butler
+2908884,Browning,Browning,MO,Missouri,city,TRUE,29115,Linn
+2908902,Brownington,Brownington,MO,Missouri,town,TRUE,29083,Henry
+2908974,Brumley,Brumley,MO,Missouri,town,TRUE,29131,Miller
+2909046,Brunswick,Brunswick,MO,Missouri,city,TRUE,29041,Chariton
+2909388,Bucklin,Bucklin,MO,Missouri,city,TRUE,29115,Linn
+2909424,Buckner,Buckner,MO,Missouri,city,TRUE,29095,Jackson
+2909496,Buell,Buell,MO,Missouri,cdp,FALSE,29139,Montgomery
+2909514,Buffalo,Buffalo,MO,Missouri,city,TRUE,29059,Dallas
+2909642,Bull Creek,Bull Creek,MO,Missouri,village,TRUE,29213,Taney
+2909658,Bunceton,Bunceton,MO,Missouri,city,TRUE,29053,Cooper
+2909694,Bunker,Bunker,MO,Missouri,city,TRUE,29065,Dent
+2909784,Burfordville,Burfordville,MO,Missouri,cdp,FALSE,29031,Cape Girardeau
+2909802,Burgess,Burgess,MO,Missouri,cdp,FALSE,29011,Barton
+2909838,Burlington Junction,Burlington Junction,MO,Missouri,city,TRUE,29147,Nodaway
+2910054,Butler,Butler,MO,Missouri,city,TRUE,29013,Bates
+2910144,Butterfield,Butterfield,MO,Missouri,city,TRUE,29009,Barry
+2910240,Byrnes Mill,Byrnes Mill,MO,Missouri,city,TRUE,29099,Jefferson
+2910288,Cabool,Cabool,MO,Missouri,city,TRUE,29215,Texas
+2910342,Cainsville,Cainsville,MO,Missouri,city,TRUE,29081,Harrison
+2910360,Cairo,Cairo,MO,Missouri,village,TRUE,29175,Randolph
+2910432,Caledonia,Caledonia,MO,Missouri,village,TRUE,29221,Washington
+2910450,Calhoun,Calhoun,MO,Missouri,city,TRUE,29083,Henry
+2910468,California,California,MO,Missouri,city,TRUE,29135,Moniteau
+2910486,Callao,Callao,MO,Missouri,city,TRUE,29121,Macon
+2910612,Calverton Park,Calverton Park,MO,Missouri,city,TRUE,29189,St. Louis
+2910738,Camden,Camden,MO,Missouri,city,TRUE,29177,Ray
+2910792,Camden Point,Camden Point,MO,Missouri,city,TRUE,29165,Platte
+2910810,Camdenton,Camdenton,MO,Missouri,city,TRUE,29029,Camden
+2910828,Cameron,Cameron,MO,Missouri,city,TRUE,29049,Clinton
+2910864,Campbell,Campbell,MO,Missouri,city,TRUE,29069,Dunklin
+2911026,Canalou,Canalou,MO,Missouri,city,TRUE,29143,New Madrid
+2911134,Canton,Canton,MO,Missouri,city,TRUE,29111,Lewis
+2911242,Cape Girardeau,Cape Girardeau,MO,Missouri,city,TRUE,29031,Cape Girardeau
+2911350,Cardwell,Cardwell,MO,Missouri,city,TRUE,29069,Dunklin
+2911368,Carl Junction,Carl Junction,MO,Missouri,city,TRUE,29097,Jasper
+2911566,Carrollton,Carrollton,MO,Missouri,city,TRUE,29033,Carroll
+2911638,Carterville,Carterville,MO,Missouri,city,TRUE,29097,Jasper
+2911656,Carthage,Carthage,MO,Missouri,city,TRUE,29097,Jasper
+2911692,Caruthersville,Caruthersville,MO,Missouri,city,TRUE,29155,Pemiscot
+2911728,Carytown,Carytown,MO,Missouri,city,TRUE,29097,Jasper
+2911890,Cassville,Cassville,MO,Missouri,city,TRUE,29009,Barry
+2911908,Castle Point,Castle Point,MO,Missouri,cdp,FALSE,29189,St. Louis
+2912052,Catron,Catron,MO,Missouri,town,TRUE,29143,New Madrid
+2912079,Cave,Cave,MO,Missouri,town,TRUE,29113,Lincoln
+2912358,Cedar Hill,Cedar Hill,MO,Missouri,cdp,FALSE,29099,Jefferson
+2912376,Cedar Hill Lakes,Cedar Hill Lakes,MO,Missouri,village,TRUE,29099,Jefferson
+2912592,Center,Center,MO,Missouri,city,TRUE,29173,Ralls
+2912664,Centertown,Centertown,MO,Missouri,town,TRUE,29051,Cole
+2912682,Centerview,Centerview,MO,Missouri,city,TRUE,29101,Johnson
+2912718,Centerville,Centerville,MO,Missouri,city,TRUE,29179,Reynolds
+2912898,Centralia,Centralia,MO,Missouri,city,TRUE,29019,Boone
+2912988,Chaffee,Chaffee,MO,Missouri,city,TRUE,29201,Scott
+2913006,Chain of Rocks,Chain of Rocks,MO,Missouri,village,TRUE,29113,Lincoln
+2913015,Chain-O-Lakes,Chain-O-Lakes,MO,Missouri,village,TRUE,29009,Barry
+2913060,Chamois,Chamois,MO,Missouri,city,TRUE,29151,Osage
+2913078,Champ,Champ,MO,Missouri,village,TRUE,29189,St. Louis
+2913330,Charlack,Charlack,MO,Missouri,city,TRUE,29189,St. Louis
+2913366,Charleston,Charleston,MO,Missouri,city,TRUE,29133,Mississippi
+2913390,Charmwood,Charmwood,MO,Missouri,town,TRUE,29071,Franklin
+2913474,Cherokee Pass,Cherokee Pass,MO,Missouri,cdp,FALSE,29123,Madison
+2913582,Chesapeake,Chesapeake,MO,Missouri,cdp,FALSE,29109,Lawrence
+2913600,Chesterfield,Chesterfield,MO,Missouri,city,TRUE,29189,St. Louis
+2913654,Chilhowee,Chilhowee,MO,Missouri,town,TRUE,29101,Johnson
+2913690,Chillicothe,Chillicothe,MO,Missouri,city,TRUE,29117,Livingston
+2913852,Chula,Chula,MO,Missouri,city,TRUE,29117,Livingston
+2913978,Clarence,Clarence,MO,Missouri,city,TRUE,29205,Shelby
+2914068,Clark,Clark,MO,Missouri,city,TRUE,29175,Randolph
+2914140,Clarksburg,Clarksburg,MO,Missouri,city,TRUE,29135,Moniteau
+2914158,Clarksdale,Clarksdale,MO,Missouri,city,TRUE,29063,DeKalb
+2914176,Clarkson Valley,Clarkson Valley,MO,Missouri,city,TRUE,29189,St. Louis
+2914194,Clarksville,Clarksville,MO,Missouri,city,TRUE,29163,Pike
+2914212,Clarkton,Clarkton,MO,Missouri,city,TRUE,29069,Dunklin
+2914554,Claycomo,Claycomo,MO,Missouri,village,TRUE,29047,Clay
+2914572,Clayton,Clayton,MO,Missouri,city,TRUE,29189,St. Louis
+2914662,Clearmont,Clearmont,MO,Missouri,city,TRUE,29147,Nodaway
+2914770,Cleveland,Cleveland,MO,Missouri,city,TRUE,29037,Cass
+2914788,Clever,Clever,MO,Missouri,city,TRUE,29043,Christian
+2914806,Cliff Village,Cliff Village,MO,Missouri,village,TRUE,29145,Newton
+2914896,Clifton Hill,Clifton Hill,MO,Missouri,city,TRUE,29175,Randolph
+2914914,Climax Springs,Climax Springs,MO,Missouri,cdp,FALSE,29029,Camden
+2914986,Clinton,Clinton,MO,Missouri,city,TRUE,29083,Henry
+2915130,Clyde,Clyde,MO,Missouri,village,TRUE,29147,Nodaway
+2915220,Cobalt,Cobalt,MO,Missouri,village,TRUE,29123,Madison
+2915274,Coffey,Coffey,MO,Missouri,city,TRUE,29061,Daviess
+2915436,Cole Camp,Cole Camp,MO,Missouri,city,TRUE,29015,Benton
+2915562,Collins,Collins,MO,Missouri,village,TRUE,29185,St. Clair
+2915670,Columbia,Columbia,MO,Missouri,city,TRUE,29019,Boone
+2915760,Commerce,Commerce,MO,Missouri,village,TRUE,29201,Scott
+2915886,Conception,Conception,MO,Missouri,cdp,FALSE,29147,Nodaway
+2915922,Conception Junction,Conception Junction,MO,Missouri,town,TRUE,29147,Nodaway
+2916030,Concord,Concord,MO,Missouri,cdp,FALSE,29189,St. Louis
+2916102,Concordia,Concordia,MO,Missouri,city,TRUE,29107,Lafayette
+2916115,Coney Island,Coney Island,MO,Missouri,village,TRUE,29209,Stone
+2916138,Connelsville,Connelsville,MO,Missouri,cdp,FALSE,29001,Adair
+2916192,Conway,Conway,MO,Missouri,city,TRUE,29105,Laclede
+2916228,Cool Valley,Cool Valley,MO,Missouri,city,TRUE,29189,St. Louis
+2916336,Cooter,Cooter,MO,Missouri,city,TRUE,29155,Pemiscot
+2916408,Corder,Corder,MO,Missouri,city,TRUE,29107,Lafayette
+2916462,Corning,Corning,MO,Missouri,town,TRUE,29087,Holt
+2916588,Cosby,Cosby,MO,Missouri,village,TRUE,29003,Andrew
+2916678,Cottleville,Cottleville,MO,Missouri,city,TRUE,29183,St. Charles
+2916802,Country Club,Country Club,MO,Missouri,village,TRUE,29003,Andrew
+2916822,Country Club Hills,Country Club Hills,MO,Missouri,city,TRUE,29189,St. Louis
+2916876,Country Life Acres,Country Life Acres,MO,Missouri,village,TRUE,29189,St. Louis
+2916984,Cowgill,Cowgill,MO,Missouri,city,TRUE,29025,Caldwell
+2917056,Craig,Craig,MO,Missouri,city,TRUE,29087,Holt
+2917074,Crane,Crane,MO,Missouri,city,TRUE,29209,Stone
+2917164,Creighton,Creighton,MO,Missouri,city,TRUE,29037,Cass
+2917218,Crestwood,Crestwood,MO,Missouri,city,TRUE,29189,St. Louis
+2917272,Creve Coeur,Creve Coeur,MO,Missouri,city,TRUE,29189,St. Louis
+2917344,Crocker,Crocker,MO,Missouri,city,TRUE,29169,Pulaski
+2917524,Cross Timbers,Cross Timbers,MO,Missouri,city,TRUE,29085,Hickory
+2917632,Crystal City,Crystal City,MO,Missouri,city,TRUE,29099,Jefferson
+2917650,Crystal Lake Park,Crystal Lake Park,MO,Missouri,city,TRUE,29189,St. Louis
+2917660,Crystal Lakes,Crystal Lakes,MO,Missouri,city,TRUE,29177,Ray
+2917668,Cuba,Cuba,MO,Missouri,city,TRUE,29055,Crawford
+2917902,Curryville,Curryville,MO,Missouri,city,TRUE,29163,Pike
+2917992,Dadeville,Dadeville,MO,Missouri,village,TRUE,29057,Dade
+2918118,Dalton,Dalton,MO,Missouri,town,TRUE,29041,Chariton
+2918190,Danville,Danville,MO,Missouri,cdp,FALSE,29139,Montgomery
+2918253,Dardenne Prairie,Dardenne Prairie,MO,Missouri,city,TRUE,29183,St. Charles
+2918316,Darlington,Darlington,MO,Missouri,village,TRUE,29075,Gentry
+2918496,Dawn,Dawn,MO,Missouri,cdp,FALSE,29117,Livingston
+2918658,Dearborn,Dearborn,MO,Missouri,city,TRUE,29165,Platte
+2918730,Deepwater,Deepwater,MO,Missouri,city,TRUE,29083,Henry
+2918802,Deerfield,Deerfield,MO,Missouri,village,TRUE,29217,Vernon
+2918838,Deering,Deering,MO,Missouri,cdp,FALSE,29155,Pemiscot
+2918910,Defiance,Defiance,MO,Missouri,cdp,FALSE,29183,St. Charles
+2918946,De Kalb,De Kalb,MO,Missouri,town,TRUE,29021,Buchanan
+2919018,Dellwood,Dellwood,MO,Missouri,city,TRUE,29189,St. Louis
+2919072,Delta,Delta,MO,Missouri,city,TRUE,29031,Cape Girardeau
+2919090,Dennis Acres,Dennis Acres,MO,Missouri,village,TRUE,29145,Newton
+2919144,Denton,Denton,MO,Missouri,cdp,FALSE,29155,Pemiscot
+2919162,Denver,Denver,MO,Missouri,village,TRUE,29227,Worth
+2919198,Des Arc,Des Arc,MO,Missouri,village,TRUE,29093,Iron
+2919216,Desloge,Desloge,MO,Missouri,city,TRUE,29187,St. Francois
+2919252,De Soto,De Soto,MO,Missouri,city,TRUE,29099,Jefferson
+2919270,Des Peres,Des Peres,MO,Missouri,city,TRUE,29189,St. Louis
+2919378,De Witt,De Witt,MO,Missouri,city,TRUE,29033,Carroll
+2919396,Dexter,Dexter,MO,Missouri,city,TRUE,29207,Stoddard
+2919432,Diamond,Diamond,MO,Missouri,town,TRUE,29145,Newton
+2919486,Diehlstadt,Diehlstadt,MO,Missouri,village,TRUE,29201,Scott
+2919504,Diggins,Diggins,MO,Missouri,village,TRUE,29225,Webster
+2919630,Dixon,Dixon,MO,Missouri,city,TRUE,29169,Pulaski
+2919684,Doe Run,Doe Run,MO,Missouri,cdp,FALSE,29187,St. Francois
+2919792,Doniphan,Doniphan,MO,Missouri,city,TRUE,29181,Ripley
+2919828,Doolittle,Doolittle,MO,Missouri,city,TRUE,29161,Phelps
+2919918,Dover,Dover,MO,Missouri,town,TRUE,29107,Lafayette
+2919990,Downing,Downing,MO,Missouri,city,TRUE,29197,Schuyler
+2920134,Drexel,Drexel,MO,Missouri,city,TRUE,29037,Cass
+2920296,Dudley,Dudley,MO,Missouri,city,TRUE,29207,Stoddard
+2920314,Duenweg,Duenweg,MO,Missouri,city,TRUE,29097,Jasper
+2920512,Duquesne,Duquesne,MO,Missouri,village,TRUE,29097,Jasper
+2920566,Dutchtown,Dutchtown,MO,Missouri,cdp,FALSE,29031,Cape Girardeau
+2920656,Eagle Rock,Eagle Rock,MO,Missouri,cdp,FALSE,29009,Barry
+2920674,Eagleville,Eagleville,MO,Missouri,town,TRUE,29081,Harrison
+2920980,East Lynne,East Lynne,MO,Missouri,city,TRUE,29037,Cass
+2921034,Easton,Easton,MO,Missouri,city,TRUE,29021,Buchanan
+2921052,East Prairie,East Prairie,MO,Missouri,city,TRUE,29133,Mississippi
+2921214,Edgar Springs,Edgar Springs,MO,Missouri,city,TRUE,29161,Phelps
+2921250,Edgerton,Edgerton,MO,Missouri,city,TRUE,29165,Platte
+2921322,Edina,Edina,MO,Missouri,city,TRUE,29103,Knox
+2921340,Edinburg,Edinburg,MO,Missouri,cdp,FALSE,29079,Grundy
+2921376,Edmundson,Edmundson,MO,Missouri,city,TRUE,29189,St. Louis
+2921484,Eldon,Eldon,MO,Missouri,city,TRUE,29131,Miller
+2921502,El Dorado Springs,El Dorado Springs,MO,Missouri,city,TRUE,29039,Cedar
+2921844,Ellington,Ellington,MO,Missouri,city,TRUE,29179,Reynolds
+2921898,Ellisville,Ellisville,MO,Missouri,city,TRUE,29189,St. Louis
+2921916,Ellsinore,Ellsinore,MO,Missouri,city,TRUE,29035,Carter
+2921988,Elmer,Elmer,MO,Missouri,city,TRUE,29121,Macon
+2922006,Elmira,Elmira,MO,Missouri,village,TRUE,29177,Ray
+2922024,Elmo,Elmo,MO,Missouri,city,TRUE,29147,Nodaway
+2922114,Elsberry,Elsberry,MO,Missouri,city,TRUE,29113,Lincoln
+2922250,Emerald Beach,Emerald Beach,MO,Missouri,village,TRUE,29009,Barry
+2922276,Eminence,Eminence,MO,Missouri,city,TRUE,29203,Shannon
+2922312,Emma,Emma,MO,Missouri,city,TRUE,29107,Lafayette
+2922474,Eolia,Eolia,MO,Missouri,village,TRUE,29163,Pike
+2922600,Essex,Essex,MO,Missouri,city,TRUE,29207,Stoddard
+2922672,Ethel,Ethel,MO,Missouri,town,TRUE,29121,Macon
+2922798,Eugene,Eugene,MO,Missouri,cdp,FALSE,29051,Cole
+2922834,Eureka,Eureka,MO,Missouri,city,TRUE,29189,St. Louis
+2922951,Evergreen,Evergreen,MO,Missouri,village,TRUE,29105,Laclede
+2922996,Everton,Everton,MO,Missouri,city,TRUE,29057,Dade
+2923032,Ewing,Ewing,MO,Missouri,city,TRUE,29111,Lewis
+2923050,Excello,Excello,MO,Missouri,cdp,FALSE,29121,Macon
+2923077,Excelsior Estates,Excelsior Estates,MO,Missouri,village,TRUE,29177,Ray
+2923086,Excelsior Springs,Excelsior Springs,MO,Missouri,city,TRUE,29047,Clay
+2923122,Exeter,Exeter,MO,Missouri,city,TRUE,29009,Barry
+2923248,Fairdealing,Fairdealing,MO,Missouri,cdp,FALSE,29181,Ripley
+2923266,Fairfax,Fairfax,MO,Missouri,city,TRUE,29005,Atchison
+2923338,Fair Grove,Fair Grove,MO,Missouri,city,TRUE,29077,Greene
+2923428,Fair Play,Fair Play,MO,Missouri,city,TRUE,29167,Polk
+2923518,Fairview,Fairview,MO,Missouri,town,TRUE,29145,Newton
+2923662,Farber,Farber,MO,Missouri,city,TRUE,29007,Audrain
+2923698,Farley,Farley,MO,Missouri,village,TRUE,29165,Platte
+2923752,Farmington,Farmington,MO,Missouri,city,TRUE,29187,St. Francois
+2923824,Faucett,Faucett,MO,Missouri,cdp,FALSE,29021,Buchanan
+2923842,Fayette,Fayette,MO,Missouri,city,TRUE,29089,Howard
+2923950,Fenton,Fenton,MO,Missouri,city,TRUE,29189,St. Louis
+2923986,Ferguson,Ferguson,MO,Missouri,city,TRUE,29189,St. Louis
+2924058,Ferrelview,Ferrelview,MO,Missouri,village,TRUE,29165,Platte
+2924094,Festus,Festus,MO,Missouri,city,TRUE,29099,Jefferson
+2924120,Fidelity,Fidelity,MO,Missouri,town,TRUE,29097,Jasper
+2924184,Fillmore,Fillmore,MO,Missouri,city,TRUE,29003,Andrew
+2924328,Fisk,Fisk,MO,Missouri,city,TRUE,29023,Butler
+2924562,Fleming,Fleming,MO,Missouri,city,TRUE,29177,Ray
+2924580,Flemington,Flemington,MO,Missouri,village,TRUE,29167,Polk
+2924688,Flint Hill,Flint Hill,MO,Missouri,city,TRUE,29183,St. Charles
+2924706,Flordell Hills,Flordell Hills,MO,Missouri,city,TRUE,29189,St. Louis
+2924760,Florida,Florida,MO,Missouri,village,TRUE,29137,Monroe
+2924778,Florissant,Florissant,MO,Missouri,city,TRUE,29189,St. Louis
+2924886,Foley,Foley,MO,Missouri,city,TRUE,29113,Lincoln
+2925012,Fordland,Fordland,MO,Missouri,city,TRUE,29225,Webster
+2925066,Forest City,Forest City,MO,Missouri,city,TRUE,29087,Holt
+2925120,Foristell,Foristell,MO,Missouri,city,TRUE,29183,St. Charles
+2925192,Forsyth,Forsyth,MO,Missouri,city,TRUE,29213,Taney
+2925228,Fortescue,Fortescue,MO,Missouri,town,TRUE,29087,Holt
+2925264,Fort Leonard Wood,Fort Leonard Wood,MO,Missouri,cdp,FALSE,29169,Pulaski
+2925300,Fortuna,Fortuna,MO,Missouri,cdp,FALSE,29135,Moniteau
+2925372,Foster,Foster,MO,Missouri,village,TRUE,29013,Bates
+2925411,Fountain N' Lakes,Fountain N' Lakes,MO,Missouri,village,TRUE,29113,Lincoln
+2925516,Frankclay,Frankclay,MO,Missouri,cdp,FALSE,29187,St. Francois
+2925552,Frankford,Frankford,MO,Missouri,city,TRUE,29163,Pike
+2925624,Franklin,Franklin,MO,Missouri,city,TRUE,29089,Howard
+2925768,Fredericktown,Fredericktown,MO,Missouri,city,TRUE,29123,Madison
+2925822,Freeburg,Freeburg,MO,Missouri,village,TRUE,29151,Osage
+2925894,Freeman,Freeman,MO,Missouri,city,TRUE,29037,Cass
+2925912,Freistatt,Freistatt,MO,Missouri,village,TRUE,29109,Lawrence
+2925948,Fremont,Fremont,MO,Missouri,cdp,FALSE,29035,Carter
+2925957,Fremont Hills,Fremont Hills,MO,Missouri,city,TRUE,29043,Christian
+2926000,Friedenswald,Friedenswald,MO,Missouri,village,TRUE,29029,Camden
+2926020,Frisbee,Frisbee,MO,Missouri,cdp,FALSE,29069,Dunklin
+2926092,Frohna,Frohna,MO,Missouri,city,TRUE,29157,Perry
+2926110,Frontenac,Frontenac,MO,Missouri,city,TRUE,29189,St. Louis
+2926182,Fulton,Fulton,MO,Missouri,city,TRUE,29027,Callaway
+2926218,Gainesville,Gainesville,MO,Missouri,city,TRUE,29153,Ozark
+2926254,Galena,Galena,MO,Missouri,city,TRUE,29209,Stone
+2926308,Gallatin,Gallatin,MO,Missouri,city,TRUE,29061,Daviess
+2926362,Galt,Galt,MO,Missouri,city,TRUE,29079,Grundy
+2926434,Garden City,Garden City,MO,Missouri,city,TRUE,29037,Cass
+2926578,Gasconade,Gasconade,MO,Missouri,city,TRUE,29073,Gasconade
+2926776,Gentry,Gentry,MO,Missouri,village,TRUE,29075,Gentry
+2926866,Gerald,Gerald,MO,Missouri,city,TRUE,29071,Franklin
+2926902,Gerster,Gerster,MO,Missouri,town,TRUE,29185,St. Clair
+2926920,Gibbs,Gibbs,MO,Missouri,village,TRUE,29001,Adair
+2926974,Gideon,Gideon,MO,Missouri,city,TRUE,29143,New Madrid
+2927028,Gilliam,Gilliam,MO,Missouri,city,TRUE,29195,Saline
+2927064,Gilman City,Gilman City,MO,Missouri,city,TRUE,29061,Daviess
+2927100,Ginger Blue,Ginger Blue,MO,Missouri,village,TRUE,29119,McDonald
+2927190,Gladstone,Gladstone,MO,Missouri,city,TRUE,29047,Clay
+2927208,Glasgow,Glasgow,MO,Missouri,city,TRUE,29089,Howard
+2927226,Glasgow Village,Glasgow Village,MO,Missouri,cdp,FALSE,29189,St. Louis
+2927262,Glenaire,Glenaire,MO,Missouri,city,TRUE,29047,Clay
+2927280,Glen Allen,Glen Allen,MO,Missouri,town,TRUE,29017,Bollinger
+2927334,Glendale,Glendale,MO,Missouri,city,TRUE,29189,St. Louis
+2927370,Glen Echo Park,Glen Echo Park,MO,Missouri,village,TRUE,29189,St. Louis
+2927514,Glenwood,Glenwood,MO,Missouri,village,TRUE,29197,Schuyler
+2927658,Golden,Golden,MO,Missouri,cdp,FALSE,29009,Barry
+2927676,Golden City,Golden City,MO,Missouri,city,TRUE,29011,Barton
+2927874,Goodman,Goodman,MO,Missouri,city,TRUE,29119,McDonald
+2927924,Goose Creek Lake,Goose Creek Lake,MO,Missouri,cdp,FALSE,29187,St. Francois
+2927928,Gordonville,Gordonville,MO,Missouri,village,TRUE,29031,Cape Girardeau
+2928000,Goss,Goss,MO,Missouri,town,TRUE,29137,Monroe
+2928036,Gower,Gower,MO,Missouri,city,TRUE,29049,Clinton
+2928072,Graham,Graham,MO,Missouri,town,TRUE,29147,Nodaway
+2928090,Grain Valley,Grain Valley,MO,Missouri,city,TRUE,29095,Jackson
+2928108,Granby,Granby,MO,Missouri,city,TRUE,29145,Newton
+2928170,Grand Falls Plaza,Grand Falls Plaza,MO,Missouri,town,TRUE,29145,Newton
+2928180,Grandin,Grandin,MO,Missouri,city,TRUE,29035,Carter
+2928198,Grand Pass,Grand Pass,MO,Missouri,village,TRUE,29195,Saline
+2928324,Grandview,Grandview,MO,Missouri,city,TRUE,29095,Jackson
+2928360,Granger,Granger,MO,Missouri,village,TRUE,29199,Scotland
+2928594,Grant City,Grant City,MO,Missouri,town,TRUE,29227,Worth
+2928630,Grantwood Village,Grantwood Village,MO,Missouri,town,TRUE,29189,St. Louis
+2928828,Gravois Mills,Gravois Mills,MO,Missouri,town,TRUE,29141,Morgan
+2928860,Grayhawk,Grayhawk,MO,Missouri,cdp,FALSE,29186,Ste. Genevieve
+2928864,Grayridge,Grayridge,MO,Missouri,cdp,FALSE,29207,Stoddard
+2928882,Grayson,Grayson,MO,Missouri,cdp,FALSE,29049,Clinton
+2928918,Gray Summit,Gray Summit,MO,Missouri,cdp,FALSE,29071,Franklin
+2929116,Green Castle,Green Castle,MO,Missouri,city,TRUE,29211,Sullivan
+2929134,Green City,Green City,MO,Missouri,city,TRUE,29211,Sullivan
+2929152,Greendale,Greendale,MO,Missouri,city,TRUE,29189,St. Louis
+2929206,Greenfield,Greenfield,MO,Missouri,city,TRUE,29057,Dade
+2929324,Green Park,Green Park,MO,Missouri,city,TRUE,29189,St. Louis
+2929332,Green Ridge,Green Ridge,MO,Missouri,city,TRUE,29159,Pettis
+2929422,Greentop,Greentop,MO,Missouri,city,TRUE,29197,Schuyler
+2929476,Greenville,Greenville,MO,Missouri,city,TRUE,29223,Wayne
+2929494,Greenwood,Greenwood,MO,Missouri,city,TRUE,29095,Jackson
+2929656,Grovespring,Grovespring,MO,Missouri,cdp,FALSE,29229,Wright
+2929692,Guilford,Guilford,MO,Missouri,town,TRUE,29147,Nodaway
+2929764,Gunn City,Gunn City,MO,Missouri,village,TRUE,29037,Cass
+2929908,Hale,Hale,MO,Missouri,city,TRUE,29033,Carroll
+2929962,Halfway,Halfway,MO,Missouri,village,TRUE,29167,Polk
+2929998,Hallsville,Hallsville,MO,Missouri,city,TRUE,29019,Boone
+2930016,Halltown,Halltown,MO,Missouri,village,TRUE,29109,Lawrence
+2930034,Hamilton,Hamilton,MO,Missouri,city,TRUE,29025,Caldwell
+2930196,Hanley Hills,Hanley Hills,MO,Missouri,village,TRUE,29189,St. Louis
+2930214,Hannibal,Hannibal,MO,Missouri,city,TRUE,29127,Marion
+2930322,Hardin,Hardin,MO,Missouri,city,TRUE,29177,Ray
+2930466,Harris,Harris,MO,Missouri,town,TRUE,29211,Sullivan
+2930484,Harrisburg,Harrisburg,MO,Missouri,town,TRUE,29019,Boone
+2930610,Harrisonville,Harrisonville,MO,Missouri,city,TRUE,29037,Cass
+2930718,Hartsburg,Hartsburg,MO,Missouri,town,TRUE,29019,Boone
+2930754,Hartville,Hartville,MO,Missouri,city,TRUE,29229,Wright
+2930772,Hartwell,Hartwell,MO,Missouri,cdp,FALSE,29083,Henry
+2930844,Harviell,Harviell,MO,Missouri,cdp,FALSE,29023,Butler
+2930862,Harwood,Harwood,MO,Missouri,village,TRUE,29217,Vernon
+2931024,Hawk Point,Hawk Point,MO,Missouri,city,TRUE,29113,Lincoln
+2931132,Hayti,Hayti,MO,Missouri,city,TRUE,29155,Pemiscot
+2931168,Hayti Heights,Hayti Heights,MO,Missouri,city,TRUE,29155,Pemiscot
+2931186,Hayward,Hayward,MO,Missouri,cdp,FALSE,29155,Pemiscot
+2931204,Haywood City,Haywood City,MO,Missouri,village,TRUE,29201,Scott
+2931276,Hazelwood,Hazelwood,MO,Missouri,city,TRUE,29189,St. Louis
+2931654,Henrietta,Henrietta,MO,Missouri,city,TRUE,29177,Ray
+2931708,Herculaneum,Herculaneum,MO,Missouri,city,TRUE,29099,Jefferson
+2931762,Hermann,Hermann,MO,Missouri,city,TRUE,29073,Gasconade
+2931780,Hermitage,Hermitage,MO,Missouri,city,TRUE,29085,Hickory
+2931924,Higbee,Higbee,MO,Missouri,city,TRUE,29175,Randolph
+2931960,Higginsville,Higginsville,MO,Missouri,city,TRUE,29107,Lafayette
+2931996,High Hill,High Hill,MO,Missouri,city,TRUE,29139,Montgomery
+2932068,Highlandville,Highlandville,MO,Missouri,city,TRUE,29043,Christian
+2932140,High Ridge,High Ridge,MO,Missouri,cdp,FALSE,29099,Jefferson
+2932248,Hillsboro,Hillsboro,MO,Missouri,city,TRUE,29099,Jefferson
+2932266,Hillsdale,Hillsdale,MO,Missouri,village,TRUE,29189,St. Louis
+2932410,Hoberg,Hoberg,MO,Missouri,village,TRUE,29109,Lawrence
+2932536,Holcomb,Holcomb,MO,Missouri,city,TRUE,29069,Dunklin
+2932572,Holden,Holden,MO,Missouri,city,TRUE,29101,Johnson
+2932590,Holland,Holland,MO,Missouri,town,TRUE,29155,Pemiscot
+2932626,Holliday,Holliday,MO,Missouri,village,TRUE,29137,Monroe
+2932662,Hollister,Hollister,MO,Missouri,city,TRUE,29213,Taney
+2932698,Hollywood,Hollywood,MO,Missouri,cdp,FALSE,29069,Dunklin
+2932752,Holt,Holt,MO,Missouri,city,TRUE,29047,Clay
+2932770,Holts Summit,Holts Summit,MO,Missouri,city,TRUE,29027,Callaway
+2932806,Homestead,Homestead,MO,Missouri,village,TRUE,29177,Ray
+2932824,Homestown,Homestown,MO,Missouri,city,TRUE,29155,Pemiscot
+2933004,Hopkins,Hopkins,MO,Missouri,city,TRUE,29147,Nodaway
+2933040,Horine,Horine,MO,Missouri,cdp,FALSE,29099,Jefferson
+2933076,Hornersville,Hornersville,MO,Missouri,city,TRUE,29069,Dunklin
+2933238,Houston,Houston,MO,Missouri,city,TRUE,29215,Texas
+2933256,Houstonia,Houstonia,MO,Missouri,city,TRUE,29159,Pettis
+2933292,Houston Lake,Houston Lake,MO,Missouri,city,TRUE,29165,Platte
+2933364,Howardville,Howardville,MO,Missouri,city,TRUE,29143,New Madrid
+2933652,Hughesville,Hughesville,MO,Missouri,village,TRUE,29159,Pettis
+2933706,Humansville,Humansville,MO,Missouri,city,TRUE,29167,Polk
+2933724,Hume,Hume,MO,Missouri,town,TRUE,29013,Bates
+2933742,Humphreys,Humphreys,MO,Missouri,village,TRUE,29211,Sullivan
+2933760,Hunnewell,Hunnewell,MO,Missouri,city,TRUE,29205,Shelby
+2933778,Hunter,Hunter,MO,Missouri,cdp,FALSE,29035,Carter
+2933850,Huntleigh,Huntleigh,MO,Missouri,city,TRUE,29189,St. Louis
+2933868,Huntsdale,Huntsdale,MO,Missouri,town,TRUE,29019,Boone
+2933886,Huntsville,Huntsville,MO,Missouri,city,TRUE,29175,Randolph
+2933904,Hurdland,Hurdland,MO,Missouri,city,TRUE,29103,Knox
+2933922,Hurley,Hurley,MO,Missouri,city,TRUE,29209,Stone
+2934192,Iantha,Iantha,MO,Missouri,cdp,FALSE,29011,Barton
+2934210,Iatan,Iatan,MO,Missouri,village,TRUE,29165,Platte
+2934228,Iberia,Iberia,MO,Missouri,city,TRUE,29131,Miller
+2934354,Imperial,Imperial,MO,Missouri,cdp,FALSE,29099,Jefferson
+2935000,Independence,Independence,MO,Missouri,city,TRUE,29095,Jackson
+2935180,Indian Lake,Indian Lake,MO,Missouri,cdp,FALSE,29055,Crawford
+2935186,Indian Point,Indian Point,MO,Missouri,village,TRUE,29209,Stone
+2935240,Innsbrook,Innsbrook,MO,Missouri,village,TRUE,29219,Warren
+2935306,Ionia,Ionia,MO,Missouri,town,TRUE,29015,Benton
+2935324,Irena,Irena,MO,Missouri,village,TRUE,29227,Worth
+2935396,Irondale,Irondale,MO,Missouri,city,TRUE,29221,Washington
+2935450,Iron Mountain Lake,Iron Mountain Lake,MO,Missouri,city,TRUE,29187,St. Francois
+2935468,Ironton,Ironton,MO,Missouri,city,TRUE,29093,Iron
+2935486,Irwin,Irwin,MO,Missouri,cdp,FALSE,29011,Barton
+2935648,Jackson,Jackson,MO,Missouri,city,TRUE,29031,Cape Girardeau
+2936224,Jacksonville,Jacksonville,MO,Missouri,village,TRUE,29175,Randolph
+2936314,Jameson,Jameson,MO,Missouri,town,TRUE,29061,Daviess
+2936332,Jamesport,Jamesport,MO,Missouri,city,TRUE,29061,Daviess
+2936368,Jamestown,Jamestown,MO,Missouri,town,TRUE,29135,Moniteau
+2936422,Jane,Jane,MO,Missouri,town,TRUE,29119,McDonald
+2936512,Jasper,Jasper,MO,Missouri,city,TRUE,29097,Jasper
+2937000,Jefferson City,Jefferson City,MO,Missouri,city,TRUE,29051,Cole
+2937178,Jennings,Jennings,MO,Missouri,city,TRUE,29189,St. Louis
+2937214,Jerico Springs,Jerico Springs,MO,Missouri,village,TRUE,29039,Cedar
+2937574,Jonesburg,Jonesburg,MO,Missouri,city,TRUE,29139,Montgomery
+2937592,Joplin,Joplin,MO,Missouri,city,TRUE,29097,Jasper
+2937700,Josephville,Josephville,MO,Missouri,village,TRUE,29183,St. Charles
+2937736,Junction City,Junction City,MO,Missouri,village,TRUE,29123,Madison
+2937790,Kahoka,Kahoka,MO,Missouri,city,TRUE,29045,Clark
+2938000,Kansas City,Kansas City,MO,Missouri,city,TRUE,29095,Jackson
+2938072,Kearney,Kearney,MO,Missouri,city,TRUE,29047,Clay
+2938216,Kelso,Kelso,MO,Missouri,village,TRUE,29201,Scott
+2938306,Kennett,Kennett,MO,Missouri,city,TRUE,29069,Dunklin
+2938468,Keytesville,Keytesville,MO,Missouri,city,TRUE,29041,Chariton
+2938522,Kidder,Kidder,MO,Missouri,city,TRUE,29025,Caldwell
+2938612,Kimberling City,Kimberling City,MO,Missouri,city,TRUE,29209,Stone
+2938684,Kimmswick,Kimmswick,MO,Missouri,city,TRUE,29099,Jefferson
+2938774,King City,King City,MO,Missouri,city,TRUE,29075,Gentry
+2938792,Kingdom City,Kingdom City,MO,Missouri,village,TRUE,29027,Callaway
+2938846,Kingston,Kingston,MO,Missouri,city,TRUE,29025,Caldwell
+2938918,Kingsville,Kingsville,MO,Missouri,city,TRUE,29101,Johnson
+2938972,Kinloch,Kinloch,MO,Missouri,city,TRUE,29189,St. Louis
+2939008,Kirbyville,Kirbyville,MO,Missouri,village,TRUE,29213,Taney
+2939026,Kirksville,Kirksville,MO,Missouri,city,TRUE,29001,Adair
+2939044,Kirkwood,Kirkwood,MO,Missouri,city,TRUE,29189,St. Louis
+2939080,Kissee Mills,Kissee Mills,MO,Missouri,cdp,FALSE,29213,Taney
+2939170,Knob Lick,Knob Lick,MO,Missouri,cdp,FALSE,29187,St. Francois
+2939188,Knob Noster,Knob Noster,MO,Missouri,city,TRUE,29101,Johnson
+2939278,Knox City,Knox City,MO,Missouri,city,TRUE,29103,Knox
+2939440,Koshkonong,Koshkonong,MO,Missouri,town,TRUE,29149,Oregon
+2939503,LaBarque Creek,LaBarque Creek,MO,Missouri,cdp,FALSE,29099,Jefferson
+2939512,La Belle,La Belle,MO,Missouri,city,TRUE,29111,Lewis
+2939566,Laclede,Laclede,MO,Missouri,city,TRUE,29115,Linn
+2939602,Laddonia,Laddonia,MO,Missouri,city,TRUE,29007,Audrain
+2939638,La Due,La Due,MO,Missouri,village,TRUE,29083,Henry
+2939656,Ladue,Ladue,MO,Missouri,city,TRUE,29189,St. Louis
+2939764,La Grange,La Grange,MO,Missouri,city,TRUE,29111,Lewis
+2939845,Lake Annette,Lake Annette,MO,Missouri,city,TRUE,29037,Cass
+2939852,Lake Arrowhead,Lake Arrowhead,MO,Missouri,cdp,FALSE,29049,Clinton
+2939952,Lake Lafayette,Lake Lafayette,MO,Missouri,city,TRUE,29107,Lafayette
+2939980,Lake Lotawana,Lake Lotawana,MO,Missouri,city,TRUE,29095,Jackson
+2940034,Lake Ozark,Lake Ozark,MO,Missouri,city,TRUE,29131,Miller
+2940039,Lake St. Clair,Lake St. Clair,MO,Missouri,cdp,FALSE,29071,Franklin
+2940043,Lake St. Louis,Lake St. Louis,MO,Missouri,city,TRUE,29183,St. Charles
+2940088,Lakeshire,Lakeshire,MO,Missouri,city,TRUE,29189,St. Louis
+2940142,Lakeside,Lakeside,MO,Missouri,city,TRUE,29131,Miller
+2940196,Lake Tapawingo,Lake Tapawingo,MO,Missouri,city,TRUE,29095,Jackson
+2940214,Lake Tekakwitha,Lake Tekakwitha,MO,Missouri,village,TRUE,29099,Jefferson
+2940222,Lake Timberline,Lake Timberline,MO,Missouri,cdp,FALSE,29187,St. Francois
+2940304,Lake Viking,Lake Viking,MO,Missouri,cdp,FALSE,29061,Daviess
+2940322,Lake Waukomis,Lake Waukomis,MO,Missouri,city,TRUE,29165,Platte
+2940340,Lake Winnebago,Lake Winnebago,MO,Missouri,city,TRUE,29037,Cass
+2940376,Lamar,Lamar,MO,Missouri,city,TRUE,29011,Barton
+2940430,Lamar Heights,Lamar Heights,MO,Missouri,city,TRUE,29011,Barton
+2940448,Lambert,Lambert,MO,Missouri,village,TRUE,29201,Scott
+2940520,La Monte,La Monte,MO,Missouri,city,TRUE,29159,Pettis
+2940592,Lanagan,Lanagan,MO,Missouri,town,TRUE,29119,McDonald
+2940610,Lancaster,Lancaster,MO,Missouri,city,TRUE,29197,Schuyler
+2940682,La Plata,La Plata,MO,Missouri,city,TRUE,29121,Macon
+2940736,Laredo,Laredo,MO,Missouri,city,TRUE,29079,Grundy
+2940790,La Russell,La Russell,MO,Missouri,city,TRUE,29097,Jasper
+2940808,Latham,Latham,MO,Missouri,cdp,FALSE,29135,Moniteau
+2940826,Lathrop,Lathrop,MO,Missouri,city,TRUE,29049,Clinton
+2940880,La Tour,La Tour,MO,Missouri,cdp,FALSE,29101,Johnson
+2940916,Laurie,Laurie,MO,Missouri,city,TRUE,29141,Morgan
+2940988,Lawson,Lawson,MO,Missouri,city,TRUE,29047,Clay
+2941024,Leadington,Leadington,MO,Missouri,city,TRUE,29187,St. Francois
+2941078,Leadwood,Leadwood,MO,Missouri,city,TRUE,29187,St. Francois
+2941114,Leasburg,Leasburg,MO,Missouri,village,TRUE,29055,Crawford
+2941132,Leawood,Leawood,MO,Missouri,village,TRUE,29145,Newton
+2941168,Lebanon,Lebanon,MO,Missouri,city,TRUE,29105,Laclede
+2941348,Lee's Summit,Lee's Summit,MO,Missouri,city,TRUE,29095,Jackson
+2941402,Leeton,Leeton,MO,Missouri,city,TRUE,29101,Johnson
+2941417,Leisure Lake,Leisure Lake,MO,Missouri,cdp,FALSE,29079,Grundy
+2941438,Lemay,Lemay,MO,Missouri,cdp,FALSE,29189,St. Louis
+2941546,Leonard,Leonard,MO,Missouri,village,TRUE,29205,Shelby
+2941690,Leslie,Leslie,MO,Missouri,village,TRUE,29071,Franklin
+2941762,Levasy,Levasy,MO,Missouri,city,TRUE,29095,Jackson
+2941834,Lewis and Clark Village,Lewis and Clark Village,MO,Missouri,town,TRUE,29021,Buchanan
+2941852,Lewistown,Lewistown,MO,Missouri,town,TRUE,29111,Lewis
+2941870,Lexington,Lexington,MO,Missouri,city,TRUE,29107,Lafayette
+2941906,Liberal,Liberal,MO,Missouri,city,TRUE,29011,Barton
+2942032,Liberty,Liberty,MO,Missouri,city,TRUE,29047,Clay
+2942464,Licking,Licking,MO,Missouri,city,TRUE,29215,Texas
+2942536,Lilbourn,Lilbourn,MO,Missouri,city,TRUE,29143,New Madrid
+2942608,Lincoln,Lincoln,MO,Missouri,city,TRUE,29015,Benton
+2943238,Linn,Linn,MO,Missouri,city,TRUE,29151,Osage
+2943274,Linn Creek,Linn Creek,MO,Missouri,city,TRUE,29029,Camden
+2943292,Linneus,Linneus,MO,Missouri,city,TRUE,29115,Linn
+2943346,Lithium,Lithium,MO,Missouri,cdp,FALSE,29157,Perry
+2943454,Livonia,Livonia,MO,Missouri,village,TRUE,29171,Putnam
+2943468,Loch Lloyd,Loch Lloyd,MO,Missouri,village,TRUE,29037,Cass
+2943472,Lock Springs,Lock Springs,MO,Missouri,village,TRUE,29061,Daviess
+2943490,Lockwood,Lockwood,MO,Missouri,city,TRUE,29057,Dade
+2943652,Lohman,Lohman,MO,Missouri,city,TRUE,29051,Cole
+2943672,Loma Linda,Loma Linda,MO,Missouri,town,TRUE,29145,Newton
+2943760,Lone Jack,Lone Jack,MO,Missouri,city,TRUE,29095,Jackson
+2943940,Longtown,Longtown,MO,Missouri,town,TRUE,29157,Perry
+2944156,Louisburg,Louisburg,MO,Missouri,village,TRUE,29059,Dallas
+2944174,Louisiana,Louisiana,MO,Missouri,city,TRUE,29163,Pike
+2944282,Lowry City,Lowry City,MO,Missouri,city,TRUE,29185,St. Clair
+2944372,Lucerne,Lucerne,MO,Missouri,village,TRUE,29171,Putnam
+2944390,Ludlow,Ludlow,MO,Missouri,town,TRUE,29117,Livingston
+2944498,Lupus,Lupus,MO,Missouri,town,TRUE,29135,Moniteau
+2944516,Luray,Luray,MO,Missouri,village,TRUE,29045,Clark
+2944768,McBaine,McBaine,MO,Missouri,town,TRUE,29019,Boone
+2944829,McCord Bend,McCord Bend,MO,Missouri,village,TRUE,29209,Stone
+2945020,McFall,McFall,MO,Missouri,city,TRUE,29075,Gentry
+2945200,McKittrick,McKittrick,MO,Missouri,town,TRUE,29139,Montgomery
+2945218,Macks Creek,Macks Creek,MO,Missouri,cdp,FALSE,29029,Camden
+2945326,Macon,Macon,MO,Missouri,city,TRUE,29121,Macon
+2945470,Madison,Madison,MO,Missouri,city,TRUE,29137,Monroe
+2945596,Maitland,Maitland,MO,Missouri,city,TRUE,29087,Holt
+2945614,Malden,Malden,MO,Missouri,city,TRUE,29069,Dunklin
+2945632,Malta Bend,Malta Bend,MO,Missouri,town,TRUE,29195,Saline
+2945668,Manchester,Manchester,MO,Missouri,city,TRUE,29189,St. Louis
+2945740,Mansfield,Mansfield,MO,Missouri,city,TRUE,29229,Wright
+2945830,Maplewood,Maplewood,MO,Missouri,city,TRUE,29189,St. Louis
+2945848,Marble Hill,Marble Hill,MO,Missouri,city,TRUE,29017,Bollinger
+2945866,Marceline,Marceline,MO,Missouri,city,TRUE,29115,Linn
+2946172,Marionville,Marionville,MO,Missouri,city,TRUE,29109,Lawrence
+2946208,Marlborough,Marlborough,MO,Missouri,village,TRUE,29189,St. Louis
+2946244,Marquand,Marquand,MO,Missouri,city,TRUE,29123,Madison
+2946316,Marshall,Marshall,MO,Missouri,city,TRUE,29195,Saline
+2946388,Marshfield,Marshfield,MO,Missouri,city,TRUE,29225,Webster
+2946406,Marston,Marston,MO,Missouri,city,TRUE,29143,New Madrid
+2946424,Marthasville,Marthasville,MO,Missouri,city,TRUE,29219,Warren
+2946460,Martinsburg,Martinsburg,MO,Missouri,town,TRUE,29007,Audrain
+2946586,Maryland Heights,Maryland Heights,MO,Missouri,city,TRUE,29189,St. Louis
+2946640,Maryville,Maryville,MO,Missouri,city,TRUE,29147,Nodaway
+2946730,Matthews,Matthews,MO,Missouri,city,TRUE,29143,New Madrid
+2946946,Maysville,Maysville,MO,Missouri,city,TRUE,29063,DeKalb
+2946964,Mayview,Mayview,MO,Missouri,city,TRUE,29107,Lafayette
+2947036,Meadville,Meadville,MO,Missouri,city,TRUE,29115,Linn
+2947144,Medill,Medill,MO,Missouri,cdp,FALSE,29045,Clark
+2947180,Mehlville,Mehlville,MO,Missouri,cdp,FALSE,29189,St. Louis
+2947270,Memphis,Memphis,MO,Missouri,city,TRUE,29199,Scotland
+2947288,Mendon,Mendon,MO,Missouri,city,TRUE,29041,Chariton
+2947486,Mercer,Mercer,MO,Missouri,town,TRUE,29129,Mercer
+2947520,Merriam Woods,Merriam Woods,MO,Missouri,city,TRUE,29213,Taney
+2947540,Merwin,Merwin,MO,Missouri,village,TRUE,29013,Bates
+2947594,Meta,Meta,MO,Missouri,city,TRUE,29151,Osage
+2947612,Metz,Metz,MO,Missouri,town,TRUE,29217,Vernon
+2947648,Mexico,Mexico,MO,Missouri,city,TRUE,29007,Audrain
+2947684,Miami,Miami,MO,Missouri,city,TRUE,29195,Saline
+2947846,Middle Grove,Middle Grove,MO,Missouri,cdp,FALSE,29137,Monroe
+2947900,Middletown,Middletown,MO,Missouri,town,TRUE,29139,Montgomery
+2948062,Milan,Milan,MO,Missouri,city,TRUE,29211,Sullivan
+2948098,Milford,Milford,MO,Missouri,village,TRUE,29011,Barton
+2948134,Millard,Millard,MO,Missouri,village,TRUE,29001,Adair
+2948242,Miller,Miller,MO,Missouri,city,TRUE,29109,Lawrence
+2948350,Millersville,Millersville,MO,Missouri,cdp,FALSE,29031,Cape Girardeau
+2948386,Mill Spring,Mill Spring,MO,Missouri,village,TRUE,29223,Wayne
+2948476,Milo,Milo,MO,Missouri,village,TRUE,29217,Vernon
+2948566,Mindenmines,Mindenmines,MO,Missouri,city,TRUE,29011,Barton
+2948602,Mine La Motte,Mine La Motte,MO,Missouri,cdp,FALSE,29123,Madison
+2948656,Miner,Miner,MO,Missouri,city,TRUE,29201,Scott
+2948710,Mineral Point,Mineral Point,MO,Missouri,town,TRUE,29221,Washington
+2948880,Miramiguoa Park,Miramiguoa Park,MO,Missouri,village,TRUE,29071,Franklin
+2948980,Missouri City,Missouri City,MO,Missouri,city,TRUE,29047,Clay
+2949034,Moberly,Moberly,MO,Missouri,city,TRUE,29175,Randolph
+2949070,Mokane,Mokane,MO,Missouri,city,TRUE,29027,Callaway
+2949088,Moline Acres,Moline Acres,MO,Missouri,city,TRUE,29189,St. Louis
+2949196,Monett,Monett,MO,Missouri,city,TRUE,29009,Barry
+2949394,Monroe City,Monroe City,MO,Missouri,city,TRUE,29137,Monroe
+2949574,Montgomery City,Montgomery City,MO,Missouri,city,TRUE,29139,Montgomery
+2949592,Monticello,Monticello,MO,Missouri,village,TRUE,29111,Lewis
+2949610,Montier,Montier,MO,Missouri,cdp,FALSE,29203,Shannon
+2949646,Montreal,Montreal,MO,Missouri,cdp,FALSE,29029,Camden
+2949664,Montrose,Montrose,MO,Missouri,city,TRUE,29083,Henry
+2949790,Mooresville,Mooresville,MO,Missouri,village,TRUE,29117,Livingston
+2949898,Morehouse,Morehouse,MO,Missouri,city,TRUE,29143,New Madrid
+2949988,Morley,Morley,MO,Missouri,city,TRUE,29201,Scott
+2950060,Morrison,Morrison,MO,Missouri,city,TRUE,29073,Gasconade
+2950078,Morrisville,Morrisville,MO,Missouri,town,TRUE,29167,Polk
+2950168,Mosby,Mosby,MO,Missouri,city,TRUE,29047,Clay
+2950204,Moscow Mills,Moscow Mills,MO,Missouri,city,TRUE,29113,Lincoln
+2950312,Mound City,Mound City,MO,Missouri,city,TRUE,29087,Holt
+2950330,Moundville,Moundville,MO,Missouri,town,TRUE,29217,Vernon
+2950402,Mountain Grove,Mountain Grove,MO,Missouri,city,TRUE,29229,Wright
+2950438,Mountain View,Mountain View,MO,Missouri,city,TRUE,29091,Howell
+2950510,Mount Leonard,Mount Leonard,MO,Missouri,town,TRUE,29195,Saline
+2950528,Mount Moriah,Mount Moriah,MO,Missouri,town,TRUE,29081,Harrison
+2950672,Mount Vernon,Mount Vernon,MO,Missouri,city,TRUE,29109,Lawrence
+2950834,Murphy,Murphy,MO,Missouri,cdp,FALSE,29099,Jefferson
+2951140,Napoleon,Napoleon,MO,Missouri,city,TRUE,29107,Lafayette
+2951302,Naylor,Naylor,MO,Missouri,city,TRUE,29181,Ripley
+2951356,Neck City,Neck City,MO,Missouri,city,TRUE,29097,Jasper
+2951446,Neelyville,Neelyville,MO,Missouri,city,TRUE,29023,Butler
+2951500,Nelson,Nelson,MO,Missouri,city,TRUE,29195,Saline
+2951572,Neosho,Neosho,MO,Missouri,city,TRUE,29145,Newton
+2951644,Nevada,Nevada,MO,Missouri,city,TRUE,29217,Vernon
+2951662,Newark,Newark,MO,Missouri,village,TRUE,29103,Knox
+2951680,New Bloomfield,New Bloomfield,MO,Missouri,city,TRUE,29027,Callaway
+2951716,Newburg,Newburg,MO,Missouri,city,TRUE,29161,Phelps
+2951734,New Cambria,New Cambria,MO,Missouri,city,TRUE,29121,Macon
+2951770,New Florence,New Florence,MO,Missouri,city,TRUE,29139,Montgomery
+2951824,New Franklin,New Franklin,MO,Missouri,city,TRUE,29089,Howard
+2951842,New Hamburg,New Hamburg,MO,Missouri,cdp,FALSE,29201,Scott
+2951860,New Hampton,New Hampton,MO,Missouri,city,TRUE,29081,Harrison
+2951914,New Haven,New Haven,MO,Missouri,city,TRUE,29071,Franklin
+2952058,New London,New London,MO,Missouri,city,TRUE,29173,Ralls
+2952076,New Madrid,New Madrid,MO,Missouri,city,TRUE,29143,New Madrid
+2952130,New Market,New Market,MO,Missouri,cdp,FALSE,29165,Platte
+2952148,New Melle,New Melle,MO,Missouri,city,TRUE,29183,St. Charles
+2952292,Newtonia,Newtonia,MO,Missouri,town,TRUE,29145,Newton
+2952328,Newtown,Newtown,MO,Missouri,town,TRUE,29211,Sullivan
+2952364,New Wells,New Wells,MO,Missouri,cdp,FALSE,29031,Cape Girardeau
+2952418,Niangua,Niangua,MO,Missouri,city,TRUE,29225,Webster
+2952616,Nixa,Nixa,MO,Missouri,city,TRUE,29043,Christian
+2952742,Noel,Noel,MO,Missouri,city,TRUE,29119,McDonald
+2952760,Norborne,Norborne,MO,Missouri,city,TRUE,29033,Carroll
+2952796,Normandy,Normandy,MO,Missouri,city,TRUE,29189,St. Louis
+2953102,North Kansas City,North Kansas City,MO,Missouri,city,TRUE,29047,Clay
+2953138,North Lilbourn,North Lilbourn,MO,Missouri,village,TRUE,29143,New Madrid
+2953174,Northmoor,Northmoor,MO,Missouri,city,TRUE,29165,Platte
+2953408,Northwoods,Northwoods,MO,Missouri,city,TRUE,29189,St. Louis
+2953454,Norwood,Norwood,MO,Missouri,city,TRUE,29229,Wright
+2953462,Norwood Court,Norwood Court,MO,Missouri,town,TRUE,29189,St. Louis
+2953516,Novelty,Novelty,MO,Missouri,village,TRUE,29103,Knox
+2953534,Novinger,Novinger,MO,Missouri,city,TRUE,29001,Adair
+2953624,Oak Grove,Oak Grove,MO,Missouri,city,TRUE,29095,Jackson
+2953650,Oak Grove Village,Oak Grove Village,MO,Missouri,village,TRUE,29071,Franklin
+2953750,Oakland,Oakland,MO,Missouri,city,TRUE,29189,St. Louis
+2953786,Oak Ridge,Oak Ridge,MO,Missouri,town,TRUE,29031,Cape Girardeau
+2953804,Oaks,Oaks,MO,Missouri,village,TRUE,29047,Clay
+2953858,Oakview,Oakview,MO,Missouri,village,TRUE,29047,Clay
+2953876,Oakville,Oakville,MO,Missouri,cdp,FALSE,29189,St. Louis
+2953894,Oakwood,Oakwood,MO,Missouri,village,TRUE,29047,Clay
+2953948,Oakwood Park,Oakwood Park,MO,Missouri,village,TRUE,29047,Clay
+2954038,Odessa,Odessa,MO,Missouri,city,TRUE,29107,Lafayette
+2954074,O'Fallon,O'Fallon,MO,Missouri,city,TRUE,29183,St. Charles
+2954200,Old Appleton,Old Appleton,MO,Missouri,town,TRUE,29031,Cape Girardeau
+2954352,Old Jamestown,Old Jamestown,MO,Missouri,cdp,FALSE,29189,St. Louis
+2954416,Old Monroe,Old Monroe,MO,Missouri,city,TRUE,29113,Lincoln
+2954560,Olean,Olean,MO,Missouri,town,TRUE,29131,Miller
+2954650,Olivette,Olivette,MO,Missouri,city,TRUE,29189,St. Louis
+2954686,Olympian Village,Olympian Village,MO,Missouri,city,TRUE,29099,Jefferson
+2954758,Oran,Oran,MO,Missouri,city,TRUE,29201,Scott
+2954848,Oregon,Oregon,MO,Missouri,city,TRUE,29087,Holt
+2954920,Oronogo,Oronogo,MO,Missouri,city,TRUE,29097,Jasper
+2954938,Orrick,Orrick,MO,Missouri,city,TRUE,29177,Ray
+2955244,Osage Beach,Osage Beach,MO,Missouri,city,TRUE,29029,Camden
+2955352,Osborn,Osborn,MO,Missouri,city,TRUE,29063,DeKalb
+2955388,Osceola,Osceola,MO,Missouri,city,TRUE,29185,St. Clair
+2955424,Osgood,Osgood,MO,Missouri,village,TRUE,29211,Sullivan
+2955478,Otterville,Otterville,MO,Missouri,city,TRUE,29053,Cooper
+2955550,Overland,Overland,MO,Missouri,city,TRUE,29189,St. Louis
+2955640,Owensville,Owensville,MO,Missouri,city,TRUE,29073,Gasconade
+2955694,Oxly,Oxly,MO,Missouri,cdp,FALSE,29181,Ripley
+2955766,Ozark,Ozark,MO,Missouri,city,TRUE,29043,Christian
+2955892,Ozora,Ozora,MO,Missouri,cdp,FALSE,29186,Ste. Genevieve
+2955910,Pacific,Pacific,MO,Missouri,city,TRUE,29071,Franklin
+2955964,Pagedale,Pagedale,MO,Missouri,city,TRUE,29189,St. Louis
+2956036,Palmyra,Palmyra,MO,Missouri,city,TRUE,29127,Marion
+2956126,Paradise,Paradise,MO,Missouri,cdp,FALSE,29047,Clay
+2956144,Paris,Paris,MO,Missouri,city,TRUE,29137,Monroe
+2956226,Parkdale,Parkdale,MO,Missouri,village,TRUE,29099,Jefferson
+2956272,Park Hills,Park Hills,MO,Missouri,city,TRUE,29187,St. Francois
+2956288,Parkville,Parkville,MO,Missouri,city,TRUE,29165,Platte
+2956306,Parkway,Parkway,MO,Missouri,village,TRUE,29071,Franklin
+2956342,Parma,Parma,MO,Missouri,city,TRUE,29143,New Madrid
+2956360,Parnell,Parnell,MO,Missouri,city,TRUE,29147,Nodaway
+2956396,Pasadena Hills,Pasadena Hills,MO,Missouri,city,TRUE,29189,St. Louis
+2956414,Pasadena Park,Pasadena Park,MO,Missouri,village,TRUE,29189,St. Louis
+2956432,Pascola,Pascola,MO,Missouri,village,TRUE,29155,Pemiscot
+2956468,Passaic,Passaic,MO,Missouri,town,TRUE,29013,Bates
+2956558,Pattonsburg,Pattonsburg,MO,Missouri,city,TRUE,29061,Daviess
+2956612,Paynesville,Paynesville,MO,Missouri,village,TRUE,29163,Pike
+2956620,Peaceful Village,Peaceful Village,MO,Missouri,village,TRUE,29099,Jefferson
+2956756,Peculiar,Peculiar,MO,Missouri,city,TRUE,29037,Cass
+2956882,Pendleton,Pendleton,MO,Missouri,village,TRUE,29219,Warren
+2956900,Penermon,Penermon,MO,Missouri,village,TRUE,29207,Stoddard
+2957044,Perkins,Perkins,MO,Missouri,cdp,FALSE,29201,Scott
+2957080,Perry,Perry,MO,Missouri,city,TRUE,29173,Ralls
+2957116,Perryville,Perryville,MO,Missouri,city,TRUE,29157,Perry
+2957278,Pevely,Pevely,MO,Missouri,city,TRUE,29099,Jefferson
+2957332,Phelps City,Phelps City,MO,Missouri,cdp,FALSE,29005,Atchison
+2957350,Philadelphia,Philadelphia,MO,Missouri,cdp,FALSE,29127,Marion
+2957368,Phillipsburg,Phillipsburg,MO,Missouri,village,TRUE,29105,Laclede
+2957404,Pickering,Pickering,MO,Missouri,city,TRUE,29147,Nodaway
+2957422,Piedmont,Piedmont,MO,Missouri,city,TRUE,29223,Wayne
+2957494,Pierce City,Pierce City,MO,Missouri,city,TRUE,29109,Lawrence
+2957512,Pierpont,Pierpont,MO,Missouri,village,TRUE,29019,Boone
+2957602,Pilot Grove,Pilot Grove,MO,Missouri,city,TRUE,29053,Cooper
+2957656,Pilot Knob,Pilot Knob,MO,Missouri,city,TRUE,29093,Iron
+2957800,Pine Lawn,Pine Lawn,MO,Missouri,city,TRUE,29189,St. Louis
+2957818,Pineville,Pineville,MO,Missouri,city,TRUE,29119,McDonald
+2957926,Pinhook,Pinhook,MO,Missouri,village,TRUE,29133,Mississippi
+2958088,Plato,Plato,MO,Missouri,village,TRUE,29215,Texas
+2958178,Platte City,Platte City,MO,Missouri,city,TRUE,29165,Platte
+2958196,Platte Woods,Platte Woods,MO,Missouri,city,TRUE,29165,Platte
+2958250,Plattsburg,Plattsburg,MO,Missouri,city,TRUE,29049,Clinton
+2958394,Pleasant Hill,Pleasant Hill,MO,Missouri,city,TRUE,29037,Cass
+2958448,Pleasant Hope,Pleasant Hope,MO,Missouri,city,TRUE,29167,Polk
+2958520,Pleasant Valley,Pleasant Valley,MO,Missouri,city,TRUE,29047,Clay
+2958574,Plevna,Plevna,MO,Missouri,cdp,FALSE,29103,Knox
+2958628,Pocahontas,Pocahontas,MO,Missouri,town,TRUE,29031,Cape Girardeau
+2958898,Pollock,Pollock,MO,Missouri,village,TRUE,29211,Sullivan
+2958916,Polo,Polo,MO,Missouri,city,TRUE,29025,Caldwell
+2958934,Pomona,Pomona,MO,Missouri,cdp,FALSE,29091,Howell
+2959060,Pontiac,Pontiac,MO,Missouri,cdp,FALSE,29153,Ozark
+2959096,Poplar Bluff,Poplar Bluff,MO,Missouri,city,TRUE,29023,Butler
+2959150,Portage Des Sioux,Portage Des Sioux,MO,Missouri,city,TRUE,29183,St. Charles
+2959186,Portageville,Portageville,MO,Missouri,city,TRUE,29143,New Madrid
+2959330,Potosi,Potosi,MO,Missouri,city,TRUE,29221,Washington
+2959420,Powersville,Powersville,MO,Missouri,village,TRUE,29171,Putnam
+2959708,Prairie Hill,Prairie Hill,MO,Missouri,cdp,FALSE,29041,Chariton
+2959726,Prairie Home,Prairie Home,MO,Missouri,city,TRUE,29053,Cooper
+2959816,Prathersville,Prathersville,MO,Missouri,village,TRUE,29047,Clay
+2959870,Preston,Preston,MO,Missouri,village,TRUE,29085,Hickory
+2959942,Princeton,Princeton,MO,Missouri,city,TRUE,29129,Mercer
+2960140,Purcell,Purcell,MO,Missouri,city,TRUE,29097,Jasper
+2960158,Purdin,Purdin,MO,Missouri,city,TRUE,29115,Linn
+2960176,Purdy,Purdy,MO,Missouri,city,TRUE,29009,Barry
+2960284,Puxico,Puxico,MO,Missouri,city,TRUE,29207,Stoddard
+2960356,Queen City,Queen City,MO,Missouri,city,TRUE,29197,Schuyler
+2960410,Quitman,Quitman,MO,Missouri,cdp,FALSE,29147,Nodaway
+2960428,Qulin,Qulin,MO,Missouri,city,TRUE,29023,Butler
+2960528,Raintree Plantation,Raintree Plantation,MO,Missouri,cdp,FALSE,29099,Jefferson
+2960590,Randolph,Randolph,MO,Missouri,village,TRUE,29047,Clay
+2960644,Ravanna,Ravanna,MO,Missouri,cdp,FALSE,29129,Mercer
+2960716,Ravenwood,Ravenwood,MO,Missouri,town,TRUE,29147,Nodaway
+2960734,Raymondville,Raymondville,MO,Missouri,town,TRUE,29215,Texas
+2960752,Raymore,Raymore,MO,Missouri,city,TRUE,29037,Cass
+2960788,Raytown,Raytown,MO,Missouri,city,TRUE,29095,Jackson
+2960824,Rayville,Rayville,MO,Missouri,cdp,FALSE,29177,Ray
+2960842,Rea,Rea,MO,Missouri,city,TRUE,29003,Andrew
+2960986,Redings Mill,Redings Mill,MO,Missouri,village,TRUE,29145,Newton
+2961094,Reeds,Reeds,MO,Missouri,town,TRUE,29097,Jasper
+2961112,Reeds Spring,Reeds Spring,MO,Missouri,city,TRUE,29209,Stone
+2961166,Renick,Renick,MO,Missouri,village,TRUE,29175,Randolph
+2961184,Rensselaer,Rensselaer,MO,Missouri,village,TRUE,29173,Ralls
+2961238,Republic,Republic,MO,Missouri,city,TRUE,29077,Greene
+2961292,Revere,Revere,MO,Missouri,town,TRUE,29045,Clark
+2961328,Rhineland,Rhineland,MO,Missouri,town,TRUE,29139,Montgomery
+2961364,Richards,Richards,MO,Missouri,town,TRUE,29217,Vernon
+2961418,Rich Hill,Rich Hill,MO,Missouri,city,TRUE,29013,Bates
+2961562,Richland,Richland,MO,Missouri,city,TRUE,29169,Pulaski
+2961670,Richmond,Richmond,MO,Missouri,city,TRUE,29177,Ray
+2961706,Richmond Heights,Richmond Heights,MO,Missouri,city,TRUE,29189,St. Louis
+2961886,Ridgely,Ridgely,MO,Missouri,village,TRUE,29165,Platte
+2961904,Ridgeway,Ridgeway,MO,Missouri,city,TRUE,29081,Harrison
+2961994,Risco,Risco,MO,Missouri,city,TRUE,29143,New Madrid
+2962030,Ritchey,Ritchey,MO,Missouri,town,TRUE,29145,Newton
+2962056,River Bend,River Bend,MO,Missouri,village,TRUE,29095,Jackson
+2962156,Riverside,Riverside,MO,Missouri,city,TRUE,29165,Platte
+2962192,Riverview,Riverview,MO,Missouri,village,TRUE,29189,St. Louis
+2962210,Riverview Estates,Riverview Estates,MO,Missouri,village,TRUE,29037,Cass
+2962228,Rives,Rives,MO,Missouri,town,TRUE,29069,Dunklin
+2962498,Rocheport,Rocheport,MO,Missouri,city,TRUE,29019,Boone
+2962570,Rockaway Beach,Rockaway Beach,MO,Missouri,city,TRUE,29213,Taney
+2962660,Rock Hill,Rock Hill,MO,Missouri,city,TRUE,29189,St. Louis
+2962696,Rock Port,Rock Port,MO,Missouri,city,TRUE,29005,Atchison
+2962786,Rockville,Rockville,MO,Missouri,city,TRUE,29013,Bates
+2962822,Rocky Comfort,Rocky Comfort,MO,Missouri,cdp,FALSE,29119,McDonald
+2962894,Rogersville,Rogersville,MO,Missouri,city,TRUE,29077,Greene
+2962912,Rolla,Rolla,MO,Missouri,city,TRUE,29161,Phelps
+2963074,Roscoe,Roscoe,MO,Missouri,village,TRUE,29185,St. Clair
+2963110,Rosebud,Rosebud,MO,Missouri,city,TRUE,29073,Gasconade
+2963200,Rosendale,Rosendale,MO,Missouri,city,TRUE,29003,Andrew
+2963236,Rothville,Rothville,MO,Missouri,village,TRUE,29041,Chariton
+2963560,Rush Hill,Rush Hill,MO,Missouri,village,TRUE,29007,Audrain
+2963596,Rushville,Rushville,MO,Missouri,village,TRUE,29021,Buchanan
+2963704,Russellville,Russellville,MO,Missouri,city,TRUE,29051,Cole
+2963776,Rutledge,Rutledge,MO,Missouri,town,TRUE,29199,Scotland
+2963857,Saddlebrooke,Saddlebrooke,MO,Missouri,village,TRUE,29043,Christian
+2963902,Saginaw,Saginaw,MO,Missouri,village,TRUE,29145,Newton
+2963956,St. Ann,St. Ann,MO,Missouri,city,TRUE,29189,St. Louis
+2964046,St. Catharine,St. Catharine,MO,Missouri,cdp,FALSE,29115,Linn
+2964082,St. Charles,St. Charles,MO,Missouri,city,TRUE,29183,St. Charles
+2964136,St. Clair,St. Clair,MO,Missouri,city,TRUE,29071,Franklin
+2964154,St. Clement,St. Clement,MO,Missouri,cdp,FALSE,29163,Pike
+2964172,St. Cloud,St. Cloud,MO,Missouri,village,TRUE,29055,Crawford
+2964180,Ste. Genevieve,Ste. Genevieve,MO,Missouri,city,TRUE,29186,Ste. Genevieve
+2964190,St. Elizabeth,St. Elizabeth,MO,Missouri,village,TRUE,29131,Miller
+2964244,St. Francisville,St. Francisville,MO,Missouri,cdp,FALSE,29045,Clark
+2964370,St. George,St. George,MO,Missouri,cdp,FALSE,29189,St. Louis
+2964424,St. James,St. James,MO,Missouri,city,TRUE,29161,Phelps
+2964478,St. John,St. John,MO,Missouri,city,TRUE,29189,St. Louis
+2964550,St. Joseph,St. Joseph,MO,Missouri,city,TRUE,29021,Buchanan
+2965000,St. Louis,St. Louis,MO,Missouri,city,TRUE,29510,St. Louis
+2965018,St. Martins,St. Martins,MO,Missouri,city,TRUE,29051,Cole
+2965034,St. Mary,St. Mary,MO,Missouri,city,TRUE,29186,Ste. Genevieve
+2965108,St. Paul,St. Paul,MO,Missouri,city,TRUE,29183,St. Charles
+2965126,St. Peters,St. Peters,MO,Missouri,city,TRUE,29183,St. Charles
+2965144,St. Robert,St. Robert,MO,Missouri,city,TRUE,29169,Pulaski
+2965162,St. Thomas,St. Thomas,MO,Missouri,town,TRUE,29051,Cole
+2965234,Salem,Salem,MO,Missouri,city,TRUE,29065,Dent
+2965450,Salisbury,Salisbury,MO,Missouri,city,TRUE,29041,Chariton
+2965954,Sappington,Sappington,MO,Missouri,cdp,FALSE,29189,St. Louis
+2965990,Sarcoxie,Sarcoxie,MO,Missouri,city,TRUE,29097,Jasper
+2966044,Savannah,Savannah,MO,Missouri,city,TRUE,29003,Andrew
+2966062,Saverton,Saverton,MO,Missouri,cdp,FALSE,29173,Ralls
+2966134,Schell City,Schell City,MO,Missouri,city,TRUE,29217,Vernon
+2966337,Scotsdale,Scotsdale,MO,Missouri,town,TRUE,29099,Jefferson
+2966368,Scott City,Scott City,MO,Missouri,city,TRUE,29201,Scott
+2966440,Sedalia,Sedalia,MO,Missouri,city,TRUE,29159,Pettis
+2966476,Sedgewickville,Sedgewickville,MO,Missouri,village,TRUE,29017,Bollinger
+2966530,Seligman,Seligman,MO,Missouri,city,TRUE,29009,Barry
+2966638,Senath,Senath,MO,Missouri,city,TRUE,29069,Dunklin
+2966674,Seneca,Seneca,MO,Missouri,city,TRUE,29145,Newton
+2966800,Seymour,Seymour,MO,Missouri,city,TRUE,29225,Webster
+2966935,Shakertowne,Shakertowne,MO,Missouri,cdp,FALSE,29157,Perry
+2967124,Shawneetown,Shawneetown,MO,Missouri,cdp,FALSE,29031,Cape Girardeau
+2967178,Shelbina,Shelbina,MO,Missouri,city,TRUE,29205,Shelby
+2967196,Shelbyville,Shelbyville,MO,Missouri,city,TRUE,29205,Shelby
+2967214,Sheldon,Sheldon,MO,Missouri,city,TRUE,29217,Vernon
+2967232,Shell Knob,Shell Knob,MO,Missouri,cdp,FALSE,29009,Barry
+2967358,Sheridan,Sheridan,MO,Missouri,town,TRUE,29227,Worth
+2967628,Shoal Creek Drive,Shoal Creek Drive,MO,Missouri,village,TRUE,29145,Newton
+2967632,Shoal Creek Estates,Shoal Creek Estates,MO,Missouri,village,TRUE,29145,Newton
+2967700,Shrewsbury,Shrewsbury,MO,Missouri,city,TRUE,29189,St. Louis
+2967718,Sibley,Sibley,MO,Missouri,village,TRUE,29095,Jackson
+2967790,Sikeston,Sikeston,MO,Missouri,city,TRUE,29201,Scott
+2967808,Silex,Silex,MO,Missouri,city,TRUE,29113,Lincoln
+2968132,Skidmore,Skidmore,MO,Missouri,city,TRUE,29147,Nodaway
+2968204,Slater,Slater,MO,Missouri,city,TRUE,29195,Saline
+2968384,Smithton,Smithton,MO,Missouri,city,TRUE,29159,Pettis
+2968420,Smithville,Smithville,MO,Missouri,city,TRUE,29047,Clay
+2968762,South Fork,South Fork,MO,Missouri,cdp,FALSE,29091,Howell
+2968852,South Gifford,South Gifford,MO,Missouri,village,TRUE,29121,Macon
+2968870,South Gorin,South Gorin,MO,Missouri,town,TRUE,29199,Scotland
+2968888,South Greenfield,South Greenfield,MO,Missouri,village,TRUE,29057,Dade
+2968942,South Lineville,South Lineville,MO,Missouri,town,TRUE,29129,Mercer
+2969230,Southwest City,Southwest City,MO,Missouri,town,TRUE,29119,McDonald
+2969266,Spanish Lake,Spanish Lake,MO,Missouri,cdp,FALSE,29189,St. Louis
+2969302,Sparta,Sparta,MO,Missouri,city,TRUE,29043,Christian
+2969464,Spickard,Spickard,MO,Missouri,city,TRUE,29079,Grundy
+2969518,Spokane,Spokane,MO,Missouri,cdp,FALSE,29043,Christian
+2970000,Springfield,Springfield,MO,Missouri,city,TRUE,29077,Greene
+2970270,Stanberry,Stanberry,MO,Missouri,city,TRUE,29075,Gentry
+2970342,Stanton,Stanton,MO,Missouri,cdp,FALSE,29071,Franklin
+2970414,Stark City,Stark City,MO,Missouri,town,TRUE,29145,Newton
+2970558,Steele,Steele,MO,Missouri,city,TRUE,29155,Pemiscot
+2970576,Steelville,Steelville,MO,Missouri,city,TRUE,29055,Crawford
+2970648,Stella,Stella,MO,Missouri,town,TRUE,29145,Newton
+2970738,Stewartsville,Stewartsville,MO,Missouri,city,TRUE,29063,DeKalb
+2970828,Stockton,Stockton,MO,Missouri,city,TRUE,29039,Cedar
+2970954,Stotesbury,Stotesbury,MO,Missouri,town,TRUE,29217,Vernon
+2970990,Stotts City,Stotts City,MO,Missouri,city,TRUE,29109,Lawrence
+2971008,Stoutland,Stoutland,MO,Missouri,city,TRUE,29029,Camden
+2971026,Stoutsville,Stoutsville,MO,Missouri,village,TRUE,29137,Monroe
+2971044,Stover,Stover,MO,Missouri,city,TRUE,29141,Morgan
+2971062,Strafford,Strafford,MO,Missouri,city,TRUE,29077,Greene
+2971098,Strasburg,Strasburg,MO,Missouri,city,TRUE,29037,Cass
+2971224,Sturgeon,Sturgeon,MO,Missouri,city,TRUE,29019,Boone
+2971368,Sugar Creek,Sugar Creek,MO,Missouri,city,TRUE,29095,Jackson
+2971440,Sullivan,Sullivan,MO,Missouri,city,TRUE,29071,Franklin
+2971508,Summer Set,Summer Set,MO,Missouri,cdp,FALSE,29099,Jefferson
+2971512,Summersville,Summersville,MO,Missouri,city,TRUE,29215,Texas
+2971620,Sumner,Sumner,MO,Missouri,town,TRUE,29041,Chariton
+2971628,Sundown,Sundown,MO,Missouri,cdp,FALSE,29153,Ozark
+2971728,Sunrise Beach,Sunrise Beach,MO,Missouri,village,TRUE,29029,Camden
+2971746,Sunset Hills,Sunset Hills,MO,Missouri,city,TRUE,29189,St. Louis
+2971890,Sweet Springs,Sweet Springs,MO,Missouri,city,TRUE,29195,Saline
+2972034,Sycamore Hills,Sycamore Hills,MO,Missouri,village,TRUE,29189,St. Louis
+2972106,Syracuse,Syracuse,MO,Missouri,city,TRUE,29141,Morgan
+2972196,Tallapoosa,Tallapoosa,MO,Missouri,city,TRUE,29143,New Madrid
+2972232,Taneyville,Taneyville,MO,Missouri,village,TRUE,29213,Taney
+2972304,Taos,Taos,MO,Missouri,city,TRUE,29051,Cole
+2972340,Tarkio,Tarkio,MO,Missouri,city,TRUE,29005,Atchison
+2972376,Tarrants,Tarrants,MO,Missouri,village,TRUE,29163,Pike
+2972412,Tarsney Lakes,Tarsney Lakes,MO,Missouri,cdp,FALSE,29095,Jackson
+2972574,Tebbetts,Tebbetts,MO,Missouri,cdp,FALSE,29027,Callaway
+2972772,Terre du Lac,Terre du Lac,MO,Missouri,cdp,FALSE,29187,St. Francois
+2972826,Thayer,Thayer,MO,Missouri,city,TRUE,29149,Oregon
+2972898,Theodosia,Theodosia,MO,Missouri,village,TRUE,29153,Ozark
+2973006,Thomasville,Thomasville,MO,Missouri,cdp,FALSE,29149,Oregon
+2973127,Three Creeks,Three Creeks,MO,Missouri,village,TRUE,29219,Warren
+2973240,Tightwad,Tightwad,MO,Missouri,village,TRUE,29083,Henry
+2973330,Tina,Tina,MO,Missouri,village,TRUE,29033,Carroll
+2973348,Tindall,Tindall,MO,Missouri,town,TRUE,29079,Grundy
+2973420,Tipton,Tipton,MO,Missouri,city,TRUE,29135,Moniteau
+2973618,Town and Country,Town and Country,MO,Missouri,city,TRUE,29189,St. Louis
+2973690,Tracy,Tracy,MO,Missouri,city,TRUE,29165,Platte
+2973816,Trenton,Trenton,MO,Missouri,city,TRUE,29079,Grundy
+2973852,Trimble,Trimble,MO,Missouri,city,TRUE,29049,Clinton
+2973870,Triplett,Triplett,MO,Missouri,city,TRUE,29041,Chariton
+2973942,Troy,Troy,MO,Missouri,city,TRUE,29113,Lincoln
+2973978,Truesdale,Truesdale,MO,Missouri,city,TRUE,29219,Warren
+2974014,Truxton,Truxton,MO,Missouri,village,TRUE,29113,Lincoln
+2974176,Turney,Turney,MO,Missouri,village,TRUE,29049,Clinton
+2974194,Tuscumbia,Tuscumbia,MO,Missouri,town,TRUE,29131,Miller
+2974284,Twin Oaks,Twin Oaks,MO,Missouri,village,TRUE,29189,St. Louis
+2974473,Umber View Heights,Umber View Heights,MO,Missouri,village,TRUE,29039,Cedar
+2974626,Union,Union,MO,Missouri,city,TRUE,29071,Franklin
+2975130,Union Star,Union Star,MO,Missouri,town,TRUE,29063,DeKalb
+2975166,Unionville,Unionville,MO,Missouri,city,TRUE,29171,Putnam
+2975202,Unity Village,Unity Village,MO,Missouri,village,TRUE,29095,Jackson
+2975220,University City,University City,MO,Missouri,city,TRUE,29189,St. Louis
+2975238,Uplands Park,Uplands Park,MO,Missouri,village,TRUE,29189,St. Louis
+2975310,Urbana,Urbana,MO,Missouri,city,TRUE,29059,Dallas
+2975346,Urich,Urich,MO,Missouri,city,TRUE,29083,Henry
+2975364,Utica,Utica,MO,Missouri,village,TRUE,29117,Livingston
+2975472,Valley Park,Valley Park,MO,Missouri,city,TRUE,29189,St. Louis
+2975580,Van Buren,Van Buren,MO,Missouri,town,TRUE,29035,Carter
+2975688,Vandalia,Vandalia,MO,Missouri,city,TRUE,29007,Audrain
+2975706,Vandiver,Vandiver,MO,Missouri,village,TRUE,29007,Audrain
+2975724,Vanduser,Vanduser,MO,Missouri,village,TRUE,29201,Scott
+2975796,Velda City,Velda City,MO,Missouri,city,TRUE,29189,St. Louis
+2975814,Velda Village Hills,Velda Village Hills,MO,Missouri,city,TRUE,29189,St. Louis
+2975886,Verona,Verona,MO,Missouri,town,TRUE,29109,Lawrence
+2975922,Versailles,Versailles,MO,Missouri,city,TRUE,29141,Morgan
+2975994,Vibbard,Vibbard,MO,Missouri,cdp,FALSE,29177,Ray
+2976012,Viburnum,Viburnum,MO,Missouri,city,TRUE,29093,Iron
+2976102,Vienna,Vienna,MO,Missouri,city,TRUE,29125,Maries
+2976157,Village of Four Seasons,Village of Four Seasons,MO,Missouri,village,TRUE,29029,Camden
+2976192,Villa Ridge,Villa Ridge,MO,Missouri,cdp,FALSE,29071,Franklin
+2976246,Vinita Park,Vinita Park,MO,Missouri,city,TRUE,29189,St. Louis
+2976390,Vista,Vista,MO,Missouri,village,TRUE,29185,St. Clair
+2976444,Waco,Waco,MO,Missouri,city,TRUE,29097,Jasper
+2976660,Walker,Walker,MO,Missouri,city,TRUE,29217,Vernon
+2976840,Walnut Grove,Walnut Grove,MO,Missouri,city,TRUE,29077,Greene
+2976966,Wardell,Wardell,MO,Missouri,town,TRUE,29155,Pemiscot
+2977002,Wardsville,Wardsville,MO,Missouri,village,TRUE,29051,Cole
+2977092,Warrensburg,Warrensburg,MO,Missouri,city,TRUE,29101,Johnson
+2977128,Warrenton,Warrenton,MO,Missouri,city,TRUE,29219,Warren
+2977146,Warsaw,Warsaw,MO,Missouri,city,TRUE,29015,Benton
+2977182,Warson Woods,Warson Woods,MO,Missouri,city,TRUE,29189,St. Louis
+2977200,Washburn,Washburn,MO,Missouri,city,TRUE,29009,Barry
+2977416,Washington,Washington,MO,Missouri,city,TRUE,29071,Franklin
+2977794,Wasola,Wasola,MO,Missouri,cdp,FALSE,29153,Ozark
+2977848,Watson,Watson,MO,Missouri,village,TRUE,29005,Atchison
+2977866,Waverly,Waverly,MO,Missouri,city,TRUE,29107,Lafayette
+2977920,Wayland,Wayland,MO,Missouri,city,TRUE,29045,Clark
+2977992,Waynesville,Waynesville,MO,Missouri,city,TRUE,29169,Pulaski
+2978028,Weatherby,Weatherby,MO,Missouri,town,TRUE,29063,DeKalb
+2978046,Weatherby Lake,Weatherby Lake,MO,Missouri,city,TRUE,29165,Platte
+2978064,Weaubleau,Weaubleau,MO,Missouri,city,TRUE,29085,Hickory
+2978118,Webb City,Webb City,MO,Missouri,city,TRUE,29097,Jasper
+2978154,Webster Groves,Webster Groves,MO,Missouri,city,TRUE,29189,St. Louis
+2978226,Weingarten,Weingarten,MO,Missouri,cdp,FALSE,29186,Ste. Genevieve
+2978314,Weldon Spring,Weldon Spring,MO,Missouri,city,TRUE,29183,St. Charles
+2978334,Weldon Spring Heights,Weldon Spring Heights,MO,Missouri,town,TRUE,29183,St. Charles
+2978352,Wellington,Wellington,MO,Missouri,city,TRUE,29107,Lafayette
+2978370,Wellston,Wellston,MO,Missouri,city,TRUE,29189,St. Louis
+2978406,Wellsville,Wellsville,MO,Missouri,city,TRUE,29139,Montgomery
+2978424,Wentworth,Wentworth,MO,Missouri,village,TRUE,29145,Newton
+2978442,Wentzville,Wentzville,MO,Missouri,city,TRUE,29183,St. Charles
+2978514,West Alton,West Alton,MO,Missouri,city,TRUE,29183,St. Charles
+2978622,Westboro,Westboro,MO,Missouri,city,TRUE,29005,Atchison
+2978838,West Line,West Line,MO,Missouri,village,TRUE,29037,Cass
+2978856,Weston,Weston,MO,Missouri,city,TRUE,29165,Platte
+2978910,Westphalia,Westphalia,MO,Missouri,city,TRUE,29151,Osage
+2978928,West Plains,West Plains,MO,Missouri,city,TRUE,29091,Howell
+2979000,West Sullivan,West Sullivan,MO,Missouri,town,TRUE,29055,Crawford
+2979054,Westwood,Westwood,MO,Missouri,village,TRUE,29189,St. Louis
+2979090,Wheatland,Wheatland,MO,Missouri,city,TRUE,29085,Hickory
+2979126,Wheaton,Wheaton,MO,Missouri,city,TRUE,29009,Barry
+2979180,Wheeling,Wheeling,MO,Missouri,city,TRUE,29117,Livingston
+2979288,White Branch,White Branch,MO,Missouri,cdp,FALSE,29015,Benton
+2979432,Whiteman AFB,Whiteman AFB,MO,Missouri,cdp,FALSE,29101,Johnson
+2979468,White Oak,White Oak,MO,Missouri,cdp,FALSE,29069,Dunklin
+2979558,Whiteside,Whiteside,MO,Missouri,village,TRUE,29113,Lincoln
+2979612,Whitewater,Whitewater,MO,Missouri,town,TRUE,29031,Cape Girardeau
+2979684,Whiting,Whiting,MO,Missouri,cdp,FALSE,29133,Mississippi
+2979756,Wilbur Park,Wilbur Park,MO,Missouri,village,TRUE,29189,St. Louis
+2979820,Wildwood,Wildwood,MO,Missouri,city,TRUE,29189,St. Louis
+2979882,Willard,Willard,MO,Missouri,city,TRUE,29077,Greene
+2980008,Williamstown,Williamstown,MO,Missouri,cdp,FALSE,29111,Lewis
+2980026,Williamsville,Williamsville,MO,Missouri,city,TRUE,29223,Wayne
+2980098,Willow Springs,Willow Springs,MO,Missouri,city,TRUE,29091,Howell
+2980260,Wilson City,Wilson City,MO,Missouri,village,TRUE,29133,Mississippi
+2980314,Winchester,Winchester,MO,Missouri,city,TRUE,29189,St. Louis
+2980350,Windsor,Windsor,MO,Missouri,city,TRUE,29083,Henry
+2980380,Windsor Place,Windsor Place,MO,Missouri,village,TRUE,29053,Cooper
+2980422,Winfield,Winfield,MO,Missouri,city,TRUE,29113,Lincoln
+2980440,Winigan,Winigan,MO,Missouri,cdp,FALSE,29211,Sullivan
+2980512,Winona,Winona,MO,Missouri,city,TRUE,29203,Shannon
+2980548,Winston,Winston,MO,Missouri,village,TRUE,29061,Daviess
+2980767,Wood Heights,Wood Heights,MO,Missouri,city,TRUE,29177,Ray
+2980962,Woodson Terrace,Woodson Terrace,MO,Missouri,city,TRUE,29189,St. Louis
+2981016,Wooldridge,Wooldridge,MO,Missouri,village,TRUE,29053,Cooper
+2981070,Worth,Worth,MO,Missouri,village,TRUE,29227,Worth
+2981088,Wortham,Wortham,MO,Missouri,cdp,FALSE,29187,St. Francois
+2981106,Worthington,Worthington,MO,Missouri,village,TRUE,29171,Putnam
+2981124,Wright City,Wright City,MO,Missouri,city,TRUE,29219,Warren
+2981142,Wyaconda,Wyaconda,MO,Missouri,city,TRUE,29045,Clark
+2981178,Wyatt,Wyatt,MO,Missouri,city,TRUE,29133,Mississippi
+2981430,Zalma,Zalma,MO,Missouri,cdp,FALSE,29017,Bollinger
+2901103502,Barton City,Barton City,MO,Missouri,township,FALSE,29011,Barton
+2901112736,Central,Central,MO,Missouri,township,FALSE,29011,Barton
+2901120026,Doylesport,Doylesport,MO,Missouri,township,FALSE,29011,Barton
+2901127694,Golden City,Golden City,MO,Missouri,township,FALSE,29011,Barton
+2901140394,Lamar,Lamar,MO,Missouri,township,FALSE,29011,Barton
+2901141618,Leroy,Leroy,MO,Missouri,township,FALSE,29011,Barton
+2901148116,Milford,Milford,MO,Missouri,township,FALSE,29011,Barton
+2901151248,Nashville,Nashville,MO,Missouri,township,FALSE,29011,Barton
+2901152238,Newport,Newport,MO,Missouri,township,FALSE,29011,Barton
+2901153048,Northfork,Northfork,MO,Missouri,township,FALSE,29011,Barton
+2901155748,Ozark,Ozark,MO,Missouri,township,FALSE,29011,Barton
+2901161454,Richland,Richland,MO,Missouri,township,FALSE,29011,Barton
+2901169194,South West,South West,MO,Missouri,township,FALSE,29011,Barton
+2901174482,Union,Union,MO,Missouri,township,FALSE,29011,Barton
+2901313384,Charlotte,Charlotte,MO,Missouri,township,FALSE,29013,Bates
+2901318712,Deepwater,Deepwater,MO,Missouri,township,FALSE,29013,Bates
+2901318766,Deer Creek,Deer Creek,MO,Missouri,township,FALSE,29013,Bates
+2901320800,East Boone,East Boone,MO,Missouri,township,FALSE,29013,Bates
+2901321664,Elkhart,Elkhart,MO,Missouri,township,FALSE,29013,Bates
+2901328234,Grand River,Grand River,MO,Missouri,township,FALSE,29013,Bates
+2901332788,Homer,Homer,MO,Missouri,township,FALSE,29013,Bates
+2901333310,Howard,Howard,MO,Missouri,township,FALSE,29013,Bates
+2901333562,Hudson,Hudson,MO,Missouri,township,FALSE,29013,Bates
+2901343796,Lone Oak,Lone Oak,MO,Missouri,township,FALSE,29013,Bates
+2901348746,Mingo,Mingo,MO,Missouri,township,FALSE,29013,Bates
+2901350294,Mound,Mound,MO,Missouri,township,FALSE,29013,Bates
+2901350546,Mount Pleasant,Mount Pleasant,MO,Missouri,township,FALSE,29013,Bates
+2901351950,New Home,New Home,MO,Missouri,township,FALSE,29013,Bates
+2901355028,Osage,Osage,MO,Missouri,township,FALSE,29013,Bates
+2901358340,Pleasant Gap,Pleasant Gap,MO,Missouri,township,FALSE,29013,Bates
+2901359492,Prairie,Prairie,MO,Missouri,township,FALSE,29013,Bates
+2901362804,Rockville,Rockville,MO,Missouri,township,FALSE,29013,Bates
+2901367052,Shawnee,Shawnee,MO,Missouri,township,FALSE,29013,Bates
+2901370198,Spruce,Spruce,MO,Missouri,township,FALSE,29013,Bates
+2901371530,Summit,Summit,MO,Missouri,township,FALSE,29013,Bates
+2901376804,Walnut,Walnut,MO,Missouri,township,FALSE,29013,Bates
+2901378604,West Boone,West Boone,MO,Missouri,township,FALSE,29013,Bates
+2901378946,West Point,West Point,MO,Missouri,township,FALSE,29013,Bates
+2902508146,Breckenridge,Breckenridge,MO,Missouri,township,FALSE,29025,Caldwell
+2902518370,Davis,Davis,MO,Missouri,township,FALSE,29025,Caldwell
+2902523464,Fairview,Fairview,MO,Missouri,township,FALSE,29025,Caldwell
+2902527784,Gomer,Gomer,MO,Missouri,township,FALSE,29025,Caldwell
+2902528396,Grant,Grant,MO,Missouri,township,FALSE,29025,Caldwell
+2902530052,Hamilton,Hamilton,MO,Missouri,township,FALSE,29025,Caldwell
+2902538540,Kidder,Kidder,MO,Missouri,township,FALSE,29025,Caldwell
+2902538864,Kingston,Kingston,MO,Missouri,township,FALSE,29025,Caldwell
+2902542626,Lincoln,Lincoln,MO,Missouri,township,FALSE,29025,Caldwell
+2902548872,Mirabile,Mirabile,MO,Missouri,township,FALSE,29025,Caldwell
+2902552400,New York,New York,MO,Missouri,township,FALSE,29025,Caldwell
+2902562624,Rockford,Rockford,MO,Missouri,township,FALSE,29025,Caldwell
+2903311584,Carrollton,Carrollton,MO,Missouri,township,FALSE,29033,Carroll
+2903315742,Combs,Combs,MO,Missouri,township,FALSE,29033,Carroll
+2903319360,De Witt,De Witt,MO,Missouri,township,FALSE,29033,Carroll
+2903321412,Egypt,Egypt,MO,Missouri,township,FALSE,29033,Carroll
+2903322780,Eugene,Eugene,MO,Missouri,township,FALSE,29033,Carroll
+2903323302,Fairfield,Fairfield,MO,Missouri,township,FALSE,29033,Carroll
+2903332176,Hill,Hill,MO,Missouri,township,FALSE,29033,Carroll
+2903334012,Hurricane,Hurricane,MO,Missouri,township,FALSE,29033,Carroll
+2903341672,Leslie,Leslie,MO,Missouri,township,FALSE,29033,Carroll
+2903350276,Moss Creek,Moss Creek,MO,Missouri,township,FALSE,29033,Carroll
+2903359510,Prairie,Prairie,MO,Missouri,township,FALSE,29033,Carroll
+2903361832,Ridge,Ridge,MO,Missouri,township,FALSE,29033,Carroll
+2903362642,Rockford,Rockford,MO,Missouri,township,FALSE,29033,Carroll
+2903370882,Stokes Mound,Stokes Mound,MO,Missouri,township,FALSE,29033,Carroll
+2903371422,Sugartree,Sugartree,MO,Missouri,township,FALSE,29033,Carroll
+2903373906,Trotter,Trotter,MO,Missouri,township,FALSE,29033,Carroll
+2903375742,Van Horn,Van Horn,MO,Missouri,township,FALSE,29033,Carroll
+2903376552,Wakenda,Wakenda,MO,Missouri,township,FALSE,29033,Carroll
+2903377254,Washington,Washington,MO,Missouri,township,FALSE,29033,Carroll
+2904103952,Bee Branch,Bee Branch,MO,Missouri,township,FALSE,29041,Chariton
+2904107624,Bowling Green,Bowling Green,MO,Missouri,township,FALSE,29041,Chariton
+2904109064,Brunswick,Brunswick,MO,Missouri,township,FALSE,29041,Chariton
+2904113204,Chariton,Chariton,MO,Missouri,township,FALSE,29041,Chariton
+2904114014,Clark,Clark,MO,Missouri,township,FALSE,29041,Chariton
+2904115238,Cockrell,Cockrell,MO,Missouri,township,FALSE,29041,Chariton
+2904117776,Cunningham,Cunningham,MO,Missouri,township,FALSE,29041,Chariton
+2904138504,Keytesville,Keytesville,MO,Missouri,township,FALSE,29041,Chariton
+2904147306,Mendon,Mendon,MO,Missouri,township,FALSE,29041,Chariton
+2904150924,Musselfork,Musselfork,MO,Missouri,township,FALSE,29041,Chariton
+2904165468,Salisbury,Salisbury,MO,Missouri,township,FALSE,29041,Chariton
+2904165486,Salt Creek,Salt Creek,MO,Missouri,township,FALSE,29041,Chariton
+2904173888,Triplett,Triplett,MO,Missouri,township,FALSE,29041,Chariton
+2904177902,Wayland,Wayland,MO,Missouri,township,FALSE,29041,Chariton
+2904181286,Yellow Creek,Yellow Creek,MO,Missouri,township,FALSE,29041,Chariton
+2906104636,Benton,Benton,MO,Missouri,township,FALSE,29061,Daviess
+2906115472,Colfax,Colfax,MO,Missouri,township,FALSE,29061,Daviess
+2906128270,Grand River,Grand River,MO,Missouri,township,FALSE,29061,Daviess
+2906130502,Harrison,Harrison,MO,Missouri,township,FALSE,29061,Daviess
+2906135738,Jackson,Jackson,MO,Missouri,township,FALSE,29061,Daviess
+2906136350,Jamesport,Jamesport,MO,Missouri,township,FALSE,29061,Daviess
+2906136782,Jefferson,Jefferson,MO,Missouri,township,FALSE,29061,Daviess
+2906142104,Liberty,Liberty,MO,Missouri,township,FALSE,29061,Daviess
+2906142698,Lincoln,Lincoln,MO,Missouri,township,FALSE,29061,Daviess
+2906146010,Marion,Marion,MO,Missouri,township,FALSE,29061,Daviess
+2906149304,Monroe,Monroe,MO,Missouri,township,FALSE,29061,Daviess
+2906165198,Salem,Salem,MO,Missouri,township,FALSE,29061,Daviess
+2906167322,Sheridan,Sheridan,MO,Missouri,township,FALSE,29061,Daviess
+2906174590,Union,Union,MO,Missouri,township,FALSE,29061,Daviess
+2906177362,Washington,Washington,MO,Missouri,township,FALSE,29061,Daviess
+2906300208,Adams,Adams,MO,Missouri,township,FALSE,29063,DeKalb
+2906310720,Camden,Camden,MO,Missouri,township,FALSE,29063,DeKalb
+2906315490,Colfax,Colfax,MO,Missouri,township,FALSE,29063,DeKalb
+2906318046,Dallas,Dallas,MO,Missouri,township,FALSE,29063,DeKalb
+2906328288,Grand River,Grand River,MO,Missouri,township,FALSE,29063,DeKalb
+2906328468,Grant,Grant,MO,Missouri,township,FALSE,29063,DeKalb
+2906358772,Polk,Polk,MO,Missouri,township,FALSE,29063,DeKalb
+2906367430,Sherman,Sherman,MO,Missouri,township,FALSE,29063,DeKalb
+2906377380,Washington,Washington,MO,Missouri,township,FALSE,29063,DeKalb
+2906909532,Buffalo,Buffalo,MO,Missouri,township,FALSE,29069,Dunklin
+2906914338,Clay,Clay,MO,Missouri,township,FALSE,29069,Dunklin
+2906916696,Cotton Hill,Cotton Hill,MO,Missouri,township,FALSE,29069,Dunklin
+2906925804,Freeborn,Freeborn,MO,Missouri,township,FALSE,29069,Dunklin
+2906932554,Holcomb,Holcomb,MO,Missouri,township,FALSE,29069,Dunklin
+2906934390,Independence,Independence,MO,Missouri,township,FALSE,29069,Dunklin
+2906965252,Salem,Salem,MO,Missouri,township,FALSE,29069,Dunklin
+2906974608,Union,Union,MO,Missouri,township,FALSE,29069,Dunklin
+2907502386,Athens,Athens,MO,Missouri,township,FALSE,29075,Gentry
+2907506868,Bogle,Bogle,MO,Missouri,township,FALSE,29075,Gentry
+2907516282,Cooper,Cooper,MO,Missouri,township,FALSE,29075,Gentry
+2907533328,Howard,Howard,MO,Missouri,township,FALSE,29075,Gentry
+2907533598,Huggins,Huggins,MO,Missouri,township,FALSE,29075,Gentry
+2907535774,Jackson,Jackson,MO,Missouri,township,FALSE,29075,Gentry
+2907548224,Miller,Miller,MO,Missouri,township,FALSE,29075,Gentry
+2907580188,Wilson,Wilson,MO,Missouri,township,FALSE,29075,Gentry
+2907925606,Franklin,Franklin,MO,Missouri,township,FALSE,29079,Grundy
+2907930520,Harrison,Harrison,MO,Missouri,township,FALSE,29079,Grundy
+2907935810,Jackson,Jackson,MO,Missouri,township,FALSE,29079,Grundy
+2907936800,Jefferson,Jefferson,MO,Missouri,township,FALSE,29079,Grundy
+2907942122,Liberty,Liberty,MO,Missouri,township,FALSE,29079,Grundy
+2907942734,Lincoln,Lincoln,MO,Missouri,township,FALSE,29079,Grundy
+2907945380,Madison,Madison,MO,Missouri,township,FALSE,29079,Grundy
+2907946028,Marion,Marion,MO,Missouri,township,FALSE,29079,Grundy
+2907950978,Myers,Myers,MO,Missouri,township,FALSE,29079,Grundy
+2907972484,Taylor,Taylor,MO,Missouri,township,FALSE,29079,Grundy
+2907973834,Trenton,Trenton,MO,Missouri,township,FALSE,29079,Grundy
+2907977470,Washington,Washington,MO,Missouri,township,FALSE,29079,Grundy
+2907980224,Wilson,Wilson,MO,Missouri,township,FALSE,29079,Grundy
+2908100226,Adams,Adams,MO,Missouri,township,FALSE,29081,Harrison
+2908105086,Bethany,Bethany,MO,Missouri,township,FALSE,29081,Harrison
+2908110072,Butler,Butler,MO,Missouri,township,FALSE,29081,Harrison
+2908114392,Clay,Clay,MO,Missouri,township,FALSE,29081,Harrison
+2908115508,Colfax,Colfax,MO,Missouri,township,FALSE,29081,Harrison
+2908117956,Cypress,Cypress,MO,Missouri,township,FALSE,29081,Harrison
+2908118064,Dallas,Dallas,MO,Missouri,township,FALSE,29081,Harrison
+2908125455,Fox Creek,Fox Creek,MO,Missouri,township,FALSE,29081,Harrison
+2908128486,Grant,Grant,MO,Missouri,township,FALSE,29081,Harrison
+2908130070,Hamilton,Hamilton,MO,Missouri,township,FALSE,29081,Harrison
+2908136818,Jefferson,Jefferson,MO,Missouri,township,FALSE,29081,Harrison
+2908142752,Lincoln,Lincoln,MO,Missouri,township,FALSE,29081,Harrison
+2908145398,Madison,Madison,MO,Missouri,township,FALSE,29081,Harrison
+2908146046,Marion,Marion,MO,Missouri,township,FALSE,29081,Harrison
+2908167448,Sherman,Sherman,MO,Missouri,township,FALSE,29081,Harrison
+2908171350,Sugar Creek,Sugar Creek,MO,Missouri,township,FALSE,29081,Harrison
+2908173744,Trail Creek,Trail Creek,MO,Missouri,township,FALSE,29081,Harrison
+2908174662,Union,Union,MO,Missouri,township,FALSE,29081,Harrison
+2908177488,Washington,Washington,MO,Missouri,township,FALSE,29081,Harrison
+2908179486,White Oak,White Oak,MO,Missouri,township,FALSE,29081,Harrison
+2908303736,Bear Creek,Bear Creek,MO,Missouri,township,FALSE,29083,Henry
+2908305140,Bethlehem,Bethlehem,MO,Missouri,township,FALSE,29083,Henry
+2908305392,Big Creek,Big Creek,MO,Missouri,township,FALSE,29083,Henry
+2908306850,Bogard,Bogard,MO,Missouri,township,FALSE,29083,Henry
+2908315004,Clinton,Clinton,MO,Missouri,township,FALSE,29083,Henry
+2908318388,Davis,Davis,MO,Missouri,township,FALSE,29083,Henry
+2908318748,Deepwater,Deepwater,MO,Missouri,township,FALSE,29083,Henry
+2908318784,Deer Creek,Deer Creek,MO,Missouri,township,FALSE,29083,Henry
+2908323482,Fairview,Fairview,MO,Missouri,township,FALSE,29083,Henry
+2908324148,Fields Creek,Fields Creek,MO,Missouri,township,FALSE,29083,Henry
+2908332860,Honey Creek,Honey Creek,MO,Missouri,township,FALSE,29083,Henry
+2908341384,Leesville,Leesville,MO,Missouri,township,FALSE,29083,Henry
+2908355136,Osage,Osage,MO,Missouri,township,FALSE,29083,Henry
+2908367088,Shawnee,Shawnee,MO,Missouri,township,FALSE,29083,Henry
+2908370018,Springfield,Springfield,MO,Missouri,township,FALSE,29083,Henry
+2908372592,Tebo,Tebo,MO,Missouri,township,FALSE,29083,Henry
+2908376624,Walker,Walker,MO,Missouri,township,FALSE,29083,Henry
+2908379504,White Oak,White Oak,MO,Missouri,township,FALSE,29083,Henry
+2908380368,Windsor,Windsor,MO,Missouri,township,FALSE,29083,Henry
+2911503016,Baker,Baker,MO,Missouri,township,FALSE,29115,Linn
+2911504726,Benton,Benton,MO,Missouri,township,FALSE,29115,Linn
+2911508668,Brookfield,Brookfield,MO,Missouri,township,FALSE,29115,Linn
+2911509406,Bucklin,Bucklin,MO,Missouri,township,FALSE,29115,Linn
+2911514446,Clay,Clay,MO,Missouri,township,FALSE,29115,Linn
+2911522438,Enterprise,Enterprise,MO,Missouri,township,FALSE,29115,Linn
+2911528612,Grantsville,Grantsville,MO,Missouri,township,FALSE,29115,Linn
+2911535864,Jackson,Jackson,MO,Missouri,township,FALSE,29115,Linn
+2911536854,Jefferson,Jefferson,MO,Missouri,township,FALSE,29115,Linn
+2911543526,Locust Creek,Locust Creek,MO,Missouri,township,FALSE,29115,Linn
+2911545884,Marceline,Marceline,MO,Missouri,township,FALSE,29115,Linn
+2911553300,North Salem,North Salem,MO,Missouri,township,FALSE,29115,Linn
+2911556378,Parson Creek,Parson Creek,MO,Missouri,township,FALSE,29115,Linn
+2911581304,Yellow Creek,Yellow Creek,MO,Missouri,township,FALSE,29115,Linn
+2911706580,Blue Mound,Blue Mound,MO,Missouri,township,FALSE,29117,Livingston
+2911713708,Chillicothe,Chillicothe,MO,Missouri,township,FALSE,29117,Livingston
+2911717146,Cream Ridge,Cream Ridge,MO,Missouri,township,FALSE,29117,Livingston
+2911723500,Fairview,Fairview,MO,Missouri,township,FALSE,29117,Livingston
+2911728306,Grand River,Grand River,MO,Missouri,township,FALSE,29117,Livingston
+2911728990,Green,Green,MO,Missouri,township,FALSE,29117,Livingston
+2911735882,Jackson,Jackson,MO,Missouri,township,FALSE,29117,Livingston
+2911747090,Medicine,Medicine,MO,Missouri,township,FALSE,29117,Livingston
+2911749340,Monroe,Monroe,MO,Missouri,township,FALSE,29117,Livingston
+2911749808,Mooresville,Mooresville,MO,Missouri,township,FALSE,29117,Livingston
+2911761436,Rich Hill,Rich Hill,MO,Missouri,township,FALSE,29117,Livingston
+2911765774,Sampsel,Sampsel,MO,Missouri,township,FALSE,29117,Livingston
+2911779198,Wheeling,Wheeling,MO,Missouri,township,FALSE,29117,Livingston
+2912930538,Harrison,Harrison,MO,Missouri,township,FALSE,29129,Mercer
+2912943058,Lindley,Lindley,MO,Missouri,township,FALSE,29129,Mercer
+2912945452,Madison,Madison,MO,Missouri,township,FALSE,29129,Mercer
+2912946082,Marion,Marion,MO,Missouri,township,FALSE,29129,Mercer
+2912947108,Medicine,Medicine,MO,Missouri,township,FALSE,29129,Mercer
+2912949952,Morgan,Morgan,MO,Missouri,township,FALSE,29129,Mercer
+2912960662,Ravanna,Ravanna,MO,Missouri,township,FALSE,29129,Mercer
+2912968564,Somerset,Somerset,MO,Missouri,township,FALSE,29129,Mercer
+2912977578,Washington,Washington,MO,Missouri,township,FALSE,29129,Mercer
+2914702350,Atchison,Atchison,MO,Missouri,township,FALSE,29147,Nodaway
+2914728504,Grant,Grant,MO,Missouri,township,FALSE,29147,Nodaway
+2914729008,Green,Green,MO,Missouri,township,FALSE,29147,Nodaway
+2914733022,Hopkins,Hopkins,MO,Missouri,township,FALSE,29147,Nodaway
+2914733634,Hughes,Hughes,MO,Missouri,township,FALSE,29147,Nodaway
+2914735036,Independence,Independence,MO,Missouri,township,FALSE,29147,Nodaway
+2914735954,Jackson,Jackson,MO,Missouri,township,FALSE,29147,Nodaway
+2914736908,Jefferson,Jefferson,MO,Missouri,township,FALSE,29147,Nodaway
+2914742824,Lincoln,Lincoln,MO,Missouri,township,FALSE,29147,Nodaway
+2914749376,Monroe,Monroe,MO,Missouri,township,FALSE,29147,Nodaway
+2914752724,Nodaway,Nodaway,MO,Missouri,township,FALSE,29147,Nodaway
+2914758808,Polk,Polk,MO,Missouri,township,FALSE,29147,Nodaway
+2914774824,Union,Union,MO,Missouri,township,FALSE,29147,Nodaway
+2914777614,Washington,Washington,MO,Missouri,township,FALSE,29147,Nodaway
+2914779342,White Cloud,White Cloud,MO,Missouri,township,FALSE,29147,Nodaway
+2917121952,Elm,Elm,MO,Missouri,township,FALSE,29171,Putnam
+2917128522,Grant,Grant,MO,Missouri,township,FALSE,29171,Putnam
+2917136026,Jackson,Jackson,MO,Missouri,township,FALSE,29171,Putnam
+2917142284,Liberty,Liberty,MO,Missouri,township,FALSE,29171,Putnam
+2917142842,Lincoln,Lincoln,MO,Missouri,township,FALSE,29171,Putnam
+2917147126,Medicine,Medicine,MO,Missouri,township,FALSE,29171,Putnam
+2917161580,Richland,Richland,MO,Missouri,township,FALSE,29171,Putnam
+2917167466,Sherman,Sherman,MO,Missouri,township,FALSE,29171,Putnam
+2917174896,Union,Union,MO,Missouri,township,FALSE,29171,Putnam
+2917180242,Wilson,Wilson,MO,Missouri,township,FALSE,29171,Putnam
+2917181340,York,York,MO,Missouri,township,FALSE,29171,Putnam
+2920711980,Castor,Castor,MO,Missouri,township,FALSE,29207,Stoddard
+2920720260,Duck Creek,Duck Creek,MO,Missouri,township,FALSE,29207,Stoddard
+2920721592,Elk,Elk,MO,Missouri,township,FALSE,29207,Stoddard
+2920742356,Liberty,Liberty,MO,Missouri,township,FALSE,29207,Stoddard
+2920752040,New Lisbon,New Lisbon,MO,Missouri,township,FALSE,29207,Stoddard
+2920757548,Pike,Pike,MO,Missouri,township,FALSE,29207,Stoddard
+2920761616,Richland,Richland,MO,Missouri,township,FALSE,29207,Stoddard
+2921507246,Boone,Boone,MO,Missouri,township,FALSE,29215,Texas
+2921509766,Burdine,Burdine,MO,Missouri,township,FALSE,29215,Texas
+2921511548,Carroll,Carroll,MO,Missouri,township,FALSE,29215,Texas
+2921511854,Cass,Cass,MO,Missouri,township,FALSE,29215,Texas
+2921515022,Clinton,Clinton,MO,Missouri,township,FALSE,29215,Texas
+2921517848,Current,Current,MO,Missouri,township,FALSE,29215,Texas
+2921518334,Date,Date,MO,Missouri,township,FALSE,29215,Texas
+2921536170,Jackson,Jackson,MO,Missouri,township,FALSE,29215,Texas
+2921544660,Lynch,Lynch,MO,Missouri,township,FALSE,29215,Texas
+2921550042,Morris,Morris,MO,Missouri,township,FALSE,29215,Texas
+2921555820,Ozark,Ozark,MO,Missouri,township,FALSE,29215,Texas
+2921557476,Pierce,Pierce,MO,Missouri,township,FALSE,29215,Texas
+2921557890,Piney,Piney,MO,Missouri,township,FALSE,29215,Texas
+2921563290,Roubidoux,Roubidoux,MO,Missouri,township,FALSE,29215,Texas
+2921566026,Sargent,Sargent,MO,Missouri,township,FALSE,29215,Texas
+2921567520,Sherrill,Sherrill,MO,Missouri,township,FALSE,29215,Texas
+2921575292,Upton,Upton,MO,Missouri,township,FALSE,29215,Texas
+2921702872,Bacon,Bacon,MO,Missouri,township,FALSE,29217,Vernon
+2921702926,Badger,Badger,MO,Missouri,township,FALSE,29217,Vernon
+2921706598,Blue Mound,Blue Mound,MO,Missouri,township,FALSE,29217,Vernon
+2921712646,Center,Center,MO,Missouri,township,FALSE,29217,Vernon
+2921714644,Clear Creek,Clear Creek,MO,Missouri,township,FALSE,29217,Vernon
+2921715166,Coal,Coal,MO,Missouri,township,FALSE,29217,Vernon
+2921718820,Deerfield,Deerfield,MO,Missouri,township,FALSE,29217,Vernon
+2921719972,Dover,Dover,MO,Missouri,township,FALSE,29217,Vernon
+2921720242,Drywood,Drywood,MO,Missouri,township,FALSE,29217,Vernon
+2921730592,Harrison,Harrison,MO,Missouri,township,FALSE,29217,Vernon
+2921731672,Henry,Henry,MO,Missouri,township,FALSE,29217,Vernon
+2921739818,Lake,Lake,MO,Missouri,township,FALSE,29217,Vernon
+2921747630,Metz,Metz,MO,Missouri,township,FALSE,29217,Vernon
+2921749484,Montevallo,Montevallo,MO,Missouri,township,FALSE,29217,Vernon
+2921750348,Moundville,Moundville,MO,Missouri,township,FALSE,29217,Vernon
+2921755226,Osage,Osage,MO,Missouri,township,FALSE,29217,Vernon
+2921761634,Richland,Richland,MO,Missouri,township,FALSE,29217,Vernon
+2921776318,Virgil,Virgil,MO,Missouri,township,FALSE,29217,Vernon
+2921776678,Walker,Walker,MO,Missouri,township,FALSE,29217,Vernon
+2921777740,Washington,Washington,MO,Missouri,township,FALSE,29217,Vernon

@@ -1,0 +1,505 @@
+fips_place_code,name,name_ascii,state_code,state_name,type,incorporated,county_fips,county_name
+4700200,Adams,Adams,TN,Tennessee,city,TRUE,47147,Robertson
+4700240,Adamsville,Adamsville,TN,Tennessee,town,TRUE,47109,McNairy
+4700440,Alamo,Alamo,TN,Tennessee,town,TRUE,47033,Crockett
+4700540,Alcoa,Alcoa,TN,Tennessee,city,TRUE,47009,Blount
+4700620,Alexandria,Alexandria,TN,Tennessee,town,TRUE,47041,DeKalb
+4700640,Algood,Algood,TN,Tennessee,city,TRUE,47141,Putnam
+4700660,Allardt,Allardt,TN,Tennessee,city,TRUE,47049,Fentress
+4700940,Altamont,Altamont,TN,Tennessee,town,TRUE,47061,Grundy
+4701220,Andersonville,Andersonville,TN,Tennessee,cdp,FALSE,47001,Anderson
+4701480,Apison,Apison,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4701640,Ardmore,Ardmore,TN,Tennessee,city,TRUE,47055,Giles
+4701740,Arlington,Arlington,TN,Tennessee,town,TRUE,47157,Shelby
+4702180,Ashland City,Ashland City,TN,Tennessee,town,TRUE,47021,Cheatham
+4702320,Athens,Athens,TN,Tennessee,city,TRUE,47107,McMinn
+4702340,Atoka,Atoka,TN,Tennessee,town,TRUE,47167,Tipton
+4702380,Atwood,Atwood,TN,Tennessee,town,TRUE,47017,Carroll
+4702400,Auburntown,Auburntown,TN,Tennessee,town,TRUE,47015,Cannon
+4702780,Baileyton,Baileyton,TN,Tennessee,town,TRUE,47059,Greene
+4703078,Baneberry,Baneberry,TN,Tennessee,city,TRUE,47089,Jefferson
+4703120,Banner Hill,Banner Hill,TN,Tennessee,cdp,FALSE,47171,Unicoi
+4703440,Bartlett,Bartlett,TN,Tennessee,city,TRUE,47157,Shelby
+4703680,Baxter,Baxter,TN,Tennessee,town,TRUE,47141,Putnam
+4703760,Bean Station,Bean Station,TN,Tennessee,city,TRUE,47057,Grainger
+4704000,Beech Bluff,Beech Bluff,TN,Tennessee,cdp,FALSE,47113,Madison
+4704240,Beersheba Springs,Beersheba Springs,TN,Tennessee,town,TRUE,47061,Grundy
+4704460,Bell Buckle,Bell Buckle,TN,Tennessee,town,TRUE,47003,Bedford
+4704620,Belle Meade,Belle Meade,TN,Tennessee,city,TRUE,47037,Davidson
+4704720,Bells,Bells,TN,Tennessee,city,TRUE,47033,Crockett
+4704920,Belvidere,Belvidere,TN,Tennessee,cdp,FALSE,47051,Franklin
+4705040,Benton,Benton,TN,Tennessee,town,TRUE,47139,Polk
+4705140,Berry Hill,Berry Hill,TN,Tennessee,city,TRUE,47037,Davidson
+4705380,Bethel Springs,Bethel Springs,TN,Tennessee,town,TRUE,47109,McNairy
+4705500,Bethpage,Bethpage,TN,Tennessee,cdp,FALSE,47165,Sumner
+4705840,Big Rock,Big Rock,TN,Tennessee,cdp,FALSE,47161,Stewart
+4705860,Big Sandy,Big Sandy,TN,Tennessee,town,TRUE,47005,Benton
+4706020,Biltmore,Biltmore,TN,Tennessee,cdp,FALSE,47019,Carter
+4706340,Blaine,Blaine,TN,Tennessee,city,TRUE,47057,Grainger
+4706440,Blanche,Blanche,TN,Tennessee,cdp,FALSE,47103,Lincoln
+4706640,Bloomingdale,Bloomingdale,TN,Tennessee,cdp,FALSE,47163,Sullivan
+4706740,Blountville,Blountville,TN,Tennessee,cdp,FALSE,47163,Sullivan
+4706960,Bluff City,Bluff City,TN,Tennessee,city,TRUE,47163,Sullivan
+4707120,Bogota,Bogota,TN,Tennessee,cdp,FALSE,47045,Dyer
+4707180,Bolivar,Bolivar,TN,Tennessee,city,TRUE,47069,Hardeman
+4707240,Bon Air,Bon Air,TN,Tennessee,cdp,FALSE,47185,White
+4707280,Bon Aqua Junction,Bon Aqua Junction,TN,Tennessee,cdp,FALSE,47081,Hickman
+4707620,Bowman,Bowman,TN,Tennessee,cdp,FALSE,47035,Cumberland
+4707840,Braden,Braden,TN,Tennessee,town,TRUE,47047,Fayette
+4707860,Bradford,Bradford,TN,Tennessee,town,TRUE,47053,Gibson
+4708080,Bransford,Bransford,TN,Tennessee,cdp,FALSE,47165,Sumner
+4708280,Brentwood,Brentwood,TN,Tennessee,city,TRUE,47187,Williamson
+4708400,Briceville,Briceville,TN,Tennessee,cdp,FALSE,47001,Anderson
+4708500,Brighton,Brighton,TN,Tennessee,town,TRUE,47167,Tipton
+4708540,Bristol,Bristol,TN,Tennessee,city,TRUE,47163,Sullivan
+4708920,Brownsville,Brownsville,TN,Tennessee,city,TRUE,47075,Haywood
+4708960,Bruceton,Bruceton,TN,Tennessee,town,TRUE,47017,Carroll
+4709200,Buchanan,Buchanan,TN,Tennessee,cdp,FALSE,47079,Henry
+4709560,Bulls Gap,Bulls Gap,TN,Tennessee,town,TRUE,47073,Hawkins
+4709860,Burlison,Burlison,TN,Tennessee,town,TRUE,47167,Tipton
+4709880,Burns,Burns,TN,Tennessee,town,TRUE,47043,Dickson
+4710080,Butler,Butler,TN,Tennessee,cdp,FALSE,47091,Johnson
+4710180,Byrdstown,Byrdstown,TN,Tennessee,town,TRUE,47137,Pickett
+4710440,Calhoun,Calhoun,TN,Tennessee,town,TRUE,47107,McMinn
+4710560,Camden,Camden,TN,Tennessee,city,TRUE,47005,Benton
+4711280,Carthage,Carthage,TN,Tennessee,town,TRUE,47159,Smith
+4711360,Caryville,Caryville,TN,Tennessee,town,TRUE,47013,Campbell
+4711440,Castalian Springs,Castalian Springs,TN,Tennessee,cdp,FALSE,47165,Sumner
+4711980,Cedar Hill,Cedar Hill,TN,Tennessee,city,TRUE,47147,Robertson
+4712100,Celina,Celina,TN,Tennessee,city,TRUE,47027,Clay
+4712380,Centertown,Centertown,TN,Tennessee,town,TRUE,47177,Warren
+4712420,Centerville,Centerville,TN,Tennessee,town,TRUE,47081,Hickman
+4712460,Central,Central,TN,Tennessee,cdp,FALSE,47019,Carter
+4712880,Chapel Hill,Chapel Hill,TN,Tennessee,town,TRUE,47117,Marshall
+4713020,Charleston,Charleston,TN,Tennessee,city,TRUE,47011,Bradley
+4713080,Charlotte,Charlotte,TN,Tennessee,town,TRUE,47043,Dickson
+4714000,Chattanooga,Chattanooga,TN,Tennessee,city,TRUE,47065,Hamilton
+4714220,Chesterfield,Chesterfield,TN,Tennessee,cdp,FALSE,47077,Henderson
+4714520,Chewalla,Chewalla,TN,Tennessee,cdp,FALSE,47109,McNairy
+4714620,Childers Hill,Childers Hill,TN,Tennessee,cdp,FALSE,47071,Hardin
+4714860,Christiana,Christiana,TN,Tennessee,cdp,FALSE,47149,Rutherford
+4714980,Church Hill,Church Hill,TN,Tennessee,city,TRUE,47073,Hawkins
+4715120,Clarkrange,Clarkrange,TN,Tennessee,cdp,FALSE,47049,Fentress
+4715140,Clarksburg,Clarksburg,TN,Tennessee,town,TRUE,47017,Carroll
+4715160,Clarksville,Clarksville,TN,Tennessee,city,TRUE,47125,Montgomery
+4715400,Cleveland,Cleveland,TN,Tennessee,city,TRUE,47011,Bradley
+4715480,Clifton,Clifton,TN,Tennessee,city,TRUE,47181,Wayne
+4715580,Clinton,Clinton,TN,Tennessee,city,TRUE,47001,Anderson
+4715880,Coalfield,Coalfield,TN,Tennessee,cdp,FALSE,47129,Morgan
+4715920,Coalmont,Coalmont,TN,Tennessee,city,TRUE,47061,Grundy
+4716060,Coker Creek,Coker Creek,TN,Tennessee,cdp,FALSE,47123,Monroe
+4716300,Collegedale,Collegedale,TN,Tennessee,city,TRUE,47065,Hamilton
+4716420,Collierville,Collierville,TN,Tennessee,town,TRUE,47157,Shelby
+4716480,Collinwood,Collinwood,TN,Tennessee,city,TRUE,47181,Wayne
+4716500,Colonial Heights,Colonial Heights,TN,Tennessee,cdp,FALSE,47163,Sullivan
+4716540,Columbia,Columbia,TN,Tennessee,city,TRUE,47119,Maury
+4716740,Conasauga,Conasauga,TN,Tennessee,cdp,FALSE,47139,Polk
+4716920,Cookeville,Cookeville,TN,Tennessee,city,TRUE,47141,Putnam
+4716980,Coopertown,Coopertown,TN,Tennessee,town,TRUE,47147,Robertson
+4717000,Copperhill,Copperhill,TN,Tennessee,city,TRUE,47139,Polk
+4717180,Cornersville,Cornersville,TN,Tennessee,town,TRUE,47117,Marshall
+4717300,Cosby,Cosby,TN,Tennessee,cdp,FALSE,47029,Cocke
+4717340,Cottage Grove,Cottage Grove,TN,Tennessee,town,TRUE,47079,Henry
+4717420,Cottontown,Cottontown,TN,Tennessee,cdp,FALSE,47165,Sumner
+4717520,Counce,Counce,TN,Tennessee,cdp,FALSE,47071,Hardin
+4717680,Covington,Covington,TN,Tennessee,city,TRUE,47167,Tipton
+4717700,Cowan,Cowan,TN,Tennessee,city,TRUE,47051,Franklin
+4717840,Crab Orchard,Crab Orchard,TN,Tennessee,city,TRUE,47035,Cumberland
+4718420,Cross Plains,Cross Plains,TN,Tennessee,city,TRUE,47147,Robertson
+4718540,Crossville,Crossville,TN,Tennessee,city,TRUE,47035,Cumberland
+4718620,Crump,Crump,TN,Tennessee,city,TRUE,47071,Hardin
+4718820,Cumberland City,Cumberland City,TN,Tennessee,town,TRUE,47161,Stewart
+4718880,Cumberland Gap,Cumberland Gap,TN,Tennessee,town,TRUE,47025,Claiborne
+4719360,Dancyville,Dancyville,TN,Tennessee,cdp,FALSE,47075,Haywood
+4719380,Dandridge,Dandridge,TN,Tennessee,town,TRUE,47089,Jefferson
+4719500,Darden,Darden,TN,Tennessee,cdp,FALSE,47077,Henderson
+4719700,Dayton,Dayton,TN,Tennessee,city,TRUE,47143,Rhea
+4719880,Decatur,Decatur,TN,Tennessee,town,TRUE,47121,Meigs
+4719900,Decaturville,Decaturville,TN,Tennessee,town,TRUE,47039,Decatur
+4719920,Decherd,Decherd,TN,Tennessee,city,TRUE,47051,Franklin
+4720080,Delano,Delano,TN,Tennessee,cdp,FALSE,47139,Polk
+4720120,Dellrose,Dellrose,TN,Tennessee,cdp,FALSE,47103,Lincoln
+4720620,Dickson,Dickson,TN,Tennessee,city,TRUE,47043,Dickson
+4720930,Dodson Branch,Dodson Branch,TN,Tennessee,cdp,FALSE,47087,Jackson
+4721400,Dover,Dover,TN,Tennessee,city,TRUE,47161,Stewart
+4721420,Dowelltown,Dowelltown,TN,Tennessee,town,TRUE,47041,DeKalb
+4721500,Doyle,Doyle,TN,Tennessee,town,TRUE,47185,White
+4721540,Dresden,Dresden,TN,Tennessee,town,TRUE,47183,Weakley
+4721740,Ducktown,Ducktown,TN,Tennessee,city,TRUE,47139,Polk
+4721860,Dukedom,Dukedom,TN,Tennessee,cdp,FALSE,47183,Weakley
+4722000,Dunlap,Dunlap,TN,Tennessee,city,TRUE,47153,Sequatchie
+4722180,Dyer,Dyer,TN,Tennessee,city,TRUE,47053,Gibson
+4722200,Dyersburg,Dyersburg,TN,Tennessee,city,TRUE,47045,Dyer
+4722340,Eagleton Village,Eagleton Village,TN,Tennessee,cdp,FALSE,47009,Blount
+4722360,Eagleville,Eagleville,TN,Tennessee,city,TRUE,47149,Rutherford
+4722500,East Cleveland,East Cleveland,TN,Tennessee,cdp,FALSE,47011,Bradley
+4722720,East Ridge,East Ridge,TN,Tennessee,city,TRUE,47065,Hamilton
+4722920,Eastview,Eastview,TN,Tennessee,town,TRUE,47109,McNairy
+4723440,Elgin,Elgin,TN,Tennessee,cdp,FALSE,47151,Scott
+4723500,Elizabethton,Elizabethton,TN,Tennessee,city,TRUE,47019,Carter
+4723660,Elkton,Elkton,TN,Tennessee,city,TRUE,47055,Giles
+4723880,Embreeville,Embreeville,TN,Tennessee,cdp,FALSE,47179,Washington
+4724040,Englewood,Englewood,TN,Tennessee,town,TRUE,47107,McMinn
+4724240,Enville,Enville,TN,Tennessee,town,TRUE,47023,Chester
+4724320,Erin,Erin,TN,Tennessee,city,TRUE,47083,Houston
+4724360,Erwin,Erwin,TN,Tennessee,town,TRUE,47171,Unicoi
+4724400,Essary Springs,Essary Springs,TN,Tennessee,cdp,FALSE,47069,Hardeman
+4724440,Estill Springs,Estill Springs,TN,Tennessee,town,TRUE,47051,Franklin
+4724460,Ethridge,Ethridge,TN,Tennessee,town,TRUE,47099,Lawrence
+4724480,Etowah,Etowah,TN,Tennessee,city,TRUE,47107,McMinn
+4724640,Eva,Eva,TN,Tennessee,cdp,FALSE,47005,Benton
+4724960,Fairfield,Fairfield,TN,Tennessee,cdp,FALSE,47165,Sumner
+4724980,Fairfield Glade,Fairfield Glade,TN,Tennessee,cdp,FALSE,47035,Cumberland
+4724990,Fairgarden,Fairgarden,TN,Tennessee,cdp,FALSE,47155,Sevier
+4725080,Fairmount,Fairmount,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4725440,Fairview,Fairview,TN,Tennessee,city,TRUE,47187,Williamson
+4725540,Fall Branch,Fall Branch,TN,Tennessee,cdp,FALSE,47179,Washington
+4725560,Falling Water,Falling Water,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4725740,Farner,Farner,TN,Tennessee,cdp,FALSE,47139,Polk
+4725760,Farragut,Farragut,TN,Tennessee,town,TRUE,47093,Knox
+4725920,Fayetteville,Fayetteville,TN,Tennessee,city,TRUE,47103,Lincoln
+4726120,Fincastle,Fincastle,TN,Tennessee,cdp,FALSE,47013,Campbell
+4726160,Finger,Finger,TN,Tennessee,city,TRUE,47109,McNairy
+4726180,Finley,Finley,TN,Tennessee,cdp,FALSE,47045,Dyer
+4726490,Flat Top Mountain,Flat Top Mountain,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4726580,Flintville,Flintville,TN,Tennessee,cdp,FALSE,47103,Lincoln
+4727020,Forest Hills,Forest Hills,TN,Tennessee,city,TRUE,47037,Davidson
+4727640,Fowlkes,Fowlkes,TN,Tennessee,cdp,FALSE,47045,Dyer
+4727700,Frankewing,Frankewing,TN,Tennessee,cdp,FALSE,47055,Giles
+4727740,Franklin,Franklin,TN,Tennessee,city,TRUE,47187,Williamson
+4727960,Friendship,Friendship,TN,Tennessee,city,TRUE,47033,Crockett
+4728060,Friendsville,Friendsville,TN,Tennessee,city,TRUE,47009,Blount
+4728380,Gadsden,Gadsden,TN,Tennessee,town,TRUE,47033,Crockett
+4728420,Gainesboro,Gainesboro,TN,Tennessee,town,TRUE,47087,Jackson
+4728540,Gallatin,Gallatin,TN,Tennessee,city,TRUE,47165,Sumner
+4728560,Gallaway,Gallaway,TN,Tennessee,city,TRUE,47047,Fayette
+4728680,Garland,Garland,TN,Tennessee,town,TRUE,47167,Tipton
+4728740,Gates,Gates,TN,Tennessee,town,TRUE,47097,Lauderdale
+4728800,Gatlinburg,Gatlinburg,TN,Tennessee,city,TRUE,47155,Sevier
+4728960,Germantown,Germantown,TN,Tennessee,city,TRUE,47157,Shelby
+4729020,Gibson,Gibson,TN,Tennessee,town,TRUE,47053,Gibson
+4729160,Gilt Edge,Gilt Edge,TN,Tennessee,city,TRUE,47167,Tipton
+4729260,Gladeville,Gladeville,TN,Tennessee,cdp,FALSE,47189,Wilson
+4729300,Gleason,Gleason,TN,Tennessee,town,TRUE,47183,Weakley
+4729920,Goodlettsville,Goodlettsville,TN,Tennessee,city,TRUE,47165,Sumner
+4730120,Gordonsville,Gordonsville,TN,Tennessee,town,TRUE,47159,Smith
+4730220,Graball,Graball,TN,Tennessee,cdp,FALSE,47165,Sumner
+4730280,Grand Junction,Grand Junction,TN,Tennessee,city,TRUE,47069,Hardeman
+4730700,Gray,Gray,TN,Tennessee,cdp,FALSE,47179,Washington
+4730760,Graysville,Graysville,TN,Tennessee,town,TRUE,47143,Rhea
+4730880,Greenback,Greenback,TN,Tennessee,city,TRUE,47105,Loudon
+4730960,Greenbrier,Greenbrier,TN,Tennessee,town,TRUE,47147,Robertson
+4730980,Greeneville,Greeneville,TN,Tennessee,town,TRUE,47059,Greene
+4731000,Greenfield,Greenfield,TN,Tennessee,city,TRUE,47183,Weakley
+4731100,Green Hill,Green Hill,TN,Tennessee,cdp,FALSE,47189,Wilson
+4731220,Greenvale,Greenvale,TN,Tennessee,cdp,FALSE,47189,Wilson
+4731400,Griffith Creek,Griffith Creek,TN,Tennessee,cdp,FALSE,47115,Marion
+4731420,Grimsley,Grimsley,TN,Tennessee,cdp,FALSE,47049,Fentress
+4731490,Gruetli-Laager,Gruetli-Laager,TN,Tennessee,city,TRUE,47061,Grundy
+4731680,Guys,Guys,TN,Tennessee,town,TRUE,47109,McNairy
+4731810,Halls,Halls,TN,Tennessee,cdp,FALSE,47093,Knox
+4731820,Halls,Halls,TN,Tennessee,town,TRUE,47097,Lauderdale
+4732040,Hampton,Hampton,TN,Tennessee,cdp,FALSE,47019,Carter
+4732520,Harriman,Harriman,TN,Tennessee,city,TRUE,47145,Roane
+4732600,Harrison,Harrison,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4732640,Harrogate,Harrogate,TN,Tennessee,city,TRUE,47025,Claiborne
+4732742,Hartsville/Trousdale County,Hartsville/Trousdale County,TN,Tennessee,balance,FALSE,47169,Trousdale
+4733120,Helenwood,Helenwood,TN,Tennessee,cdp,FALSE,47151,Scott
+4733260,Henderson,Henderson,TN,Tennessee,city,TRUE,47023,Chester
+4733280,Hendersonville,Hendersonville,TN,Tennessee,city,TRUE,47165,Sumner
+4733360,Henning,Henning,TN,Tennessee,town,TRUE,47097,Lauderdale
+4733400,Henry,Henry,TN,Tennessee,town,TRUE,47079,Henry
+4733680,Hickman,Hickman,TN,Tennessee,cdp,FALSE,47159,Smith
+4733920,Hickory Valley,Hickory Valley,TN,Tennessee,town,TRUE,47069,Hardeman
+4734580,Hilham,Hilham,TN,Tennessee,cdp,FALSE,47133,Overton
+4734700,Hillsboro,Hillsboro,TN,Tennessee,cdp,FALSE,47031,Coffee
+4735160,Hohenwald,Hohenwald,TN,Tennessee,city,TRUE,47101,Lewis
+4735220,Holladay,Holladay,TN,Tennessee,cdp,FALSE,47005,Benton
+4735280,Hollow Rock,Hollow Rock,TN,Tennessee,town,TRUE,47017,Carroll
+4735880,Hopewell,Hopewell,TN,Tennessee,cdp,FALSE,47011,Bradley
+4736000,Hornbeak,Hornbeak,TN,Tennessee,town,TRUE,47131,Obion
+4736080,Hornsby,Hornsby,TN,Tennessee,town,TRUE,47069,Hardeman
+4736460,Humboldt,Humboldt,TN,Tennessee,city,TRUE,47053,Gibson
+4736500,Hunter,Hunter,TN,Tennessee,cdp,FALSE,47019,Carter
+4736580,Huntingdon,Huntingdon,TN,Tennessee,town,TRUE,47017,Carroll
+4736600,Huntland,Huntland,TN,Tennessee,town,TRUE,47051,Franklin
+4736640,Huntsville,Huntsville,TN,Tennessee,town,TRUE,47151,Scott
+4736700,Huron,Huron,TN,Tennessee,cdp,FALSE,47077,Henderson
+4737360,Iron City,Iron City,TN,Tennessee,cdp,FALSE,47099,Lawrence
+4737600,Jacksboro,Jacksboro,TN,Tennessee,town,TRUE,47013,Campbell
+4737620,Jacks Creek,Jacks Creek,TN,Tennessee,cdp,FALSE,47023,Chester
+4737640,Jackson,Jackson,TN,Tennessee,city,TRUE,47113,Madison
+4737780,Jamestown,Jamestown,TN,Tennessee,city,TRUE,47049,Fentress
+4737820,Jasper,Jasper,TN,Tennessee,town,TRUE,47115,Marion
+4737960,Jefferson City,Jefferson City,TN,Tennessee,city,TRUE,47089,Jefferson
+4738020,Jellico,Jellico,TN,Tennessee,city,TRUE,47013,Campbell
+4738300,John Sevier,John Sevier,TN,Tennessee,cdp,FALSE,47093,Knox
+4738320,Johnson City,Johnson City,TN,Tennessee,city,TRUE,47179,Washington
+4738540,Jonesborough,Jonesborough,TN,Tennessee,town,TRUE,47179,Washington
+4738765,Kahite,Kahite,TN,Tennessee,cdp,FALSE,47123,Monroe
+4738800,Karns,Karns,TN,Tennessee,cdp,FALSE,47093,Knox
+4739140,Kenton,Kenton,TN,Tennessee,town,TRUE,47053,Gibson
+4739400,Kimball,Kimball,TN,Tennessee,town,TRUE,47115,Marion
+4739560,Kingsport,Kingsport,TN,Tennessee,city,TRUE,47163,Sullivan
+4739620,Kingston,Kingston,TN,Tennessee,city,TRUE,47145,Roane
+4739660,Kingston Springs,Kingston Springs,TN,Tennessee,town,TRUE,47021,Cheatham
+4740000,Knoxville,Knoxville,TN,Tennessee,city,TRUE,47093,Knox
+4740160,Lafayette,Lafayette,TN,Tennessee,city,TRUE,47111,Macon
+4740180,La Follette,La Follette,TN,Tennessee,city,TRUE,47013,Campbell
+4740200,La Grange,La Grange,TN,Tennessee,town,TRUE,47047,Fayette
+4740350,Lakeland,Lakeland,TN,Tennessee,city,TRUE,47157,Shelby
+4740540,Lakesite,Lakesite,TN,Tennessee,city,TRUE,47065,Hamilton
+4740560,Lake Tansi,Lake Tansi,TN,Tennessee,cdp,FALSE,47035,Cumberland
+4740732,Lakewood Park,Lakewood Park,TN,Tennessee,cdp,FALSE,47031,Coffee
+4741200,La Vergne,La Vergne,TN,Tennessee,city,TRUE,47149,Rutherford
+4741240,Lavinia,Lavinia,TN,Tennessee,cdp,FALSE,47017,Carroll
+4741340,Lawrenceburg,Lawrenceburg,TN,Tennessee,city,TRUE,47099,Lawrence
+4741520,Lebanon,Lebanon,TN,Tennessee,city,TRUE,47189,Wilson
+4741760,Lenoir City,Lenoir City,TN,Tennessee,city,TRUE,47105,Loudon
+4741780,Lenox,Lenox,TN,Tennessee,cdp,FALSE,47045,Dyer
+4741800,Leoma,Leoma,TN,Tennessee,cdp,FALSE,47099,Lawrence
+4741860,Lewisburg,Lewisburg,TN,Tennessee,city,TRUE,47117,Marshall
+4741980,Lexington,Lexington,TN,Tennessee,city,TRUE,47077,Henderson
+4742040,Liberty,Liberty,TN,Tennessee,town,TRUE,47041,DeKalb
+4742720,Linden,Linden,TN,Tennessee,town,TRUE,47135,Perry
+4743140,Livingston,Livingston,TN,Tennessee,town,TRUE,47133,Overton
+4743160,Lobelville,Lobelville,TN,Tennessee,city,TRUE,47135,Perry
+4743420,Lone Oak,Lone Oak,TN,Tennessee,cdp,FALSE,47153,Sequatchie
+4743640,Lookout Mountain,Lookout Mountain,TN,Tennessee,town,TRUE,47065,Hamilton
+4743700,Loretto,Loretto,TN,Tennessee,city,TRUE,47099,Lawrence
+4743780,Loudon,Loudon,TN,Tennessee,city,TRUE,47105,Loudon
+4743820,Louisville,Louisville,TN,Tennessee,city,TRUE,47009,Blount
+4744200,Luray,Luray,TN,Tennessee,cdp,FALSE,47077,Henderson
+4744300,Luttrell,Luttrell,TN,Tennessee,town,TRUE,47173,Union
+4744360,Lyles,Lyles,TN,Tennessee,cdp,FALSE,47081,Hickman
+4744382,"Lynchburg, Moore","Lynchburg, Moore",TN,Tennessee,consolidated_city,TRUE,47127,Moore
+4744420,Lynnville,Lynnville,TN,Tennessee,town,TRUE,47055,Giles
+4744700,McDonald,McDonald,TN,Tennessee,cdp,FALSE,47011,Bradley
+4744840,McEwen,McEwen,TN,Tennessee,city,TRUE,47085,Humphreys
+4744940,McKenzie,McKenzie,TN,Tennessee,city,TRUE,47017,Carroll
+4745000,McLemoresville,McLemoresville,TN,Tennessee,town,TRUE,47017,Carroll
+4745100,McMinnville,McMinnville,TN,Tennessee,city,TRUE,47177,Warren
+4745320,Madisonville,Madisonville,TN,Tennessee,city,TRUE,47123,Monroe
+4745500,Manchester,Manchester,TN,Tennessee,city,TRUE,47031,Coffee
+4746240,Martin,Martin,TN,Tennessee,city,TRUE,47183,Weakley
+4746380,Maryville,Maryville,TN,Tennessee,city,TRUE,47009,Blount
+4746400,Mascot,Mascot,TN,Tennessee,cdp,FALSE,47093,Knox
+4746420,Mason,Mason,TN,Tennessee,town,TRUE,47167,Tipton
+4746540,Maury City,Maury City,TN,Tennessee,town,TRUE,47033,Crockett
+4746680,Mayland,Mayland,TN,Tennessee,cdp,FALSE,47035,Cumberland
+4746700,Maynardville,Maynardville,TN,Tennessee,city,TRUE,47173,Union
+4747000,Medina,Medina,TN,Tennessee,city,TRUE,47053,Gibson
+4747020,Medon,Medon,TN,Tennessee,city,TRUE,47113,Madison
+4748000,Memphis,Memphis,TN,Tennessee,city,TRUE,47157,Shelby
+4748120,Mercer,Mercer,TN,Tennessee,cdp,FALSE,47113,Madison
+4748180,Michie,Michie,TN,Tennessee,town,TRUE,47109,McNairy
+4748340,Middleton,Middleton,TN,Tennessee,city,TRUE,47069,Hardeman
+4748360,Middle Valley,Middle Valley,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4748460,Midtown,Midtown,TN,Tennessee,cdp,FALSE,47145,Roane
+4748660,Milan,Milan,TN,Tennessee,city,TRUE,47053,Gibson
+4748920,Milledgeville,Milledgeville,TN,Tennessee,town,TRUE,47109,McNairy
+4748980,Millersville,Millersville,TN,Tennessee,city,TRUE,47165,Sumner
+4749060,Millington,Millington,TN,Tennessee,city,TRUE,47157,Shelby
+4749360,Minor Hill,Minor Hill,TN,Tennessee,city,TRUE,47055,Giles
+4749420,Miston,Miston,TN,Tennessee,cdp,FALSE,47045,Dyer
+4749460,Mitchellville,Mitchellville,TN,Tennessee,city,TRUE,47165,Sumner
+4749740,Monteagle,Monteagle,TN,Tennessee,town,TRUE,47115,Marion
+4749760,Monterey,Monterey,TN,Tennessee,town,TRUE,47141,Putnam
+4749940,Mooresburg,Mooresburg,TN,Tennessee,cdp,FALSE,47073,Hawkins
+4750200,Morris Chapel,Morris Chapel,TN,Tennessee,cdp,FALSE,47071,Hardin
+4750220,Morrison,Morrison,TN,Tennessee,town,TRUE,47177,Warren
+4750280,Morristown,Morristown,TN,Tennessee,city,TRUE,47063,Hamblen
+4750300,Moscow,Moscow,TN,Tennessee,city,TRUE,47047,Fayette
+4750320,Mosheim,Mosheim,TN,Tennessee,town,TRUE,47059,Greene
+4750400,Mountain City,Mountain City,TN,Tennessee,town,TRUE,47091,Johnson
+4750580,Mount Carmel,Mount Carmel,TN,Tennessee,town,TRUE,47073,Hawkins
+4750780,Mount Juliet,Mount Juliet,TN,Tennessee,city,TRUE,47189,Wilson
+4751080,Mount Pleasant,Mount Pleasant,TN,Tennessee,city,TRUE,47119,Maury
+4751402,Mowbray Mountain,Mowbray Mountain,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4751540,Munford,Munford,TN,Tennessee,city,TRUE,47167,Tipton
+4751560,Murfreesboro,Murfreesboro,TN,Tennessee,city,TRUE,47149,Rutherford
+4752006,Nashville,Nashville,TN,Tennessee,balance,FALSE,47037,Davidson
+4752400,Newbern,Newbern,TN,Tennessee,town,TRUE,47045,Dyer
+4752520,New Deal,New Deal,TN,Tennessee,cdp,FALSE,47165,Sumner
+4752780,New Hope,New Hope,TN,Tennessee,city,TRUE,47115,Marion
+4752820,New Johnsonville,New Johnsonville,TN,Tennessee,city,TRUE,47085,Humphreys
+4752940,New Market,New Market,TN,Tennessee,town,TRUE,47089,Jefferson
+4753000,Newport,Newport,TN,Tennessee,city,TRUE,47029,Cocke
+4753140,New Tazewell,New Tazewell,TN,Tennessee,town,TRUE,47025,Claiborne
+4753240,New Union,New Union,TN,Tennessee,cdp,FALSE,47031,Coffee
+4753380,Niota,Niota,TN,Tennessee,city,TRUE,47107,McMinn
+4753400,Nixon,Nixon,TN,Tennessee,cdp,FALSE,47071,Hardin
+4753460,Nolensville,Nolensville,TN,Tennessee,town,TRUE,47187,Williamson
+4753520,Norene,Norene,TN,Tennessee,cdp,FALSE,47189,Wilson
+4753580,Normandy,Normandy,TN,Tennessee,town,TRUE,47003,Bedford
+4753600,Norris,Norris,TN,Tennessee,city,TRUE,47001,Anderson
+4754280,Oakdale,Oakdale,TN,Tennessee,town,TRUE,47129,Morgan
+4754640,Oak Grove,Oak Grove,TN,Tennessee,cdp,FALSE,47165,Sumner
+4754700,Oak Grove,Oak Grove,TN,Tennessee,cdp,FALSE,47179,Washington
+4754780,Oak Hill,Oak Hill,TN,Tennessee,city,TRUE,47037,Davidson
+4754920,Oakland,Oakland,TN,Tennessee,town,TRUE,47047,Fayette
+4755120,Oak Ridge,Oak Ridge,TN,Tennessee,city,TRUE,47001,Anderson
+4755240,Obion,Obion,TN,Tennessee,town,TRUE,47131,Obion
+4755280,Ocoee,Ocoee,TN,Tennessee,cdp,FALSE,47139,Polk
+4755800,Oliver Springs,Oliver Springs,TN,Tennessee,town,TRUE,47001,Anderson
+4755820,Olivet,Olivet,TN,Tennessee,cdp,FALSE,47071,Hardin
+4755860,Oneida,Oneida,TN,Tennessee,town,TRUE,47151,Scott
+4755900,Ooltewah,Ooltewah,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4755980,Orebank,Orebank,TN,Tennessee,cdp,FALSE,47163,Sullivan
+4756020,Orlinda,Orlinda,TN,Tennessee,city,TRUE,47147,Robertson
+4756040,Orme,Orme,TN,Tennessee,town,TRUE,47115,Marion
+4756560,Palmer,Palmer,TN,Tennessee,town,TRUE,47061,Grundy
+4756580,Palmersville,Palmersville,TN,Tennessee,cdp,FALSE,47183,Weakley
+4756720,Paris,Paris,TN,Tennessee,city,TRUE,47079,Henry
+4756800,Park City,Park City,TN,Tennessee,cdp,FALSE,47103,Lincoln
+4756870,Parker's Crossroads,Parker's Crossroads,TN,Tennessee,city,TRUE,47077,Henderson
+4757040,Parrottsville,Parrottsville,TN,Tennessee,town,TRUE,47029,Cocke
+4757080,Parsons,Parsons,TN,Tennessee,city,TRUE,47039,Decatur
+4757480,Pegram,Pegram,TN,Tennessee,town,TRUE,47021,Cheatham
+4757500,Pelham,Pelham,TN,Tennessee,cdp,FALSE,47061,Grundy
+4757740,Petersburg,Petersburg,TN,Tennessee,town,TRUE,47103,Lincoln
+4757780,Petros,Petros,TN,Tennessee,cdp,FALSE,47129,Morgan
+4757900,Philadelphia,Philadelphia,TN,Tennessee,city,TRUE,47105,Loudon
+4758080,Pigeon Forge,Pigeon Forge,TN,Tennessee,city,TRUE,47155,Sevier
+4758120,Pikeville,Pikeville,TN,Tennessee,city,TRUE,47007,Bledsoe
+4758240,Pine Crest,Pine Crest,TN,Tennessee,cdp,FALSE,47019,Carter
+4758780,Pinson,Pinson,TN,Tennessee,cdp,FALSE,47113,Madison
+4758840,Piperton,Piperton,TN,Tennessee,city,TRUE,47047,Fayette
+4758940,Pittman Center,Pittman Center,TN,Tennessee,town,TRUE,47155,Sevier
+4759020,Plainview,Plainview,TN,Tennessee,city,TRUE,47173,Union
+4759240,Pleasant Hill,Pleasant Hill,TN,Tennessee,town,TRUE,47035,Cumberland
+4759560,Pleasant View,Pleasant View,TN,Tennessee,city,TRUE,47021,Cheatham
+4759640,Pocahontas,Pocahontas,TN,Tennessee,cdp,FALSE,47069,Hardeman
+4760280,Portland,Portland,TN,Tennessee,city,TRUE,47165,Sumner
+4760480,Powell,Powell,TN,Tennessee,cdp,FALSE,47093,Knox
+4760500,Powells Crossroads,Powells Crossroads,TN,Tennessee,town,TRUE,47115,Marion
+4760800,Prospect,Prospect,TN,Tennessee,cdp,FALSE,47055,Giles
+4761040,Pulaski,Pulaski,TN,Tennessee,city,TRUE,47055,Giles
+4761160,Puryear,Puryear,TN,Tennessee,city,TRUE,47079,Henry
+4761520,Ramer,Ramer,TN,Tennessee,city,TRUE,47109,McNairy
+4761560,Randolph,Randolph,TN,Tennessee,cdp,FALSE,47167,Tipton
+4761635,Rarity Bay,Rarity Bay,TN,Tennessee,cdp,FALSE,47123,Monroe
+4761960,Red Bank,Red Bank,TN,Tennessee,city,TRUE,47065,Hamilton
+4762000,Red Boiling Springs,Red Boiling Springs,TN,Tennessee,city,TRUE,47111,Macon
+4762580,Riceville,Riceville,TN,Tennessee,cdp,FALSE,47107,McMinn
+4763060,Ridgely,Ridgely,TN,Tennessee,town,TRUE,47095,Lake
+4763080,Ridgeside,Ridgeside,TN,Tennessee,city,TRUE,47065,Hamilton
+4763140,Ridgetop,Ridgetop,TN,Tennessee,city,TRUE,47147,Robertson
+4763340,Ripley,Ripley,TN,Tennessee,city,TRUE,47097,Lauderdale
+4763800,Rives,Rives,TN,Tennessee,town,TRUE,47131,Obion
+4763840,Roan Mountain,Roan Mountain,TN,Tennessee,cdp,FALSE,47019,Carter
+4763920,Robbins,Robbins,TN,Tennessee,cdp,FALSE,47151,Scott
+4764160,Rockford,Rockford,TN,Tennessee,city,TRUE,47009,Blount
+4764400,Rockvale,Rockvale,TN,Tennessee,cdp,FALSE,47149,Rutherford
+4764440,Rockwood,Rockwood,TN,Tennessee,city,TRUE,47145,Roane
+4764668,Rocky Top,Rocky Top,TN,Tennessee,city,TRUE,47001,Anderson
+4764820,Rogersville,Rogersville,TN,Tennessee,town,TRUE,47073,Hawkins
+4765240,Rossville,Rossville,TN,Tennessee,town,TRUE,47047,Fayette
+4765642,Rural Hill,Rural Hill,TN,Tennessee,cdp,FALSE,47189,Wilson
+4765740,Russellville,Russellville,TN,Tennessee,cdp,FALSE,47063,Hamblen
+4765760,Rutherford,Rutherford,TN,Tennessee,town,TRUE,47053,Gibson
+4765820,Rutledge,Rutledge,TN,Tennessee,town,TRUE,47057,Grainger
+4766160,St. Joseph,St. Joseph,TN,Tennessee,city,TRUE,47099,Lawrence
+4766220,Sale Creek,Sale Creek,TN,Tennessee,cdp,FALSE,47065,Hamilton
+4766340,Saltillo,Saltillo,TN,Tennessee,town,TRUE,47071,Hardin
+4766360,Samburg,Samburg,TN,Tennessee,town,TRUE,47131,Obion
+4766660,Sardis,Sardis,TN,Tennessee,town,TRUE,47077,Henderson
+4766680,Saulsbury,Saulsbury,TN,Tennessee,town,TRUE,47069,Hardeman
+4766720,Savannah,Savannah,TN,Tennessee,city,TRUE,47071,Hardin
+4766880,Scotts Hill,Scotts Hill,TN,Tennessee,town,TRUE,47077,Henderson
+4766940,Selmer,Selmer,TN,Tennessee,town,TRUE,47109,McNairy
+4766960,Sequatchie,Sequatchie,TN,Tennessee,cdp,FALSE,47115,Marion
+4767120,Sevierville,Sevierville,TN,Tennessee,city,TRUE,47155,Sevier
+4767140,Sewanee,Sewanee,TN,Tennessee,cdp,FALSE,47051,Franklin
+4767200,Seymour,Seymour,TN,Tennessee,cdp,FALSE,47155,Sevier
+4767230,Shackle Island,Shackle Island,TN,Tennessee,cdp,FALSE,47165,Sumner
+4767540,Sharon,Sharon,TN,Tennessee,town,TRUE,47183,Weakley
+4767760,Shelbyville,Shelbyville,TN,Tennessee,city,TRUE,47003,Bedford
+4767920,Sherwood,Sherwood,TN,Tennessee,cdp,FALSE,47051,Franklin
+4768040,Shiloh,Shiloh,TN,Tennessee,cdp,FALSE,47071,Hardin
+4768540,Signal Mountain,Signal Mountain,TN,Tennessee,town,TRUE,47065,Hamilton
+4768560,Silerton,Silerton,TN,Tennessee,town,TRUE,47069,Hardeman
+4769080,Slayden,Slayden,TN,Tennessee,town,TRUE,47043,Dickson
+4769320,Smithville,Smithville,TN,Tennessee,city,TRUE,47041,DeKalb
+4769420,Smyrna,Smyrna,TN,Tennessee,town,TRUE,47149,Rutherford
+4769460,Sneedville,Sneedville,TN,Tennessee,town,TRUE,47067,Hancock
+4769560,Soddy-Daisy,Soddy-Daisy,TN,Tennessee,city,TRUE,47065,Hamilton
+4769620,Somerville,Somerville,TN,Tennessee,town,TRUE,47047,Fayette
+4769680,South Carthage,South Carthage,TN,Tennessee,town,TRUE,47159,Smith
+4769740,South Cleveland,South Cleveland,TN,Tennessee,cdp,FALSE,47011,Bradley
+4769900,South Fulton,South Fulton,TN,Tennessee,city,TRUE,47131,Obion
+4770060,South Pittsburg,South Pittsburg,TN,Tennessee,city,TRUE,47115,Marion
+4770180,Sparta,Sparta,TN,Tennessee,city,TRUE,47185,White
+4770240,Spencer,Spencer,TN,Tennessee,city,TRUE,47175,Van Buren
+4770400,Spring City,Spring City,TN,Tennessee,town,TRUE,47143,Rhea
+4770500,Springfield,Springfield,TN,Tennessee,city,TRUE,47147,Robertson
+4770580,Spring Hill,Spring Hill,TN,Tennessee,city,TRUE,47119,Maury
+4770680,Spurgeon,Spurgeon,TN,Tennessee,cdp,FALSE,47163,Sullivan
+4770820,Stanton,Stanton,TN,Tennessee,town,TRUE,47075,Haywood
+4770840,Stantonville,Stantonville,TN,Tennessee,town,TRUE,47109,McNairy
+4770900,Statesville,Statesville,TN,Tennessee,cdp,FALSE,47189,Wilson
+4771500,Strawberry Plains,Strawberry Plains,TN,Tennessee,cdp,FALSE,47089,Jefferson
+4771800,Sullivan Gardens,Sullivan Gardens,TN,Tennessee,cdp,FALSE,47163,Sullivan
+4772040,Summertown,Summertown,TN,Tennessee,cdp,FALSE,47099,Lawrence
+4772140,Sunbright,Sunbright,TN,Tennessee,city,TRUE,47129,Morgan
+4772380,Surgoinsville,Surgoinsville,TN,Tennessee,town,TRUE,47073,Hawkins
+4772540,Sweetwater,Sweetwater,TN,Tennessee,city,TRUE,47123,Monroe
+4772780,Taft,Taft,TN,Tennessee,cdp,FALSE,47103,Lincoln
+4773120,Tazewell,Tazewell,TN,Tennessee,town,TRUE,47025,Claiborne
+4773220,Telford,Telford,TN,Tennessee,cdp,FALSE,47179,Washington
+4773260,Tellico Plains,Tellico Plains,TN,Tennessee,town,TRUE,47123,Monroe
+4773270,Tellico Village,Tellico Village,TN,Tennessee,cdp,FALSE,47105,Loudon
+4773460,Tennessee Ridge,Tennessee Ridge,TN,Tennessee,town,TRUE,47083,Houston
+4773900,Thompson's Station,Thompson's Station,TN,Tennessee,town,TRUE,47187,Williamson
+4774100,Three Way,Three Way,TN,Tennessee,city,TRUE,47113,Madison
+4774540,Tiptonville,Tiptonville,TN,Tennessee,town,TRUE,47095,Lake
+4774640,Toone,Toone,TN,Tennessee,town,TRUE,47069,Hardeman
+4774860,Townsend,Townsend,TN,Tennessee,city,TRUE,47009,Blount
+4774880,Tracy City,Tracy City,TN,Tennessee,town,TRUE,47061,Grundy
+4775000,Trenton,Trenton,TN,Tennessee,city,TRUE,47053,Gibson
+4775100,Trezevant,Trezevant,TN,Tennessee,town,TRUE,47017,Carroll
+4775160,Trimble,Trimble,TN,Tennessee,town,TRUE,47045,Dyer
+4775240,Troy,Troy,TN,Tennessee,town,TRUE,47131,Obion
+4775300,Tuckers Crossroads,Tuckers Crossroads,TN,Tennessee,cdp,FALSE,47189,Wilson
+4775320,Tullahoma,Tullahoma,TN,Tennessee,city,TRUE,47031,Coffee
+4775560,Tusculum,Tusculum,TN,Tennessee,city,TRUE,47059,Greene
+4775820,Unicoi,Unicoi,TN,Tennessee,town,TRUE,47171,Unicoi
+4775940,Union City,Union City,TN,Tennessee,city,TRUE,47131,Obion
+4776180,Unionville,Unionville,TN,Tennessee,cdp,FALSE,47003,Bedford
+4776660,Valley Forge,Valley Forge,TN,Tennessee,cdp,FALSE,47019,Carter
+4776860,Vanleer,Vanleer,TN,Tennessee,town,TRUE,47043,Dickson
+4777400,Viola,Viola,TN,Tennessee,town,TRUE,47177,Warren
+4777480,Vonore,Vonore,TN,Tennessee,town,TRUE,47123,Monroe
+4777540,Walden,Walden,TN,Tennessee,town,TRUE,47065,Hamilton
+4777700,Walland,Walland,TN,Tennessee,cdp,FALSE,47009,Blount
+4777760,Walnut Grove,Walnut Grove,TN,Tennessee,cdp,FALSE,47071,Hardin
+4777820,Walnut Grove,Walnut Grove,TN,Tennessee,cdp,FALSE,47165,Sumner
+4777900,Walnut Hill,Walnut Hill,TN,Tennessee,cdp,FALSE,47163,Sullivan
+4777980,Walterhill,Walterhill,TN,Tennessee,cdp,FALSE,47149,Rutherford
+4778100,Wartburg,Wartburg,TN,Tennessee,city,TRUE,47129,Morgan
+4778120,Wartrace,Wartrace,TN,Tennessee,town,TRUE,47003,Bedford
+4778240,Watauga,Watauga,TN,Tennessee,city,TRUE,47019,Carter
+4778320,Watertown,Watertown,TN,Tennessee,city,TRUE,47189,Wilson
+4778560,Waverly,Waverly,TN,Tennessee,city,TRUE,47085,Humphreys
+4778600,Waynesboro,Waynesboro,TN,Tennessee,city,TRUE,47181,Wayne
+4779420,Westmoreland,Westmoreland,TN,Tennessee,town,TRUE,47165,Sumner
+4779500,Westpoint,Westpoint,TN,Tennessee,cdp,FALSE,47099,Lawrence
+4779980,White Bluff,White Bluff,TN,Tennessee,town,TRUE,47043,Dickson
+4780200,White House,White House,TN,Tennessee,city,TRUE,47147,Robertson
+4780360,White Pine,White Pine,TN,Tennessee,town,TRUE,47089,Jefferson
+4780500,Whiteside,Whiteside,TN,Tennessee,cdp,FALSE,47115,Marion
+4780540,Whiteville,Whiteville,TN,Tennessee,town,TRUE,47069,Hardeman
+4780580,Whitlock,Whitlock,TN,Tennessee,cdp,FALSE,47079,Henry
+4780620,Whitwell,Whitwell,TN,Tennessee,city,TRUE,47115,Marion
+4780720,Wildersville,Wildersville,TN,Tennessee,cdp,FALSE,47077,Henderson
+4780740,Wildwood,Wildwood,TN,Tennessee,cdp,FALSE,47009,Blount
+4780760,Wildwood Lake,Wildwood Lake,TN,Tennessee,cdp,FALSE,47011,Bradley
+4781020,Williston,Williston,TN,Tennessee,city,TRUE,47047,Fayette
+4781080,Winchester,Winchester,TN,Tennessee,city,TRUE,47051,Franklin
+4781280,Winfield,Winfield,TN,Tennessee,town,TRUE,47151,Scott
+4781560,Woodbury,Woodbury,TN,Tennessee,town,TRUE,47015,Cannon
+4781700,Woodland Mills,Woodland Mills,TN,Tennessee,city,TRUE,47131,Obion
+4782120,Wrigley,Wrigley,TN,Tennessee,cdp,FALSE,47081,Hickman
+4782200,Wynnburg,Wynnburg,TN,Tennessee,cdp,FALSE,47095,Lake
+4782360,Yorkville,Yorkville,TN,Tennessee,city,TRUE,47053,Gibson
+4782440,Yuma,Yuma,TN,Tennessee,cdp,FALSE,47017,Carroll
